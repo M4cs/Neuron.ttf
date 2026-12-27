@@ -15,18 +15,22 @@ class Parser:
         buf.add_str(text+'|');buf.guess_segment_properties()
         hb.shape(self.font,buf)
         data=[g.codepoint for g in buf.glyph_infos]
-        types=['hh','ll','hue','objects','hue','objects','hue','objects','bank','scenes','mode']+(['framing'] if 'framing' in self.header else [])
+        types=['hh','ll']+['hue','objects']*(4 if self.header.get('quad') else 3)+['bank','scenes','mode']+(['framing'] if 'framing' in self.header else [])
         assert len(data)==len(types)+1 and data[0]==self.head,(text,len(data),data[:30])
         values=[self.lookup[g] for g in data[1:]]
         assert all(self.header[k][i]==g for k,i,g in zip(types,values,data[1:])),(text,data)
         return values
     def explain(self,text):
-        hh,ll,c,a,d,b,f,z,bk,sc,mode,*frame=self.parse(text)
+        values=self.parse(text)
+        n=4 if self.header.get('quad') else 3
+        hh,ll,*args=values
+        pairs=list(zip(args[:n*2:2],args[1:n*2:2]))
+        bk,sc,mode,*frame=args[n*2:]
         v=self.vocab
         noun=lambda i:['—',*v['objects']][i]
         color=lambda i:['',*v['colors']][i]
         shot=frame[0]-1 if frame and frame[0] else v.get('cameraSeeds',[0]*100)[ll]
-        return dict(seed=hh*100+ll,camera=v['cameras'][shot]['name'] if 'cameras' in v else 'Fixed',subjects=[(color(k)+' '+noun(q)).strip() for k,q in [(c,a),(d,b),(f,z)]],
+        return dict(seed=hh*100+ll,camera=v['cameras'][shot]['name'] if 'cameras' in v else 'Fixed',subjects=[(color(k)+' '+noun(q)).strip() for k,q in pairs],
             setting=['paper',*v['scenes']][sc],light=['paper',*v['scenes'],*v['lights']][bk],layout=v['layouts'][mode]['name'])
 if __name__=='__main__':
     parser=Parser(sys.argv[1])

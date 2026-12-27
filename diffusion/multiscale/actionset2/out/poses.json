@@ -1,0 +1,1404 @@
+[
+  {
+    "name": "action-bus",
+    "role": "driving a bus",
+    "scene": "city",
+    "targets": [
+      "bus",
+      "school-bus",
+      "minibus",
+      "trolleybus",
+      "oncoming-bus"
+    ],
+    "aliases": [
+      "open bus",
+      "open top bus",
+      "open school bus",
+      "open double decker",
+      "sightseeing bus"
+    ],
+    "a": [
+      389,
+      378,
+      507,
+      1
+    ],
+    "b": [
+      500,
+      632,
+      1322,
+      1
+    ],
+    "firstInFront": false
+  },
+  {
+    "name": "action-taxi",
+    "role": "driving a taxi",
+    "scene": "downtown",
+    "targets": [
+      "taxi",
+      "oncoming-taxi"
+    ],
+    "aliases": [
+      "open taxi",
+      "yellow cab",
+      "taxicab",
+      "checkered cab",
+      "taxi cab"
+    ],
+    "a": [
+      418,
+      384,
+      626,
+      1
+    ],
+    "b": [
+      500,
+      651,
+      1388,
+      1
+    ],
+    "firstInFront": false
+  },
+  {
+    "name": "action-blackboard",
+    "role": "teaching",
+    "scene": "school",
+    "targets": [
+      "teacher",
+      "writing-hand"
+    ],
+    "aliases": [
+      "blackboard",
+      "chalkboard",
+      "equation board",
+      "classroom board",
+      "chalk board",
+      "school blackboard"
+    ],
+    "a": [
+      730,
+      446,
+      754,
+      1
+    ],
+    "b": [
+      341,
+      524,
+      996,
+      1
+    ],
+    "firstInFront": false
+  },
+  {
+    "name": "action-juggling",
+    "role": "juggling",
+    "scene": "stage",
+    "targets": [
+      "person-juggling",
+      "soccer-ball",
+      "tennis",
+      "baseball"
+    ],
+    "aliases": [
+      "juggling balls",
+      "juggling set",
+      "three juggling balls",
+      "circus balls"
+    ],
+    "a": [
+      500,
+      630,
+      696,
+      1
+    ],
+    "b": [
+      500,
+      480,
+      1134,
+      1
+    ],
+    "firstInFront": true
+  },
+  {
+    "name": "action-wings",
+    "role": "flying with wings",
+    "scene": "sky",
+    "targets": [
+      "wing",
+      "feather"
+    ],
+    "aliases": [
+      "pair of wings",
+      "angel wings",
+      "feathered wings",
+      "outstretched wings",
+      "wings"
+    ],
+    "a": [
+      500,
+      590,
+      831,
+      1
+    ],
+    "b": [
+      500,
+      455,
+      1500,
+      1
+    ],
+    "firstInFront": true
+  },
+  {
+    "name": "action-sink",
+    "role": "washing dishes",
+    "scene": "kitchen",
+    "targets": [
+      "soap",
+      "bubbles",
+      "fork-and-knife-with-plate"
+    ],
+    "aliases": [
+      "sink",
+      "kitchen sink",
+      "dishwashing sink",
+      "sink full of dishes",
+      "dirty dishes",
+      "dish rack"
+    ],
+    "a": [
+      500,
+      336,
+      658,
+      1
+    ],
+    "b": [
+      506,
+      679,
+      1010,
+      1
+    ],
+    "firstInFront": false
+  },
+  {
+    "name": "action-vacuum",
+    "role": "vacuuming",
+    "scene": "room",
+    "targets": [],
+    "aliases": [
+      "vacuum",
+      "vacuum cleaner",
+      "carpet cleaner",
+      "floor cleaner",
+      "upright vacuum"
+    ],
+    "a": [
+      692,
+      530,
+      806,
+      1
+    ],
+    "b": [
+      331,
+      587,
+      842,
+      1
+    ],
+    "firstInFront": true
+  },
+  {
+    "name": "action-hurdle",
+    "role": "jumping a fence",
+    "scene": "meadow",
+    "targets": [],
+    "aliases": [
+      "fence",
+      "hurdle",
+      "hurdles",
+      "wooden fence",
+      "jumping hurdle",
+      "jump fence",
+      "show jumping fence"
+    ],
+    "a": [
+      485,
+      295,
+      560,
+      1
+    ],
+    "b": [
+      500,
+      721,
+      1058,
+      1
+    ],
+    "firstInFront": true
+  },
+  {
+    "name": "action-snowball",
+    "role": "throwing snowballs",
+    "scene": "snow",
+    "targets": [
+      "snowflake"
+    ],
+    "aliases": [
+      "snowball",
+      "snowballs",
+      "snow ball",
+      "ball of snow",
+      "flying snowball"
+    ],
+    "a": [
+      688,
+      502,
+      817,
+      1
+    ],
+    "b": [
+      251,
+      286,
+      568,
+      1
+    ],
+    "firstInFront": true
+  },
+  {
+    "name": "action-balance-beam",
+    "role": "walking a beam",
+    "scene": "gym",
+    "targets": [],
+    "aliases": [
+      "balance beam",
+      "beam",
+      "gymnastics beam",
+      "balancing beam",
+      "gym beam"
+    ],
+    "a": [
+      500,
+      365,
+      740,
+      1
+    ],
+    "b": [
+      500,
+      781,
+      1178,
+      1
+    ],
+    "firstInFront": true
+  },
+  {
+    "name": "action-branch",
+    "role": "hanging from a branch",
+    "scene": "jungle",
+    "targets": [
+      "pine-branch",
+      "cherry-blossom-branch"
+    ],
+    "aliases": [
+      "branch",
+      "tree branch",
+      "tree limb",
+      "bough",
+      "sturdy branch",
+      "low branch",
+      "tree branches"
+    ],
+    "a": [
+      504,
+      632,
+      745,
+      1
+    ],
+    "b": [
+      479,
+      288,
+      1102,
+      1
+    ],
+    "firstInFront": true
+  },
+  {
+    "name": "action-rope",
+    "role": "climbing a rope",
+    "scene": "gym",
+    "targets": [
+      "climbing-vine"
+    ],
+    "aliases": [
+      "rope",
+      "hanging rope",
+      "knotted rope",
+      "climbing rope",
+      "swinging rope"
+    ],
+    "a": [
+      579,
+      528,
+      719,
+      1
+    ],
+    "b": [
+      382,
+      501,
+      995,
+      1
+    ],
+    "firstInFront": true
+  },
+  {
+    "name": "action-splash",
+    "role": "splashing",
+    "scene": "rainytown",
+    "targets": [
+      "water-wave"
+    ],
+    "aliases": [
+      "puddle",
+      "puddles",
+      "water splash",
+      "splash of water",
+      "rain puddle",
+      "pool of water"
+    ],
+    "a": [
+      500,
+      350,
+      696,
+      1
+    ],
+    "b": [
+      500,
+      696,
+      1134,
+      1
+    ],
+    "firstInFront": false
+  },
+  {
+    "name": "action-pancakes",
+    "role": "flipping pancakes",
+    "scene": "kitchen",
+    "targets": [
+      "pancakes",
+      "frying-pan",
+      "action-frying-pan"
+    ],
+    "aliases": [
+      "pancake pan",
+      "flying pancakes",
+      "pancake skillet",
+      "flipping pan",
+      "stack of hotcakes"
+    ],
+    "a": [
+      716,
+      429,
+      794,
+      1
+    ],
+    "b": [
+      339,
+      523,
+      997,
+      1
+    ],
+    "firstInFront": false
+  },
+  {
+    "name": "action-shovel",
+    "role": "digging",
+    "scene": "garden",
+    "targets": [
+      "hole",
+      "seedling"
+    ],
+    "aliases": [
+      "shovel",
+      "spade",
+      "garden shovel",
+      "digging shovel",
+      "garden spade",
+      "dirt shovel"
+    ],
+    "a": [
+      696,
+      356,
+      658,
+      1
+    ],
+    "b": [
+      340,
+      627,
+      772,
+      1
+    ],
+    "firstInFront": false
+  },
+  {
+    "name": "action-stick",
+    "role": "carrying a stick",
+    "scene": "park",
+    "targets": [
+      "wood"
+    ],
+    "aliases": [
+      "stick",
+      "wooden stick",
+      "twig",
+      "fetch stick",
+      "fetching stick",
+      "small stick"
+    ],
+    "a": [
+      536,
+      464,
+      814,
+      1
+    ],
+    "b": [
+      284,
+      393,
+      786,
+      1
+    ],
+    "firstInFront": true
+  },
+  {
+    "name": "action-surf-wave",
+    "role": "catching a wave",
+    "scene": "ocean",
+    "targets": [
+      "water-wave",
+      "surfboard",
+      "action-surfboard"
+    ],
+    "aliases": [
+      "breaking wave",
+      "barrel wave",
+      "surf wave",
+      "tidal curl",
+      "curling wave",
+      "wave barrel"
+    ],
+    "a": [
+      422,
+      450,
+      652,
+      1
+    ],
+    "b": [
+      502,
+      515,
+      1290,
+      1
+    ],
+    "firstInFront": true
+  },
+  {
+    "name": "action-paws",
+    "role": "reaching out",
+    "scene": "room",
+    "targets": [
+      "open-hands",
+      "paw-prints"
+    ],
+    "aliases": [
+      "outstretched paws",
+      "both paws",
+      "open paws",
+      "animal paws",
+      "pair of paws"
+    ],
+    "a": [
+      500,
+      410,
+      778,
+      1
+    ],
+    "b": [
+      500,
+      686,
+      1059,
+      1
+    ],
+    "firstInFront": false
+  },
+  {
+    "name": "action-prep-counter",
+    "role": "preparing food",
+    "scene": "kitchen",
+    "targets": [
+      "fork-and-knife",
+      "kitchen-knife"
+    ],
+    "aliases": [
+      "cutting board",
+      "prep counter",
+      "chopping board",
+      "kitchen counter",
+      "food prep station"
+    ],
+    "a": [
+      500,
+      357,
+      685,
+      1
+    ],
+    "b": [
+      505,
+      699,
+      1025,
+      1
+    ],
+    "firstInFront": false
+  },
+  {
+    "name": "action-campfire-spit",
+    "role": "roasting",
+    "scene": "firelightcamp",
+    "targets": [
+      "fire",
+      "cut-of-meat",
+      "hot-dog"
+    ],
+    "aliases": [
+      "campfire spit",
+      "roasting spit",
+      "roasted marshmallows",
+      "marshmallows on a stick",
+      "spit roast"
+    ],
+    "a": [
+      688,
+      362,
+      732,
+      1
+    ],
+    "b": [
+      374,
+      676,
+      845,
+      1
+    ],
+    "firstInFront": false
+  },
+  {
+    "name": "action-unicycle",
+    "role": "riding a unicycle",
+    "scene": "stage",
+    "targets": [],
+    "aliases": [
+      "unicycle",
+      "single wheel bike",
+      "circus unicycle",
+      "one wheeled bike"
+    ],
+    "a": [
+      500,
+      324,
+      642,
+      1
+    ],
+    "b": [
+      500,
+      706,
+      552,
+      1
+    ],
+    "firstInFront": true
+  },
+  {
+    "name": "action-swim-ring",
+    "role": "floating in a ring",
+    "scene": "poolside",
+    "targets": [
+      "ring-buoy"
+    ],
+    "aliases": [
+      "swim ring",
+      "pool float",
+      "inner tube",
+      "life ring",
+      "inflatable ring",
+      "rubber ring",
+      "pool ring"
+    ],
+    "a": [
+      500,
+      358,
+      701,
+      1
+    ],
+    "b": [
+      500,
+      686,
+      1126,
+      1
+    ],
+    "firstInFront": false
+  },
+  {
+    "name": "action-microphone-stand",
+    "role": "singing on stage",
+    "scene": "backstage",
+    "targets": [
+      "studio-microphone",
+      "action-microphone",
+      "microphone"
+    ],
+    "aliases": [
+      "standing mic",
+      "microphone stand",
+      "standing microphone",
+      "mic stand",
+      "stage mic",
+      "microphone on a stand"
+    ],
+    "a": [
+      581,
+      328,
+      667,
+      1
+    ],
+    "b": [
+      318,
+      669,
+      632,
+      1
+    ],
+    "firstInFront": false
+  },
+  {
+    "name": "action-clapperboard",
+    "role": "directing",
+    "scene": "backstage",
+    "targets": [
+      "clapper-board",
+      "movie-camera",
+      "video-camera"
+    ],
+    "aliases": [
+      "film slate",
+      "cinema clapper",
+      "movie clapperboard",
+      "production slate",
+      "open clapperboard"
+    ],
+    "a": [
+      542,
+      292,
+      572,
+      1
+    ],
+    "b": [
+      451,
+      676,
+      641,
+      1
+    ],
+    "firstInFront": false
+  },
+  {
+    "name": "action-thought-bubble",
+    "role": "imagining",
+    "scene": "bedroom",
+    "targets": [
+      "thought-balloon",
+      "speech-balloon"
+    ],
+    "aliases": [
+      "thought cloud",
+      "empty thought bubble",
+      "dream bubble",
+      "thought bubble",
+      "dream cloud"
+    ],
+    "a": [
+      259,
+      613,
+      640,
+      -1
+    ],
+    "b": [
+      674,
+      385,
+      973,
+      1
+    ],
+    "firstInFront": true
+  },
+  {
+    "name": "action-disco-ball",
+    "role": "dancing under",
+    "scene": "dancefloor",
+    "targets": [
+      "mirror-ball"
+    ],
+    "aliases": [
+      "disco ball",
+      "sparkling disco ball",
+      "mirrorball",
+      "glitter ball",
+      "disco lights"
+    ],
+    "a": [
+      441,
+      615,
+      723,
+      1
+    ],
+    "b": [
+      712,
+      257,
+      485,
+      1
+    ],
+    "firstInFront": true
+  },
+  {
+    "name": "action-tennis-net",
+    "role": "playing at the net",
+    "scene": "stadium",
+    "targets": [
+      "tennis",
+      "volleyball"
+    ],
+    "aliases": [
+      "tennis net",
+      "court net",
+      "badminton net",
+      "volleyball net",
+      "net on a court"
+    ],
+    "a": [
+      510,
+      362,
+      713,
+      1
+    ],
+    "b": [
+      500,
+      683,
+      1154,
+      1
+    ],
+    "firstInFront": false
+  },
+  {
+    "name": "action-tandem-bicycle",
+    "role": "riding tandem",
+    "scene": "park",
+    "targets": [
+      "bicycle",
+      "action-bicycle"
+    ],
+    "aliases": [
+      "tandem",
+      "tandem bike",
+      "two seater bike",
+      "double bicycle",
+      "bicycle built for two",
+      "tandem bicycle"
+    ],
+    "a": [
+      393,
+      254,
+      490,
+      1
+    ],
+    "b": [
+      500,
+      663,
+      1373,
+      1
+    ],
+    "firstInFront": true
+  },
+  {
+    "name": "action-rowboat",
+    "role": "rowing",
+    "scene": "lake",
+    "targets": [
+      "rowboat",
+      "open-rowboat",
+      "person-rowing-boat"
+    ],
+    "aliases": [
+      "rowing dinghy",
+      "boat with oars",
+      "row boat",
+      "rowing skiff",
+      "wooden rowboat",
+      "oar boat"
+    ],
+    "a": [
+      500,
+      365,
+      750,
+      1
+    ],
+    "b": [
+      500,
+      689,
+      1245,
+      1
+    ],
+    "firstInFront": false
+  },
+  {
+    "name": "action-laundry",
+    "role": "doing laundry",
+    "scene": "laundromat",
+    "targets": [
+      "basket"
+    ],
+    "aliases": [
+      "laundry",
+      "pile of laundry",
+      "laundry basket",
+      "hamper",
+      "clothes basket",
+      "washing basket"
+    ],
+    "a": [
+      501,
+      381,
+      732,
+      1
+    ],
+    "b": [
+      495,
+      706,
+      851,
+      1
+    ],
+    "firstInFront": false
+  },
+  {
+    "name": "action-kickflip",
+    "role": "doing a kickflip",
+    "scene": "skatepark",
+    "targets": [
+      "skateboard",
+      "action-skateboard"
+    ],
+    "aliases": [
+      "flip trick",
+      "airborne skateboard",
+      "flipping skateboard",
+      "upside down skateboard"
+    ],
+    "a": [
+      481,
+      311,
+      600,
+      1
+    ],
+    "b": [
+      539,
+      689,
+      915,
+      1
+    ],
+    "firstInFront": true
+  },
+  {
+    "name": "action-tightrope",
+    "role": "walking a tightrope",
+    "scene": "carnival",
+    "targets": [],
+    "aliases": [
+      "tightrope",
+      "high wire",
+      "tight rope",
+      "slackline",
+      "highwire",
+      "balance wire"
+    ],
+    "a": [
+      500,
+      352,
+      705,
+      1
+    ],
+    "b": [
+      500,
+      650,
+      1205,
+      1
+    ],
+    "firstInFront": true
+  },
+  {
+    "name": "action-chessboard",
+    "role": "playing chess",
+    "scene": "room",
+    "targets": [
+      "chess-pawn"
+    ],
+    "aliases": [
+      "chessboard",
+      "chess set",
+      "chess board",
+      "chess game",
+      "game of chess"
+    ],
+    "a": [
+      500,
+      335,
+      664,
+      1
+    ],
+    "b": [
+      500,
+      707,
+      890,
+      1
+    ],
+    "firstInFront": false
+  },
+  {
+    "name": "action-mixing-bowl",
+    "role": "mixing batter",
+    "scene": "bakerycounter",
+    "targets": [
+      "bowl-with-spoon",
+      "glass-of-milk"
+    ],
+    "aliases": [
+      "mixing bowl",
+      "bowl of batter",
+      "cake batter",
+      "whisk and bowl",
+      "batter bowl",
+      "mixing dish"
+    ],
+    "a": [
+      621,
+      290,
+      578,
+      1
+    ],
+    "b": [
+      409,
+      665,
+      659,
+      1
+    ],
+    "firstInFront": false
+  },
+  {
+    "name": "action-clothesline",
+    "role": "hanging laundry",
+    "scene": "garden",
+    "targets": [
+      "socks"
+    ],
+    "aliases": [
+      "clothesline",
+      "washing line",
+      "clothes line",
+      "line of laundry",
+      "drying rack"
+    ],
+    "a": [
+      680,
+      499,
+      841,
+      1
+    ],
+    "b": [
+      350,
+      510,
+      988,
+      1
+    ],
+    "firstInFront": true
+  },
+  {
+    "name": "action-welding",
+    "role": "welding",
+    "scene": "workshop",
+    "targets": [
+      "toolbox",
+      "hammer-and-wrench"
+    ],
+    "aliases": [
+      "welding torch",
+      "electric welder",
+      "welding sparks",
+      "blowtorch",
+      "arc welder",
+      "welding equipment"
+    ],
+    "a": [
+      658,
+      344,
+      673,
+      1
+    ],
+    "b": [
+      404,
+      678,
+      905,
+      1
+    ],
+    "firstInFront": false
+  },
+  {
+    "name": "action-saw-plank",
+    "role": "cutting wood",
+    "scene": "workshop",
+    "targets": [
+      "wood",
+      "carpentry-saw",
+      "action-sawbench"
+    ],
+    "aliases": [
+      "saw and plank",
+      "plank of wood",
+      "wood plank",
+      "handsaw",
+      "hand saw",
+      "board of wood"
+    ],
+    "a": [
+      637,
+      310,
+      604,
+      1
+    ],
+    "b": [
+      420,
+      689,
+      870,
+      1
+    ],
+    "firstInFront": false
+  },
+  {
+    "name": "action-serving-tray",
+    "role": "serving",
+    "scene": "dinerbooth",
+    "targets": [
+      "fork-and-knife-with-plate"
+    ],
+    "aliases": [
+      "serving tray",
+      "waiter tray",
+      "silver tray",
+      "tray of food",
+      "dinner tray",
+      "silver platter"
+    ],
+    "a": [
+      666,
+      458,
+      792,
+      1
+    ],
+    "b": [
+      330,
+      665,
+      907,
+      1
+    ],
+    "firstInFront": false
+  },
+  {
+    "name": "action-bow-ribbon",
+    "role": "wearing a bow",
+    "scene": "park",
+    "targets": [
+      "ribbon",
+      "reminder-ribbon"
+    ],
+    "aliases": [
+      "hair bow",
+      "ribbon bow",
+      "bow tie",
+      "satin bow",
+      "decorative bow",
+      "bows and ribbons"
+    ],
+    "a": [
+      487,
+      515,
+      854,
+      1
+    ],
+    "b": [
+      580,
+      197,
+      395,
+      1
+    ],
+    "firstInFront": false
+  },
+  {
+    "name": "action-high-five",
+    "role": "high five",
+    "scene": "park",
+    "targets": [
+      "raised-hand",
+      "clapping-hands"
+    ],
+    "aliases": [
+      "high five hands",
+      "high fiving hands",
+      "highfive",
+      "palms touching"
+    ],
+    "a": [
+      337,
+      541,
+      809,
+      -1
+    ],
+    "b": [
+      664,
+      431,
+      619,
+      1
+    ],
+    "firstInFront": true
+  },
+  {
+    "name": "action-fire-breath",
+    "role": "exhaling flames",
+    "scene": "dragonslair",
+    "targets": [
+      "fire"
+    ],
+    "aliases": [
+      "fire breath",
+      "dragon fire",
+      "fire blast",
+      "stream of fire",
+      "flame breath",
+      "fireball blast"
+    ],
+    "a": [
+      674,
+      519,
+      829,
+      1
+    ],
+    "b": [
+      331,
+      357,
+      840,
+      1
+    ],
+    "firstInFront": true
+  },
+  {
+    "name": "action-spellburst",
+    "role": "casting a spellburst",
+    "scene": "potionlab",
+    "targets": [
+      "magic-staff",
+      "magic-wand",
+      "magic-orb",
+      "action-magic-wand"
+    ],
+    "aliases": [
+      "spell burst",
+      "burst of magic",
+      "magic spell",
+      "magic blast",
+      "spell effect",
+      "mystic burst"
+    ],
+    "a": [
+      685,
+      468,
+      789,
+      1
+    ],
+    "b": [
+      331,
+      464,
+      910,
+      1
+    ],
+    "firstInFront": false
+  },
+  {
+    "name": "action-magic-hat",
+    "role": "performing a magic trick",
+    "scene": "stage",
+    "targets": [
+      "top-hat",
+      "wizard-hat"
+    ],
+    "aliases": [
+      "magic hat",
+      "magician hat",
+      "trick hat",
+      "magic top hat",
+      "upturned hat"
+    ],
+    "a": [
+      704,
+      396,
+      717,
+      1
+    ],
+    "b": [
+      324,
+      643,
+      813,
+      1
+    ],
+    "firstInFront": false
+  },
+  {
+    "name": "action-umbrella",
+    "role": "sheltering",
+    "scene": "rainytown",
+    "targets": [
+      "umbrella",
+      "closed-umbrella",
+      "umbrella-with-rain-drops"
+    ],
+    "aliases": [
+      "open umbrella",
+      "large umbrella",
+      "rain umbrella",
+      "umbrella canopy",
+      "shared umbrella"
+    ],
+    "a": [
+      550,
+      666,
+      616,
+      1
+    ],
+    "b": [
+      500,
+      407,
+      961,
+      1
+    ],
+    "firstInFront": false
+  },
+  {
+    "name": "action-selfie-stick",
+    "role": "taking a selfie",
+    "scene": "beach",
+    "targets": [
+      "selfie",
+      "mobile-phone",
+      "camera"
+    ],
+    "aliases": [
+      "selfie stick",
+      "selfie camera",
+      "phone on a stick",
+      "camera stick",
+      "phone tripod"
+    ],
+    "a": [
+      605,
+      403,
+      781,
+      1
+    ],
+    "b": [
+      327,
+      520,
+      728,
+      1
+    ],
+    "firstInFront": false
+  },
+  {
+    "name": "action-pouring-tea",
+    "role": "pouring tea",
+    "scene": "cafe",
+    "targets": [
+      "teapot",
+      "teacup-without-handle",
+      "hot-beverage"
+    ],
+    "aliases": [
+      "tea service",
+      "pot and cup",
+      "teapot and cup",
+      "pouring teapot",
+      "tea set"
+    ],
+    "a": [
+      700,
+      332,
+      625,
+      1
+    ],
+    "b": [
+      341,
+      629,
+      752,
+      1
+    ],
+    "firstInFront": false
+  },
+  {
+    "name": "action-lifting-crane",
+    "role": "operating a crane",
+    "scene": "city",
+    "targets": [],
+    "aliases": [
+      "crane truck",
+      "tower crane",
+      "construction crane",
+      "crane hook",
+      "lifting crane",
+      "mobile crane"
+    ],
+    "a": [
+      601,
+      551,
+      426,
+      1
+    ],
+    "b": [
+      500,
+      500,
+      1233,
+      1
+    ],
+    "firstInFront": false
+  },
+  {
+    "name": "action-open-window",
+    "role": "looking out",
+    "scene": "room",
+    "targets": [
+      "window"
+    ],
+    "aliases": [
+      "open window",
+      "window frame",
+      "window sill",
+      "windowsill",
+      "window ledge",
+      "casement window"
+    ],
+    "a": [
+      504,
+      515,
+      562,
+      1
+    ],
+    "b": [
+      500,
+      501,
+      1056,
+      1
+    ],
+    "firstInFront": false
+  }
+]

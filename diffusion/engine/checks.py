@@ -8,9 +8,9 @@ import numpy as np
 from verify import *
 from parse import Parser
 def check(phrase,expected=None,steps=False,noise=tape):
-    h,u,c,o,d,b,e,a,k,s,layout,frame=parser.parse(phrase)
-    vals=[o,b,a]
-    colors=[None if not i else voc['colors'][i-1] for i in (c,d,e)]
+    h,u,c,o,d,b,e,a,g,q,k,s,layout,frame=parser.parse(phrase)
+    vals=[o,b,a,q]
+    colors=[None if not i else voc['colors'][i-1] for i in (c,d,e,g)]
     scene=m['scenes'][s]
     if k>=len(m['scenes']):colors.append(voc['lights'][k-len(m['scenes'])])
     named=[m['subjects'][v] for v in vals if v]
@@ -61,6 +61,7 @@ def run(level):
         check('a cat 2189',noise=q*len(tape) if len(q)==1 else q)
     if level=='all':
         for camera in voc['cameras']:
+            if not camera['phrases']:continue
             check(camera['phrases'][0]+' a blue toad driving a car 9853')
         # One real TTF render of every label, using explicit reserved
         # object/scene names as a backstop for ambiguous English names.
@@ -71,7 +72,7 @@ def run(level):
             for j,label in enumerate(names):
                 literal=picks[kind+str(j)]
                 nums=parser.parse(literal)
-                assert nums[3 if kind=='o' else 9]==j+1,(kind,label,literal,nums)
+                assert nums[3 if kind=='o' else 11]==j+1,(kind,label,literal,nums)
                 check(literal+' %04d'%((213+721*j)%10000))
     print('PASS',len(speeds),'renders',len(speeds)*N,'sites. Median',round(statistics.median(speeds),2),'ms. HarfBuzz',hb.version_string(),flush=True)
 if __name__=='__main__':

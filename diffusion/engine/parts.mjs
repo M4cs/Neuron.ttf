@@ -86,9 +86,9 @@ export function scalar(rows,weights,bias,bits,bins,origin,K,D,splits) {
  return values
 }
 export function projectGroups(c,a){
- const {m,ids,rows,weights,bias,bits,bins,origin,K,D,acc,zones,erase,firstSignal,secondSignal,thirdSignal,bg,sceneWidth}=a
+ const {m,ids,rows,weights,bias,bits,bins,origin,K,D,acc,zones,erase,firstSignal,secondSignal,thirdSignal,fourthSignal,bg,sceneWidth}=a
  const {l,f,txt:{scenes,mode,front,back}}=c
- const splits=Number(process.argv.find(x=>x.startsWith('--split='))?.slice(8)??3)
+ const splits=Number(process.argv.find(x=>x.startsWith('--split='))?.slice(8)??2)
  invariant(splits>=2&&splits<=5,'Use two to five projection groups')
  const cells=acc.slice(0,K),residues=acc.slice(K,K+bins)
  const paper=f.allocate()
@@ -129,7 +129,8 @@ export function projectGroups(c,a){
  l.run(l.add(8,[
     ...(sceneWidth===10?[reverse(l,residues,clip.map(x=>bg[x>=20?9:8]),[],[paper])]:[]),
     reverse(l,residues,clip.map(x=>bg[x>>2]),[],[mode]),
-    reverse(l,residues,clip.map(x=>thirdSignal[x]),[],[back]),
+    reverse(l,residues,clip.map(x=>fourthSignal[x]),[],[back]),
+    reverse(l,residues,clip.map(x=>thirdSignal[x]),[],[front,fourthSignal]),
     reverse(l,residues,clip.map(x=>secondSignal[x]),[],[front,thirdSignal]),
     reverse(l,residues,clip.map(x=>firstSignal[x]),[],[front])
  ]))

@@ -54,25 +54,45 @@ def attachment(obj,values,kind):
     return int(np.clip(jsround(middle.min()+.5-at*H),-jsround(.15*H),jsround(.15*H)))
 def camera(index):
     if not index:return p
+    tiles=voc["cameras"][index].get("tiles")
+    if tiles:
+        dest=np.zeros(N,int)
+        for cx,cy,k in reversed(tiles):
+            u=W//2+((p%W)*1000+500-cx*W)//k
+            v=H//2+((p//W)*1000+500-cy*H)//k
+            dest=np.where((u>=0)&(v>=0)&(u<W)&(v<H),v*W+u,dest)
+        return dest
     cx,cy,scale,fx,fy,shear=voc["cameras"][index]["box"]
     dx=(p%W)*1000+500-cx*W
     dy=(p//W)*1000+500-cy*H
     x=W//2+(fx*(dx*1000+shear*dy))//(scale*1000)
     y=H//2+(fy*dy)//scale
     return np.where((x>=0)&(x<W)&(y>=0)&(y<H),y*W+x,0)
+from fit_reference import coordinates
+fit=json.loads((root/'Neuron.json').read_bytes())['anchor'] if (root/'Neuron.json').exists() else {}
+def portrait(labels,layout):
+    if layout is None:return labels
+    rules=voc['layouts']
+    r=rules[layout] if isinstance(layout,int) else next(r for r in rules if r['name']==layout)
+    faces=voc.get('portraits',{})
+    return [faces.get(str(k),k) if i in r.get('portraits',[]) else k for i,k in enumerate(labels)]
 def visible(o,layout=None,framing=0):
     labels=list(o) if isinstance(o,(list,tuple)) else [o]
     i=layout if layout!=None else (voc.get('defaultTriple',1) if len(labels)>2 else len(labels)-1)
     rules=voc.get('layouts',voc['relations'])
     rule=rules[i] if isinstance(i,int) else next(row for row in rules if row['name']==i)
+    labels=portrait(labels,layout)
     order=rule.get('order',[0] if len(labels)==1 else [0,1] if rule.get('firstInFront') else [1,0])
     fg=np.zeros(N,int);selected=np.full(N,order[-1],int)
     for ix in reversed(order):
         k=labels[ix]
-        points=coords(rule['abc'[ix]])[camera(framing)]
+        if 'fitting' in fit:
+            points=coordinates(fit,rules.index(rule),ix,labels,W,H)[camera(framing)]
+        else:
+            points=coords(rule['abc'[ix]])[camera(framing)]
         z=activate(k)
-        anchor=rule.get('contact',[None]*3)[ix]
-        if anchor:
+        anchor=rule.get('contact',[None]*4)[ix]
+        if anchor and 'fitting' not in fit:
             y=attachment(k,z,anchor)
             dest=points+W*y
             points=np.where((points>0)&(dest>=0)&(dest<N),dest,0)

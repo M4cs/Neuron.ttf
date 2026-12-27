@@ -1,8 +1,8 @@
 # Neuron.ttf lab
 
-Type `a blue toad wearing a gold crown driving a red car` and press **Generate**. Select **Text** to see exactly what the browser shaped. The prompt, seed, separator and noise are one line of text. Switch back to **Image** and choose **Stepped**. Step 0 shows the noise. Each subsequent step runs more of the font’s learned substitution program.
+Open the XL, Ultra or Max lab. Type `a blue toad wearing a gold crown driving a red car` and press **Generate**. **Text** reveals the exact input. The prompt, language tag, seed, separator and noise make up one line. Switch back to **Image** and select **Stepped**. Step 0 shows the noise. Every subsequent step runs more of the font’s learned substitution program.
 
-Try a recent desktop Chrome or Edge browser. Some other text engines split long strings or do not apply the required font features. The interactive player and the script-free proof use the same OpenType program.
+Try a recent desktop Chrome or Edge browser first. A single Max run can involve tens of thousands of characters. Some text engines split the line or disable required features. The interactive player and the editable script-free proof execute the same OpenType program. Both work locally.
 
 ## A first experiment
 
@@ -12,29 +12,58 @@ Try a recent desktop Chrome or Edge browser. Some other text engines split long 
 4. Select **Source text → Edit**, change a single noise symbol, and apply the line. Select **Text** to check it. **Copy text** preserves the entire input. The seed alone cannot reproduce custom noise.
 5. Choose **Save HTML**. Open the downloaded file with JavaScript disabled, edit the prompt and replay. The exported document contains your exact input, the full TrueType font and CSS.
 
-## Playback
+## Resolution and playback
+
+The output picker shows each edition’s dimensions and complete TrueType file size. XL has 72 × 48 cells, Ultra has 96 × 64 and Max has 144 × 96. A higher resolution can preserve small features and takes more memory to shape. Only the selected edition loads.
+
+Switching editions preserves the prompt, language, seed, step, mode and replay speed. An edited noise string belongs to a particular grid size, channel count and alphabet. An unfamiliar resolution starts with its own default noise. Return to an already edited size to restore your changes. Each switch carries these fields in a validated URL fragment. Fragments stay out of web requests but can remain in browser history. They can grow to about 63 KB if you edit all three noise strings. To keep a reproducible input, save the actual text or an HTML proof. When schedules differ, the picker scales the step to the closest position on the new schedule.
+
+The lab opens at the final step. Selecting step 16 asks for one render that runs all sixteen passes. Realtime offers **Quick** for a five-frame preview and **Full** to show every step. They end on the same image.
+
+### Single-pass replay
+
+Some builds let the font print the intermediate steps in a single vertical strip. With a sixteen-step model, `PLAY` 17 requests the strip. One line of ordinary text produces seventeen panels, each one em high. The font generates their contents during shaping. No embedded snapshots are needed. The editor keeps the shaped text still and seeks a paused animation on its parent, translating the strip by one panel at a time behind a clipped window. Pausing or replaying the same line can reuse that result. Changing the prompt, seed or noise requests a new render.
+
+The editor uses this path in compatible Chromium browsers when the compiled font includes a matching `replay` schedule. To compare the methods, open **Playback and shortcuts** and turn off **Use single-pass replay**. Firefox, unsupported browsers, the script-free proof and models without a matching strip render each requested position separately. Those replays can take longer because each frame starts from the same original noise. **Stepped** always selects an individual `PLAY` value. The first frame of a strip can take several seconds, especially at Max resolution.
 
 | Control | Behavior |
 | --- | --- |
-| **Realtime** | Advances the `PLAY` axis after each paint. A slow text engine extends playback. Pause and resume at any step. |
-| **Stepped** | Holds one integer `PLAY` value. Changing the prompt preserves that step. Select the last step for a finished image. |
-| **Step strip** | Select a number or use previous and next. On a narrow 16-step player, drag the discrete slider and release to render. |
-| **Keyboard** | Outside input fields, use ← and → for one step, Home and End for the endpoints, or a digit for steps 0–9. Shift plus 0–6 selects 10–16 where available. |
+| **Stepped** | Hold one integer `PLAY` value. A prompt or seed change preserves the step. |
+| **Realtime** | Advance after each repaint. Pause, resume or choose **Finish** to show the final result immediately. Slow text engines extend playback. |
+| **Quick** | On the sixteen-step cosine schedule, show steps 0, 5, 10, 13 and 16. |
+| **Full** | Show the initial noise and then every denoising step. |
+| **Step strip** | Select a number or use previous and next. On a narrow player, drag the slider and release to render. |
+| **2×** | Magnify the rendered text. Drag to move around or use the arrow keys while the image has focus. Press Z to return. |
+| **Keyboard** | Outside input fields, use ← and → for one step, Home and End for the endpoints, or a digit for steps 0–9. Shift plus 0–6 selects 10–16 where available. Space plays or pauses when no other control has focus. |
 | **More shortcuts** | T switches between text and image. F opens fullscreen. Ctrl or ⌘ plus K opens the dictionary. Enter in the prompt generates. Escape restores the last applied prompt. |
 
-In the proof, **Realtime** is a looping CSS animation. On slow devices the browser may skip displayed steps. **Stepped** uses native radio buttons and CSS selectors. Focus a step before using the arrow keys. Choose **Edit prompt** to replace only the words and optional seed. **Edit noise** exposes the symbols after the bar. Keep their length and alphabet intact. The script-free editor has no input validation.
+The separate **Script-free player** works with JavaScript disabled. **Realtime** loops a CSS animation. Quick and Full select discrete keyframes. Use **Slower** to allow extra time on slower devices, where a browser can skip visible frames. **Stepped** uses native radio buttons and CSS selectors. Focus a step before using the arrow keys. **Edit prompt** changes only the words and optional seed. **Edit noise** exposes the symbols following the bar. Preserve their length and alphabet because the script-free editor has no input validation. Saving HTML in the interactive lab embeds your full font, current line, playback mode, step and replay speed in a new editable proof.
 
 ## Reading a prompt
 
-The current models read up to three subjects in order. Put a color before each English noun and a relationship between nouns. Try `a robot wearing sunglasses playing a guitar on a stage` or `three pink bunnies on a beach`. A relationship places learned subject designs in a preset arrangement. Some actions choose a different version of the second subject. Some action pairs share a layout. The imagery can have awkward overlaps or stray pixels, and a subject’s silhouette often stays recognizable across seeds.
+Put a color before each English noun and an action between nouns. Three-subject models can read `a robot wearing a top hat holding a red balloon` or `a robot wearing sunglasses playing a guitar on a stage`. Models with `quad` enabled accept four independent subjects and up to three links between them. Try `a penguin wearing a top hat with sunglasses playing guitar at a concert`. The fourth picker appears after adding the third subject. Colors, actions, scene, light and framing controls all edit the source prompt.
+
+Some editions include actions that infer a prop. Type `a pig flying` to see the inferred subject. An action can also turn a scene into an object, as in `a cow jumping over the moon`. Editions with leading verbs can read `a jumping blue rabbit` or `a jumping cow over the moon`. When the font recognizes a second accessory, `a fox wearing a crown and sunglasses driving a red car` can attach both to the driver. The readout explains what the font understood. Some verbs map a vehicle to another design or suggest a default scene. Action combinations select learned subjects in preset arrangements. Unsupported combinations can share a fallback layout. Overlaps, stray pixels and small lost features are possible.
+
+`two pink bunnies` and `three pink bunnies` repeat a subject. If the Framing picker offers named groups, a group phrase can repeat one design at that count. A group uses the camera control and does not add independent subject slots.
+
+Editions with paired actions can interpret `two kissing penguins` as two actors sharing one action. On models with group framing for two and three, try `two frogs hugging`, `two flying pigs` or `three blue dogs jumping`. The first example is a pair. The last two use repeated poses. The framing control reports those automatic groups. Choose another framing option to replace the repetition.
+
+Some actions add a prop between two named subjects. In `a fox painting a green apple`, the font can infer an easel and keep green on the apple. The editor marks the prop and its link as inferred. Changing the apple’s color edits just the original prompt. Choosing a color for the easel makes the prop explicit. Remove the inferred prop to keep the two named subjects without the painting action.
 
 The dictionary covers a finite vocabulary. The readout distinguishes matched words, mapped aliases, approximate terms, filler and skipped words. Approximate terms stay out of the dictionary suggestions. Broad associations only apply when the prompt has no stronger match for a subject, color, scene or light. Unknown style tags such as `3D` and `4K` do not increase the resolution. Negation is unsupported, so a named object may still appear.
 
 The interactive editor can simplify accented letters or turn familiar emoji into words. It reports these adjustments. The font receives the resulting words shown under **Source text**. The script-free proof sends exactly what you type.
 
+After **Generate**, an unrecognized English verb may have up to three suggestions. For example, `a dog swimmng` can offer `swimming`, `diving` and `surfing`. Each suggestion is checked in your sentence against this edition’s vocabulary. The unsupported word stays marked as skipped until you choose an alternative. Choosing it updates the prompt and generates with the same seed and noise.
+
+On editions with nested actions, try `a bird dreaming of a blue toad driving a red car` or `a fox painting a cow jumping over the moon`. The inset scene uses the same small grid as the rest of the picture. Details can be lost at that size.
+
 ### Framing, seed and noise
 
 By default the font uses the last two seed digits to choose a framing preset. **What the font read** shows that choice. An explicit camera phrase overrides it. With **Fixed shot**, changing a seed keeps the camera still while changing the random draws. Try `close up`, `wide shot`, `on the left`, `mirrored` or `tilted right`. The first matching camera directive wins. Removing it from the Framing picker restores automatic framing.
+
+**More examples** shuffles a deck of supported prompts using your current seed. Select a card to apply that prompt with the current seed and the model’s default noise. **Surprise me** selects a random prompt and seed while preserving your noise.
 
 The raw line has the form `prompt 5218|noise`. A four-digit word is the seed. Without one, the font uses `5218`. The lab counts and validates noise symbols. For a two-channel model each pixel takes two symbols. The first sets the initial state and the second supplies a random draw within it. A one-channel model takes one symbol per pixel. Changing the seed or prompt leaves these symbols in place.
 
@@ -61,24 +90,27 @@ The UI sets text and the font’s axis. It receives no generated pixel arrays. `
 
 ## Build
 
-Run commands from the directory containing `diffusion/`. The builder uses Node’s standard library. Supply an already compiled model in `diffusion/<model>/out/` with `Neuron.ttf`, `Neuron.json`, `vocab.json`, `training.json` and `noise.txt` from one build. Substitute the actual model directory names for `xl` and `hd` in these examples. The interface uses `brand.mjs`, `grotesk.woff2`, `mono.woff2` and `licenses.txt` from `diffusion/web/`.
+Run commands from the directory containing `diffusion/`. Examples assume this source folder is named `lab`. If it is staged as `maxlab`, substitute that folder name. The builder uses Node’s standard library. Supply a compiled font and matching `Neuron.json`, `vocab.json`, `training.json` and `noise.txt` alongside `Neuron.ttf` in each `diffusion/<model>/out/`. The interface uses `brand.mjs`, `grotesk.woff2`, `mono.woff2` and `licenses.txt` from `diffusion/web/`.
+
+Build all three sizes in one command. Replace the three model directories with the actual folders in ascending order of resolution. Passing `--editions` alone uses `xl,hd,max`.
 
 ```sh
-node diffusion/lab/build.mjs xl --alt-title="Neuron Ultra" --alt-online=ultra/
-node diffusion/lab/build.mjs hd --out=ultra --title="Neuron Ultra" --alt-title="Neuron XL" --alt-online=../
+node diffusion/lab/build.mjs --editions=xl,hd,max
 ```
 
-Each invocation writes into a directory under `diffusion/lab/`, by default `out/`. The first command writes the following files.
+The builder writes a static website and six standalone files below `diffusion/lab/editions/`.
 
-| File | Purpose |
+| File or folder | Purpose |
 | --- | --- |
-| `site/index.html` | Interactive lab for a static web server |
-| `site/proof.html` | Editable, script-free CSS player for the same web server |
-| `site/Neuron-XL.ttf` | Adjacent font for uncompressed builds |
-| `Neuron-XL.html` | Offline interactive lab with the complete font embedded |
-| `Neuron-XL-noJS.html` | Offline, editable proof with the complete font embedded |
+| `site/index.html` and `site/proof.html` | XL editor and script-free proof at `/neuron/` |
+| `site/ultra/` | Ultra editor and proof at `/neuron/ultra/` |
+| `site/max/` | Max editor and proof at `/neuron/max/` |
+| `Neuron-XL.html`, `Neuron-Ultra.html`, `Neuron-Max.html` | Self-contained interactive editors. Each opens its complete embedded font with JavaScript, DecompressionStream and FontFace. |
+| `Neuron-XL-noJS.html`, `Neuron-Ultra-noJS.html`, `Neuron-Max-noJS.html` | Self-contained HTML and CSS proofs. The default build embeds the full TTF. |
 
-For a combined site, place the contents of `ultra/site/` in `out/site/ultra/`. Place offline editions side by side. XL and Ultra links load the other font only when selected. They pass the prompt, language, seed, playback mode and selected step through a validated URL fragment. Fragments stay out of HTTP requests, but can remain in local browser history. The receiving model uses its own default noise, since the two sizes require different input lengths. When schedules differ, the link scales the selected position to the closest step of the other model.
+Keep the six offline pages side by side. For a hosted website, place the contents of `site/` under `/neuron/` and retain the nested directories. Each hosted directory contains the corresponding `Neuron-<edition>.ttf` unless using separate compressed assets.
+
+For a single model, run `node diffusion/lab/build.mjs max`. The output directory defaults to `out/`. This mode also supports the legacy two-edition links and custom titles.
 
 | Option | Effect |
 | --- | --- |
@@ -92,46 +124,59 @@ For a combined site, place the contents of `ultra/site/` in `out/site/ultra/`. P
 | `--alt-title`, `--alt-online` | Show a link to another model at a relative URL |
 | `--alt-offline=Neuron-Ultra.html`, `--alt-size=96x64` | Override the inferred filename or resolution |
 | `--online-hub=../`, `--hub=Glyphs-Preview.html` | Set the links back to the gallery |
-| `--compressed`, `--shards=3` | Use separately packaged web assets |
+| `--compressed`, `--shards=3,3,5` | Use separately packaged web assets and specify one gzip part count per edition |
+| `--compact-proof` | Embed the prebuilt webfont in the six-file bundle’s three script-free proofs |
 
-For a compressed build, supply `<slug>.woff2` and `<slug>.ttf.gz.1` through `<slug>.ttf.gz.N` beside both web pages. Split a single gzip stream into consecutive byte ranges. With `--shards=1`, supply one `<slug>.ttf.gz` file. The page renders with a compact WOFF2 that carries the complete compiled model and can omit the `DIFW` checkpoint table. The downloadable TTF retains that checkpoint. The player requests the original font only when the user downloads it, saves a standalone proof, or opens the font inspector. Use a clean output folder to avoid distributing superseded files.
+### Compressed web and proof builds
 
-The two commands above build separate folders. To assemble both sizes from a fresh build, the following cross-platform Node command copies the second edition into the first edition’s folder.
+Stage the following files in **each** web directory ahead of time. Use a clean output directory to avoid distributing superseded files. For example, put the XL assets in `editions/site/`, Ultra in `editions/site/ultra/` and Max in `editions/site/max/`.
+
+* Supply `<slug>.woff2` for the interactive editor and hosted proof. This webfont contains the complete compiled model and can omit the redundant `DIFW` checkpoint table.
+* Split one gzip stream of the full TTF into consecutive byte ranges named `<slug>.ttf.gz.1` through `<slug>.ttf.gz.N`. With one part use `<slug>.ttf.gz`. Serve these files as raw bytes without automatic HTTP decompression. The player requests them only when someone downloads the full font, saves a standalone proof, or opens the inspector.
 
 ```sh
-node --input-type=module -e "
-import { cpSync } from 'node:fs'
-const lab = 'diffusion/lab/'
-cpSync(lab+'ultra/site', lab+'out/site/ultra', {recursive:true})
-for (const file of ['Neuron-Ultra.html','Neuron-Ultra-noJS.html']) {
-  cpSync(lab+'ultra/'+file, lab+'out/'+file)
-}
-"
+node diffusion/lab/build.mjs --editions=xl,hd,max --compressed --shards=3,3,5 --compact-proof
 ```
 
-Open `diffusion/lab/out/Neuron-XL.html` directly for the offline lab. To preview the hosted directory at [localhost](http://127.0.0.1:8000/), run `python -m http.server 8000 --bind 127.0.0.1 --directory diffusion/lab/out/site`. The Glyph Arcade links expect a parent gallery. They can be adjusted with the hub flags above.
+`--shards` accepts one count for all sizes or one per model. Omit `--compact-proof` to retain the full TrueType data URL in the prebuilt offline proofs. The web player’s **Save HTML** command always includes the full TTF. Native font sizes above Chromium’s 128 MiB webfont limit cannot be embedded in an interactive offline build. Opening a large proof can also require several times its file size in available memory.
+
+Preview the static directory at [localhost](http://127.0.0.1:8000/) with `python -m http.server 8000 --bind 127.0.0.1 --directory diffusion/lab/editions/site`. The Glyph Arcade links expect a parent gallery. Adjust them with the hub flags when building for a different layout.
 
 ## Verification
 
 Run the checks from the repository root. `grammar-check.mjs` uses Node alone. The Python checks use NumPy, Pillow, uharfbuzz and Playwright. The browser helper `qa/browser.py` launches a temporary profile using locally installed Chrome, or Edge with `QA_BROWSER=msedge`. It serves local files over loopback and blocks remote page requests.
 
 ```sh
-node diffusion/lab/grammar-check.mjs xl hd
-python -X utf8 diffusion/lab/verify.py xl site proof --full --downloads
-python -X utf8 diffusion/lab/verify.py hd site proof --full --quick --downloads
-python -X utf8 diffusion/lab/verify.py xl offline standalone
-python -X utf8 diffusion/lab/switch-check.py site offline
-```
-
-The browser tests compare each cell center against a separate HarfBuzz run on the original TTF. The script-free tests disable JavaScript. `--full` exercises playback, editing, mobile controls and all step positions. Add `--quick` to reduce repeated checks. `--downloads` verifies the exported TTF, embedded checkpoint, manifest, text and standalone document against the original data. It also checks the array previews against NumPy.
-
-The optional parser test needs `diffusion/engine/parse.py` and a matching `Parser.ttf`, `Parser.json` and `vocab.json` from the compiler’s `--parser` build in the selected model’s output folder.
-
-```sh
+node diffusion/lab/grammar-check.mjs xl hd max
 python -X utf8 diffusion/lab/parser-check.py xl --all
+python -X utf8 diffusion/lab/parser-check.py xl --actions
 python -X utf8 diffusion/lab/parser-check.py hd --languages
 ```
 
-It compares the UI’s reading of subjects, colors, relations, scenes, lighting, framing and seeds with the real OpenType parser. `--languages` includes scoped and shared aliases. `--all` additionally includes all English dictionary and fallback entries.
+The optional parser test needs `diffusion/engine/parse.py` and a matching `Parser.ttf`, `Parser.json` and `vocab.json` from the compiler’s `--parser` build. If your parser lives in a sibling folder such as `diffusion/family/`, use `LAB_ENGINE=family`. The check compares the UI’s reading of subjects, colors, relations, scenes, lighting, framing and seeds with the real OpenType parser. `--languages` includes scoped and shared aliases. `--all` additionally covers the English dictionary and fallback entries. `--actions` selects a smaller set of composition and verb cases.
 
-By default `verify.py xl` checks `diffusion/lab/out` and `verify.py hd` checks `diffusion/lab/ultra`. The switch test starts in `out` after assembling the two editions. It verifies both directions, localized prompts, malformed fragment handling and request privacy. Override directory and naming conventions with `LAB_OUT`, `LAB_SLUG`, `LAB_ALT`, `LAB_MODEL_OUT` or `LAB_CHECK`. Directory overrides resolve relative to `diffusion/lab/`. For screenshots, run `python diffusion/lab/preview.py site 1440x960 390x844`.
+### Browser checks
+
+The examples below use PowerShell. Set `LAB_OUT` to `editions` to test a combined build. The default for individual browser checks is `out`. The switch suite uses `editions` by default. Run one browser batch at a time when testing Max on a memory-constrained system.
+
+```powershell
+$env:LAB_OUT='editions'
+python -X utf8 diffusion/lab/switch-check.py site offline --malformed
+python -X utf8 diffusion/lab/switch-check.py site offline --actions
+python -X utf8 diffusion/lab/smoke.py xl site proof --controls --actions --examples --panels --mobile --playback --sequence --downloads
+python -X utf8 diffusion/lab/smoke.py hd offline standalone --playback --sequence --short
+python -X utf8 diffusion/lab/smoke.py max site proof --actions --mobile --steps
+python -X utf8 diffusion/lab/smoke.py xl site proof --stories --suggestions
+python -X utf8 diffusion/lab/smoke.py xl site --profile
+python -X utf8 diffusion/lab/verify.py xl site proof --full --downloads
+python -X utf8 diffusion/lab/verify.py hd site proof --full --quick --downloads
+python -X utf8 diffusion/lab/verify.py max offline standalone
+```
+
+The browser tests compare each cell center against a separate HarfBuzz run on the original TTF. They also check uniform areas for seams between adjacent squares. Script-free tests disable JavaScript. The switch suite traverses all six ordered pairs in each environment. It checks language, prompt, seed, edited noise, playback mode, replay speed, position, request privacy and optional malformed inputs.
+
+Use `smoke.py` for focused tests. `--playback --sequence` verifies every requested Quick and Full axis value. Add `--short` to check only the Quick sequence. `--actions` covers inferred objects, dual-role settings, multi-subject controls and available group modes. `--examples` checks the default example prompts and seeded shuffle. `--controls` checks zoom, panning, text and stepped playback. `--steps` compares each step with HarfBuzz. For a font with replay metadata, `--panels` checks each displayed panel against its ordinary HarfBuzz step, tests 2× zoom and mobile cropping, and confirms cancellation and manual fallback. `--mobile` checks narrow layouts. Run `--profile` to compare Quick and Full replay on fresh Chromium pages using the same font and input. The report includes elapsed time and text paint counts where the browser provides them. It also compares the final pixels and the sequence of axis changes. The timing includes intentional frame holds and browser compositing. Browser memory measurements are optional and use psutil when installed.
+
+Use `verify.py --full` for broad dictionary, editing, mobile, step and proof checks. Add `--quick` to reduce repeated checks. `--downloads` verifies the exported TTF, embedded checkpoint, manifest, text and standalone proof. It also checks array previews against NumPy.
+
+Override the model file stem with `LAB_SLUG`, input path with `LAB_MODEL_OUT` and QA folder with `LAB_CHECK`. Directory overrides resolve relative to the lab source folder. For screenshots, set `LAB_SLUG` to `Neuron-XL`, `Neuron-Ultra` or `Neuron-Max` and run `python diffusion/lab/preview.py site 1440x960 390x844`.

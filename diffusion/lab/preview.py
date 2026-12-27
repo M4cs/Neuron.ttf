@@ -7,8 +7,12 @@ sys.path.insert(1, str(root.parents[1] / "qa"))
 from browser import assertFit, browser, goto, local, resize
 
 out = root / os.getenv("LAB_OUT", "out")
+slug = os.getenv("LAB_SLUG", "Neuron-Max")
 target = out / "site"
-slug = os.getenv("LAB_SLUG", "Neuron-XL")
+folder = {"Neuron-Max": "max", "Neuron-Ultra": "ultra"}.get(slug, "")
+if (target / folder / "index.html").is_file():
+    target /= folder
+check_dir = root / os.getenv("LAB_CHECK", "check")
 
 
 def check(kind="site", names=()):
@@ -26,14 +30,14 @@ def check(kind="site", names=()):
             "offline": (out / (slug + ".html")).as_uri(),
         }[kind]
         goto(p, path)
+        if not proof:
+            p.wait_for_selector("#loader", state="hidden")
 
         def shot(name):
-            (root / "check").mkdir(exist_ok=True)
+            check_dir.mkdir(exist_ok=True, parents=True)
             assert assertFit(p)
             p.screenshot(
-                path=str(
-                    root / "check" / f"{os.getenv('LAB_SHOT', '')}{kind}-{name}.png"
-                ),
+                path=str(check_dir / f"{os.getenv('LAB_SHOT', '')}{kind}-{name}.png"),
                 full_page=False,
             )
 

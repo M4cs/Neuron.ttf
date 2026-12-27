@@ -6,13 +6,13 @@
 <meta name="theme-color" content="#f7f5ee">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; font-src data: blob: 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>Neuron.ttf {{edition}} · Glyph Arcade</title>
-<meta name="description" content="A tiny text-to-image diffusion model that runs inside a font. Type a prompt, step through the noise and take the font apart.">
+<meta name="description" content="A text-to-image diffusion model that runs inside a font. Type a prompt, step through the noise and take the font apart.">
 <meta property="og:title" content="Neuron.ttf {{edition}} · Glyph Arcade">
 <meta property="og:description" content="Type a prompt and watch a font turn noise into pixel art.">
 <meta property="og:image" content="https://glyphs.maxbridgland.com/share.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{{favicon}}">
-<style id="typeface">@font-face{font-family:Neuron;src:url("{{file}}") format("{{format}}");font-display:block}</style>
+<style id="typeface">{{typeface}}</style>
 <style>{{css}}</style>
 </head>
 <body>
@@ -24,31 +24,36 @@
     <button id="download" class="button dark" title="Download {{title}} as a TrueType font">[download] <span><span class="desk">Download </span>.ttf</span></button>
   </nav>
 </header>
-<noscript><style>#loader,.transport,.panel,.examples,#inspect,#help,header button,#info{display:none}.workspace{display:block;max-width:860px;margin:auto}</style><div class="noscript"><a href="{{docs}}">Use the script-free player to edit the prompt and control playback →</a></div></noscript>
+<noscript><style>#loader,.transport,.panel,.examples,#inspect,#help,header button,#info{display:none}.workspace{display:none}</style><div class="noscript"><a href="{{docs}}">Use the script-free player to edit the prompt and control playback →</a></div></noscript>
 <main>
+ {{warning}}
  <div class="intro">
    <div class="name"><h1>Neuron<em>.ttf</em></h1><span>{{edition}}</span></div>
-   <p>Type a picture into a font.</p>
+   <p>{{pixels}} pixels. One line of text.</p>
    {{modelLinks}}
  </div>
  <div class="workspace" id="workspace">
   <div class="viewerWrap">
    <section id="viewer" aria-label="Font output" tabindex="-1">
-    <div id="stage">
-     <pre id="art" translate="no" spellcheck="false" dir="ltr" aria-label="{{opening}}">{{text}}</pre>
-     <div id="loader" role="status"><i></i><b>Loading the font…</b></div>
+    <div id="stage" role="region" aria-label="Font image" aria-busy="true">
+     <div id="projection"><pre id="art" class="waiting" translate="no" spellcheck="false" dir="ltr" aria-label="{{opening}}">{{text}}</pre></div>
+     <div id="loader" role="status"><span><i></i><b id="loadTitle">Opening {{title}}…</b></span><small id="loadNote">This large model can take a few seconds to open.</small></div>
     </div>
     <div class="transport">
      <div class="transportHead">
       <div class="seg" role="group" aria-label="Playback mode">
-       <button id="realtime" aria-pressed="true" title="Play the diffusion steps automatically">[wave] Realtime</button>
-       <button id="stepped" aria-pressed="false" title="Move through individual passes with the arrow keys">[step] Stepped</button>
+       <button id="realtime" aria-pressed="false" title="Play the diffusion steps automatically">[wave] Realtime</button>
+       <button id="stepped" aria-pressed="true" title="Move through individual passes with the arrow keys">[step] Stepped</button>
       </div>
+      <span id="timing" title="Approximate time between a step request and its next browser repaint"></span>
       <div class="tools">
-        <button id="viewText" aria-pressed="false" title="Switch off the font (T)"><span class="asText">[code] <span>Text</span></span><span class="asImage">[image] <span>Image</span></span></button>
+        <button id="finish" aria-label="Skip to final image" title="Skip to final image (End)">[finish] <span>Finish</span></button>
+        <button id="zoom" aria-pressed="false" aria-label="Magnify two times" title="Magnify two times (Z)">[search] <span>2×</span></button>
+        <button id="viewText" aria-pressed="false" aria-label="Show source text" title="Switch off the font (T)"><span class="asText">[code] <span>Text</span></span><span class="asImage">[image] <span>Image</span></span></button>
         <button id="expand" aria-label="Fullscreen" title="Fullscreen (F)"><span class="normal">[full]</span><span class="expanded">[minimize]</span></button>
       </div>
      </div>
+     <div class="visuallyHidden" role="status" id="playStatus"></div>
      <div class="scrubber">
       <button class="button accent" id="play" aria-label="Replay"><span class="replay">[replay]</span><span class="pause">[pause]</span><span class="resume">[play]</span><span id="playLabel">Replay</span></button>
       <button id="back" aria-label="Previous step" title="Previous step (←)">[previous]</button>
@@ -59,6 +64,13 @@
       </div>
       <button id="next" aria-label="Next step" title="Next step (→)">[next]</button>
       <output id="count" aria-label="Denoising step" aria-live="off">{{steps}} / {{steps}}</output>
+     </div>
+     <div class="playOptions">
+       <select id="pace" aria-label="Replay length" aria-describedby="cost">
+        <option value="quick" data-steps="{{fastSteps}}">Quick · {{fastCount}} frames</option>
+        <option value="full">Full · {{steps}} steps</option>
+       </select>
+       <p id="cost">Every frame reruns the font. Step {{steps}} draws the result once.</p>
      </div>
     </div>
    </section>
@@ -85,6 +97,7 @@
       </div>
       <button type="button" id="wordToggle" title="What the font read" aria-label="What the font read" aria-controls="wordPanel" aria-expanded="false">[down]</button>
      </div>
+     <div id="verbHints" role="group" aria-label="Suggested actions" hidden></div>
      <section id="wordPanel" hidden>
       <b>What the font read</b>
       <div class="wordKey"><span data-link="match">Matched</span><span data-link="alias">Mapped</span><span data-link="skip">Skipped</span><span>Filler</span></div>
@@ -95,7 +108,7 @@
     <div class="inputs">
      <div>
       <div class="labelbar"><label for="seed">Seed</label><small>0000–9999</small></div>
-      <div class="inputrow"><input id="seed" size="4" value="{{seed}}" enterkeyhint="go" inputmode="numeric" maxlength="4" spellcheck="false" aria-label="Four-digit seed"><button type="button" id="roll" aria-label="Random seed" title="Change seed">[dice]</button></div>
+      <div class="inputrow"><input id="seed" size="4" value="{{seed}}" enterkeyhint="go" inputmode="numeric" maxlength="4" spellcheck="false" aria-label="Four-digit seed" aria-errormessage="readout"><button type="button" id="roll" aria-label="Random seed" title="Change seed">[dice]</button></div>
      </div>
      <div>
       <div class="labelbar"><span>Noise</span><small>{{characters}} chars</small></div>
@@ -122,12 +135,12 @@
     <summary><span>How does it work?</span>[plus]</summary>
     <div class="prose">
      <article><small>01 / TEXT</small><h3>A short prompt</h3>
-     <p>The font recognizes {{lexemes}} English words and phrases for {{subjects}} subjects, {{scenes}} scenes, and a selection of {{names}}. {{policy}} {{fallback}} Synonyms can lead to the same subject. Other words are ignored.</p>
+     <p>The font recognizes {{lexemes}} English words and phrases for {{subjects}} subjects, {{scenes}} scenes, and a selection of {{names}}. {{policy}} {{actionNote}} {{fallback}} Synonyms can lead to the same subject. Other words are ignored.</p>
      <p>{{languageNote}} The editor can simplify accented letters and turn common emoji into text. It reports the changes and shows the exact line under <b>Source text</b>. To replace a word with a suggested spelling, select the suggestion.</p>
      <p>There’s one learned design per subject. Some details vary with the seed, but the silhouettes often stay similar. The model can lose small features and leave stray pixels.</p></article>
      <article><small>02 / NOISE</small><h3>A real starting point</h3>
      <p>The {{characters}} symbols after the bar supply the noise. {{noiseRule}} Select <b>Stepped</b> and press <b>0</b> to see the starting field. <b>New noise</b> changes those characters. The four-digit seed controls the next draws.{{cameraNote}}</p>
-     <p>The same full line of text and PLAY setting reproduce the same result. Copy the entire line to preserve your noise.</p></article>
+     <p>The same full line of text and PLAY setting reproduce the same result. Copy the entire line to preserve your noise.</p>{{switchNote}}</article>
      <article><small>03 / DIFFUSION</small><h3>A program inside the font</h3>
      <p>The text selects learned binary vectors. The font adds the weights to compute a signal for each pixel. A trained denoiser, compiled into {{rows}} probability rows, samples the next value from the signal, step, noisy pixel and {{neighbors}}.</p>
      <p>Every step runs through OpenType substitutions. A single square outline paints the result in different colors.</p></article>
@@ -161,11 +174,11 @@
    <details id="help">
     <summary><span>Playback and shortcuts</span>[plus]</summary>
     <div class="prose">
-     <article><h3>Realtime</h3><p>Press <b>Replay</b> for a complete pass, or <b>Pause</b> to hold it. More complex fonts take longer to shape. The speed depends on your device.</p><p>Text rendering works best in recent desktop Chrome and Edge. Some applications split long strings or disable the font features this model needs.</p></article>
-     <article><h3>Stepped</h3><p>Select a step, use the previous and next controls, or press the arrow keys. On a narrow screen, release the slider to render a step when available. Moving backward runs fewer steps from the same noise.</p><p>Changing the prompt in this mode preserves your step. Use <b>{{steps}}</b> to see the final picture.</p></article>
+     <article><h3>Realtime</h3><p>Press <b>Replay</b> for a quick preview at steps {{fastSteps}}. Choose <b>Full</b> for the initial noise and all {{steps}} steps. Pause at any frame or choose <b>Finish</b> to jump to the result. The player waits for a repaint before requesting the next step. On a slower device a single step can take several seconds.</p><p id="replayMethod">Each time the page selects a frame, the font runs again from the same string. Selecting step {{steps}} generates the finished picture in one render. Replaying every step repeats the earlier calculations.</p><label id="replayToggle" hidden><input id="singlePass" type="checkbox"> Use single-pass replay</label><p>Text rendering works best in recent desktop Chrome and Edge. Some applications split long strings or disable the font features this model needs.</p></article>
+     <article><h3>Stepped</h3><p>Select a step, use the previous and next controls, or press the arrow keys. On a narrow screen, release the slider to render a step when available. Moving backward runs fewer steps from the same noise.</p><p>Changing the prompt preserves your step. The player opens at <b>{{steps}}</b> so you can compare different prompts quickly.</p><p>Choose <b>2×</b> to inspect details. Drag the image, or focus it and use the arrow keys to move around.</p></article>
      <article><h3>Keyboard</h3><dl>
       <dt>Enter in the prompt</dt><dd>Generate</dd><dt>Space</dt><dd>Play / pause</dd>
-      <dt>← / →</dt><dd>Previous / next</dd>{{shortcuts}}<dt>Home / End</dt><dd>Noise / final</dd><dt>T</dt><dd>Toggle text</dd><dt>F</dt><dd>Fullscreen</dd><dt>Ctrl / ⌘ K</dt><dd>Dictionary</dd>
+      <dt>← / →</dt><dd>Previous / next</dd>{{shortcuts}}<dt>Home / End</dt><dd>Noise / final</dd><dt>Z</dt><dd>Toggle magnification</dd><dt>T</dt><dd>Toggle text</dd><dt>F</dt><dd>Fullscreen</dd><dt>Ctrl / ⌘ K</dt><dd>Dictionary</dd>
      </dl></article>
     </div>
    </details>
@@ -183,14 +196,16 @@
 <dialog id="editor" aria-labelledby="editorTitle">
  <div class="pair"><h2 id="editorTitle">Source text</h2><button data-close aria-label="Close editor">[close]</button></div>
  <p>Paste a whole line or edit the noise. Keep the bar between the prompt and the {{characters}} noise characters. {{noiseRule}} The alphabet is <code>{{alphabet}}</code>.</p>
- <textarea id="source" autocapitalize="none" autocorrect="off" spellcheck="false" aria-label="Full prompt and noise" translate="no" dir="ltr"></textarea>
+ <textarea id="source" autocapitalize="none" autocorrect="off" spellcheck="false" aria-label="Full prompt and noise" aria-errormessage="invalid" translate="no" dir="ltr"></textarea>
  <div class="pair"><output id="length">{{characters}} / {{characters}}</output><button id="restore" class="smallBtn">[replay] Reset</button></div>
  <p id="invalid" role="alert" hidden></p>
  <div class="commands"><button class="button outline" id="textFile">[file] Save .txt</button><button class="button accent" id="apply">Apply text [right]</button></div>
 </dialog>
 <div id="toast" hidden role="status"></div>
+{{embedded}}
 <script type="module">{{js}}</script>
 <!--
 {{notices}}
 -->
 </body></html>
+

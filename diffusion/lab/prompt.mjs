@@ -355,5 +355,107 @@ export function promptTools(vocabulary, dictionary) {
       if (hits.length === 1) return { word, term: hits[0].phrase }
     }
   }
-  return { prepare, suggest, alphabet }
+  // Only offer alternatives after an explicit submission. A near
+  // spelling suggests a starting point, never a change to the input.
+  // Nearby activities are plain editorial hints. Check each proposed
+  // phrase in the actual sentence against this edition's parser.
+  const activityGroups = [
+    ['swimming', 'diving', 'surfing', 'snorkeling', 'paddling'],
+    ['running', 'jumping', 'walking', 'sprinting', 'jogging', 'hopping', 'parkouring', 'vaulting'],
+    ['walking', 'climbing', 'camping', 'hiking', 'trekking', 'mountaineering'],
+    ['flying', 'gliding', 'ballooning', 'soaring', 'hovering', 'floating'],
+    ['skating', 'skiing', 'snowboarding', 'rollerblading', 'skateboarding'],
+    ['singing', 'dancing', 'playing music', 'humming', 'whistling', 'performing'],
+    ['gardening', 'planting', 'watering', 'harvesting', 'pruning', 'farming'],
+    ['cooking', 'baking', 'grilling', 'frying', 'roasting', 'barbecuing'],
+    ['working', 'computing', 'gaming', 'programming', 'debugging', 'coding'],
+    ['painting', 'photographing', 'drawing', 'sketching', 'illustrating', 'filming'],
+    ['hugging', 'kissing', 'greeting', 'embracing', 'cuddling', 'snuggling'],
+    ['driving', 'riding', 'piloting', 'steering', 'racing'],
+    ['playing tennis', 'playing soccer', 'shooting hoops', 'exercising', 'training'],
+    ['meditating', 'sleeping', 'dreaming', 'napping', 'resting', 'relaxing', 'sitting', 'waiting'],
+    ['stargazing', 'searching', 'looking up', 'staring', 'gazing', 'peeking', 'watching'],
+    ['balancing', 'performing tricks', 'jumping', 'juggling', 'flipping', 'somersaulting'],
+    ['reading', 'writing', 'studying', 'learning', 'scribbling'],
+  ]
+  let verbs
+  function actionHints(info, text, original = text) {
+    if (!info.slots.o || !vocabulary.relations || info.locale || info.negated || !info.unknown.length)
+      return
+    const candidates = info.groups.filter(
+      (g) =>
+        !g.kind &&
+        info.unknown.includes(g.phrase) &&
+        /^[a-z]{5,24}$/.test(g.phrase) &&
+        /(?:ing.?|ng|in|ed)$/.test(g.phrase),
+    )
+    if (!candidates.length) return
+    if (!verbs) {
+      verbs = []
+      for (const [id, relation] of vocabulary.relations.entries()) {
+        if (['solo', 'beside'].includes(relation.name)) continue
+        for (const term of relation.phrases || [])
+          if (/^[a-z]{4,24}$/.test(term) && vocabulary.words[term]?.[0] === 'r' + id) verbs.push(term)
+      }
+    }
+    const source = dictionary.clear(original) === info.normal ? original : text
+    const words = [...source.matchAll(/[a-z0-9À-ÖØ-öø-ÿŒœẞ]+/gi)]
+    for (const token of candidates.slice(0, 4)) {
+      const word = token.phrase
+      const hit = words[token.start]
+      if (!hit || dictionary.clear(hit[0]) !== word) continue
+      const close = verbs
+        .filter((term) => near(word, term))
+        .sort((a, b) => {
+          const affinity = (t) =>
+            Number(t.slice(0, 3) === word.slice(0, 3)) * 4 +
+            Number(activityGroups.some((items) => items.includes(t))) * 6 +
+            Number(t.slice(0, 2) === word.slice(0, 2)) * 4 +
+            Number(t.at(-1) === word.at(-1)) * 2 -
+            Math.abs(t.length - word.length)
+          return affinity(b) - affinity(a)
+        })
+      const exact = activityGroups.find((items) => items.includes(word))
+      const family =
+        exact ||
+        activityGroups.find((items) => items.includes(close[0])) ||
+        activityGroups.find((items) => items.some((term) => near(word, term)))
+      if (!family && !close.length) continue
+      // With a named target, keep a likely spelling fix. A related
+      // activity can require a very different object or preposition.
+      const directed = info.groups.some(
+        (g) =>
+          g.start > token.start &&
+          (g.kind === 'o' || (g.kind === 'r' && !['in', 'inside'].includes(g.name))),
+      )
+      const primary = exact ? [] : close.slice(0, 1)
+      const alternatives = directed ? [] : family || []
+      const tried = new Set(),
+        options = []
+      for (const term of new Set([...primary, ...alternatives])) {
+        if (term === word) continue
+        const revised = source.slice(0, hit.index) + term + source.slice(hit.index + hit[0].length)
+        if (revised.length > 160) continue
+        const trial = dictionary.scan(prepare(revised).text)
+        if (
+          trial.unknown.length >= info.unknown.length ||
+          trial.unused.length > info.unused.length ||
+          trial.extra.length > info.extra.length
+        )
+          continue
+        const role = ['r', 'r2', 'r3']
+          .map((k) => trial.slots[k])
+          .find(
+            (r) =>
+              r && (r.sources?.includes(token.start) || (r.start <= token.start && r.end > token.start)),
+          )
+        if (!role || tried.has(role.code)) continue
+        tried.add(role.code)
+        options.push({ term, revised })
+        if (options.length === 3) break
+      }
+      if (options.length) return { word, options }
+    }
+  }
+  return { prepare, suggest, actionHints, alphabet }
 }

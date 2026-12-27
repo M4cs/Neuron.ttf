@@ -15,9 +15,9 @@ const display = (s) => s.charAt(0).toUpperCase() + s.slice(1)
 const random = (n) => Math.floor(Math.random() * n)
 const seedCode = (x) => String(x).padStart(4, '0')
 const withoutSeed = (text) => text.replace(/(^|[^a-z0-9])\d{4}(?![a-z0-9])/i, '$1').trim()
-const dictionary = lexicon(vocabulary, cfg.dual, cfg.duet, cfg.trio)
-const { prepare, suggest, alphabet: allowed } = promptTools(vocabulary, dictionary)
-const { alphabet, steps, dual, duet, trio, relations, cameras } = cfg
+const dictionary = lexicon(vocabulary, cfg.dual, cfg.duet, cfg.trio, cfg.quad)
+const { prepare, suggest, actionHints, alphabet: allowed } = promptTools(vocabulary, dictionary)
+const { alphabet, steps, dual, duet, trio, quad, relations, cameras } = cfg
 const noiseLength = cfg.w * cfg.h * (cfg.channels ?? 1)
 const motion = matchMedia('(prefers-reduced-motion:reduce)')
 const art = $('art'),
@@ -63,7 +63,11 @@ function draft() {
   const prepared = normalize(body, locale).text
   return { locale, prepared, info: dictionary.scan(prepared, locale) }
 }
-let mode = motion.matches ? 'stepped' : 'realtime',
+// Each edition opens on the completed image. A fresh prompt produces one final
+// frame by default. The user can explicitly ask for the full sequence.
+const allFrames = Array.from({ length: steps + 1 }, (_, k) => k)
+let pace = 'quick'
+let mode = 'stepped',
   index = steps,
   playing = false,
   cycle = 0
@@ -76,17 +80,22 @@ const names = {
   o: duet ? 'Subject 1' : 'Subject',
   o2: 'Subject 2',
   o3: 'Subject 3',
+  o4: 'Subject 4',
   r: 'Action',
   r2: 'Action 2',
+  r3: 'Action 3',
   s: 'Scene',
   c: duet ? 'Color 1' : dual ? 'Color' : 'Palette',
   c2: 'Color 2',
   c3: 'Color 3',
+  c4: 'Color 4',
   l: 'Lighting',
   f: 'Framing',
 }
-const alternative = $('alternative'),
-  alternatePath = alternative?.getAttribute('href')
+const alternatives = [...document.querySelectorAll('a[data-resolution],a#alternative')].map((link) => ({
+  link,
+  path: link.getAttribute('href'),
+}))
 if (vocabulary.fallback) {
   const key = create('span', 'Approximate')
   key.dataset.link = 'guess'
@@ -103,12 +112,35 @@ document.body.classList.toggle('many', steps > 9)
 document.body.classList.toggle('duet', duet)
 document.body.classList.toggle('relations', relations)
 document.body.classList.toggle('trio', trio)
+document.body.classList.toggle('quad', quad)
 document.body.classList.toggle('lenses', cameras)
 if (cameras) {
   $('roll').title = 'Change seed and automatic framing'
   $('roll').setAttribute('aria-label', 'Random seed and automatic framing')
 }
-const numbered = (k) => /[23]$/.test(k)
+const numbered = (k) => /[234]$/.test(k)
+const visibleName = (item) => item?.resolved || vocabulary.sceneLabels?.[item?.code] || item?.name
+// Keep precise class names in the expanded reading. Inferred marks
+// and props should read naturally in the compact editor.
+const propLabels = new Map([
+  ['dashing away', 'speed cloud'],
+  ['zzz', 'sleep marks'],
+  ['sweat droplets', 'droplets'],
+  ['magnifying glass tilted left', 'magnifying glass'],
+  ['action baking', 'layer cake'],
+  ['action chemistry', 'chemistry set'],
+  ['action high five', 'high five hands'],
+  ['action welding', 'welding torch'],
+  ['action pouring tea', 'tea set'],
+  ['action kickflip', 'skateboard'],
+])
+function shortName(item) {
+  const label = visibleName(item)
+  if (item?.kind !== 'o') return label
+  return (item.inferred && propLabels.get(label)) || label.replace(/^action /, '')
+}
+const naturalActions = new Set((vocabulary.intransitive || []).map((item) => item.role))
+const hasProp = (entry) => entry?.kind === 'r' && naturalActions.has(vocabulary.relations[entry.i]?.name)
 function toast(text) {
   clearTimeout(notice)
   $('toast').textContent = text
@@ -116,17 +148,32 @@ function toast(text) {
   notice = setTimeout(() => ($('toast').hidden = true), 3100)
 }
 function reveal(text) {
+  if (text && timeline) singleFrame(index)
+  if (text && magnified) magnify(false)
+  $('zoom').disabled = text
   viewer.classList.toggle('literal', text)
   pressed($('viewText'), text)
   $('viewText').title = text ? 'Show the rendered image (T)' : 'Switch off the font (T)'
+  $('viewText').setAttribute('aria-label', text ? 'Show font image' : 'Show source text')
 }
-// A URL fragment belongs to the page and is never part of the HTTP request.
-// Never put user text in a path, query string, log or fetch. Different
-// resolutions require different noise lengths, so only the prompt, seed and
-// transport settings carry across. No other model is fetched in advance.
+// Fragments stay out of HTTP requests. Keep one edited text tape per
+// compatible size and alphabet, including on file:// where storage can
+// be unavailable. No default noise appears in a URL. These are plain
+// text encodings only. Rendering remains entirely inside OpenType.
 const portablePrompt = (text) => text.length <= 160 && !/[\x00-\x1f\x7f<>|]/.test(text)
+const encodeTape = (text) => btoa(text).replaceAll('+', '-').replaceAll('/', '_').replace(/=+$/, '')
+const tapeKey = (f) => 'noise' + f.w + 'x' + f.h + 'x' + (f.channels || 1) + '_' + encodeTape(f.alphabet)
+const localTape = tapeKey(cfg)
+const formats = new Map(cfg.tapeFormats.map((format) => [tapeKey(format), format]))
+const capacity = [...formats].reduce(
+  (total, [key, f]) => total + key.length + 2 + Math.ceil((f.w * f.h * f.channels * 4) / 3),
+  1024,
+)
+const editedTapes = new Map()
+let savedTape = '',
+  previousFragment = ''
 function shareSettings() {
-  if (!current || !alternative) return
+  if (!current || !alternatives.length) return
   const pending = parsePrompt(prompt.value, current.noise, seed.value)
   const { text, key, original, locale } = pending.error ? current : pending
   const fragment = new URLSearchParams({
@@ -135,21 +182,55 @@ function shareSettings() {
     mode,
     step: String(index),
     total: String(steps),
+    pace,
   })
   if (locale) fragment.set('lang', locale)
-  // If an emoji or accent was expanded, preserve its spelling separately.
-  // The receiving page must independently reproduce the same plain text.
   if (original !== text && portablePrompt(original)) {
     fragment.set('typed', original)
     if (fragment.toString().length > 1024) fragment.delete('typed')
   }
-  alternative.setAttribute('href', alternatePath + '#' + fragment.toString())
+  if (current.noise !== savedTape) {
+    if (current.noise === cfg.noise) editedTapes.delete(localTape)
+    else editedTapes.set(localTape, encodeTape(current.noise))
+    savedTape = current.noise
+  }
+  for (const [tag, data] of editedTapes) fragment.set(tag, data)
+  const suffix = '#' + fragment.toString()
+  if (suffix === previousFragment) return
+  previousFragment = suffix
+  for (const { link, path } of alternatives) link.setAttribute('href', path + suffix)
+}
+function readTapes(params) {
+  const valid = new Map()
+  let noise = cfg.noise
+  for (const [key, data] of [...params]) {
+    if (!key.startsWith('noise')) continue
+    const format = formats.get(key)
+    if (!format || valid.has(key)) return false
+    const n = format.w * format.h * format.channels
+    if (data.length !== Math.ceil((4 * n) / 3) || !/^[A-Za-z0-9_-]+$/.test(data)) return false
+    const decoded = atob(data.replaceAll('-', '+').replaceAll('_', '/'))
+    if (
+      decoded.length !== n ||
+      [...decoded].some((letter) => !format.alphabet.includes(letter)) ||
+      encodeTape(decoded) !== data
+    )
+      return false
+    if (key === localTape) noise = decoded
+    valid.set(key, data)
+    params.delete(key)
+  }
+  return { valid, noise }
 }
 function fromFragment() {
   const hash = location.hash.slice(1)
   if (!hash.startsWith('input=')) return null
-  if (hash.length > 1024) return false
+  if (hash.length > capacity) return false
   const params = new URLSearchParams(hash)
+  const incoming = readTapes(params)
+  if (!incoming || params.toString().length > 1024) return false
+  const speed = params.get('pace') || 'quick'
+  if (!['quick', 'full'].includes(speed)) return false
   const locale = params.get('lang') || ''
   if (locale && !languages.has(locale)) return false
   const text = params.get('input') || '',
@@ -163,18 +244,108 @@ function fromFragment() {
     !/^\d{4}$/.test(key) ||
     !['stepped', 'realtime'].includes(playback) ||
     !/^\d{1,2}$/.test(position) ||
-    !['8', '16', String(steps)].includes(count) ||
+    !['8', '16', ...cfg.tapeFormats.map((f) => String(f.steps))].includes(count) ||
     +position > +count
   )
     return false
   const original = params.get('typed') || text
   if (!portablePrompt(original)) return false
-  const rec = parsePrompt(original, cfg.noise, key, false, locale)
+  const rec = parsePrompt(original, incoming.noise, key, false, locale)
   const supplied = splitLocale(text, locale)
   if (rec.error || rec.key !== key || rec.text !== supplied.body || rec.locale !== supplied.locale)
     return false
-  return { rec, playback, position: Math.round((Number(position) * steps) / Number(count)) }
+  for (const [tag, data] of incoming.valid) editedTapes.set(tag, data)
+  return {
+    rec,
+    playback,
+    speed,
+    position: Math.round((Number(position) * steps) / Number(count)),
+    restored: incoming.valid.has(localTape),
+  }
 }
+// In compatible model builds the special PLAY position just after the
+// schedule lays out successive states as one tall piece of font ink.
+// Keep the actual text run stationary. Seek a paused compositor animation
+// on its parent so changing panels never asks the font for another shape.
+const projection = $('projection')
+const replaySteps = cfg.replay || []
+const singlePass = $('singlePass')
+const plainCost = $('cost').textContent
+const plainExplanation = $('replayMethod').textContent
+const engineCanProject =
+  typeof projection.animate === 'function' &&
+  /(?:Chrome|Chromium|Edg)\/\d+/.test(navigator.userAgent) &&
+  !CSS.supports('-moz-appearance', 'none')
+let timeline = null,
+  projectionScale = 1,
+  preparing = null
+const available = (frames) => frames.every((k) => replaySteps.includes(k))
+function replayNotes() {
+  const use = singlePass.checked && available(pace === 'quick' ? cfg.quick : allFrames)
+  $('cost').textContent = use
+    ? 'One font pass prepares the replay. The first frame may take a moment.'
+    : plainCost
+  $('replayMethod').textContent = !singlePass.checked
+    ? plainExplanation
+    : 'At PLAY ' +
+      (steps + 1) +
+      ', the font prints ' +
+      replaySteps.length +
+      ' frames in a vertical strip. The player moves a window across the same line of text. ' +
+      (available(allFrames) ? '' : 'Full playback uses an individual font pass for each step. ') +
+      'Stepped mode always selects an individual PLAY value. Turn this option off to replay that way too.'
+}
+if (replaySteps.length && engineCanProject) {
+  $('replayToggle').hidden = false
+  singlePass.checked = true
+}
+function releaseStrip() {
+  if (!timeline) return
+  timeline.cancel()
+  timeline = null
+  projection.classList.remove('strip')
+  delete projection.dataset.panel
+  art.style.removeProperty('height')
+}
+function panel(k) {
+  const offset = replaySteps.indexOf(k)
+  if (offset < 0 || !singlePass.checked) return false
+  try {
+    const scale = magnified ? 2 : 1
+    if (!timeline || projectionScale !== scale) {
+      releaseStrip()
+      projectionScale = scale
+      const positions = replaySteps.map((_, i) => ({ transform: 'translateY(' + -i * 100 * scale + '%)' }))
+      timeline = projection.animate(positions, { duration: (positions.length - 1) * 1000, fill: 'both' })
+      timeline.pause()
+      projection.classList.add('strip')
+      art.style.height = positions.length + 'em'
+      art.style.fontVariationSettings = '"PLAY" ' + (steps + 1)
+    }
+    timeline.currentTime = offset * 1000
+    projection.dataset.panel = String(offset)
+    return true
+  } catch {
+    releaseStrip()
+    singlePass.checked = false
+    $('replayToggle').hidden = true
+    replayNotes()
+    toast('This browser will render each step individually.')
+    return false
+  }
+}
+function singleFrame(k) {
+  releaseStrip()
+  art.style.fontVariationSettings = '"PLAY" ' + k
+}
+function setReplayMethod() {
+  replayNotes()
+  if (playing) run(preparing ?? index, art.classList.contains('waiting'))
+  else if (timeline) frame(index)
+  else transport()
+}
+singlePass.onchange = setReplayMethod
+
 function transport() {
   shareSettings()
   pressed($('realtime'), mode === 'realtime')
@@ -189,6 +360,7 @@ function transport() {
   else delete play.dataset.mode
   $('back').disabled = index === 0
   $('next').disabled = index === steps
+  $('finish').disabled = index === steps
 }
 function position(k) {
   $('count').textContent = k + ' / ' + steps
@@ -196,9 +368,33 @@ function position(k) {
   $('seek').setAttribute('aria-valuetext', 'Step ' + k + ' of ' + steps)
   $('seekWrap').style.setProperty('--percent', (100 * k) / steps + '%')
 }
-function frame(k) {
+let repaint = 0
+function measurePaint() {
+  const id = ++repaint
+  const start = performance.now()
+  $('stage').setAttribute('aria-busy', 'true')
+  $('timing').textContent = 'Drawing…'
+  requestAnimationFrame(() =>
+    requestAnimationFrame(() => {
+      if (id !== repaint) return
+      const elapsed = (performance.now() - start) / 1000
+      $('timing').textContent = timeline
+        ? 'One pass'
+        : elapsed < 0.1
+          ? 'Ready'
+          : '≈ ' + elapsed.toFixed(1) + ' s'
+      $('stage').setAttribute('aria-busy', 'false')
+      if (!playing)
+        $('playStatus').textContent =
+          (index === steps ? 'Final image' : 'Step ' + index + ' of ' + steps) + ' ready.'
+    }),
+  )
+}
+function frame(k, strip = false) {
+  if (ready) measurePaint()
   index = Math.max(0, Math.min(steps, k))
-  art.style.fontVariationSettings = '"PLAY" ' + index
+  if (!strip || !panel(index)) singleFrame(index)
+  if (timeline) $('timing').textContent = 'One pass'
   position(index)
   $('ticks').style.setProperty('--percent', (100 * index) / steps + '%')
   for (const [i, b] of [...$('ticks').children].entries()) {
@@ -207,7 +403,21 @@ function frame(k) {
   }
   transport()
 }
+function clearPreparation(cancelled = false) {
+  if (preparing === null) return
+  preparing = null
+  stage.classList.remove('preparing')
+  art.classList.remove('waiting')
+  if (cancelled) {
+    stage.setAttribute('aria-busy', 'false')
+    $('timing').textContent = 'Ready'
+    position(index)
+  }
+}
 function pause() {
+  clearPreparation(true)
+  if (playing)
+    $('playStatus').textContent = index === steps ? 'Final step.' : 'Paused at step ' + index + '.'
   cycle++
   playing = false
   transport()
@@ -218,17 +428,23 @@ function step(k) {
   reveal(false)
   frame(k)
 }
-function run(k = 0) {
+function run(k = 0, edited = false) {
   if (!ready) return
+  clearPreparation()
   const token = ++cycle
   mode = 'realtime'
   playing = true
+  const frames = pace === 'quick' ? cfg.quick : allFrames
+  const queue = [k, ...frames.filter((n) => n > k)]
+  const strip = singlePass.checked && available(queue)
+  $('playStatus').textContent =
+    pace === 'quick' ? 'Playing a short preview.' : 'Playing all remaining steps.'
   reveal(false)
   const advance = () => {
     if (token !== cycle) return
     const start = performance.now()
-    frame(k)
-    if (k++ >= steps) {
+    frame(queue.shift(), strip)
+    if (!queue.length) {
       pause()
       return
     }
@@ -237,11 +453,37 @@ function run(k = 0) {
     requestAnimationFrame(() =>
       requestAnimationFrame(() => {
         if (token !== cycle) return
-        setTimeout(advance, Math.max(80, 530 - (performance.now() - start)))
+        // Never schedule catch-up frames. One slow raster can finish
+        // before the next panel is exposed, even on a low-memory device.
+        // Shaping counts toward the minimum hold. Applying the same
+        // cadence to single-frame playback avoids an extra delay on
+        // engines where clipping a large strip is expensive.
+        const interval = pace === 'quick' ? 285 : 140
+        setTimeout(advance, Math.max(28, interval - (performance.now() - start)))
       }),
     )
   }
-  advance()
+  if (strip && (!timeline || edited)) {
+    // Give the user immediate feedback and one opportunity to cancel
+    // before a large, synchronous OpenType shape starts. An edited line
+    // stays out of layout until its first requested PLAY is in place.
+    ++repaint
+    preparing = k
+    if (edited) art.classList.add('waiting')
+    stage.classList.add('preparing')
+    stage.setAttribute('aria-busy', 'true')
+    $('timing').textContent = 'Preparing…'
+    $('playStatus').textContent = 'Preparing a single pass through the font.'
+    transport()
+    position(k)
+    requestAnimationFrame(() =>
+      requestAnimationFrame(() => {
+        if (token !== cycle) return
+        clearPreparation()
+        advance()
+      }),
+    )
+  } else advance()
 }
 function toggle() {
   if (playing) pause()
@@ -251,6 +493,69 @@ function fullscreen() {
   const pending = document.fullscreenElement ? document.exitFullscreen() : viewer.requestFullscreen?.()
   if (pending) pending.catch(() => toast('Use the browser fullscreen command.'))
   else toast('Use the browser fullscreen command.')
+}
+// Pan a single live text run. No second shaping surface, sample buffer,
+// captured frames or raster processing is needed for magnification.
+const stage = $('stage')
+let magnified = false,
+  panX = 0.5,
+  panY = 0.5,
+  drag = null
+function pan(x, y) {
+  panX = Math.max(0, Math.min(1, x))
+  panY = Math.max(0, Math.min(1, y))
+  art.style.setProperty('--pan-x', -100 * panX + 'cqw')
+  art.style.setProperty('--pan-y', (-100 * panY * cfg.h) / cfg.w + 'cqw')
+}
+function magnify(value) {
+  if (viewer.classList.contains('literal')) return
+  magnified = !!value
+  viewer.classList.toggle('zoomed', magnified)
+  if (timeline && !panel(index)) singleFrame(index)
+  pressed($('zoom'), magnified)
+  $('zoom').setAttribute('aria-label', magnified ? 'Return to full image' : 'Magnify two times')
+  $('zoom').title = magnified ? 'Return to full image (Z)' : 'Magnify two times (Z)'
+  stage.setAttribute(
+    'aria-label',
+    magnified ? 'Magnified font image. Drag or use the arrows to move. Press Z to return.' : 'Font image',
+  )
+  if (magnified) {
+    pan(0.5, 0.5)
+    stage.tabIndex = 0
+    stage.focus({ preventScroll: true })
+    $('playStatus').textContent = 'Magnified. Drag or press an arrow key to move.'
+  } else {
+    stage.removeAttribute('tabindex')
+    stage.classList.remove('dragging')
+    drag = null
+    if (document.activeElement === stage) $('zoom').focus({ preventScroll: true })
+  }
+}
+on('zoom', () => magnify(!magnified))
+stage.onpointerdown = (e) => {
+  if (!magnified || !e.isPrimary || e.button !== 0) return
+  const bounds = stage.getBoundingClientRect()
+  drag = { id: e.pointerId, x: e.clientX, y: e.clientY, panX, panY, w: bounds.width, h: bounds.height }
+  stage.setPointerCapture(e.pointerId)
+  stage.classList.add('dragging')
+}
+stage.onpointermove = (e) => {
+  if (drag?.id === e.pointerId)
+    pan(drag.panX + (drag.x - e.clientX) / drag.w, drag.panY + (drag.y - e.clientY) / drag.h)
+}
+stage.onlostpointercapture = () => {
+  drag = null
+  stage.classList.remove('dragging')
+}
+stage.onkeydown = (e) => {
+  if (!magnified) return
+  if (e.key === 'Escape') magnify(false)
+  else if (e.key === 'ArrowLeft') pan(panX - 0.12, panY)
+  else if (e.key === 'ArrowRight') pan(panX + 0.12, panY)
+  else if (e.key === 'ArrowDown') pan(panX, panY + 0.12)
+  else if (e.key === 'ArrowUp') pan(panX, panY - 0.12)
+  else return
+  e.preventDefault()
 }
 for (let k = 0; k <= steps; k++) {
   const b = create('button')
@@ -279,6 +584,11 @@ on('realtime', () => {
 })
 on('back', () => step(index - 1))
 on('next', () => step(index + 1))
+on('finish', () => step(steps))
+$('pace').onchange = () => {
+  pace = $('pace').value
+  setReplayMethod()
+}
 on('play', toggle)
 on('viewText', () => {
   pause()
@@ -296,9 +606,26 @@ motion.addEventListener('change', (e) => {
 })
 function readout(text, warning = false, rec) {
   const status = $('readout')
+  const hints = $('verbHints')
+  hints.hidden = true
+  hints.replaceChildren()
   status.textContent = text
   status.classList.toggle('warn', warning)
   if (!rec?.state?.unknown.length) return
+  const actions = actionHints(rec.state, rec.text, rec.original)
+  if (actions) {
+    hints.hidden = false
+    hints.append(create('small', 'Try instead of “' + actions.word + '”'))
+    for (const { term, revised } of actions.options) {
+      const b = create('button', term)
+      b.type = 'button'
+      b.title = 'Replace “' + actions.word + '” with “' + term + '” and generate'
+      b.setAttribute('aria-label', b.title)
+      b.onclick = () => submit(revised, rec.key, rec.noise, rec.locale)
+      hints.append(b)
+    }
+    return
+  }
   const fix = suggest(rec.state)
   if (!fix) return
   const b = create('button', 'Use “' + fix.term + '”', 'suggestion')
@@ -323,9 +650,10 @@ function showWords(info, draft = false) {
         !x.implicit &&
         ((g.kind === 'seed' && x.kind === 'seed') ||
           (g.kind === 'q' && x.quantity === g.start) ||
+          x.sources?.includes(g.start) ||
           (g.code && x.code === g.code && x.start === g.start)),
     )
-    const label = selected?.resolved || selected?.name
+    const label = visibleName(selected)
     const filler = !g.kind && !info.unknown.includes(g.phrase)
     const skip =
       g.suppressed ||
@@ -355,17 +683,23 @@ function showWords(info, draft = false) {
           : 'Unused here'
     terms.append(span, ' ')
   }
-  for (const k of ['c', 'o', 'r', 'c2', 'o2', 'r2', 'c3', 'o3', 's', 'l', 'f']) {
+  for (const k of ['c', 'o', 'r', 'c2', 'o2', 'r2', 'c3', 'o3', 'r3', 'c4', 'o4', 's', 'l', 'f']) {
     const item = info.slots[k]
-    if (!item) continue
-    const label = item.resolved || item.name
-    const text = item.implicit
-      ? label + ' (default)'
-      : item.fallback
-        ? item.phrase + ' ≈ ' + label
-        : item.phrase === label
-          ? label
-          : item.phrase + ' → ' + label
+    if (!item) {
+      if (info.inferredLinks[k])
+        list.append(create('dt', names[k]), create('dd', info.inferredLinks[k] + ' (inferred)'))
+      continue
+    }
+    const label = visibleName(item)
+    const text = item.inferred
+      ? label + ' (inferred)'
+      : item.implicit
+        ? label + ' (default)'
+        : item.fallback
+          ? item.phrase + ' ≈ ' + label
+          : item.phrase === label
+            ? label
+            : item.phrase + ' → ' + label
     list.append(create('dt', info.slots.o3 && k === 'r' ? 'Action 1' : names[k]), create('dd', text))
   }
   if (info.locale)
@@ -394,19 +728,30 @@ function summary(info) {
     parts.push((samples[info.locale]?.[0] || info.locale) + ' · ' + languages.get(info.locale))
   for (const token of Object.values(info.slots)) {
     if (token.kind === 'seed') continue
-    if (token.copy && (!token.fallback || token.slot !== 'o')) continue
-    if (token.implicit) {
-      parts.push(display(token.name) + ' by default')
+    if (token.repeatedScene) {
+      parts.push(display(token.name) + ' · repeated pose')
       continue
     }
-    const result = token.resolved || token.name
+    if (token.copy && (!token.fallback || token.slot !== 'o')) continue
+    if (token.inferred) {
+      if (token.kind === 'o') parts.push('Inferred ' + shortName(token))
+      continue
+    }
+    if (token.implicit) {
+      parts.push(display(visibleName(token)) + ' by default')
+      continue
+    }
+    const result = visibleName(token)
     if (token.fallback) {
       parts.push('Approximate “' + token.phrase + '” → ' + result)
       continue
     }
     if (info.locale && token.lang && !token.resolved) continue
-    if (token.phrase !== result && token.phrase !== 'icon of ' + result) {
-      parts.push('“' + token.phrase + '” → ' + result)
+    const bare = token.phrase.replace(/^(?:a|an|the) /, '').replace(/ (?:a|an|the)$/, '')
+    if (bare !== result && token.phrase !== 'icon of ' + result) {
+      parts.push(
+        '“' + token.phrase + '” → ' + (result.startsWith('action ') ? result.slice(7) + ' pose' : result),
+      )
     }
   }
   if (info.suppressed.length) parts.push('Skipped loose matches for “' + info.suppressed.join('”, “') + '”')
@@ -416,14 +761,25 @@ function summary(info) {
   if (info.negated) parts.unshift('Negation is ignored. A named subject can still appear.')
   if (info.layout?.name)
     parts.unshift(display(info.layout.name) + (info.layout.fallback ? ' (fallback)' : ''))
-  if (info.slots.o2?.copy) {
-    const n = info.slots.o3?.copy && info.slots.o?.copy ? 'Three' : 'Two'
-    parts.unshift(n + ' copies of ' + info.slots.o2.name)
+  const repeated = new Map()
+  for (const k of ['o', 'o2', 'o3', 'o4']) {
+    const token = info.slots[k]
+    if (token?.copy && token.quantity !== undefined) {
+      const values = repeated.get(token.quantity) || []
+      values.push(token.name)
+      repeated.set(token.quantity, values)
+    }
+  }
+  for (const group of [...repeated.values()].reverse()) {
+    if (group.length > 1) parts.unshift((group.length === 3 ? 'Three' : 'Two') + ' copies of ' + group[0])
   }
   if (parts.length) return parts.join(' · ')
   if (info.slots.c && !info.slots.o && dual) return 'Color applies to a subject. Choose one below.'
+  if (info.slots.o4) return 'Read four subjects and their actions in order.'
   if (info.slots.o3) return 'Read three subjects and their actions in order.'
   if (relations && info.slots.r) return 'The action sets the positions of both subjects.'
+  if (relations && !info.slots.o2 && naturalActions.size && info.slots.o)
+    return 'Choose an action or add a second subject.'
   if (relations && !info.slots.o2) return 'Add a second subject to choose an action.'
   return duet
     ? 'The first two subjects appear side by side.'
@@ -444,7 +800,9 @@ function swatches(chips) {
 function configure(info) {
   const root = $('choices')
   root.replaceChildren()
-  const { o, o2, o3, s, c, c2, c3, l } = info.slots
+  const { o, o2, o3, o4, s, c, c2, c3, c4, l } = info.slots
+  root.classList.toggle('four', !!o4)
+  root.classList.toggle('offerFourth', quad && !!o3 && !o4)
   root.classList.toggle('three', !!o3)
   root.classList.toggle('offer', !!trio && !!o2 && !o3)
   const subject = o ? o.i + 1 : 0,
@@ -452,12 +810,14 @@ function configure(info) {
   const fallback = {
     o: 'Add subject',
     o2: 'Add subject',
-    r: 'Side by side',
-    r2: 'Side by side',
+    r: o && !o2 && naturalActions.size ? 'Add action' : 'Side by side',
+    r2: info.inferredLinks.r2 ? display(info.inferredLinks.r2) : 'Side by side',
+    r3: info.inferredLinks.r3 ? display(info.inferredLinks.r3) : 'Side by side',
     s: 'Paper',
     c: 'Original',
     c2: 'Original',
     c3: 'Original',
+    c4: 'Original',
     l: 'Automatic',
     f: 'By seed',
   }
@@ -468,31 +828,67 @@ function configure(info) {
       shades.c2 = knobs.ramps[c2 ? vocabulary.objects.length + c2.i + 1 : (o2.resolvedIndex ?? o2.i) + 1]
     if (trio && o3)
       shades.c3 = knobs.ramps[c3 ? vocabulary.objects.length + c3.i + 1 : (o3.resolvedIndex ?? o3.i) + 1]
+    if (quad && o4)
+      shades.c4 = knobs.ramps[c4 ? vocabulary.objects.length + c4.i + 1 : (o4.resolvedIndex ?? o4.i) + 1]
     shades.l = knobs.banks[l ? vocabulary.scenes.length + l.i + 1 : scene]
   } else {
     fallback.c = display(Object.keys(knobs.palettes)[knobs.defaults[scene]])
     shades.c = knobs.palettes[c?.name || fallback.c.toLowerCase()]
   }
-  const layout = trio && o3 ? ['o', 'o2', 'o3', 'r', 'r2', 'c', 'c2', 'c3', 's', 'l'] : fields
+  const layout =
+    quad && o4
+      ? ['o', 'o2', 'o3', 'o4', 'r', 'r2', 'r3', 'c', 'c2', 'c3', 'c4', 's', 'l']
+      : trio && o3
+        ? ['o', 'o2', 'o3', 'r', 'r2', 'c', 'c2', 'c3', 's', 'l']
+        : fields
   for (const k of cameras ? [...layout, 'f'] : layout) {
     const entry = info.slots[k]
-    const label = entry ? display(entry.resolved || entry.name) : fallback[k]
+    // The compiler's “action-” prefix identifies a pose-specific class.
+    // Keep its exact name in the expanded reading and tooltip.
+    const label = entry ? display(shortName(entry)) : fallback[k]
     const b = create('button')
     b.type = 'button'
     b.dataset.slot = k
-    b.disabled = ((k === 'c2' || k === 'r') && !o2) || (k === 'o2' && !o)
-    b.setAttribute('aria-label', names[k] + ', ' + label + '. Click to change.')
-    b.title = entry?.implicit
-      ? 'Default scene for this prompt'
-      : entry?.resolved
-        ? '“' + entry.phrase + '” uses ' + entry.resolved
-        : label
+    b.disabled =
+      (k === 'c2' && !o2) || (k === 'r' && !o2 && !(o && naturalActions.size)) || (k === 'o2' && !o)
+    b.setAttribute(
+      'aria-label',
+      names[k] + ', ' + label + (entry?.inferred ? ', inferred' : '') + '. Change selection.',
+    )
+    b.title = entry?.inferred
+      ? 'Inferred ' +
+        visibleName(entry) +
+        '. Choose a different ' +
+        (entry.kind === 'r' ? 'action' : 'object') +
+        ' to replace it.'
+      : entry?.implicit
+        ? 'Default scene for this prompt'
+        : entry?.resolved
+          ? '“' + entry.phrase + '” uses ' + entry.resolved
+          : label
+    if (info.inferredLinks[k])
+      b.title =
+        'Inferred ' +
+        info.inferredLinks[k] +
+        ' from the preceding action. Choose a different action to replace it.'
     if (k === 'f')
       b.title = entry
         ? 'Framing · ' + label
         : 'The seed sets framing. Choose Fixed shot to lock the camera.'
     const caption = create('span')
-    caption.append(create('small', o3 && k === 'r' ? 'Action 1' : names[k]), create('b', label))
+    caption.append(
+      create(
+        'small',
+        entry?.inferred
+          ? entry.kind === 'r'
+            ? 'Inferred link'
+            : 'Inferred'
+          : o3 && k === 'r'
+            ? 'Action 1'
+            : names[k],
+      ),
+      create('b', label),
+    )
     if (shades[k]) {
       b.className = 'swatch'
       caption.append(swatches(shades[k]))
@@ -501,6 +897,14 @@ function configure(info) {
     b.insertAdjacentHTML('beforeend', svg.down)
     b.onclick = () => browse(k)
     root.append(b)
+    if (k === 'r2' && quad && o3 && !o4) {
+      const add = create('button', '+ Fourth', 'addFourth')
+      add.type = 'button'
+      add.title = 'Add a fourth subject'
+      add.setAttribute('aria-label', add.title)
+      add.onclick = () => browse('o4')
+      root.append(add)
+    }
     if (k === 'r' && trio && o2 && !o3) {
       const add = create('button', '+ Third', 'addThird')
       add.type = 'button'
@@ -598,6 +1002,7 @@ function update(rec, animate = true) {
   pause()
   reveal(false)
   current = rec
+  $('shuffle').title = 'Shuffle example prompts using seed ' + rec.key
   prompt.removeAttribute('aria-invalid')
   seed.removeAttribute('aria-invalid')
   prompt.value = rec.original
@@ -608,9 +1013,9 @@ function update(rec, animate = true) {
   configure(rec.state)
   art.textContent = rec.line
   art.setAttribute('aria-label', rec.whole)
-  $('rawHint').textContent = rec.line
+  $('rawHint').textContent = rec.line.slice(0, 200) + '…'
   if (!animate) frame(steps)
-  else if (mode === 'realtime') run()
+  else if (mode === 'realtime') run(0, true)
   else frame(index)
   return true
 }
@@ -668,9 +1073,13 @@ seed.onkeydown = (e) => {
 }
 for (const el of [prompt, seed]) {
   el.oninput = () => {
+    if (playing) pause()
     shareSettings()
     el.removeAttribute('aria-invalid')
-    if (el === seed && !$('wordPanel').hidden) showWords(draft().info, true)
+    if (el === seed) {
+      if (!$('wordPanel').hidden) showWords(draft().info, true)
+      if (!prompt.hasAttribute('aria-invalid')) readout('Press Generate to apply your seed.')
+    }
     if (el === prompt) {
       const state = draft().info
       showWords(state, true)
@@ -704,6 +1113,27 @@ on('renew', () => {
   submit(prompt.value, seed.value, noise)
 })
 const options = [
+  ...(vocabulary.paired?.includes('kissing') ? ['two kissing penguins'] : []),
+  ...(vocabulary.cameras?.some((c) => c.repeat === 2 && !c.phrases?.length)
+    ? ['two flying pigs', 'two frogs hugging', 'three blue dogs jumping']
+    : []),
+  ...(vocabulary.triples?.some((t) => t.first === 'painting' && t.second === 'on canvas')
+    ? ['a fox painting a green apple in the park', 'a child feeding a duck']
+    : []),
+  ...(quad && cfg.actions
+    ? [
+        'a cow jumping over the moon',
+        'a dog jumping in the forest',
+        'a penguin wearing a top hat with sunglasses playing guitar at a concert',
+        'a blue toad wearing a crown with sunglasses driving a red car',
+        'a fox with sunglasses beside a panda with a crown in the forest',
+        'a wizard casting a spell in a dungeon',
+        'a wolf howling at the moon',
+        'a red panda hugging a heart in the snow',
+        'a robot wearing a top hat holding a red balloon',
+        'a fox wearing sunglasses holding a gold trophy',
+      ]
+    : []),
   ...(trio
     ? [
         'a blue toad wearing a gold crown driving a red car',
@@ -801,13 +1231,20 @@ function choose(entry, k = entry.kind) {
   const { prepared, locale, info } = draft()
   const typedSeed = info.slots.seed?.phrase || seed.value
   const stripped = withoutSeed(prepared)
-  if (k === 'r' && !info.slots.o2) {
+  if (k === 'r' && !info.slots.o2 && !(info.slots.o && hasProp(entry))) {
     $('dictNote').textContent = 'Add a second subject before choosing an action.'
     return
   }
   const input = dictionary.change(stripped, k, selected, entry?.phrase, locale)
   const result = dictionary.scan(input, locale)
-  if (locale && selected && result.slots[k]?.code !== selected) {
+  const moved = [2, 3].some(
+    (n) =>
+      info.slots['o' + n]?.inserted &&
+      !result.slots['o' + n]?.inserted &&
+      Number(k.slice(1)) > n &&
+      result.slots[k[0] + (Number(k.slice(1)) - 1)]?.code === selected,
+  )
+  if (locale && selected && result.slots[k]?.code !== selected && !moved) {
     $('dictNote').textContent = 'That word has a different meaning here. Try another term or choose Auto.'
     return
   }
@@ -837,13 +1274,25 @@ function list() {
     selected = info.slots
   const typed = $('query').value
   const query = prepare(typed).text
-  const choices = typed.trim() && !query ? [] : dictionary.search(query, category, 160, locale)
+  const standalone = category === 'r' && selected.o && !selected.o2 && naturalActions.size
+  const choices =
+    typed.trim() && !query
+      ? []
+      : dictionary
+          .search(query, category, standalone ? Infinity : 160, locale)
+          .filter((e) => !standalone || hasProp(e))
   const key = !dual && category === 'l' ? 'c' : numbered(dictionarySlot) ? dictionarySlot : category
   const existing = selected[key]
   if (existing && !existing.implicit && !$('query').value && category) {
     const button = create(
       'button',
-      key === 'f' ? 'Automatic framing by seed' : 'Remove “' + existing.phrase + '”',
+      existing.inserted
+        ? 'Remove the action and its prop, keep both named subjects'
+        : existing.inferred
+          ? 'Remove this action and its inferred object'
+          : key === 'f'
+            ? 'Automatic framing by seed'
+            : 'Remove “' + existing.phrase + '”',
       'dictRow',
     )
     button.onclick = () => choose(null, key)
@@ -856,7 +1305,7 @@ function list() {
     const active = selected[numbered(dictionarySlot) ? dictionarySlot : e.slot]?.code === e.code
     b.classList.toggle('selected', active)
     b.append(create('i', display(e.phrase)))
-    if (e.name !== e.phrase) b.append(create('span', '→ ' + e.name))
+    if (visibleName(e) !== e.phrase) b.append(create('span', '→ ' + visibleName(e)))
     if (dual && e.kind === 'c') b.append(swatches(knobs.ramps[vocabulary.objects.length + 1 + e.i]))
     if (dual && e.kind === 'l') b.append(swatches(knobs.banks[vocabulary.scenes.length + 1 + e.i]))
     if (!dual && ['c', 'l'].includes(e.kind)) b.append(swatches(knobs.palettes[e.name]))
@@ -878,7 +1327,7 @@ function list() {
     root.append(b)
   }
   if (!choices.length) root.append(create('p', 'No match. Try a broader term like “cat” or “boat”.'))
-  else if (choices.length < total && !$('query').value) {
+  else if (!standalone && choices.length < total && !$('query').value) {
     const more = create(
       'button',
       'Show every ' + (category ? names[category].toLowerCase() : 'entry') + ' (' + fmt(total) + ')',
@@ -891,9 +1340,11 @@ function list() {
   for (const btn of $('categories').children) pressed(btn, btn.dataset.kind === category)
   $('dictNote').textContent =
     category === 'f'
-      ? 'By default, the seed controls framing. Choose Fixed shot to hold the camera still.'
+      ? 'The seed controls framing. Choose Fixed shot to hold the camera still.' + cfg.groupGuide
       : category === 'r'
-        ? 'Actions set the positions of your subjects. The underlying shapes stay the same.'
+        ? standalone
+          ? 'These actions can supply an inferred object. Add a second subject to choose from all actions.'
+          : 'Actions set the positions of your subjects. The underlying shapes stay the same.'
         : trio
           ? 'Choose a subject or color on the main panel to edit a specific position.'
           : duet
@@ -1006,7 +1457,7 @@ on('apply', () => {
   }
 })
 function save(bytes, name, type = 'application/octet-stream') {
-  const url = URL.createObjectURL(new Blob([bytes], { type }))
+  const url = URL.createObjectURL(bytes instanceof Blob ? bytes : new Blob([bytes], { type }))
   const a = document.createElement('a')
   a.href = url
   a.download = name
@@ -1050,6 +1501,7 @@ document.addEventListener('keydown', (e) => {
   else if (key === 'arrowright') step(index + 1)
   else if (key === ' ' && !e.target.closest('button,a,summary')) toggle()
   else if (key === 'f') fullscreen()
+  else if (key === 'z') $('zoom').click()
   else if (key === 't') $('viewText').click()
   else if (e.shiftKey && /^Digit\d$/.test(e.code) && 10 + Number(e.code.slice(5)) <= steps)
     step(10 + Number(e.code.slice(5)))
@@ -1057,108 +1509,111 @@ document.addEventListener('keydown', (e) => {
   else return
   e.preventDefault()
 })
-let activeExamples
+// Showing four live thumbnails at this size could run four additional
+// full models while somebody is trying to type. Keep one shaping surface.
 function examples(words) {
-  activeExamples?.disconnect()
   const root = $('examples')
   root.replaceChildren()
-  const pending = []
-  function show(b) {
-    if (!b.isConnected || b.firstChild.childElementCount) return
-    const pre = create('pre', b.dataset.words + ' ' + cfg.seed + '|' + cfg.noise)
-    pre.translate = false
-    pre.spellcheck = false
-    pre.setAttribute('aria-hidden', 'true')
-    pre.dir = 'ltr'
-    b.firstChild.append(pre)
-  }
-  let scheduled = false
-  function pump() {
-    if (scheduled || !pending.length) return
-    scheduled = true
-    requestAnimationFrame(() =>
-      setTimeout(() => {
-        scheduled = false
-        if (observer !== activeExamples) return
-        if (playing || document.hidden) {
-          setTimeout(pump, 400)
-          return
-        }
-        const b = pending.shift()
-        if (b) show(b)
-        pump()
-      }, 80),
-    )
-  }
-  const observer = new IntersectionObserver(
-    (entries) => {
-      for (const entry of entries) {
-        if (entry.isIntersecting) {
-          pending.push(entry.target)
-          observer.unobserve(entry.target)
-        }
-      }
-      pump()
-    },
-    { threshold: 0.05 },
-  )
-  activeExamples = observer
-  for (const phrase of words) {
+  for (const [i, phrase] of words.entries()) {
     const b = create('button', '', 'card')
-    b.dataset.words = phrase
-    const img = create('span', '', 'preview')
     const caption = create('span', '', 'cardCaption')
-    caption.append(create('span', display(phrase)))
+    caption.append(create('small', String(i + 1).padStart(2, '0')), create('span', display(phrase)))
     caption.insertAdjacentHTML('beforeend', svg.arrow)
-    b.append(img, caption)
-    b.onclick = () => submit(phrase, cfg.seed, cfg.noise, '')
+    b.append(caption)
+    b.onclick = () => submit(phrase, current.key, cfg.noise, '')
     root.append(b)
-    observer.observe(b)
   }
 }
+// Seed only the order of the example cards. This never prepares noise,
+// selects pixels or substitutes for the sampler inside the font.
+let deckKey = '',
+  deck = []
 on('shuffle', () => {
-  const pool = [...options]
-  const selected = []
-  while (selected.length < 4 && pool.length) selected.push(pool.splice(random(pool.length), 1)[0])
-  examples(selected)
+  if (deckKey !== current.key || deck.length < 4) {
+    deckKey = current.key
+    let state = Number(deckKey) + 1
+    deck = options.filter((text) => !cfg.samples.includes(text))
+    if (deck.length < 4) deck = [...options]
+    for (let i = deck.length - 1; i > 0; i--) {
+      state = (Math.imul(state, 1664525) + 1013904223) >>> 0
+      const j = Math.floor(((i + 1) * state) / 4294967296)
+      ;[deck[i], deck[j]] = [deck[j], deck[i]]
+    }
+  }
+  examples(deck.splice(0, 4))
 })
 
-// Only downloads and the inspector need the original sfnt. A hosted WOFF2
-// renders independently. Join gzip parts in order before inflating once.
-function fontURL() {
-  const css = $('typeface').textContent
-  return css.slice(css.indexOf('url("') + 5, css.indexOf('") format'))
+// Offline files contain a single gzip stream in small base64 blocks.
+// Decode one piece at a time so a large data URL and an intermediate
+// 120 MB JavaScript string never coexist with the browser's native face.
+function decodeBase64(text) {
+  if (Uint8Array.fromBase64) return Uint8Array.fromBase64(text)
+  const bin = atob(text)
+  const bytes = new Uint8Array(bin.length)
+  for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i)
+  return bytes
 }
-async function bytesAt(url) {
-  const response = await fetch(url, { credentials: 'omit' })
-  if (!response.ok) throw Error('Missing font data')
-  return response.arrayBuffer()
+async function resource(filename) {
+  const response = await fetch(filename, { credentials: 'omit' })
+  if (!response.ok || !response.body) throw Error('Missing font data')
+  return response.body
+}
+async function* packedPieces() {
+  if (cfg.local) {
+    for (const block of document.querySelectorAll('.fontChunk')) {
+      const bytes = decodeBase64(block.textContent)
+      block.textContent = ''
+      block.remove()
+      yield bytes
+    }
+  } else {
+    for (let i = 1; i <= cfg.shards; i++) {
+      const filename = cfg.slug + '.ttf.gz' + (cfg.shards === 1 ? '' : '.' + i)
+      const reader = (await resource(filename)).getReader()
+      try {
+        while (true) {
+          const { value, done } = await reader.read()
+          if (done) break
+          yield value
+        }
+      } finally {
+        reader.releaseLock()
+      }
+    }
+  }
+}
+function unpacked() {
+  const parts = packedPieces()
+  return new ReadableStream({
+    async pull(c) {
+      const { value, done } = await parts.next()
+      if (done) c.close()
+      else c.enqueue(value)
+    },
+    cancel() {
+      return parts.return()
+    },
+  }).pipeThrough(new DecompressionStream('gzip'))
 }
 async function loadTTF() {
-  let bytes
-  if (cfg.local) {
-    const url = fontURL(),
-      encoded = url.slice(url.indexOf(',') + 1)
-    if (Uint8Array.fromBase64) bytes = Uint8Array.fromBase64(encoded)
-    else {
-      const buffer = atob(encoded)
-      bytes = new Uint8Array(buffer.length)
-      for (let i = 0; i < buffer.length; i++) bytes[i] = buffer.charCodeAt(i)
+  const stream = cfg.local || cfg.compressed ? unpacked() : await resource(cfg.slug + '.ttf')
+  const reader = stream.getReader()
+  const bytes = new Uint8Array(cfg.bytes)
+  let n = 0,
+    last = 0
+  while (true) {
+    const { value, done } = await reader.read()
+    if (done) break
+    bytes.set(value, n)
+    n += value.length
+    const pc = Math.floor((100 * n) / cfg.bytes)
+    if (cfg.local && pc >= last + 10) {
+      last = pc
+      $('loadTitle').textContent = 'Unpacking ' + cfg.title + ' · ' + pc + '%'
+      await new Promise((resolve) => setTimeout(resolve, 0))
     }
-  } else if (cfg.compressed) {
-    const files = Array.from(
-      { length: cfg.shards },
-      (_, i) => cfg.slug + '.ttf.gz' + (cfg.shards === 1 ? '' : '.' + (i + 1)),
-    )
-    const parts = await Promise.all(files.map(bytesAt))
-    if (parts.length === 1 && new DataView(parts[0]).getUint32(0) === 0x10000)
-      bytes = new Uint8Array(parts[0])
-    else {
-      const stream = new Blob(parts).stream().pipeThrough(new DecompressionStream('gzip'))
-      bytes = new Uint8Array(await new Response(stream).arrayBuffer())
-    }
-  } else bytes = new Uint8Array(await bytesAt(cfg.slug + '.ttf'))
-  if (bytes.length !== cfg.bytes || new DataView(bytes.buffer).getUint32(0) !== 0x10000)
+  }
+  if (n !== cfg.bytes || new DataView(bytes.buffer).getUint32(0) !== 0x10000)
     throw Error('Unexpected font file')
   return bytes
 }
@@ -1171,13 +1626,34 @@ function ttf() {
     })
   return promise
 }
-function dataURL(bytes) {
-  return new Promise((resolve, reject) => {
-    const r = new FileReader()
-    r.onload = () => resolve(r.result)
-    r.onerror = () => reject(r.error)
-    r.readAsDataURL(new Blob([bytes], { type: 'font/ttf' }))
-  })
+// Build the proof as Blob parts. Only the font is large, and base64
+// blocks can be concatenated if all non-final blocks end at 3-byte boundaries.
+async function proofFile(record, mode, at, button) {
+  const marker = '__NEURON_FONT__.ttf'
+  const html = proof(cfg, marker, record.whole, record.noise, mode, at, pace)
+  const offset = html.indexOf(marker)
+  if (offset < 0) throw Error('Proof template missing')
+  const bytes = await ttf()
+  const parts = [html.slice(0, offset), 'data:font/ttf;base64,']
+  const block = 3 * 1024 * 1024
+  for (let start = 0; start < bytes.length; start += block) {
+    const segment = bytes.subarray(start, start + block)
+    const text = segment.toBase64
+      ? segment.toBase64()
+      : await new Promise((resolve, reject) => {
+          const r = new FileReader()
+          r.onload = () => resolve(r.result.slice(r.result.indexOf(',') + 1))
+          r.onerror = () => reject(r.error)
+          r.readAsDataURL(new Blob([segment]))
+        })
+    parts.push(new Blob([text]))
+    if (start % (4 * block) === 0) {
+      button.textContent = 'Saving ' + Math.round((100 * start) / bytes.length) + '%'
+      await new Promise((resolve) => setTimeout(resolve, 0))
+    }
+  }
+  parts.push(html.slice(offset + marker.length))
+  return new Blob(parts, { type: 'text/html;charset=utf-8' })
 }
 async function busy(el, task) {
   const saved = el.innerHTML
@@ -1195,11 +1671,9 @@ async function busy(el, task) {
 on('download', () => busy($('download'), async () => save(await ttf(), cfg.slug + '.ttf', 'font/ttf')))
 on('export', () =>
   busy($('export'), async () => {
-    const { whole, noise, key } = current,
-      at = index,
-      m = mode
-    const url = cfg.local ? fontURL() : await dataURL(await ttf())
-    save(proof(cfg, url, whole, noise, m, at), cfg.slug + '-' + key + '.html', 'text/html;charset=utf-8')
+    const record = current
+    const file = await proofFile(record, mode, index, $('export'))
+    save(file, cfg.slug + '-' + record.key + '.html')
     toast('Saved an editable player with the font and your exact input.')
   }),
 )
@@ -1265,6 +1739,10 @@ function checkpoint(bytes) {
       if (call !== request) return
       $('arrayMeta').textContent =
         shape.map(fmt).join(' × ') + ' · ' + type + ' · ' + size(item.compressed) + ' packed'
+      $('arrayNote').textContent =
+        item.name === 'projection.embedding_u1le'
+          ? 'Each byte stores eight binary values. Read each row from the least significant bit first.'
+          : 'Read directly from the font’s DIFW table. Values are shown in storage order.'
       for (const n of values) {
         const cell = create('span', Number.isInteger(n) ? String(n) : String(Number(n.toPrecision(5))))
         cell.title = String(n)
@@ -1361,22 +1839,48 @@ if (['#inside', '#help', '#inspect'].includes(location.hash)) $(location.hash.sl
 const transfer = fromFragment()
 if (transfer) {
   mode = transfer.playback
+  pace = transfer.speed
+  $('pace').value = pace
   update(transfer.rec, false)
   frame(transfer.position)
 } else {
   update(parsePrompt(cfg.opening, cfg.noise, cfg.seed), false)
   if (transfer === false) toast('This model could not read the shared prompt. Showing a local example.')
 }
+replayNotes()
 $('studio').inert = true
-document.fonts
-  .load('96px Neuron', current.line)
-  .then((faces) => {
+viewer.querySelector('.transport').inert = true
+async function loadFace() {
+  if (cfg.local) {
+    const bytes = await ttf()
+    $('loadTitle').textContent = 'Opening ' + cfg.title + '…'
+    const face = new FontFace('Neuron', bytes)
+    await face.load()
+    document.fonts.add(face)
+  } else {
+    const faces = await document.fonts.load('96px Neuron', 'a')
     if (!faces.length) throw Error('Unavailable')
+  }
+}
+loadFace()
+  .then(async () => {
+    $('loadTitle').textContent = 'Drawing ' + fmt(cfg.w * cfg.h) + ' pixels…'
+    $('loadNote').textContent = 'The browser is shaping your text.'
+    art.classList.remove('waiting')
+    await new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve)))
     ready = true
     $('loader').hidden = true
+    $('timing').textContent = 'Ready'
+    stage.setAttribute('aria-busy', 'false')
     $('studio').inert = false
+    viewer.querySelector('.transport').inert = false
     examples(cfg.samples)
-    if (transfer) toast('Same prompt and seed. Fresh noise for this resolution.')
+    if (transfer)
+      toast(
+        transfer.restored
+          ? 'Restored your edited noise for this size.'
+          : 'Same prompt and seed. Using the default noise for this size.',
+      )
   })
   .catch(() => {
     const note = create('span', 'This browser could not load the font. Try desktop Chrome or Edge. ')

@@ -1,3 +1,12 @@
+import {movementAliases,movementOverrides} from './movement.mjs'
+import {inflect} from './verbs.mjs'
+import {bindStudio} from './studio.mjs'
+import {actionRules} from './actions.mjs'
+import {idioms} from './idioms.mjs'
+import {nest} from './nested.mjs'
+import {ensembles} from './ensembles.mjs'
+import {accessories,layered} from './accessories.mjs'
+import {quartets} from './quartets.mjs'
 // [horizontal center / width, vertical center / height, feature scale,
 // orientation] in thousandths. These maps address the learned filters.
 // None of them encode object boundaries or candidate output pixels.
@@ -18,7 +27,7 @@ const vehicleMap={
  'airplane':'open-biplane','small-airplane':'open-biplane','biplane':'open-biplane',
  'space-shuttle':'open-spaceship','action-flying-saucer':'action-flying-saucer','flying-saucer':'action-flying-saucer','rocket':'open-spaceship','spaceship':'open-spaceship'
 }
-export function grammar(spec,words){
+export function grammar(spec,words,atlas){
  const rules=[
     layout('solo',slot(500,500,1000),null),
     layout('beside',slot(250,500,750),slot(750,500,750),'beside|next to|alongside|near|to the left of|to the left of a|standing beside|and a second'),
@@ -61,10 +70,17 @@ export function grammar(spec,words){
     layout('headphones',slot(500,521,844),slot(500,429,913)),
     layout('ballooning',slot(501,657,273),slot(500,501,1066),'floating in|floating in a|riding inside|gliding in','sky')
  )
+ rules.push({...layout('dancing together',slot(278,516,745,-1),slot(712,488,752),'dancing hand in hand with|dancing in sync with|twirling with','dancefloor'),angles:[14,-12]})
+ const {tools,motion,...extra}=actionRules(spec,rules,words)
+ // An outfit should not send a driver to a snowfield or a dancer home.
+ for(const r of rules)if(['neckwear','dressed','on canvas','photo subject','ingredient','thought','passenger','recipient'].includes(r.name))r.setting=null
+ for(const item of extra.intransitive)item.setting=rules.find(r=>r.name===item.role)?.setting??null
  for(const [i,r] of rules.entries()){
     for(const phrase of r.phrases)words[phrase]=['r'+i,0]
     if(r.setting&&!spec.scenes.includes(r.setting))r.setting='road'
  }
+ inflect(rules,words)
+ movementAliases(motion,rules,words)
  const aliases=(name,terms,rank=0)=>{
     const i=spec.subjects.indexOf(name)
     if(i>0)for(const word of terms.split('|'))words[word]=['o'+(i-1),rank]
@@ -95,6 +111,11 @@ export function grammar(spec,words){
  aliases('crown','crown|crowns|tiara|royal crown|princess crown|king crown')
  aliases('sunglasses','sunglasses|sun glasses|cool sunglasses')
  aliases('glasses','glasses|eyeglasses|spectacles|reading glasses')
+ aliases('mirror-ball','disco ball|mirror ball')
+ aliases('seedling','sprout|sapling');aliases(motion.length?'action-branch':'cherry-blossom-branch','branch|tree branch')
+ aliases('articulated-lorry','semi truck');aliases('school-bus','school bus')
+ aliases('office-building','tall building|building|skyscraper')
+ aliases('ribbon','hair bow|bow tie ribbon');aliases('socks','sock|socks')
  const usable=Object.fromEntries(Object.entries(vehicleMap).filter(([a,b])=>spec.subjects.includes(a)&&spec.subjects.includes(b)))
  for(const k of Object.values(usable))usable[k]=k
  const byName=Object.fromEntries(rules.map(r=>[r.name,r]))
@@ -111,6 +132,31 @@ export function grammar(spec,words){
           overrides.push({when,object,role:target,setting,variant})
        }
     }
+ }
+ idioms(spec,rules,words,aliases,add)
+ movementOverrides(motion,add)
+ if(atlas){
+    const partners=atlas.objects.filter(([n,c])=>c==='People & Body'||c==='Animals & Nature'||['robot','alien','ghost','teddy-bear','toad'].includes(n))
+    add('dancing',partners.map(row=>row[0]).join('|'),'dancing together')
+ }
+ bindStudio(tools,add)
+ add('piloting|flying free','action-wings','flying with wings','sky')
+ if(motion.length)add('flying with wings','airplane|fighter-jet','piloting','sky','open-biplane')
+ add('cycling|riding','action-bicycle|bicycle','sitting','park','action-bicycle')
+ add('snowboarding','action-snowboard|snowboard','skating','snow','action-snowboard')
+ add('on|lying on','bed|sofa|couch-and-lamp','lying on','bedroom')
+ add('holding|wearing|inside','scarf|necktie|bow-tie','neckwear')
+ add('holding|wearing|inside','dress|t-shirt|coat|lab-coat|safety-vest','dressed')
+ add('holding|playing music','ukulele|banjo|bass-guitar|electric-guitar','playing music','concert','action-guitar')
+ add('sleeping','bed','lying on','bedroom')
+ add('inside|wearing','space-suit|kimono|sari','dressed')
+ add('piloting','cloud','flying free','sky')
+ add('running','dashing-away','running')
+ add('holding','saxophone|trumpet|violin|accordion|bass-guitar','playing music','concert')
+ add('jumping over|looking up|dreaming of|over|flying over','full-moon|crescent-moon|full-moon-face','jumping over',spec.scenes.includes('starrysky')?'starrysky':'space')
+ for(const o of overrides)if(['full-moon','crescent-moon','full-moon-face'].includes(o.object)){
+    o.role=o.when
+    if(o.when==='looking up')o.setting=spec.scenes.includes('moonwood')?'moonwood':'forest'
  }
  const vehicle='inside|riding|on|driving|piloting|sailing|sitting|ballooning'
  for(const [raw,model] of Object.entries(usable)){
@@ -154,7 +200,9 @@ export function grammar(spec,words){
     add('inside|peek',raw+'|action-'+pose,'peek',null,'action-'+pose)
  // Text conditioning uses a family of possible camera positions. The
  // geometry describes only the coordinate transform of a learned field.
- const layouts=rules.map(({name,a,b,firstInFront})=>({name,a,b,c:null,order:b?(firstInFront?[0,1]:[1,0]):[0]}))
+ const accessoryLinks=overrides.filter(o=>o.when==='wearing'&&['glasses','wearing'].includes(o.role))
+    .map(({object,role})=>({after:role==='wearing'?'glasses':'wearing',object,role}))
+ const layouts=rules.map(({name,a,b,firstInFront,angles})=>({name,a,b,c:null,angles,order:b?(firstInFront?[0,1]:[1,0]):[0]}))
  const triples=[]
  const together=(name,a,b,c,order=[2,1,0])=>{
     const i=layouts.length
@@ -216,7 +264,12 @@ export function grammar(spec,words){
        if(base==='sitting'||type==='board')row.contact[support]=type
     }
  }
- return {relations:rules,vehicleMap:usable,overrides,layouts,triples,defaultTriple:three}
+ accessories(spec,rules,layouts,triples)
+ const four=quartets(rules,layouts,triples)
+ ensembles(spec,rules,layouts,triples,four.quads)
+ layered(rules,layouts,triples,four.quads)
+ Object.assign(extra,nest(rules,layouts,triples,four.quads))
+ return {...extra,...four,accessoryLinks,relations:rules,vehicleMap:usable,overrides,layouts,triples,defaultTriple:three}
 }
 export function sourceMap(w,h,box){
  if(box===null)return Array(w*h).fill(0)

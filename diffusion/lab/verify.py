@@ -14,10 +14,10 @@ import numpy as np
 from PIL import Image
 
 HERE = Path(__file__).resolve().parent
-MODEL = sys.argv[1] if len(sys.argv) > 1 else "xl"
+MODEL = sys.argv[1] if len(sys.argv) > 1 else "max"
 QA = HERE / os.getenv("LAB_CHECK", "check")
 QA.mkdir(parents=True, exist_ok=True)
-OUT = HERE / os.getenv("LAB_OUT", "ultra" if MODEL == "hd" else "out")
+OUT = HERE / os.getenv("LAB_OUT", "out")
 TF = (
     HERE / os.environ["LAB_MODEL_OUT"]
     if "LAB_MODEL_OUT" in os.environ
@@ -46,7 +46,16 @@ LANGUAGES = {
     "pt": "um sapo azul dirigindo um carro vermelho",
 }
 WAIT = 180000
-MODEL_NAME = os.getenv("LAB_SLUG", "Neuron-Ultra" if MODEL == "hd" else "Neuron-XL")
+MODEL_NAME = os.getenv("LAB_SLUG", META.get("model", "Neuron Max").replace(" ", "-"))
+if (
+    MODEL_NAME not in ("Neuron-XL", "Neuron-Ultra", "Neuron-Max")
+    and "LAB_SLUG" not in os.environ
+):
+    MODEL_NAME = "Neuron-Max"
+SITE = OUT / "site"
+sub = {"Neuron-Ultra": "ultra", "Neuron-Max": "max"}.get(MODEL_NAME)
+if sub and (SITE / sub / "index.html").exists():
+    SITE = SITE / sub
 
 
 @lru_cache(maxsize=1)
@@ -125,6 +134,26 @@ def check_stage(
     check_pixels(page, target, ("numerical", o, o2, s, seed, t))
 
 
+def center_samples(page, im, width=W, height=H):
+    # Element screenshots use the enclosing integer-pixel rectangle.
+    # At 144 columns a phone can show just two device pixels per cell.
+    # Sample the actual center of the CSS stage rather than the center
+    # of a rectangle padded by up to one screenshot pixel on either side.
+    rect = page.locator("#stage").bounding_box()
+    scale = page.evaluate("devicePixelRatio")
+
+    def axis(pos, length, count, limit):
+        start = rect[pos] * scale
+        span = rect[length] * scale
+        px = np.floor(start + (np.arange(count) + 0.5) * span / count) - np.floor(start)
+        assert px.min() >= 0 and px.max() < limit
+        return px.astype(int)
+
+    ys = axis("y", "height", height, im.shape[0])
+    xs = axis("x", "width", width, im.shape[1])
+    return im[ys[:, None], xs]
+
+
 def check_seams(im, target):
     # Centers alone miss dark lines where adjacent COLR squares touch.
     # Test the entire interior of each uniform 3x3 neighborhood. Exclude
@@ -153,10 +182,7 @@ def check_pixels(page, target, description):
     im = np.array(
         Image.open(io.BytesIO(page.locator("#stage").screenshot())).convert("RGB")
     )
-    cells = im[
-        ((np.arange(H) + 0.5) * im.shape[0] // H).astype(int)[:, None],
-        ((np.arange(W) + 0.5) * im.shape[1] // W).astype(int),
-    ]
+    cells = center_samples(page, im)
     miss = (target != cells).any(-1)
     print("PIXELS", *description, "different", miss.sum(), flush=True)
     if miss.any():
@@ -214,14 +240,16 @@ def check_proof(path, extended):
         if extended:
             tick("realtime")
             a = snap()
-            p.wait_for_timeout(2320)
+            p.wait_for_timeout(3340)
             b = snap()
             assert np.mean(a != b) > 0.04
             tick("pause")
             p.wait_for_timeout(550)
             paused = snap()
             p.wait_for_timeout(2300)
-            assert np.array_equal(paused, snap())
+            # Browser compositing may dither scaled square edges by one RGB unit.
+            # The actual font-cell centers must all be stationary.
+            assert np.array_equal(center_samples(p, paused), center_samples(p, snap()))
             tick("stepped")
             edit("a robot 8791")
             check_stage(p, "robot", seed=8791)
@@ -500,7 +528,10 @@ def check_app(path, extended, downloads):
         click("viewText")
         if extended:
             click("realtime")
-            p.wait_for_timeout(900)
+            p.wait_for_function(
+                "() => document.getElementById('play').dataset.mode === 'pause'"
+            )
+            p.wait_for_timeout(180)
             click("play")
             held = txt("count")
             p.wait_for_timeout(1600)
@@ -637,7 +668,7 @@ if __name__ == "__main__":
         "offline",
         "standalone",
     ]
-    with local(OUT / "site") as url:
+    with local(SITE) as url:
         for kind in targets:
             path = {
                 "proof": url + "proof.html",

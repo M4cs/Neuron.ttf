@@ -1,0 +1,181 @@
+id|family|kind|prompt|roles|actions|setting|visual_check
+001|leaps|anchor|a cow jumping over the moon|cow>moon|jump-over||Cow is airborne above a moon that is still visible.
+002|leaps|plain|a frog leaping over a log|frog>log|jump-over||A low log fits under the airborne frog.
+003|leaps|short|jumping rabbit|rabbit|jump||The feet clear the ground.
+004|leaps|scene|a dolphin jumps out of the ocean|dolphin|jump|ocean|A breach leaves the tail close to the water.
+005|leaps|compound|a kid in a yellow raincoat jumping in a puddle|kid>yellow:raincoat>puddle|wear+jump-in||A splash sits below the child's boots.
+006|leaps|challenge|a horse clears a fence, rider hanging on|horse>fence>rider|jump-over+ride||The rider stays on the horse during the jump.
+007|pursuit|plain|a cat chasing a mouse|cat>mouse|chase||Both face the same way with the cat behind.
+008|pursuit|natural|the dog runs after a red ball|dog>red:ball|chase||The ball is in front of the running dog.
+009|pursuit|short|a sprinting cheetah|cheetah|run||The cheetah stretches into a running pose.
+010|pursuit|scene|a horse galloping along the beach|horse|run|beach|Horse runs with visible shore behind it.
+011|pursuit|compound|a police car chasing a thief on a scooter|police-car>thief>scooter|chase+ride||The thief stays aboard the scooter ahead of the police car.
+012|pursuit|challenge|a small mouse being chased by a big cat|cat>mouse|chase||The larger cat chases the mouse, even though it was named second.
+013|vertical-motion|plain|a monkey climbing a tree|monkey>tree|climb||Its limbs touch the trunk above the ground.
+014|vertical-motion|natural|an apple falls off a tree|apple>tree|fall||Fruit is separated from but below the branches.
+015|vertical-motion|short|a flying pig|pig|fly||The pig is aloft.
+016|vertical-motion|scene|a bear climbing a ladder in the garden|bear>ladder|climb|garden|Bear overlaps the rungs with a garden behind.
+017|vertical-motion|compound|a sloth hanging from a branch holding a banana|sloth>branch>banana|hang+hold||The sloth hangs below the branch with a banana in reach.
+018|vertical-motion|challenge|a red balloon drifting up past a tall building|red:balloon>building|rise||Balloon floats beside the upper floors.
+019|two-wheels|anchor|a bear riding a bicycle|bear>bicycle|ride||Rider sits above the frame, between the wheels.
+020|two-wheels|natural|a fox pedals a bike|fox>bicycle|ride||Paws meet the pedals or handlebars.
+021|two-wheels|short|cycling penguin|penguin>bicycle|ride||A bicycle is implied by cycling.
+022|two-wheels|scene|a robot on a motorcycle in the desert|robot>motorcycle|ride|desert|Motorcycle is beneath the robot, on desert ground.
+023|two-wheels|compound|a panda wearing a helmet riding a green bike|panda>helmet>green:bicycle|wear+ride||Helmet is on the panda and the bike is green.
+024|two-wheels|challenge|a dog and a cat riding a tandem bicycle|dog>cat>bicycle|ride-together||Both riders share a single bicycle in a row.
+025|road|anchor|a blue toad driving a car|blue:toad>car|drive||Toad is inside the car with its head above the door.
+026|road|natural|a raccoon behind the wheel of a truck|raccoon>truck|drive||Raccoon is at the steering wheel in the cab.
+027|road|short|a robot driving|robot|drive||A suitable vehicle is inferred.
+028|road|scene|a grandma driving a bus in the city|grandma>bus|drive|city|The driver is framed by the bus window.
+029|road|compound|a dog in sunglasses driving a red convertible|dog>sunglasses>red:convertible|wear+drive||Glasses cover the eyes and the car is open.
+030|road|challenge|a cat is driving a taxi with a duck in the back seat|cat>taxi>duck|drive+passenger||Cat is the driver and duck is its passenger.
+031|air-and-sea|plain|a mouse flying an airplane|mouse>airplane|pilot||Mouse occupies the cockpit.
+032|air-and-sea|natural|a pirate steers a ship|pirate>ship|sail||Pirate is on deck or at the wheel.
+033|air-and-sea|short|a dragon piloting a spaceship|dragon>spaceship|pilot||Head is visible above or behind cockpit glass.
+034|air-and-sea|scene|a sailor rowing a boat on a lake|sailor>boat|row|lake|Oar or rowing posture is clear.
+035|air-and-sea|compound|a cat with a crown flying a hot air balloon|cat>crown>hot-air-balloon|wear+pilot||Crowned cat sits in the balloon basket.
+036|air-and-sea|challenge|a yellow submarine carrying a penguin underwater|yellow:submarine>penguin|carry-passenger|underwater|Penguin appears through the submarine's window.
+037|board-sports|anchor|a dog surfing|dog>surfboard|surf||Dog stands over a board with a wave nearby.
+038|board-sports|natural|a penguin catches a wave|penguin>surfboard|surf||The penguin is surfing a wave.
+039|board-sports|short|skateboarding dinosaur|dinosaur>skateboard|skateboard||Feet contact a wheeled board.
+040|board-sports|scene|a fox snowboarding down a mountain|fox>snowboard|snowboard|mountains|A single board rides a snowy slope.
+041|board-sports|compound|a rabbit wearing a hat on a red skateboard|rabbit>hat>red:skateboard|wear+skateboard||Hat sits on the head and red board under the feet.
+042|board-sports|challenge|a kid doing a kickflip over a bench|kid>skateboard>bench|kickflip+jump-over||The skateboard rotates between feet and bench.
+043|swimming|plain|a turtle swimming|turtle|swim||Body appears in water with fins extended.
+044|swimming|natural|a duck paddles across a pond|duck|swim|pond|Duck floats right on the waterline.
+045|swimming|short|diving penguin|penguin|dive||The penguin points into water below it.
+046|swimming|scene|a shark swimming under a boat in the ocean|shark>boat|swim+under|ocean|Boat is above the swimming shark.
+047|swimming|compound|a diver wearing goggles swimming with a dolphin|diver>goggles>dolphin|wear+swim-with||Goggles stay on diver as dolphin swims adjacent.
+048|swimming|challenge|a fish jumping through a hoop above the pool|fish>hoop|jump-through|pool|Fish intersects the hoop over water.
+049|ball-games|plain|a boy kicking a soccer ball|boy>soccer-ball|kick||Foot and ball are close together.
+050|ball-games|natural|a cat dribbles a basketball|cat>basketball|bounce||Basketball is between one paw and the ground.
+051|ball-games|short|a dog playing tennis|dog>tennis-racket|tennis||A racket is implied by the sport.
+052|ball-games|scene|a bear hitting a baseball in a stadium|bear>baseball|bat|stadium|Bat and ball meet in play.
+053|ball-games|compound|a goalie in a blue shirt catching a ball|goalie>blue:shirt>ball|wear+catch||Hands reach for the ball above a blue shirt.
+054|ball-games|challenge|a rabbit shoots a basketball into a hoop|rabbit>basketball>hoop|shoot-ball||Ball hangs on its way to or through a hoop.
+055|throw-and-catch|plain|a monkey throwing a banana|monkey>banana|throw||Banana flies away from extended hand.
+056|throw-and-catch|natural|a dog catches a frisbee|dog>frisbee|catch||Disc meets raised snout or paws.
+057|throw-and-catch|short|a juggling clown|clown|juggle||Several props form an arc over the hands.
+058|throw-and-catch|scene|a girl tossing a snowball in the park|girl>snowball|throw|park|A raised arm launches the snowball.
+059|throw-and-catch|compound|a dad throwing a ball to his son|dad>ball>son|throw-to||The ball travels between two people.
+060|throw-and-catch|challenge|a falling apple lands in a waiting basket|apple>basket|fall-into||The apple is above or just inside the open basket.
+061|balance|plain|a seal balancing a ball on its nose|seal>ball|balance||Ball touches the tip of the seal's nose.
+062|balance|natural|a bear walks a tightrope|bear>tightrope|balance-on||Bear is poised on a thin elevated line.
+063|balance|short|a panda doing a handstand|panda|handstand||Head is lower than the feet.
+064|balance|scene|a gymnast balancing on a beam in a gym|gymnast>beam|balance-on|gym|Feet align with a horizontal beam.
+065|balance|compound|a fox balancing a teacup on top of a book|fox>teacup>book|balance+on||The cup sits on the book above the fox.
+066|balance|challenge|a circus elephant on a ball spinning a plate|elephant>ball>plate|balance-on+spin||Elephant stands on ball beneath spinning plate.
+067|instruments|plain|a dragon playing guitar|dragon>guitar|play-guitar||Guitar lies across the chest with claws nearby.
+068|instruments|natural|a frog strums a ukulele|frog>ukulele|play-guitar||A small stringed instrument rests against the frog.
+069|instruments|short|a robot playing drums|robot>drums|play-drums||Drum kit is placed in front of the robot.
+070|instruments|scene|a penguin playing piano on a stage|penguin>piano|play-piano|stage|Keyboard faces performer on a stage.
+071|instruments|compound|a rabbit in a top hat playing the violin|rabbit>top-hat>violin|wear+play-violin||A hat is above the eyes with a violin up by the shoulder.
+072|instruments|challenge|a cat on drums and a dog on bass|cat>drums>dog>bass-guitar|play-drums+play-guitar||Two different musicians use separate instruments.
+073|performing|plain|a bird singing into a microphone|bird>microphone|sing||Microphone is next to the open beak.
+074|performing|natural|a fox dances under a disco ball|fox>disco-ball|dance+under||Disco ball hangs above dancing fox.
+075|performing|short|a dancing banana|banana|dance||Banana has a visibly playful dancing pose.
+076|performing|scene|a singer performing at a concert|singer|sing|concert|Singer has a microphone or musical gesture.
+077|performing|compound|a girl in a red dress dancing with a boy|girl>red:dress>boy|wear+dance-with||The pair are turned toward one another.
+078|performing|challenge|a ballerina twirling on one foot|ballerina|spin||Ballerina pivots with one leg raised.
+079|visual-arts|plain|a painter painting a flower|painter>flower|paint||Flower belongs in a picture near a painting tool.
+080|visual-arts|natural|a panda draws a heart|panda>heart|draw||The heart is a drawing beside a paw.
+081|visual-arts|short|a painting robot|robot|paint||A brush or canvas gives the sense of painting.
+082|visual-arts|scene|an artist sketching a tree in the park|artist>tree|draw|park|Artist draws the park tree using a sketchpad.
+083|visual-arts|compound|a fox holding a paintbrush beside an easel|fox>paintbrush>easel|hold+beside||Brush reaches the canvas beside the fox.
+084|visual-arts|challenge|a child making a snowman out of clay|child>snowman>clay|sculpt||Clay snowman is taking shape under the hands.
+085|books|plain|a fox reading a book|fox>book|read||Open book faces the fox below the eyes.
+086|books|natural|an owl writes a letter|owl>letter|write||Pen or quill points at a sheet of paper.
+087|books|short|a student studying|student|study||Study material is in front of the student.
+088|books|scene|a teacher writing on a blackboard in a classroom|teacher>blackboard|write|classroom|Chalk meets upright board.
+089|books|compound|a cat wearing glasses reading a newspaper|cat>glasses>newspaper|wear+read||Visible spectacles are above a folded paper.
+090|books|challenge|a mother reading a story to her daughter|mother>daughter|read-to||Both people face the open book.
+091|computers|plain|a robot typing on a laptop|robot>laptop|type||Robot is behind a keyboard with open display.
+092|computers|natural|a raccoon plays video games|raccoon|game||Console or controller gives the sense of playing.
+093|computers|short|a coding cat|cat|code||Computer appears with the cat.
+094|computers|scene|a boy playing an arcade machine in a mall|boy>arcade-machine|game|mall|Hands extend toward the machine controls.
+095|computers|compound|a dog with headphones gaming on a computer|dog>headphones>computer|wear+game||Headphones rest around ears during play.
+096|computers|challenge|two friends playing chess on a tablet|friend>friend>chess>tablet|play-chess||Both people face a chessboard on screen.
+097|cooking|anchor|a cat baking a cake|cat>cake|bake||Cake is being made with a baking tool or oven in view.
+098|cooking|natural|a chef flips a pancake|chef>pancake|flip-food||Pancake is airborne over a pan.
+099|cooking|short|a cooking bear|bear|cook||Cookware or a stove is in use.
+100|cooking|scene|a grandma making soup in the kitchen|grandma>soup|cook|kitchen|A bowl or pot sits in front of the cook.
+101|cooking|compound|a robot in a chef hat cooking pizza|robot>chef-hat>pizza|wear+cook||A chef hat and pizza are visible on opposite sides of the face.
+102|cooking|challenge|a kid pouring milk into a bowl of cereal|kid>milk>bowl>cereal|pour||Milk descends into an open bowl.
+103|eating|plain|a penguin eating pizza|penguin>pizza|eat||Pizza is up by its beak.
+104|eating|natural|the bunny nibbles a carrot|rabbit>carrot|eat||Carrot points toward the front teeth.
+105|eating|short|a thirsty dog drinking|dog|drink||A drink or bowl is inferable by the mouth.
+106|eating|scene|a panda sipping tea in a cafe|panda>tea|drink|cafe|Panda lifts a cup toward the mouth.
+107|eating|compound|a bear wearing a scarf eating ice cream|bear>scarf>ice-cream|wear+eat||Scarf rests below the face and dessert is nearby.
+108|eating|challenge|a squirrel sharing a sandwich with a duck|squirrel>sandwich>duck|share-food||Sandwich appears between two diners.
+109|housework|plain|a cat sweeping the floor|cat>broom|sweep||Broom is angled toward the floor.
+110|housework|natural|a robot washes the dishes|robot>dishes|wash||A plate and water or soap are present.
+111|housework|short|a vacuuming dog|dog>vacuum|vacuum||A recognizable vacuum is near the dog.
+112|housework|scene|a girl cleaning a window in a kitchen|girl>window|clean|kitchen|Hand reaches the window surface.
+113|housework|compound|a dad holding a basket full of laundry|dad>basket>laundry|hold+inside||Clothes sit in a basket he is carrying.
+114|housework|challenge|a bird hanging a blue sock on a clothesline|bird>blue:sock>clothesline|hang-up||Blue sock dangles from the line by the bird.
+115|repair|plain|a mechanic fixing a car|mechanic>car|repair||Mechanic is next to the car with a repair tool.
+116|repair|natural|a beaver builds a dam|beaver>dam|build||Beaver is moving a log or working on the dam.
+117|repair|short|a welding robot|robot|weld||Torch and sparks imply welding.
+118|repair|scene|a man repairing a bike in a garage|man>bicycle|repair|garage|Man works next to the bike.
+119|repair|compound|a bear using a hammer to fix a chair|bear>hammer>chair|hammer+repair||Hammer is in a paw near the chair.
+120|repair|challenge|a carpenter cutting a plank in half with a saw|carpenter>plank>saw|cut||Saw intersects the middle of a board.
+121|gardening|plain|a rabbit watering flowers|rabbit>flowers|water||Water reaches flowers from a can or hose.
+122|gardening|natural|a farmer plants a tree|farmer>tree|plant||A sapling is upright in freshly dug ground.
+123|gardening|short|a gardening gnome|gnome|garden||A garden tool and soil are in use.
+124|gardening|scene|a girl picking apples in an orchard|girl>apple|pick|orchard|Hand reaches the fruit on a tree.
+125|gardening|compound|a hedgehog with a straw hat digging a hole|hedgehog>straw-hat>hole|wear+dig||Hatted hedgehog is near a patch of dug earth.
+126|gardening|challenge|an elephant spraying a sunflower with its trunk|elephant>sunflower|water||Water arcs from trunk to sunflower.
+127|animal-care|plain|a child walking a dog|child>dog|walk-dog||A leash or joint walk connects both.
+128|animal-care|natural|a girl feeds a duck|girl>duck|feed||Food is offered near the duck's beak.
+129|animal-care|short|a boy petting a cat|boy>cat|pet||Hand rests on cat's head or back.
+130|animal-care|scene|a vet treating a kitten at a hospital|vet>kitten|treat|hospital|The kitten is within the vet's reach.
+131|animal-care|compound|a boy giving a carrot to a horse|boy>carrot>horse|feed||Carrot sits between hand and horse's mouth.
+132|animal-care|challenge|a puppy tugging on a man's shoelace|puppy>shoelace>man|pull||Puppy pulls a lace connected to the shoe.
+133|carrying|plain|a koala holding a heart|koala>heart|hold||Heart rests against the koala's chest.
+134|carrying|natural|a dog carries a stick in its mouth|dog>stick|carry-mouth||The stick meets the dog's muzzle.
+135|carrying|short|a weightlifter lifting weights|weightlifter>weights|lift||Arms support elevated weights.
+136|carrying|scene|a tourist dragging a suitcase through an airport|tourist>suitcase|pull|airport|Luggage trails the tourist on the floor.
+137|carrying|compound|a monkey wearing a red hat holding a balloon|monkey>red:hat>balloon|wear+hold||Hat and balloon are above the monkey's hands.
+138|carrying|challenge|a crane lowering a piano onto a truck|crane>piano>truck|lower-onto||Piano hangs over the truck bed.
+139|clothing|plain|a penguin wearing sunglasses|penguin>sunglasses|wear||The sunglasses go over the eyes.
+140|clothing|natural|a lion sports a golden crown|lion>gold:crown|wear||Crown sits on top of the lion's head.
+141|clothing|short|a dog in a top hat|dog>top-hat|wear||Tall hat is on the dog's head.
+142|clothing|scene|a fox with a scarf in the snow|fox>scarf|wear|snow|Scarf wraps the neck below the eyes.
+143|clothing|compound|a blue toad with a crown and sunglasses driving a red car|blue:toad>crown>sunglasses>red:car|wear+wear+drive||Both props belong to the driver.
+144|clothing|challenge|a child tying a red bow on a teddy bear|child>red:bow>teddy-bear|dress||Bow is on the bear.
+145|affection|plain|a bear hugging a rabbit|bear>rabbit|hug||Arms go around the smaller rabbit.
+146|affection|natural|a cat cuddles a teddy bear|cat>teddy-bear|hug||The two subjects touch near their torsos.
+147|affection|short|two kissing penguins|penguin>penguin|kiss||Two penguin beaks meet.
+148|affection|scene|a mother cradling her baby in a bedroom|mother>baby|cradle|bedroom|Baby is supported in the mother's arms.
+149|affection|compound|a cat in a hat hugging a dog|cat>hat>dog|wear+hug||The hatted cat's arms reach the dog.
+150|affection|challenge|a child reaching up to high-five a robot|child>robot|high-five||Raised hands meet above the child.
+151|exchange|plain|a girl giving a flower to a boy|girl>flower>boy|give||Flower bridges the giver and recipient.
+152|exchange|natural|a waiter serves a pizza|waiter>pizza|serve||Pizza is extended in front of the waiter.
+153|exchange|short|a dog fetching a newspaper|dog>newspaper|fetch||Newspaper is being brought back by the dog.
+154|exchange|scene|a mail carrier delivering a letter to a house|mail-carrier>letter|deliver|house|Letter is near the front door or mailbox.
+155|exchange|compound|a ghost offering a pumpkin to a witch|ghost>pumpkin>witch|give||Pumpkin is closer to the ghost's extended hands.
+156|exchange|challenge|a birthday gift is passed from a monkey to a panda|monkey>gift>panda|give||The monkey hands the gift toward the panda.
+157|sleep|plain|a cat sleeping on a bed|cat>bed|sleep-on||Cat rests above the mattress in a sleeping pose.
+158|sleep|natural|a dog dreams about a bone|dog>bone|dream||Bone floats over the sleeping dog.
+159|sleep|short|a sleeping owl|owl|sleep||Closed eyes or a clear sleeping pose is visible.
+160|sleep|scene|a bear napping under a tree in the forest|bear>tree|sleep+under|forest|The sleeping bear is low beneath tree cover.
+161|sleep|compound|a mouse in a teacup dreaming of cheese|mouse>teacup>cheese|inside+dream||Only cheese floats above the mouse's head.
+162|sleep|challenge|a rooster waking a farmer at sunrise|rooster>farmer|wake|sunrise|The crowing rooster faces a sleepy farmer.
+163|camera-and-phone|plain|a fox taking a picture with a camera|fox>camera|photograph||Camera is close to the fox's eyes.
+164|camera-and-phone|natural|a tourist photographs a castle|tourist>castle|photograph||Tourist aims a camera toward a visible castle.
+165|camera-and-phone|short|a cat on the phone|cat>phone|call||A phone rests against the side of the head.
+166|camera-and-phone|scene|a boy taking a selfie at the beach|boy>phone|selfie|beach|Arm holds camera facing the boy.
+167|camera-and-phone|compound|a penguin in a scarf talking on a phone|penguin>scarf>phone|wear+call||Phone is at face level above the scarf.
+168|camera-and-phone|challenge|a reporter interviewing a robot with a microphone|reporter>robot>microphone|interview||Microphone points at the robot.
+169|fantasy|plain|a dragon breathing fire|dragon>fire|breathe-fire||Flame emerges from the dragon's mouth.
+170|fantasy|natural|a wizard casts a spell|wizard|spell||Magic extends from a hand or wand.
+171|fantasy|short|a flying witch|witch|fly||Witch is airborne.
+172|fantasy|scene|a knight fighting a dragon at a castle|knight>dragon|fight|castle|Two opponents face each other.
+173|fantasy|compound|a princess wearing a crown riding a unicorn|princess>crown>unicorn|wear+ride||Crown stays on rider with unicorn beneath.
+174|fantasy|challenge|a magician pulling a rabbit out of a hat|magician>rabbit>hat|pull-out||Rabbit emerges from an open hat.
+175|ordinary-objects|plain|a key opening a lock|key>lock|unlock||Key reaches into a keyhole.
+176|ordinary-objects|natural|a teapot pours tea into a cup|teapot>tea>cup|pour||Tea runs between spout and open cup.
+177|ordinary-objects|short|a melting candle|candle|melt||An uneven top or dripping wax indicates melting.
+178|ordinary-objects|scene|a kite flying above a house by the sea|kite>house|fly+over|ocean|The kite is above the rooftop against a coastal sky.
+179|ordinary-objects|compound|a red umbrella sheltering a cat and a dog from the rain|red:umbrella>cat>dog|shelter|rain|Both animals fit under the red canopy.
+180|ordinary-objects|challenge|a pencil rolling off a desk into a trash can|pencil>desk>trash-can|fall-into||Pencil is between desk's edge and open trash can.

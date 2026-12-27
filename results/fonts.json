@@ -1,14 +1,20 @@
 {
   "xl": {
-    "bytes": 49964204,
-    "sha256": "d701e5ae73c53434313bdc6800ad69d8c397a056525536405de677dfd1ad4c72",
-    "glyphs": 49106,
-    "lookups": 4182
+    "bytes": 51782880,
+    "sha256": "614bad1e5aaee6cb3c0f7240b6759e4fb17318e895933af4067c30f4ca0e4fc8",
+    "glyphs": 51567,
+    "lookups": 3660
   },
   "hd": {
-    "bytes": 82183292,
-    "sha256": "c19693b1e546bdf5f1f9fea31bc62bcb56f607838a1a5949dd0137e0224b44d4",
-    "glyphs": 49956,
-    "lookups": 4784
+    "bytes": 69447104,
+    "sha256": "694caef4bce2302db2f5ba7f345369701769e0cee9dbbd4455a2456893208ddb",
+    "glyphs": 48465,
+    "lookups": 3884
+  },
+  "max": {
+    "bytes": 118341608,
+    "sha256": "dbd670626ab66af8bc562369532c8d7b10f570b566b7a878f9a31912c5a7c20e",
+    "glyphs": 55623,
+    "lookups": 4524
   }
 }

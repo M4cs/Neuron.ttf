@@ -53,10 +53,6 @@ h1{font-size:clamp(54px,5.4vw,78px);letter-spacing:-.085em;line-height:.97}
 /* Keep the OpenType glyph raster on whole pixels before reducing the
    text to the exact panel width. Large downscales make Chrome rerasterize
    each little square and can leave hairline gaps between adjacent cells. */
-/* Firefox antialiases each COLR square independently under fractional
-   scaling. Composite the line of glyphs at its native size first.
-   The tiny 3D transform moves an edge by less than 0.01 CSS px. */
-@supports (-moz-appearance:none){:root{--glyph-raster:perspective(100000px) rotateX(.01deg)}}
 #art,.preview pre{--cell:12px;position:absolute;top:0;left:0;overflow:hidden;white-space:pre;letter-spacing:0;color:white;user-select:none;font:calc(var(--rows)*var(--cell))/1 Neuron;font-feature-settings:'rlig' 1,'kern' 1;font-kerning:normal;transform-origin:top left;will-change:transform;width:calc(var(--cols)*var(--cell));height:calc(var(--rows)*var(--cell));transform:scale(tan(atan2(100cqw,calc(var(--cols)*var(--cell))))) var(--glyph-raster, )}
 @supports (width:round(up,10px,4px)){
  #art,.preview pre{--cell:round(up,calc(100cqw / var(--cols)),4px)}
@@ -331,7 +327,7 @@ dialog code{color:var(--darkAccent);font-size:14px;overflow-wrap:anywhere}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 
 /* Keep first and last pixel centers visible at phone widths. */
-#viewer{border-top-left-radius:min(.45vw,6px);border-top-right-radius:min(.45vw,6px)}
+#viewer{border-top-left-radius:2px;border-top-right-radius:2px}
 @media(min-width:921px) and (max-height:840px){
  header{padding-block:11px}
  .intro{padding-block:16px}
@@ -352,8 +348,8 @@ dialog code{color:var(--darkAccent);font-size:14px;overflow-wrap:anywhere}
  #literal{margin-bottom:9px}
  #prompt{min-height:63px}
 }
-@media(max-width:425px){
- #viewer{border-top-left-radius:1px;border-top-right-radius:1px}
+@media(max-width:680px){
+ #viewer{border-top-left-radius:0;border-top-right-radius:0}
 }
 @media(min-width:921px){
  .duet .panel{padding:clamp(16px,1.45vw,22px);gap:12px}
@@ -448,6 +444,14 @@ dialog code{color:var(--darkAccent);font-size:14px;overflow-wrap:anywhere}
 
 .suggestion{display:inline-block;text-decoration:underline;text-underline-offset:3px;color:#9d2d10;font-size:inherit;padding:0 2px;font-weight:700}
 .suggestion:hover{color:var(--ink)}
+#verbHints{display:flex;gap:5px;align-items:center;flex-wrap:wrap;margin:6px 0 2px}
+#verbHints small{font-size:12px;color:var(--low);overflow-wrap:anywhere}
+#verbHints button{background:#f8f5ed;border:1px solid #c5bfb4;border-radius:6px;color:var(--ink);padding:5px 8px;min-height:28px;font-size:12px;font-weight:650;line-height:1.15}
+#verbHints button:hover{border-color:var(--darkAccent);color:var(--darkAccent);background:#fff2eb}
+@media(max-width:520px),(pointer:coarse){
+ #verbHints small{width:100%}
+ #verbHints button{min-height:36px;font-size:13px}
+}
 
 
 .reading{display:flex;align-items:start;justify-content:space-between;gap:5px}
@@ -477,6 +481,20 @@ dialog code{color:var(--darkAccent);font-size:14px;overflow-wrap:anywhere}
 .trio .choices.three button{min-height:45px}
 .trio .choices.three button small{font-size:10px}
 .trio .choices.three button b{font-size:14px}
+.quad .choices.offerFourth button:is([data-slot^=r],.addFourth){grid-column:span 2}
+.quad .choices.offerFourth .addFourth{padding-inline:3px;justify-content:center;font-size:13px}
+.quad .choices.three.four{grid-template-columns:repeat(12,minmax(0,1fr))}
+.quad .choices.four button:is([data-slot^=o],[data-slot^=c]){grid-column:span 3;padding-inline:7px}
+.quad .choices.four button:is([data-slot^=r],[data-slot=s],[data-slot=l],[data-slot=f]){grid-column:span 4}
+.quad .choices.four button:is([data-slot^=o],[data-slot^=c]) svg{display:none}
+.quad .choices.four button:is([data-slot^=o],[data-slot^=c]) b{font-size:13px}
+.quad .choices.four button:is([data-slot^=o],[data-slot^=c]) small{font-size:9.5px}
+.quad .choices.offerFourth button[data-slot^=r] svg,.quad .choices.four button[data-slot^=r] svg{display:none}
+@media(max-width:405px),(min-width:921px) and (max-width:1110px){
+ .quad .choices.four button:is([data-slot^=o],[data-slot^=c]){grid-column:span 6;min-height:39px;padding-block:4px}
+ .quad .choices.four button:is([data-slot^=o],[data-slot^=c]) svg{display:block}
+ .quad .choices.four button[data-slot^=r]{padding-inline:6px}
+}
 @media(max-width:1150px){
  .trio .choices.three button:is([data-slot^=o],[data-slot^=c]) svg{display:none}
 }
@@ -573,3 +591,154 @@ dialog code{color:var(--darkAccent);font-size:14px;overflow-wrap:anywhere}
  .lenses .choices button:is([data-slot=s],[data-slot=l],[data-slot=f]) svg{display:none}
  .lenses .choices button:is([data-slot=s],[data-slot=l],[data-slot=f]) b{font-size:13px}
 }
+
+/* Max uses one visible text run. Zoom only changes its CSS transform. */
+.fixture{font:500 12px/1.5 var(--mono);color:var(--darkAccent);padding-top:9px}
+.quad.lenses .choices.three.four button:is([data-slot=s],[data-slot=l],[data-slot=f]){grid-column:span 4}
+.sizePicker{margin-left:auto;display:flex;align-items:center;gap:14px}
+.sizeTitle{font-size:14px;line-height:1.1;font-weight:650;letter-spacing:-.025em}
+.sizes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;border-radius:12px;background:#e7e4dc;padding:4px;gap:3px}
+.sizes>*{position:relative;padding:9px 17px;border-radius:8px;display:grid;align-items:baseline;justify-content:center;text-align:center;grid-template-columns:auto auto;gap:5px 7px;line-height:1}
+.sizes b{font-size:15px;font-weight:690;letter-spacing:-.035em}
+.sizes span span,.sizes a span,.sizes small{font:500 11px/1.12 var(--mono);white-space:nowrap}
+.sizes small{grid-column:span 2;font-size:10px;color:#575750;text-align:center}
+.sizes a{color:#474741}
+.sizes a:hover{background:#f5f3eb;color:var(--ink)}
+.currentSize{background:var(--paper);color:var(--ink);box-shadow:0 1px 3px #14130e23}
+.currentSize b{color:var(--darkAccent)}
+@media(max-width:1250px){
+  .intro:has(.sizePicker) p{display:none}
+}
+@media(max-width:920px){
+  .sizeTitle{display:none}
+  .sizes>*{padding:8px 12px}
+}
+@media(max-width:775px){
+  .intro:has(.sizePicker){gap:10px}
+  .sizes>*{padding-inline:9px;gap:5px}
+  .sizes b{font-size:14px}
+  .sizes span span,.sizes a span{font-size:10px}
+}
+@media(max-width:660px){
+  .intro:has(.sizePicker){padding-block:14px;gap:12px}
+  .sizePicker,.sizes{width:100%}
+  .sizes{padding:3px}
+  .sizes>*{padding:8px 5px;gap:4px}
+  .sizes small{font-size:10px}
+}
+@media(max-width:355px){
+  .sizes>*{padding-inline:3px}
+  .sizes small,.sizes a span,.sizes span span{font-size:9px}
+  .sizes b{font-size:13px}
+}
+.visuallyHidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#projection{position:absolute;inset:0}
+#projection.strip{will-change:transform}
+#stage.preparing:after{content:'Preparing replay…';position:absolute;inset:auto 0 0;margin:14px auto;width:fit-content;background:#14172b;color:#fff;padding:10px 14px;border-radius:8px;font:500 12px/1.2 var(--mono);pointer-events:none;box-shadow:0 1px 4px #0002}
+#replayToggle{display:flex;gap:8px;align-items:center;font-size:14px;font-weight:630;cursor:pointer;margin:14px 0}
+#singlePass{appearance:auto;accent-color:var(--darkAccent);width:17px;height:17px;cursor:pointer}
+#art.waiting{display:none}
+#loader{flex-direction:column;gap:8px}
+#loader>span{display:flex;align-items:center;justify-content:center;gap:10px}
+#loader small{max-width:38ch;color:#d3d7e2;font-size:12px}
+#timing{font:500 11px/1 var(--mono);color:#c8cce1;font-variant-numeric:tabular-nums}
+.playOptions{display:flex;align-items:center;gap:12px;color:#d1d5df;font-size:12px;line-height:1.35}
+.playOptions b{color:#fff;font-weight:640}
+#pace{font:600 13px/1.25 Grotesk,system-ui,sans-serif;border:1px solid #606780;border-radius:6px;color:#fffefa;background:#202639;min-height:31px;cursor:pointer;padding:4px 6px}
+#pace:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#viewer:fullscreen #stage{width:min(100vw,calc((100dvh - 175px)*var(--cols)/var(--rows)))}
+@container player (max-width:525px){
+ .playOptions{gap:9px;font-size:11px}
+ #pace{font-size:12px;min-height:34px;padding:4px}
+}
+@container player (max-width:335px){
+ .playOptions{font-size:10.5px}
+ #pace{font-size:11px}
+}
+.tools #finish{color:#ffac90}
+.tools button[aria-pressed=true]{background:#f7f5ee;color:#14172b}
+.zoomed #art{--cell:24px;transform:translate3d(var(--pan-x),var(--pan-y),0) scale(calc(2 * tan(atan2(100cqw,calc(var(--cols)*var(--cell)))))) var(--glyph-raster, )}
+@supports (width:round(up,10px,4px)){
+ .zoomed #art{--cell:round(up,calc(200cqw / var(--cols)),4px)}
+}
+/* Keep the 3:2 viewport on whole pixels on narrow screens. */
+@supports (width:round(down,100%,3px)){
+ #viewer:not(:fullscreen){width:round(down,100%,3px)}
+}
+/* Firefox otherwise resamples the individual squares at fractional
+   sizes. A nearly flat perspective rasterizes the entire text first. */
+@supports (-moz-appearance:none){
+ :root{--glyph-raster:perspective(100000px) rotateX(.01deg)}
+}
+.zoomed #stage{cursor:grab;touch-action:none}
+.zoomed #stage.dragging{cursor:grabbing}
+.zoomed #stage:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.card{min-height:90px}
+.cardCaption{height:100%;align-items:start;padding:16px}
+.cardCaption span{flex:1}
+.cardCaption small{color:var(--darkAccent);font-size:12px}
+.card:hover .cardCaption svg{color:var(--darkAccent)}
+@container player (max-width:625px){
+ #timing{display:none}
+ .tools{gap:1px}
+ .tools button{padding-inline:7px}
+ .tools button>span:not(.asImage,.asText,.normal,.expanded),.tools button>span>span{display:none}
+ .tools #zoom span{display:block;font-size:11px}
+ .tools #zoom svg{display:none}
+}
+@container player (max-width:425px){
+ .seg button{font-size:12px;padding-inline:8px}
+ .seg button svg{display:none}
+ .tools button{padding-inline:6px;min-width:30px}
+ .transportHead{gap:3px}
+}
+@container player (max-width:315px){
+ .transport{padding-inline:6px}
+ .seg button{padding-inline:5px;font-size:11px}
+ .tools button{padding-inline:4px;min-width:26px}
+}
+@media(max-width:480px){
+ .cards{grid-template-columns:minmax(0,1fr)}
+ .card{min-height:54px}
+ .cardCaption{align-items:center;font-size:14px;padding:12px}
+}
+
+/* Action phrases and inferred links can span several words. Wrap them
+   inside their own controls, including three-column phone layouts. */
+.choices button b,.choices button small{max-width:100%}
+.choices button:is([data-slot^=r],[data-slot^=o],[data-slot=s],[data-slot=f]) b{
+ white-space:normal;overflow-wrap:anywhere;text-overflow:clip;line-height:1.2
+}
+#wordToggle{height:30px;min-width:30px}
+.dictRow i{overflow-wrap:anywhere}
+@media(max-width:520px),(pointer:coarse){
+ .smallBtn,#language,.filters button{min-height:36px}
+ .filters button{min-width:34px}
+ #wordToggle{height:36px;min-width:36px;border:1px solid var(--line);margin:0}
+ #wordToggle svg{width:18px;height:18px}
+ .choices button small{white-space:normal;line-height:1.15}
+ .wordmark,footer a{min-height:34px}
+ .dictRow{min-height:46px}
+ .suggestion{min-height:32px}
+ #source{height:clamp(130px,35dvh,325px)}
+ #editor output{font-size:12px}
+ #editor p{overflow-wrap:anywhere}
+}
+@container player (max-width:625px){
+ .tools button{min-width:36px;height:36px;padding-inline:6px}
+ .seg button{height:36px}
+ .many #back,.many #next{min-width:34px}
+ .many #seek{height:32px}
+ .many #seekWrap:before{top:21px}
+ .many #play{min-height:38px;min-width:38px}
+ #pace{min-height:36px}
+}
+@container player (max-width:315px){
+ .tools button{min-width:34px;padding-inline:4px}
+ .many #back,.many #next{min-width:32px}
+}
+@container player (max-width:280px){
+ .transportHead{flex-wrap:wrap}
+ .tools{margin-left:auto}
+}
+

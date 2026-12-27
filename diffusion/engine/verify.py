@@ -36,7 +36,7 @@ def compare(phrase,o=0,s=0,style=None,key=5218,noise=tape,allsteps=False,layout=
         i=len(m['subjects'])+voc['colors'].index(hue) if hue in voc['colors'] else obj
         inks=meta['banks'][b_index].split()+meta['ramps'][i].split()
         return np.array([meta['colors']['#'+hex] for hex in inks])
-    vals=np.stack([palette(v,hues[j]) for j,v in enumerate(objects)])
+    vals=np.stack([palette(v,hues[j]) for j,v in enumerate(portrait(objects,layout))])
     if framing is None:framing=voc.get('cameraSeeds',[0]*100)[key%100]
     side=visible(o,layout,framing)[1]
     seq=list(sample(o,s,key,noise=noise,layout=layout,framing=framing))

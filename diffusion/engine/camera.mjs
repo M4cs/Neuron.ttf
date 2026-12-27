@@ -19,12 +19,43 @@ export const cameras=[
  lens('High left','high left shot',469,480),lens('High right','high right shot',531,480),
  lens('Low left','low left shot',469,520),lens('Low right','low right shot',531,520)
 ]
+// A group camera repeats the whole foreground in a single setting.
+// The projection and stochastic sampler still run at every output site.
+// Quantities two and three use real slots, so e.g. two drivers can share
+// one vehicle. Larger counts occupy a single shared composition.
+const amounts=['four','five','six','seven','eight','nine','ten','eleven','twelve']
+for(const [i,word] of amounts.entries()){
+ const count=i+4,columns=count<=4?2:count<=6||count===9?3:4
+ const rows=Math.ceil(count/columns),per=Math.ceil(count/rows)
+ const scale=Math.floor(Math.min(1000/per,980/rows))
+ const tiles=[]
+ for(let j=0;j<rows;j++){
+    const size=Math.ceil((count-tiles.length)/(rows-j))
+    for(let p=0;p<size;p++)tiles.push([Math.round(500+(2*p+1-size)*scale/2),Math.round((2*j+1)*500/rows),scale])
+ }
+ const aliases=count===4?'|quartet of|a quartet of|four of':count===6?'|half a dozen|a half dozen|six of':count===12?'|dozen|a dozen|one dozen|a dozen of':''
+ const terms=[word,count,'group of '+word,'a group of '+word,'a group of '+count,'team of '+word,word+' little'].join('|')
+ cameras.push({...lens('Group of '+count,terms+aliases),tiles})
+}
+// A prefix such as "two flying pigs" repeats the actor together with
+// its wings. These two lenses are compiler targets, not standalone
+// dictionary words. "Two pigs in a car" still uses separate subjects.
+cameras.push({...lens('Group of 2',''),tiles:[[250,500,500],[750,500,500]]},
+             {...lens('Group of 3',''),tiles:[[250,250,492],[750,250,492],[500,750,492]]})
 // Retain the reference framing at seed 5218. Use small translations
 // without rescaling to preserve the fine edges of the model's output.
 const auto=[0,10,11,12,13,14,15,16,17]
 export const cameraSeeds=Array.from({length:100},(_,i)=>auto[((i+81)*17)%auto.length])
-export function cameraMap(w,h,{box:[cx,cy,scale,fx,fy,tilt]}){
+export function cameraMap(w,h,{box:[cx,cy,scale,fx,fy,tilt],tiles}){
  return Array.from({length:w*h},(_,i)=>{
+    if(tiles){
+       for(const [tx,ty,k] of tiles){
+          const u=w/2+Math.floor((i%w*1000+500-tx*w)/k)
+          const v=h/2+Math.floor((Math.floor(i/w)*1000+500-ty*h)/k)
+          if(u>=0&&v>=0&&u<w&&v<h)return v*w+u
+       }
+       return 0
+    }
     const dx=i%w*1000+500-cx*w,dy=Math.floor(i/w)*1000+500-cy*h
     const x=w/2+Math.floor(fx*(dx*1000+tilt*dy)/(scale*1000))
     const y=h/2+Math.floor(fy*dy/scale)
