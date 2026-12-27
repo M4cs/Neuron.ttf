@@ -1,0 +1,206 @@
+# Design neighbor | maximum number of WordNet parent traversals | root nouns
+# Biological families. Most animal labels have their own more specific roots.
+mouse|4|rodent|murine|shrew
+bear|3|bear
+rabbit|3|lagomorph|hare
+ferret|3|musteline mammal|weasel
+deer|4|antelope|deer
+cow|2|bovine
+dog|3|dog|hunting dog
+cat|3|feline
+fox|3|fox
+wolf|3|wolf
+kangaroo|3|marsupial
+monkey|4|monkey|anthropoid ape|marmoset
+horse|4|equine|pony|horse
+goat|3|goat|ibex
+pig|3|swine|hog
+bird|6|bird|passerine|songbird|perching bird|nonpasserine bird
+owl|3|owl
+falcon|4|bird of prey|hawk
+crane-bird|4|wading bird|stork
+duck|4|waterfowl|aquatic bird
+goose|2|goose
+eagle|3|eagle
+chicken|3|fowl
+seagull|4|seabird|gull
+fish|6|fish|bony fish|freshwater fish|teleost fish
+tropical-fish|4|percoid fish
+shark|3|shark
+whale|3|whale|cetacean
+manta-ray|2|cartilaginous fish
+crab|4|crustacean|crab|decapod crustacean
+shrimp|3|prawn
+jellyfish|3|jellyfish
+snail|4|gastropod
+scallop|3|bivalve|mollusk
+octopus|2|cephalopod
+seal|3|pinniped mammal
+beetle|5|beetle
+butterfly|4|butterfly|moth|lepidopterous insect
+bug|5|insect|arthropod|larva
+fly|4|fly|dipterous insect
+honeybee|4|wasp|bee|hornet
+spider|3|spider|arachnid
+frog|3|frog
+lizard|5|reptile|lizard|salamander
+snake|4|snake
+turtle|3|turtle|tortoise
+sauropod|4|dinosaur
+t-rex|3|theropod
+worm|4|worm
+microbe|3|microorganism|bacterium
+# Generic woody and herbaceous silhouettes
+deciduous-tree|5|tree|fruit tree|angiospermous tree
+evergreen-tree|5|conifer|gymnospermous tree|evergreen
+potted-plant|4|shrub|houseplant
+climbing-vine|4|vine
+leaf-fluttering-in-wind|2|leaf
+seedling|2|seedling|sapling|sprout
+herb|4|herbaceous plant|herb|grass
+mushroom|3|mushroom|fungus
+daisy|4|wildflower|flower|flowering plant
+fern|4|fern
+cactus|3|cactus|succulent
+palm-tree|4|palm tree
+lily|4|liliaceous plant|lily
+apple-tree|2|apple tree
+rose|3|rosebush
+tulip|3|tulip
+dandelion|2
+# Food, treats, beverages
+raspberry|2|berry
+orange-slice|3|citrus|citrus fruit
+red-apple|2|edible fruit|pome
+carrot|3|root vegetable
+tomato|2|vegetable
+lettuce|3|salad green
+pot-of-food|2|soup|meal
+spaghetti|3|pasta
+custard|3|pudding
+pie|2|pastry
+bread|3|bread|breadstuff
+cut-of-meat|3|meat
+hot-dog|3|sausage
+cheese-wedge|3|cheese
+cookie|3|biscuit|cookie
+shortcake|3|cake|dessert
+candy|3|confectionery|candy
+milkshake|3|milkshake
+hot-beverage|2|coffee
+tumbler-glass|2|beverage|soft drink
+whiskey|4|liquor|hard liquor|alcoholic beverage
+wine-bottle|3|wine
+beer-mug|3|beer|ale
+cocktail-glass|2|cocktail
+# Homes and artifacts
+house|3|dwelling|residence|house
+apartment|3|apartment|apartment building
+shopfront|3|shop|retail store
+skyscraper|2|high rise
+s.room|3|room
+s.cafe|3|restaurant|eatery
+s.library|2|library
+church|3|church building
+s.temple|2|temple
+castle|2|castle
+s.road|3|road|thoroughfare
+s.bridge|3|bridge
+s.harbor|3|seaport
+ferry|3|boat
+sailboat|3|sailing vessel
+ship|3|ship|warship
+automobile|3|car|motor vehicle
+articulated-lorry|3|truck
+train|3|railway car|train
+airplane|3|aircraft|heavier than air craft
+motorcycle|2|motorcycle
+bicycle|2|bicycle
+balloon|2|balloon
+rocket|2|spacecraft
+hammer-and-wrench|3|tool|hand tool|tool kit
+kitchen-knife|2|cutlery|knife
+fork-and-knife|3|eating utensil
+pot-of-food|2|cooking utensil|pot
+tumbler-glass|2|drinking vessel
+bottle-with-popping-cork|2|bottle
+bed|3|bed|bedstead
+chair|3|chair
+couch-and-lamp|3|sofa|couch
+s.room|2
+door|3|door
+window|2|window
+jar|3|jar|vase
+handbag|3|bag|handbag|purse
+running-shoe|3|shoe
+top-hat|3|hat|headdress
+coat|3|coat|jacket
+dress|2|dress|gown
+t-shirt|3|shirt
+watch|2|watch|timepiece
+pen|3|pen|writing implement
+open-book|3|book
+page-facing-up|2|document|publication
+desktop-computer|2|digital computer
+microchip|2|integrated circuit
+telephone|2|telephone
+camera|2|camera
+radio|2|radio receiver
+light-bulb|2|lamp|light source
+musical-notes|3|musical instrument
+violin|3|stringed instrument
+trumpet|3|brass instrument
+clarinet|3|woodwind
+drum|3|percussion instrument
+grand-piano|3|keyboard instrument
+soccer-ball|2|ball
+# Locations and phenomena
+s.city|3|city|urban area|metropolis
+s.village|3|town|village
+s.park|2|park
+s.farm|3|farm
+s.meadow|3|grassland|meadow|plain
+s.forest|3|forest|woodland
+s.jungle|2|rain forest
+s.lake|3|river|watercourse|lake
+s.ocean|3|body of water|sea|ocean
+s.beach|3|shore|beach|coast
+s.islands|2|island
+s.desert|2|desert
+s.swamp|3|wetland|swamp|marsh
+s.canyon|3|valley|ravine|gorge
+s.mountains|3|mountain|hill
+s.cave|2|cave
+s.space|3|celestial body
+s.snow|2|glacier
+ringed-planet|3|planet
+rock|2|rock|stone
+w.storm|2|storm
+w.rain|2|rain
+w.fog|2|fog
+w.snow|2|snow
+# Role families, avoiding indiscriminate mappings from named people
+health-worker|3|physician|medical practitioner|nurse|doctor|therapist
+scientist|3|scientist|researcher|biologist|chemist|physicist
+technologist|3|programmer|engineer|technician
+teacher|3|teacher|educator|professor
+student|2|student
+office-worker|3|businessperson|banker|executive
+police-officer|2|policeman|lawman
+judge|2|judge
+cook|3|cook|chef|baker
+mechanic|2|mechanic|repairman
+construction-worker|2|carpenter
+artist|3|artist|painter|illustrator|designer
+singer|3|singer|musician
+pilot|2|pilot
+soldier|3|soldier|military officer
+guard|2|guard
+farmer|3|farmer
+person|2|author|writer|poet|athlete|visitor|rider|spectator
+person-mage|2|sorcerer
+person-fairy|2|fairy
+princess|2|princess
+king|2|king|monarch
+monk|2|monk
+person-superhero|2|hero

@@ -1,0 +1,16 @@
+* text=auto eol=lf
+*.npz binary
+*.bin binary
+*.u8 binary
+*.i8 binary
+*.i16 binary
+*.zip binary
+*.tgz binary
+*.woff2 binary
+*.ttf binary
+# Exact source bytes are inputs to the compiler.
+*.json -text whitespace=cr-at-eol
+**/noise.txt -text
+**/*LICENSE.txt -text -whitespace
+diffusion/web/licenses.txt -text -whitespace
+*.blood -text whitespace=cr-at-eol

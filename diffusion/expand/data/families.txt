@@ -1,0 +1,622 @@
+# Hand-audited prompt vocabulary. Format uses a literal first token followed by
+# pipe-separated aliases. A tilde asks for a visual approximation. The catalogue
+# never adds style words or communication verbs as freestanding objects.
+# Artificial intelligence, computers and tools
+robot|ai robot|cute robot|robot friend|robotic friend|robo|droid|robot face|helper robot|machine man|humanoid robot|robot head|robot buddy|service robot|tin robot|toy robot|android robot|chat bot|chatbot|robotic assistant|assistant bot
+~robot|artificial intelligence|virtual assistant|ai agent|ai assistant|ai companion|chat assistant|software agent|agentic ai|android|automaton|humanoid|bipedal robot|sentient machine|machine intelligence|synthetic being|mech|mecha|combat robot|giant robot|roboticist bot|personal assistant|rover bot|friendly machine|bot assistant|ai chatbot|ai tool|llm|language model|ai model|transformer model|machine learning model|large language model
+~ai-chip|ai processor|npu|neural network|deep learning|neural net|neural engine|neural processor|neural processing unit|machine learning|diffusion model|vision model|generative model|artificial neural network|training hardware|inference chip|ml model|neuron|neurons|tpu|compute module|microprocessor|logic chip|tensor processor|accelerator chip
+microchip|central processing unit|semiconductor chip|silicon chip|chipset|circuit chip|ic chip
+~motherboard|electronics|electronics board|integrated electronics|breadboard|microcontroller|logic board|single board computer|development board|mainboard|computer parts|circuitry|circuit|computer hardware|silicon wafer|raspberry computer
+~graphics-card|graphics processor|graphics processing unit|gaming gpu|video adapter|display adapter|graphics adapter|gpu card|graphics hardware
+~server|cloud server|computer server|rack server|server farm|server stack|database server|web server|network server|server room|cloud computing|cloud storage|database|data warehouse|data storage|mainframe|cluster computer|network rack|supercomputer|network switch|network storage|data server
+~desktop-computer|desktop pc|computer monitor|flat screen monitor|monitor screen|gaming computer|computer setup|office computer|computer workstation|gaming setup|dev setup|desktop setup|command line|computer display|computer screen|display screen|software|os desktop|website|web app|website screen|web browser|computer program|office pc|unix computer
+~retro-computer|classic computer|classic pc|old pc|old terminal|computer terminal|terminal window|terminal screen|early computer|eight bit computer|retro machine|legacy pc|vintage pc|text terminal|mainframe terminal|crt|retro monitor
+~laptop|notebook pc|portable computer|work laptop|coding laptop|laptop computer|clamshell computer|netbook|ultrabook|programming|coding|source code|software development|computer code|python code|code editor|terminal app|terminal emulator
+~keyboard|mechanical keyboard|keycap|keypad|gaming keyboard|typewriter|computer keyboard|qwerty keyboard|tenkeyless keyboard
+~computer-mouse|gaming mouse|wireless mouse|mouse pointer|cursor
+~mobile-phone|android phone|cellular telephone|mobile device|mobile telephone|smart phone|touch screen phone|touchscreen phone|phone screen|telephone screen|cellular phone|phone app|mobile app
+~tablet|tablet pc|e reader|ebook reader|e book reader|slate computer|graphics tablet|drawing pad|touchscreen|touch screen|digital sketchbook
+~camera|digital camera|photo camera|camera body|camera gear|photography equipment|action camera|telephoto lens
+~movie-camera|cinema camera|film reel camera|video recorder
+~security-camera|cctv camera|surveillance system|street camera|motion camera|video surveillance
+~drone|delivery drone|camera drone|aerial drone|uav|flying drone|quadrotor|flying robot|quadcopter drone|robot drone
+~game-console|gaming machine|video games system|gaming system|console system|retro console|games console|console gaming|home console|game system|gaming console
+~handheld-console|portable game console|handheld game|portable gaming console|handheld gaming console|pocket game|retro handheld game|hand held console|hand held game
+~game-controller|controller pad|joystick controller|wireless controller|joypad|gamepad controller|console gamepad|dual stick controller|game controls
+~arcade-machine|arcade game machine|coin operated machine|arcade console|old arcade machine|arcade system|pinball machine|pinball
+~joystick|control stick|flight stick
+~memory-stick|ram stick|memory module|desktop memory
+~usb-stick|flash memory|usb flash drive|external drive|usb key|usb memory stick|memory drive|pen drive
+~hard-drive|disk drive|hard disk drive|external hard drive|disk storage|computer storage
+~router|wireless router|wifi modem|wireless modem|internet router|wireless network|network hub|wi fi router|internet connection
+~smartwatch|smart watch|activity tracker|fitness watch|wrist computer
+~vr-headset|mixed reality headset|head mounted display|virtual reality goggles|ar glasses|augmented reality glasses|vr helmet|vr visor|virtual reality helmet
+~headphone|head phones|noise cancelling headphones|gaming headset|music headphones|headset with mic|over ear headphones
+~earbuds|ear pieces|wireless headphones|earbud|ear pod|ear pods|in ear headphones|bluetooth earbuds
+~power-bank|battery pack|portable battery|external battery|charger pack
+~charger|usb charger|phone charger|power adapter|power adaptor|ac adapter|charging block
+~electric-plug|power cord|power cable|power plug|electric cable|electrical plug|plug socket|electrical outlet|extension cord
+~solar-panel|solar power|solar array|solar panels|solar battery|solar energy
+~gear|gears|gear wheel|machine mechanism|machinery|machine part|clockwork|mechanical cog|sprocket
+~hammer-and-wrench|tool|tool kit|hand tools|mechanical tools|repair tools|work tools|construction tools|tools|hardware tools|crossed tools
+~hammer|mallet|ball peen hammer|claw hammer|sledgehammer|sledge hammer|gavel|wooden mallet
+~axe|lumberjack axe|wood axe|axe head|fire axe|hand axe|tomahawk
+~pick|pick axe|mining pick|mining tool
+~wrench|spanner|socket wrench|monkey wrench|adjustable wrench|pipe wrench|adjustable spanner
+~screwdriver|screw driver|phillips screwdriver|flathead screwdriver|power drill|cordless drill|drill
+~nut-and-bolt|screw|bolt|hardware|metal nut|fastener|metal screw|nail|metal bolt
+~toolbox|tool case|tool chest|tool box|equipment box|repair kit
+~carpentry-saw|hand saw|wood saw|hacksaw|saw blade|sawing tool
+~ladder|stepladder|step ladder|wooden ladder|rope ladder
+~clamp|vice|vise|bench vise|c clamp|g clamp
+~scissors|shears|snips|garden shears|pair of scissors
+~straight-ruler|ruler|yardstick|measuring stick|measuring tape|tape measure
+~magnifying-glass-tilted-left|search icon|hand lens|loupe|magnifying lens|looking glass
+~light-bulb|electric bulb|idea icon|bright idea|lamp|desk lamp|reading lamp|light fixture|glowing bulb|lighting bulb|light source icon|lightbulb
+~microscope|laboratory microscope|electron microscope|scientific instrument
+~telescope|spyglass|astronomical telescope|observatory telescope|refractor
+~alembic|science experiment|chemistry set|flask|beaker|chemistry flask|glass flask|distillation flask|lab flask|chemistry equipment
+~test-tube|sample tube|vial|lab tube|chemical vial|chemical|chemistry|laboratory equipment
+~stethoscope|medical equipment|doctor tools|heart monitor
+~adhesive-bandage|bandage|first aid|first aid kit|plaster|adhesive plaster
+# Occupations and people. Broad professions use the same learned role.
+technologist|software engineer|computer programmer|computer scientist|software developer|software coder|programmer|coder|web developer|developer|game developer|app developer|full stack developer|backend engineer|frontend engineer|computer engineer|tech worker
+~technologist|engineer|techie|data scientist|ai engineer|ml engineer|machine learning engineer|architect|computer expert|engineer at a computer|web designer|technician|information technology worker|it worker|hacker|computer hacker|cyber expert|security engineer|mathematician|inventor|laptop user|computer user|systems engineer|software architect|data analyst|computer nerd|geek|computer geek|gamer|streamer
+~man-scientist|male scientist|mad scientist|lab scientist|scientist guy
+~woman-scientist|female scientist|scientist woman
+scientist|research scientist|researcher|lab worker|laboratory scientist
+~scientist|physicist|chemist|biologist|astronomer|research assistant|botanist|zoologist|naturalist|geologist|physician scientist|astrophysicist|scientific researcher|laboratory assistant|philosopher|space scientist|alchemist
+artist|painter|visual artist|fine artist|portrait painter
+~artist|designer|graphic designer|creative director|art director|illustrator|muralist|cartoonist|sculptor|animator|digital artist|pixel artist|tattoo artist|artisan|craftsman|craftsperson|street artist
+~singer|vocalist|pop singer|opera singer|opera star|singing person|pop star|rock star|rockstar|musician|rapper|performer|composer|karaoke singer|vocal artist|band member|blues singer|entertainer|singer songwriter|superstar
+~man-singer|guitarist|rock guitarist|rock musician|rocker|male singer
+~woman-singer|female singer|pop diva|singer woman
+~woman-dancing|ballerina|ballet dancer|female dancer|flamenco dancer|dancing woman
+~man-dancing|male dancer|dancing man|disco dancer
+~cook|chef|pastry chef|head chef|culinary artist|baker|pizza chef|sushi chef|barista|restaurant cook|kitchen worker|food vendor|bartender|server waiter|waiter|waitress
+~farmer|rancher|farmhand|gardener|groundskeeper|farm worker|florist|beekeeper|grower
+firefighter|fireman|firewoman|fire fighter|fire rescue worker|fire crew
+~police-officer|policeman|policewoman|cop|officer|police|patrol officer|police patrol|security guard|security officer|law enforcement officer|traffic cop|town marshal
+~detective|private eye|investigator|spy|secret agent|inspector|sleuth|mystery detective|noir detective|private detective|private investigator
+~health-worker|doctor|medical doctor|nurse|surgeon|medic|dentist|paramedic|vet|physician|healthcare worker|healthcare professional|veterinarian|pediatrician|pharmacist|therapist|cardiologist|hospital worker
+~construction-worker|construction man|builders|builder|laborer|carpenter|bricklayer|miner|site manager|architectural engineer|road worker|hard hat worker|tradesman|lumberjack|welder
+~mechanic|maintenance worker|repairman|handyman|auto mechanic|plumber|electrician|repair worker|technician in overalls|mechanical engineer|craft worker
+~factory-worker|industrial worker|steelworker|machinist|metalworker|assembly worker
+~pilot|flight captain|airline pilot|fighter pilot|aviation pilot|aviator|plane pilot|captain|airman|helicopter pilot|air force pilot|jet pilot|flight attendant|sailor|sea captain|ship captain
+~astronaut|spaceman|space cadet|space explorer|space traveler|space traveller|space pilot|astronaut suit|space walker|cosmonaut|spacewoman|space ranger|moon walker|lunar astronaut
+~office-worker|office employee|business person|businessman|businesswoman|manager|lawyer|banker|salesman|accountant|entrepreneur|business owner|president|politician|leader|director|corporate worker|secretary|clerk|office clerk|business agent|business executive|boss|ceo|chief executive|professional worker|person in a suit
+~student|college student|school kid|graduate|schoolboy|schoolgirl|bookworm|university student|learner|pupil|grad student
+~teacher|instructor|professor|tutor|lecturer|educator|school teacher|headmaster|principal|academic professor|history teacher
+~judge|magistrate|justice|court judge
+~person|somebody|human|human being|individual|adult|avatar|person icon|human character|traveler|traveller|tourist|adventurer|explorer|protagonist|friend|random person|driver portrait|passenger|bike rider portrait|dude|hiker|athlete|sports player|author|writer|poet|photographer
+~man|boyfriend|uncle|husband|father|dad|papa|gentleman|fella|young man|brother|groom
+~woman|girlfriend|aunt|wife|mother|mom|mum|mama|young woman|woman portrait|girl woman|sister|bride|lady
+~child|little kid|small child|toddler|preschooler|younger child|youngster|children
+~boy|little boy|young boy|school boy|son|lad
+~girl|little girl|young girl|school girl|daughter|lass
+~baby|infant|newborn|baby boy|baby girl
+~people-hugging|friends|best friends|pair of friends|couple|parents|siblings|twins|partners|crowd|lovers|hugging couple|friends hugging
+~person-with-crown|royalty|ruler in a crown|royal person
+~old-man|elderly man|grandfather|old guy|grandpa|old timer|senior man|granddad
+~old-woman|elderly woman|old lady|grandmother|grandma|granny|senior woman|nana
+~person-running|runner|marathon runner|sprinter|jogger|running person|foot racer
+~person-swimming|swimmer|lifeguard|diver|swimming person|swim coach
+~person-surfing|surfer|surf rider|surfer dude|surfing person
+~person-biking|cyclist|biker|bike rider|bicyclist|bicycle rider
+~person-mountain-biking|mountain biker|trail rider
+~person-climbing|rock climber|climber|mountaineer|mountain climber
+~person-bouncing-ball|basketball player|basketballer
+~person-lifting-weights|weightlifter|bodybuilder|strongman|powerlifter|weight lifter
+~person-in-lotus-position|yogi|yoga teacher|yoga instructor|yoga pose|meditation|meditating person
+~snowboarder|skateboarder|skater|snowboard rider
+~person-fencing|fencer|duelist|swordsman
+~horse-racing|jockey|horse rider|racing jockey
+~person-juggling|juggler|acrobat|circus performer
+# Fictional archetypes and creatures
+~knight|knight in armor|knight in armour|armored knight|knight in shining armor|knight in shining armour|royal knight|crusader|templar knight|templar|dark armored knight|knight warrior|armored warrior|noble knight|cavalier|medieval warrior|squire|lancer|champion
+~warrior|battle fighter|battle hero|warrior king|warrior queen|heroic warrior|barbarian|gladiator|berserker|brave warrior|female warrior|warrior princess|champion warrior
+~pirate|pirate captain|sea captain pirate|swashbuckler|privateer|sea dog|brigand|buccaneer|raider
+~cowboy|cowgirl|western hero|outlaw|western outlaw|gunslinger|cattleman|desperado
+~samurai|ronin|shogun|japanese warrior|samurai warrior|samurai knight|samurai helmet
+~ninja|shinobi|assassin|rogue|bandit|thief|masked ninja|ninja warrior
+~archer|bowman|forest ranger|hunter|elf archer|elven archer|woodland ranger
+~soldier|army|army officer|trooper|army man|military officer|infantryman|combat soldier|military general|commander|commando|war veteran|military man
+~guard|bodyguard|royal guardsman|palace guard|sentry|sentinel
+~person-mage|sorcerer|wizard|mage|warlock|magician|illusionist|spellcaster|sorceror|enchanter|conjurer|conjuror|wizard man|old wizard|wise wizard|wizard character|shaman|mystic wizard
+~woman-mage|witch|sorceress|enchantress|fortune teller|witch woman|good witch|wicked witch
+~necromancer|evil wizard|dark sorcerer|lich|lich king|dark mage|evil mage|dark lord
+~grim-reaper|death reaper|hooded skeleton|death
+~druid|sacred tree guardian|nature spirit|tree wizard
+~person-elf|elf|elves|elf wizard|elven guard|elven warrior|elven prince|santa helper
+~person-fairy|fairy|faerie|pixie|fairy godmother|sprite fairy|winged fairy|fairy girl|fairy tale fairy
+~person-vampire|vampire|vampire lord|bloodsucker
+~person-genie|genie|djinn|jinn|magic genie
+~person-zombie|zombie|undead|zombie man|walking dead monster|ghoul
+~person-superhero|superhero|super hero|hero|hero character|masked hero|caped hero|comic hero|superhuman|rescuer
+~person-supervillain|villain|super villain|evil villain|bad guy|antagonist
+~mermaid|merfolk|siren|sea princess|merperson|mermaid princess
+~fairy-princess|elf princess|fairy queen|elven queen|fantasy princess
+~queen|empress|female monarch|queen bee character|royal lady
+~king|emperor|royal king|monarch
+~monk|priest|buddhist monk|guru|wise man|cleric
+~pharaoh|egyptian pharaoh|egyptian ruler
+~bard|minstrel|wandering musician
+~viking|norseman|norse warrior|viking warrior|nordic warrior
+~baby-angel|guardian angel|angel|angel baby|cherub|cupid
+~alien|extraterrestrial|space alien|alien face|space being|alien friend|little alien|martian|alien being|alien creature
+~alien-monster|monster|beast|creature|monster face|monster head|space monster|pixel monster|pixel alien|cute monster|video game monster|cute creature|creature from space
+~slime|slime creature|slime ball|gelatinous blob|water slime|slime blob|cute slime|slime enemy|little slime
+~cyclops|cyclops monster|cyclops alien|one eyed creature|one eyed beast
+~stone-golem|rock monster|stone guardian|rock golem|stone giant|stone creature|earth elemental
+~imp|demon|devil|demon face|devil horns|demonic creature|imp creature
+~ogre|giant ogre|ogre face
+~goblin|gremlin|hobgoblin|goblin warrior|goblin king|green goblin creature
+~yeti|snow monster|frost monster|winter monster|snow beast
+~bigfoot|hairy beast|woodland monster|forest beast
+~minotaur|horned beast|minotaur warrior
+~werewolf|wolf man|lycan|wolf monster
+~dragon|fire breathing dragon|dragon breathing fire|fire dragon|frost dragon|baby dragon|flying dragon|ice dragon|mythical dragon|sea serpent dragon|wyvern|water dragon|chinese dragon|winged dragon|dragon flying|drake|fire drake
+~hydra|multi headed dragon|many headed serpent|three headed monster
+~sea-serpent|sea dragon|water serpent|lake monster|sea worm
+~kraken|giant squid|giant octopus|deep sea monster|sea beast
+~unicorn|magical unicorn|unicorn horse|horned horse
+~pegasus|flying horse|winged unicorn
+~phoenix-bird|phoenix|fire bird|flaming bird|mythical bird|firebird
+~ghost|specter|spectre|apparition|phantom|haunted spirit|cartoon ghost|friendly ghost|spooky ghost|poltergeist
+~skeleton|skeleton man|bone man|human skeleton|skeleton soldier|undead warrior|skeleton archer
+~skull|cranium|skull head|death skull|skull face
+~skull-and-crossbones|skull crossbones|pirate skull|skull and bones|crossbones
+~clown-face|clown|circus clown|jester|joker face
+~pumpkin|pumpkin squash|squash fruit
+~jack-o-lantern|jack o lantern|halloween pumpkin|pumpkin face|carved pumpkin|jackolantern
+
+
+# Animals. A specified species wins over its nearest broader relative.
+dog|doggie|doggy|puppy dog|cute puppy|pup|domestic dog|good boy dog|pet dog|pet pup|house dog|pooch|doggo|furry dog|little puppy
+~dog|hound|canid|shepherd dog|mastiff|great dane|newfoundland dog|newfoundland puppy|rescue dog|guide puppy|stray dog|mutt|mixed breed dog|hunting dog|rhodesian ridgeback|bloodhound|coonhound|basset hound|greyhound|whippet|italian greyhound|bichon|terrier|jack russell|yorkshire terrier|yorkie|staffordshire terrier|bull terrier|toy terrier|scottish terrier|shih tzu|bernese dog|wiener puppy|sheepdog|cattle dog|australian shepherd
+~dog-face|puppy face|dog head|dog portrait|dog muzzle|puppy eyes|puppy portrait|dog smile|puppy head
+~husky|alaskan malamute|malamute|alaskan dog|sled dog|siberian dog|husky puppy|siberian husky puppy|siberian husky dog
+~samoyed|arctic dog|spitz|japanese spitz|american eskimo dog
+~pug|pug dog|pug puppy|pug face
+~corgi|welsh corgi|corgi puppy|pembroke corgi|cardigan welsh corgi|pembroke welsh corgi
+~shiba-inu|shibe|akita|akita inu|shiba puppy|japanese dog|shiba dog
+~golden-retriever|retriever|golden retriever dog|golden retriever puppy|retriever puppy
+~labrador|labrador retriever|labrador puppy|chocolate labrador
+~dachshund|doxie|wiener dog|weenie dog|sausage dog
+~beagle|beagle puppy|beagle dog|foxhound
+~dalmatian|dalmatian puppy|spotted dog|dalmatian dog
+~german-shepherd|german shepherd puppy|shepherd puppy|alsatian dog|german shepherd dog|police dog
+~bulldog|english bulldog|bulldog puppy|british bulldog
+~french-bulldog|frenchie puppy|french bull dog|french bulldog puppy
+~poodle|standard poodle|toy poodle|poodle puppy|miniature poodle|goldendoodle|labradoodle|cockapoo|curly dog|curly haired dog
+~spaniel|spaniel puppy|cocker spaniel puppy|cavalier spaniel|springer spaniel|king charles spaniel
+~border-collie|collie dog|border collie puppy|shetland sheepdog|herding dog
+~wolf|grey wolf|lone wolf|wolf cub|wolf pup|timber wolf|arctic wolf|dire wolf|direwolf|wolf face|wolfdog
+cat|housecat|kitty|kittycat|feline|kitty cat|kitteh|kit cat|house kitten|pet kitten|meow cat|domestic kitten|little cat|fuzzy kitten|catto|cat animal
+~cat|fluffy kitty|fluffy kitten|shorthair|short haired cat|long haired cat|fluffy cat|stray cat|alley cat|domestic shorthair|british shorthair|ragdoll|ragdoll cat|russian blue cat|bobtail cat|angora cat|bengal cat|bengal kitten|tortoiseshell cat|siberian cat|norwegian forest cat
+~cat-face|cat head|cat portrait|kitty face|kitty head|kitten face|kitty emoji|kitten head|cat eyes|feline face
+~tabby-cat|tabby kitten|striped cat|striped kitten|ginger tabby
+~tuxedo-cat|tuxedo kitten|black and white kitten|black and white cat
+~siamese-cat|siamese kitten|siamese kitty|siamese
+~calico-cat|calico kitten|multicolor cat|tricolor cat
+~sphynx-cat|hairless cat|sphynx kitten|sphinx cat
+~persian-cat|persian kitten|fluffy persian
+~lynx|bobcat|mountain lynx|wildcat
+~tiger|bengal tiger|siberian tiger|tiger cub|tigress|big striped cat|striped tiger
+~lion|male lion|lion cub|king of the jungle|king of beasts|african lion
+~cougar|mountain lion|puma|catamount
+~leopard|spotted cat|wild cat|african leopard|clouded leopard|ocelot
+~bear|bear cub|bear animal|woods bear|bear face|black bear|forest bear|little bear
+~panda|giant panda bear|giant panda|panda bear|panda face|bamboo bear
+~grizzly|grizzly bear|brown grizzly|grizzly cub
+~polar-bear|arctic bear|ice bear|polar bear cub
+~raccoon|trash panda|raccoon face
+~fox|vixen|fox cub|fox kit|kitsune|woodland fox|fox pup|fox animal|fox spirit|nine tailed fox
+~fennec-fox|desert fox|fennec fox cub|sand fox
+~arctic-fox|polar fox|snow fox|arctic fox cub
+~rabbit|bunny|bunny rabbit|bunny animal|cottontail|rabbit bunny|baby bunny|bunny ears|jackrabbit|hare|easter bunny|lop bunny|lop rabbit|pet bunny|baby rabbit
+~rabbit-face|bunny face|bunny head|rabbit head|bunny portrait
+~mouse|little mouse|house mouse|field mouse|mice|rodent|dormouse|gerbil
+~guinea-pig|cavy|guinea pig pet|pet guinea pig
+~squirrel|tree squirrel|ground squirrel|bushy tailed squirrel|woodland squirrel
+~hedgehog|porcupine|spiny hedgehog|baby hedgehog
+~otter|sea otter|river otter|baby otter
+~horse|pony|filly|foal|horseback|colt|mustang horse|wild horse|racehorse|race horse|galloping horse|stallion horse|palomino|pony horse|chestnut horse|draft horse
+~donkey|mule|burro|wild donkey
+~cow|dairy cow|milk cow|calf|baby cow|cattle|spotted cow|farm cow
+~ox|bull|bull animal
+~bison|buffalo|american bison|american buffalo
+~ewe|sheep|lamb|woolly sheep|fluffy sheep|sheep animal|little lamb|baby sheep
+~goat|mountain goat|billy goat|ibex|baby goat|goat kid
+~pig|potbellied pig|baby pig|farm pig|piggy pig|swine|hog|piglet
+~deer|fawn|doe|stag|buck|deer buck|reindeer|baby deer|elk|antelope|gazelle|forest deer
+~monkey|monkey baby|macaque|spider monkey|capuchin|capuchin monkey|little monkey|primate
+~gorilla|silverback|silverback gorilla|great ape|ape|mountain gorilla
+~chimpanzee|chimp|bonobo|baby chimp|chimpanzee baby
+~elephant|african elephant|asian elephant|baby elephant|elephant calf|elephant with tusks
+~mammoth|woolly mammoth|mastodon|prehistoric elephant
+~kangaroo|wallaby|joey|baby kangaroo
+~koala|koala bear|baby koala
+~llama|alpaca|lama animal
+~sauropod|brontosaurus|apatosaurus|brachiosaurus|diplodocus|long neck dinosaur|long necked dinosaur|herbivore dinosaur|prehistoric dinosaur|stegosaurus
+~t-rex|tyrannosaur|tyrannosaurus dinosaur|t rex dinosaur|dino rex|carnivorous dinosaur|spinosaurus|allosaurus|raptor dinosaur
+~toad|little toad|toad face|toad portrait|common toad|cane toad|happy toad|smiling toad|toadie
+~frog|tree frog|dart frog|poison dart frog|bullfrog|leapfrog|froggie|frog face|frog prince|pet frog|lily pad frog|smiling frog|happy frog|tiny frog
+~axolotl|axolotl face|baby axolotl|mexican axolotl|mudpuppy|salamander|water puppy|water dog
+~lizard|monitor lizard|komodo dragon|skink|newt|reptile
+~snake|viper|cobra|boa|boa constrictor|python snake|anaconda|serpent|rattler|rattlesnake|king snake|king cobra|sea snake
+~turtle|tortoise|box turtle|terrapin|land turtle|snapping turtle|baby turtle
+~crocodile|gator|alligator|croc|crocodile head|caiman
+# Birds, water creatures and insects
+~bird|birdie|birdy|birb|songbird|little bird|baby bird|small bird|bird in flight|tiny bird|song bird|bird animal|bird with wings|perched bird|wild bird|feathered bird|tweeting bird|passerine|thrush|wren|lark
+~dove|peace dove|mourning dove|peace bird
+~pigeon|carrier pigeon|city pigeon|rock dove|homing pigeon
+~raven|crow|corvid|dark bird|raven bird|crow bird
+~robin|redbreast|american robin|robin bird
+~finch|goldfinch|zebra finch|house finch
+~owl|hoot owl|great horned owl|night owl|wise owl|owlet|little owl|owl face|forest owl|tawny owl
+~eagle|bald eagle|american eagle|eagle head|soaring eagle|golden eagle|bird of prey
+~falcon|hawk|peregrine|peregrine falcon|kestrel|osprey|sparrowhawk|buzzard bird
+~vulture|buzzard|condor|turkey vulture
+~parrot|parrot bird|tropical bird|rainforest bird|lovebird|parakeet bird|lorikeet
+~macaw|scarlet macaw|rainbow parrot|colorful parrot
+~budgie|parakeet|budgerigar|pet bird
+~penguin|emperor penguin|baby penguin|penguin chick|arctic penguin|winter penguin
+~flamingo|flamingo bird|flamingo animal
+~swan|swan bird|cygnet
+~duck|ducky|duckie|rubber duck|rubber ducky|wild duck|duck bird
+~duckling|baby duck|little duck|duck chick
+~chicken|hen|chicken bird|farm chicken|farm hen|mother hen
+~baby-chick|chick|baby chicken|little chick|chicken chick
+~crane-bird|crane animal|japanese crane|crane with wings|stork
+~heron|blue heron|great blue heron|egret
+~ostrich|emu|giant bird
+~fish|fishy|fish animal|fish swimming|fish in water|pet fish|aquarium fish|river fish|ocean fish|fishie|freshwater fish|sea fish|small fish
+~goldfish|gold fish|pet goldfish|fancy goldfish
+~koi|koi carp|koi fish|japanese koi|pond fish
+~clownfish|clown fish|clownfish swimming|anemonefish|anemone fish|striped fish
+~tropical-fish|reef fish|coral fish|rainbow fish|colorful fish|exotic fish|saltwater fish
+~anglerfish|deep sea fish|angler fish|lantern fish|glowing fish|deep ocean fish
+~puffer-fish|puffer|pufferfish|puff fish|porcupine fish
+~shark|great white shark|great white|reef shark|tiger shark|lemon shark|baby shark|makoshark|mako shark|megalodon
+~whale|humpback whale|sperm whale|humpback|big whale|baby whale|whale spout
+~orca|killer whale|orca whale|orcinus
+~beluga|beluga whale
+~manta-ray|manta|sting ray|stingray|eagle ray
+~sea-turtle|sea turtle|marine turtle|ocean turtle|baby sea turtle
+~dolphin|bottlenose dolphin|leaping dolphin|dolphin jumping|river dolphin
+~seal|seal pup|sea lion|harbor seal|baby seal|sealion
+~octopus|octopi|octopuses|baby octopus|sea octopus|octo
+~jellyfish|jelly fish|glowing jellyfish|moon jelly|sea jelly
+~starfish|sea star|star fish|sand star
+~crab|pinching crab|king crab|sand crab|beach crab
+~lobster|crayfish|crawfish
+~shrimp|prawn|krill
+~spiral-shell|shell|seashell|sea shell|conch|conch shell|snail shell
+~honeybee|bee|bumblebee|bumble bee|honey bee|buzzing bee|queen bee|worker bee|wasp|hornet|buzzing insect
+~lady-beetle|ladybug|lady bug|ladybird|lady bird|ladybird beetle
+~beetle|dung beetle|stag beetle|scarab|scarab beetle|rhinoceros beetle
+~bug|caterpillar|insect|grub|centipede|millipede|little bug|worm bug
+~butterfly|butter fly|butterflies|monarch butterfly|moth|luna moth|silk moth|dragonfly|dragon fly
+~spider|jumping spider|house spider|black widow spider|wolf spider|spooky spider
+~spider-web|cobweb|spiderweb|spider silk|arachnid web
+
+# Transport, spaceships, landmarks and natural objects
+automobile|car|motorcar|motor car|automobile|little car|compact car|family car|toy car|city car|personal car|passenger car
+~automobile|vehicle|motor vehicle|daily driver|rental car|autonomous car|self driving car|small automobile|road vehicle|car with wheels
+~convertible|cabriolet|convertible car|convertible coupe|open car|drop top|soft top car|roofless car|convertible automobile|convertable|convertable car|open top vehicle
+~sports-car|sports coupe|coupe|sportscar|sport car|supercar|hypercar|super car|luxury sports car|exotic car|fast sports car|fast car|sporty car
+~classic-car|old car|retro car|antique car|classic automobile|vintage automobile|historic car|old fashioned car|hot rod|hotrod|vintage coupe
+~muscle-car|american muscle car|musclecar|pony car|drag racer|drag car
+~electric-car|battery car|hybrid car|electric vehicle|hybrid vehicle|ev car|futuristic car
+~hatchback|compact hatchback|subcompact|hatch back|hatchback car
+~sedan|saloon car|luxury sedan|four door car|luxury car
+~sport-utility-vehicle|suv|crossover|off road vehicle|offroad vehicle|four by four|four wheel drive car|suv car
+~racing-car|racecar|race car|racing automobile|stock car|racing machine|racing vehicle|racing sports car|racing kart
+~open-racer|formula one car|formula 1 car|f1 car|formula racer|formula racecar|indy car|open wheeler|formula car|race cart
+~go-kart|go kart car|gokart|kart|karting car|racing go kart|dune buggy
+~pickup-truck|pickup|pick up|pick up truck|pickup vehicle|pickup car|utility truck|truck
+~delivery-truck|box truck|delivery van|mail van|cargo van|moving truck|delivery lorry|mail truck|commercial truck
+~monster-truck|monstertruck|monster car|big wheel truck|offroad monster truck
+~offroad-truck|all terrain vehicle|off road car|offroad car|off road truck|off road pickup|offroad pickup|safari truck|all terrain truck|four by four truck|mud truck
+~articulated-lorry|semi truck|semi trailer|semitruck|big rig|tractor trailer|lorry|freight truck|transport truck|eighteen wheeler
+~dump-truck|dumper truck|dumper|dumptruck|tipper|construction truck|mining truck
+~excavator|digger|backhoe|backhoe loader|construction machine|earth mover
+~garbage-truck|trash truck|recycling truck|refuse truck|bin lorry|dumpster truck
+~cement-mixer|concrete mixer|mixing truck|cement truck|concrete truck
+~bus|city bus|transit bus|passenger bus|tour bus|coach bus|autobus
+~double-decker|double decker bus|doubledecker bus|london bus
+~school-bus|schoolbus|school coach|school minibus
+~van|minivan|mini van|passenger van|work van|cargo van|panel van
+~camper-van|campervan|hippie van|surfer van|classic van|camping van|camper bus
+~motorhome|camper|rv|recreational vehicle|motor home|camper truck
+~caravan|camper trailer|trailer|travel trailer|house trailer
+~police-car|police cruiser|cop car|patrol car|squad car|police vehicle|police van
+~taxi|taxi cab|cab|taxicab|city taxi|taxi car
+~ambulance|emergency vehicle|paramedic van|medical van|rescue vehicle
+~fire-engine|fire truck|firetruck|ladder truck|rescue truck|firefighter truck
+~tank|army tank|armored tank|battle tank|military vehicle|armoured vehicle|combat tank
+~tractor|farm tractor|tractor vehicle|farming tractor|farm machinery|farm vehicle|harvester
+~motorcycle|motorbike|motor cycle|motor bike|dirt bike|dirtbike|chopper bike|racing bike|sport bike|touring bike|street bike|cruiser bike|moto bike|scooter bike
+~motor-scooter|moped|electric scooter|motorscooter|scooter motorcycle
+~bicycle|push bike|pushbike|road bike|bmx|bmx bike|fixie|pedal bike|electric bicycle|electric bike|ebike|mountain bicycle|mountain bike|tandem bike|bicycle bike
+~skateboard|longboard|long board|skate board|skate deck
+~sled|sleigh|toboggan|snow sled|snowmobile|dog sled|santa sleigh|santa s sleigh
+~train|passenger train|railway train|railroad train|freight train|commuter train|train car|carriage train|rail car|choo choo
+~locomotive|train engine|steam locomotive|steam engine|steam train|old train|steam powered train
+~high-speed-train|express train|fast train|modern train|maglev|maglev train
+~metro|underground train|metro train|subway train
+~tram|street car|streetcar|trolley car|town tram|trolley
+~motor-boat|motorboat|power boat|powerboat|motorized boat|outboard boat
+~sailboat|sailing vessel|sailing ship|sail boat|sailing boat|yacht under sail|boat with sails|small sailboat|sail ship
+~cargo-ship|container ship|cargo boat|freighter|merchant ship|ocean freighter
+~pirate-ship|pirate boat|galleon|corsair ship|wooden sailing ship|tall ship
+~cruise-ship|cruise liner|ocean liner|ocean cruise ship|passenger liner|cruise boat
+~submarine|submersible|submarine boat|sub|underwater vehicle|research submarine|undersea sub
+~rowboat|row boat|rowing boat|dinghy|fishing dinghy|small boat|wooden boat
+~yacht|super yacht|superyacht|luxury boat|motor yacht|luxury ship
+~speedboat|speed boat|jet boat|racing boat|jetski|jet ski
+~airplane|plane|aeroplane|airliner|passenger plane|jet airplane|jumbo jet|passenger jet|aircraft|private jet|commercial plane|commercial aircraft
+~fighter-jet|jet fighter|jet plane|fighter aircraft|military plane|warplane|war plane|military jet|combat plane|jet fighter plane|supersonic jet|fighter airplane
+~biplane|bi plane|vintage plane|old airplane|propeller plane|open cockpit plane|stunt plane|barnstormer
+~small-airplane|prop plane|single engine plane|light plane|light aircraft
+~seaplane|float plane|floatplane|water plane|flying boat
+~helicopter|chopper|rescue helicopter|heli|helicopter aircraft|rotorcraft
+~zeppelin|blimp|airship|dirigible|air ship|air balloon|rigid airship
+~hot-air-balloon|hotair balloon|balloon basket|balloon flight|air balloon ride|hot air ballon
+~rocket|spaceship|space ship|spacecraft|rocketship|rocket ship|rocket launch|space rocket|lunar rocket|launch vehicle|moon rocket|interstellar ship|star ship|starship|space vehicle|space transport|spaceship rocket|space exploration vehicle
+~flying-saucer|ufo|ufo spaceship|alien ship|alien spacecraft|alien spaceship|saucer spaceship|unidentified flying object|flying spaceship|hovering saucer
+~space-fighter|spaceship fighter|starfighter|star fighter|star cruiser|space cruiser|space jet|spaceplane|space plane|sci fi fighter|space battleship|space shuttle fighter
+~space-shuttle|orbiter|spaceshuttle|orbital shuttle|rocket shuttle|shuttle spacecraft
+~space-station|iss|orbital station|orbital base|space base|space platform|international space station|orbiting station
+~satellite|artificial satellite|communication satellite|communications satellite|weather satellite|spy satellite|earth satellite|orbiting satellite|space satellite
+~lunar-rover|moon rover|exploration rover|rover|lunar vehicle|moon buggy|rover vehicle|planetary rover
+~lander|lunar module|lunar lander|planetary lander|robot lander|moon lander|spaceship lander
+~asteroid|space rock|meteorite|meteor|planetoid|meteoroid
+~ringed-planet|saturn|planet saturn|planet with rings|gas giant|saturn planet|alien world|exoplanet
+~globe-showing-americas|earth|planet earth|earth from space|our planet|home planet|earth globe|world globe|earth planet|globe of earth
+~black-hole|blackhole|black hole in space|singularity|gravitational singularity|event horizon|supermassive black hole
+~spiral-galaxy|galaxy spiral|andromeda|spiral nebula|distant galaxy|andromeda galaxy
+~supernova|exploding star|stellar explosion|super nova|nova
+~pulsar|neutron star|quasar|binary star
+~lightning-bolt|bolt of lightning|electric bolt|thunderbolt|thunder bolt|energy bolt|zap
+~lighthouse|light house|beacon tower|beacon|coastal lighthouse
+~windmill|dutch windmill|flour mill|wind mill|mill
+~wind-turbine|power turbine|wind generator|wind farm turbine|wind power
+~house|home|family home|family house|residence|two story house|townhouse|detached house|suburban house|small home|tiny home
+~mansion|estate|manor|manor house|luxury home|luxury house|palatial house|chateau
+~cottage|country cottage|little cottage|thatched cottage|cozy house|cozy cottage|fairytale cottage|storybook cottage|country house
+~log-cabin-house|log home|wooden cabin|wooden house|cabin house|cabin building|forest hut
+~treehouse|tree house|house in a tree|tree fort
+~barn|farm barn|farm building|horse stable|farm shed
+~igloo|ice house|snow house|ice hut
+~apartment|apartment block|apartment house|apartments|condo|apartment building|hotel building|high rise apartment
+~skyscraper-office|office tower|glass tower|business tower|skyscraper building|tall tower
+~shopfront|storefront|shop front|small shop|grocery store|supermarket|corner shop|market stall
+~cathedral|gothic church|cathedral church|gothic cathedral|basilica|abbey
+~pagoda|buddhist temple|japanese temple|asian temple|chinese temple|japanese pagoda
+~clock-tower|big ben|clocktower|clock building|bell tower
+~eiffel-tower|paris tower|iron tower|eiffel|french tower
+~observatory|astronomical observatory|telescope building|star observatory
+~great-pyramid|pyramid of giza|great pyramid of giza|stone pyramid|single pyramid
+~torii-gate|shrine gate|japanese gate|japanese torii|torii arch
+~haunted-house|ghost house|abandoned house|haunted mansion|spooky house|horror house
+~watchtower|castle tower|guard tower|defense tower|stone tower|lookout tower
+~roller-rink|skating rink|ice rink|skate park
+~greenhouse|glass house|hothouse|garden house|plant nursery
+
+# Held gear, headwear and accessories. Keep props recognizable in isolation.
+shopping-cart|cart|shopping trolley|grocery cart|trolley cart|grocery trolley|store cart|supermarket cart
+~shopping-bags|shopping bag|gift bag|paper bag|bag of groceries|shopper
+~backpack|rucksack|school bag|daypack|bookbag|school backpack|back pack|knapsack
+~briefcase|business bag|attache case|work bag|portfolio case
+~luggage|case with wheels|travel case|suitcase|travel bag|rolling suitcase
+~billed-cap|baseball hat|ball cap|sports cap|baseball hat with a brim|snapback|trucker hat|cap hat|baseball style cap
+~top-hat|tophat|formal hat|fancy hat|magician hat|silk hat|high hat|cylinder hat|hat accessory
+~beanie|woolly hat|knitted hat|knit hat|wool hat|knit cap|snow hat|ski cap|toque|stocking cap|bobble hat
+~beret|artist hat|french hat|french beret|painter hat|art hat
+~fedora|trilby|detective hat|gangster hat|fedora hat|brimmed hat|suit hat
+~straw-hat|wide brim hat|wide brimmed hat|sunhat|straw sun hat|farmer hat|beach hat|summer hat
+~cowboy-hat|cowboyhat|cowgirl hat|western hat|sheriff hat|rancher hat|ten gallon hat|western cowboy hat|country hat
+~wizard-hat|magical hat|sorcerer s hat|witchs hat|witches hat|witch hat|pointy hat|pointed hat|pointy wizard hat|wizards hat|wizard cap|witch cap|fantasy hat|mage hat
+~chef-hat|chef s hat|chefs hat|toque blanche|chef cap|baker hat|cook s hat|bakers hat|baker s hat|kitchen hat|cooks hat|chef toque
+~pirate-hat|pirate s hat|pirates hat|pirate captain hat|tricorn|tricorn hat|buccaneer hat
+~party-hat|birthday cap|birthday party hat|cone hat|celebration hat|festive hat
+~santa-hat|christmas cap|santa s hat|santas hat|santa cap|christmas hat|holiday hat
+~hard-hat|hardhat|safety helmet|construction hat|builders hat|builder s hat|construction worker hat|work helmet|construction helmet|hard helmet
+~military-helmet|army helmet|combat helmet|soldier helmet|war helmet
+~racing-helmet|helmet|bike helmet|motorcycle helmet|motorbike helmet|driver helmet|bicycle helmet|crash helmet|car helmet|race helmet
+~football-helmet|sports helmet|american football helmet|football headgear
+~astronaut-helmet|astronaut s helmet|astronauts helmet|spacesuit helmet|space suit helmet|cosmonaut helmet|spacehelmet|space visor
+~crown|royal crown|king crown|kings crown|king s crown|queen crown|queen s crown|queens crown|prince crown|jeweled crown|imperial crown|crown of jewels
+~tiara|princess crown|princess tiara|diamond crown|jewel crown|diadem
+~glasses|eyeglasses|eye glasses|spectacles|spectacle frames|pair of glasses|reading glasses|nerd glasses|round glasses|safety glasses|eye wear|eyewear|lens glasses
+~sunglasses|sunglass|sunnies|shades|sun glasses|cool glasses|dark shades|sunglasses emoji accessory|pair of sunglasses|tinted glasses
+~pixel-shades|deal with it|deal with it glasses|deal with it sunglasses|pixel sunglasses|gaming sunglasses|meme shades|meme sunglasses|cool shades|shutter shades|pixel glasses
+~aviator-sunglasses|aviator glasses|pilot sunglasses|aviators|aviator shades|pilot shades
+~monocle|one eye glass|single eyeglass|monocle glass
+~goggles|ski goggles|swim goggles|safety goggles|lab goggles|flying goggles|motorcycle goggles
+~diving-mask|diver mask|snorkel|snorkel mask|scuba mask|snorkeling mask|dive mask|diving goggles|scuba gear
+~mustache|moustache|handlebar moustache|handlebar mustache|fake moustache|fake mustache
+~bow-tie|bowtie|fancy tie|tuxedo bow|suit bow tie
+~necktie|neck tie|tie|suit tie|shirt tie|business tie
+~scarf|wool scarf|silk scarf|winter scarf|neck scarf|striped scarf|knitted scarf
+~coat|jacket|overcoat|raincoat|sweater|hoodie|hooded jacket|leather jacket|parka|winter jacket|winter coat
+~t-shirt|tee shirt|tshirt|jersey|sports jersey|short sleeve shirt|sweatshirt|football jersey
+~dress|gown|ball gown|princess dress|evening dress|party dress|skirt
+~jeans|pants|denim|trousers|denim jeans|pair of jeans
+~running-shoe|sneaker|sneakers|trainer shoe|running shoes|sports shoe|tennis shoe|boot shoe|lace up shoe
+~hiking-boot|boot|boots|work boot|walking boot|brown boot|cowboy boot
+~water-pistol|squirt gun|water gun|toy water gun|water blaster|toy blaster|toy pistol
+~sword|blade|broadsword|longsword|long sword|medieval sword|saber|sabre|knight sword|knight s sword|steel sword|magic sword|holy sword|short sword|greatsword|two handed sword|sword blade
+~katana|ninja sword|japanese sword|samurai sword|warrior sword
+~flaming-sword|sword of fire|fireblade|fire sword|burning sword|flaming blade|glowing sword|enchanted sword|energy sword|laser sword
+~shield|buckler|round shield|metal shield|defense shield|battle shield|warrior shield
+~knight-shield|medieval shield|royal shield|knight s shield|knights shield|crest shield
+~breastplate|armor|armour|chestplate|plate armor|plate armour|suit of armor|battle armor|body armor|chest armor
+~bow-and-arrow|archery bow|arrow and bow|arrows|bow weapon|hunter bow|archery|longbow|recurve bow|archery set
+~crossbow|cross bow|medieval crossbow
+~trident|three pronged spear|pitchfork
+~magic-staff|wizard s staff|wizard stick|staff of power|magical staff|staff of magic|sorcerer staff|mage staff|magic stick|wand staff|wizard staff
+~magic-wand|wizard wand|witch wand|wand of magic|star wand|wizard s wand|fairy wand|magical wand|wand
+~potion|vial of potion|healing potion|health potion|magic potion|magic bottle|mana potion|poison bottle|elixir|potion vial|flask of potion|love potion
+~spellbook|book of magic|book of spells|tome|magic book|spell book|grimoires|grimoire|wizard book|witch book
+~cauldron|witch cauldron|cauldron of potions|boiling cauldron|soup cauldron|witches cauldron|witch s cauldron
+~torch|flaming torch|lit torch|handheld torch|burning torch|fire torch|medieval torch
+~amulet|necklace|jewel necklace|talisman|pendant|magic necklace|gold necklace|gem necklace|medallion
+~gem-stone|gemstone|jewelry|jewellery|precious stone|jewel gem|crystal gemstone|brilliant diamond|uncut diamond
+~crystal-cluster|crystals|amethyst|amethyst crystal|cluster of crystals|quartz crystal|crystal shards|magic crystals
+~diamond-ring|engagement ring|gemstone ring|wedding ring|jewel ring|ring with a diamond
+~gold-bars|bullion|bar of gold|gold bullion|treasure bars|ingot
+~coin-stack|coins|pile of coins|stack of coins|treasure coins|coins stack
+~treasure-chest|chest|chest of gold|pirate treasure|treasure box|pirate chest|chest of treasure|loot chest|loot box|wooden chest|buried treasure|chest full of gold|treasure
+~treasure-map|treasure hunt|pirate map|old map|ancient map|map scroll
+~magic-portal|portal|gateway|wormhole|dimensional portal|teleporter|portal to another world|mystic portal
+~dungeon-gate|castle gate|dungeon entrance|portcullis|fortress gate|castle door|locked gate
+# Music, hobbies and sports
+~guitar|guitar instrument|rock guitar|guitar neck
+~electric-guitar|electricguitar|electric rock guitar|lead guitar|metal guitar|rock star guitar|flying v guitar
+~acoustic-guitar|classical guitar|wooden guitar|folk guitar|spanish guitar
+~bass-guitar|electric bass|bass guitar instrument|bass instrument
+~grand-piano|piano|concert piano|baby grand|upright piano|piano instrument|pianoforte
+~musical-keyboard|piano keys|musical keys|music keyboard|electric piano|electronic piano|piano keyboard
+~synthesizer|synth|synthesiser|electronic keyboard|synth keyboard|synthesizer keyboard
+~drum-set|drumkit|drum kit|drumset|drums|set of drums|rock drums|percussion kit|drum machine
+~violin|fiddle|viola|string instrument|violin and bow
+~saxophone|sax|alto sax|tenor sax|jazz saxophone
+~microphone|mic|mike|vocal mic|radio mic|recording microphone|music microphone
+~handheld-microphone|singing microphone|hand mic|vocal microphone|karaoke mic|karaoke microphone|hand held microphone|singer mic|wireless microphone
+~studio-microphone|studio mic|recording mic|radio microphone|podcast mic|podcast microphone|broadcast microphone
+~turntable|record player|dj deck|dj turntable|vinyl player|turn table|phonograph|dj mixer
+~vinyl-record|record album|lp record|gramophone record|record disc|vinyl disc|music record|album
+~boombox|boom box|stereo|radio cassette|stereo system|portable radio|boom speaker
+~musical-notes|song|melody|tune|music symbol|sheet music notes|music notes|musical score notes|notes of music
+~video-game|gaming|game|games|video gaming|videogames|game control|gaming controller|computer game|retro game|pixel game|console game
+~game-die|dice|dice cube|single die|rolling dice|board game dice|six sided die|die cube
+~chess-pawn|chess|chess game|chess piece|pawn|chess board|chessboard|chessman
+~puzzle-piece|jigsaw|jigsaw puzzle|jigsaw piece|puzzle game|puzzle
+~soccer-ball|soccer|football ball|soccerball|football soccer|association football|soccer football|sports ball|round ball|ball toy|play ball|soccer game
+~american-football|football|american football ball|football game|gridiron football
+~basketball|basket ball|basketball ball|basketball game|basket ball game
+~baseball|base ball|baseball ball|baseball game
+~tennis|tennis ball|tennis game
+~tennis-racket|racket|racquet|tennis racquet|tennis bat|squash racket|racket and ball
+~baseball-bat|base ball bat|bat for baseball|wooden bat|softball bat|sports bat|bat and ball
+~boxing-glove|boxing|boxing gloves|boxing mitt|boxing fist|pair of boxing gloves
+~fishing-pole|fishing rod|fishing rod and reel|fishing gear|fishing line|fishing tackle|fish pole
+~surfboard|surf board|surfing board|wave board|bodyboard
+~balloon|birthday balloon|helium balloon|party balloon|floating balloon|round balloon|rubber balloon
+~teddy-bear|teddy|teddy bear toy|stuffed animal|teddy bear plush|teddy toy|stuffed bear|plushie|plush toy|cuddly toy|plush bear|toy bear|stuffed toy|teddybear
+~wrapped-gift|present|gift box|surprise gift|christmas gift|christmas present|birthday gift|birthday present|wrapped present|parcel with bow
+~open-book|book|novel|storybook book|picture book|open novel|dictionary|textbook|comic book|reading book|journal
+~books|stack of books|pile of books|library books|book stack|books stack
+~paintbrush|paint brush|brush|artist brush|art brush|painters brush|artist s brush|brush with paint
+~artist-palette|palette|paint palette|painters palette|painter s palette|paints|paint set|art supplies
+~framed-picture|framed painting|picture frame|framed photo|photo frame|framed art|framed artwork|canvas painting|painting on canvas
+
+# Food, drinks, flowers, foliage and the kitchen
+~coffee-mug|mug of coffee|cup of hot coffee|mug of tea|tea mug|mug of cocoa|coffee mug with handle|ceramic mug|steaming mug|cup of cocoa|hot chocolate mug|coffee in a mug
+~hot-beverage|cup of coffee|espresso shot|mocha|americano|flat white|black coffee|hot coffee|brew coffee|fresh coffee|steaming coffee|cafe coffee|cup of espresso|cocoa|hot cocoa|hot chocolate|hot drink|hot beverage|coffee drink|morning coffee
+~latte|caffe latte|coffee latte|latte coffee|cappuccino|macchiato|cappucino|cafe latte|coffee with milk|latte art|cafe au lait
+~coffee-to-go|takeaway coffee|takeout coffee|coffee to go|paper coffee cup|coffee travel cup|travel mug|iced coffee|iced latte|coffee takeout cup
+~coffee-bean|bean of coffee|roasted coffee bean|espresso bean
+~teacup-without-handle|teacup|tea bowl|cup of hot tea|tea drink|teacup of tea|herbal tea|teacup and saucer|english tea
+~teapot|tea pot|kettle|teakettle|tea kettle|pot of tea
+~matcha|matcha latte|matcha tea|cup of matcha|green tea latte
+~glass-of-milk|milk|drink of milk|cup of milk|milk glass|glass of water|water glass|milk drink
+~water-bottle|bottled water|bottle of water|plastic bottle|drink bottle|drinking water|sports bottle|flask of water
+~soda-can|can of soda|pop can|can of pop|soda pop|cola can|can of cola|soft drink can|aluminum can|drink can|energy drink|soda tin|fizzy drink
+~cup-with-straw|soft drink|cup of soda|cola|soda cup|fountain drink|drink with straw|beverage|cup and straw
+~bubble-tea|boba tea|boba|milk tea|pearl milk tea|bubble milk tea|boba milk tea|tapioca tea
+~milkshake|milk shake|chocolate shake|vanilla milkshake|strawberry shake|chocolate milkshake|ice cream shake
+~smoothie|smoothy|fruit smoothie|berry smoothie|strawberry smoothie|banana smoothie|fruit juice
+~lemonade|pink lemonade|glass of lemonade|lemon drink|lemon juice
+~orange-juice|glass of orange juice|oj|citrus juice
+~wine-glass|wineglass|goblet|wine goblet|wine in a glass|cup of wine|glass of red wine
+~beer-mug|pint|pint of beer|mug of beer|beer stein|glass of beer|lager|ale|beer glass
+~beer-bottle|bottle of beer|bottled beer|beer in a bottle
+~wine-bottle|bottle of wine|champagne bottle|bottle of champagne|bottled wine
+~whiskey|whisky|bourbon|scotch whisky|glass of whiskey|glass of whisky|whiskey glass
+~cocktail-glass|cocktail|martini|martini glass|drink glass|mixed drink|glass cocktail
+~champagne-glass|champagne flute|glass of champagne|flute glass
+~tropical-drink|pina colada|beach cocktail|fruit cocktail|exotic drink|umbrella drink|tiki drink
+~pizza|pizza slice|slice of pizza|pepperoni pizza|cheese pizza|pizza pie|personal pizza|pizza piece|slice of pepperoni pizza|pizza wedge|slice of cheese pizza|pepperoni slice|margherita pizza
+~hamburger|burger|cheeseburger|cheese burger|beef burger|burger sandwich|double burger|veggie burger|double cheeseburger|chicken burger|vegan burger|hamburger sandwich
+~hot-dog|hotdog|frankfurter|hot dog bun|sausage bun|sausage roll|sausage in a bun
+~french-fries|fries|french fry|french fried potatoes|box of fries|potato fries
+~sandwich|club sandwich|ham sandwich|grilled cheese sandwich|sub sandwich|submarine sandwich|hoagie|grilled cheese|peanut butter sandwich|blt
+~taco|taco shell|soft taco|fish taco|street taco|beef taco|mexican taco
+~burrito|burrito wrap|bean burrito|stuffed tortilla|veggie wrap
+~sushi|sushi platter|sushi plate|raw fish sushi|sushi piece|sushi pair|japanese food
+~sushi-roll|maki|maki roll|sushi maki|california roll|rice roll|roll of sushi
+~steaming-bowl|ramen|ramen noodles|ramen bowl|bowl of ramen|bowl of noodles|bowl of soup|noodles|pho|noodle soup|soup bowl|hot soup|soup|cup of noodles|udon|noodle bowl
+~pot-of-food|food|meal|hot pot|soup pot|pot of soup|pot of stew|cooking pot|stockpot|saucepan|soup kettle|dinner|dinner meal
+~shallow-pan-of-food|dish of food|main dish|hot meal|plate of food|lunch|dinner plate with food
+~fork-and-knife-with-plate|dinner plate|plate|empty plate|plate with fork|dishes|dishware|dining plate|dinnerware
+~fork-and-knife|cutlery|silverware|knife and fork|eating utensils|utensils|tableware
+~frying-pan|frypan|fry pan|skillet|pan|iron pan|saute pan|cooking pan|nonstick pan
+~kitchen-knife|kitchen blade|chef knife|chef s knife|butcher knife|meat cleaver|cleaver|cooking knife
+~spoon|tablespoon|teaspoon|soup spoon|wooden spoon|ladle
+~spaghetti|noodle pasta|italian pasta|spaghetti dish|pasta dish|spaghetti noodles|pasta|macaroni|linguine
+~cooked-rice|bowl of rice|rice bowl|steamed rice|sticky rice|fried rice
+~green-salad|salad bowl|garden salad|vegetable salad|lettuce salad|bowl of salad|side salad
+~toast|buttered toast|piece of toast|slice of toast|toast with butter|toasted bread
+~bread|loaf of bread|bread loaf|slice of bread|bread slice|bun|bread roll|wheat bread|baked bread
+~bacon-and-eggs|eggs and bacon|breakfast|breakfast plate|breakfast food|fried eggs and bacon
+~pancakes|pancake|stack of pancakes|pancake stack|pancakes and syrup|pancakes with butter|hotcakes
+~cut-of-meat|steak|beef|pork chop|sirloin steak|beef steak|meat steak|ribeye|raw meat|steak dinner
+~poultry-leg|chicken leg|chicken drumstick|fried chicken|turkey leg|roasted chicken|chicken wing|drumstick
+~ice-cream|icecream|ice cream bowl|bowl of ice cream|ice cream sundae|gelato|vanilla ice cream|scoop of ice cream|ice cream scoop|dessert|frozen yogurt
+~ice-cream-cone|icecream cone|cone of ice cream|waffle cone|ice cream cornet|double scoop ice cream
+~ice-pop|popsicle|ice lolly|icepop|frozen treat|fruit pop
+~doughnut|donut|glazed donut|donut with sprinkles|doughnut with sprinkles|glazed doughnut|ring doughnut|iced donut|chocolate donut|chocolate doughnut
+~birthday-cake|cake with candles|birthday cake with candles|layer cake|wedding cake|celebration cake|cake with frosting
+~shortcake|strawberry cake|strawberry shortcake|cake slice|slice of cake|piece of cake|cream cake|sponge cake
+~cupcake|cup cake|fairy cake|frosted cupcake|iced cupcake|birthday cupcake
+~chocolate-cake|chocolate cake slice|slice of chocolate cake|chocolate sponge cake|fudge cake
+~cookie|biscuit|chocolate chip cookie|choc chip cookie|chocolate cookie|sugar cookie|cookie with chocolate chips|snack
+~chocolate-bar|chocolate|candy bar|bar of chocolate|milk chocolate|dark chocolate|chocolate candy
+~candy|sweets|piece of candy|wrapped candy|candy wrapper|hard candy
+~lollipop|lolly|lollypop|candy on a stick|swirl lollipop|sucker candy
+~apple-tree|fruit tree|tree with apples|fruit bearing tree
+~red-apple|apple fruit|fresh apple|whole apple|piece of fruit
+~whole-watermelon|whole melon|round watermelon|unsliced watermelon
+~watermelon|watermelon slice|slice of watermelon|water melon
+~avocado|avocado half|half an avocado|avocado slice|avocado with pit
+~carrot|vegetable|root vegetable|garden carrot|baby carrot
+~broccoli|broccoli floret|broccoli tree|broccoli stalk
+~hot-pepper|chili|chilli|chili pepper|chilli pepper|spicy pepper|chile pepper|jalapeno pepper
+~pumpkin|pumpkin fruit|gourd|pumpkin squash
+~mushroom|mushroom cap|forest mushroom|wild mushroom|fungal growth|fly agaric|amanita
+~potted-plant|houseplant|house plant|pot plant|plant in a pot|plant pot|pot of flowers|desk plant|potted flower|potted tree
+~seedling|sprout|sprouting plant|seed sprout|sapling|young plant|seedling plant|plant sprout
+~cactus|desert cactus|saguaro|succulent|cactus plant|prickly cactus|saguaro cactus
+~rose|rose blossom|rose bloom|rose bud|rosebud|wild rose|rose flower|roses
+~rose-stem|rose with stem|single rose|long stem rose|flower with stem|rose on a stem
+~sunflower|sun flower|single flower|blooming flower|summer flower|yellow flower
+~bouquet|bunch of flowers|flower arrangement|flower bunch|bouquet of roses|flower bouquet|flower bundle|flowers in a vase|vase of flowers
+~cherry-blossom|sakura blossom|sakura flower|cherry flower|blossom flower|spring blossom
+~daisy|daisy flower|daisies|field daisy|wildflower|white daisy
+~lotus|lotus blossom|lotus flower|sacred lotus|water flower
+~water-lily|waterlily|lily pad|lilypad|flower on water|pond lily
+~lavender-flower|lavender plant|lavender sprig|sprig of lavender
+~deciduous-tree|tree|big tree|leafy tree|shade tree|tree with leaves|tree trunk|single tree|forest tree|large tree
+~evergreen-tree|pine|pine tree|pinecone tree|evergreen|conifer|conifer tree|christmas pine|woodland tree
+~palm-tree|palm|palm tree island|tropical tree|coconut tree|coconut palm|palmtree|palm leaf
+~oak|oak tree|mighty oak|ancient oak|old oak|big oak tree
+~maple-tree|maple|maple tree in fall|autumn tree|fall tree
+~willow|weeping willow|willow tree|weeping willow tree
+~redwood|sequoia|giant sequoia|redwood tree|giant redwood
+~bonsai|bonsai tree|miniature tree|bonsai plant|japanese bonsai|potted bonsai
+~fallen-leaf|leaf|dry leaf|fall leaf|broad leaf|leaf on ground
+~maple-leaf|maple leaf icon|canadian maple leaf|canada leaf|maple foliage
+~four-leaf-clover|four leaf clover|lucky clover|lucky leaf|clover leaf|clover
+~herb|medicinal plant|herbal sprig|leafy herb|green leaf|foliage
+~fern|fern plant|fern leaf|fern frond|forest plant
+~bamboo|bamboo plant|bamboo stalk|bamboo tree|bamboo shoots|bamboo leaves
+microchip|microprocessor|processor chip|chip processor
+~hedgehog|armadillo|pangolin
+~snowboarder|snowboard
+~person|fisherman|fisherwoman|angler|passenger
+~atom-symbol|molecule|atomic symbol|chemical molecule
+~christmas-tree|christmas|holiday tree|christmas decoration

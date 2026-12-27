@@ -1,0 +1,235 @@
+namespace bench
+
+const ROWS: u64 = 4096
+const D: u64 = 1904
+const K: u64 = 256
+const GROUPS: u64 = 3
+const STRIDE: u64 = D / 8
+const WEIGHTS: u64 = ROWS * STRIDE
+const BIAS: u64 = WEIGHTS + D * K
+const SIZE: u64 = BIAS + 2 * K
+const OUT: u64 = GROUPS * ROWS * K
+
+@inline(always)
+@overflow(wrap)
+fn read_i16(input: [u8], offset: u64) -> i32 {
+    input[offset].to_i32() + input[offset + 1].to_i8().to_i32() * 256
+}
+
+@inline(always)
+@overflow(wrap)
+fn residue(x: i32) -> u8 {
+    ((x % 124 + 124) % 124).to_u8()
+}
+
+// 635 signed bytes and one signed 16-bit bias always fit in an i32.
+// Index products are bounded by SIZE and OUT.
+@overflow(wrap)
+@inline(never)
+fn plain(input: [u8], mut output: [u8]) {
+    let sums: [i32; 256] = [0i32; 256]
+    for group in 0..GROUPS {
+        for row in 0..ROWS {
+            for k in 0..K {
+                sums[k] = if group == 0 { read_i16(input, BIAS + k * 2) + 17 } else { 0 }
+            }
+            let start = row * STRIDE
+            let d = group
+            while d < D {
+                let packed = input[start + (d >> 3)]
+                if ((packed.to_u64() >> (d & 7)) & 1) != 0 {
+                    let kernel = WEIGHTS + d * K
+                    for k in 0..K {
+                        sums[k] = sums[k] + input[kernel + k].to_i8().to_i32()
+                    }
+                }
+                d += GROUPS
+            }
+            let base = (group * ROWS + row) * K
+            for k in 0..K {
+                output[base + k] = residue(sums[k])
+            }
+        }
+    }
+}
+
+// Read 64 little-endian feature flags in one load. The final word borrows
+// two bytes of the next row or kernel, which are masked out below.
+const MASK: [u64; 3] = [0x9249249249249249, 0x2492492492492492, 0x4924924924924924]
+
+@inline(always)
+@overflow(wrap)
+fn accumulate(input: [u8], start: u64, group: u64, chunk: u64, mut sums: [i32]) {
+    // There are at most ceil(640 / 3) = 214 coefficients in each
+    // partial. Even 214 full-range signed bytes fit in an i16.
+    let lanes: [simd<i16, 16>; 16] = [std.simd.i16x16.splat(0); 16]
+    for step in 0..10u64 {
+        let word = 10 * chunk + step
+        let flag = std.bytes.load_u64_le(input, start + word * 8)
+        let mask = MASK[(group + 2 * word) % 3]
+        let active = flag & mask
+        if word == 29 { active = active & 0x0000ffffffffffff }
+        while active != 0 {
+            let d = 64 * word + active.trailing_zeros()
+            let at = WEIGHTS + d * K
+            let kernel = input[at..at + K]
+            for k in 0..16u64 {
+                let v = std.simd.i8x16.load(kernel, 16 * k)
+                lanes[k] = lanes[k] + std.simd.i16x16.widen_i8(v)
+            }
+            active = active & (active - 1)
+        }
+    }
+    for block in 0..16u64 {
+        let v = std.simd.i16x16.to_array(lanes[block])
+        for lane in 0..16u64 {
+            let k = block * 16 + lane
+            sums[k] = sums[k] + v[lane].to_i32()
+        }
+    }
+}
+
+// Taking up to 22 terms from one 64-bit feature word permits an
+// i8 partial when every coefficient is in [-5, 5]. Bias is added in i32.
+@overflow(wrap)
+fn small_weights(input: [u8]) -> bool {
+    let low = std.simd.i8x32.splat(0)
+    let high = low
+    for i in 0..(D * K / 32) {
+        let v = std.simd.i8x32.load(input, WEIGHTS + 32 * i)
+        low = std.simd.i8x32.min(low, v)
+        high = std.simd.i8x32.max(high, v)
+    }
+    std.simd.i8x32.reduce_min(low) >= -5 && std.simd.i8x32.reduce_max(high) <= 5
+}
+
+@inline(always)
+@overflow(wrap)
+fn narrow(input: [u8], start: u64, group: u64, mut sums: [i32]) {
+    let lanes: [simd<i16, 16>; 16] = [std.simd.i16x16.splat(0); 16]
+    for word in 0..30u64 {
+        let partial: [simd<i8, 32>; 8] = [std.simd.i8x32.splat(0); 8]
+        let flag = std.bytes.load_u64_le(input, start + word * 8)
+        let mask = MASK[(group + 2 * word) % 3]
+        let active = flag & mask
+        if word == 29 { active = active & 0x0000ffffffffffff }
+        while active != 0 {
+            let d = 64 * word + active.trailing_zeros()
+            let at = WEIGHTS + d * K
+            let kernel = input[at..at + K]
+            for k in 0..8u64 {
+                partial[k] = partial[k] + std.simd.i8x32.load(kernel, 32 * k)
+            }
+            active = active & (active - 1)
+        }
+        for k in 0..8u64 {
+            let pair = std.simd.i8x32.to_array(partial[k])
+            let left = std.simd.i8x16.load_slice(pair, 0)
+            let right = std.simd.i8x16.load_slice(pair, 16)
+            lanes[2 * k] = lanes[2 * k] + std.simd.i16x16.widen_i8(left)
+            lanes[2 * k + 1] = lanes[2 * k + 1] + std.simd.i16x16.widen_i8(right)
+        }
+    }
+    for block in 0..16u64 {
+        let v = std.simd.i16x16.to_array(lanes[block])
+        for lane in 0..16u64 {
+            let k = block * 16 + lane
+            sums[k] = sums[k] + v[lane].to_i32()
+        }
+    }
+}
+
+@overflow(wrap)
+@inline(never)
+fn lower(input: [u8], mut output: [u8]) {
+    let small = small_weights(input)
+    let sums: [i32; 256] = [0i32; 256]
+    for group in 0..GROUPS {
+        for row in 0..ROWS {
+            for k in 0..K {
+                sums[k] = if group == 0 { read_i16(input, BIAS + k * 2) + 17 } else { 0 }
+            }
+            if small {
+                narrow(input, row * STRIDE, group, mut sums)
+            } else {
+                for chunk in 0..3u64 {
+                    accumulate(input, row * STRIDE, group, chunk, mut sums)
+                }
+            }
+            let base = (group * ROWS + row) * K
+            for k in 0..K {
+                output[base + k] = residue(sums[k])
+            }
+        }
+    }
+}
+
+@inline(never)
+fn measure(input: [u8], mut output: [u8], fast: bool) -> u64 {
+    let start = std.perf.now_ns()
+    if fast {
+        lower(input, mut output)
+    } else {
+        plain(input, mut output)
+    }
+    std.perf.now_ns() - start
+}
+
+pub fn main() -> u8 needs { std.sys.Fs, std.sys.Stdio } fails { std.sys.IoError } {
+    let input = std.sys.Fs.read("input.bin")?
+    if input.len() != SIZE {
+        std.sys.Stdio.write_out("expected ${SIZE} bytes, found ${input.len()}\n")?
+        1
+    } else {
+        let reference = Vec.filled<u8>(OUT, 0)
+        let result = Vec.filled<u8>(OUT, 0)
+        // Warm both kernels once and alternate their order. The clock
+        // excludes reading, output allocation, comparison and writing.
+        let valid = true
+        for trial in 0..4u64 {
+            let scalar_ns: u64 = 0
+            let vector_ns: u64 = 0
+            if trial % 2 == 0 {
+                scalar_ns = measure(input, mut reference, false)
+                vector_ns = measure(input, mut result, true)
+            } else {
+                vector_ns = measure(input, mut result, true)
+                scalar_ns = measure(input, mut reference, false)
+            }
+            if trial > 0 {
+                std.sys.Stdio.write_out("trial $trial plain_ns $scalar_ns simd_ns $vector_ns\n")?
+            }
+            for i in 0..OUT {
+                if result[i] != reference[i] { valid = false }
+            }
+        }
+        if valid {
+            std.sys.Fs.write("actual.bin", result)?
+            0
+        } else {
+            std.sys.Stdio.write_out("the vector and direct kernels disagree\n")?
+            2
+        }
+    }
+}
+
+test "signed weights, biases and modular residues" {
+    let raw: [u8; 6] = [0, 128, 255, 127, 1, 255]
+    assert read_i16(raw, 0) == -32768
+    assert read_i16(raw, 2) == 32767
+    assert read_i16(raw, 4) == -255
+    assert residue(-125) == 123
+    assert residue(-124) == 0
+    assert residue(125) == 1
+}
+
+test "word masks cover each feature in its source group" {
+    for d in 0..D {
+        let word = d / 64
+        for group in 0..GROUPS {
+            let bit = MASK[(group + 2 * word) % 3] >> (d % 64)
+            assert (bit & 1) == if d % 3 == group { 1u64 } else { 0u64 }
+        }
+    }
+}
+

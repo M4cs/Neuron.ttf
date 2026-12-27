@@ -1,0 +1,110 @@
+{
+  "harfbuzz": "15.0.0",
+  "cases": [
+    "a blue toad driving a car",
+    "a pink cat driving a blue car in the desert at night 0195",
+    "a blue toad wearing a gold crown driving a red car",
+    "a yellow duck on a skateboard in the rain",
+    "a cat wearing sunglasses on a surfboard",
+    "a castle at twilight",
+    "a raccoon playing guitar in a neon district",
+    "a red panda riding a dragon",
+    "two robots wearing crowns in a palace"
+  ],
+  "models": {
+    "latesthd": {
+      "0": {
+        "sha256": "bfec7791a80a3765fdcd33fa50a88ee42a6e2bedac42b246d323ec6d91dbc564",
+        "ms": [
+          236.211,
+          254.905,
+          250.497,
+          260.406,
+          251.402,
+          248.001,
+          259.089,
+          269.67,
+          248.451
+        ],
+        "median": 251.402
+      },
+      "8": {
+        "sha256": "bfec7791a80a3765fdcd33fa50a88ee42a6e2bedac42b246d323ec6d91dbc564",
+        "ms": [
+          753.024,
+          774.265,
+          751.467,
+          757.408,
+          746.321,
+          756.663,
+          753.435,
+          752.969,
+          755.325
+        ],
+        "median": 753.435
+      },
+      "16": {
+        "sha256": "bfec7791a80a3765fdcd33fa50a88ee42a6e2bedac42b246d323ec6d91dbc564",
+        "ms": [
+          1294.49,
+          1321.742,
+          1293.304,
+          1303.396,
+          1295.321,
+          1324.044,
+          1288.807,
+          1322.359,
+          1294.181
+        ],
+        "median": 1295.321
+      }
+    },
+    "freezehd": {
+      "0": {
+        "sha256": "2abc914a38281f8243f2af960b04aa43cf9d145e60de958a4069e748fd1717fa",
+        "ms": [
+          198.814,
+          207.271,
+          208.91,
+          213.443,
+          212.733,
+          208.134,
+          208.305,
+          218.897,
+          217.174
+        ],
+        "median": 208.91
+      },
+      "8": {
+        "sha256": "2abc914a38281f8243f2af960b04aa43cf9d145e60de958a4069e748fd1717fa",
+        "ms": [
+          324.337,
+          340.355,
+          319.15,
+          329.741,
+          324.394,
+          322.989,
+          338.202,
+          346.255,
+          324.242
+        ],
+        "median": 324.394
+      },
+      "16": {
+        "sha256": "2abc914a38281f8243f2af960b04aa43cf9d145e60de958a4069e748fd1717fa",
+        "ms": [
+          434.683,
+          436.939,
+          439.347,
+          459.565,
+          434.708,
+          436.246,
+          450.547,
+          444.172,
+          431.035
+        ],
+        "median": 436.939
+      }
+    }
+  }
+}

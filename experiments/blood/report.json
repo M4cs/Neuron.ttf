@@ -1,0 +1,82 @@
+{
+  "system": "Windows",
+  "architecture": "AMD64",
+  "rows": 4096,
+  "features": 1904,
+  "taps": 256,
+  "groups": 3,
+  "warmup": 1,
+  "trials": 3,
+  "clock": "std.perf.now_ns",
+  "compiler": "Blood 0.0.25",
+  "mode": "release --opt 3, BLOOD_CPU=native",
+  "source_sha256": "391377ffd9b52e1e5941832277a6186f764a04b5169186e5ecd9501c57d27f15",
+  "dataset": {
+    "input_sha256": "7e0355a8ef0cd51c0a240f896c3968ce1486d7da24a02bf367c740b306e1d69a",
+    "output_sha256": "90cc33ce12e3b4ec3d2d09600955ced71e3b78738fe9d24c30a972312008660b",
+    "output_bytes": 3145728,
+    "direct_ns": [
+      122450000,
+      90879900,
+      89811800
+    ],
+    "simd_ns": [
+      29646500,
+      19241700,
+      31355900
+    ],
+    "direct_median_ns": 90879900,
+    "simd_median_ns": 29646500
+  },
+  "narrow": {
+    "input_sha256": "cf897457ab24154f7306a696419bd9cf331cef971a54986e8977ea643d1c7422",
+    "output_sha256": "accc37222b8eefc51c8f05e241f34b7f1f480b66a2489a5f748871787530f9fb",
+    "output_bytes": 3145728,
+    "direct_ns": [
+      53108200,
+      57398500,
+      43553200
+    ],
+    "simd_ns": [
+      11624000,
+      38053000,
+      11696200
+    ],
+    "direct_median_ns": 53108200,
+    "simd_median_ns": 11696200
+  },
+  "wide": {
+    "input_sha256": "fc0d97cd2ac6c707842a0a8b73ca65a2b8cfef1a4108784c36f08996e951f732",
+    "output_sha256": "b20581c7c8f83643d2ee02aa4ea0951e717ace9b8352c5adb5769349d547653f",
+    "output_bytes": 3145728,
+    "direct_ns": [
+      69206800,
+      48753500,
+      66386300
+    ],
+    "simd_ns": [
+      19543800,
+      50029000,
+      17790600
+    ],
+    "direct_median_ns": 66386300,
+    "simd_median_ns": 19543800
+  },
+  "outlier": {
+    "input_sha256": "35945c8eab600635c459fb13ab565ee81ec5d769de2ee0da4b5d437d318f9c7b",
+    "output_sha256": "f09cb867f3c8ba170f4efb9db97cd61a0ed119df069b5de0092527410f98d933",
+    "output_bytes": 3145728,
+    "direct_ns": [
+      41281200,
+      72382900,
+      41318800
+    ],
+    "simd_ns": [
+      16283300,
+      29974500,
+      27928500
+    ],
+    "direct_median_ns": 41318800,
+    "simd_median_ns": 27928500
+  }
+}

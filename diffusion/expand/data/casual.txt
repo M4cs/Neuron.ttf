@@ -1,0 +1,283 @@
+# Curated colloquial expressions and plausible visual approximations.
+# Label (o by default, s/l/c/w explicit) | fallback rank | pipe separated terms.
+# Strong colloquial / modern digital terms
+robot|3|ai|a i|genai|chat bot|robodude|robo friend|robo buddy|robobuddy|robut|robit|robott|botty|chatbots|mechanoid|humanoid assistant|bot assistant|electronic friend|automata|mechanical friend|droid pal|sci fi android|artificial intelligence assistant
+ai-chip|3|gen ai chip|artificial brain|neuralnet|neuralnetworks|neuralnetwork|mlp|deepnet|deep neural network|ai accelerator|npu chip|tpu chip|machinelearning|deeplearning|neuron chip|ai core|silicon brain|ai computer chip
+server|3|datacenter|data centre|data center|webhost|hosting|serverrack|serverside|cloud infrastructure|renderfarm|computing cluster|homelab|home lab|servercluster
+desktop-computer|3|computer setup|all in one pc|technology|tech|internet|cyberspace|net browser|workstation|battlestation|monitor screen|screen|desktop|display|desktop wallpaper|debugger|software interface|codebase|algorithm|app|apps|operating system|digital interface|terminal|computerscience|program
+laptop|3|notebookpc|netbooks|ultralight computer|portable pc|work machine|computer programming|code|debugging|compiling|javascript|html|coding setup|sourcecode
+retro-computer|3|retrocomputer|oldschool computer|retro terminal|vintage terminal|eight bit|sixteen bit machine|computer history
+pc-tower|3|tower pc|gaming rig|computer case|desktop chassis|pc case|pc build|towercomputer
+graphics-card|3|videocard|graphicscard|accelerator card|raytracer|graphics hardware|video chipset|videoadapter
+microchip|3|chipset|silicon|nanotech|processor|embedded processor|processor core
+motherboard|3|electronics kit|pcb|bread board|prototype circuit|logicboard|main board|electronics board
+keyboard|3|typing|keycaps|typewriter keys|splitkeyboard|mx keyboard
+mobile-phone|3|cellphone|smartfone|smartdevice|mobile app|handset|touchphone
+handheld-console|3|handheld|pocket console|retrogaming|emulator|portable game|handheld device
+arcade-machine|3|coinop|arcadecabinet|coin operated arcade|pinball cabinet|coin op
+video-game|3|gameplay|videogaming|gamepad|gamecontroller|gameengine|game engine|videogame|retrogames
+game-controller|3|gamepad controller|controllerpad|wireless gamepad|joypad|joypads
+headphone|3|headphones|headset|earphones|headset mic|cans headset|audio headset
+earbuds|3|earpods|ear buds|wireless buds|earpieces|earphones
+vr-headset|3|vr|ar headset|vr goggles|virtual reality|mixed reality|augmented reality|xr headset
+technologist|3|webdev|game dev|dev|devops|coder|sysadmin|software dev|hackerman|cybersecurity expert|ai developer|developer advocate|it admin|code monkey|game designer|gamedev|programer|webmaster|it professional|data engineer|computer genius
+camera|3|photography|photoshoot|slr|point and shoot|snap camera
+movie-camera|3|cinematography|videography|filmmaking|moviemaking|movie industry
+handheld-microphone|3|karaoke|mc mic|vocal mic
+studio-microphone|3|podcast|radio studio|podcaster|voiceover
+mixing-console|3|dj booth|sound mixing|soundboard|sound desk
+musical-notes|3|melodies|soundtrack|lullaby|soundwave|playlist|background music
+acoustic-guitar|3|guitare|guitarra|six string|guitarist instrument|strumming
+electric-guitar|3|rock n roll|rock and roll|rockstar instrument|heavy metal|leadguitar
+synthesizer|3|synthwave keys|synths|modular synth|analog synth
+# Ordinary language for animals
+cat|3|kittykat|catty|kitteh|purr|purring|purring kitten|meowww|meoww|mew|miau|miaow|meow meow|floofcat|pussycat|mouser|catboy|catgirl|catt|kittykitty|kittie|kitties|kittykatt|kittehs|kittens|kittymew|furball|feline friend|furry feline|fur baby cat
+dog|3|pupperino|doge|doggie|dawgg|doggos|doggies|doggooo|woof|woof woof|bork|barking|bow wow|arf|puppers|poochie|pupperdog|doggy dog|doggy doggy|four legged friend|canine friend|best boy|good boy|good girl|puppydog|pupster|furbaby|domesticated canine
+black-cat|3|voidcat|void kitty|midnight kitty
+siamese-cat|3|siamesecat|siamese kittycat
+calico-cat|3|tortie|tortoiseshell kitty
+golden-retriever|3|goldie|goldenretriever|retriver|retriever pup
+corgi|3|corgo|corgis|corgie|corgipup
+husky|3|huskie|huskies|sleddog|huski
+frog|3|froggies|froge|ribbit|ribbit ribbit|frogo|froggo|frogg|froggi|amphibian|froglike
+toad|3|toadd|toads|toadies|toadlike|toadal|ribbiting toad
+rabbit|3|bnuuy|bunbun|hoppy|hoppy friend|bunnie|bunnyrabbit|bunnies|flopsy|cottontail bunny|bunnybun
+pig|3|oink|oink oink|piggie|piglette|piggo|porcine
+cow|3|moo|moo moo|moomoo|bovine|moo cow|dairy animal
+horse|3|neigh|equine|horsie|horsey|ponies|ponys|horsey friend
+ewe|3|baa|baa baa|ovine|lambkin|wooly friend|sheeps
+duck|3|quack|quack quack|quacker|duckies|duckyduck
+goose|3|honk honk|honker|geese
+bird|3|chirp|tweet tweet|avian|birdies|birbs|birbo|feathered friend|chirping|tweeting
+owl|3|hoot hoot|whooo|whoooo|owlie|wise bird
+raven|3|caw caw|corvine|ravens
+chicken|3|cluck|cluck cluck|hens|chook|poultry
+rooster|3|cockadoodledoo|roosters|cockerels
+lion|3|roar|rawr|lionheart|lionhearted|big mane
+tiger|3|tigress|tigers|tigris|tigerish
+bear|3|bearie|bearish animal|big furry bear|ursine
+teddy-bear|3|teddies|teddybear|stuffy|softie|plushies|stuffie|cuddly friend|plushy|plush|plushie toy
+panda|3|pandy|pandabear|pandas
+polar-bear|3|polarbruin|polarbear|arctic bruin
+monkey|3|monke|monkies|monkeys|primate|simian
+gorilla|3|gorillas|gorila|ape like
+dolphin|3|porpoises|cetacean|dolphins
+whale|3|whales|whale song|leviathan
+seal|3|sealpup|seals|seal cub
+octopus|3|octopod|octopods|cephalopod|octopuses|eight armed friend
+fish|3|fishies|fishes|aquatic animal|freshwater species|marine animal|scaly friend|finny friend
+tropical-fish|3|aquarium pet|tropical aquarium fish
+butterfly|3|butterflies|lepidopteran|flutterby|butterfli
+honeybee|3|buzz buzz|bzz|bzzz|bzzzz|bumblebees|bees|honey bees
+bug|3|bugs|insects|buggy critter|creepy crawly|beastie
+spider|3|arachnid|spiders
+snake|3|snek|hiss|slither|serpentine|snakes
+lizard|3|reptilian|reptile creature|reptiles|scaly reptile
+sauropod|3|dinos|dinosaurs|dinousaur|dinosaurian|longneck|longneck dino|bronto
+t-rex|3|tyrannosaur|trexes|trex|rexy|raptors
+dragon|3|draggo|dragons|dragoon beast|draconic|dragonlike|wyrm|wyrmling|firebreather|dragonling
+unicorn|3|unicorns|unicornio|alicorn|mythical equine|magical pony
+phoenix-bird|3|phoenixes|phoenix bird|reborn bird|bird of rebirth
+alien|3|et creature|extraterrestrials|offworlder|exobiology|alien lifeform
+alien-monster|3|monsters|monsterous creature|kaiju|boss monster|pixel beast|space critter
+ghost|3|booo|boo|spirit apparition|spooky apparition|spectral|phantasm|ghostly|haunting
+skeleton|3|skelly|skeletons|skeletal|skelebones|undead skeleton
+grim-reaper|3|reaper|death personified
+# Informal roles and fantasy settings
+wizard-hat|3|pointy cap|pointy sorcerers hat|wizards cap
+person-mage|3|wizzard|magus|archmage|arcanist|spell caster|sorceror|magical man|sorcery|wizardly|wiz|spell casting|mystic sage
+woman-mage|3|witchy|witchcraft|witches|spellbinding witch
+person-elf|3|elvish|elven|elfin|fae elf
+person-fairy|3|fae|faeries|faery|fairies|pixies
+person-superhero|3|caped crusader|masked avenger|heroic figure|superheroes|super powers|superheroic|heroism|superhuman hero|comic book hero
+person-supervillain|3|evil mastermind|villainy|villains|supervillains|nemesis|final boss
+knight|3|paladin|heroic knight|medieval knight|knights|knightly|chivalrous knight|armored champion
+warrior|3|adventurer warrior|champions|sellsword|swordfighter|swordmaster|mercenary|fighter character
+pirate|3|yo ho ho|arr matey|pirates|piracy|corsair|sea raider
+santa-claus|3|ho ho ho|father christmas|saint nick|holiday visitor
+cowboy|3|yeehaw|yeehah|howdy partner|wrangler|western rider
+police-officer|3|cops|policeforce|law enforcement|detective officer
+firefighter|3|fire crew member|firefighters|first responder
+astronaut|3|spaceperson|spacewalker|astronaught|astronauts|spacefarer|stargazer in a suit
+scientist|3|science|laboratory researcher|academia|scientific genius|science nerd|research|researcher
+artist|3|painterly artist|artiste|visual creator|fine arts|artistic person
+singer|3|songwriter|performer|music star|popstar|vocalist|musical artist|singing
+man-dancing|3|dancer|dancers|dance|dancing guy
+woman-dancing|3|ballerinas|ballroom dancer|ballet|flamenco
+person|3|humanity|humans|people|gamer portrait|costumed adventurer|characters|character|persona|young adult
+old-man|3|grandad|gramps|grandpa|pops|oldtimer|elderly gentleman
+old-woman|3|granny|grandmom|grandma|grandmum|grandmother|elders
+health-worker|3|healthcare|medicine profession|doctors|medical professional|doctoring
+teacher|3|teaching|teaching professional|educator|instructor|teachers
+student|3|students|graduate student|studying|scholar|schoolkid
+cook|3|cooking professional|home chef|chef de cuisine|kitchen staff
+# Culture, everyday items, travel
+automobile|3|vroom|vroom vroom|automotive|motoring|autos|beep beep|motorcar|carro|transportation|wheels
+racing-car|3|racecars|formula racing|racecar|racing|motorsport|motorsports|carracing
+convertible|3|convertiblecar|cabrio|droptop|roofless automobile
+motorcycle|3|motorbikes|moto|motorbiking|motorcycling
+bicycle|3|bikes|bicycling|cycling|cycling bike|pedaling
+train|3|choochoo|choo choo train|locomotion|trains|rail transport
+airplane|3|aviation|planes|aeroplanes|jetliner|aeronautical|air travel
+rocket|3|blastoff|blast off|spaceflight|liftoff|takeoff|rocketry|launch|launching|take off
+flying-saucer|3|ufos|uap|space visitor|extraterrestrial craft
+space-station|3|spacestation|orbital platform|orbiting base
+satellite|3|satellites|orbiter probe|satcom|telecommunications satellite
+sun|3|sunnyface|sol|the sun icon
+full-moon|3|fullmoon|moony|moonface
+globe-showing-americas|3|terra|globe icon|the world icon|earthlike|terrestrial planet
+ringed-planet|3|exoplanets|gasgiant|ringed world
+cheese-wedge|3|cheesy|cheddar cheese|cheeseblock
+birthday-cake|3|bday|happybirthday|birthday|birthday surprise|birthdayparty
+cookie|3|cookies|biscuits|chocochip|choc chip
+chocolate-bar|3|choccie|choc|chocolates|sweet tooth
+candy|3|sweets|candies|candyland
+pizza|3|pizzas|pizzapie|pizza time|za slice
+hamburger|3|burgers|hamburgers|cheezburger|cheeseburgers
+doughnut|3|doughnuts|donuts|donutshop treat
+coffee-mug|3|cuppa|cuppa joe|coffeemug|java mug|morning brew|caffeine|coffee break
+teacup-without-handle|3|teatime|tea time|hot cuppa
+ice-cream|3|gelati|icecream|frozen dessert
+bread|3|breadloaf|bakery loaf|sliced loaf
+pot-of-food|3|cuisine|breakfast meal|dinnertime|dining|hungry|yum|yummy|delicious|tasty|foodie|snacks
+rose|3|roses|rosy bloom|floral rose
+bouquet|3|florals|blooms|flower arrangement|floral display
+sunflower|3|floral|blooming|flowering|flowers|flower power
+potted-plant|3|botanical|plants|houseplants|greenery|vegetation|plantlife|botany
+cactus|3|cacti|cactuses|prickly plant
+deciduous-tree|3|arboreal|woodsy tree|treehouse tree
+leaf-fluttering-in-wind|3|leafy|foliage|leafage
+mushroom|3|shroom|shrooms|mushrooms|fungal|fungi
+snowman|3|snowmen|frosty friend
+open-book|3|literature|literary|novels|reading|fiction
+artist-palette|3|art supplies|paint colors
+pencil|3|pencil stub
+movie-camera|3|movies|cinema camera|cinematographer|filmmaker|filmmakers
+castle|3|stone fortress|old stronghold
+crystal-ball|3|fortune telling|clairvoyance|prophecy|divination|the future
+magic-wand|3|abracadabra|hocus pocus|sorcery wand|wand of power
+treasure-chest|3|booty chest|buried loot|treasures|loot|treasuretrove
+gem-stone|3|precious gem|gems|diamonds|gemstones|jewels|bling
+money-bag|3|wealth|fortune|wealthy|riches|cashmoney
+# Conversational impressions. Only when there is no stronger information.
+waving-hand|6|hi|hiya|hello|hey|hey there|hi there|hey you|greetings|howdy|goodbye|bye|bye bye|bonjour|ciao|hola|aloha|heya|yo|hello world|how are you|welcome|welcome back|see you|see ya|hello there|good morning|good evening|good afternoon|wave|waving|hi everyone
+folded-hands|6|thanks|thank you|thank u|thanks so much|thank you so much|grateful|gratefulness|gratitude|many thanks|i appreciate it|thanks a lot|prayer|praying|amen
+thumbs-up|6|great|awesome|nice|amazing|yes|yep|yup|great job|good job|well done|works|bravo|perfect|positive|approve|cool beans|good|will do|sounds good|great work
+thumbs-down|6|nope|nah|not good|dislike|not great|bad
+ok-hand|6|okay|ok|okie|alright|okey dokey|fine|all good|sure
+person-shrugging|6|idk|dunno|i dunno|i do not know|i dont know|whatever|who knows|no idea|what now|maybe|unsure|shrug|uncertain
+thinking-face|6|hmm|hmmm|thinking|pondering|thoughtful|thoughts|interesting|what if|why|curious|contemplative|wondering|i wonder|what|what do you think|let me think
+astonished-face|6|wow|whoa|woah|wowza|amazed|incredible|unbelievable|shocked|astounded|surprise|surprised|mind blowing|mindblowing|no way|oh my|omg|gasp
+face-with-tears-of-joy|6|haha|hahaha|hahahaha|hehe|hehehe|lmao|lol|laughing|hilarious|funny|silly|too funny|laugh|laughter|funniest|humor|haha wow
+heart-hands|6|i love you|luv|i luv you|lots of love|love you|much love|ily|affection|loving
+smiling-face|6|happy|happiness|friendly|smiling|pleasant|content|cheerful|joy|kindness|gentle|feeling good|good vibes|smile please|i am happy|delighted|glad|cute|adorable|sweet
+grinning-face|6|grin|excited|happy face|thrilled|beaming|ecstatic|cheery
+smiling-face-with-sunglasses|6|cool|chill|chilling|chilled|coolest|stylish|cool guy
+smiling-face-with-heart-eyes|6|beautiful|gorgeous|lovely|in love|adorable face|wonderful|pretty|stunning
+face-blowing-a-kiss|6|kiss|kisses|mwah|xoxo|send kisses
+angry-face|6|angry|mad|furious|irritated|annoyed|grumpy|rage|anger|frustrated|upset
+crying-face|6|sad|sadness|depressed|cry|crying|unhappy|boo hoo|sorrow|lonely|tears|feeling sad|weeping
+fearful-face|6|scared|afraid|fear|terrified|frightened|anxious|fearful|oh no|panic
+confused-face|6|confused|confusion|huh|what is this|i am confused|bewildered|i dont understand
+sleeping-face|6|sleep|sleeping|goodnight|good night|sleepy|tired|exhausted|asleep|nap|napping|sweet dreams|zzzz|zzzzz|yawning
+face-with-thermometer|6|sick|ill|under the weather|feeling sick|fever
+cold-face|6|brr|brrr|freezing|frozen solid|shivering
+hot-face|6|hot|boiling|too hot|sweating
+zany-face|6|weird|strange|crazy|wild|goofy|wacky|madness
+wrapped-gift|6|surprise me|surprise please|a surprise|gift for you
+game-die|6|random|anything|anything at all|random thing|something random|choose for me|pick one|pick something|roll the dice
+clapping-hands|6|clap|clapping|applause|congrats|congratulations|congratulations to you|celebrate
+party-popper|6|yay|hooray|woohoo|lets go|hurray|woo hoo|happy new year
+
+
+# Lighting, color and scenery. This optional fallback never displaces core descriptors.
+c.red|6|reddish|ruby red|vermillion|vermilion|rouge|carmine|bloodred|rust|rusty|brickred|firetruck red|cinnabar|cerise|cherryred|maroonish|crimsoned|scarlet red|reddened|redish|burgandy|raspberry red
+c.orange|6|orangey|orangish|orangeish|terracotta|ochre|ochery|rust colored|copper|bronze|coppery|tangerine orange|orange toned|saffron|sandstone orange
+c.yellow|6|yellowish|yellowy|lemony|sulfurous yellow|buttery|yellowish green|amber colored|sunshiny|canary yellow|mustard yellow|straw colored|chartreuse yellow
+c.green|6|greenish|verdant|viridian|olive green|sage green|minty|emerald green|mossy|grassy green|limegreen|lime green|forest green|chartreuse|seafoam|moss green|emerald green|kelly green|jade green|turqoise green|greenery colored
+c.blue|6|bluish|blueish|bluish gray|navy blue|cerulean|azure|bluish grey|ultramarine|sapphire blue|royal blue|cobalt blue|skyblue|sky blue|lapis lazuli|periwinkle|denim blue|cornflower blue|bluegrey|bluegreen
+c.purple|6|purplish|purplish blue|purply|lilac purple|lavender purple|mauve|indigo purple|violet colored|grape colored|aubergine purple|lavendery|mulberry purple|magenta purple|orchid purple|purplish red
+c.pink|6|pinkish|pinky|rosy|rose pink|fuschia|fushia|blush|bubblegum|bubblegum pink|hotpink|salmon pink|dusty rose|rose colored|neonpink|pinkish purple
+c.black|6|blackish|midnight black|noir|jetblack|ebony|pitchblack|inky|coalblack|charcoal colored|charcoal gray|ash black|pitch dark|raven black|obsidian black
+c.white|6|whitish|offwhite|snowwhite|snowy white|alabaster|chalky|chalk white|pearly|pearl white|milky|milky white|eggshell|ivory white|porcelain white|bone white|pale grey|silvery|grayish|greyish
+c.cyan|6|aquamarine|bluish green|turqoise|turqouise|turquise|aquatic blue|teal blue|bluegreen|aquagreen|turquoise blue|bright teal|cyan blue|electricblue|turquois|turquoisey
+c.brown|6|brownish|beige colored|sepia|chestnut brown|umber|tan brown|chocolate brown|sienna|coffee brown|oaky|auburn|hazel|tawny|khaki|reddish brown|earthy|darkbrown|warm brown
+c.gold|6|gilded|goldenrod|gilt|golden yellow|metallic gold|goldish|golden brown|honey colored|champagne gold|gold hued|glittering gold
+l.sunset|6|amber glow|warm|sunsetty|sundown|dusk sky|sunfall|sun dropping|afterglow|golden hour|goldenhour|after work|evening glow|honeyed light|orange glow|warm tones|warm lighting|orange light|westering|last light|late afternoon|after noon|autumn tones
+l.sunrise|6|dawntime|early morning|new day|first light|break of day|first rays|morning light|day break|early light|sunup|daybreak light|softlight|rosy dawn|first thing|soft glow|rosy sky
+l.day|6|clear skies|daylit|daytime light|brightly lit|sunny day|bright sunlight|high noon|mid morning|brightly|cheerful light|well lit|cloudless|sunburst|summery|blue skies|high key|day light|summer light|lightness|easygoing
+l.night|6|nocturnal|nightly|in darkness|darkish|darkened|nightfall|nighttide|night sky|moonless|unlit|dim|lowlight|stygian|pitch dark|after dark|low light|midnite|dimly lit|midnight glow|midnight blue sky|noir scene|darkness falls|twinkle at night|starless|dimly|bedtime
+l.aurora|6|northernlight|auroral glow|borealis|auroraborealis|polar lights|polar glow|shimmering skies|solar wind|aurora borealis|iridescent curtains|iridescent|shimmering|opalescent
+l.eclipse|6|eclipsed|totality|solar corona|corona glow|backlit|backlight|back lighting|silhouetted|silhouette|penumbra|umbra|eclipsing|eclipse sky
+l.twilight|6|dusky|bluehour|blue hour|twilit|twighlight|after sunset|twilight glow|evening sky|mid evening|dusky sky|crepuscular|sundown glow|dim light|subdued lighting|moody lighting
+l.neon|6|glowy|glowing|glow|luminous|radiant|phosphorescent|fluorescent|fluoro|glow in the dark|incandescent|electroluminescent|hypercolor|ultraviolet|digital glow|synth|electric glow|acid colors|cyber|futurism|technofuture|laserlight|laser lit|futuristic glow|led lights|blacklight|neonlit|nightlife|cybernetic
+l.cosmic|6|astral|starbound|interplanetary|spacetime|cosmological|celestial light|stardust|intergalactic|otherworldly|extraterrestrial glow|stellar|outerspace|extraterrestrial light|spacey|astronomical|astronomy|cosmology|sci fi|science fiction|beyond earth|eerie cosmos|astrophysical
+l.underwater|6|aquatic|marine|submerged|subaquatic|watery|submersed|below the surface|oceanic|abyssal|subsea|underwater glow|oceanic glow|aquamarine glow|aquarium light|seawater|underwater light
+l.fire|6|fiery|flames|flame|burning hot|ablaze|scorching|scorched|smoldering|smouldering|inflamed|flaming hot|fiery glow|infernal|hellish|on fire|molten|heated|blazing hot|firelight|firelit|blaze|flamelit|lava glow|ember|fireside|incinerated|alight|incandescent heat
+l.winter|6|wintry|wintery|wintry light|icy cold|frostbitten|frozen over|glacial|arctic cold|cold tones|frigid|frosted|chilling|winter light|frosty morning|freezing cold|frosty blue|icy blue|ice cold|subzero|chilly light|snowbound|nippy|frost
+l.violet|6|mysterious|whimsical|whimsy|dreamlike|dreamy glow|magic light|fairylike|wonderland|enchanted glow|fantastical|sorcerous|magical glow|ethereal glow|fantasy lighting|violet sky|enchanted world|surrealism|mystical glow|spellbound|imaginary|fantastical world|mystical light|magical realism|mystifying|fantastical glow|mythic|mythical|eerie|haunting glow|fairytale lighting|bewitching|psychedelic
+l.overcast|6|gloom|cloud covered|clouded|gray skies|grey skies|monochrome|grayscale|greyscale|desaturated|black and white|washed out|somber|sombre|muted|dreary|bleak|ominous|foreboding|gloomy weather|cloud cover|dull|sad tones|gray day|muted colors|dim sky|grey day
+w.rain|6|rainfall|rainy day|drizzle|drizzling|shower of rain|pouring|raining hard|showery|precipitation|sprinkling|downpour|rainy weather|light rain|gentle rain|heavy rain|raincloud|rain drops|rainstorms|drizzly|rainier|monsoon|rainyday|raindrop|wet weather|pitter patter|rains
+w.snow|6|snowfall|snowflakes|snowing heavily|snowing outside|snowing gently|flurries|snow flurry|flurry|whiteout|white out|blizzards|snow covered|snow capped|snowcapped|snowy day|powder snow|powdery snow|snowy weather|snowstorm|snowed in|hailstorm|snowing hard|snows
+w.fog|6|mist|fogbound|fogged|mist filled|hazy light|morning mist|cloud of mist|misty weather|misty morning|low clouds|haze|dense fog|smog|smoggy|obscured by mist|humid|mistiness|steamy|misted|mistlike|misty fog|fog bank|veiled|smoky haze|mist rising
+w.storm|6|tempest|tempestuous|thundering|thunderous|thunder and lightning|electrical storm|windy|dark clouds|gale|turbulent|thunderclouds|storm clouds|raging storm|stormfront|thunderstorm|thunderstorms|squall|thunderclap|rumbling|stormclouds|typhoon|hurricane winds
+w.stars|6|twinkling|sparkly stars|starrynight|starryskies|starlit|starry eyed|sprinkled with stars|starry night|shooting stars|constellations|night full of stars|twinkle|twinkles|starlight|starfields
+w.sparks|6|sparkling lights|sparkly|firelight sparks|fire spark|spark|sparking|sparks flying|embers flying|glimmer|glittering|shiny|bokeh|glittery|scintillating|dazzling|flashing|glints|motes|starbursts
+w.hearts|6|lovebirds|lovey dovey|lovely hearts|romance|loving hearts|heartwarming|romantically|valentine day|valentinesday|sweetheart|lovestruck|lots of hearts|loving mood
+w.rainbow|6|rainbow colored|colorful|colourful|multicolor|multicolour|multicoloured|spectrum|technicolor|polychrome|rainbowish|rainbowy|rainbow colors|rainbow coloured|all the colors|all the colours|vibrant colors
+w.leaves|6|falling leaves|autumnal leaves|leaf fall|falling foliage|autumncolors|fall colors|autumn colors|autumn breeze|fall foliage|falling leaf|fall season|leaf litter|autumn tones
+w.bubbles|6|bubbling|soapy|air bubbles|fizzy|bubbly water|bubble bath|soap bubbles|frothy|foam|froth|foamy|bubbles floating|bubbles everywhere
+w.petals|6|petal|petals falling|flowers falling|rose petals|cherry petals|pink petals|blossoming|petal shower|bloom season|springtime|flower petals falling|falling petals
+w.fireworks|6|new years eve|firework show|newyears|fireworks display|celebratory|festive|festivities|anniversary|carnival|holiday celebration
+# Places and environments
+s.mountains|6|mountainous|mountaintops|highlands|steep hills|snowcaps|glacial peaks|alpine landscape|craggy|rocky peaks|high altitude|mountain ridge|rolling hills|hilly|mountainscape|rockies landscape|high country|alpine scenery|himalayan|alpinism
+s.city|6|urban landscape|architecture|downtown skyline|cityscape|cityscapes|cybercity|urbanscape|megapolis|highrises|downtown city|modern skyline|skyrise|urbanism|skyscraper skyline|financial district|townscape|capital cities|urban area|future skyline|bigcity|metropolitan|metropolitan area|citylife
+s.castle|6|fairytale kingdom|castle grounds|castles|stronghold|medieval fortress|enchanted kingdom|kingdoms|medieval times|stone fortress|fortification|fairyland|royal palace|palaces|fortified|moat
+s.islands|6|archipelago|isle|islet|atoll|isles|islets|floating island|islanders|tropical paradise|island paradise
+s.desert|6|arid|sandy|sand dunes|drought|barren|drylands|sandscape|arid land|arid landscape|sandy dunes|desertscape|oasis|western desert|desolate|dustbowl|dunes landscape|sahara desert
+s.forest|6|forests|rustic woodland|rainy woods|forestland|forested|wooded|deepwoods|woodsy|woodsland|thick trees|trees everywhere|wildwood|wooded landscape|pinewoods|enchanted woods|woodlands|wilderness area|deep woods|backwoods|nature reserve|outside in nature
+s.beach|6|seafront|coastal|coastal landscape|oceanfront|seaside view|sandy shores|white sand|seascapes|tropics|shorelines|sunbathing|vacation|beachside|beachfront|seashores|sea side|coastlines
+s.ocean|6|surfing waves|seascape|nautical|marine life|open seas|atlantic ocean|ocean waves|oceanfront view|calm seas|the deep|open ocean|tidal|waves crashing|sea breeze|seafoam waves|seawater|saltwater|maritime
+s.meadow|6|pastoral|rolling countryside|country landscape|flowerfields|grassy landscape|grasslands|spring meadow|grassland|wildflowers everywhere|prairies|country scenery|pastureland|grass field|outdoors|outdoor|open field|countryside|wildflower meadow
+s.snow|6|northpole|antarctic|arctic landscape|frozen tundra|wintery landscape|winter mountains|icy landscape|snowland|winterwonderland|ice fields|icelandic landscape|snow drifts
+s.space|6|outerspace|spacescape|interplanetary space|outer universe|spaceflight|in orbit|zerogravity|gravity free|solarsystem|starfield|interstellar space|extraterrestrial world|asteroid field|milkyway|spacewalk|deepspace|zero gravity|deep cosmos
+s.moon|6|moonscape|lunar surface|lunar ground|moonwalk|moonbase|moonrock|lunar orbit|moonlight landscape
+s.mars|6|marscape|martian terrain|martian ground|planetmars|martian landscape|martian desert|mars surface|martian colony
+s.underwater|6|subaquatic world|undersea world|underneath the sea|ocean depths|marine ecosystem|deepsea|diving|submarine landscape|coralreef|sea bed|below water|below sea level|fish tank|fishtank|abyss
+s.jungle|6|jungles|jungleland|rainforests|tropical vegetation|rain forest|rainforest canopy|thick jungle|dense foliage|jungle canopy|tropical climate|wild jungle
+s.volcano|6|volcanic eruption|volcanoes|volcanism|erupting|molten lava|fiery lava|volcanic landscape|magma chamber|molten rock|lavaland|volcanic island
+s.canyon|6|canyonlands|grandcanyon|wildwest|badlands|gulch|gorges|gorge valley|ravines|canyon walls|canyon landscape
+s.cave|6|caverns|caving|inside a cavern|cave system|catacombs|subterranean|dungeons|underworld|underground cavern|underground lair|dungeon room|crystalline cave
+s.lake|6|rivers|riverbend|riverfront|lakes|riverside|creekside|ponds|river side|by the water|lake shore|brook|waterhole|still water|lakeview|bayou water|serene water|reflective water|mountainlake
+s.swamp|6|marshy|swampy|boggy|wetland|swamps|bogs|swamplands|marshland|quagmire|mangroves
+s.park|6|playgrounds|public park|citypark|picnic area|recreation area|parkland|courtyard|public garden|outdoor picnic
+s.garden|6|flowerbed|gardening|gardens|back garden|rose garden|zen garden|flowers everywhere|botanical gardens|gardenscape|flowers bloom|flower garden|garden path|yard|flowerbeds
+s.village|6|little town|small town|smalltown|hometown|rural town|countryside village|villages|rustic|hamlets|village square|towns|vintage town
+s.farm|6|farmlands|farming|country farm|barnyard|farms|fields of wheat|farm yard|ranches|agriculture|agricultural|farm fields|crops|ranchland|cornfields
+s.road|6|highways|highway|roads|speedway|roadtrip|road trip|country road|asphalt road|motorways|intersection|roadside|tarmac|highway road|driving lane|raceway|roadsides|road surface|offroad|driveway
+s.temple|6|temples|shrines|temple grounds|ancient shrine|spiritual sanctuary|pagodas|temple complex|sacred place|monasteries
+s.ruins|6|ancient rome|ancient greece|ancient city|ruined city|ruined|abandoned|lost civilization|archaeology|archaeological site|archaeological|ancient remains|ancient buildings|ruined temple
+s.pyramids|6|ancient egypt|egyptian desert|pyramid complex|pyramids of egypt|egyptian pyramids
+s.bridge|6|bridges|river crossing|long bridge|viaducts|suspension bridges|overpass|footbridge
+s.harbor|6|ports|nautical harbor|harbours|harbors|shipyard|fishing port|harborside|oceanside docks|marinas|harbourside|dockyard|wharf|quay
+s.cabin|6|wooden lodge|loghouse|woodland cabin|ski lodge|forest lodge|log cabins|cabins|wooden hut|wood cabin|mountain cabin|logcabin
+s.camp|6|campsites|campsite|campgrounds|outdoor camp|summer camp|encampment|wild camping|camping ground|backpacking|around the campfire
+s.waterfall|6|cascade|cascading|water falls|cascading water|waterfall landscape|waterfalls|cascades|rushing water
+s.savanna|6|wildlife safari|savannahs|savannas|grassland safari|african safari|safari park|african plains
+s.graveyard|6|graveyards|cemeteries|haunted graveyard|tombstones|burial ground|ghoulish|spooky setting|spookiness|ghostly place|haunted place|scary|creepy|horrifying
+s.room|6|indoors|interiors|lounge room|cozy living room|apartment interior|inside a house|home interior|in a room|bedrooms|livingroom|homely|comfortable|cozy|cosy
+s.kitchen|6|kitchens|kitchenette|cooking area|kitchen counter|dining room|diningroom|dining area|bakery kitchen
+s.library|6|libraries|bookstore|bookshops|reading room|rows of books|bookcase|bookcases|bookshelves|reading corner
+s.lab|6|laboratories|scientific lab|laboratory room|research lab|labs|science lab|science room|chemistry lab|robotics lab|tech lab|research facility|makerspace
+s.stage|6|onstage|concert stage|concerts|live show|livemusic|music festival|theatres|theaters|dancefloor|nightclub|dance floor|music venue|discotheque|stage lights|concert hall
+s.street|6|downtown street|streets|citystreet|urban street|street scene|neighborhood street|street corner|streetscape|sidewalks|crosswalk|laneway|narrow alley|alleyways|cobblestones|boulevards
+s.cafe|6|cafes|tea shop|teashop|coffeehouse|coffeeshop|cafeteria|coffee bar|restaurants|restaurant table|coffee shops|outdoor cafe|dining out|shop interior|bakeries
+s.school|6|campus|education|class|classrooms|schools|college campus|schoolyard|primary school|highschool|elementary school|lecture hall|chalkboard|academy
+s.factory|6|industry|factory floor|factories|factoryscape|industrial site|warehouses|manufacturing|power plant|workshops|mechanical workshop|manufacturing plant|refinery
+s.airport|6|airports|airstrip|airfield|airport terminal|runways|landing strip|runway lights|aerodrome|airbase
+s.station|6|railways|railroads|platform|trainstation|train platform|train tracks|railway tracks|platforms|rail station|subway platform|stations|railway platform|train yard
+s.stadium|6|sports arena|stadiums|sports field|sports stadium|sports ground|football field|football pitch|soccer field|athletics|ballgame|arenas|sports event|coliseum
+s.sky|6|sky high|skies|cloudscape|up above|above the clouds|in air|airy|skyward|skyline clouds|high up|open sky|open air|atmosphere|bluesky
+person|6|avatar|avatars
+video-game|6|game|games
+smiling-face|6|smile|smiles

@@ -1,0 +1,4731 @@
+[
+  {
+    "id": 1,
+    "prompt": "Can you make me an old-fashioned drawing of a shiba with reading glasses?",
+    "group": "question",
+    "primary": [
+      "shiba-inu"
+    ],
+    "close": [
+      "akita",
+      "dog",
+      "dog-face"
+    ],
+    "acceptable": [
+      "shiba-inu",
+      "akita",
+      "dog",
+      "dog-face"
+    ],
+    "secondary": [
+      [
+        "glasses"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 2,
+    "prompt": "What would it look like if a family of otters had a sailboat?",
+    "group": "question",
+    "primary": [
+      "otter",
+      "otter-face"
+    ],
+    "close": [],
+    "acceptable": [
+      "otter",
+      "otter-face"
+    ],
+    "secondary": [
+      [
+        "sailboat",
+        "sail-catamaran"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 3,
+    "prompt": "Show me a rainbow-colored axolotl if you can",
+    "group": "question",
+    "primary": [
+      "axolotl"
+    ],
+    "close": [
+      "salamander",
+      "mudpuppy"
+    ],
+    "acceptable": [
+      "axolotl",
+      "salamander",
+      "mudpuppy"
+    ],
+    "secondary": [
+      [
+        "w.rainbow"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 4,
+    "prompt": "I wonder what a little steam train looks like from the side",
+    "group": "question",
+    "primary": [
+      "locomotive"
+    ],
+    "close": [
+      "train",
+      "steam-train"
+    ],
+    "acceptable": [
+      "locomotive",
+      "train",
+      "steam-train"
+    ],
+    "secondary": [],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 5,
+    "prompt": "could you put a flying saucer above a snowy neighborhood around midnight",
+    "group": "question",
+    "primary": [
+      "flying-saucer"
+    ],
+    "close": [
+      "ufo",
+      "alien-spaceship"
+    ],
+    "acceptable": [
+      "flying-saucer",
+      "ufo",
+      "alien-spaceship"
+    ],
+    "secondary": [
+      [
+        "s.snow",
+        "w.snow"
+      ],
+      [
+        "l.night"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 6,
+    "prompt": "Where would a small owlet go to get a cup of tea?",
+    "group": "question",
+    "primary": [
+      "owlet",
+      "owl"
+    ],
+    "close": [
+      "barn-owl",
+      "snowy-owl"
+    ],
+    "acceptable": [
+      "owlet",
+      "owl",
+      "barn-owl",
+      "snowy-owl"
+    ],
+    "secondary": [
+      [
+        "teacup-without-handle",
+        "tea",
+        "coffee-mug"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 7,
+    "prompt": "I can't draw. Can you do a sleeping dog by a fire?",
+    "group": "question",
+    "primary": [
+      "dog"
+    ],
+    "close": [
+      "dog-face",
+      "puppy",
+      "sleeping-dog"
+    ],
+    "acceptable": [
+      "dog",
+      "dog-face",
+      "puppy",
+      "sleeping-dog"
+    ],
+    "secondary": [
+      [
+        "fire",
+        "campfire"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 8,
+    "prompt": "Imagine an explorer stumbling across a forgotten pyramid in the woods.",
+    "group": "question",
+    "primary": [
+      "explorer",
+      "adventurer"
+    ],
+    "close": [
+      "person",
+      "hiker",
+      "traveler"
+    ],
+    "acceptable": [
+      "explorer",
+      "adventurer",
+      "person",
+      "hiker",
+      "traveler"
+    ],
+    "secondary": [
+      [
+        "great-pyramid",
+        "s.pyramids"
+      ],
+      [
+        "s.forest"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 9,
+    "prompt": "A picture of my childhood home, low roof, yellow doors and a picket fence",
+    "group": "question",
+    "primary": [
+      "house",
+      "home"
+    ],
+    "close": [
+      "house-with-garden",
+      "cottage",
+      "bungalow",
+      "farmhouse"
+    ],
+    "acceptable": [
+      "house",
+      "home",
+      "house-with-garden",
+      "cottage",
+      "bungalow",
+      "farmhouse"
+    ],
+    "secondary": [],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 10,
+    "prompt": "My kid wants to see a baby dinosaur in outer space",
+    "group": "question",
+    "primary": [
+      "baby-dinosaur",
+      "sauropod",
+      "t-rex"
+    ],
+    "close": [
+      "dinosaur",
+      "triceratops",
+      "stegosaurus"
+    ],
+    "acceptable": [
+      "baby-dinosaur",
+      "sauropod",
+      "t-rex",
+      "dinosaur",
+      "triceratops",
+      "stegosaurus"
+    ],
+    "secondary": [
+      [
+        "s.space"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 11,
+    "prompt": "can it do a parakeet playing a tiny keyboard?",
+    "group": "question",
+    "primary": [
+      "parakeet",
+      "budgie"
+    ],
+    "close": [
+      "parrot",
+      "cockatiel",
+      "macaw"
+    ],
+    "acceptable": [
+      "parakeet",
+      "budgie",
+      "parrot",
+      "cockatiel",
+      "macaw"
+    ],
+    "secondary": [
+      [
+        "musical-keyboard",
+        "synthesizer",
+        "grand-piano"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 12,
+    "prompt": "Do a portrait of an astronaut who happens to be a horse.",
+    "group": "question",
+    "primary": [
+      "astronaut",
+      "horse"
+    ],
+    "close": [
+      "space-suit",
+      "astronaut-helmet",
+      "horse-face"
+    ],
+    "acceptable": [
+      "astronaut",
+      "horse",
+      "space-suit",
+      "astronaut-helmet",
+      "horse-face"
+    ],
+    "secondary": [
+      [
+        "horse",
+        "astronaut"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 13,
+    "prompt": "What if a garden gnome wore a party hat to a funeral?",
+    "group": "question",
+    "primary": [
+      "garden-gnome",
+      "gnome"
+    ],
+    "close": [
+      "dwarf",
+      "person-elf"
+    ],
+    "acceptable": [
+      "garden-gnome",
+      "gnome",
+      "dwarf",
+      "person-elf"
+    ],
+    "secondary": [
+      [
+        "party-hat"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 14,
+    "prompt": "What color would a starfish be if it lived on Mars?",
+    "group": "question",
+    "primary": [
+      "starfish"
+    ],
+    "close": [],
+    "acceptable": [
+      "starfish"
+    ],
+    "secondary": [
+      [
+        "planet-mars",
+        "s.mars"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 15,
+    "prompt": "Do you know what a sunfish looks like?",
+    "group": "question",
+    "primary": [
+      "sunfish"
+    ],
+    "close": [
+      "fish",
+      "tropical-fish",
+      "discus-fish"
+    ],
+    "acceptable": [
+      "sunfish",
+      "fish",
+      "tropical-fish",
+      "discus-fish"
+    ],
+    "secondary": [],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 16,
+    "prompt": "Can you show me a grainy photo from an old camcorder?",
+    "group": "question",
+    "primary": [
+      "camcorder",
+      "video-camera"
+    ],
+    "close": [
+      "camera",
+      "movie-camera",
+      "videocassette"
+    ],
+    "acceptable": [
+      "camcorder",
+      "video-camera",
+      "camera",
+      "movie-camera",
+      "videocassette"
+    ],
+    "secondary": [],
+    "vague": true,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 17,
+    "prompt": "Draw the fanciest car that you know how to draw",
+    "group": "question",
+    "primary": [
+      "automobile",
+      "sports-car",
+      "convertible",
+      "classic-car",
+      "limousine"
+    ],
+    "close": [
+      "electric-car",
+      "racing-car",
+      "muscle-car",
+      "sedan",
+      "roadster",
+      "hatchback"
+    ],
+    "acceptable": [
+      "automobile",
+      "sports-car",
+      "convertible",
+      "classic-car",
+      "limousine",
+      "electric-car",
+      "racing-car",
+      "muscle-car",
+      "sedan",
+      "roadster",
+      "hatchback"
+    ],
+    "secondary": [],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 18,
+    "prompt": "What's your version of a dragon guarding a bridge?",
+    "group": "question",
+    "primary": [
+      "dragon"
+    ],
+    "close": [
+      "wyvern",
+      "dragon-face"
+    ],
+    "acceptable": [
+      "dragon",
+      "wyvern",
+      "dragon-face"
+    ],
+    "secondary": [
+      [
+        "s.bridge",
+        "bridge-at-night"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 19,
+    "prompt": "I want to see a cozy cabin looking out at some mountains",
+    "group": "question",
+    "primary": [
+      "log-cabin-house",
+      "s.cabin"
+    ],
+    "close": [
+      "chalet-house",
+      "cottage"
+    ],
+    "acceptable": [
+      "log-cabin-house",
+      "s.cabin",
+      "chalet-house",
+      "cottage"
+    ],
+    "secondary": [
+      [
+        "s.mountains",
+        "mountain",
+        "snow-capped-mountain"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 20,
+    "prompt": "i was thinking maybe a bunny with a purple scarf",
+    "group": "question",
+    "primary": [
+      "rabbit",
+      "rabbit-face"
+    ],
+    "close": [
+      "hare"
+    ],
+    "acceptable": [
+      "rabbit",
+      "rabbit-face",
+      "hare"
+    ],
+    "secondary": [
+      [
+        "scarf"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 21,
+    "prompt": "Something you'd see at a neighborhood yard sale on a sunny day",
+    "group": "question",
+    "primary": [
+      "yard-sale"
+    ],
+    "close": [
+      "market-stall",
+      "shopfront",
+      "secondhand-shop"
+    ],
+    "acceptable": [
+      "yard-sale",
+      "market-stall",
+      "shopfront",
+      "secondhand-shop"
+    ],
+    "secondary": [
+      [
+        "s.village",
+        "s.street"
+      ]
+    ],
+    "vague": true,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 22,
+    "prompt": "Which bird would be the best at playing drums?",
+    "group": "question",
+    "primary": [
+      "bird"
+    ],
+    "close": [
+      "parrot",
+      "robin",
+      "pigeon",
+      "sparrow",
+      "duck",
+      "goose",
+      "chicken",
+      "owl",
+      "eagle",
+      "raven",
+      "penguin",
+      "cockatiel",
+      "blue-jay",
+      "cardinal"
+    ],
+    "acceptable": [
+      "bird",
+      "parrot",
+      "robin",
+      "pigeon",
+      "sparrow",
+      "duck",
+      "goose",
+      "chicken",
+      "owl",
+      "eagle",
+      "raven",
+      "penguin",
+      "cockatiel",
+      "blue-jay",
+      "cardinal"
+    ],
+    "secondary": [
+      [
+        "drum",
+        "drum-set",
+        "bongo-drums"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 23,
+    "prompt": "show me the greatest wizard, holding a stack of pancakes",
+    "group": "question",
+    "primary": [
+      "person-mage",
+      "man-mage"
+    ],
+    "close": [
+      "woman-mage",
+      "wizard-hat",
+      "sorcerer"
+    ],
+    "acceptable": [
+      "person-mage",
+      "man-mage",
+      "woman-mage",
+      "wizard-hat",
+      "sorcerer"
+    ],
+    "secondary": [
+      [
+        "pancakes"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 24,
+    "prompt": "How about a koi pond full of falling maple leaves?",
+    "group": "question",
+    "primary": [
+      "koi"
+    ],
+    "close": [
+      "fish",
+      "goldfish",
+      "carp"
+    ],
+    "acceptable": [
+      "koi",
+      "fish",
+      "goldfish",
+      "carp"
+    ],
+    "secondary": [
+      [
+        "s.lake"
+      ],
+      [
+        "maple-leaf",
+        "w.leaves"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 25,
+    "prompt": "Sunlight coming through a frosted window in a coffee shop",
+    "group": "description",
+    "primary": [
+      "window",
+      "frosted-window"
+    ],
+    "close": [
+      "sunlight",
+      "l.day"
+    ],
+    "acceptable": [
+      "window",
+      "frosted-window",
+      "sunlight",
+      "l.day"
+    ],
+    "secondary": [
+      [
+        "s.cafe"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 26,
+    "prompt": "Two paper cranes perched on the shoulder of a robot",
+    "group": "description",
+    "primary": [
+      "paper-crane",
+      "crane-bird"
+    ],
+    "close": [
+      "origami-crane",
+      "bird"
+    ],
+    "acceptable": [
+      "paper-crane",
+      "crane-bird",
+      "origami-crane",
+      "bird"
+    ],
+    "secondary": [
+      [
+        "robot"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 27,
+    "prompt": "a tiny violet butterfly just waking up in a field of poppies",
+    "group": "description",
+    "primary": [
+      "butterfly"
+    ],
+    "close": [
+      "moth"
+    ],
+    "acceptable": [
+      "butterfly",
+      "moth"
+    ],
+    "secondary": [
+      [
+        "poppy",
+        "s.meadow"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 28,
+    "prompt": "an orange kayak about to go over a waterfall",
+    "group": "description",
+    "primary": [
+      "kayak"
+    ],
+    "close": [
+      "canoe"
+    ],
+    "acceptable": [
+      "kayak",
+      "canoe"
+    ],
+    "secondary": [
+      [
+        "s.waterfall"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 29,
+    "prompt": "fluffy white sheep on a very steep grassy hill",
+    "group": "description",
+    "primary": [
+      "ewe",
+      "sheep"
+    ],
+    "close": [
+      "ram",
+      "lamb"
+    ],
+    "acceptable": [
+      "ewe",
+      "sheep",
+      "ram",
+      "lamb"
+    ],
+    "secondary": [
+      [
+        "s.meadow",
+        "s.mountains"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 30,
+    "prompt": "a lonely yellow raincoat hanging from a hook",
+    "group": "description",
+    "primary": [
+      "raincoat"
+    ],
+    "close": [
+      "coat",
+      "jacket"
+    ],
+    "acceptable": [
+      "raincoat",
+      "coat",
+      "jacket"
+    ],
+    "secondary": [
+      [
+        "hook"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 31,
+    "prompt": "An astronomer checking their telescope at sunrise",
+    "group": "description",
+    "primary": [
+      "astronomer"
+    ],
+    "close": [
+      "scientist",
+      "man-scientist",
+      "woman-scientist"
+    ],
+    "acceptable": [
+      "astronomer",
+      "scientist",
+      "man-scientist",
+      "woman-scientist"
+    ],
+    "secondary": [
+      [
+        "telescope",
+        "observatory"
+      ],
+      [
+        "l.sunrise"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 32,
+    "prompt": "a brownstone apartment by the subway above a busy intersection",
+    "group": "description",
+    "primary": [
+      "apartment",
+      "brownstone"
+    ],
+    "close": [
+      "office-building",
+      "townhouse",
+      "skyscraper-office"
+    ],
+    "acceptable": [
+      "apartment",
+      "brownstone",
+      "office-building",
+      "townhouse",
+      "skyscraper-office"
+    ],
+    "secondary": [
+      [
+        "metro",
+        "s.station",
+        "s.street"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 33,
+    "prompt": "At the bottom of the lake, a blue glass bottle",
+    "group": "description",
+    "primary": [
+      "glass-bottle",
+      "bottle"
+    ],
+    "close": [
+      "wine-bottle",
+      "beer-bottle",
+      "water-bottle",
+      "bottle-with-popping-cork"
+    ],
+    "acceptable": [
+      "glass-bottle",
+      "bottle",
+      "wine-bottle",
+      "beer-bottle",
+      "water-bottle",
+      "bottle-with-popping-cork"
+    ],
+    "secondary": [
+      [
+        "s.lake"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 34,
+    "prompt": "a man with a scruffy beard and a huge smile",
+    "group": "description",
+    "primary": [
+      "person-beard",
+      "bearded-man"
+    ],
+    "close": [
+      "man",
+      "person",
+      "old-man"
+    ],
+    "acceptable": [
+      "person-beard",
+      "bearded-man",
+      "man",
+      "person",
+      "old-man"
+    ],
+    "secondary": [
+      [
+        "smiling-face"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 35,
+    "prompt": "a pink vending machine next to a gloomy brick wall",
+    "group": "description",
+    "primary": [
+      "vending-machine"
+    ],
+    "close": [
+      "soda-machine",
+      "snack-dispenser"
+    ],
+    "acceptable": [
+      "vending-machine",
+      "soda-machine",
+      "snack-dispenser"
+    ],
+    "secondary": [
+      [
+        "brick"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 36,
+    "prompt": "An old postcard of a red double decker rounding the corner",
+    "group": "description",
+    "primary": [
+      "double-decker"
+    ],
+    "close": [
+      "bus"
+    ],
+    "acceptable": [
+      "double-decker",
+      "bus"
+    ],
+    "secondary": [
+      [
+        "postcard"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 37,
+    "prompt": "car headlights in the mist outside an abandoned factory",
+    "group": "description",
+    "primary": [
+      "headlights",
+      "automobile"
+    ],
+    "close": [
+      "oncoming-automobile",
+      "sedan",
+      "classic-car"
+    ],
+    "acceptable": [
+      "headlights",
+      "automobile",
+      "oncoming-automobile",
+      "sedan",
+      "classic-car"
+    ],
+    "secondary": [
+      [
+        "w.fog"
+      ],
+      [
+        "factory",
+        "s.factory"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 38,
+    "prompt": "Watercolor of a toy duck drifting through lily pads",
+    "group": "description",
+    "primary": [
+      "duck",
+      "toy-duck"
+    ],
+    "close": [
+      "duckling"
+    ],
+    "acceptable": [
+      "duck",
+      "toy-duck",
+      "duckling"
+    ],
+    "secondary": [
+      [
+        "water-lily"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 39,
+    "prompt": "A bowl of noodles with an egg floating on top",
+    "group": "description",
+    "primary": [
+      "noodles",
+      "steaming-bowl",
+      "ramen"
+    ],
+    "close": [
+      "spaghetti",
+      "bowl-with-spoon"
+    ],
+    "acceptable": [
+      "noodles",
+      "steaming-bowl",
+      "ramen",
+      "spaghetti",
+      "bowl-with-spoon"
+    ],
+    "secondary": [
+      [
+        "egg",
+        "sunny-side-up"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 40,
+    "prompt": "five green dots on a copper circuit board",
+    "group": "description",
+    "primary": [
+      "motherboard",
+      "circuit-board"
+    ],
+    "close": [
+      "microchip",
+      "ai-chip",
+      "graphics-card"
+    ],
+    "acceptable": [
+      "motherboard",
+      "circuit-board",
+      "microchip",
+      "ai-chip",
+      "graphics-card"
+    ],
+    "secondary": [
+      [
+        "c.green"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 41,
+    "prompt": "Victorian street, rain on cobblestones, horse drawn carriage",
+    "group": "description",
+    "primary": [
+      "s.street",
+      "horse-drawn-carriage"
+    ],
+    "close": [
+      "carriage",
+      "horse",
+      "cobblestone-street"
+    ],
+    "acceptable": [
+      "s.street",
+      "horse-drawn-carriage",
+      "carriage",
+      "horse",
+      "cobblestone-street"
+    ],
+    "secondary": [
+      [
+        "w.rain"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 42,
+    "prompt": "A lone traveller carrying a backpack on a trail at dusk",
+    "group": "description",
+    "primary": [
+      "traveler",
+      "hiker"
+    ],
+    "close": [
+      "person",
+      "person-walking",
+      "explorer"
+    ],
+    "acceptable": [
+      "traveler",
+      "hiker",
+      "person",
+      "person-walking",
+      "explorer"
+    ],
+    "secondary": [
+      [
+        "backpack"
+      ],
+      [
+        "l.twilight"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 43,
+    "prompt": "a wild mushroom peeking out of a crack in the pavement",
+    "group": "description",
+    "primary": [
+      "mushroom"
+    ],
+    "close": [
+      "brown-mushroom",
+      "magic-mushroom",
+      "mushroom-cluster",
+      "shiitake",
+      "porcini",
+      "morel",
+      "chanterelle"
+    ],
+    "acceptable": [
+      "mushroom",
+      "brown-mushroom",
+      "magic-mushroom",
+      "mushroom-cluster",
+      "shiitake",
+      "porcini",
+      "morel",
+      "chanterelle"
+    ],
+    "secondary": [
+      [
+        "s.road",
+        "s.street"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 44,
+    "prompt": "Quiet morning in the countryside under pink skies",
+    "group": "description",
+    "primary": [
+      "s.meadow",
+      "countryside"
+    ],
+    "close": [
+      "s.village",
+      "s.farm"
+    ],
+    "acceptable": [
+      "s.meadow",
+      "countryside",
+      "s.village",
+      "s.farm"
+    ],
+    "secondary": [
+      [
+        "l.sunrise",
+        "c.pink"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 45,
+    "prompt": "Sea breeze and an umbrella stuck in the sand",
+    "group": "description",
+    "primary": [
+      "umbrella",
+      "beach-with-umbrella",
+      "umbrella-on-ground"
+    ],
+    "close": [
+      "umbrella-with-rain-drops"
+    ],
+    "acceptable": [
+      "umbrella",
+      "beach-with-umbrella",
+      "umbrella-on-ground",
+      "umbrella-with-rain-drops"
+    ],
+    "secondary": [
+      [
+        "s.beach"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 46,
+    "prompt": "A patio full of potted succulents",
+    "group": "description",
+    "primary": [
+      "succulent"
+    ],
+    "close": [
+      "cactus",
+      "aloe",
+      "agave",
+      "potted-plant"
+    ],
+    "acceptable": [
+      "succulent",
+      "cactus",
+      "aloe",
+      "agave",
+      "potted-plant"
+    ],
+    "secondary": [
+      [
+        "patio"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 47,
+    "prompt": "Soft candlelight in a room full of books",
+    "group": "description",
+    "primary": [
+      "candle",
+      "candlelight"
+    ],
+    "close": [
+      "diya-lamp"
+    ],
+    "acceptable": [
+      "candle",
+      "candlelight",
+      "diya-lamp"
+    ],
+    "secondary": [
+      [
+        "books",
+        "s.library"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 48,
+    "prompt": "Epic oil painting of a crow on a golden throne",
+    "group": "description",
+    "primary": [
+      "crow",
+      "raven"
+    ],
+    "close": [
+      "blackbird"
+    ],
+    "acceptable": [
+      "crow",
+      "raven",
+      "blackbird"
+    ],
+    "secondary": [
+      [
+        "throne",
+        "chair"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 49,
+    "prompt": "A cluttered desk with a tiny computer from the 1980s",
+    "group": "description",
+    "primary": [
+      "retro-computer"
+    ],
+    "close": [
+      "desktop-computer"
+    ],
+    "acceptable": [
+      "retro-computer",
+      "desktop-computer"
+    ],
+    "secondary": [
+      [
+        "desk",
+        "s.room"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 50,
+    "prompt": "gimme a lil guy in a big ol truck",
+    "group": "whim",
+    "primary": [
+      "man",
+      "truck",
+      "pickup-truck"
+    ],
+    "close": [
+      "person",
+      "boy",
+      "open-truck",
+      "articulated-lorry",
+      "offroad-truck",
+      "delivery-truck",
+      "monster-truck"
+    ],
+    "acceptable": [
+      "man",
+      "truck",
+      "pickup-truck",
+      "person",
+      "boy",
+      "open-truck",
+      "articulated-lorry",
+      "offroad-truck",
+      "delivery-truck",
+      "monster-truck"
+    ],
+    "secondary": [
+      [
+        "pickup-truck",
+        "open-truck",
+        "man",
+        "person"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 51,
+    "prompt": "A heroic sandwich rescuing a frightened calculator",
+    "group": "whim",
+    "primary": [
+      "sandwich"
+    ],
+    "close": [
+      "hamburger"
+    ],
+    "acceptable": [
+      "sandwich",
+      "hamburger"
+    ],
+    "secondary": [
+      [
+        "calculator"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 52,
+    "prompt": "not sure, surprise me with a happy accident",
+    "group": "whim",
+    "primary": [
+      "happy-accident"
+    ],
+    "close": [
+      "smiling-face",
+      "grinning-face",
+      "party-popper",
+      "collision"
+    ],
+    "acceptable": [
+      "happy-accident",
+      "smiling-face",
+      "grinning-face",
+      "party-popper",
+      "collision"
+    ],
+    "secondary": [],
+    "vague": true,
+    "abstract": true,
+    "nonEnglish": false
+  },
+  {
+    "id": 53,
+    "prompt": "make the ocean look like purple soda",
+    "group": "whim",
+    "primary": [
+      "s.ocean"
+    ],
+    "close": [
+      "water-wave",
+      "sea"
+    ],
+    "acceptable": [
+      "s.ocean",
+      "water-wave",
+      "sea"
+    ],
+    "secondary": [
+      [
+        "soda-can",
+        "cup-with-straw",
+        "c.purple"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 54,
+    "prompt": "A load of bread shaped exactly like the planet Saturn",
+    "group": "whim",
+    "primary": [
+      "bread",
+      "ringed-planet"
+    ],
+    "close": [
+      "sourdough",
+      "bread-loaf",
+      "saturn"
+    ],
+    "acceptable": [
+      "bread",
+      "ringed-planet",
+      "sourdough",
+      "bread-loaf",
+      "saturn"
+    ],
+    "secondary": [
+      [
+        "bread",
+        "ringed-planet"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 55,
+    "prompt": "an invisible dog wandering around a pond",
+    "group": "whim",
+    "primary": [
+      "dog"
+    ],
+    "close": [
+      "dog-face",
+      "puppy"
+    ],
+    "acceptable": [
+      "dog",
+      "dog-face",
+      "puppy"
+    ],
+    "secondary": [
+      [
+        "s.lake"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 56,
+    "prompt": "a completely normal office worker, except she's a dragon",
+    "group": "whim",
+    "primary": [
+      "office-worker",
+      "dragon"
+    ],
+    "close": [
+      "woman-office-worker",
+      "man-office-worker",
+      "dragon-face"
+    ],
+    "acceptable": [
+      "office-worker",
+      "dragon",
+      "woman-office-worker",
+      "man-office-worker",
+      "dragon-face"
+    ],
+    "secondary": [
+      [
+        "dragon",
+        "office-worker"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 57,
+    "prompt": "a peanut with arms giving motivational speeches",
+    "group": "whim",
+    "primary": [
+      "peanuts"
+    ],
+    "close": [
+      "peanut"
+    ],
+    "acceptable": [
+      "peanuts",
+      "peanut"
+    ],
+    "secondary": [
+      [
+        "mechanical-arm",
+        "speaking-head"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 58,
+    "prompt": "Bananas conducting a tiny orchestra at sunset",
+    "group": "whim",
+    "primary": [
+      "banana"
+    ],
+    "close": [
+      "plantain"
+    ],
+    "acceptable": [
+      "banana",
+      "plantain"
+    ],
+    "secondary": [
+      [
+        "orchestra",
+        "musical-notes"
+      ],
+      [
+        "l.sunset"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 59,
+    "prompt": "a medieval warrior ordering an iced oat latte",
+    "group": "whim",
+    "primary": [
+      "warrior",
+      "knight"
+    ],
+    "close": [
+      "samurai",
+      "soldier",
+      "viking"
+    ],
+    "acceptable": [
+      "warrior",
+      "knight",
+      "samurai",
+      "soldier",
+      "viking"
+    ],
+    "secondary": [
+      [
+        "latte",
+        "coffee-to-go",
+        "coffee-mug"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 60,
+    "prompt": "ok but like, what about spaghetti in a space helmet",
+    "group": "whim",
+    "primary": [
+      "spaghetti"
+    ],
+    "close": [
+      "pasta",
+      "steaming-bowl"
+    ],
+    "acceptable": [
+      "spaghetti",
+      "pasta",
+      "steaming-bowl"
+    ],
+    "secondary": [
+      [
+        "astronaut-helmet"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 61,
+    "prompt": "A cat-sized moon made out of cheese",
+    "group": "whim",
+    "primary": [
+      "moon",
+      "full-moon",
+      "s.moon"
+    ],
+    "close": [
+      "full-moon-face",
+      "crescent-moon"
+    ],
+    "acceptable": [
+      "moon",
+      "full-moon",
+      "s.moon",
+      "full-moon-face",
+      "crescent-moon"
+    ],
+    "secondary": [
+      [
+        "cheese-wedge"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 62,
+    "prompt": "a bee trying to keep its ice cream from melting",
+    "group": "whim",
+    "primary": [
+      "honeybee"
+    ],
+    "close": [
+      "bee",
+      "wasp"
+    ],
+    "acceptable": [
+      "honeybee",
+      "bee",
+      "wasp"
+    ],
+    "secondary": [
+      [
+        "ice-cream",
+        "ice-cream-cone",
+        "soft-ice-cream"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 63,
+    "prompt": "cute little sushi rolls playing baseball in the backyard",
+    "group": "whim",
+    "primary": [
+      "sushi-roll"
+    ],
+    "close": [
+      "sushi",
+      "nigiri"
+    ],
+    "acceptable": [
+      "sushi-roll",
+      "sushi",
+      "nigiri"
+    ],
+    "secondary": [
+      [
+        "baseball",
+        "baseball-bat"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 64,
+    "prompt": "a giant snail wearing roller skates",
+    "group": "whim",
+    "primary": [
+      "snail"
+    ],
+    "close": [
+      "slug"
+    ],
+    "acceptable": [
+      "snail",
+      "slug"
+    ],
+    "secondary": [
+      [
+        "roller-skate"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 65,
+    "prompt": "Three ghosts in a trench coat",
+    "group": "whim",
+    "primary": [
+      "ghost"
+    ],
+    "close": [
+      "spirit",
+      "phantom"
+    ],
+    "acceptable": [
+      "ghost",
+      "spirit",
+      "phantom"
+    ],
+    "secondary": [
+      [
+        "coat",
+        "trench-coat"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 66,
+    "prompt": "An illustrated book about a very shy skeleton",
+    "group": "whim",
+    "primary": [
+      "skeleton"
+    ],
+    "close": [
+      "skull"
+    ],
+    "acceptable": [
+      "skeleton",
+      "skull"
+    ],
+    "secondary": [
+      [
+        "open-book",
+        "books"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 67,
+    "prompt": "a small angry cloud following a lone cyclist",
+    "group": "whim",
+    "primary": [
+      "cloud",
+      "angry-cloud"
+    ],
+    "close": [
+      "cloud-with-lightning",
+      "cloud-with-rain",
+      "cloud-with-lightning-and-rain"
+    ],
+    "acceptable": [
+      "cloud",
+      "angry-cloud",
+      "cloud-with-lightning",
+      "cloud-with-rain",
+      "cloud-with-lightning-and-rain"
+    ],
+    "secondary": [
+      [
+        "person-biking",
+        "bicycle"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 68,
+    "prompt": "forest spirit made of moss, happy but kind of strange",
+    "group": "whim",
+    "primary": [
+      "forest-spirit"
+    ],
+    "close": [
+      "druid",
+      "dryad",
+      "ghost",
+      "person-fairy",
+      "stone-golem"
+    ],
+    "acceptable": [
+      "forest-spirit",
+      "druid",
+      "dryad",
+      "ghost",
+      "person-fairy",
+      "stone-golem"
+    ],
+    "secondary": [
+      [
+        "moss",
+        "s.forest"
+      ]
+    ],
+    "vague": true,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 69,
+    "prompt": "the best dream i've ever had",
+    "group": "whim",
+    "primary": [
+      "dream"
+    ],
+    "close": [
+      "sleeping-face",
+      "thought-balloon",
+      "l.violet"
+    ],
+    "acceptable": [
+      "dream",
+      "sleeping-face",
+      "thought-balloon",
+      "l.violet"
+    ],
+    "secondary": [],
+    "vague": true,
+    "abstract": true,
+    "nonEnglish": false
+  },
+  {
+    "id": 70,
+    "prompt": "a goldfish with a driving licence",
+    "group": "whim",
+    "primary": [
+      "goldfish"
+    ],
+    "close": [
+      "fish",
+      "koi",
+      "carp"
+    ],
+    "acceptable": [
+      "goldfish",
+      "fish",
+      "koi",
+      "carp"
+    ],
+    "secondary": [
+      [
+        "driver-license",
+        "identification-card"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 71,
+    "prompt": "king of the pizza people",
+    "group": "whim",
+    "primary": [
+      "king",
+      "pizza-king"
+    ],
+    "close": [
+      "person-with-crown",
+      "prince"
+    ],
+    "acceptable": [
+      "king",
+      "pizza-king",
+      "person-with-crown",
+      "prince"
+    ],
+    "secondary": [
+      [
+        "pizza"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 72,
+    "prompt": "a pair of talking socks on vacation",
+    "group": "whim",
+    "primary": [
+      "socks"
+    ],
+    "close": [
+      "stockings"
+    ],
+    "acceptable": [
+      "socks",
+      "stockings"
+    ],
+    "secondary": [
+      [
+        "s.beach",
+        "s.islands"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 73,
+    "prompt": "a grumpy old tree that makes predictions",
+    "group": "whim",
+    "primary": [
+      "deciduous-tree",
+      "oak",
+      "tree"
+    ],
+    "close": [
+      "willow",
+      "maple-tree",
+      "birch",
+      "evergreen-tree",
+      "redwood",
+      "baobab",
+      "bonsai"
+    ],
+    "acceptable": [
+      "deciduous-tree",
+      "oak",
+      "tree",
+      "willow",
+      "maple-tree",
+      "birch",
+      "evergreen-tree",
+      "redwood",
+      "baobab",
+      "bonsai"
+    ],
+    "secondary": [
+      [
+        "crystal-ball"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 74,
+    "prompt": "cactus joined a rock band and forgot the lyrics",
+    "group": "whim",
+    "primary": [
+      "cactus"
+    ],
+    "close": [
+      "prickly-pear-cactus",
+      "cactus-flower"
+    ],
+    "acceptable": [
+      "cactus",
+      "prickly-pear-cactus",
+      "cactus-flower"
+    ],
+    "secondary": [
+      [
+        "electric-guitar",
+        "guitar",
+        "drum-set"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 75,
+    "prompt": "a cybernetic bounty hunter on a distant desert world",
+    "group": "fiction",
+    "primary": [
+      "cyborg",
+      "bounty-hunter"
+    ],
+    "close": [
+      "robot",
+      "armored-hunter",
+      "warrior"
+    ],
+    "acceptable": [
+      "cyborg",
+      "bounty-hunter",
+      "robot",
+      "armored-hunter",
+      "warrior"
+    ],
+    "secondary": [
+      [
+        "s.desert"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 76,
+    "prompt": "the captain of a star cruiser looking out into deep space",
+    "group": "fiction",
+    "primary": [
+      "spaceship-captain",
+      "captain"
+    ],
+    "close": [
+      "pilot",
+      "astronaut",
+      "man-pilot",
+      "woman-pilot"
+    ],
+    "acceptable": [
+      "spaceship-captain",
+      "captain",
+      "pilot",
+      "astronaut",
+      "man-pilot",
+      "woman-pilot"
+    ],
+    "secondary": [
+      [
+        "space-fighter",
+        "star-cruiser",
+        "s.space"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 77,
+    "prompt": "a cartoon speedster with lightning in his shoes",
+    "group": "fiction",
+    "primary": [
+      "speedster"
+    ],
+    "close": [
+      "person-running",
+      "man-running",
+      "woman-running",
+      "person-superhero"
+    ],
+    "acceptable": [
+      "speedster",
+      "person-running",
+      "man-running",
+      "woman-running",
+      "person-superhero"
+    ],
+    "secondary": [
+      [
+        "lightning-bolt",
+        "running-shoe"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 78,
+    "prompt": "A web-slinging superhero swinging over the city",
+    "group": "fiction",
+    "primary": [
+      "person-superhero"
+    ],
+    "close": [
+      "man-superhero",
+      "woman-superhero",
+      "masked-hero"
+    ],
+    "acceptable": [
+      "person-superhero",
+      "man-superhero",
+      "woman-superhero",
+      "masked-hero"
+    ],
+    "secondary": [
+      [
+        "spider-web",
+        "s.city"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 79,
+    "prompt": "an armored space marine carrying an enormous shield",
+    "group": "fiction",
+    "primary": [
+      "space-marine"
+    ],
+    "close": [
+      "soldier",
+      "astronaut",
+      "knight",
+      "warrior",
+      "space-suit"
+    ],
+    "acceptable": [
+      "space-marine",
+      "soldier",
+      "astronaut",
+      "knight",
+      "warrior",
+      "space-suit"
+    ],
+    "secondary": [
+      [
+        "shield",
+        "knight-shield",
+        "wooden-shield"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 80,
+    "prompt": "young witch attending a school of magic",
+    "group": "fiction",
+    "primary": [
+      "witch",
+      "woman-mage"
+    ],
+    "close": [
+      "person-mage",
+      "wizard-hat"
+    ],
+    "acceptable": [
+      "witch",
+      "woman-mage",
+      "person-mage",
+      "wizard-hat"
+    ],
+    "secondary": [
+      [
+        "s.school",
+        "school"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 81,
+    "prompt": "robot from a silent 1920s sci fi movie",
+    "group": "fiction",
+    "primary": [
+      "robot"
+    ],
+    "close": [
+      "cyborg",
+      "automaton"
+    ],
+    "acceptable": [
+      "robot",
+      "cyborg",
+      "automaton"
+    ],
+    "secondary": [],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 82,
+    "prompt": "a very round video game mascot chasing cherries",
+    "group": "fiction",
+    "primary": [
+      "round-arcade-mascot",
+      "game-mascot"
+    ],
+    "close": [
+      "round-monster",
+      "slime",
+      "grinning-face"
+    ],
+    "acceptable": [
+      "round-arcade-mascot",
+      "game-mascot",
+      "round-monster",
+      "slime",
+      "grinning-face"
+    ],
+    "secondary": [
+      [
+        "cherries"
+      ]
+    ],
+    "vague": true,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 83,
+    "prompt": "a battle between a tiny wizard and a gigantic sea creature",
+    "group": "fiction",
+    "primary": [
+      "person-mage",
+      "sea-monster"
+    ],
+    "close": [
+      "woman-mage",
+      "man-mage",
+      "kraken",
+      "sea-serpent",
+      "hydra"
+    ],
+    "acceptable": [
+      "person-mage",
+      "sea-monster",
+      "woman-mage",
+      "man-mage",
+      "kraken",
+      "sea-serpent",
+      "hydra"
+    ],
+    "secondary": [
+      [
+        "person-mage",
+        "sea-serpent",
+        "kraken",
+        "sea-monster"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 84,
+    "prompt": "A giant monster with glowing dorsal fins emerging from the ocean",
+    "group": "fiction",
+    "primary": [
+      "sea-monster",
+      "kaiju"
+    ],
+    "close": [
+      "kraken",
+      "sea-serpent",
+      "hydra",
+      "dragon",
+      "shark",
+      "monster"
+    ],
+    "acceptable": [
+      "sea-monster",
+      "kaiju",
+      "kraken",
+      "sea-serpent",
+      "hydra",
+      "dragon",
+      "shark",
+      "monster"
+    ],
+    "secondary": [
+      [
+        "s.ocean"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 85,
+    "prompt": "Retro platform game castle floating above lava",
+    "group": "fiction",
+    "primary": [
+      "castle",
+      "s.castle"
+    ],
+    "close": [
+      "japanese-castle",
+      "fortress"
+    ],
+    "acceptable": [
+      "castle",
+      "s.castle",
+      "japanese-castle",
+      "fortress"
+    ],
+    "secondary": [
+      [
+        "s.volcano"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 86,
+    "prompt": "a raccoon adventurer piloting an interstellar shuttle",
+    "group": "fiction",
+    "primary": [
+      "raccoon"
+    ],
+    "close": [],
+    "acceptable": [
+      "raccoon"
+    ],
+    "secondary": [
+      [
+        "space-shuttle",
+        "space-fighter",
+        "rocket"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 87,
+    "prompt": "a futuristic courier riding a neon motorcycle in the rain",
+    "group": "fiction",
+    "primary": [
+      "motorcycle",
+      "courier"
+    ],
+    "close": [
+      "motor-scooter",
+      "open-motorcycle",
+      "messenger"
+    ],
+    "acceptable": [
+      "motorcycle",
+      "courier",
+      "motor-scooter",
+      "open-motorcycle",
+      "messenger"
+    ],
+    "secondary": [
+      [
+        "l.neon",
+        "w.rain"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 88,
+    "prompt": "12 bit forest dungeon entrance with a treasure chest",
+    "group": "fiction",
+    "primary": [
+      "dungeon-gate",
+      "dungeon-entrance"
+    ],
+    "close": [
+      "s.cave",
+      "dungeon"
+    ],
+    "acceptable": [
+      "dungeon-gate",
+      "dungeon-entrance",
+      "s.cave",
+      "dungeon"
+    ],
+    "secondary": [
+      [
+        "treasure-chest",
+        "s.forest"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 89,
+    "prompt": "the final boss in a fantasy roleplaying game",
+    "group": "fiction",
+    "primary": [
+      "boss-monster",
+      "game-boss"
+    ],
+    "close": [
+      "alien-monster",
+      "necromancer",
+      "dragon",
+      "hydra",
+      "stone-golem",
+      "ogre",
+      "person-supervillain"
+    ],
+    "acceptable": [
+      "boss-monster",
+      "game-boss",
+      "alien-monster",
+      "necromancer",
+      "dragon",
+      "hydra",
+      "stone-golem",
+      "ogre",
+      "person-supervillain"
+    ],
+    "secondary": [],
+    "vague": true,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 90,
+    "prompt": "a fluffy imaginary creature you could keep in your pocket",
+    "group": "fiction",
+    "primary": [
+      "pocket-creature",
+      "imaginary-pet"
+    ],
+    "close": [
+      "alien-monster",
+      "slime",
+      "puffball",
+      "teddy-bear"
+    ],
+    "acceptable": [
+      "pocket-creature",
+      "imaginary-pet",
+      "alien-monster",
+      "slime",
+      "puffball",
+      "teddy-bear"
+    ],
+    "secondary": [],
+    "vague": true,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 91,
+    "prompt": "an angry mirrror in a haunted houes",
+    "group": "typo",
+    "primary": [
+      "mirror"
+    ],
+    "close": [
+      "magic-mirror"
+    ],
+    "acceptable": [
+      "mirror",
+      "magic-mirror"
+    ],
+    "secondary": [
+      [
+        "haunted-house"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 92,
+    "prompt": "doggo wearng sunlgasses",
+    "group": "typo",
+    "primary": [
+      "dog"
+    ],
+    "close": [
+      "dog-face",
+      "puppy"
+    ],
+    "acceptable": [
+      "dog",
+      "dog-face",
+      "puppy"
+    ],
+    "secondary": [
+      [
+        "sunglasses",
+        "aviator-sunglasses",
+        "pixel-shades"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 93,
+    "prompt": "i want a big purpul elefant",
+    "group": "typo",
+    "primary": [
+      "elephant"
+    ],
+    "close": [],
+    "acceptable": [
+      "elephant"
+    ],
+    "secondary": [
+      [
+        "c.purple"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 94,
+    "prompt": "a pengiun drivin a blue convertable",
+    "group": "typo",
+    "primary": [
+      "penguin"
+    ],
+    "close": [],
+    "acceptable": [
+      "penguin"
+    ],
+    "secondary": [
+      [
+        "convertible",
+        "roadster",
+        "automobile"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 95,
+    "prompt": "a broen horse in snoww",
+    "group": "typo",
+    "primary": [
+      "horse"
+    ],
+    "close": [
+      "pony",
+      "horse-face"
+    ],
+    "acceptable": [
+      "horse",
+      "pony",
+      "horse-face"
+    ],
+    "secondary": [
+      [
+        "s.snow",
+        "w.snow"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 96,
+    "prompt": "my favoite animal is the girraffe",
+    "group": "typo",
+    "primary": [
+      "giraffe"
+    ],
+    "close": [],
+    "acceptable": [
+      "giraffe"
+    ],
+    "secondary": [],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 97,
+    "prompt": "big ass tyranosaurus rex",
+    "group": "typo",
+    "primary": [
+      "t-rex"
+    ],
+    "close": [
+      "tyrannosaurus",
+      "large-carnivore-dinosaur"
+    ],
+    "acceptable": [
+      "t-rex",
+      "tyrannosaurus",
+      "large-carnivore-dinosaur"
+    ],
+    "secondary": [],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 98,
+    "prompt": "a donut and some cofee plz",
+    "group": "typo",
+    "primary": [
+      "doughnut"
+    ],
+    "close": [],
+    "acceptable": [
+      "doughnut"
+    ],
+    "secondary": [
+      [
+        "coffee-mug",
+        "hot-beverage",
+        "coffee-to-go",
+        "latte"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 99,
+    "prompt": "mak me an octpus on the mooon",
+    "group": "typo",
+    "primary": [
+      "octopus"
+    ],
+    "close": [
+      "kraken"
+    ],
+    "acceptable": [
+      "octopus",
+      "kraken"
+    ],
+    "secondary": [
+      [
+        "s.moon",
+        "full-moon",
+        "moon"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 100,
+    "prompt": "pls turn my cat inot a draggon",
+    "group": "typo",
+    "primary": [
+      "dragon"
+    ],
+    "close": [
+      "dragon-face"
+    ],
+    "acceptable": [
+      "dragon",
+      "dragon-face"
+    ],
+    "secondary": [
+      [
+        "cat",
+        "cat-face"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 101,
+    "prompt": "an astonaut on a motorcyle",
+    "group": "typo",
+    "primary": [
+      "astronaut"
+    ],
+    "close": [
+      "space-suit",
+      "astronaut-helmet"
+    ],
+    "acceptable": [
+      "astronaut",
+      "space-suit",
+      "astronaut-helmet"
+    ],
+    "secondary": [
+      [
+        "motorcycle",
+        "open-motorcycle"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 102,
+    "prompt": "squirel on a sk8board",
+    "group": "typo",
+    "primary": [
+      "squirrel"
+    ],
+    "close": [
+      "chipmunk",
+      "flying-squirrel"
+    ],
+    "acceptable": [
+      "squirrel",
+      "chipmunk",
+      "flying-squirrel"
+    ],
+    "secondary": [
+      [
+        "skateboard"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 103,
+    "prompt": "a sparkly dimond neclace",
+    "group": "typo",
+    "primary": [
+      "diamond-necklace"
+    ],
+    "close": [
+      "amulet",
+      "necklace",
+      "gem-stone"
+    ],
+    "acceptable": [
+      "diamond-necklace",
+      "amulet",
+      "necklace",
+      "gem-stone"
+    ],
+    "secondary": [
+      [
+        "diamond",
+        "gem-stone"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 104,
+    "prompt": "blue tode in a raec car",
+    "group": "typo",
+    "primary": [
+      "toad"
+    ],
+    "close": [
+      "frog"
+    ],
+    "acceptable": [
+      "toad",
+      "frog"
+    ],
+    "secondary": [
+      [
+        "racing-car",
+        "open-racer",
+        "sports-car"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 105,
+    "prompt": "fuzy kittten next to a lappop",
+    "group": "typo",
+    "primary": [
+      "kitten"
+    ],
+    "close": [
+      "cat",
+      "cat-face",
+      "tabby-cat",
+      "calico-cat"
+    ],
+    "acceptable": [
+      "kitten",
+      "cat",
+      "cat-face",
+      "tabby-cat",
+      "calico-cat"
+    ],
+    "secondary": [
+      [
+        "laptop"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 106,
+    "prompt": "lovley cristmas tre",
+    "group": "typo",
+    "primary": [
+      "christmas-tree"
+    ],
+    "close": [
+      "evergreen-tree",
+      "spruce",
+      "fir"
+    ],
+    "acceptable": [
+      "christmas-tree",
+      "evergreen-tree",
+      "spruce",
+      "fir"
+    ],
+    "secondary": [],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 107,
+    "prompt": "a rainny day on the mountin",
+    "group": "typo",
+    "primary": [
+      "s.mountains",
+      "mountain"
+    ],
+    "close": [
+      "snow-capped-mountain",
+      "mount-fuji"
+    ],
+    "acceptable": [
+      "s.mountains",
+      "mountain",
+      "snow-capped-mountain",
+      "mount-fuji"
+    ],
+    "secondary": [
+      [
+        "w.rain"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 108,
+    "prompt": "a HOTairBALLOON with little baskets",
+    "group": "typo",
+    "primary": [
+      "hot-air-balloon"
+    ],
+    "close": [
+      "balloon"
+    ],
+    "acceptable": [
+      "hot-air-balloon",
+      "balloon"
+    ],
+    "secondary": [
+      [
+        "basket"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 109,
+    "prompt": "two roobots, a dinasor and a lake",
+    "group": "typo",
+    "primary": [
+      "robot"
+    ],
+    "close": [
+      "cyborg"
+    ],
+    "acceptable": [
+      "robot",
+      "cyborg"
+    ],
+    "secondary": [
+      [
+        "sauropod",
+        "t-rex"
+      ],
+      [
+        "s.lake"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 110,
+    "prompt": "drw a buttterfly with oragne wings",
+    "group": "typo",
+    "primary": [
+      "butterfly"
+    ],
+    "close": [
+      "moth"
+    ],
+    "acceptable": [
+      "butterfly",
+      "moth"
+    ],
+    "secondary": [
+      [
+        "c.orange"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 111,
+    "prompt": "an aeroplain flying abvoe london",
+    "group": "typo",
+    "primary": [
+      "airplane"
+    ],
+    "close": [
+      "small-airplane",
+      "biplane",
+      "fighter-jet"
+    ],
+    "acceptable": [
+      "airplane",
+      "small-airplane",
+      "biplane",
+      "fighter-jet"
+    ],
+    "secondary": [
+      [
+        "s.city"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 112,
+    "prompt": "a hamberger and frenchfires",
+    "group": "typo",
+    "primary": [
+      "hamburger"
+    ],
+    "close": [
+      "cheeseburger"
+    ],
+    "acceptable": [
+      "hamburger",
+      "cheeseburger"
+    ],
+    "secondary": [
+      [
+        "french-fries"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 113,
+    "prompt": "a tinny greeen chamelean",
+    "group": "typo",
+    "primary": [
+      "chameleon"
+    ],
+    "close": [
+      "lizard",
+      "gecko"
+    ],
+    "acceptable": [
+      "chameleon",
+      "lizard",
+      "gecko"
+    ],
+    "secondary": [
+      [
+        "c.green"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 114,
+    "prompt": "a cup of hot choclate with marshmellows",
+    "group": "typo",
+    "primary": [
+      "hot-chocolate"
+    ],
+    "close": [
+      "hot-beverage",
+      "coffee-mug"
+    ],
+    "acceptable": [
+      "hot-chocolate",
+      "hot-beverage",
+      "coffee-mug"
+    ],
+    "secondary": [
+      [
+        "marshmallows"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 115,
+    "prompt": "pharoah in a pyramid at sunnrise",
+    "group": "typo",
+    "primary": [
+      "pharaoh"
+    ],
+    "close": [],
+    "acceptable": [
+      "pharaoh"
+    ],
+    "secondary": [
+      [
+        "great-pyramid",
+        "s.pyramids"
+      ],
+      [
+        "l.sunrise"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 116,
+    "prompt": "a cat wearing headphones and playing a bass guitar",
+    "group": "compound",
+    "primary": [
+      "cat"
+    ],
+    "close": [
+      "cat-face",
+      "calico-cat",
+      "tabby-cat",
+      "black-cat",
+      "siamese-cat"
+    ],
+    "acceptable": [
+      "cat",
+      "cat-face",
+      "calico-cat",
+      "tabby-cat",
+      "black-cat",
+      "siamese-cat"
+    ],
+    "secondary": [
+      [
+        "headphone",
+        "earbuds"
+      ],
+      [
+        "bass-guitar",
+        "guitar",
+        "electric-guitar"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 117,
+    "prompt": "sleeping fox surrounded by mushrooms beneath the stars",
+    "group": "compound",
+    "primary": [
+      "fox"
+    ],
+    "close": [
+      "fox-face",
+      "fennec-fox",
+      "arctic-fox"
+    ],
+    "acceptable": [
+      "fox",
+      "fox-face",
+      "fennec-fox",
+      "arctic-fox"
+    ],
+    "secondary": [
+      [
+        "mushroom",
+        "mushroom-cluster",
+        "brown-mushroom"
+      ],
+      [
+        "w.stars"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 118,
+    "prompt": "a young prince in a golden crown riding a brown bear",
+    "group": "compound",
+    "primary": [
+      "prince"
+    ],
+    "close": [
+      "king",
+      "person-with-crown"
+    ],
+    "acceptable": [
+      "prince",
+      "king",
+      "person-with-crown"
+    ],
+    "secondary": [
+      [
+        "crown"
+      ],
+      [
+        "grizzly",
+        "bear"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 119,
+    "prompt": "a huge teapot and a tiny blue cup",
+    "group": "compound",
+    "primary": [
+      "teapot"
+    ],
+    "close": [
+      "kettle"
+    ],
+    "acceptable": [
+      "teapot",
+      "kettle"
+    ],
+    "secondary": [
+      [
+        "teacup-without-handle",
+        "coffee-mug",
+        "hot-beverage"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 120,
+    "prompt": "a ship in a bottle on a table at the seaside",
+    "group": "compound",
+    "primary": [
+      "ship"
+    ],
+    "close": [
+      "sailboat",
+      "pirate-ship",
+      "cruise-ship",
+      "cargo-ship"
+    ],
+    "acceptable": [
+      "ship",
+      "sailboat",
+      "pirate-ship",
+      "cruise-ship",
+      "cargo-ship"
+    ],
+    "secondary": [
+      [
+        "bottle",
+        "bottle-with-popping-cork",
+        "glass-bottle",
+        "wine-bottle"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 121,
+    "prompt": "a cake shaped like a pink computer mouse",
+    "group": "compound",
+    "primary": [
+      "cake",
+      "computer-mouse"
+    ],
+    "close": [
+      "birthday-cake",
+      "shortcake",
+      "chocolate-cake"
+    ],
+    "acceptable": [
+      "cake",
+      "computer-mouse",
+      "birthday-cake",
+      "shortcake",
+      "chocolate-cake"
+    ],
+    "secondary": [
+      [
+        "computer-mouse",
+        "birthday-cake"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 122,
+    "prompt": "two astronauts balancing on a yellow surfboard",
+    "group": "compound",
+    "primary": [
+      "astronaut"
+    ],
+    "close": [
+      "man-astronaut",
+      "woman-astronaut",
+      "space-suit"
+    ],
+    "acceptable": [
+      "astronaut",
+      "man-astronaut",
+      "woman-astronaut",
+      "space-suit"
+    ],
+    "secondary": [
+      [
+        "surfboard"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 123,
+    "prompt": "a red maple leaf next to an old brass key",
+    "group": "compound",
+    "primary": [
+      "maple-leaf"
+    ],
+    "close": [
+      "autumn-leaf",
+      "fallen-leaf"
+    ],
+    "acceptable": [
+      "maple-leaf",
+      "autumn-leaf",
+      "fallen-leaf"
+    ],
+    "secondary": [
+      [
+        "old-key",
+        "key"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 124,
+    "prompt": "a burning meteor heading toward a crowded island",
+    "group": "compound",
+    "primary": [
+      "meteor"
+    ],
+    "close": [
+      "asteroid",
+      "comet",
+      "shooting-star"
+    ],
+    "acceptable": [
+      "meteor",
+      "asteroid",
+      "comet",
+      "shooting-star"
+    ],
+    "secondary": [
+      [
+        "s.islands",
+        "desert-island"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 125,
+    "prompt": "a princess holding a magical glowing crystal ball",
+    "group": "compound",
+    "primary": [
+      "princess"
+    ],
+    "close": [
+      "fairy-princess",
+      "queen"
+    ],
+    "acceptable": [
+      "princess",
+      "fairy-princess",
+      "queen"
+    ],
+    "secondary": [
+      [
+        "crystal-ball",
+        "magic-orb"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 126,
+    "prompt": "a blue frog playing the violin next to an owl",
+    "group": "compound",
+    "primary": [
+      "frog"
+    ],
+    "close": [
+      "toad"
+    ],
+    "acceptable": [
+      "frog",
+      "toad"
+    ],
+    "secondary": [
+      [
+        "violin"
+      ],
+      [
+        "owl",
+        "snowy-owl",
+        "barn-owl"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 127,
+    "prompt": "a man balancing three red apples on his head",
+    "group": "compound",
+    "primary": [
+      "man"
+    ],
+    "close": [
+      "person"
+    ],
+    "acceptable": [
+      "man",
+      "person"
+    ],
+    "secondary": [
+      [
+        "red-apple"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 128,
+    "prompt": "a lilac sports car with a furry dog at the wheel",
+    "group": "compound",
+    "primary": [
+      "sports-car",
+      "dog"
+    ],
+    "close": [
+      "automobile",
+      "convertible",
+      "roadster",
+      "dog-face",
+      "puppy"
+    ],
+    "acceptable": [
+      "sports-car",
+      "dog",
+      "automobile",
+      "convertible",
+      "roadster",
+      "dog-face",
+      "puppy"
+    ],
+    "secondary": [
+      [
+        "dog",
+        "dog-face",
+        "sports-car",
+        "convertible"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 129,
+    "prompt": "a flying pig wearing a red cowboy hat",
+    "group": "compound",
+    "primary": [
+      "pig"
+    ],
+    "close": [
+      "pig-face",
+      "piglet"
+    ],
+    "acceptable": [
+      "pig",
+      "pig-face",
+      "piglet"
+    ],
+    "secondary": [
+      [
+        "cowboy-hat"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 130,
+    "prompt": "a beaver and a chainsaw surrounded by pine trees",
+    "group": "compound",
+    "primary": [
+      "beaver"
+    ],
+    "close": [],
+    "acceptable": [
+      "beaver"
+    ],
+    "secondary": [
+      [
+        "chainsaw",
+        "carpentry-saw"
+      ],
+      [
+        "evergreen-tree",
+        "s.forest"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 131,
+    "prompt": "guitarist with suspenders singing into a vintage microphone",
+    "group": "compound",
+    "primary": [
+      "guitarist"
+    ],
+    "close": [
+      "man-singer",
+      "woman-singer",
+      "singer",
+      "guitar",
+      "electric-guitar"
+    ],
+    "acceptable": [
+      "guitarist",
+      "man-singer",
+      "woman-singer",
+      "singer",
+      "guitar",
+      "electric-guitar"
+    ],
+    "secondary": [
+      [
+        "microphone",
+        "studio-microphone",
+        "handheld-microphone"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 132,
+    "prompt": "a small robot trying to feed a baby duck",
+    "group": "compound",
+    "primary": [
+      "robot"
+    ],
+    "close": [
+      "cyborg"
+    ],
+    "acceptable": [
+      "robot",
+      "cyborg"
+    ],
+    "secondary": [
+      [
+        "duckling",
+        "duck"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 133,
+    "prompt": "a woman hanging laundry next to a wind turbine",
+    "group": "compound",
+    "primary": [
+      "woman"
+    ],
+    "close": [
+      "person"
+    ],
+    "acceptable": [
+      "woman",
+      "person"
+    ],
+    "secondary": [
+      [
+        "laundry",
+        "wind-turbine"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 134,
+    "prompt": "a teddy at a picnic wearing an astronaut helmet",
+    "group": "compound",
+    "primary": [
+      "teddy-bear"
+    ],
+    "close": [
+      "bear"
+    ],
+    "acceptable": [
+      "teddy-bear",
+      "bear"
+    ],
+    "secondary": [
+      [
+        "astronaut-helmet",
+        "s.park"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 135,
+    "prompt": "Slippery stone steps leading to an old wooden gate",
+    "group": "compound",
+    "primary": [
+      "stone-steps",
+      "wooden-gate"
+    ],
+    "close": [
+      "stairs",
+      "gate",
+      "dungeon-gate",
+      "door"
+    ],
+    "acceptable": [
+      "stone-steps",
+      "wooden-gate",
+      "stairs",
+      "gate",
+      "dungeon-gate",
+      "door"
+    ],
+    "secondary": [],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 136,
+    "prompt": "a hand crank mechanical pencil sharpener",
+    "group": "niche",
+    "primary": [
+      "pencil-sharpener"
+    ],
+    "close": [
+      "mechanical-sharpener"
+    ],
+    "acceptable": [
+      "pencil-sharpener",
+      "mechanical-sharpener"
+    ],
+    "secondary": [],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 137,
+    "prompt": "a glass armonica on a wooden music stand",
+    "group": "niche",
+    "primary": [
+      "glass-armonica"
+    ],
+    "close": [
+      "glass-harp",
+      "glass-harmonica"
+    ],
+    "acceptable": [
+      "glass-armonica",
+      "glass-harp",
+      "glass-harmonica"
+    ],
+    "secondary": [
+      [
+        "music-stand"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 138,
+    "prompt": "a trilobite fossil embedded in limestone",
+    "group": "niche",
+    "primary": [
+      "trilobite"
+    ],
+    "close": [
+      "fossil"
+    ],
+    "acceptable": [
+      "trilobite",
+      "fossil"
+    ],
+    "secondary": [
+      [
+        "limestone",
+        "rock"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 139,
+    "prompt": "an anatomy textbook open to a cross section of a leaf",
+    "group": "niche",
+    "primary": [
+      "anatomy-textbook",
+      "open-book"
+    ],
+    "close": [
+      "book",
+      "textbook"
+    ],
+    "acceptable": [
+      "anatomy-textbook",
+      "open-book",
+      "book",
+      "textbook"
+    ],
+    "secondary": [
+      [
+        "leaf",
+        "maple-leaf",
+        "fallen-leaf"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 140,
+    "prompt": "a blue-footed booby with its wings spread wide",
+    "group": "niche",
+    "primary": [
+      "blue-footed-booby"
+    ],
+    "close": [
+      "seabird",
+      "seagull",
+      "puffin",
+      "bird"
+    ],
+    "acceptable": [
+      "blue-footed-booby",
+      "seabird",
+      "seagull",
+      "puffin",
+      "bird"
+    ],
+    "secondary": [],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 141,
+    "prompt": "flying buttresses holding up an ornate gothic cathedral",
+    "group": "niche",
+    "primary": [
+      "gothic-cathedral",
+      "flying-buttresses"
+    ],
+    "close": [
+      "cathedral",
+      "church"
+    ],
+    "acceptable": [
+      "gothic-cathedral",
+      "flying-buttresses",
+      "cathedral",
+      "church"
+    ],
+    "secondary": [],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 142,
+    "prompt": "a freshwater diving beetle",
+    "group": "niche",
+    "primary": [
+      "diving-beetle"
+    ],
+    "close": [
+      "beetle",
+      "water-beetle"
+    ],
+    "acceptable": [
+      "diving-beetle",
+      "beetle",
+      "water-beetle"
+    ],
+    "secondary": [],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 143,
+    "prompt": "a purple martin returning to its nest",
+    "group": "niche",
+    "primary": [
+      "purple-martin"
+    ],
+    "close": [
+      "swallow",
+      "bird"
+    ],
+    "acceptable": [
+      "purple-martin",
+      "swallow",
+      "bird"
+    ],
+    "secondary": [
+      [
+        "empty-nest",
+        "nest-with-eggs"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 144,
+    "prompt": "a jade-green ceramic ocarina",
+    "group": "niche",
+    "primary": [
+      "ocarina"
+    ],
+    "close": [
+      "vessel-flute",
+      "flute"
+    ],
+    "acceptable": [
+      "ocarina",
+      "vessel-flute",
+      "flute"
+    ],
+    "secondary": [],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 145,
+    "prompt": "an ancient bronze astrolabe",
+    "group": "niche",
+    "primary": [
+      "astrolabe"
+    ],
+    "close": [
+      "sextant"
+    ],
+    "acceptable": [
+      "astrolabe",
+      "sextant"
+    ],
+    "secondary": [],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 146,
+    "prompt": "a close up of a sundew catching a gnat",
+    "group": "niche",
+    "primary": [
+      "sundew"
+    ],
+    "close": [
+      "venus-flytrap",
+      "carnivorous-plant"
+    ],
+    "acceptable": [
+      "sundew",
+      "venus-flytrap",
+      "carnivorous-plant"
+    ],
+    "secondary": [
+      [
+        "gnat",
+        "fly",
+        "bug"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 147,
+    "prompt": "a rare striped okapi in a tropical thicket",
+    "group": "niche",
+    "primary": [
+      "okapi"
+    ],
+    "close": [
+      "giraffe",
+      "zebra"
+    ],
+    "acceptable": [
+      "okapi",
+      "giraffe",
+      "zebra"
+    ],
+    "secondary": [
+      [
+        "s.jungle"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 148,
+    "prompt": "Isometric view of a handloom weaving wool",
+    "group": "niche",
+    "primary": [
+      "handloom"
+    ],
+    "close": [
+      "loom",
+      "weaving-machine"
+    ],
+    "acceptable": [
+      "handloom",
+      "loom",
+      "weaving-machine"
+    ],
+    "secondary": [
+      [
+        "wool",
+        "yarn"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 149,
+    "prompt": "a tiny black hole evaporating near a quasar",
+    "group": "niche",
+    "primary": [
+      "black-hole"
+    ],
+    "close": [],
+    "acceptable": [
+      "black-hole"
+    ],
+    "secondary": [
+      [
+        "quasar",
+        "pulsar"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 150,
+    "prompt": "an abandoned funicular railway",
+    "group": "niche",
+    "primary": [
+      "funicular"
+    ],
+    "close": [
+      "mountain-railway",
+      "mountain-cableway",
+      "tram",
+      "aerial-tramway"
+    ],
+    "acceptable": [
+      "funicular",
+      "mountain-railway",
+      "mountain-cableway",
+      "tram",
+      "aerial-tramway"
+    ],
+    "secondary": [],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 151,
+    "prompt": "a hand-painted Chinese porcelain snuff bottle",
+    "group": "niche",
+    "primary": [
+      "snuff-bottle"
+    ],
+    "close": [
+      "porcelain-bottle",
+      "vase",
+      "jar",
+      "glass-bottle"
+    ],
+    "acceptable": [
+      "snuff-bottle",
+      "porcelain-bottle",
+      "vase",
+      "jar",
+      "glass-bottle"
+    ],
+    "secondary": [],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 152,
+    "prompt": "a leatherbound field guide to fungi",
+    "group": "niche",
+    "primary": [
+      "field-guide"
+    ],
+    "close": [
+      "open-book",
+      "book",
+      "textbook"
+    ],
+    "acceptable": [
+      "field-guide",
+      "open-book",
+      "book",
+      "textbook"
+    ],
+    "secondary": [
+      [
+        "mushroom",
+        "mushroom-cluster"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 153,
+    "prompt": "a weather vane on top of a grain silo",
+    "group": "niche",
+    "primary": [
+      "weather-vane"
+    ],
+    "close": [
+      "weathervane",
+      "weathercock"
+    ],
+    "acceptable": [
+      "weather-vane",
+      "weathervane",
+      "weathercock"
+    ],
+    "secondary": [
+      [
+        "silo",
+        "barn"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 154,
+    "prompt": "a three toed sloth hanging from a branch",
+    "group": "niche",
+    "primary": [
+      "sloth"
+    ],
+    "close": [],
+    "acceptable": [
+      "sloth"
+    ],
+    "secondary": [
+      [
+        "tree-branch"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 155,
+    "prompt": "a watercolor of two nudibranchs",
+    "group": "niche",
+    "primary": [
+      "nudibranch"
+    ],
+    "close": [
+      "sea-slug",
+      "slug",
+      "snail"
+    ],
+    "acceptable": [
+      "nudibranch",
+      "sea-slug",
+      "slug",
+      "snail"
+    ],
+    "secondary": [],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 156,
+    "prompt": "A middle eastern string instrument called an oud",
+    "group": "niche",
+    "primary": [
+      "oud"
+    ],
+    "close": [
+      "lute",
+      "acoustic-guitar",
+      "guitar"
+    ],
+    "acceptable": [
+      "oud",
+      "lute",
+      "acoustic-guitar",
+      "guitar"
+    ],
+    "secondary": [],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 157,
+    "prompt": "A broken metronome surrounded by sheet music",
+    "group": "niche",
+    "primary": [
+      "metronome"
+    ],
+    "close": [
+      "mechanical-metronome"
+    ],
+    "acceptable": [
+      "metronome",
+      "mechanical-metronome"
+    ],
+    "secondary": [
+      [
+        "musical-score",
+        "musical-notes"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 158,
+    "prompt": "an enormous blue planetary nebula",
+    "group": "niche",
+    "primary": [
+      "planetary-nebula"
+    ],
+    "close": [
+      "nebula",
+      "s.space",
+      "supernova"
+    ],
+    "acceptable": [
+      "planetary-nebula",
+      "nebula",
+      "s.space",
+      "supernova"
+    ],
+    "secondary": [
+      [
+        "c.blue"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 159,
+    "prompt": "a brass sousaphone in a marching band",
+    "group": "niche",
+    "primary": [
+      "sousaphone"
+    ],
+    "close": [
+      "tuba",
+      "trumpet",
+      "trombone"
+    ],
+    "acceptable": [
+      "sousaphone",
+      "tuba",
+      "trumpet",
+      "trombone"
+    ],
+    "secondary": [
+      [
+        "marching-band"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 160,
+    "prompt": "The last surviving horseless carriage",
+    "group": "niche",
+    "primary": [
+      "horseless-carriage"
+    ],
+    "close": [
+      "classic-car",
+      "automobile",
+      "roadster"
+    ],
+    "acceptable": [
+      "horseless-carriage",
+      "classic-car",
+      "automobile",
+      "roadster"
+    ],
+    "secondary": [],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 161,
+    "prompt": "mood: bewildered but slightly optimistic",
+    "group": "conversational",
+    "primary": [
+      "confused-face"
+    ],
+    "close": [
+      "face-with-raised-eyebrow",
+      "thinking-face"
+    ],
+    "acceptable": [
+      "confused-face",
+      "face-with-raised-eyebrow",
+      "thinking-face"
+    ],
+    "secondary": [],
+    "vague": false,
+    "abstract": true,
+    "nonEnglish": false
+  },
+  {
+    "id": 162,
+    "prompt": "i've had a really wonderful day",
+    "group": "conversational",
+    "primary": [
+      "smiling-face"
+    ],
+    "close": [
+      "grinning-face",
+      "smiling-face-with-hearts",
+      "thumbs-up",
+      "l.day"
+    ],
+    "acceptable": [
+      "smiling-face",
+      "grinning-face",
+      "smiling-face-with-hearts",
+      "thumbs-up",
+      "l.day"
+    ],
+    "secondary": [],
+    "vague": false,
+    "abstract": true,
+    "nonEnglish": false
+  },
+  {
+    "id": 163,
+    "prompt": "it is absolutely freezing out there",
+    "group": "conversational",
+    "primary": [
+      "cold-face",
+      "l.winter"
+    ],
+    "close": [
+      "s.snow",
+      "w.snow"
+    ],
+    "acceptable": [
+      "cold-face",
+      "l.winter",
+      "s.snow",
+      "w.snow"
+    ],
+    "secondary": [],
+    "vague": false,
+    "abstract": true,
+    "nonEnglish": false
+  },
+  {
+    "id": 164,
+    "prompt": "hazy indigo with a pale glow",
+    "group": "conversational",
+    "primary": [
+      "indigo",
+      "c.purple"
+    ],
+    "close": [
+      "c.blue",
+      "l.violet"
+    ],
+    "acceptable": [
+      "indigo",
+      "c.purple",
+      "c.blue",
+      "l.violet"
+    ],
+    "secondary": [
+      [
+        "w.fog"
+      ]
+    ],
+    "vague": false,
+    "abstract": true,
+    "nonEnglish": false
+  },
+  {
+    "id": 165,
+    "prompt": "serene, still, mist hanging in the air",
+    "group": "conversational",
+    "primary": [
+      "w.fog",
+      "fog"
+    ],
+    "close": [
+      "foggy",
+      "l.overcast"
+    ],
+    "acceptable": [
+      "w.fog",
+      "fog",
+      "foggy",
+      "l.overcast"
+    ],
+    "secondary": [],
+    "vague": false,
+    "abstract": true,
+    "nonEnglish": false
+  },
+  {
+    "id": 166,
+    "prompt": "we're having a baby!",
+    "group": "conversational",
+    "primary": [
+      "baby"
+    ],
+    "close": [
+      "pregnant-person",
+      "pregnant-woman",
+      "person-feeding-baby"
+    ],
+    "acceptable": [
+      "baby",
+      "pregnant-person",
+      "pregnant-woman",
+      "person-feeding-baby"
+    ],
+    "secondary": [],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 167,
+    "prompt": "hahaha no way that's amazing",
+    "group": "conversational",
+    "primary": [
+      "face-with-tears-of-joy"
+    ],
+    "close": [
+      "rolling-on-the-floor-laughing",
+      "astonished-face",
+      "grinning-face"
+    ],
+    "acceptable": [
+      "face-with-tears-of-joy",
+      "rolling-on-the-floor-laughing",
+      "astonished-face",
+      "grinning-face"
+    ],
+    "secondary": [],
+    "vague": false,
+    "abstract": true,
+    "nonEnglish": false
+  },
+  {
+    "id": 168,
+    "prompt": "hey there, thanks a million",
+    "group": "conversational",
+    "primary": [
+      "waving-hand",
+      "folded-hands"
+    ],
+    "close": [
+      "thumbs-up",
+      "smiling-face"
+    ],
+    "acceptable": [
+      "waving-hand",
+      "folded-hands",
+      "thumbs-up",
+      "smiling-face"
+    ],
+    "secondary": [],
+    "vague": false,
+    "abstract": true,
+    "nonEnglish": false
+  },
+  {
+    "id": 169,
+    "prompt": "a hot sticky afternoon somewhere humid",
+    "group": "conversational",
+    "primary": [
+      "hot-face"
+    ],
+    "close": [
+      "sun",
+      "l.day",
+      "l.sunset",
+      "w.fog"
+    ],
+    "acceptable": [
+      "hot-face",
+      "sun",
+      "l.day",
+      "l.sunset",
+      "w.fog"
+    ],
+    "secondary": [],
+    "vague": true,
+    "abstract": true,
+    "nonEnglish": false
+  },
+  {
+    "id": 170,
+    "prompt": "just wanted to say good morning",
+    "group": "conversational",
+    "primary": [
+      "waving-hand",
+      "l.sunrise"
+    ],
+    "close": [
+      "smiling-face",
+      "l.day"
+    ],
+    "acceptable": [
+      "waving-hand",
+      "l.sunrise",
+      "smiling-face",
+      "l.day"
+    ],
+    "secondary": [],
+    "vague": false,
+    "abstract": true,
+    "nonEnglish": false
+  },
+  {
+    "id": 171,
+    "prompt": "i'm so tired i can barely stay awake",
+    "group": "conversational",
+    "primary": [
+      "sleepy-face",
+      "tired-face"
+    ],
+    "close": [
+      "sleeping-face",
+      "yawning-face",
+      "zzz"
+    ],
+    "acceptable": [
+      "sleepy-face",
+      "tired-face",
+      "sleeping-face",
+      "yawning-face",
+      "zzz"
+    ],
+    "secondary": [],
+    "vague": false,
+    "abstract": true,
+    "nonEnglish": false
+  },
+  {
+    "id": 172,
+    "prompt": "it's very gloomy and pouring outside",
+    "group": "conversational",
+    "primary": [
+      "w.rain",
+      "l.overcast"
+    ],
+    "close": [
+      "w.storm",
+      "cloud-with-rain"
+    ],
+    "acceptable": [
+      "w.rain",
+      "l.overcast",
+      "w.storm",
+      "cloud-with-rain"
+    ],
+    "secondary": [],
+    "vague": false,
+    "abstract": true,
+    "nonEnglish": false
+  },
+  {
+    "id": 173,
+    "prompt": "a perfectly symmetrical geometric shape",
+    "group": "conversational",
+    "primary": [
+      "geometric-shape"
+    ],
+    "close": [
+      "red-circle",
+      "black-circle",
+      "blue-circle",
+      "white-large-square",
+      "black-large-square",
+      "red-triangle",
+      "star"
+    ],
+    "acceptable": [
+      "geometric-shape",
+      "red-circle",
+      "black-circle",
+      "blue-circle",
+      "white-large-square",
+      "black-large-square",
+      "red-triangle",
+      "star"
+    ],
+    "secondary": [],
+    "vague": true,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 174,
+    "prompt": "something bright, shiny, chrome and optimistic",
+    "group": "conversational",
+    "primary": [
+      "metallic-object"
+    ],
+    "close": [
+      "c.white",
+      "w.sparks",
+      "l.day"
+    ],
+    "acceptable": [
+      "metallic-object",
+      "c.white",
+      "w.sparks",
+      "l.day"
+    ],
+    "secondary": [],
+    "vague": true,
+    "abstract": true,
+    "nonEnglish": false
+  },
+  {
+    "id": 175,
+    "prompt": "write my name in glowing letters in the sky",
+    "group": "conversational",
+    "primary": [
+      "name-lettering"
+    ],
+    "close": [
+      "glowing-text",
+      "typography"
+    ],
+    "acceptable": [
+      "name-lettering",
+      "glowing-text",
+      "typography"
+    ],
+    "secondary": [
+      [
+        "s.sky",
+        "l.neon"
+      ]
+    ],
+    "vague": false,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 176,
+    "prompt": "asdfqweryq",
+    "group": "negative",
+    "primary": [],
+    "close": [],
+    "acceptable": [],
+    "secondary": [],
+    "vague": true,
+    "abstract": false,
+    "nonEnglish": true
+  },
+  {
+    "id": 177,
+    "prompt": "the all of an a is",
+    "group": "negative",
+    "primary": [],
+    "close": [],
+    "acceptable": [],
+    "secondary": [],
+    "vague": true,
+    "abstract": false,
+    "nonEnglish": false
+  },
+  {
+    "id": 178,
+    "prompt": "abcdefghijklmnop",
+    "group": "negative",
+    "primary": [],
+    "close": [],
+    "acceptable": [],
+    "secondary": [],
+    "vague": true,
+    "abstract": false,
+    "nonEnglish": true
+  },
+  {
+    "id": 179,
+    "prompt": "i think i was going to ask something",
+    "group": "negative",
+    "primary": [],
+    "close": [],
+    "acceptable": [],
+    "secondary": [],
+    "vague": true,
+    "abstract": true,
+    "nonEnglish": false
+  }
+]

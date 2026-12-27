@@ -1,0 +1,595 @@
+# Domain | visual neighbor rules. Sections follow the licensed noun taxonomies.
+# target | rank | spelling | @WordNet first-sense family | optional plural+
+# Rank 4 = close, 5 = visual relative, 6 = associated symbol only if no concrete cue.
+# Every term is checked against earlier packs, prompt filler, and locale dictionaries.
+# Keep repeated spelling variants together. The build records source offsets for terms
+# present in WordNet and flags our additional ordinary-language spellings separately.
+
+[animals]
+# Ungulates, marsupials, small mammals and other related silhouettes.
+deer|4|pronghorn+|prongbuck+|chevrotain+|muntjac+|muntjak+|axis deer|roe deer|sambar+|chital+|wapiti+|brocket+|fallow deer|fawn+|caribou|reindeer
+deer|5|@antelope|impala+|dikdik+|gazelle+|springbok+|blesbok+|waterbuck+|kudu+|eland+|hartebeest+|gerenuk+|okapi+|nilgai+|saiga+
+ram|4|@wild sheep|@mountain sheep|bighorn+|mouflon+|urial+|aoudad+|bharal+|dall sheep
+goat|4|@goat antelope|chamois|goral+|ibex|markhor+|tahr+|serow+|ibexes
+cow|5|bovid+|zebu+|aurochs|wild ox|bovine+|heifer+|bullock+|gaur+
+bison|5|yak+|wildebeest+|muskox+|gaur|musk ox|gnu+
+water-buffalo|4|anoa+|carabao+|bubalus|tamaraw+|buffaloes
+donkey|4|burro+|hinny|onager+|kiang+|mule+|wild ass
+horse|4|equid+|equine+|arabian mare|mustang+|palomino+|pinto+|appaloosa+|lipizzaner+|friesian+|stallion+|shire horse|clydesdale+|shetland pony
+llama|4|alpaca+|vicuna+|guanaco+
+llama|5|camelid+|camelids
+boar|4|peccary+|javelina+|bushpig+|razorback+|babirusa+|wild hog+
+warthog|4|phacochoerus|wart hog+
+tapir|5|aardvark+|anteater+|tamandua+|tamandu+|tamanoir+|orycteropus|lesser anteater+|silky anteater+
+hedgehog|5|echidna+|tenrec+|tendrac+|spiny anteater+|porcupine+|urchin mammal
+badger|5|honey badger+|ratel+|hog badger+
+raccoon|4|racoon+|procyon lotor
+raccoon|5|coati+|coatimundi+|cacomistle+|cacomixle+|ringtail+|bassarisk+|procyonid+
+red-panda|4|lesser panda+|red panda cub+
+kinkajou|5|binturong+|bearcat+|palm civet+|fanaloka+|civet+|potto+
+quokka|5|pika+|bandicoot+|quoll+|numbat+|potoroo+|bettong+|bilby|bilbies
+wombat|5|tasmanian devil+|dasyure+|dasyurid+
+marmot|4|groundhog+|woodchuck+|whistlepig+|ground hog+
+capybara|5|agouti+|coypu+|nutria+|paca+
+mouse|4|fieldmouse|deermouse|housemouse|woodmouse|shrewmouse|dormouse|dormice|jerboa+|gerbil+|vole+|lemming+|harvest mouse
+squirrel|4|chipmunk squirrel|sciurid+|sciuridae|suslik+|souslik+|gopher+|spermophile+
+ferret|4|polecat+|mustelid+|ferrett+|marten+|mink+
+weasel|4|stoat+|ermine+|grison+|tayra+|mustela
+meerkat|5|mongoose+|mongooses|suricate+|kusimanse+
+otter|4|otter pup+|lutra|sea otter+|river otter+
+otter|5|potamogale+|muskrat+|platypus|platypuses|ornithorhynchus
+beaver|5|water rat+|castor canadensis
+lemur|4|lemurid+|mouse lemur+|sifaka+|aye aye|ringtailed lemur+
+lemur|5|tarsier+|galago+|bushbaby|bushbabies|prosimian+|loris|lorises
+monkey|4|macaque+|marmoset+|capuchin+|langur+|tamarin+|howler monkey+|callithrix|guenon+|primate+
+baboon|4|gelada+|hamadryas|chacma+
+chimpanzee|4|bonobo+|chimp+|pygmy chimpanzee+|pan troglodytes
+orangutan|4|orangoutang+|orangutang+|orang utan+|orang utan ape+
+gorilla|4|silverback+|silver back+|gorilla gorilla|lowland gorilla+
+dolphin|4|bottlenose+|bottle nose+|porpoise+|delphinid+|common dolphin+
+whale|4|rorqual+|cachalot+|humpback+|minke+|sperm whale+|baleen whale+|cetacean+
+narwhal|4|narwal+|narwhale+|monodon monoceros
+beluga|4|belukha+|delphinapterus leucas
+manatee|4|sirenian+|dugong+|sea cow+|trichechus
+seal|4|pinniped+|harbor seal+|earless seal+|fur seal+|sea lion+|sealion+|sea leopard+
+grizzly|4|ursus arctos|brown bear+|grizzlybear+|grizzlies
+polar-bear|4|ursus maritimus|ice bear+|polar cub+
+coyote|5|dingo+|dhole+|canid+|wild dog+|coywolf|coywolves
+fox|4|vulpes|vulpine|vixen+|kit fox+
+dog|4|canine+|lurcher+|whippet+|greyhound+|grey hound+|sighthound+|akita+|basenji+|saluki+|malamute+|samoyed+|keeshond+|terrier+|mongrel+|mutt+|goldendoodle+|labradoodle+|cockapoo+|maltipoo+|mutt pup|puggle+|doggo+|dogo+|puppo+|pupper+|puppydog+|puppy dog+
+pug|4|puggie+|puggles|carlin dog+
+poodle|4|standard poodle+|doodle dog+|french poodle+|poodledog+
+corgi|4|pembroke welsh corgi+|welsh corgi+|cardigan corgi+
+labrador|4|lab retriever+|retriever+|labrador retriever+
+golden-retriever|4|goldie dog+|golden retriever+
+dachshund|4|doxie+|dachshund+|dachsie+|weiner dog+|wiener dog+|doxen
+husky|4|husky pup+|huskey+|huski+|huskies|siberian husky|husky dog+
+bulldog|4|mastiff+|bullmastiff+|bulldogge+|bull dog+|bully breed+
+french-bulldog|4|frenchie+|frenchbulldog+
+schnauzer|5|airedale+|scottie dog+
+beagle|5|basset+|bassett+|foxhound+|coonhound+|hounddog+|bloodhound+
+pomeranian|5|spitz|papillon+|pomsky|pomski+|pomdog+
+spaniel|4|cockerspaniel+|springerspaniel+
+border-collie|4|bordercollie+|sheltie+|sheepdog+|collie+|aussie shepherd+|sheep dog+
+german-shepherd|4|alsatian+|malinois|germanshepherd+|gsds|belgian malinois
+rottweiler|4|rottie+|rottweiler+|rotweiller+
+pitbull|4|pitty dog+|pit bull+|pitbulls|staffordshire terrier+|pittie+
+shiba-inu|4|shiba+|shibainu+|shibs|shibe+
+cat|4|feline+|mouser+|tomcat+|housecat+|kittycat+|kitteh+|moggie+|moggy|kitty+|kitties|kitten+|meowser+|meowmeow+|catto+|kitter+|kitty cat+|munchkin cat+|ragdoll cat+|jungle cat+|wildcat+|ocelot+|margay+|oncilla+
+calico-cat|4|calico+|tortie+|tortoiseshell cat+
+persian-cat|4|himalayan cat+|chinchilla cat+|persiancat+
+maine-coon|4|mainecoon+|norwegian forest cat+
+siamese-cat|4|siamesecat+|seal point cat+
+tabby-cat|4|tabbies|tabby|tiger cat+|ginger cat+|bengal cat+|mackerel tabby
+scottish-fold|4|scottishfold+|folded ear cat+
+sphynx-cat|4|hairless cat+|sphynx+|sphinx cat+
+lynx|4|bobcat+|carpathian lynx|bob cat+
+caracal|5|serval+|jungle lynx
+lion|4|lion cub+|panthera leo
+jaguar|4|panthera onca
+tiger|4|panthera tigris|bengaltiger+|bengal tiger+|tigress+|tiger cub+
+cougar|4|mountain lion+|puma+|puma concolor|catamount+
+panther|4|blackpanther+|melanistic leopard+
+# Birds, aquatic species, herpetology and insects.
+heron|4|egret+|night heron+|bittern+|ardeid+
+crane-bird|5|ibis|ibises|stork+|marabou+|spoonbill+|sandpiper+|curlew+|godwit+
+seagull|5|albatross+|tern+|petrel+|gannet+|fulmar+|shearwater+|skua+|auk+|gull+
+puffin|5|auklet+|razorbill+|guillemot+|murre+
+sparrow|5|wren+|pipit+|lark+|dunnock+|linnet+|warbler+|titmouse|flycatcher+|swiftlet+|thrush+
+blue-jay|4|bluejay+|corvid jay+|scrub jay+
+raven|4|rook+|corvid+|jackdaw+|crow+|corvus corax
+parrot|4|conure+|lorikeet+|lory|lories|amazon parrot+|lovebird+|parakeet+|kakapo+|psittacine+
+budgie|4|budgerigar+|shell parakeet+
+falcon|4|peregrine+|kestrel+|merlin falcon+|gyrfalcon+|falco peregrinus
+falcon|5|goshawk+|buzzard+|hawk+|osprey+|harrier hawk+|accipiter
+vulture|4|condor+|lammergeier+|cathartes
+ostrich|5|cassowary+|rhea+|emus|ratite+
+chicken|5|pheasant+|quail+|guineafowl+|bantam+|ptarmigan+
+rooster|4|cockerel+|rooster+|gamecock+
+bluebird|4|mountain bluebird+|eastern bluebird+
+tropical-fish|5|damselfish|triggerfish|butterflyfish|surgeonfish|tang fish|parrotfish|wrasse+|cichlid+|gourami+|guppy|guppies|molly fish|darter fish
+clownfish|4|anemonefish|amphiprion ocellaris|clown fish|ocellaris
+betta|4|betta splendens|siamese fighting fish|bettafish
+manta-ray|4|stingray+|eagle ray+|manta+|sting ray+|mobula+
+fish|4|lamprey+|barramundi|hake|shad|herring+|gudgeon+|alewife|chub+|minnow+|mullet+|codfish|sardine+|mackerel+|barracuda+|pike+|halibut|marlin+|turbot+|haddock+|pomfret+|grouper+|anchovy|anchovies|finfish|garfish|whitefish|sturgeon+|mahimahi|redfish|mudskipper+
+shark|4|mako+|dogfish|selachian+|whitetip+|blacktip+|megalodon+|greatwhite+|hammerhead+
+turtle|4|terrapin+|chelonian+|loggerhead+|leatherback+|hawksbill+
+crocodile|4|cayman+|caiman+|gharial+|gavial+|gator+|alligator+|crocs animal
+frog|4|bullfrog+|treefrog+|spring peeper+|froglet+|amphibian+|anuran+|froggy|froggie+
+toad|4|toadlet+|toadie+|natterjack+|bufo bufo|cane toad+|spadefoot+
+axolotl|4|mudpuppy|axolotls|mexican walking fish
+lizard|4|salamander+|newt+|monitor lizard+|skink+|gecko+|iguana+|chameleon+|komodo+|anole+
+snake|4|caecilian+|asp snake+|viper+|adder+|boa constrictor+|anaconda+|mamba+|rattler+|serpent+|python snake+
+sauropod|4|brontosaur+|brontosaurus|brachiosaurus|diplodocus|apatosaurus|argentinosaurus|dreadnoughtus|titanosaur+|titanosaurus
+t-rex|4|tyrannosaur+|tyrannosaurus|trex+|tyrannosaurus rex|allosaurus|carnotaurus|giganotosaurus|spinosaurus|raptor dinosaur
+sauropod|5|stegosaur+|stegosaurus|ankylosaur+|ankylosaurus|triceratops|ceratopsian+|iguanodon+|hadrosaur+|hadrosaurus
+t-rex|5|velociraptor+|deinonychus|therizinosaurus|dilophosaurus
+dragon|5|pterosaur+|pteranodon+|pterodactyl+|quetzalcoatlus
+mammoth|4|mastodon+|mastodont+|woolly mammoth+|mastodons
+sea-serpent|5|plesiosaur+|plesiosaurus|elasmosaur+|mosasaur+|mosasaurus|ichthyosaur+
+jellyfish|4|medusa jellyfish|hydrozoan+|jellies|scyphozoan+|medusoid+|cnidarian+
+lobster|4|crayfish|crawdad+|crawfish|langouste+|clawfish
+nautilus|4|ammonite+|chambered nautilus
+squid|4|architeuthis|calamari|giant squid+|cephalopod+
+starfish|4|seastar+|echinoderm+|brittle star+|sea star+
+coral|4|actinian+|actiniarian+|sea anemone+|coralline|gorgonian+|coelenterate+
+butterfly|4|lepidoptera|lepidopteran+|morpho+|swallowtail+|monarch butterfly+
+honeybee|5|bumblebee+|mason bee+|pollinator+|hornet+|wasp+|bees|honey bee+
+bug|4|invertebrate+|insect+|ladybug larva|caddisfly|cricket bug+|damselfly|earwig+|grasshopper+|praying mantis|arthropod+
+spider|4|@arachnid|tarantula+|huntsman spider+|orb weaver+|arachnids|weaver spider+
+beetle|4|scarab+|stag beetle+|weevil+|coleopteran+|dung beetle+|ladybird beetle+
+snail|4|gastropod+|slug+|whelk+|limpet+|nudibranch+|snail shell+
+
+
+[food]
+# Common dishes. Plate and bowl silhouettes are weak unless the ingredient
+# or family is visibly close to the illustrated class.
+pot-of-food|4|@stew|goulash|fricassee|gulyas|hotpot+|hot pot+|bigos|pottage|ragout+|ratatouille|mulligan stew|gumbo|gumbo stew|jambalaya|bouillabaisse|casserole+|adobo|tajine+|tagine+|coq au vin|cassoulet|chili con carne|carnitas|cioppino|sukiyaki|shabu shabu|fondue pot+
+steaming-bowl|4|broth|consomme|bouillon|noodle+|pho noodles|udon|soba|tonkotsu|ramyeon|ramyun|ramen|laksa|tom yum|tom kha|wonton soup|gazpacho|chowder|bisque+|borscht|borsch|minestrone|posole|pozole|dashi|miso|kimchi jjigae
+shallow-pan-of-food|4|stirfry|stir fry|stir fried vegetables|saute|teriyaki|chop suey|chopsuey|satay|fajita+|shakshuka|arroz con pollo|arroz caldo|poutine|caponata|paella valenciana|baked ziti
+paella|5|couscous|succotash|hoppin john|pilaf+|pilau|pilaw|pilaff|macedoine|barley risotto|cajun rice
+cooked-rice|4|risotto|basmati|biryani|biriyani|biriani|kedgeree|bibimbap|bibim bap|jollof|nasi goreng|friedrice|pulao|tahdig|donburi|gyudon|katsudon|oyakodon|bulgur pilaf
+curry-rice|4|curry|curries|tikka|tikka masala|korma|vindaloo|massaman|dhansak|madras curry|palak paneer|saag paneer|chana masala|masala|dal makhani|dal tadka|sambar curry|tandoori|chole|butterchicken
+bowl-with-spoon|4|@hot cereal|@porridge|@gruel|granola|muesli|cereal+|oatmeal|oats|porridge|grits|congee|jook|acai bowl+|yogurt+|yoghurt+|yoghourt+|parfait+|skyr|kefir|rice porridge|bulghur|bulgur|kasha|farina|polenta|puree+|apple sauce|applesauce|chutney|sambal|hummus|hommos|hoummos|humous|hummous|tahini|baba ganoush|mutabbal|tzatziki|labneh|tapenade|pesto|pudding+
+bowl-with-spoon|5|smoothiebowl+|burritobowl+|ceviche|poke bowl+|soupbowl+|curds|bean dip+|spinach dip+|clam dip+|gravy|aioli|vinaigrette|hollandaise|bechamel|bearnaise|demiglace|hollandaise sauce
+spaghetti|4|@pasta|pasta+|fettuccine|fettuccini|fettucine|linguine|linguini|pappardelle|bucatini|angelhair|capellini|angel hair pasta|spaghettini|vermicelli|tagliatelle|pesto pasta|aglio e olio|amatriciana|carbonara|bolognese|arrabbiata|alfredo|chow mein|lo mein|pad thai|padthai|singapore noodles|macaroni|rigatoni|cacio e pepe|yakisoba
+tortellini|5|tortelloni|orecchiette|gnocchi|farfalle|fusilli|conchiglie|cavatelli|cavatappi|stortini|trofie
+ravioli|4|agnolotti|mezzaluna|cappelletti
+lasagna|4|lasagne|lasagna bolognese|moussaka|manicotti|cannelloni|baked pasta|pastitsio
+spaghetti-and-meatballs|4|spaghettibolognese|spaghetti bolognese|spaghetti marinara|spaghetti meatballs
+dumpling|4|dumplin+|gyoza|gyoza dumpling+|potsticker+|pot sticker+|wonton+|wuntun+|xiaolongbao|xiao long bao|shumai|siu mai|jiaozi|baozi|mandu|momo+|pelmeni|pierogi|pirogi|varenyky|knish+|mantou|dim sum|dimsum|har gow|banh bao|samosa+|piroshki|pirozhki|empanada+
+falafel|4|falafel+|croquette+|arancini|pakora+|bhaji+|kibbeh
+meatballs|4|meatball+|kofta+|rissole+|bitok+|swedish meatballs|polpette|albondigas
+cut-of-meat|4|ribeye+|rib eye+|tenderloin+|filet mignon|filet+|sirloin+|porterhouse+|striploin+|schnitzel+|scallopine|scallopini|brisket+|pastrami|biltong|prosciutto|pancetta|bresaola|venison|corned beef|sauerbraten|spareribs|lambchop+|porkchop+|veal chop+|bulgogi|chashu|carne asada|shawarma meat|tonkatsu|asado
+meat-on-bone|5|barbecue+|barbeque+|kebab+|kebob+|kabob+|shish kebab+|shishkabob+|yakitori|souvlaki|barbacoa|brisket barbecue|korean bbq|lamb shank+
+poultry-leg|4|drumstick+|drumette+|chickenleg+|buffalo wings|friedchicken|chickenwing+|tandoori chicken|rotisserie chicken|chicken tikka
+hot-dog|4|frankfurter+|bratwurst+|bratwuerst+|wienerwurst+|sausage+|corn dog+|corndog+|kielbasa|chorizo|linguica|wieners|andouille
+hamburger|4|burgers|cheeseburger+|doubleburger+|veggieburger+|beefburger+|chickenburger+|smashburger+|sliders|hamburger patty|fishburger+
+sandwich|4|hoagie+|submarine sandwich+|panini|panino+|torta+|banh mi|banhmi|cheesesteak+|reuben sandwich+|club sandwich+|sloppy joe+|croque monsieur|grilledcheese|toastie+|butty|butties|po boy+|lobsterroll+|canape+|smorrebrod
+flatbread|4|naan|naanbread|pita+|pitta bread|lavash|roti|chapati+|chapatti+|paratha+|kulcha+|arepa+|pide|focaccia|fougasse
+stuffed-flatbread|4|wraps|shawarma+|doner+|doner kebab+|gyro wrap+|kathi roll+|quesadilla+|lahmacun|gordita+|chalupa+|pupusa+
+burrito|4|burritos|chimichanga+|burrita+|flauta+|taquito+|enchilada+|kati roll+
+taco|4|tostada+|taco al pastor|tacos al pastor|fish taco+|birria taco+|tacos
+tortilla|4|tortillas|corn tortilla+|flour tortilla+|tostaditas
+pizza|4|pizzette+|pizzas|calzone+|stromboli+|margherita|pepperoni|deepdish|neapolitan pizza|pizzaslice+
+sushi|4|nigirizushi|chirashi|temaki|inari sushi|sushiplatter+
+sushi-roll|4|kimbap|gimbap|makizushi|maki roll+|uramaki|hosomaki|futomaki|california roll+|handroll+|sushiroll+
+sashimi|4|tataki|carpaccio|sashimi salmon|sashimi tuna
+oyster|4|cockle+|clam+|quahog+|quahaug+|littleneck+|cherrystone+|mussel+|bivalve+|huitre+
+shrimp|4|prawn+|scampi|langoustine+|crevette+
+fried-shrimp|4|ebi fry|panko shrimp|shrimp tempura
+tempura|5|tempura platter+|fritter+|pakoda+|fishfingers
+fish-cake-with-swirl|4|surimi|kamaboko|fishcake+|narutomaki
+tuna|4|albacore|bluefin+|bonito|tunny|ahi tuna+
+salmon|4|sockeye+|coho|cohoe|gravlax|gravlaks|lox salmon|chinook salmon+
+omelette|4|frittata+|omelet+|omelette+|spanish omelet+|tamagoyaki
+egg|4|eggshell+|yolk+|ovalbumin|poached egg+|deviled egg+|hardboiled egg+
+sunny-side-up|4|friedegg+|eggs benedict|sunny side eggs
+beans|4|legumes|pulses|lentil+|kidneybean+|haricot+|garbanzo+|chickpea+|edamame|soybean+|soya bean+|mungbean+|pinto bean+|butterbean+|blackbean+|azuki|adzuki|fava bean+|french bean+
+pea-pod|4|snap pea+|sugar snap pea+|snow pea+|peapod+
+cucumber|4|pickle+|gherkin+|cornichon+|dill pickle+
+cabbage|4|sauerkraut|coleslaw|kimchi|napa cabbage|savoy cabbage
+leafy-green|4|lettuces|greens|chard|arugula|romaine|endive+|escarole|radicchio|watercress|collards|mustard greens
+green-salad|4|salads|tabbouleh|fattoush|caesar salad|greek salad|caprese|waldorf salad|cobb salad|garden salad
+jalapeno|4|serrano+|chipotle+|poblano+|jalepeno+
+hot-pepper|4|habanero+|chile pepper+|chilies|chillis|chilli+|cayenne+|pepperoncini
+hot-sauce|4|sriracha|salsa|salsas|harissa|chilisauce|chilli sauce|gochujang|hotsauce
+ketchup|4|catsup|ketsup|tomatosauce|tomato sauce|tomato ketchup
+mustard|5|dijon|mustard sauce|yellow mustard|mayonnaise|mayonnaise bottle
+honey-pot|4|honeypot+|honeycomb+|maple syrup|agave syrup|molasses|syrup+|treacle
+jar|5|preserves|marmalade+|chutneys|confiture+|conserve jar+|chocolate spread|jelly|jamjar+|peanutbutter|relish jar+|applebutter
+butter|4|margarine|oleomargarine|butterfat|ghee
+cheese-wedge|4|cheddar+|parmesan|pecorino|gouda+|emmental|emmentaler|gruyere|manchego|brie cheese|camembert+|feta cheese|edam cheese|stilton|gorgonzola|provolone|mozzarella|halloumi|paneer|burrata|ricotta|raclette|fromage
+bread|4|breadloaf+|ryebread|pumpernickel|wholemeal|cornbread|sodabread|ciabatta|challah|matzo|matzah|panettone+|breadroll+|biscuits|soda bread|multigrain loaf+
+baguette-bread|4|breadstick+|breadsticks|grissini|baguettes|batard loaf+
+toast|4|toasties|bruschetta+|crostini|crouton+|melba toast|rusk+|frenchtoast
+brioche|4|milk bread|pain au lait|bread bun+|brioche bun+|kaiser roll+
+croissant|5|danish pastry|pain au chocolat|chocolatine+|puffpastry|strudel+|apple strudel|rugelach|ruggalach|baklava|phyllo pastry|pain aux raisins
+pancakes|4|@pancake|blini+|blintz+|latke+|pancake+|hotcake+|flapjack+|short stack+|griddlecake+|crumpet+|crepe+|dosa+|pikelet+|okonomiyaki
+waffle|4|waffles|stroopwafel+|belgian waffle+
+doughnut|4|beignet+|doughnut+|donut+|old fashioned doughnut+|friedcake+|churro doughnut+
+churros|4|churro+|fried dough sticks
+pie|4|potpie+|pot pie+|applepie+|pumpkinpie+|tartlet+|tarte tatin|keylimepie|fruit tart+|galette+|cobbler dessert|quiche+|pastie+|pasty|mincepie+|pecanpie+|lemon meringue pie
+cheesecake|4|cheesecakes|cheesecake slice+|basque cheesecake
+shortcake|4|torte+|genoise|coffeecake+|gateau+|spongecake+|fruitcake+|layercake+|victoria sponge|angelfood cake|chiffon cake+
+chocolate-cake|4|sachertorte+|mudcake+|fudgecake+|blackforest cake|redvelvetcake|chocolatecake+
+birthday-cake|4|birthdaycake+|weddingcake+|bridecake+|celebration cake+
+muffin|4|muffins|bran muffin+|blueberry muffin+|scone+|madeleine+
+cupcake|4|fairy cake+|cupcakes|petit four+|frosted cupcake+
+cookie|4|biscotti|shortbread|gingersnap+|snickerdoodle+|macaroon+|oatmeal cookie+|chocolatechipcookie+|digestive biscuit+|sugarcookie+
+macaron|4|macarons|french macaroon+|parisian macaron+
+eclair|4|profiterole+|creampuff+|cream puff+|choux pastry|cannoli|eclairs
+custard|4|flan+|creme brulee|cremebrulee|creme caramel|panna cotta|pannacotta|blancmange|mousse+|souffle+|tapioca|crema catalana|leche flan
+cinnamon-roll|4|cinnamonbun+|cinnamon bun+|sticky bun+|babka+|cinnamonroll+
+brownie|4|brownies|blondie dessert|fudge brownie+
+candy|4|bonbon+|bon bon+|sweetmeat+|taffy|toffee+|caramel+|comfit+|gumdrop+|jellybean+|sour candy|hard candy|chewing gum|bubblegum|bubble gum|licorice|liquorice|marzipan|praline+|nougat+|confetti candy
+chocolate-bar|4|chocobar+|candybar+|choccy|chocolates|dark chocolate|milk chocolate
+ice-cream|4|gelato+|sorbet+|sherbet+|froyo|frozen yoghurt|frozen yogurt|kulfi|softserve|icecream+
+sundae|4|sundaes|knickerbocker glory|icecream sundae+
+ice-pop|4|icepop+|ice lolly|ice lollies|fruit pop+|freezerpop+
+dango|5|mochi+|daifuku|wagashi|mitarashi dango
+bubble-tea|4|bobatea+|boba drink+|milktea|taro tea|bubbletea+|pearl milk tea
+tea-bag|4|teabag+|tea sachet+
+teacup-without-handle|4|@black tea|darjeeling|oolong|sencha|earl grey|rooibos|tisane+|chaitea|masala chai|yerba mate|camomile tea|chamomile tea
+hot-beverage|4|espresso+|americano+|ristretto+|cappuccino+|cortado+|lungo+|macchiato+|flatwhite+|mocha+|cafe au lait|mocaccino|hot chocolate|hotchocolate|hot cocoa|decaf
+latte|4|caffelatte|cafelatte|caffe latte|latte macchiato|iced latte+|latteart|chai latte+
+milkshake|4|malted milk|frappe+|chocolate shake+|strawberry shake+|vanillashake+
+smoothie|4|smoothies|lassi+|fruitshake+|mango lassi|protein shake+|milk smoothie+
+orange-juice|4|freshly squeezed juice|orangejuice|orange soda|juicebox+
+iced-tea|4|icetea|icedtea|sweet tea|tea cooler+
+lemonade|4|limeade+|lemon squash|lemon soda|lemonaid
+tropical-drink|4|pina colada+|pinacolada+|daiquiri+|mai tai+|maitai+|tiki drink+|rum punch|blue hawaii cocktail
+cocktail-glass|4|martini+|cosmopolitan cocktail+|cosmopolitan drink+|cocktails|appletini+|manhattan cocktail+|sidecar cocktail+
+wine-glass|4|sangria|merlot|pinot noir|pinot grigio|cabernet|chardonnay|riesling|zinfandel|malbec|sauvignon blanc|syrah|shiraz wine|burgundy wine|rose wine
+champagne-glass|4|prosecco|bubbly wine|sparkling wine|mimosa cocktail+
+beer-mug|4|shandy|shandies|lager+|pilsner+|pilsener+|stout beer|draught beer|hefeweizen|beer stein+|tankard+
+whiskey|4|whisky|bourbon+|rye whiskey|cognac+|armagnac|calvados|scotch whisky|single malt+|old fashioned cocktail+
+mojito|4|mint julep+|mojitos|caipirinha+
+margarita|4|margaritas|frozen margarita+
+
+
+[symbols]
+# Communication, signposts, punctuation, notation and geometry.
+check-mark|4|checkmark+|tickmark+|tick mark+|checkmarks|tickbox+|check box+|checkbox+|approved symbol|approval mark+|verification tick+|confirmation tick+
+cross-mark|4|xmark+|x mark+|x symbol|cancel symbol|times sign|multiplication sign|multiplication symbol|multiply sign|multiplication mark+|crossmark+|denial symbol|rejection mark+
+red-question-mark|4|questionmark+|interrogation mark+|interrogation point+|question symbol+|interrogative sign+
+red-exclamation-mark|4|exclamation+|exclamation mark+|exclamation point+|exclamationmark+|exclamationpoint+|exclamation symbol+|exclamatory mark+|shriek mark+
+exclamation-question-mark|4|interrobang+|interabang+|exclarrogative+|interrobangs|interrobang sign
+double-exclamation-mark|4|double exclamation+|double exclamationpoint+|double exclamation mark+|double bang mark
+eight-spoked-asterisk|4|asterisk+|starburst+
+eight-pointed-star|4|octagram+|octagramme+|eightpointedstar+|eight pointed star+
+dotted-six-pointed-star|4|hexagram+|hexalpha+|sixpointedstar+
+star-of-david|4|magen david|shield of david|davidic star|starofdavid
+curly-loop|4|curlicue+|curlicues|looped flourish+|curly loop+|single loop sign+
+double-curly-loop|4|doublecurlyloop+|double loop symbol+
+infinity|4|lemniscate+|infinity sign+|infinitysymbol+|infinitysign+|infinite symbol+|infinity symbol+|lemniscates|unbounded symbol
+red-triangle|4|triangle+|equilateral triangle+|trigon+|delta sign+|triangle symbol+|triangle glyph+|triangle icon
+black-circle|4|disc symbol+|disk symbol+|bullet point+|bulletpoint+|interpunct+|middot+|dot symbol+|bullet symbol+|fullstop+|period mark+|roundel+
+blue-circle|4|bluecircle+|blue dot symbol+
+red-circle|4|redcircle+|recording symbol+
+diamond-with-a-dot|4|lozenge symbol+|rhombus+|rhombi|diamond dot+|diamond symbol+
+black-large-square|4|blacksquare+|filled square+|square bullet+
+white-large-square|4|whitesquare+|empty square+|square symbol+
+left-arrow|4|leftarrow+|leftwards arrow+|backarrow+|arrowleft|backspace symbol+
+right-arrow|4|rightarrow+|rightwards arrow+|forwardarrow+|arrowright|implies symbol+
+up-arrow|4|uparrow+|arrowup|upward arrow+|north arrow+
+down-arrow|4|downarrow+|arrowdown|downward arrow+|south arrow+
+left-right-arrow|4|leftrightarrow+|bidirectional arrow+|doubleheaded arrow+|equivalence arrow+
+up-down-arrow|4|updownarrow+|vertical double arrow+
+clockwise-vertical-arrows|4|rotation symbol|clockwise arrows|sync symbol+|reload symbol+|refresh symbol+
+counterclockwise-arrows-button|4|counterclockwise arrows|counterclockwise symbol|anticlockwise arrows|refresh button+
+repeat-button|4|repeat symbol+|loop symbol+|repeatbutton+
+shuffle-tracks-button|4|shuffle symbol+|shuffle button+|shufflebutton+
+play-button|4|playbutton+|play symbol+|playback button+|play icon+
+pause-button|4|pause symbol+|pausebutton+|pause icon+
+stop-button|4|stopbutton+|stop symbol+|stop playback symbol
+record-button|4|recordbutton+|record symbol+|recording button+
+eject-button|4|eject symbol+|ejectbutton+|eject sign+
+fast-forward-button|4|fastforward+|fast forward symbol+|fast forward button+
+fast-reverse-button|4|rewind button+|rewind symbol+|fast rewind+
+antenna-bars|4|reception bars|signal bars|cellular bars|network bars|signal strength indicator+
+wireless|4|wifi sign+|wifi symbol+|wireless signal+|wlan symbol+|wifisymbol+
+mobile-phone-off|4|cellphone off|phoneoff|switch off phones
+red-exclamation-mark|5|alarm symbol+|alert symbol+|alert sign+
+information|4|information symbol+|information sign+|info symbol+|info sign+|infosign+
+warning|4|hazard sign+|hazard symbol+|warning sign+|warning symbol+|caution sign+|caution triangle+|hazard triangle+|danger sign+|danger symbol+|warningsign+
+sos-button|4|distress signal+|distress sign+|sos signal+|sos sign+|mayday signal+|sosbutton+
+stop-sign|4|stopsign+|stop board+|halt sign+|octagonal stop+
+no-entry|4|noentry|do not enter|forbidden entrance+|entry forbidden|access denied symbol|wrong way sign+
+prohibited|4|prohibition sign+|prohibition symbol+|prohibitory sign+|forbidden sign+|banned symbol+|prohibited symbol+|forbidden symbol+
+no-smoking|4|nosmoking|smoking forbidden|smoking prohibited|smoke free sign+|cigarettes forbidden|no smoking sign+
+no-littering|4|nolittering|littering prohibited|littering forbidden
+no-bicycles|4|nobicycles|cycling prohibited|cycling forbidden|bicycles prohibited
+no-pedestrians|4|nopedestrians|pedestrians prohibited|pedestrian prohibition sign+
+no-mobile-phones|4|nophones|cellphones prohibited|cellphones forbidden|phones prohibited
+children-crossing|4|childrencrossing|school crossing sign+|schoolzone sign+|pedestrian crossing sign+
+wheelchair-symbol|4|accessibility sign+|accessibility symbol+|accessible sign+|wheelchairsymbol+|wheelchair sign+|disability symbol+
+restroom|4|toilet sign+|restroom sign+|restroom symbol+|bathroom sign+|lavatory sign+|restrooms
+customs|4|customs checkpoint+|customs sign+|border inspection sign+
+baggage-claim|4|baggageclaim|luggage claim|baggage reclaim|luggage carousel+
+atm-sign|4|atm sign+|cashpoint sign+|cash machine sign+
+recycling-symbol|4|recycle symbol+|recycling sign+|mobius loop+|recyclingsymbol+|recycle sign+|recycling logo+|recyclemark+
+biohazard|4|biohazard symbol+|biological hazard sign+|biohazards|biohazardsymbol+
+radioactive|4|radiation sign+|radiation symbol+|ionizing radiation sign+|radioactivity symbol+|nuclear hazard sign+|radioactive symbol+
+atom-symbol|4|atomic symbol+|atomicsymbol+|atomsymbol+|atomic emblem+|atomic orbit sign+|atomic sign+
+medical-symbol|4|staff of asclepius|rod of asclepius|rod of aesculapius|asclepius symbol|medical emblem+|medical sign+|medicalsymbol+
+medical-symbol|5|caduceus|caducei|pharmacy symbol+
+male-sign|4|mars symbol+|male symbol+|malesign+|masculine sign+|masculine symbol+
+female-sign|4|venus symbol+|female symbol+|femalesign+|feminine sign+|feminine symbol+
+transgender-symbol|4|trans symbol+|transgender sign+|transgendersymbol+
+baby-symbol|4|baby symbol+|baby changing sign+|babysymbol+
+yin-yang|4|yinyang|yin yang|ying yang|taijitu|taiji symbol|taoist symbol|daoist symbol
+peace-symbol|4|peace sign+|peacesign+|peacesymbol+|peace emblem+|pacifist sign+|pacifism symbol+
+latin-cross|4|cruciform sign+|crucifix+|christian symbol+|christian cross+|latincross+
+orthodox-cross|4|orthodoxcross+|eastern orthodox cross+|russian cross+
+star-and-crescent|4|starandcrescent|islamic symbol+|hilal symbol|crescent emblem+
+menorah|4|hanukkiah+|chanukiah+|hanukiah+|chanukkiah+|menorot
+wheel-of-dharma|4|dharmachakra|dharma chakra|dharmacakra|dharma wheel|buddhist wheel|buddhist symbol+
+om|4|aum symbol|omkara|pranava symbol|aum sign
+khanda|4|sikh symbol+|khanda emblem+|sikh emblem+
+trident-emblem|4|trident symbol+|trident sign+|tridentemblem+
+fleur-de-lis|4|fleurdelis|fleur de lys|fleur delis|fleur de lis
+nazar-amulet|4|nazar boncugu|nazar amulet+|evil eye charm+|mati charm+
+hamsa|4|hamsa hand+|khamsa|hand of fatima
+aries|4|aries sign|aries symbol|aries zodiac
+taurus|4|taurus sign|taurus symbol|taurus zodiac
+gemini|4|gemini sign|gemini symbol|gemini zodiac
+cancer|4|cancer zodiac|cancer sign|cancer constellation symbol
+leo|4|leo sign|leo symbol|leo zodiac
+virgo|4|virgo sign|virgo symbol|virgo zodiac
+libra|4|libra sign|libra symbol|libra zodiac
+scorpio|4|scorpio sign|scorpio symbol|scorpio zodiac
+sagittarius|4|sagittarius sign|sagittarius symbol|sagittarius zodiac
+capricorn|4|capricorn sign|capricorn symbol|capricorn zodiac
+aquarius|4|aquarius sign|aquarius symbol|aquarius zodiac
+pisces|4|pisces sign|pisces symbol|pisces zodiac
+club-suit|4|clubsuit+|club symbol+|clubs symbol+|clover suit+
+spade-suit|4|spadesuit+|spade symbol+|spades symbol+
+heart-suit|4|heartsuit+|hearts symbol+
+diamond-suit|4|diamondsuit+|diamonds symbol+
+heavy-dollar-sign|4|dollarsign+|dollarsymbol+|peso sign+|currency dollar+
+euro-banknote|5|eurosign+|euro sign+|euros|euro symbol+|eurobanknote+
+pound-banknote|5|poundsign+|pound sterling+|sterling symbol+|pound currency
+yen-banknote|5|yensign+|yen symbol+|yuan symbol+|renminbi
+currency-exchange|5|currency sign+|currency symbol+|forex symbol+|currencyexchange
+musical-score|4|@clef|treble clef+|trebleclef+|bassclef+|g clef+|bass clef+|tablature|musical notation|f clef+|clefs
+musical-note|4|eighth note+|sixteenth note+|quaver+|semiquaver+|crotchet+|quarter note+|musicalnote+
+musical-notes|5|arpeggio+|triplet notes|musicalnotes|melody sign+
+balance-scale|4|scales of justice|justice symbol+|justice scales|balance sign+
+shield|5|escutcheon+|coat of arms|heraldic shield+|coatofarms|armorial bearing+
+raised-hand|5|palmprint+|handprint+|palm print+
+footprints|4|footprint+|footmark+|footstep+|shoeprint+
+paw-prints|4|hoofprint+|pawprint+|pawmark+|paw track+
+
+
+[hobbies]
+# Activities with a corresponding figure, then equipment and illustrations.
+person-running|4|jogging|sprinting|sprints|distance running|running race+|marathon+|ultramarathon+|road race+|trackmeet+|footrace+|trailrunning|fellrunning|runathon+|jogger+|sprinter+|marathoner+|ultrarunner+|runner+
+person-running|5|steeplechase+|hurdling|hurdler+|decathlon+|triathlon+|athletics|parkour|track and field|orienteering|racewalking|pentathlon+
+person-walking|4|strolling|rambling|race walking|powerwalking|speedwalking|hiking|trekking|trekker+|rambler+|backpacker+|hiker+|pedestrian+|snowshoeing
+person-climbing|4|alpinism|clambering|mountaineering|mountainclimbing|mountain climbing|rockclimbing|rock climbing|bouldering|canyoneering|canyoning|abseiling|rappelling|abseiler+|rockclimber+|climber+|mountaineer+|alpinist+
+person-cartwheeling|4|gymnastics|cartwheel+|somersault+|backflip+|back handspring+|acrobatics|tumbling|handspring+|handstand+|gymnast+|acrobat+|tumbler athlete+
+person-in-lotus-position|4|yoga|ashtanga|hatha yoga|asanas|lotus position|zen meditation|meditation|meditating|yogi+|yogini+|meditator+
+person-lifting-weights|4|weightlifting|weight lifting|strength training|powerlifting|bodybuilding|musclebuilding|benchpress|bench press|deadlift+|barbell+|dumbbell+|weightlifter+|powerlifter+|bodybuilder+|weight trainer+|strongman competition+
+person-lifting-weights|5|calisthenics|aerobics|aerobic exercise|anaerobic exercise|strengthtraining|isometrics|gym workout+|resistance training|interval training|bodyweight training
+person-biking|4|cycling|bicycling|cycle racing|roadcycling|biking|bmx racing|pedaling|velodrome+|cyclist+|bicyclist+|road cyclist+|bike rider+
+person-mountain-biking|4|mountainbiking|mountain biking|trailbiking|downhill biking|dirt jumping|bikepacking|cyclocross|mountainbiker+|mountain biker+
+person-swimming|4|swimming|backstroke+|breaststroke+|sidestroke+|backstroking|freestyle swimming|dog paddle|natation|swimathon+|synchronized swimming|swimmer+|backstroker+
+person-playing-water-polo|4|waterpolo|water polo|water polo player+
+person-rowing-boat|4|rowing|sculling|paddling|oarsmanship|sculler+|rower+|oarsman|oarsmen|oarswoman|oarswomen|boatman|boatmen
+person-surfing|4|surfing|surfboarding|longboard surfing|bodyboarding|windsurfing|surfriding|kitesurfing|wakeboarding|paddleboarding|surfboarder+|windsurfer+|surfer+|kitesurfer+
+person-fencing|4|fencing|swordplay|swordfighting|foil fencing|fencer+|duelist+|duellist+
+person-wrestling|4|wrestling|rassling|sumo|grappling|grappler+|sumo wrestler+|wrestler+
+person-juggling|4|juggling|juggler+|club juggling|contact juggling|juggling act+
+person-golfing|4|golfing|golf|putting green|golf swing+|teeoff+|tee off|golfer+|golf player+|golf pro+
+person-playing-handball|4|handball|team handball|handballer+|handball player+
+person-bouncing-ball|4|dribbling|streetball|slam dunk+|layup+|basketball shot+|basketballer+|basketball player+
+horse-racing|4|equestrianism|horsebackriding|horseback riding|dressage|showjumping|show jumping|steeplechasing|equitation|horseracing|horse racing|horsemanship|eventing|equestrian sport+|galloping|jockey+|equestrian+|horseman|horsemen|horsewoman|horsewomen
+skier|4|skiing|ski race+|ski jumping|skijumping|downhill skiing|alpine skiing|nordic skiing|slalom+|skiathlon+|crosscountry skiing|skiier+|skier+|ski jumper+
+snowboarder|4|snowboarding|snowboarder+|snowboard rider+
+sled|4|sledding|tobogganing|bobsledding|bobsleigh+|toboggan+|luge|tobogganer+|bobsled+
+ice-skate|4|ice skating|iceskating|speedskating|figure skating|figureskating|ice skater+|ice dancer+|speedskater+
+roller-skate|4|rollerskating|roller skating|inlineskating|inline skating|roller derby|rollerskate+|roller skater+|inline skater+
+skateboard|4|skateboarding|skateboarder+|longboarding|longboard+|surfskating|skatepark+|skater+
+diving-mask|4|scubadiving|scuba diving|scuba|snorkelling|snorkeling|freediving|skin diving|apnea diving|snorkel+|snorkeller+|snorkeler+|scuba diver+|freediver+
+kayak|4|kayaking|kayaker+|sea kayaking|whitewater kayaking|kayak fishing
+canoe|4|canoeing|canoeist+|canoer+|canoe racing
+wooden-raft|4|rafting|whitewater rafting|river rafting
+sailboat|4|sailing|sailboarding|regatta+|yachting|dinghy sailing|catamaran sailing|boating|bareboating|sailboating
+paraglider|4|paragliding|parascending|parasailing|parapenting|paraglider+
+hang-glider|4|hanggliding|hang gliding|hangglider+
+glider|5|sailplaning|gliding sport
+parachute|4|skydiving|parachuting|base jumping|parachute jumping|skydiver+|parachutist+
+fishing-pole|4|angling|sportfishing|flyfishing|fly fishing|ice fishing|coarse fishing|surfcasting|fishing rod+|fishingpole+|angler+|fisherman|fishermen|fisherwoman|fisherwomen
+binoculars|5|birding|birdwatching|birdwatcher+|wildlife watching|wildlife spotting
+telescope|5|stargazing|starwatching|stargazer+|skywatching|observational astronomy|astrophotography
+s.camp|4|camping|campout+|bivouacking|glamping|campsite+|campground+|sleepaway camp+
+s.mountains|5|hillwalking|hillclimbing|fellwalking|mountain trekking|treeline+|mountainside hike+
+s.cave|4|spelunking|caving|potholing|speleology|spelunker+|caver+
+s.forest|5|bushcraft|forest bathing|woodland hiking
+s.garden|5|gardening|horticulture|greenskeeping|landscaping|floriculture|flowerbed+|allotment garden+|permaculture|market gardening|garden design
+honeybee|5|beekeeping|apiculture|apiary|apiaries|beekeeper+|apiarist+
+s.stadium|5|ballpark+|velodrome|sportsground+|grandstand+|sportsground|athletic stadium+|racetrack+|racecourse+
+racing-car|4|motorsport+|motorracing|autoracing|drag racing|formula racing|stockcar+|openwheel racecar+
+rally-car|4|rallycross|rally racing|offroad racing|rallying sport
+go-kart|4|gokarting|karting|kart racing|gocart+|go karting
+motorcycle|4|motocross|motorcycling|enduro|motorbike racing|biker+|motorcyclist+
+boxing-glove|4|boxing|kickboxing|pugilism|boxer training|sparring|prizefighting|prizefighter+|pugilist+|kickboxer+
+martial-arts-uniform|4|@martial art|aikido|jiujitsu|jujitsu|jujutsu|jiu jitsu|judo|taekwondo|tae kwon do|taekwon do|karate|kungfu|kung fu|kendo|tai chi|taichi|taijiquan|muay thai|krav maga|wushu|ninjutsu|ninjitsu|judoka+|karateka+|martial artist+
+archer|4|archery|bowhunting|target archery|archer+|bowman|bowmen|longbowman|longbowmen
+bullseye|4|darts|dartboard+|dartboard game|target practice|bullseye target+|bulls eye+
+chess-pawn|4|chess|chessboard+|chessman|chessmen|chess piece+|chesspiece+|chess set+|chessplayer+|grandmaster+|speedchess|chess match+
+chess-pawn|6|checkers|draughts|backgammon|shogi|xiangqi|boardgame+|tabletop gaming|strategy board game+|halma|ludo
+mahjong-red-dragon|4|mahjong|mahjongg|mah jong|mah jongg|mahjong tile+
+eight-ball|4|billiards|poolball+|eightball+|snooker|carom billiards|nineball|pool table+|billiard ball+
+bowling|4|tenpin bowling|tenpins|bowling alley+|bowling ball+|bowling pin+|duckpins|bowler+
+curling-stone|4|curling|curling sport|curling rock+|curlingstone+
+soccer-ball|4|soccer|football match+|association football|futsal|footballer+|soccer player+|goalkeeper+|goalie+
+american-football|4|gridiron football|americanfootball|quarterback+|linebacker+|tight end+|touchdown+
+rugby-football|4|rugby|rugger|rugby league|rugby union|rugby player+
+ice-hockey|4|icehockey|ice hockey|hockey puck+|puck+|ice hockey player+
+field-hockey|4|hockey|fieldhockey|hockey stick+|hurling sport
+tennis|4|tennis court+|lawn tennis|tennisball+|tennis player+|tennis match+
+tennis-racket|5|racquetball|racketball|pickleball|padel|squash racket+|pickleball paddle+|tennis racquet+
+badminton|4|shuttlecock+|badminton racket+|badminton racquet+
+ping-pong|4|tabletennis|table tennis|pingpong|ping pong|pingpong paddle+
+baseball|4|baseballer+|ballplayer+|rounders|stickball|little league baseball|fastball+|curveball+|knuckleball+|shortstop+
+basketball|4|basketball game+|hoops|netball|basketball court+
+cricket-game|4|cricketer+|cricket ball+|cricket bat+|cricket match+|cricket pitch+
+volleyball|4|volleyballer+|volleyball court+|beach volleyball|volley ball+
+lacrosse|4|lacrosse stick+|lacrosse player+
+flying-disc|4|disc golf|discgolf|ultimate disc|flyingdisc+
+game-die|4|dice|dicegame+|dice game+|polyhedral dice|diceroll+|dice roll+|twenty sided die|die roll+
+game-die|6|tabletop rpg|tabletop roleplaying|roleplaying game+|tabletop games|roleplay|roleplaying|dominoes|dominos|craps game
+joker|5|poker|pinochle|pinocle|cribbage|euchre|whist|rummy|blackjack|solitaire|patience game|poker hand+|baccarat|black jack card game|playingcard+|playing cards|cardgame+|card player+
+slot-machine|5|slotmachine+|fruit machine+|jackpot+|casino+|pachinko|lottery machine+
+puzzle-piece|4|jigsawpuzzle+|jigsaw+|puzzlepiece+|jigsaw puzzle+
+puzzle-piece|6|crossword+|crossword puzzle+|sudoku|brain teaser+|brainteaser+|wordsearch+|anagrams|word puzzle+|riddle+
+video-game|5|videogame+|gaming|online gaming|esports|gameplay|gamers|gaming controller+|multiplayer games|gamepad+|speedrunning|speedrun+|videogamer+
+arcade-machine|4|coinop|coin operated arcade|arcadegame+|arcadecabinet+|pinball machine+|retro arcade|arcade gaming
+arcade-stick|4|fightstick+|arcade controller+
+ballet-shoes|4|ballet|ballet dancing|ballerina+|ballet dancer+|pointe shoes|ballet slippers
+performing-arts|5|pantomime+|mime performance+|drama club+|acting|stageplay+|stage play+|theater performance|comedy show+|improv comedy|theatre performance|improvisational theatre
+mirror-ball|5|ballroom dancing|dancefloor+|disco dancing|disco ball+|discoball+|rave party|dance club+
+studio-microphone|5|podcasting|podcast+|karaoke|voice acting|standup comedy|open mic|openmic+
+drum-set|4|drumming|drumkit+|drum set+|percussion kit+|drumsolo+
+synthesizer|5|synthwave music|electronic music|modular synthesis|music production|beatmaking
+mixing-console|5|djing|turntablism|mixing desk+|soundboard+|mixingboard+|dj deck+
+violin|4|fiddling music|fiddle+|fiddler+
+guitar|4|guitarplaying|guitarist+|guitar solo+|guitar practice
+bass-guitar|4|bassist+|bassguitar+|electric bass+
+musical-keyboard|4|keyboardist+|pianist+|pianoforte+|piano recital
+musical-score|6|chorale+|concerto+|recital+|symphony+|aria music|sheetmusic|music theory|symphonic music|chamber music
+film-reel|5|filmmaking|cinematography|film making|film festival+|moviemaking|motion picture film|filmreel+
+camcorder|5|videography|vlogging|vlogger+|home movies|camcorders
+sewing-needle|4|sewing|needlework|embroidery|embroidering|crossstitch|cross stitch|stitching|needlepoint|quilting|dressmaking|needlecraft|seamwork|tailoring|hemstitch+
+yarn|4|knitting|crochet|crocheting|yarnball+|ball of yarn|woolcraft|macrame|crocheter+|knitter+
+thread|4|weaving|lace making|lacemaking|spool of thread|spool+|weaver+
+carpentry-saw|5|carpentry|woodwork|woodworking|joinery|woodcarving|woodturning|cabinetmaking|whittling
+hammer-and-wrench|6|craftsmanship|metalworking|metalwork|tinkering|blacksmithing|restoration work|handicrafts|modelmaking
+paintbrush|5|gouache|watercolours|watercolors|brushwork|paintbrushes|plein air painting
+artist-palette|6|printmaking|lithography|serigraphy|linocut+|linocutting|pastel drawing|muralist+
+fountain-pen|5|calligraphy|penmanship|handwriting|cursive script|calligraphic pen+|lettering|chirography|copperplate handwriting
+open-book|6|storytelling|bookbinding|bookclub+|book club+|literature|bibliophilia|bibliophile+|booklover+|bookworm+
+notebook|5|journaling|journalling|diary writing|scrapbooking|scrapbook+|bullet journal+|travel journal+
+coin-stack|5|numismatics|numismatology|coin collecting|coin collector+
+envelope|5|philately|stamp collecting|stamp collector+|postmark+|postal history
+spiral-shell|5|conchology|shell collecting|seashell collecting
+amphora|5|pottery|pottery making|ceramics|stoneware|throwing pottery|earthenware
+cooking|5|culinary arts|baking|cookery|home cooking|breadmaking|meal prep|baking cakes|grilling|stir frying
+coffee-bean|5|coffee roasting|coffeeroasting|coffee grinding
+beer-mug|5|homebrewing|homebrew beer|beer brewing|brewing beer
+
+
+[people]
+# Occupations and character archetypes. Restrict automatic expansion to
+# unambiguous profession families, never an ethnicity or personal name.
+astronaut|4|@astronaut|spacewalker+|cosmonaut+|taikonaut+|spationaut+|astronauts|spacefarer+|interplanetary explorer+|space traveler+|space traveller+|lunar explorer+|spacesuit pilot+|starship pilot+
+pilot|4|@aviator|aeronaut+|aviatrix|aviatrices|airman|airmen|airwoman|airwomen|copilot+|co pilot+|aircrew|fighterpilot+|airline pilot+|flight captain+|aviator+|testpilot+|helicopter pilot+|balloonist+
+pilot|5|navigator+|helmsman|helmsmen|helmswoman|ship captain+|sea captain+|yacht captain+|skipper+|air traffic controller+
+health-worker|4|@physician|@nurse|@surgeon|medic+|paramedic+|hospitalist+|anaesthesiologist+|anesthetist+|ophthalmologist+|optometrist+|otolaryngologist+|dermatologist+|radiologist+|neurologist+|gastroenterologist+|paediatrician+|physiotherapist+|oncologist+|cardiologist+|obstetrician+|pediatrician+|podiatrist+|midwife|midwives|nurse practitioner+|nursing assistant+|emt medic+|veterinarian+|vet surgeon+|orthodontist+|dentist+|clinical pharmacist+|pharmacist+|medical professional+|medical student+|healthcare worker+|healthworker+
+scientist|4|@physicist|@chemist|@astronomer|@biologist|@geologist|professor of science|archaeologist+|archeologist+|paleontologist+|palaeontologist+|anthropologist+|climatologist+|oceanographer+|oceanologist+|meteorologist+|mineralogist+|petrologist+|seismologist+|geophysicist+|chemist+|biochemist+|physicist+|astrophysicist+|astrophotographer+|cosmologist+|laboratory technician+|labtech+|botanist+|zoologist+|ornithologist+|entomologist+|microbiologist+|anatomist+|biotechnologist+|ichthyologist+|neuroscientist+|geneticist+|ecologist+|geographer+|epidemiologist+|biomedical engineer+|naturalist+|ocean scientist+|marinebiologist+|researcher+|research scientist+|inventor+|labresearcher+
+technologist|4|@computer programmer|programmer+|software engineer+|software developer+|frontend developer+|backend developer+|fullstack developer+|webdeveloper+|app developer+|engine programmer+|systems analyst+|data scientist+|computer scientist+|computer expert+|cybersecurity analyst+|roboticist+|programer+|coder+|sysadmin+|network administrator+|it specialist+|electronics engineer+|computer technician+|developer+|engineer+|robotics engineer+|hackathon participant+
+office-worker|4|officeworker+|bookkeeper+|accountant+|notary|notaries|secretary|secretaries|administrator+|receptionist+|stockbroker+|manager+|manageress+|executive+|entrepreneur+|consultant+|auditor+|clerk+|banker+|actuary|actuaries|economist+|broker+|businessperson+|businessman|businessmen|businesswoman|businesswomen|salesperson+|salesman|salesmen|saleswoman|saleswomen|employee+|public servant+|director of operations|project manager+|product manager+
+office-worker|5|journalist+|reporter+|correspondent+|editor+|translator+|librarian+|archivist+|curator+|publisher+|columnist+|biographer+|newscaster+|newsreader+|news anchor+|broadcaster+|diplomat+|ambassador+|representative+|commissioner+|councillor+|legislator+|governor+|mayor+
+teacher|4|@teacher|educator+|instructor+|lecturer+|professor+|pedagogue+|schoolteacher+|schoolmaster+|schoolmistress+|tutor+|preceptor+|teaching assistant+|headteacher+|headmaster+|headmistress+|college professor+|academic teacher+|faculty member+
+teacher|5|historian+|philosopher+|mathematician+|linguist+|scholar+|academician+|theorist+
+student|4|schoolkid+|schoolchild|schoolchildren|schoolboy+|schoolgirl+|kindergartener+|kindergartner+|preschooler+|schoolstudent+|classmate+|undergraduate+|postgraduate+|gradstudent+|graduate student+|university student+|freshman|freshmen|sophomore+|undergrad+|graduate+|alumnus|alumni|alumnae|alumna|doctoral student+|valedictorian+|college student+|exchange student+
+judge|4|magistrate+|jurist+|judiciary official+|court justice+|justice of the peace|courtroom judge+|adjudicator+|tribunal judge+|high court judge+|chief justice+
+judge|5|barrister+|attorney+|solicitor+|prosecutor+|public defender+|law clerk+|attorney at law|trial attorney+|defense attorney+|district attorney+|paralegal+
+farmer|4|@gardener|horticulturist+|agriculturalist+|agriculturist+|agronomist+|agricultural worker+|farmhand+|farmworker+|ranch hand+|grower+|cultivator+|fieldworker+|smallholder+|orchardist+|vineyard owner+|vinegrower+|vintner+|dairyman|dairymen|dairy farmer+|shepherd+|shepherdess+|goatherd+|herder+|herdsman|herdsmen|groundskeeper+|gardener+|landscaper+|florist+|greenskeeper+|lumberjack+|woodcutter+|forester+
+cook|4|@cook|sous chef+|souschef+|pastrychef+|cookery expert+|culinarian+|confectioner+|candymaker+|chocolatier+|pastrycook+|baker+|pizzaiolo+|restaurateur+|grillmaster+|pitmaster+|linecook+|short order cook+|patisserie chef+
+cook|5|butcher+|fishmonger+|brewer+|barista+|caterer+|wine merchant+|bartender+|mixologist+|sommelier+
+artist|4|@painter|@sculptor|@illustrator|portraitist+|muralist+|watercolorist+|watercolourist+|cartoonist+|animator+|sketcher+|caricaturist+|calligrapher+|calligraphist+|graphic designer+|illustrator+|sculptor+|ceramicist+|potter+|ceramist+|craftsman|craftsmen|craftswoman|craftswomen|artisan+|glassblower+|etcher+|printmaker+|engraver+|stonecarver+|woodcarver+|art student+|graffitiartist+|streetartist+|art teacher+
+artist|5|fashion designer+|dressmaker+|seamstress+|tailor+|embroiderer+|jeweler+|jeweller+|animator+|draftsman|draftsmen|cartographer+|architect+|interior designer+|decorator+|makeup artist+
+singer|4|@singer|vocalist+|vocalizer+|chanteuse+|songstress+|singer songwriter+|songwriter+|choir singer+|chorister+|chorus member+|crooner+|opera singer+|soprano+|mezzo soprano+|baritone+|contralto+|alto singer+|tenor+|rockstar+|popstar+|rapper+|hiphop artist+|singer songwriter+|karaoke singer+
+singer|5|soloist+|bandleader+|frontman|frontmen|frontwoman|frontwomen|entertainer+|karaoke performer+|emcee+|performing artist+|minstrel+
+detective|4|sleuth+|sleuthhound+|investigator+|private eye+|private detective+|plainclothesman|plainclothesmen|gumshoe+|snoop detective+|inspector+|superintendent detective+|detectives|investigative reporter+
+police-officer|4|constable+|traffic cop+|policeman|policemen|policewoman|policewomen|police officer+|officer of the law|law enforcement officer+|patrolman|patrolmen|patrolwoman|patrolwomen|policeperson+|police constable+|traffic warden+
+sheriff|4|marshal+|deputy sheriff+|town marshal+|lawman|lawmen|peace officer+|sheriff deputy|sheriffs
+guard|4|guardsman|guardsmen|sentry|sentries|sentinel+|watchman|watchmen|security guard+|security officer+|bodyguard+|gatekeeper+|doorman|doormen|nightwatchman|nightwatchmen|warden+
+firefighter|4|@fireman|firefighter+|fireman|firemen|firewoman|firewomen|firebrigade+|firefighting crew+|fire chief+|fire marshal+|smokejumper+|fire prevention officer+
+mechanic|4|@mechanic|mechanic+|repairman|repairmen|repairwoman|repairwomen|handyman|handymen|handywoman|handywomen|handyperson+|machinist+|millwright+|motor mechanic+|automotive technician+|maintenance technician+|automechanic+|toolmaker+|watchmaker+|clockmaker+|clocksmith+|locksmith+|gunsmith+|bicycle mechanic+
+construction-worker|4|@bricklayer|bricklayer+|stonemason+|carpenter+|roofer+|builder+|builder apprentice|plasterer+|plumber+|electrician+|pipefitter+|joiner+|foreman|foremen|constructionworker+|hardhat worker+|civil engineer+|structural engineer+|crane operator+|roadworker+|miner+|quarryman|quarrymen|scaffolder+
+factory-worker|4|@welder|welder+|metalworker+|steelworker+|millworker+|blacksmith+|armorer+|armourer+|tinsmith+|goldsmith+|coppersmith+|silversmith+|foundry worker+|factoryworker+|industrial worker+|laborer+|labourer+|assembly worker+|assembly line worker+|fitter+|riveter+
+soldier|4|@soldier|infantryman|infantrymen|infantrywoman|infantrywomen|cavalryman|cavalrymen|cavalry officer+|artilleryman|artillerymen|grenadier+|trooper+|paratrooper+|legionnaire+|musketeer+|army officer+|military officer+|serviceman|servicemen|servicewoman|servicewomen|sergeant+|corporal+|lieutenant+|colonel+|brigadier+|military cadet+|army personnel|enlisted soldier+
+cowboy|4|cowhand+|cowpoke+|cowpuncher+|cattleman|cattlemen|cattle rancher+|rancher+|wrangler+|cowgirl+|vaquero+|buckaroo+|cattle driver+|rodeo rider+|gunslinger+|outlaw cowboy+
+pirate|4|buccaneer+|corsair+|privateer+|freebooter+|swashbuckler+|sea rover+|piratical captain+|pirates
+viking|4|seafaring viking+|viking raider+|viking warrior+|shieldmaiden+
+samurai|4|ronin+|daimyo+|shogun+|bushi warrior+|samurai swordsman|samurai swordsmen
+ninja|4|shinobi|kunoichi|ninjutsu master+
+knight|4|paladin+|cavalier knight+|squire+|mounted knight+|chevalier+|templar+|knights templar|crusader+|knighthood|lancer+|knights errant|knight errant+|jousting knight+
+warrior|5|gladiator+|swordsman|swordsmen|swordswoman|swordswomen|shieldbearer+|swordmaster+|swordfighter+|mercenary|mercenaries|berserker+|barbarian warrior+|hoplite+|centurion+|legionary|legionaries|warlord+|spearman|spearmen|raider+
+king|4|monarch+|emperor+|pharaoh king+|chieftain+|liege lord+|prince regent+|maharaja+|maharajah+|sultan+|potentate+|tsar+|czar+|high king+
+queen|4|empress+|czarina+|tsarina+|maharani+|queen regent+|queen consort+|monarch queen+
+prince|4|duke+|archduke+|marquess+|earl+|baron+|nobleman|noblemen|crown prince+|royal heir+
+princess|4|duchess+|archduchess+|marchioness+|countess+|baroness+|noblewoman|noblewomen|princesses
+person-with-crown|5|aristocrat+|royalty|monarchs|royals|sovereign+|regent+|courtier+|nobility
+bard|4|troubadour+|balladeer+|lutenist+|lutist+|minstrel+|wandering minstrel+|storyteller+|poet+|busker+
+monk|4|monastic+|friar+|ascetic monk+|hermit+|abbot+|mendicant monk+
+druid|4|druidess+|archdruid+|forest mystic+|druidic priest+
+person-mage|4|wizard+|mage+|sorcerer+|sorceress+|conjurer+|conjuror+|magician+|enchanter+|enchantress+|spellcaster+|spellbinder+|diviner+|seer+|illusionist+|alchemist+|magus|magi|astrologer+|soothsayer+|fortune teller+|warlock+|thaumaturge+|charmer mage+
+necromancer|4|necromancers|lich+|archlich+|death mage+|bone wizard+|soulbinder+
+person-elf|4|elfling+|elven archer+|woodelf+|high elf|darkelf+|elves|elven warrior+
+person-fairy|4|faerie+|faery|fairies|sprite fairy|pixie+|nymph+|dryad+|sylph+|fairy godmother+
+person-genie|4|djinn|djinni|genii|jinn|genie lamp|ifrit+|efreet+|djin+
+person-merpeople|4|merperson+|merman|mermen|merfolk|merpeople|mermaid folk
+person-superhero|4|superhero+|superheroes|superhuman hero+|masked hero+|caped hero+|vigilante+
+person-supervillain|4|supervillain+|supervillainess+|archvillain+|archnemesis|super villain+
+person-zombie|4|zombi+|zombies|undead creature+|shambler+|walking corpse+|ghoul+
+person-vampire|4|vampyre+|vampiress+|vampires|nightwalker+|bloodsucker vampire+
+mummy|4|mummified pharaoh+|egyptian mummy|mummified corpse+|mummies
+cyborg|4|cybernetic organism+|cybernetic human+|half robot+|bionic human+|cyborgs|cyberhuman+
+robot|4|automaton+|automata|droid+|android robot+|bot companion+|humanoid robot+|servicebot+|robotic helper+
+baby|4|neonate+|newborn+|infant+|newborn baby|newborn babies
+child|4|kiddo+|youngster+|schoolchild|schoolchildren|toddler+|preschooler+|kindergartener+|kidlet+|children
+older-person|4|elder+|senior citizen+|grandparent+|pensioner+|retiree+
+old-man|4|grandfather+|granddad+|grandpa+|grandad+|grandpapa+|grampa+|grandpop+
+old-woman|4|grandmother+|grandma+|grandmama+|granny|grannies|grandmum+|grandmom+
+person-beard|4|bearded man|bearded person+|bearded fellow+|bearded guy+
+person-in-tuxedo|4|bridegroom+|groomsman|groomsmen|usher in tuxedo+|groom tuxedo+
+person-with-veil|4|bride+|bridesmaid+|bride to be|veiled bride+
+person-in-manual-wheelchair|4|wheelchair user+|manual wheelchair user+
+person-in-motorized-wheelchair|4|powerchair user+|motorized wheelchair user+
+person-with-white-cane|4|cane user+|white cane user+
+person-getting-haircut|4|haircut+|hairdressing|barbershop client+
+performing-arts|6|actor+|actress+|thespian+|comedian+|comedienne+|playwright+|mime artist+|puppeteer+|stage actor+
+writing-hand|6|diarist+|author+|novelist+|screenwriter+|scriptwriter+|essayist+|wordsmith+|copywriter+|poet laureate+
+camera|6|photographer+|cameraman|cameramen|photojournalist+|camerawoman|camerawomen|portrait photographer+
+movie-camera|6|filmmaker+|cinematographer+|moviemaker+|videographer+|film director+
+sailboat|6|seafarer+|sailor+|sailorman|mariner+|seaman|seamen|yachtsman|yachtsmen|yachtswoman|yachtswomen
+
+
+[geography]
+# Geomorphology and settlement names with corresponding scene families.
+s.mountains|4|@highland|@cliff|mountaintop+|massif+|ridge+|ridgeline+|upland+|highlands|foothill+|summit+|pinnacle+|crag+|precipice+|mountainside+|hillside+|mountainous terrain|escarpment+|tableland+|alpine landscape+|treeline+|mountainrange+|foothills|arete+|scree|craggy peaks|orogen+|esker+
+s.canyon|4|@valley|ravine+|gully|gullies|glen+|gorge+|chasm+|canyonside+|gulch+|coulee+|cliffside+|slotcanyon+|rift valley+|canyonlands|river gorge+|cataract gorge+
+s.cave|4|cavern+|sinkhole+|grotto+|chambered cavern+|karst cave+|cenote+|cavemouth+
+s.desert|4|badlands|dunefield+|sanddune+|sand dune+|sandsea|desertscape+|dunescape+|erg desert+|wasteland+|arid wasteland+|sandy wasteland+|saltflat+|salt flats
+s.volcano|4|caldera+|stratovolcano+|cindercone+|lavascape+|volcanic crater+|lavafield+|volcanic vent+|volcanic eruption+|shield volcano+
+s.snow|4|icecap+|icefield+|glacial ice|permafrost|snowfield+|snowscape+|polar icecap+|iceberg+|iceshelf|ice floe+|ice sheet+|tundra+|snowbank+|snowdrift+|glacier+
+s.ocean|4|open sea|seascape+|seaway+|channel of water|strait+|gulf+|estuary|estuaries|fjord+|oceanfront+|high seas|deepsea|openocean
+s.islands|4|atoll+|archipelago+|islet+|isle+|island chain+|coral atoll+|barrier island+|coastal archipelago+
+s.beach|4|foreshore+|headland+|coastline+|coastland+|seaboard+|waterfront+|shoreline+|strandline+|beachfront+|beachscape+|littoral+|promontory|promontories|peninsula+|isthmus+|tidal flats|sandbar+|seaside+|seacoast+
+s.harbor|4|seaport+|marina+|mooring+|quay+|wharf|wharves|fishing port+|harbourfront+|dockyard+|boat dock+|shipyard+|harbourside+|harborside+
+s.lake|4|lakeshore+|lakefront+|lakeside+|waterway+|loch+|oxbow+|reservoir+|lagoon+|riverbank+|riverside+|riverfront+|riverbend+|canal+|waterhole+|tributary|tributaries|millpond+|backwater+|pondside+
+s.waterfall|4|cataract falls|waterfalls|waterfall cascade+|cascading falls|river falls|cascades waterfall
+s.swamp|4|wetland+|marshland+|swampland+|quagmire+|moorland+|bayou+|bogland+|peatbog+|boggy marsh+|mangrove swamp+|saltmarsh+|mudflat+
+s.forest|4|woodland+|woodlot+|woodlands|taiga|boreal forest+|tree grove+|thicket+|wooded valley+|copse+|tree canopy|pinewood+|redwood forest+|backwoods
+s.jungle|4|rainforest+|tropical rainforest+|tropics|tropical jungle+|jungle canopy|selva+|equatorial forest+
+s.meadow|4|grassland+|pasture+|greensward+|wildflower field+|grasslands|heathland+|pastureland+|glade+|meadowland+|flowerfield+|pastoral field+|lawn+|prairie+|lea meadow
+s.savanna|4|steppe+|savannah+|rangeland+|veldt|plains|grasslands of africa
+s.farm|4|farmland+|cropland+|farmstead+|farmyard+|ranch+|orchard+|paddy field+|paddyfield+|vineyard+|pastureland+|plantation+|tilled land|cultivated land|plowland+|ploughland+
+s.village|4|hamlet+|township+|suburbia|suburban area+|residential district+|smalltown+|townsquare+|kampong+|campong+|kraal+|townscape+|countryside
+s.city|4|metropolitan area+|downtown+|uptown|conurbation+|skyscraper skyline+|urban skyline+|citycenter+|citycentre+|towncenter+|metropolis|cityscape+|city skyline+|cityview+|citylights|megalopolis|megacity|megacities|city district+
+s.street|4|streetside+|streetscape+|alleyway+|laneway+|sidewalk+|esplanade+|promenade+|thoroughfare+|crosswalk+|boulevard+|pedestrian street+
+s.road|4|highway+|freeway+|expressway+|roadway+|crossroad+|motorway+|autobahn+|turnpike+|countryroad+|roadside+|overpass+
+s.bridge|4|viaduct+|footbridge+|flyover bridge+|drawbridge+|suspensionbridge+|causeway+|skybridge+
+s.park|4|parkland+|public park+|playground+|fairground+|fairground park+
+s.ruins|4|archaeological site+|archeological site+|ancient ruins|ruined temple+|lost civilization+|ruin+
+s.temple|4|monastery|monasteries|shrine+|sanctuary temple+|pagoda complex+|stupa+|temple grounds
+s.castle|4|fortification+|battlement+|citadel+|fortress+|bastion+|stronghold+|chateau+|chateaux|fortified castle+
+s.space|4|heliosphere+|planetscape+|starfield+|starscape+|starcluster+|outerspace|deepspace|interstellar space|cosmos|nebulae|galactic core+|galactic halo+
+s.moon|4|lunarscape+|moonscape+|lunar surface+|lunar crater+
+s.sky|4|ionosphere+|stratosphere+|troposphere+|mesosphere+|cloudscape+|skyscape+|cloudbank+|upper atmosphere
+

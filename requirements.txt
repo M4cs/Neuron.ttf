@@ -1,0 +1,8 @@
+# The Node compiler has no dependencies. Python is used for checks,
+# retraining, compression and optional browser tests.
+numpy>=2.1,<3
+uharfbuzz>=0.52,<1
+fonttools[woff]>=4.57,<5
+Pillow>=11,<14
+torch>=2.6,<3
+playwright>=1.55,<2

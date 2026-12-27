@@ -1,0 +1,871 @@
+{
+  "highway": {
+    "aliases": [
+      "highway",
+      "highways",
+      "freeway",
+      "freeways",
+      "interstate",
+      "on the expressway",
+      "on an expressway",
+      "motorway",
+      "on the autobahn",
+      "on an autobahn",
+      "mountain highway",
+      "open highway",
+      "open road",
+      "scenic drive",
+      "road trip"
+    ],
+    "palette": "111531 39416e 615285 c7667e 744897 f26175 ffaa58 fff7b2",
+    "sky": "none"
+  },
+  "racetrack": {
+    "aliases": [
+      "racetrack",
+      "race track",
+      "race tracks",
+      "racetracks",
+      "speedway",
+      "raceway",
+      "racing track",
+      "racing circuit",
+      "drag strip",
+      "finish line",
+      "race course",
+      "nascar track",
+      "grand prix",
+      "track day",
+      "pit lane"
+    ],
+    "palette": "12172d 3e4762 8a8796 ed4045 2e71c5 589ce8 92d9ff fff9de",
+    "sky": "none"
+  },
+  "downtown": {
+    "aliases": [
+      "downtown",
+      "city center",
+      "crosswalk",
+      "traffic lights",
+      "city streets",
+      "city street",
+      "urban street",
+      "city road",
+      "city highway",
+      "city intersection",
+      "downtown street",
+      "metropolis",
+      "main street",
+      "times square"
+    ],
+    "palette": "102038 1a4963 368293 e96e46 3e7ab8 52ace6 a5e2ec ffd57a",
+    "sky": "default"
+  },
+  "tunnel": {
+    "aliases": [
+      "tunnel",
+      "underpass",
+      "road tunnel",
+      "mountain tunnel",
+      "train tunnel",
+      "tunnels",
+      "underground tunnel",
+      "inside a tunnel",
+      "inside the tunnel",
+      "tunnel road"
+    ],
+    "palette": "080d23 17305a 295187 de7345 184585 238aba 53dad9 ffe596",
+    "sky": "none"
+  },
+  "coastline": {
+    "aliases": [
+      "coastline",
+      "coastal road",
+      "coast road",
+      "cliff road",
+      "pacific coast highway",
+      "ocean drive",
+      "scenic coastline",
+      "seaside road",
+      "coastal drive",
+      "coast highway",
+      "cape",
+      "headland"
+    ],
+    "palette": "06254a 0b596c 1384a5 2ad1cf 4fb2ed 65d5ec a7f2e6 fff6c4",
+    "sky": "default"
+  },
+  "boulevard": {
+    "aliases": [
+      "boulevard",
+      "palm boulevard",
+      "ocean boulevard",
+      "palm drive",
+      "beach boulevard",
+      "miami",
+      "miami beach",
+      "los angeles",
+      "california",
+      "sunset boulevard",
+      "retro highway"
+    ],
+    "palette": "160d34 421c6b 802891 ed4699 361e77 702aa1 fb7a8d fff09f",
+    "sky": "none"
+  },
+  "badlands": {
+    "aliases": [
+      "badlands",
+      "dusty road",
+      "dirt track",
+      "dirt road",
+      "dirt path",
+      "desert highway",
+      "desert road",
+      "western road",
+      "route 66",
+      "arizona",
+      "monument valley",
+      "desert track",
+      "desert drive",
+      "mojave"
+    ],
+    "palette": "391831 773048 b34836 db7931 d85041 ed893f ffb052 fff0aa",
+    "sky": "none"
+  },
+  "viaduct": {
+    "aliases": [
+      "viaduct",
+      "rail bridge",
+      "railroad bridge",
+      "railway bridge",
+      "viaducts",
+      "train bridge",
+      "stone bridge",
+      "railroad crossing",
+      "railway",
+      "train tracks",
+      "railroad",
+      "railroad tracks"
+    ],
+    "palette": "162237 275363 438d78 9dc057 4885c1 76c8d6 c4e5c4 fff3c2",
+    "sky": "default"
+  },
+  "reef": {
+    "aliases": [
+      "reef",
+      "coral reef",
+      "coral reefs",
+      "sea floor",
+      "seabed",
+      "underwater reef",
+      "coral garden",
+      "barrier reef",
+      "great barrier reef",
+      "under the sea",
+      "reefs",
+      "ocean floor"
+    ],
+    "palette": "031338 083b63 14717e fb5967 0f6896 1c9cb0 49d2c5 fff2ad",
+    "sky": "none"
+  },
+  "lagoon": {
+    "aliases": [
+      "lagoon",
+      "tropical",
+      "tropics",
+      "tropical island",
+      "tropical beach",
+      "tropical sea",
+      "tropical lagoon",
+      "tropical islands",
+      "polynesia",
+      "maldives",
+      "bora bora",
+      "beach hut",
+      "lagunas"
+    ],
+    "palette": "062641 085661 0b907d 39ceab 1e98db 46caed 82eadf fff8b9",
+    "sky": "default"
+  },
+  "rainforest": {
+    "aliases": [
+      "rainforest",
+      "rain forest",
+      "tropical forest",
+      "tropical rainforest",
+      "amazon",
+      "amazon rainforest",
+      "amazon jungle",
+      "coconut jungle",
+      "jungle canopy",
+      "rainforests",
+      "cloud forest"
+    ],
+    "palette": "031822 073d39 126945 5cb258 18857a 56be70 aeeb74 feffa6",
+    "sky": "none"
+  },
+  "terraces": {
+    "aliases": [
+      "terraces",
+      "rice fields",
+      "rice field",
+      "rice terrace",
+      "rice terraces",
+      "rice paddies",
+      "rice paddy",
+      "terraced fields",
+      "farmland terraces",
+      "paddy fields",
+      "bali",
+      "vietnam"
+    ],
+    "palette": "16273c 205452 469259 c3ce4f a95e75 f69968 ffe18c fff8b4",
+    "sky": "none"
+  },
+  "fjord": {
+    "aliases": [
+      "fjord",
+      "fiord",
+      "fjords",
+      "nordic fjord",
+      "norway",
+      "norwegian fjord",
+      "sea cliffs",
+      "glacial lake",
+      "glacial valley",
+      "alpine lake",
+      "highlands"
+    ],
+    "palette": "0e1435 24376b 376891 52bcc4 5865c8 ae93db fbc3c2 fffff6",
+    "sky": "none"
+  },
+  "aquarium": {
+    "aliases": [
+      "aquarium",
+      "oceanarium",
+      "sea tunnel",
+      "underwater tunnel",
+      "aquariums",
+      "fish tank",
+      "giant fish tank",
+      "undersea tunnel",
+      "aquarium tunnel",
+      "fish bowl",
+      "indoor aquarium"
+    ],
+    "palette": "06152f 0b3c62 0e7892 32dace 095182 107fa8 33b2be baffe6",
+    "sky": "none"
+  },
+  "glacier": {
+    "aliases": [
+      "glacier",
+      "iceberg",
+      "icebergs",
+      "glaciers",
+      "arctic",
+      "antarctica",
+      "antarctic",
+      "north pole",
+      "south pole",
+      "ice cap",
+      "frozen sea",
+      "polar landscape",
+      "ice shelf"
+    ],
+    "palette": "132348 274e82 468bc5 87d0ef 145785 2287a9 56ceb8 ebffff",
+    "sky": "none"
+  },
+  "onsen": {
+    "aliases": [
+      "onsen",
+      "geysers",
+      "hot spring",
+      "at the hot springs",
+      "at hot springs",
+      "bathhouse",
+      "spa",
+      "geothermal springs",
+      "japanese hot springs",
+      "steam bath",
+      "thermal spring"
+    ],
+    "palette": "2d1639 54274b a25169 f29973 b75388 e67a8a fbb09b fff4da",
+    "sky": "none"
+  },
+  "colosseum": {
+    "aliases": [
+      "colosseum",
+      "at the coliseum",
+      "at a coliseum",
+      "roman arena",
+      "roman colosseum",
+      "roman coliseum",
+      "rome",
+      "ancient rome",
+      "arena",
+      "gladiator arena",
+      "amphitheater",
+      "amphitheatre"
+    ],
+    "palette": "331934 77404b c07155 f9b666 966496 c58fa3 ffbf91 fffaaf",
+    "sky": "default"
+  },
+  "acropolis": {
+    "aliases": [
+      "acropolis",
+      "parthenon",
+      "athens",
+      "greek temple",
+      "ancient greece",
+      "greek ruins",
+      "ancient greek temple",
+      "greek columns",
+      "greece",
+      "marble temple"
+    ],
+    "palette": "14274f 354f82 5284b1 efce91 2667c2 329eda 86dcfb fffbe8",
+    "sky": "default"
+  },
+  "basilica": {
+    "aliases": [
+      "basilica",
+      "gothic cathedral",
+      "gothic church",
+      "gothic castle",
+      "cathedral square",
+      "at a cathedral",
+      "in a cathedral",
+      "in the cathedral",
+      "gothic architecture",
+      "notre dame",
+      "medieval church",
+      "stained glass"
+    ],
+    "palette": "160e34 3e245a 7c3d7b e65b81 433390 9863bb fe9d83 ffe89a",
+    "sky": "none"
+  },
+  "shrine": {
+    "aliases": [
+      "shrine",
+      "at the shinto shrine",
+      "at a shinto shrine",
+      "japanese shrine",
+      "kyoto",
+      "japan",
+      "cherry blossoms",
+      "sakura",
+      "torii gate",
+      "shrine gate",
+      "buddhist temple",
+      "at a pagoda",
+      "by a pagoda"
+    ],
+    "palette": "271432 672046 b23849 fa8092 8180bd f5a6c5 ffc9c8 fff9d4",
+    "sky": "none"
+  },
+  "greatwall": {
+    "aliases": [
+      "greatwall",
+      "great wall",
+      "great wall of china",
+      "ancient china",
+      "defensive wall",
+      "fortress wall",
+      "battlements",
+      "china",
+      "fortification",
+      "hill fort",
+      "watch towers"
+    ],
+    "palette": "182342 305758 769745 b9cc5b 599fc6 9adac3 eae79e fffacb",
+    "sky": "default"
+  },
+  "bazaar": {
+    "aliases": [
+      "bazaar",
+      "marketplace",
+      "market square",
+      "open air market",
+      "souk",
+      "street market",
+      "arabian market",
+      "spice market",
+      "night market",
+      "turkish market",
+      "morocco",
+      "marrakesh",
+      "market stalls"
+    ],
+    "palette": "2d1234 712146 b65244 f7a946 e76f50 ff9955 ffd776 fff7b7",
+    "sky": "none"
+  },
+  "palace": {
+    "aliases": [
+      "palace",
+      "taj mahal",
+      "royal palace",
+      "agra",
+      "indian palace",
+      "india",
+      "mausoleum",
+      "marble palace",
+      "arabian palace",
+      "sultan palace",
+      "palace garden",
+      "royal gardens"
+    ],
+    "palette": "251c4c 514285 936d9d f6b499 6752a9 e179a4 ffab74 fffccc",
+    "sky": "default"
+  },
+  "oldtown": {
+    "aliases": [
+      "oldtown",
+      "old town",
+      "medieval town",
+      "medieval village",
+      "medieval city",
+      "cobblestone street",
+      "alleyway",
+      "alley",
+      "medieval market",
+      "medieval street",
+      "village square",
+      "old village",
+      "old city"
+    ],
+    "palette": "2a1534 5a2546 a74840 ea8849 5a4f88 c57792 ffb286 fff89e",
+    "sky": "none"
+  },
+  "dungeon": {
+    "aliases": [
+      "dungeon",
+      "dungeons",
+      "prison",
+      "prison cell",
+      "jail",
+      "jail cell",
+      "dungeon cell",
+      "castle dungeon",
+      "catacombs",
+      "crypt",
+      "dark dungeon",
+      "underground prison",
+      "cellar"
+    ],
+    "palette": "100e25 3a305c 715697 dd5a38 e64e3c fa6c33 ff9a42 fff1a6",
+    "sky": "flat"
+  },
+  "throneroom": {
+    "aliases": [
+      "throneroom",
+      "throne room",
+      "royal hall",
+      "great hall",
+      "castle hall",
+      "castle interior",
+      "inside a castle",
+      "inside the castle",
+      "royal court",
+      "kingdom hall",
+      "royal chamber"
+    ],
+    "palette": "200e32 48183b 962445 e28942 703a78 c35069 f78962 fff1ab",
+    "sky": "none"
+  },
+  "enchantedforest": {
+    "aliases": [
+      "enchantedforest",
+      "enchanted forest",
+      "magic forest",
+      "magical forest",
+      "mushroom forest",
+      "enchanted woods",
+      "fairy forest",
+      "fairy garden",
+      "fairyland",
+      "fairy tale wood",
+      "wonderland",
+      "enchanted grove"
+    ],
+    "palette": "100e30 312154 486ba0 f74ca1 43329a 4285c0 37dcc5 fff89b",
+    "sky": "none"
+  },
+  "crystalcavern": {
+    "aliases": [
+      "crystalcavern",
+      "crystal cavern",
+      "crystal cave",
+      "crystal caves",
+      "crystal caverns",
+      "ice cave",
+      "amethyst cave",
+      "gems cave",
+      "gem cave",
+      "crystal mine",
+      "crystal grotto"
+    ],
+    "palette": "0d0d2d 322063 714ac1 ea51b4 242575 4155a6 379bc2 78ffed",
+    "sky": "none"
+  },
+  "floatingislands": {
+    "aliases": [
+      "floatingislands",
+      "floating islands",
+      "floating island",
+      "sky islands",
+      "sky island",
+      "floating castle",
+      "sky castle",
+      "flying islands",
+      "castle in the sky",
+      "floating city",
+      "sky kingdom",
+      "cloud kingdom"
+    ],
+    "palette": "142646 23506b 4c85a4 72bd8a 8967c2 cc96e6 f6bbb8 fff6d6",
+    "sky": "default"
+  },
+  "netherworld": {
+    "aliases": [
+      "netherworld",
+      "underworld",
+      "hell",
+      "inferno",
+      "lava",
+      "lava lake",
+      "land of fire",
+      "fire realm",
+      "lava river",
+      "volcanic landscape",
+      "hellscape",
+      "hellfire",
+      "lava world"
+    ],
+    "palette": "140d23 48152d 872130 ee4425 641226 a92225 f76026 ffe273",
+    "sky": "none"
+  },
+  "portal": {
+    "aliases": [
+      "portal",
+      "magic portal",
+      "stone circle",
+      "portal gate",
+      "dimensional gate",
+      "ancient portal",
+      "star gate",
+      "glowing portal",
+      "rune circle",
+      "dimensional portal",
+      "wormhole",
+      "gateway"
+    ],
+    "palette": "0b132e 153359 186074 309981 0c214a 103458 138f9a 9affda",
+    "sky": "stars"
+  },
+  "treasurevault": {
+    "aliases": [
+      "treasurevault",
+      "treasure vault",
+      "bank vault",
+      "treasure room",
+      "gold vault",
+      "dragon hoard",
+      "treasure cave",
+      "vault",
+      "gold mine",
+      "treasury",
+      "piles of gold",
+      "treasure hoard"
+    ],
+    "palette": "251334 591f3a b85235 f69a1d 723c62 9b6149 ffad25 fff193",
+    "sky": "none"
+  },
+  "arcadehall": {
+    "aliases": [
+      "arcadehall",
+      "arcade hall",
+      "at the video arcade",
+      "at a video arcade",
+      "arcade room",
+      "retro arcade",
+      "game room",
+      "gaming room",
+      "in an arcade",
+      "at an arcade",
+      "in the arcade",
+      "at the arcade",
+      "game arcade",
+      "gaming arcade"
+    ],
+    "palette": "10092d 35186a 6b2994 ff3392 1d62c0 428dc3 358afa 70ffea",
+    "sky": "flat"
+  },
+  "bedroom": {
+    "aliases": [
+      "bedroom",
+      "bed room",
+      "bedchamber",
+      "cozy bedroom",
+      "master bedroom",
+      "childs room",
+      "sleeping room",
+      "kids room",
+      "at bedtime",
+      "bedrooms"
+    ],
+    "palette": "161232 382055 89446f f58a81 202259 313c85 505caa ffecb9",
+    "sky": "none"
+  },
+  "workshop": {
+    "aliases": [
+      "workshop",
+      "tool shed",
+      "garage",
+      "mechanic shop",
+      "woodshop",
+      "woodworking shop",
+      "tool shop",
+      "blacksmith",
+      "smithy",
+      "forge",
+      "repair shop",
+      "work bench",
+      "workbench"
+    ],
+    "palette": "271329 522236 994634 db7433 543140 834229 ac5b34 fff5bc",
+    "sky": "flat"
+  },
+  "bathroom": {
+    "aliases": [
+      "bathroom",
+      "bath room",
+      "at the washroom",
+      "at a washroom",
+      "at the restroom",
+      "at a restroom",
+      "bathrooms",
+      "bathtub scene",
+      "in a bathtub",
+      "in the bathtub",
+      "in a bath",
+      "in the bath",
+      "bubble bath"
+    ],
+    "palette": "143353 216283 41a4ae 63d5ce 2e76a6 58bed4 b1f8e6 ffffea",
+    "sky": "none"
+  },
+  "museum": {
+    "aliases": [
+      "museum",
+      "natural history museum",
+      "dinosaur museum",
+      "history museum",
+      "science museum",
+      "exhibition",
+      "museum hall",
+      "art gallery",
+      "gallery hall",
+      "paleontology museum"
+    ],
+    "palette": "241735 472d53 926066 c99064 51304b 884952 795569 fff3bf",
+    "sky": "flat"
+  },
+  "concert": {
+    "aliases": [
+      "concert",
+      "concert stage",
+      "rock concert",
+      "festival stage",
+      "music festival",
+      "nightclub",
+      "night club",
+      "dance floor",
+      "disco",
+      "rave",
+      "live music",
+      "concert hall",
+      "rock show"
+    ],
+    "palette": "100b2c 331368 842899 ff4186 392287 5f37a1 8f41b6 77fcef",
+    "sky": "flat"
+  },
+  "theater": {
+    "aliases": [
+      "theater",
+      "theatre",
+      "movie theater",
+      "movie theatre",
+      "cinema hall",
+      "at the movies",
+      "at the cinema",
+      "in a cinema",
+      "in the cinema",
+      "screening room",
+      "cinema screen"
+    ],
+    "palette": "130e23 41132c 8e1d3b e24041 655492 e992a5 ffc38b fff9d0",
+    "sky": "none"
+  },
+  "subway": {
+    "aliases": [
+      "subway",
+      "at the metro",
+      "at a metro",
+      "metro station",
+      "subway station",
+      "underground station",
+      "underground train",
+      "subway platform",
+      "subway tunnel",
+      "rail platform",
+      "mass transit"
+    ],
+    "palette": "101b36 1b4763 28758a e8982b 264565 3c6c81 82b099 fff7bd",
+    "sky": "none"
+  },
+  "spaceport": {
+    "aliases": [
+      "spaceport",
+      "launch pad",
+      "launchpad",
+      "space center",
+      "spaceport launch",
+      "rocket launch",
+      "launch site",
+      "rocket launch site",
+      "rocket launch pad",
+      "mission control",
+      "space base",
+      "rocket base"
+    ],
+    "palette": "14102d 362253 6d4372 d96e55 403986 92579a fe9266 ffe79a",
+    "sky": "none"
+  },
+  "orbit": {
+    "aliases": [
+      "orbit",
+      "earth orbit",
+      "space station",
+      "space station interior",
+      "spacecraft interior",
+      "space corridor",
+      "space hallway",
+      "in orbit",
+      "space cabin",
+      "spaceship interior",
+      "starship interior",
+      "orbital station"
+    ],
+    "palette": "090f27 182c53 166aa0 28c9db 0c1640 1b244d 313a72 c5ffff",
+    "sky": "stars"
+  },
+  "neondistrict": {
+    "aliases": [
+      "neondistrict",
+      "neon district",
+      "cyberpunk city",
+      "neon city",
+      "neon streets",
+      "future city",
+      "futuristic city",
+      "neon skyline",
+      "cyber city",
+      "rainy city",
+      "tokyo",
+      "shibuya",
+      "cyberpunk street"
+    ],
+    "palette": "080925 201054 581783 f2248e 1e0d45 461465 8c2283 54fff2",
+    "sky": "none"
+  },
+  "carnival": {
+    "aliases": [
+      "carnival",
+      "fairground",
+      "funfair",
+      "county fair",
+      "amusement park",
+      "theme park",
+      "fun fair",
+      "at the circus",
+      "at a circus",
+      "carnival grounds",
+      "at the fair",
+      "at a fair",
+      "fairground rides"
+    ],
+    "palette": "1b123b 472155 993664 f24c56 534dba b36db8 ffac73 fff7ad",
+    "sky": "default"
+  },
+  "windfarm": {
+    "aliases": [
+      "windfarm",
+      "at the wind farm",
+      "at a wind farm",
+      "windmill field",
+      "tulip field",
+      "tulip fields",
+      "tulip farm",
+      "holland",
+      "netherlands",
+      "dutch countryside",
+      "flower fields",
+      "field of flowers"
+    ],
+    "palette": "1d2940 455f64 67a441 f56457 439dda 72c6da b6eab9 fffacd",
+    "sky": "default"
+  },
+  "vineyard": {
+    "aliases": [
+      "vineyard",
+      "vineyards",
+      "wine country",
+      "winery",
+      "tuscany",
+      "italian countryside",
+      "rolling hills",
+      "grapevine field",
+      "rolling fields",
+      "grape farm",
+      "grape vines",
+      "italy"
+    ],
+    "palette": "282146 514451 7e7352 cbd44f b36c94 f0a173 ffd379 fff4ae",
+    "sky": "default"
+  },
+  "seaport": {
+    "aliases": [
+      "seaport",
+      "sailing port",
+      "pirate cove",
+      "pirate bay",
+      "pirate harbor",
+      "docks",
+      "dockyard",
+      "shipyard",
+      "marina",
+      "sea port",
+      "coastal town",
+      "port town",
+      "sailboat harbor"
+    ],
+    "palette": "0e1632 243455 355c76 d57a52 4b498b 9470a0 ff996c fff3bc",
+    "sky": "none"
+  },
+  "orchard": {
+    "aliases": [
+      "orchard",
+      "at the apple orchard",
+      "at an apple orchard",
+      "orange grove",
+      "orchards",
+      "fruit trees",
+      "fruit orchard",
+      "apple farm",
+      "lemon grove",
+      "fruit garden"
+    ],
+    "palette": "0e2632 16534d 3d964e f45239 4ca4d0 57d0cd c5ef91 fff8b4",
+    "sky": "default"
+  }
+}

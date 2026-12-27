@@ -1,0 +1,99 @@
+{
+  "groups": [
+    {
+      "input_sha256": "7e0355a8ef0cd51c0a240f896c3968ce1486d7da24a02bf367c740b306e1d69a",
+      "output_sha256": "90cc33ce12e3b4ec3d2d09600955ced71e3b78738fe9d24c30a972312008660b",
+      "output_bytes": 3145728,
+      "direct_ns": [
+        43112600,
+        46740100,
+        61082700
+      ],
+      "simd_ns": [
+        11644000,
+        14075700,
+        12106300
+      ],
+      "direct_median_ns": 46740100,
+      "simd_median_ns": 12106300
+    },
+    {
+      "input_sha256": "7e0355a8ef0cd51c0a240f896c3968ce1486d7da24a02bf367c740b306e1d69a",
+      "output_sha256": "90cc33ce12e3b4ec3d2d09600955ced71e3b78738fe9d24c30a972312008660b",
+      "output_bytes": 3145728,
+      "direct_ns": [
+        44244700,
+        57172700,
+        47325500
+      ],
+      "simd_ns": [
+        12010300,
+        12191900,
+        12044300
+      ],
+      "direct_median_ns": 47325500,
+      "simd_median_ns": 12044300
+    },
+    {
+      "input_sha256": "7e0355a8ef0cd51c0a240f896c3968ce1486d7da24a02bf367c740b306e1d69a",
+      "output_sha256": "90cc33ce12e3b4ec3d2d09600955ced71e3b78738fe9d24c30a972312008660b",
+      "output_bytes": 3145728,
+      "direct_ns": [
+        43244800,
+        46316200,
+        58079700
+      ],
+      "simd_ns": [
+        12840900,
+        11618900,
+        11670800
+      ],
+      "direct_median_ns": 46316200,
+      "simd_median_ns": 11670800
+    },
+    {
+      "input_sha256": "7e0355a8ef0cd51c0a240f896c3968ce1486d7da24a02bf367c740b306e1d69a",
+      "output_sha256": "90cc33ce12e3b4ec3d2d09600955ced71e3b78738fe9d24c30a972312008660b",
+      "output_bytes": 3145728,
+      "direct_ns": [
+        43880700,
+        60662400,
+        52743900
+      ],
+      "simd_ns": [
+        11760300,
+        12153700,
+        11796300
+      ],
+      "direct_median_ns": 52743900,
+      "simd_median_ns": 11796300
+    },
+    {
+      "input_sha256": "7e0355a8ef0cd51c0a240f896c3968ce1486d7da24a02bf367c740b306e1d69a",
+      "output_sha256": "90cc33ce12e3b4ec3d2d09600955ced71e3b78738fe9d24c30a972312008660b",
+      "output_bytes": 3145728,
+      "direct_ns": [
+        48940600,
+        46869600,
+        49826500
+      ],
+      "simd_ns": [
+        13284600,
+        12839200,
+        13399800
+      ],
+      "direct_median_ns": 48940600,
+      "simd_median_ns": 13284600
+    }
+  ],
+  "direct_ns": {
+    "min": 43112600,
+    "median": 47325500,
+    "max": 61082700
+  },
+  "simd_ns": {
+    "min": 11618900,
+    "median": 12106300,
+    "max": 14075700
+  }
+}
