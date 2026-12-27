@@ -125,6 +125,30 @@ def check_stage(
     check_pixels(page, target, ("numerical", o, o2, s, seed, t))
 
 
+def check_seams(im, target):
+    # Centers alone miss dark lines where adjacent COLR squares touch.
+    # Test the entire interior of each uniform 3x3 neighborhood. Exclude
+    # real color transitions, whose precise antialiasing varies by browser.
+    h, w = target.shape[:2]
+    mask = np.ones((h, w), dtype=bool)
+    for y in (-1, 0, 1):
+        for x in (-1, 0, 1):
+            mask &= (target == np.roll(target, (y, x), axis=(0, 1))).all(-1)
+    mask[[0, -1], :] = False
+    mask[:, [0, -1]] = False
+    if not mask.any():
+        return
+    rows = ((np.arange(im.shape[0]) + 0.5) * h // im.shape[0]).astype(int)
+    cols = ((np.arange(im.shape[1]) + 0.5) * w // im.shape[1]).astype(int)
+    flat = mask[rows[:, None], cols]
+    expected = target[rows[:, None], cols][flat].astype(np.int16)
+    error = np.abs(im[flat].astype(np.int16) - expected).max(-1)
+    if (error > 4).any():
+        raise AssertionError(
+            f"Seams on {(error > 4).sum()}/{len(error)} flat pixels, max RGB error {error.max()}"
+        )
+
+
 def check_pixels(page, target, description):
     im = np.array(
         Image.open(io.BytesIO(page.locator("#stage").screenshot())).convert("RGB")
@@ -150,6 +174,7 @@ def check_pixels(page, target, description):
         )
         page.screenshot(path=QA / "failure.png")
         raise AssertionError("Rendered cell mismatch")
+    check_seams(im, target)
 
 
 def check_proof(path, extended):

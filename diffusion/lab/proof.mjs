@@ -57,7 +57,11 @@ input:focus-visible+b,#words:focus-visible,#noise:focus-visible{outline:2px soli
 .row,.modes{gap:2px}
 pre{width:var(--w);height:var(--h);margin:0;overflow:hidden;white-space:pre;font:var(--h)/1 Neuron;letter-spacing:0;font-kerning:normal;font-feature-settings:"rlig" 1,"kern" 1;font-variation-settings:"PLAY" var(--step,${steps});color:white;background:#10132b;user-select:none}
 #stage{width:var(--w);height:var(--h);overflow:hidden;position:relative;background:var(--blue)}
-body:has(#image:checked) pre{--cell:12px;width:calc(${w} * var(--cell));height:calc(${h} * var(--cell));font-size:calc(${h} * var(--cell));transform-origin:0 0;transform:scale(tan(atan2(var(--w),calc(${w} * var(--cell)))));will-change:transform}
+/* Firefox antialiases each COLR square independently under fractional
+   scaling. Composite the line of glyphs at its native size first.
+   The tiny 3D transform moves an edge by less than 0.01 CSS px. */
+@supports (-moz-appearance:none){:root{--glyph-raster:perspective(100000px) rotateX(.01deg)}}
+body:has(#image:checked) pre{--cell:12px;width:calc(${w} * var(--cell));height:calc(${h} * var(--cell));font-size:calc(${h} * var(--cell));transform-origin:0 0;transform:scale(tan(atan2(var(--w),calc(${w} * var(--cell))))) var(--glyph-raster, );will-change:transform}
 @supports (width:round(up,10px,4px)){body:has(#image:checked) pre{--cell:round(up,calc(var(--w) / ${w}),4px)}}
 pre span{caret-color:transparent}
 body:not(:has(#image:checked)) pre{padding:5%;display:flex;align-items:safe center;justify-content:center;font:17px/1.6 ui-monospace,monospace;color:#a4ffe0;overflow-wrap:anywhere;white-space:pre-wrap;overflow:auto;user-select:text}

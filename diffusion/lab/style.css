@@ -53,7 +53,11 @@ h1{font-size:clamp(54px,5.4vw,78px);letter-spacing:-.085em;line-height:.97}
 /* Keep the OpenType glyph raster on whole pixels before reducing the
    text to the exact panel width. Large downscales make Chrome rerasterize
    each little square and can leave hairline gaps between adjacent cells. */
-#art,.preview pre{--cell:12px;position:absolute;top:0;left:0;overflow:hidden;white-space:pre;letter-spacing:0;color:white;user-select:none;font:calc(var(--rows)*var(--cell))/1 Neuron;font-feature-settings:'rlig' 1,'kern' 1;font-kerning:normal;transform-origin:top left;will-change:transform;width:calc(var(--cols)*var(--cell));height:calc(var(--rows)*var(--cell));transform:scale(tan(atan2(100cqw,calc(var(--cols)*var(--cell)))))}
+/* Firefox antialiases each COLR square independently under fractional
+   scaling. Composite the line of glyphs at its native size first.
+   The tiny 3D transform moves an edge by less than 0.01 CSS px. */
+@supports (-moz-appearance:none){:root{--glyph-raster:perspective(100000px) rotateX(.01deg)}}
+#art,.preview pre{--cell:12px;position:absolute;top:0;left:0;overflow:hidden;white-space:pre;letter-spacing:0;color:white;user-select:none;font:calc(var(--rows)*var(--cell))/1 Neuron;font-feature-settings:'rlig' 1,'kern' 1;font-kerning:normal;transform-origin:top left;will-change:transform;width:calc(var(--cols)*var(--cell));height:calc(var(--rows)*var(--cell));transform:scale(tan(atan2(100cqw,calc(var(--cols)*var(--cell))))) var(--glyph-raster, )}
 @supports (width:round(up,10px,4px)){
  #art,.preview pre{--cell:round(up,calc(100cqw / var(--cols)),4px)}
 }
