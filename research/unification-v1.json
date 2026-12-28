@@ -1,0 +1,753 @@
+{
+  "version": 1,
+  "goal": 9,
+  "createdUTC": "2026-12-28T02:09Z",
+  "scope": "Freeze before joint training. Known controls and challenges are public development regressions. Transfer entries are reserved from joint training by semantic tuple. No claim of a blind test or unseen words.",
+  "seeds": [
+    0,
+    33,
+    258,
+    131,
+    2052,
+    517,
+    742,
+    999,
+    3400,
+    9897
+  ],
+  "protocol": "Use exact lowercase input, no browser synonyms. Native model-specific seeded noise. Legacy release uses four decimal digits plus the canonical tier tape. Latent uses its own text() method. Retain exact input digests per model. Never equate different tape algorithms. Low five bits give ten distinct Overland poses. Report generated content and parser coverage separately. Distinguish view, style, and local noise.",
+  "metrics": [
+    "full, partial, rejected, invalid and untested counts",
+    "same semantics across tiers",
+    "subject and relationship recognition",
+    "physical contact and depth",
+    "scene and lighting details",
+    "fixed-camera diversity",
+    "earlier-skill retention by family",
+    "raw TTF bytes, glyphs, lookups, RAM, median and p95 latency",
+    "native reference and no-script browser parity"
+  ],
+  "prompts": [
+    {
+      "id": "legacy-01",
+      "family": "legacy",
+      "prompt": "a blue toad",
+      "expect": "positive",
+      "criteria": [
+        "blue toad"
+      ]
+    },
+    {
+      "id": "legacy-02",
+      "family": "legacy",
+      "prompt": "a cow jumping over the moon",
+      "expect": "positive",
+      "criteria": [
+        "cow",
+        "airborne",
+        "above moon"
+      ]
+    },
+    {
+      "id": "legacy-03",
+      "family": "legacy",
+      "prompt": "a red apple",
+      "expect": "positive",
+      "criteria": [
+        "red apple"
+      ]
+    },
+    {
+      "id": "legacy-04",
+      "family": "legacy",
+      "prompt": "a yellow submarine under the sea",
+      "expect": "positive",
+      "criteria": [
+        "yellow submarine",
+        "underwater"
+      ]
+    },
+    {
+      "id": "legacy-05",
+      "family": "legacy",
+      "prompt": "a whale in space",
+      "expect": "positive",
+      "criteria": [
+        "whale",
+        "space"
+      ]
+    },
+    {
+      "id": "legacy-06",
+      "family": "legacy",
+      "prompt": "a dragon flying over a castle",
+      "expect": "positive",
+      "criteria": [
+        "dragon",
+        "flying",
+        "above castle"
+      ]
+    },
+    {
+      "id": "legacy-07",
+      "family": "legacy",
+      "prompt": "a penguin on a mountain",
+      "expect": "positive",
+      "criteria": [
+        "penguin",
+        "mountain"
+      ]
+    },
+    {
+      "id": "legacy-08",
+      "family": "legacy",
+      "prompt": "a bicycle under a tree",
+      "expect": "positive",
+      "criteria": [
+        "bicycle",
+        "below tree"
+      ]
+    },
+    {
+      "id": "cast-01",
+      "family": "cast",
+      "prompt": "a blue toad driving a car",
+      "expect": "positive",
+      "criteria": [
+        "blue toad",
+        "driving",
+        "car",
+        "seated behind door",
+        "hands at wheel"
+      ]
+    },
+    {
+      "id": "cast-02",
+      "family": "cast",
+      "prompt": "a cat playing the piano",
+      "expect": "positive",
+      "criteria": [
+        "cat",
+        "piano",
+        "paws on keys"
+      ]
+    },
+    {
+      "id": "cast-03",
+      "family": "cast",
+      "prompt": "a robot reading a book beside a pine forest lake at dawn",
+      "expect": "positive",
+      "criteria": [
+        "robot",
+        "reading",
+        "book",
+        "pine lake",
+        "dawn"
+      ]
+    },
+    {
+      "id": "cast-04",
+      "family": "cast",
+      "prompt": "a fox playing guitar in a quiet harbor at sunset",
+      "expect": "positive",
+      "criteria": [
+        "fox",
+        "playing",
+        "guitar",
+        "harbor",
+        "sunset"
+      ]
+    },
+    {
+      "id": "cast-05",
+      "family": "cast",
+      "prompt": "an owl fishing beside a city canal at dawn",
+      "expect": "positive",
+      "criteria": [
+        "owl",
+        "fishing",
+        "canal",
+        "dawn"
+      ]
+    },
+    {
+      "id": "cast-06",
+      "family": "cast",
+      "prompt": "a flying rabbit in the moonlight",
+      "expect": "positive",
+      "criteria": [
+        "rabbit",
+        "flying",
+        "moonlight"
+      ]
+    },
+    {
+      "id": "cast-07",
+      "family": "cast",
+      "prompt": "a purple winged fox",
+      "expect": "positive",
+      "criteria": [
+        "purple fox",
+        "wings"
+      ]
+    },
+    {
+      "id": "cast-08",
+      "family": "cast",
+      "prompt": "a lonely robot fishing beneath a cherry blossom tree at sunset",
+      "expect": "positive",
+      "criteria": [
+        "robot",
+        "alone",
+        "fishing",
+        "cherry grove",
+        "sunset"
+      ]
+    },
+    {
+      "id": "overland-01",
+      "family": "overland",
+      "prompt": "a fox driving a convertible through the mountains at sunset",
+      "expect": "positive",
+      "criteria": [
+        "fox",
+        "driving",
+        "convertible",
+        "mountains",
+        "sunset"
+      ]
+    },
+    {
+      "id": "overland-02",
+      "family": "overland",
+      "prompt": "a robot riding a motorcycle in the city at night",
+      "expect": "positive",
+      "criteria": [
+        "robot",
+        "riding",
+        "motorbike",
+        "city",
+        "moonlight",
+        "hands at bars"
+      ]
+    },
+    {
+      "id": "overland-03",
+      "family": "overland",
+      "prompt": "a toad fishing by the sea cliffs in daylight",
+      "expect": "positive",
+      "criteria": [
+        "toad",
+        "fishing",
+        "sea cliffs",
+        "daylight"
+      ]
+    },
+    {
+      "id": "overland-04",
+      "family": "overland",
+      "prompt": "a red robot driving a sports car through the city at night from below",
+      "expect": "positive",
+      "criteria": [
+        "red robot",
+        "driving",
+        "car",
+        "city",
+        "moonlight",
+        "low side"
+      ]
+    },
+    {
+      "id": "overland-05",
+      "family": "overland",
+      "prompt": "a purple fox riding a motorbike along the coast at sunset",
+      "expect": "positive",
+      "criteria": [
+        "purple fox",
+        "riding",
+        "motorbike",
+        "sea cliffs",
+        "sunset"
+      ]
+    },
+    {
+      "id": "overland-06",
+      "family": "overland",
+      "prompt": "a golden fox fishing under cherry blossoms in the moonlight from above",
+      "expect": "positive",
+      "criteria": [
+        "golden fox",
+        "fishing",
+        "cherry grove",
+        "moonlight",
+        "high side"
+      ]
+    },
+    {
+      "id": "overland-07",
+      "family": "overland",
+      "prompt": "a rose toad driving a convertible in the city at night",
+      "expect": "positive",
+      "criteria": [
+        "rose toad",
+        "driving",
+        "convertible",
+        "city",
+        "moonlight"
+      ]
+    },
+    {
+      "id": "overland-08",
+      "family": "overland",
+      "prompt": "a green frog on a motorcycle through the mountains in daylight",
+      "expect": "positive",
+      "criteria": [
+        "green toad",
+        "riding",
+        "motorbike",
+        "mountains",
+        "daylight"
+      ]
+    },
+    {
+      "id": "landscape-01",
+      "family": "landscape",
+      "prompt": "flying by the cherry pond at sunset",
+      "expect": "positive",
+      "criteria": [
+        "cherry pond",
+        "sunset",
+        "flying framing"
+      ]
+    },
+    {
+      "id": "landscape-02",
+      "family": "landscape",
+      "prompt": "fishing by the harbor at sunset",
+      "expect": "positive",
+      "criteria": [
+        "harbor",
+        "sunset",
+        "fishing framing"
+      ]
+    },
+    {
+      "id": "landscape-03",
+      "family": "landscape",
+      "prompt": "flying by the pine lake in moonlight",
+      "expect": "positive",
+      "criteria": [
+        "pine lake",
+        "moonlight",
+        "flying framing"
+      ]
+    },
+    {
+      "id": "landscape-04",
+      "family": "landscape",
+      "prompt": "driving by the canal at dawn",
+      "expect": "positive",
+      "criteria": [
+        "canal",
+        "dawn",
+        "driving framing"
+      ]
+    },
+    {
+      "id": "landscape-05",
+      "family": "landscape",
+      "prompt": "a mountain lake at sunrise",
+      "expect": "positive",
+      "criteria": [
+        "mountain lake",
+        "sunrise"
+      ]
+    },
+    {
+      "id": "landscape-06",
+      "family": "landscape",
+      "prompt": "a quiet city canal at dusk",
+      "expect": "positive",
+      "criteria": [
+        "canal",
+        "city",
+        "sunset"
+      ]
+    },
+    {
+      "id": "landscape-07",
+      "family": "landscape",
+      "prompt": "cherry blossoms reflected in the water",
+      "expect": "positive",
+      "criteria": [
+        "cherry blossoms",
+        "water",
+        "reflection"
+      ]
+    },
+    {
+      "id": "landscape-08",
+      "family": "landscape",
+      "prompt": "a rainy harbor at night",
+      "expect": "positive",
+      "criteria": [
+        "harbor",
+        "rain",
+        "moonlight"
+      ]
+    },
+    {
+      "id": "challenge-01",
+      "family": "challenge",
+      "prompt": "a blue toad riding a motorcycle through tokyo",
+      "expect": "positive",
+      "criteria": [
+        "blue toad",
+        "riding",
+        "motorbike",
+        "tokyo"
+      ]
+    },
+    {
+      "id": "challenge-02",
+      "family": "challenge",
+      "prompt": "a floating medieval castle",
+      "expect": "positive",
+      "criteria": [
+        "medieval castle",
+        "floating"
+      ]
+    },
+    {
+      "id": "challenge-03",
+      "family": "challenge",
+      "prompt": "a red panda eating noodles",
+      "expect": "positive",
+      "criteria": [
+        "red panda",
+        "eating",
+        "noodles"
+      ]
+    },
+    {
+      "id": "challenge-04",
+      "family": "challenge",
+      "prompt": "a spaceship approaching a planet",
+      "expect": "positive",
+      "criteria": [
+        "spaceship",
+        "approaching",
+        "planet"
+      ]
+    },
+    {
+      "id": "challenge-05",
+      "family": "challenge",
+      "prompt": "an autumn village",
+      "expect": "positive",
+      "criteria": [
+        "village",
+        "autumn"
+      ]
+    },
+    {
+      "id": "challenge-06",
+      "family": "challenge",
+      "prompt": "a robot painting a wizard",
+      "expect": "positive",
+      "criteria": [
+        "robot",
+        "painting",
+        "wizard"
+      ]
+    },
+    {
+      "id": "challenge-07",
+      "family": "challenge",
+      "prompt": "a purple whale in space",
+      "expect": "positive",
+      "criteria": [
+        "purple whale",
+        "space"
+      ]
+    },
+    {
+      "id": "challenge-08",
+      "family": "challenge",
+      "prompt": "a house inside a mushroom",
+      "expect": "positive",
+      "criteria": [
+        "house",
+        "inside",
+        "mushroom"
+      ]
+    },
+    {
+      "id": "interaction-01",
+      "family": "interaction",
+      "prompt": "a wizard holding a glowing crystal",
+      "expect": "positive",
+      "criteria": [
+        "wizard",
+        "gripping",
+        "crystal",
+        "local light"
+      ]
+    },
+    {
+      "id": "interaction-02",
+      "family": "interaction",
+      "prompt": "a robot pouring coffee into a cup",
+      "expect": "positive",
+      "criteria": [
+        "robot",
+        "pouring coffee",
+        "cup",
+        "liquid entering cup"
+      ]
+    },
+    {
+      "id": "interaction-03",
+      "family": "interaction",
+      "prompt": "a dog behind a window",
+      "expect": "positive",
+      "criteria": [
+        "dog",
+        "window occlusion"
+      ]
+    },
+    {
+      "id": "interaction-04",
+      "family": "interaction",
+      "prompt": "two frogs hugging",
+      "expect": "positive",
+      "criteria": [
+        "two frogs",
+        "hug",
+        "overlapping arms"
+      ]
+    },
+    {
+      "id": "interaction-05",
+      "family": "interaction",
+      "prompt": "a rabbit looking at its reflection",
+      "expect": "positive",
+      "criteria": [
+        "rabbit",
+        "looking",
+        "reflection"
+      ]
+    },
+    {
+      "id": "interaction-06",
+      "family": "interaction",
+      "prompt": "a bird dreaming of a toad driving a car",
+      "expect": "positive",
+      "criteria": [
+        "bird",
+        "dream bubble",
+        "toad",
+        "driving",
+        "car"
+      ]
+    },
+    {
+      "id": "interaction-07",
+      "family": "interaction",
+      "prompt": "a fox touching the handlebars of a bicycle",
+      "expect": "positive",
+      "criteria": [
+        "fox",
+        "paw contact",
+        "handlebars",
+        "bicycle"
+      ]
+    },
+    {
+      "id": "interaction-08",
+      "family": "interaction",
+      "prompt": "a cow leaping over the moon",
+      "expect": "positive",
+      "criteria": [
+        "cow",
+        "airborne",
+        "above moon"
+      ]
+    },
+    {
+      "id": "transfer-01",
+      "family": "transfer",
+      "prompt": "a silver robot playing guitar under cherry blossoms at night",
+      "expect": "positive",
+      "criteria": [
+        "silver robot",
+        "playing",
+        "guitar",
+        "cherry grove",
+        "moonlight"
+      ]
+    },
+    {
+      "id": "transfer-02",
+      "family": "transfer",
+      "prompt": "a green toad reading a book in the mountains at sunset",
+      "expect": "positive",
+      "criteria": [
+        "green toad",
+        "reading",
+        "book",
+        "mountains",
+        "sunset"
+      ]
+    },
+    {
+      "id": "transfer-03",
+      "family": "transfer",
+      "prompt": "a blue fox fishing by the canal at dawn",
+      "expect": "positive",
+      "criteria": [
+        "blue fox",
+        "fishing",
+        "canal",
+        "dawn"
+      ]
+    },
+    {
+      "id": "transfer-04",
+      "family": "transfer",
+      "prompt": "a golden cat driving a convertible in the city at night",
+      "expect": "positive",
+      "criteria": [
+        "golden cat",
+        "driving",
+        "convertible",
+        "city",
+        "moonlight"
+      ]
+    },
+    {
+      "id": "transfer-05",
+      "family": "transfer",
+      "prompt": "a purple rabbit riding a motorbike through the mountains at sunset",
+      "expect": "positive",
+      "criteria": [
+        "purple rabbit",
+        "riding",
+        "motorbike",
+        "mountains",
+        "sunset"
+      ]
+    },
+    {
+      "id": "transfer-06",
+      "family": "transfer",
+      "prompt": "a red fox playing the piano by the sea cliffs in daylight",
+      "expect": "positive",
+      "criteria": [
+        "red fox",
+        "piano",
+        "paws on keys",
+        "sea cliffs",
+        "daylight"
+      ]
+    },
+    {
+      "id": "transfer-07",
+      "family": "transfer",
+      "prompt": "a silver robot riding a motorcycle beside a pine forest lake at dawn",
+      "expect": "positive",
+      "criteria": [
+        "silver robot",
+        "riding",
+        "motorbike",
+        "pine lake",
+        "dawn"
+      ]
+    },
+    {
+      "id": "transfer-08",
+      "family": "transfer",
+      "prompt": "an owl flying through the city at night",
+      "expect": "positive",
+      "criteria": [
+        "owl",
+        "flying",
+        "city",
+        "moonlight"
+      ]
+    },
+    {
+      "id": "negative-01",
+      "family": "negative",
+      "prompt": "a rabbit is not driving a car",
+      "expect": "control",
+      "criteria": [
+        "avoid driving"
+      ]
+    },
+    {
+      "id": "negative-02",
+      "family": "negative",
+      "prompt": "a fox locks a car",
+      "expect": "control",
+      "criteria": [
+        "avoid driving"
+      ]
+    },
+    {
+      "id": "negative-03",
+      "family": "negative",
+      "prompt": "a cat orders a book",
+      "expect": "control",
+      "criteria": [
+        "avoid reading"
+      ]
+    },
+    {
+      "id": "negative-04",
+      "family": "negative",
+      "prompt": "a robot repairs a motorcycle",
+      "expect": "control",
+      "criteria": [
+        "avoid riding"
+      ]
+    },
+    {
+      "id": "negative-05",
+      "family": "negative",
+      "prompt": "a purple whale is not in space",
+      "expect": "control",
+      "criteria": [
+        "avoid space"
+      ]
+    },
+    {
+      "id": "negative-06",
+      "family": "negative",
+      "prompt": "a toad flurbs a motorbike",
+      "expect": "control",
+      "criteria": [
+        "abstain from unrecognized relation"
+      ]
+    },
+    {
+      "id": "negative-07",
+      "family": "negative",
+      "prompt": "florpt drindle xuvix",
+      "expect": "control",
+      "criteria": [
+        "abstain"
+      ]
+    },
+    {
+      "id": "negative-08",
+      "family": "negative",
+      "prompt": "a robot riding a guitar",
+      "expect": "control",
+      "criteria": [
+        "avoid playing guitar",
+        "avoid riding a motorbike"
+      ]
+    }
+  ]
+}
