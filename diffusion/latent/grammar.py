@@ -45,6 +45,10 @@ def grammar():
 class Parse:
     def __init__(self,metadata):
         c=metadata
+        self.flex=None
+        if 'loose' in c:
+            from varfree import Reader
+            self.flex=Reader(c)
         self.width=len(c['settings'])
         self.activity=[c.get('actions',ACTIONS).index(s['action']) for s in c['subjects']]
         self.head={}
@@ -55,6 +59,7 @@ class Parse:
         self.world={f:i for i,s in enumerate(c['settings']) for f in s['forms']}
         assert len(self.world)==sum(len(s['forms']) for s in c['settings'])
     def __call__(self,text):
+        if self.flex is not None:return self.flex(text)
         line=text.removeprefix('a ').removeprefix('an ').removeprefix('the ')
         words=line.split(' ')
         for j in range(len(words),0,-1):

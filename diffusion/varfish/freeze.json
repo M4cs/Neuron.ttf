@@ -1,0 +1,1916 @@
+{
+  "plan": "318cfa122ac9b3ad9aef28d316d073636ef6e53d9e3f910be7da1406e417729f",
+  "selection": "604d4bb0d703d9f78f5273aa52595656e22484eaeeccb6049a9950e9c8934403",
+  "groups": [
+    {
+      "fox": "fern",
+      "prop": "jetty",
+      "split": "train"
+    },
+    {
+      "fox": "fern",
+      "prop": "skiff",
+      "split": "test_pair"
+    },
+    {
+      "fox": "fern",
+      "prop": "creel",
+      "split": "train"
+    },
+    {
+      "fox": "fern",
+      "prop": "stool",
+      "split": "train"
+    },
+    {
+      "fox": "fern",
+      "prop": "raft",
+      "split": "test_prop"
+    },
+    {
+      "fox": "fern",
+      "prop": "lantern",
+      "split": "test_prop"
+    },
+    {
+      "fox": "dune",
+      "prop": "jetty",
+      "split": "train"
+    },
+    {
+      "fox": "dune",
+      "prop": "skiff",
+      "split": "train"
+    },
+    {
+      "fox": "dune",
+      "prop": "creel",
+      "split": "test_pair"
+    },
+    {
+      "fox": "dune",
+      "prop": "stool",
+      "split": "train"
+    },
+    {
+      "fox": "dune",
+      "prop": "raft",
+      "split": "test_prop"
+    },
+    {
+      "fox": "dune",
+      "prop": "lantern",
+      "split": "test_prop"
+    },
+    {
+      "fox": "spur",
+      "prop": "jetty",
+      "split": "train"
+    },
+    {
+      "fox": "spur",
+      "prop": "skiff",
+      "split": "train"
+    },
+    {
+      "fox": "spur",
+      "prop": "creel",
+      "split": "train"
+    },
+    {
+      "fox": "spur",
+      "prop": "stool",
+      "split": "test_pair"
+    },
+    {
+      "fox": "spur",
+      "prop": "raft",
+      "split": "test_prop"
+    },
+    {
+      "fox": "spur",
+      "prop": "lantern",
+      "split": "test_prop"
+    },
+    {
+      "fox": "brook",
+      "prop": "jetty",
+      "split": "test_pair"
+    },
+    {
+      "fox": "brook",
+      "prop": "skiff",
+      "split": "train"
+    },
+    {
+      "fox": "brook",
+      "prop": "creel",
+      "split": "train"
+    },
+    {
+      "fox": "brook",
+      "prop": "stool",
+      "split": "train"
+    },
+    {
+      "fox": "brook",
+      "prop": "raft",
+      "split": "test_prop"
+    },
+    {
+      "fox": "brook",
+      "prop": "lantern",
+      "split": "test_prop"
+    },
+    {
+      "fox": "frost",
+      "prop": "jetty",
+      "split": "test_fox"
+    },
+    {
+      "fox": "frost",
+      "prop": "skiff",
+      "split": "test_fox"
+    },
+    {
+      "fox": "frost",
+      "prop": "creel",
+      "split": "test_fox"
+    },
+    {
+      "fox": "frost",
+      "prop": "stool",
+      "split": "test_fox"
+    },
+    {
+      "fox": "frost",
+      "prop": "raft",
+      "split": "test_both"
+    },
+    {
+      "fox": "frost",
+      "prop": "lantern",
+      "split": "test_both"
+    },
+    {
+      "fox": "kit",
+      "prop": "jetty",
+      "split": "test_fox"
+    },
+    {
+      "fox": "kit",
+      "prop": "skiff",
+      "split": "test_fox"
+    },
+    {
+      "fox": "kit",
+      "prop": "creel",
+      "split": "test_fox"
+    },
+    {
+      "fox": "kit",
+      "prop": "stool",
+      "split": "test_fox"
+    },
+    {
+      "fox": "kit",
+      "prop": "raft",
+      "split": "test_both"
+    },
+    {
+      "fox": "kit",
+      "prop": "lantern",
+      "split": "test_both"
+    }
+  ],
+  "worlds": [
+    {
+      "fox": "fern",
+      "prop": "jetty",
+      "split": "train",
+      "setting": "mountains"
+    },
+    {
+      "fox": "fern",
+      "prop": "jetty",
+      "split": "train",
+      "setting": "cherry grove"
+    },
+    {
+      "fox": "fern",
+      "prop": "jetty",
+      "split": "train",
+      "setting": "city"
+    },
+    {
+      "fox": "fern",
+      "prop": "jetty",
+      "split": "train",
+      "setting": "sea cliffs"
+    },
+    {
+      "fox": "fern",
+      "prop": "jetty",
+      "split": "train",
+      "setting": "cherry pond"
+    },
+    {
+      "fox": "fern",
+      "prop": "jetty",
+      "split": "train",
+      "setting": "pine lake"
+    },
+    {
+      "fox": "fern",
+      "prop": "jetty",
+      "split": "train",
+      "setting": "harbor"
+    },
+    {
+      "fox": "fern",
+      "prop": "jetty",
+      "split": "test_world",
+      "setting": "canal"
+    },
+    {
+      "fox": "fern",
+      "prop": "skiff",
+      "split": "test_pair",
+      "setting": "mountains"
+    },
+    {
+      "fox": "fern",
+      "prop": "skiff",
+      "split": "test_pair",
+      "setting": "cherry grove"
+    },
+    {
+      "fox": "fern",
+      "prop": "skiff",
+      "split": "test_pair",
+      "setting": "city"
+    },
+    {
+      "fox": "fern",
+      "prop": "skiff",
+      "split": "test_pair",
+      "setting": "sea cliffs"
+    },
+    {
+      "fox": "fern",
+      "prop": "skiff",
+      "split": "test_pair",
+      "setting": "cherry pond"
+    },
+    {
+      "fox": "fern",
+      "prop": "skiff",
+      "split": "test_pair",
+      "setting": "pine lake"
+    },
+    {
+      "fox": "fern",
+      "prop": "skiff",
+      "split": "test_pair",
+      "setting": "harbor"
+    },
+    {
+      "fox": "fern",
+      "prop": "skiff",
+      "split": "test_world",
+      "setting": "canal"
+    },
+    {
+      "fox": "fern",
+      "prop": "creel",
+      "split": "train",
+      "setting": "mountains"
+    },
+    {
+      "fox": "fern",
+      "prop": "creel",
+      "split": "train",
+      "setting": "cherry grove"
+    },
+    {
+      "fox": "fern",
+      "prop": "creel",
+      "split": "train",
+      "setting": "city"
+    },
+    {
+      "fox": "fern",
+      "prop": "creel",
+      "split": "train",
+      "setting": "sea cliffs"
+    },
+    {
+      "fox": "fern",
+      "prop": "creel",
+      "split": "train",
+      "setting": "cherry pond"
+    },
+    {
+      "fox": "fern",
+      "prop": "creel",
+      "split": "train",
+      "setting": "pine lake"
+    },
+    {
+      "fox": "fern",
+      "prop": "creel",
+      "split": "train",
+      "setting": "harbor"
+    },
+    {
+      "fox": "fern",
+      "prop": "creel",
+      "split": "test_world",
+      "setting": "canal"
+    },
+    {
+      "fox": "fern",
+      "prop": "stool",
+      "split": "train",
+      "setting": "mountains"
+    },
+    {
+      "fox": "fern",
+      "prop": "stool",
+      "split": "train",
+      "setting": "cherry grove"
+    },
+    {
+      "fox": "fern",
+      "prop": "stool",
+      "split": "train",
+      "setting": "city"
+    },
+    {
+      "fox": "fern",
+      "prop": "stool",
+      "split": "train",
+      "setting": "sea cliffs"
+    },
+    {
+      "fox": "fern",
+      "prop": "stool",
+      "split": "train",
+      "setting": "cherry pond"
+    },
+    {
+      "fox": "fern",
+      "prop": "stool",
+      "split": "train",
+      "setting": "pine lake"
+    },
+    {
+      "fox": "fern",
+      "prop": "stool",
+      "split": "train",
+      "setting": "harbor"
+    },
+    {
+      "fox": "fern",
+      "prop": "stool",
+      "split": "test_world",
+      "setting": "canal"
+    },
+    {
+      "fox": "fern",
+      "prop": "raft",
+      "split": "test_prop",
+      "setting": "mountains"
+    },
+    {
+      "fox": "fern",
+      "prop": "raft",
+      "split": "test_prop",
+      "setting": "cherry grove"
+    },
+    {
+      "fox": "fern",
+      "prop": "raft",
+      "split": "test_prop",
+      "setting": "city"
+    },
+    {
+      "fox": "fern",
+      "prop": "raft",
+      "split": "test_prop",
+      "setting": "sea cliffs"
+    },
+    {
+      "fox": "fern",
+      "prop": "raft",
+      "split": "test_prop",
+      "setting": "cherry pond"
+    },
+    {
+      "fox": "fern",
+      "prop": "raft",
+      "split": "test_prop",
+      "setting": "pine lake"
+    },
+    {
+      "fox": "fern",
+      "prop": "raft",
+      "split": "test_prop",
+      "setting": "harbor"
+    },
+    {
+      "fox": "fern",
+      "prop": "raft",
+      "split": "test_world",
+      "setting": "canal"
+    },
+    {
+      "fox": "fern",
+      "prop": "lantern",
+      "split": "test_prop",
+      "setting": "mountains"
+    },
+    {
+      "fox": "fern",
+      "prop": "lantern",
+      "split": "test_prop",
+      "setting": "cherry grove"
+    },
+    {
+      "fox": "fern",
+      "prop": "lantern",
+      "split": "test_prop",
+      "setting": "city"
+    },
+    {
+      "fox": "fern",
+      "prop": "lantern",
+      "split": "test_prop",
+      "setting": "sea cliffs"
+    },
+    {
+      "fox": "fern",
+      "prop": "lantern",
+      "split": "test_prop",
+      "setting": "cherry pond"
+    },
+    {
+      "fox": "fern",
+      "prop": "lantern",
+      "split": "test_prop",
+      "setting": "pine lake"
+    },
+    {
+      "fox": "fern",
+      "prop": "lantern",
+      "split": "test_prop",
+      "setting": "harbor"
+    },
+    {
+      "fox": "fern",
+      "prop": "lantern",
+      "split": "test_world",
+      "setting": "canal"
+    },
+    {
+      "fox": "dune",
+      "prop": "jetty",
+      "split": "train",
+      "setting": "mountains"
+    },
+    {
+      "fox": "dune",
+      "prop": "jetty",
+      "split": "train",
+      "setting": "cherry grove"
+    },
+    {
+      "fox": "dune",
+      "prop": "jetty",
+      "split": "train",
+      "setting": "city"
+    },
+    {
+      "fox": "dune",
+      "prop": "jetty",
+      "split": "train",
+      "setting": "sea cliffs"
+    },
+    {
+      "fox": "dune",
+      "prop": "jetty",
+      "split": "train",
+      "setting": "cherry pond"
+    },
+    {
+      "fox": "dune",
+      "prop": "jetty",
+      "split": "train",
+      "setting": "pine lake"
+    },
+    {
+      "fox": "dune",
+      "prop": "jetty",
+      "split": "train",
+      "setting": "harbor"
+    },
+    {
+      "fox": "dune",
+      "prop": "jetty",
+      "split": "test_world",
+      "setting": "canal"
+    },
+    {
+      "fox": "dune",
+      "prop": "skiff",
+      "split": "train",
+      "setting": "mountains"
+    },
+    {
+      "fox": "dune",
+      "prop": "skiff",
+      "split": "train",
+      "setting": "cherry grove"
+    },
+    {
+      "fox": "dune",
+      "prop": "skiff",
+      "split": "train",
+      "setting": "city"
+    },
+    {
+      "fox": "dune",
+      "prop": "skiff",
+      "split": "train",
+      "setting": "sea cliffs"
+    },
+    {
+      "fox": "dune",
+      "prop": "skiff",
+      "split": "train",
+      "setting": "cherry pond"
+    },
+    {
+      "fox": "dune",
+      "prop": "skiff",
+      "split": "train",
+      "setting": "pine lake"
+    },
+    {
+      "fox": "dune",
+      "prop": "skiff",
+      "split": "train",
+      "setting": "harbor"
+    },
+    {
+      "fox": "dune",
+      "prop": "skiff",
+      "split": "test_world",
+      "setting": "canal"
+    },
+    {
+      "fox": "dune",
+      "prop": "creel",
+      "split": "test_pair",
+      "setting": "mountains"
+    },
+    {
+      "fox": "dune",
+      "prop": "creel",
+      "split": "test_pair",
+      "setting": "cherry grove"
+    },
+    {
+      "fox": "dune",
+      "prop": "creel",
+      "split": "test_pair",
+      "setting": "city"
+    },
+    {
+      "fox": "dune",
+      "prop": "creel",
+      "split": "test_pair",
+      "setting": "sea cliffs"
+    },
+    {
+      "fox": "dune",
+      "prop": "creel",
+      "split": "test_pair",
+      "setting": "cherry pond"
+    },
+    {
+      "fox": "dune",
+      "prop": "creel",
+      "split": "test_pair",
+      "setting": "pine lake"
+    },
+    {
+      "fox": "dune",
+      "prop": "creel",
+      "split": "test_pair",
+      "setting": "harbor"
+    },
+    {
+      "fox": "dune",
+      "prop": "creel",
+      "split": "test_world",
+      "setting": "canal"
+    },
+    {
+      "fox": "dune",
+      "prop": "stool",
+      "split": "train",
+      "setting": "mountains"
+    },
+    {
+      "fox": "dune",
+      "prop": "stool",
+      "split": "train",
+      "setting": "cherry grove"
+    },
+    {
+      "fox": "dune",
+      "prop": "stool",
+      "split": "train",
+      "setting": "city"
+    },
+    {
+      "fox": "dune",
+      "prop": "stool",
+      "split": "train",
+      "setting": "sea cliffs"
+    },
+    {
+      "fox": "dune",
+      "prop": "stool",
+      "split": "train",
+      "setting": "cherry pond"
+    },
+    {
+      "fox": "dune",
+      "prop": "stool",
+      "split": "train",
+      "setting": "pine lake"
+    },
+    {
+      "fox": "dune",
+      "prop": "stool",
+      "split": "train",
+      "setting": "harbor"
+    },
+    {
+      "fox": "dune",
+      "prop": "stool",
+      "split": "test_world",
+      "setting": "canal"
+    },
+    {
+      "fox": "dune",
+      "prop": "raft",
+      "split": "test_prop",
+      "setting": "mountains"
+    },
+    {
+      "fox": "dune",
+      "prop": "raft",
+      "split": "test_prop",
+      "setting": "cherry grove"
+    },
+    {
+      "fox": "dune",
+      "prop": "raft",
+      "split": "test_prop",
+      "setting": "city"
+    },
+    {
+      "fox": "dune",
+      "prop": "raft",
+      "split": "test_prop",
+      "setting": "sea cliffs"
+    },
+    {
+      "fox": "dune",
+      "prop": "raft",
+      "split": "test_prop",
+      "setting": "cherry pond"
+    },
+    {
+      "fox": "dune",
+      "prop": "raft",
+      "split": "test_prop",
+      "setting": "pine lake"
+    },
+    {
+      "fox": "dune",
+      "prop": "raft",
+      "split": "test_prop",
+      "setting": "harbor"
+    },
+    {
+      "fox": "dune",
+      "prop": "raft",
+      "split": "test_world",
+      "setting": "canal"
+    },
+    {
+      "fox": "dune",
+      "prop": "lantern",
+      "split": "test_prop",
+      "setting": "mountains"
+    },
+    {
+      "fox": "dune",
+      "prop": "lantern",
+      "split": "test_prop",
+      "setting": "cherry grove"
+    },
+    {
+      "fox": "dune",
+      "prop": "lantern",
+      "split": "test_prop",
+      "setting": "city"
+    },
+    {
+      "fox": "dune",
+      "prop": "lantern",
+      "split": "test_prop",
+      "setting": "sea cliffs"
+    },
+    {
+      "fox": "dune",
+      "prop": "lantern",
+      "split": "test_prop",
+      "setting": "cherry pond"
+    },
+    {
+      "fox": "dune",
+      "prop": "lantern",
+      "split": "test_prop",
+      "setting": "pine lake"
+    },
+    {
+      "fox": "dune",
+      "prop": "lantern",
+      "split": "test_prop",
+      "setting": "harbor"
+    },
+    {
+      "fox": "dune",
+      "prop": "lantern",
+      "split": "test_world",
+      "setting": "canal"
+    },
+    {
+      "fox": "spur",
+      "prop": "jetty",
+      "split": "train",
+      "setting": "mountains"
+    },
+    {
+      "fox": "spur",
+      "prop": "jetty",
+      "split": "train",
+      "setting": "cherry grove"
+    },
+    {
+      "fox": "spur",
+      "prop": "jetty",
+      "split": "train",
+      "setting": "city"
+    },
+    {
+      "fox": "spur",
+      "prop": "jetty",
+      "split": "train",
+      "setting": "sea cliffs"
+    },
+    {
+      "fox": "spur",
+      "prop": "jetty",
+      "split": "train",
+      "setting": "cherry pond"
+    },
+    {
+      "fox": "spur",
+      "prop": "jetty",
+      "split": "train",
+      "setting": "pine lake"
+    },
+    {
+      "fox": "spur",
+      "prop": "jetty",
+      "split": "train",
+      "setting": "harbor"
+    },
+    {
+      "fox": "spur",
+      "prop": "jetty",
+      "split": "test_world",
+      "setting": "canal"
+    },
+    {
+      "fox": "spur",
+      "prop": "skiff",
+      "split": "train",
+      "setting": "mountains"
+    },
+    {
+      "fox": "spur",
+      "prop": "skiff",
+      "split": "train",
+      "setting": "cherry grove"
+    },
+    {
+      "fox": "spur",
+      "prop": "skiff",
+      "split": "train",
+      "setting": "city"
+    },
+    {
+      "fox": "spur",
+      "prop": "skiff",
+      "split": "train",
+      "setting": "sea cliffs"
+    },
+    {
+      "fox": "spur",
+      "prop": "skiff",
+      "split": "train",
+      "setting": "cherry pond"
+    },
+    {
+      "fox": "spur",
+      "prop": "skiff",
+      "split": "train",
+      "setting": "pine lake"
+    },
+    {
+      "fox": "spur",
+      "prop": "skiff",
+      "split": "train",
+      "setting": "harbor"
+    },
+    {
+      "fox": "spur",
+      "prop": "skiff",
+      "split": "test_world",
+      "setting": "canal"
+    },
+    {
+      "fox": "spur",
+      "prop": "creel",
+      "split": "train",
+      "setting": "mountains"
+    },
+    {
+      "fox": "spur",
+      "prop": "creel",
+      "split": "train",
+      "setting": "cherry grove"
+    },
+    {
+      "fox": "spur",
+      "prop": "creel",
+      "split": "train",
+      "setting": "city"
+    },
+    {
+      "fox": "spur",
+      "prop": "creel",
+      "split": "train",
+      "setting": "sea cliffs"
+    },
+    {
+      "fox": "spur",
+      "prop": "creel",
+      "split": "train",
+      "setting": "cherry pond"
+    },
+    {
+      "fox": "spur",
+      "prop": "creel",
+      "split": "train",
+      "setting": "pine lake"
+    },
+    {
+      "fox": "spur",
+      "prop": "creel",
+      "split": "train",
+      "setting": "harbor"
+    },
+    {
+      "fox": "spur",
+      "prop": "creel",
+      "split": "test_world",
+      "setting": "canal"
+    },
+    {
+      "fox": "spur",
+      "prop": "stool",
+      "split": "test_pair",
+      "setting": "mountains"
+    },
+    {
+      "fox": "spur",
+      "prop": "stool",
+      "split": "test_pair",
+      "setting": "cherry grove"
+    },
+    {
+      "fox": "spur",
+      "prop": "stool",
+      "split": "test_pair",
+      "setting": "city"
+    },
+    {
+      "fox": "spur",
+      "prop": "stool",
+      "split": "test_pair",
+      "setting": "sea cliffs"
+    },
+    {
+      "fox": "spur",
+      "prop": "stool",
+      "split": "test_pair",
+      "setting": "cherry pond"
+    },
+    {
+      "fox": "spur",
+      "prop": "stool",
+      "split": "test_pair",
+      "setting": "pine lake"
+    },
+    {
+      "fox": "spur",
+      "prop": "stool",
+      "split": "test_pair",
+      "setting": "harbor"
+    },
+    {
+      "fox": "spur",
+      "prop": "stool",
+      "split": "test_world",
+      "setting": "canal"
+    },
+    {
+      "fox": "spur",
+      "prop": "raft",
+      "split": "test_prop",
+      "setting": "mountains"
+    },
+    {
+      "fox": "spur",
+      "prop": "raft",
+      "split": "test_prop",
+      "setting": "cherry grove"
+    },
+    {
+      "fox": "spur",
+      "prop": "raft",
+      "split": "test_prop",
+      "setting": "city"
+    },
+    {
+      "fox": "spur",
+      "prop": "raft",
+      "split": "test_prop",
+      "setting": "sea cliffs"
+    },
+    {
+      "fox": "spur",
+      "prop": "raft",
+      "split": "test_prop",
+      "setting": "cherry pond"
+    },
+    {
+      "fox": "spur",
+      "prop": "raft",
+      "split": "test_prop",
+      "setting": "pine lake"
+    },
+    {
+      "fox": "spur",
+      "prop": "raft",
+      "split": "test_prop",
+      "setting": "harbor"
+    },
+    {
+      "fox": "spur",
+      "prop": "raft",
+      "split": "test_world",
+      "setting": "canal"
+    },
+    {
+      "fox": "spur",
+      "prop": "lantern",
+      "split": "test_prop",
+      "setting": "mountains"
+    },
+    {
+      "fox": "spur",
+      "prop": "lantern",
+      "split": "test_prop",
+      "setting": "cherry grove"
+    },
+    {
+      "fox": "spur",
+      "prop": "lantern",
+      "split": "test_prop",
+      "setting": "city"
+    },
+    {
+      "fox": "spur",
+      "prop": "lantern",
+      "split": "test_prop",
+      "setting": "sea cliffs"
+    },
+    {
+      "fox": "spur",
+      "prop": "lantern",
+      "split": "test_prop",
+      "setting": "cherry pond"
+    },
+    {
+      "fox": "spur",
+      "prop": "lantern",
+      "split": "test_prop",
+      "setting": "pine lake"
+    },
+    {
+      "fox": "spur",
+      "prop": "lantern",
+      "split": "test_prop",
+      "setting": "harbor"
+    },
+    {
+      "fox": "spur",
+      "prop": "lantern",
+      "split": "test_world",
+      "setting": "canal"
+    },
+    {
+      "fox": "brook",
+      "prop": "jetty",
+      "split": "test_pair",
+      "setting": "mountains"
+    },
+    {
+      "fox": "brook",
+      "prop": "jetty",
+      "split": "test_pair",
+      "setting": "cherry grove"
+    },
+    {
+      "fox": "brook",
+      "prop": "jetty",
+      "split": "test_pair",
+      "setting": "city"
+    },
+    {
+      "fox": "brook",
+      "prop": "jetty",
+      "split": "test_pair",
+      "setting": "sea cliffs"
+    },
+    {
+      "fox": "brook",
+      "prop": "jetty",
+      "split": "test_pair",
+      "setting": "cherry pond"
+    },
+    {
+      "fox": "brook",
+      "prop": "jetty",
+      "split": "test_pair",
+      "setting": "pine lake"
+    },
+    {
+      "fox": "brook",
+      "prop": "jetty",
+      "split": "test_pair",
+      "setting": "harbor"
+    },
+    {
+      "fox": "brook",
+      "prop": "jetty",
+      "split": "test_world",
+      "setting": "canal"
+    },
+    {
+      "fox": "brook",
+      "prop": "skiff",
+      "split": "train",
+      "setting": "mountains"
+    },
+    {
+      "fox": "brook",
+      "prop": "skiff",
+      "split": "train",
+      "setting": "cherry grove"
+    },
+    {
+      "fox": "brook",
+      "prop": "skiff",
+      "split": "train",
+      "setting": "city"
+    },
+    {
+      "fox": "brook",
+      "prop": "skiff",
+      "split": "train",
+      "setting": "sea cliffs"
+    },
+    {
+      "fox": "brook",
+      "prop": "skiff",
+      "split": "train",
+      "setting": "cherry pond"
+    },
+    {
+      "fox": "brook",
+      "prop": "skiff",
+      "split": "train",
+      "setting": "pine lake"
+    },
+    {
+      "fox": "brook",
+      "prop": "skiff",
+      "split": "train",
+      "setting": "harbor"
+    },
+    {
+      "fox": "brook",
+      "prop": "skiff",
+      "split": "test_world",
+      "setting": "canal"
+    },
+    {
+      "fox": "brook",
+      "prop": "creel",
+      "split": "train",
+      "setting": "mountains"
+    },
+    {
+      "fox": "brook",
+      "prop": "creel",
+      "split": "train",
+      "setting": "cherry grove"
+    },
+    {
+      "fox": "brook",
+      "prop": "creel",
+      "split": "train",
+      "setting": "city"
+    },
+    {
+      "fox": "brook",
+      "prop": "creel",
+      "split": "train",
+      "setting": "sea cliffs"
+    },
+    {
+      "fox": "brook",
+      "prop": "creel",
+      "split": "train",
+      "setting": "cherry pond"
+    },
+    {
+      "fox": "brook",
+      "prop": "creel",
+      "split": "train",
+      "setting": "pine lake"
+    },
+    {
+      "fox": "brook",
+      "prop": "creel",
+      "split": "train",
+      "setting": "harbor"
+    },
+    {
+      "fox": "brook",
+      "prop": "creel",
+      "split": "test_world",
+      "setting": "canal"
+    },
+    {
+      "fox": "brook",
+      "prop": "stool",
+      "split": "train",
+      "setting": "mountains"
+    },
+    {
+      "fox": "brook",
+      "prop": "stool",
+      "split": "train",
+      "setting": "cherry grove"
+    },
+    {
+      "fox": "brook",
+      "prop": "stool",
+      "split": "train",
+      "setting": "city"
+    },
+    {
+      "fox": "brook",
+      "prop": "stool",
+      "split": "train",
+      "setting": "sea cliffs"
+    },
+    {
+      "fox": "brook",
+      "prop": "stool",
+      "split": "train",
+      "setting": "cherry pond"
+    },
+    {
+      "fox": "brook",
+      "prop": "stool",
+      "split": "train",
+      "setting": "pine lake"
+    },
+    {
+      "fox": "brook",
+      "prop": "stool",
+      "split": "train",
+      "setting": "harbor"
+    },
+    {
+      "fox": "brook",
+      "prop": "stool",
+      "split": "test_world",
+      "setting": "canal"
+    },
+    {
+      "fox": "brook",
+      "prop": "raft",
+      "split": "test_prop",
+      "setting": "mountains"
+    },
+    {
+      "fox": "brook",
+      "prop": "raft",
+      "split": "test_prop",
+      "setting": "cherry grove"
+    },
+    {
+      "fox": "brook",
+      "prop": "raft",
+      "split": "test_prop",
+      "setting": "city"
+    },
+    {
+      "fox": "brook",
+      "prop": "raft",
+      "split": "test_prop",
+      "setting": "sea cliffs"
+    },
+    {
+      "fox": "brook",
+      "prop": "raft",
+      "split": "test_prop",
+      "setting": "cherry pond"
+    },
+    {
+      "fox": "brook",
+      "prop": "raft",
+      "split": "test_prop",
+      "setting": "pine lake"
+    },
+    {
+      "fox": "brook",
+      "prop": "raft",
+      "split": "test_prop",
+      "setting": "harbor"
+    },
+    {
+      "fox": "brook",
+      "prop": "raft",
+      "split": "test_world",
+      "setting": "canal"
+    },
+    {
+      "fox": "brook",
+      "prop": "lantern",
+      "split": "test_prop",
+      "setting": "mountains"
+    },
+    {
+      "fox": "brook",
+      "prop": "lantern",
+      "split": "test_prop",
+      "setting": "cherry grove"
+    },
+    {
+      "fox": "brook",
+      "prop": "lantern",
+      "split": "test_prop",
+      "setting": "city"
+    },
+    {
+      "fox": "brook",
+      "prop": "lantern",
+      "split": "test_prop",
+      "setting": "sea cliffs"
+    },
+    {
+      "fox": "brook",
+      "prop": "lantern",
+      "split": "test_prop",
+      "setting": "cherry pond"
+    },
+    {
+      "fox": "brook",
+      "prop": "lantern",
+      "split": "test_prop",
+      "setting": "pine lake"
+    },
+    {
+      "fox": "brook",
+      "prop": "lantern",
+      "split": "test_prop",
+      "setting": "harbor"
+    },
+    {
+      "fox": "brook",
+      "prop": "lantern",
+      "split": "test_world",
+      "setting": "canal"
+    },
+    {
+      "fox": "frost",
+      "prop": "jetty",
+      "split": "test_fox",
+      "setting": "mountains"
+    },
+    {
+      "fox": "frost",
+      "prop": "jetty",
+      "split": "test_fox",
+      "setting": "cherry grove"
+    },
+    {
+      "fox": "frost",
+      "prop": "jetty",
+      "split": "test_fox",
+      "setting": "city"
+    },
+    {
+      "fox": "frost",
+      "prop": "jetty",
+      "split": "test_fox",
+      "setting": "sea cliffs"
+    },
+    {
+      "fox": "frost",
+      "prop": "jetty",
+      "split": "test_fox",
+      "setting": "cherry pond"
+    },
+    {
+      "fox": "frost",
+      "prop": "jetty",
+      "split": "test_fox",
+      "setting": "pine lake"
+    },
+    {
+      "fox": "frost",
+      "prop": "jetty",
+      "split": "test_fox",
+      "setting": "harbor"
+    },
+    {
+      "fox": "frost",
+      "prop": "jetty",
+      "split": "test_world",
+      "setting": "canal"
+    },
+    {
+      "fox": "frost",
+      "prop": "skiff",
+      "split": "test_fox",
+      "setting": "mountains"
+    },
+    {
+      "fox": "frost",
+      "prop": "skiff",
+      "split": "test_fox",
+      "setting": "cherry grove"
+    },
+    {
+      "fox": "frost",
+      "prop": "skiff",
+      "split": "test_fox",
+      "setting": "city"
+    },
+    {
+      "fox": "frost",
+      "prop": "skiff",
+      "split": "test_fox",
+      "setting": "sea cliffs"
+    },
+    {
+      "fox": "frost",
+      "prop": "skiff",
+      "split": "test_fox",
+      "setting": "cherry pond"
+    },
+    {
+      "fox": "frost",
+      "prop": "skiff",
+      "split": "test_fox",
+      "setting": "pine lake"
+    },
+    {
+      "fox": "frost",
+      "prop": "skiff",
+      "split": "test_fox",
+      "setting": "harbor"
+    },
+    {
+      "fox": "frost",
+      "prop": "skiff",
+      "split": "test_world",
+      "setting": "canal"
+    },
+    {
+      "fox": "frost",
+      "prop": "creel",
+      "split": "test_fox",
+      "setting": "mountains"
+    },
+    {
+      "fox": "frost",
+      "prop": "creel",
+      "split": "test_fox",
+      "setting": "cherry grove"
+    },
+    {
+      "fox": "frost",
+      "prop": "creel",
+      "split": "test_fox",
+      "setting": "city"
+    },
+    {
+      "fox": "frost",
+      "prop": "creel",
+      "split": "test_fox",
+      "setting": "sea cliffs"
+    },
+    {
+      "fox": "frost",
+      "prop": "creel",
+      "split": "test_fox",
+      "setting": "cherry pond"
+    },
+    {
+      "fox": "frost",
+      "prop": "creel",
+      "split": "test_fox",
+      "setting": "pine lake"
+    },
+    {
+      "fox": "frost",
+      "prop": "creel",
+      "split": "test_fox",
+      "setting": "harbor"
+    },
+    {
+      "fox": "frost",
+      "prop": "creel",
+      "split": "test_world",
+      "setting": "canal"
+    },
+    {
+      "fox": "frost",
+      "prop": "stool",
+      "split": "test_fox",
+      "setting": "mountains"
+    },
+    {
+      "fox": "frost",
+      "prop": "stool",
+      "split": "test_fox",
+      "setting": "cherry grove"
+    },
+    {
+      "fox": "frost",
+      "prop": "stool",
+      "split": "test_fox",
+      "setting": "city"
+    },
+    {
+      "fox": "frost",
+      "prop": "stool",
+      "split": "test_fox",
+      "setting": "sea cliffs"
+    },
+    {
+      "fox": "frost",
+      "prop": "stool",
+      "split": "test_fox",
+      "setting": "cherry pond"
+    },
+    {
+      "fox": "frost",
+      "prop": "stool",
+      "split": "test_fox",
+      "setting": "pine lake"
+    },
+    {
+      "fox": "frost",
+      "prop": "stool",
+      "split": "test_fox",
+      "setting": "harbor"
+    },
+    {
+      "fox": "frost",
+      "prop": "stool",
+      "split": "test_world",
+      "setting": "canal"
+    },
+    {
+      "fox": "frost",
+      "prop": "raft",
+      "split": "test_both",
+      "setting": "mountains"
+    },
+    {
+      "fox": "frost",
+      "prop": "raft",
+      "split": "test_both",
+      "setting": "cherry grove"
+    },
+    {
+      "fox": "frost",
+      "prop": "raft",
+      "split": "test_both",
+      "setting": "city"
+    },
+    {
+      "fox": "frost",
+      "prop": "raft",
+      "split": "test_both",
+      "setting": "sea cliffs"
+    },
+    {
+      "fox": "frost",
+      "prop": "raft",
+      "split": "test_both",
+      "setting": "cherry pond"
+    },
+    {
+      "fox": "frost",
+      "prop": "raft",
+      "split": "test_both",
+      "setting": "pine lake"
+    },
+    {
+      "fox": "frost",
+      "prop": "raft",
+      "split": "test_both",
+      "setting": "harbor"
+    },
+    {
+      "fox": "frost",
+      "prop": "raft",
+      "split": "test_world",
+      "setting": "canal"
+    },
+    {
+      "fox": "frost",
+      "prop": "lantern",
+      "split": "test_both",
+      "setting": "mountains"
+    },
+    {
+      "fox": "frost",
+      "prop": "lantern",
+      "split": "test_both",
+      "setting": "cherry grove"
+    },
+    {
+      "fox": "frost",
+      "prop": "lantern",
+      "split": "test_both",
+      "setting": "city"
+    },
+    {
+      "fox": "frost",
+      "prop": "lantern",
+      "split": "test_both",
+      "setting": "sea cliffs"
+    },
+    {
+      "fox": "frost",
+      "prop": "lantern",
+      "split": "test_both",
+      "setting": "cherry pond"
+    },
+    {
+      "fox": "frost",
+      "prop": "lantern",
+      "split": "test_both",
+      "setting": "pine lake"
+    },
+    {
+      "fox": "frost",
+      "prop": "lantern",
+      "split": "test_both",
+      "setting": "harbor"
+    },
+    {
+      "fox": "frost",
+      "prop": "lantern",
+      "split": "test_world",
+      "setting": "canal"
+    },
+    {
+      "fox": "kit",
+      "prop": "jetty",
+      "split": "test_fox",
+      "setting": "mountains"
+    },
+    {
+      "fox": "kit",
+      "prop": "jetty",
+      "split": "test_fox",
+      "setting": "cherry grove"
+    },
+    {
+      "fox": "kit",
+      "prop": "jetty",
+      "split": "test_fox",
+      "setting": "city"
+    },
+    {
+      "fox": "kit",
+      "prop": "jetty",
+      "split": "test_fox",
+      "setting": "sea cliffs"
+    },
+    {
+      "fox": "kit",
+      "prop": "jetty",
+      "split": "test_fox",
+      "setting": "cherry pond"
+    },
+    {
+      "fox": "kit",
+      "prop": "jetty",
+      "split": "test_fox",
+      "setting": "pine lake"
+    },
+    {
+      "fox": "kit",
+      "prop": "jetty",
+      "split": "test_fox",
+      "setting": "harbor"
+    },
+    {
+      "fox": "kit",
+      "prop": "jetty",
+      "split": "test_world",
+      "setting": "canal"
+    },
+    {
+      "fox": "kit",
+      "prop": "skiff",
+      "split": "test_fox",
+      "setting": "mountains"
+    },
+    {
+      "fox": "kit",
+      "prop": "skiff",
+      "split": "test_fox",
+      "setting": "cherry grove"
+    },
+    {
+      "fox": "kit",
+      "prop": "skiff",
+      "split": "test_fox",
+      "setting": "city"
+    },
+    {
+      "fox": "kit",
+      "prop": "skiff",
+      "split": "test_fox",
+      "setting": "sea cliffs"
+    },
+    {
+      "fox": "kit",
+      "prop": "skiff",
+      "split": "test_fox",
+      "setting": "cherry pond"
+    },
+    {
+      "fox": "kit",
+      "prop": "skiff",
+      "split": "test_fox",
+      "setting": "pine lake"
+    },
+    {
+      "fox": "kit",
+      "prop": "skiff",
+      "split": "test_fox",
+      "setting": "harbor"
+    },
+    {
+      "fox": "kit",
+      "prop": "skiff",
+      "split": "test_world",
+      "setting": "canal"
+    },
+    {
+      "fox": "kit",
+      "prop": "creel",
+      "split": "test_fox",
+      "setting": "mountains"
+    },
+    {
+      "fox": "kit",
+      "prop": "creel",
+      "split": "test_fox",
+      "setting": "cherry grove"
+    },
+    {
+      "fox": "kit",
+      "prop": "creel",
+      "split": "test_fox",
+      "setting": "city"
+    },
+    {
+      "fox": "kit",
+      "prop": "creel",
+      "split": "test_fox",
+      "setting": "sea cliffs"
+    },
+    {
+      "fox": "kit",
+      "prop": "creel",
+      "split": "test_fox",
+      "setting": "cherry pond"
+    },
+    {
+      "fox": "kit",
+      "prop": "creel",
+      "split": "test_fox",
+      "setting": "pine lake"
+    },
+    {
+      "fox": "kit",
+      "prop": "creel",
+      "split": "test_fox",
+      "setting": "harbor"
+    },
+    {
+      "fox": "kit",
+      "prop": "creel",
+      "split": "test_world",
+      "setting": "canal"
+    },
+    {
+      "fox": "kit",
+      "prop": "stool",
+      "split": "test_fox",
+      "setting": "mountains"
+    },
+    {
+      "fox": "kit",
+      "prop": "stool",
+      "split": "test_fox",
+      "setting": "cherry grove"
+    },
+    {
+      "fox": "kit",
+      "prop": "stool",
+      "split": "test_fox",
+      "setting": "city"
+    },
+    {
+      "fox": "kit",
+      "prop": "stool",
+      "split": "test_fox",
+      "setting": "sea cliffs"
+    },
+    {
+      "fox": "kit",
+      "prop": "stool",
+      "split": "test_fox",
+      "setting": "cherry pond"
+    },
+    {
+      "fox": "kit",
+      "prop": "stool",
+      "split": "test_fox",
+      "setting": "pine lake"
+    },
+    {
+      "fox": "kit",
+      "prop": "stool",
+      "split": "test_fox",
+      "setting": "harbor"
+    },
+    {
+      "fox": "kit",
+      "prop": "stool",
+      "split": "test_world",
+      "setting": "canal"
+    },
+    {
+      "fox": "kit",
+      "prop": "raft",
+      "split": "test_both",
+      "setting": "mountains"
+    },
+    {
+      "fox": "kit",
+      "prop": "raft",
+      "split": "test_both",
+      "setting": "cherry grove"
+    },
+    {
+      "fox": "kit",
+      "prop": "raft",
+      "split": "test_both",
+      "setting": "city"
+    },
+    {
+      "fox": "kit",
+      "prop": "raft",
+      "split": "test_both",
+      "setting": "sea cliffs"
+    },
+    {
+      "fox": "kit",
+      "prop": "raft",
+      "split": "test_both",
+      "setting": "cherry pond"
+    },
+    {
+      "fox": "kit",
+      "prop": "raft",
+      "split": "test_both",
+      "setting": "pine lake"
+    },
+    {
+      "fox": "kit",
+      "prop": "raft",
+      "split": "test_both",
+      "setting": "harbor"
+    },
+    {
+      "fox": "kit",
+      "prop": "raft",
+      "split": "test_world",
+      "setting": "canal"
+    },
+    {
+      "fox": "kit",
+      "prop": "lantern",
+      "split": "test_both",
+      "setting": "mountains"
+    },
+    {
+      "fox": "kit",
+      "prop": "lantern",
+      "split": "test_both",
+      "setting": "cherry grove"
+    },
+    {
+      "fox": "kit",
+      "prop": "lantern",
+      "split": "test_both",
+      "setting": "city"
+    },
+    {
+      "fox": "kit",
+      "prop": "lantern",
+      "split": "test_both",
+      "setting": "sea cliffs"
+    },
+    {
+      "fox": "kit",
+      "prop": "lantern",
+      "split": "test_both",
+      "setting": "cherry pond"
+    },
+    {
+      "fox": "kit",
+      "prop": "lantern",
+      "split": "test_both",
+      "setting": "pine lake"
+    },
+    {
+      "fox": "kit",
+      "prop": "lantern",
+      "split": "test_both",
+      "setting": "harbor"
+    },
+    {
+      "fox": "kit",
+      "prop": "lantern",
+      "split": "test_world",
+      "setting": "canal"
+    }
+  ]
+}

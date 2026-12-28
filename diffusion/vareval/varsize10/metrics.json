@@ -1,0 +1,2065 @@
+{
+  "panel": "1fd043cbca2bf7ad537254b6b60c57be4ef4240e0f53bcbd3f18d5f89baaeb8a",
+  "source": "90f1354463abbf1ef278e0e4d37c100844c1ba64d677001bca10f691bf995b36",
+  "samplesPerPrompt": 16,
+  "pairsPerPrompt": 120,
+  "frame": "numerical and native TTF verified",
+  "maskType": "mixed centroids and foreground field",
+  "thresholds": [
+    0.85,
+    0.9,
+    0.95
+  ],
+  "summary": {
+    "robot": {
+      "controlLabels": {
+        "view": [
+          "profile"
+        ],
+        "facing": [
+          "left"
+        ],
+        "design": [
+          "arc",
+          "gauge",
+          "harbor"
+        ],
+        "profile": null,
+        "gesture": [
+          "tucked",
+          "upright"
+        ],
+        "pose": [
+          "riding"
+        ],
+        "bike": null,
+        "bikeDesign": null,
+        "vehicleDesign": null
+      },
+      "backgroundViews": [
+        "profile"
+      ],
+      "foregroundRows": 10,
+      "backgroundRows": 2,
+      "anchors": {
+        "farElbow": {
+          "unique": 6,
+          "range": [
+            5,
+            0
+          ],
+          "minimum": [
+            32,
+            30
+          ],
+          "maximum": [
+            37,
+            30
+          ]
+        },
+        "farFoot": {
+          "unique": 1,
+          "range": [
+            0,
+            0
+          ],
+          "minimum": [
+            39,
+            48
+          ],
+          "maximum": [
+            39,
+            48
+          ]
+        },
+        "farGrip": {
+          "unique": 8,
+          "range": [
+            4,
+            2
+          ],
+          "minimum": [
+            28,
+            26
+          ],
+          "maximum": [
+            32,
+            28
+          ]
+        },
+        "frontAxle": {
+          "unique": 1,
+          "range": [
+            0,
+            0
+          ],
+          "minimum": [
+            27,
+            50
+          ],
+          "maximum": [
+            27,
+            50
+          ]
+        },
+        "handlebar": {
+          "unique": 8,
+          "range": [
+            4,
+            2
+          ],
+          "minimum": [
+            32,
+            27
+          ],
+          "maximum": [
+            36,
+            29
+          ]
+        },
+        "hip": {
+          "unique": 1,
+          "range": [
+            0,
+            0
+          ],
+          "minimum": [
+            52,
+            38
+          ],
+          "maximum": [
+            52,
+            38
+          ]
+        },
+        "nearElbow": {
+          "unique": 6,
+          "range": [
+            5,
+            0
+          ],
+          "minimum": [
+            45,
+            30
+          ],
+          "maximum": [
+            50,
+            30
+          ]
+        },
+        "nearFoot": {
+          "unique": 5,
+          "range": [
+            4,
+            0
+          ],
+          "minimum": [
+            47,
+            50
+          ],
+          "maximum": [
+            51,
+            50
+          ]
+        },
+        "nearGrip": {
+          "unique": 8,
+          "range": [
+            4,
+            2
+          ],
+          "minimum": [
+            36,
+            29
+          ],
+          "maximum": [
+            40,
+            31
+          ]
+        },
+        "neck": {
+          "unique": 6,
+          "range": [
+            5,
+            0
+          ],
+          "minimum": [
+            43,
+            26
+          ],
+          "maximum": [
+            48,
+            26
+          ]
+        }
+      },
+      "unique": {
+        "pixels": 16,
+        "actorAtFixedNoiseAndWorld": 10,
+        "worldAtFixedNoise": 2,
+        "visibleCounterfactualMasks": 16,
+        "actorMasks": 10,
+        "visibleBackgroundMasks": 10,
+        "actorEdges": 10
+      },
+      "noise": {
+        "changedPixelsAtFixedLayout": {
+          "mean": 0.053071,
+          "median": 0.052877,
+          "min": 0.043416,
+          "max": 0.059692
+        },
+        "resampleAtEveryLayout": {
+          "mean": 0.04792,
+          "median": 0.048035,
+          "min": 0.040527,
+          "max": 0.056071
+        },
+        "resampleEdgeF1": {
+          "mean": 0.9786,
+          "median": 0.976366,
+          "min": 0.971919,
+          "max": 0.98773
+        }
+      },
+      "geometry": {
+        "fieldAreaFraction": {
+          "mean": 0.384054,
+          "median": 0.385539,
+          "min": 0.372599,
+          "max": 0.399007
+        },
+        "centroidRangePixels": [
+          1.85,
+          3.6
+        ],
+        "renderedChangeArea": {
+          "mean": 0.366371,
+          "median": 0.367188,
+          "min": 0.346883,
+          "max": 0.381632
+        },
+        "overlapWithRenderedChange": {
+          "mean": 0.914321,
+          "median": 0.913258,
+          "min": 0.889572,
+          "max": 0.935237
+        }
+      },
+      "nearDuplicates": {
+        "0.85": {
+          "pairs": 120,
+          "of": 120,
+          "maxSeparated": 1,
+          "exampleSeeds": [
+            0
+          ]
+        },
+        "0.90": {
+          "pairs": 89,
+          "of": 120,
+          "maxSeparated": 2,
+          "exampleSeeds": [
+            0,
+            2
+          ]
+        },
+        "0.95": {
+          "pairs": 16,
+          "of": 120,
+          "maxSeparated": 6,
+          "exampleSeeds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            8
+          ]
+        }
+      },
+      "acrossForegroundRows": {
+        "maskIoU": {
+          "mean": 0.924637,
+          "median": 0.926842,
+          "min": 0.877771,
+          "max": 0.987419
+        },
+        "edgeF1": {
+          "mean": 0.917136,
+          "median": 0.915791,
+          "min": 0.878273,
+          "max": 0.976419
+        },
+        "pixelChange": {
+          "mean": 0.154943,
+          "median": 0.159383,
+          "min": 0.085042,
+          "max": 0.188761
+        }
+      },
+      "acrossBackgroundRows": {
+        "pairs": 60,
+        "worldOnlyEdgeF1": {
+          "mean": 0.543443,
+          "median": 0.543443,
+          "min": 0.543443,
+          "max": 0.543443
+        },
+        "worldOnlyChange": {
+          "mean": 0.36202,
+          "median": 0.36202,
+          "min": 0.36202,
+          "max": 0.36202
+        },
+        "withActorChange": {
+          "mean": 0.230143,
+          "median": 0.230143,
+          "min": 0.230143,
+          "max": 0.230143
+        }
+      },
+      "bikeBand": {
+        "startY": 76,
+        "uniqueLowerMasks": 7,
+        "nearDuplicates": {
+          "0.85": {
+            "pairs": 120,
+            "of": 120,
+            "maxSeparated": 1,
+            "exampleSeeds": [
+              0
+            ]
+          },
+          "0.90": {
+            "pairs": 120,
+            "of": 120,
+            "maxSeparated": 1,
+            "exampleSeeds": [
+              0
+            ]
+          },
+          "0.95": {
+            "pairs": 120,
+            "of": 120,
+            "maxSeparated": 1,
+            "exampleSeeds": [
+              0
+            ]
+          }
+        },
+        "lowerAtDistinctActorRows": {
+          "maskIoU": {
+            "mean": 0.997835,
+            "median": 0.99805,
+            "min": 0.995131,
+            "max": 1.0
+          },
+          "edgeF1": {
+            "mean": 0.990483,
+            "median": 0.990053,
+            "min": 0.983429,
+            "max": 0.999211
+          }
+        },
+        "upperAtDistinctActorRows": {
+          "maskIoU": {
+            "mean": 0.845441,
+            "median": 0.849231,
+            "min": 0.754872,
+            "max": 0.972249
+          },
+          "edgeF1": {
+            "mean": 0.823844,
+            "median": 0.81881,
+            "min": 0.738234,
+            "max": 0.946244
+          }
+        }
+      },
+      "pairs": {
+        "actorIoU": {
+          "mean": 0.928405,
+          "median": 0.927013,
+          "min": 0.877771,
+          "max": 1.0
+        },
+        "backgroundVisibleIoU": {
+          "mean": 0.954563,
+          "median": 0.953564,
+          "min": 0.921373,
+          "max": 1.0
+        },
+        "centeredActorIoU": {
+          "mean": 0.895937,
+          "median": 0.897824,
+          "min": 0.805749,
+          "max": 1.0
+        },
+        "visibleCounterfactualIoU": {
+          "mean": 0.854272,
+          "median": 0.853274,
+          "min": 0.756679,
+          "max": 0.92945
+        },
+        "actorEdgeF1": {
+          "mean": 0.921279,
+          "median": 0.918089,
+          "min": 0.878273,
+          "max": 1.0
+        },
+        "worldEdgeF1": {
+          "mean": 0.771722,
+          "median": 0.771722,
+          "min": 0.543443,
+          "max": 1.0
+        },
+        "fullEdgeF1": {
+          "mean": 0.877755,
+          "median": 0.885324,
+          "min": 0.782262,
+          "max": 0.966137
+        },
+        "natural": {
+          "mean": 0.276657,
+          "median": 0.227783,
+          "min": 0.133423,
+          "max": 0.403809
+        },
+        "fixedNoise": {
+          "mean": 0.25621,
+          "median": 0.20577,
+          "min": 0.085042,
+          "max": 0.404093
+        },
+        "noiseOnly": {
+          "mean": 0.053071,
+          "median": 0.052877,
+          "min": 0.043416,
+          "max": 0.059692
+        },
+        "actorOnly": {
+          "mean": 0.147195,
+          "median": 0.157491,
+          "min": 0.0,
+          "max": 0.188761
+        },
+        "worldOnly": {
+          "mean": 0.115072,
+          "median": 0.115072,
+          "min": 0.0,
+          "max": 0.230143
+        },
+        "emptyWorld": {
+          "mean": 0.18101,
+          "median": 0.18101,
+          "min": 0.0,
+          "max": 0.36202
+        },
+        "lowerMaskIoU": {
+          "mean": 0.997943,
+          "median": 0.998245,
+          "min": 0.995131,
+          "max": 1.0
+        },
+        "lowerEdgeF1": {
+          "mean": 0.990959,
+          "median": 0.990205,
+          "min": 0.983429,
+          "max": 1.0
+        },
+        "upperMaskIoU": {
+          "mean": 0.853169,
+          "median": 0.850099,
+          "min": 0.754872,
+          "max": 1.0
+        },
+        "upperEdgeF1": {
+          "mean": 0.832652,
+          "median": 0.825858,
+          "min": 0.738234,
+          "max": 1.0
+        }
+      },
+      "sameBackground": {
+        "pairs": 60,
+        "fullChange": {
+          "mean": 0.193507,
+          "median": 0.200033,
+          "min": 0.133423,
+          "max": 0.225342
+        },
+        "actorIoU": {
+          "mean": 0.924179,
+          "median": 0.926714,
+          "min": 0.877771,
+          "max": 0.987419
+        }
+      }
+    },
+    "rabbit": {
+      "controlLabels": {
+        "view": [
+          "profile"
+        ],
+        "facing": [
+          "left"
+        ],
+        "design": [
+          "brush",
+          "dune",
+          "russet"
+        ],
+        "profile": [
+          "harespring",
+          "lop",
+          "velvet"
+        ],
+        "gesture": [
+          "tucked",
+          "upright"
+        ],
+        "pose": [
+          "riding"
+        ],
+        "bike": null,
+        "bikeDesign": null,
+        "vehicleDesign": null
+      },
+      "backgroundViews": [
+        "profile"
+      ],
+      "foregroundRows": 10,
+      "backgroundRows": 2,
+      "anchors": {
+        "farElbow": {
+          "unique": 6,
+          "range": [
+            5,
+            0
+          ],
+          "minimum": [
+            32,
+            30
+          ],
+          "maximum": [
+            37,
+            30
+          ]
+        },
+        "farFoot": {
+          "unique": 1,
+          "range": [
+            0,
+            0
+          ],
+          "minimum": [
+            39,
+            48
+          ],
+          "maximum": [
+            39,
+            48
+          ]
+        },
+        "farGrip": {
+          "unique": 8,
+          "range": [
+            4,
+            2
+          ],
+          "minimum": [
+            28,
+            26
+          ],
+          "maximum": [
+            32,
+            28
+          ]
+        },
+        "frontAxle": {
+          "unique": 1,
+          "range": [
+            0,
+            0
+          ],
+          "minimum": [
+            27,
+            50
+          ],
+          "maximum": [
+            27,
+            50
+          ]
+        },
+        "handlebar": {
+          "unique": 8,
+          "range": [
+            4,
+            2
+          ],
+          "minimum": [
+            32,
+            27
+          ],
+          "maximum": [
+            36,
+            29
+          ]
+        },
+        "hip": {
+          "unique": 1,
+          "range": [
+            0,
+            0
+          ],
+          "minimum": [
+            52,
+            38
+          ],
+          "maximum": [
+            52,
+            38
+          ]
+        },
+        "nearElbow": {
+          "unique": 6,
+          "range": [
+            5,
+            0
+          ],
+          "minimum": [
+            45,
+            30
+          ],
+          "maximum": [
+            50,
+            30
+          ]
+        },
+        "nearFoot": {
+          "unique": 5,
+          "range": [
+            4,
+            0
+          ],
+          "minimum": [
+            47,
+            50
+          ],
+          "maximum": [
+            51,
+            50
+          ]
+        },
+        "nearGrip": {
+          "unique": 8,
+          "range": [
+            4,
+            2
+          ],
+          "minimum": [
+            36,
+            29
+          ],
+          "maximum": [
+            40,
+            31
+          ]
+        },
+        "neck": {
+          "unique": 6,
+          "range": [
+            5,
+            0
+          ],
+          "minimum": [
+            43,
+            26
+          ],
+          "maximum": [
+            48,
+            26
+          ]
+        }
+      },
+      "unique": {
+        "pixels": 16,
+        "actorAtFixedNoiseAndWorld": 10,
+        "worldAtFixedNoise": 2,
+        "visibleCounterfactualMasks": 16,
+        "actorMasks": 10,
+        "visibleBackgroundMasks": 10,
+        "actorEdges": 10
+      },
+      "noise": {
+        "changedPixelsAtFixedLayout": {
+          "mean": 0.054408,
+          "median": 0.054342,
+          "min": 0.045166,
+          "max": 0.061401
+        },
+        "resampleAtEveryLayout": {
+          "mean": 0.04833,
+          "median": 0.049642,
+          "min": 0.04069,
+          "max": 0.055705
+        },
+        "resampleEdgeF1": {
+          "mean": 0.978378,
+          "median": 0.975263,
+          "min": 0.971768,
+          "max": 0.988451
+        }
+      },
+      "geometry": {
+        "fieldAreaFraction": {
+          "mean": 0.385714,
+          "median": 0.383911,
+          "min": 0.37443,
+          "max": 0.394043
+        },
+        "centroidRangePixels": [
+          2.14,
+          3.55
+        ],
+        "renderedChangeArea": {
+          "mean": 0.362376,
+          "median": 0.36145,
+          "min": 0.341797,
+          "max": 0.379272
+        },
+        "overlapWithRenderedChange": {
+          "mean": 0.897298,
+          "median": 0.895175,
+          "min": 0.868379,
+          "max": 0.91811
+        }
+      },
+      "nearDuplicates": {
+        "0.85": {
+          "pairs": 120,
+          "of": 120,
+          "maxSeparated": 1,
+          "exampleSeeds": [
+            0
+          ]
+        },
+        "0.90": {
+          "pairs": 72,
+          "of": 120,
+          "maxSeparated": 3,
+          "exampleSeeds": [
+            0,
+            2,
+            4
+          ]
+        },
+        "0.95": {
+          "pairs": 8,
+          "of": 120,
+          "maxSeparated": 9,
+          "exampleSeeds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      },
+      "acrossForegroundRows": {
+        "maskIoU": {
+          "mean": 0.907244,
+          "median": 0.902286,
+          "min": 0.862509,
+          "max": 0.979448
+        },
+        "edgeF1": {
+          "mean": 0.920685,
+          "median": 0.917881,
+          "min": 0.885998,
+          "max": 0.966394
+        },
+        "pixelChange": {
+          "mean": 0.156692,
+          "median": 0.165324,
+          "min": 0.094442,
+          "max": 0.187297
+        }
+      },
+      "acrossBackgroundRows": {
+        "pairs": 60,
+        "worldOnlyEdgeF1": {
+          "mean": 0.543443,
+          "median": 0.543443,
+          "min": 0.543443,
+          "max": 0.543443
+        },
+        "worldOnlyChange": {
+          "mean": 0.36202,
+          "median": 0.36202,
+          "min": 0.36202,
+          "max": 0.36202
+        },
+        "withActorChange": {
+          "mean": 0.233805,
+          "median": 0.233805,
+          "min": 0.233805,
+          "max": 0.233805
+        }
+      },
+      "bikeBand": {
+        "startY": 76,
+        "uniqueLowerMasks": 7,
+        "nearDuplicates": {
+          "0.85": {
+            "pairs": 120,
+            "of": 120,
+            "maxSeparated": 1,
+            "exampleSeeds": [
+              0
+            ]
+          },
+          "0.90": {
+            "pairs": 120,
+            "of": 120,
+            "maxSeparated": 1,
+            "exampleSeeds": [
+              0
+            ]
+          },
+          "0.95": {
+            "pairs": 120,
+            "of": 120,
+            "maxSeparated": 1,
+            "exampleSeeds": [
+              0
+            ]
+          }
+        },
+        "lowerAtDistinctActorRows": {
+          "maskIoU": {
+            "mean": 0.997646,
+            "median": 0.998046,
+            "min": 0.994548,
+            "max": 1.0
+          },
+          "edgeF1": {
+            "mean": 0.991918,
+            "median": 0.991966,
+            "min": 0.983283,
+            "max": 0.999202
+          }
+        },
+        "upperAtDistinctActorRows": {
+          "maskIoU": {
+            "mean": 0.811606,
+            "median": 0.801107,
+            "min": 0.723792,
+            "max": 0.955906
+          },
+          "edgeF1": {
+            "mean": 0.832256,
+            "median": 0.824919,
+            "min": 0.75996,
+            "max": 0.924106
+          }
+        }
+      },
+      "pairs": {
+        "actorIoU": {
+          "mean": 0.911882,
+          "median": 0.902386,
+          "min": 0.862509,
+          "max": 1.0
+        },
+        "backgroundVisibleIoU": {
+          "mean": 0.943593,
+          "median": 0.936985,
+          "min": 0.91224,
+          "max": 1.0
+        },
+        "centeredActorIoU": {
+          "mean": 0.87581,
+          "median": 0.867492,
+          "min": 0.796282,
+          "max": 1.0
+        },
+        "visibleCounterfactualIoU": {
+          "mean": 0.822275,
+          "median": 0.819724,
+          "min": 0.738697,
+          "max": 0.921959
+        },
+        "actorEdgeF1": {
+          "mean": 0.924651,
+          "median": 0.917956,
+          "min": 0.885998,
+          "max": 1.0
+        },
+        "worldEdgeF1": {
+          "mean": 0.771722,
+          "median": 0.771722,
+          "min": 0.543443,
+          "max": 1.0
+        },
+        "fullEdgeF1": {
+          "mean": 0.87878,
+          "median": 0.885706,
+          "min": 0.793509,
+          "max": 0.970039
+        },
+        "natural": {
+          "mean": 0.279109,
+          "median": 0.229431,
+          "min": 0.133586,
+          "max": 0.403239
+        },
+        "fixedNoise": {
+          "mean": 0.258775,
+          "median": 0.207621,
+          "min": 0.094442,
+          "max": 0.404622
+        },
+        "noiseOnly": {
+          "mean": 0.054408,
+          "median": 0.054342,
+          "min": 0.045166,
+          "max": 0.061401
+        },
+        "actorOnly": {
+          "mean": 0.148858,
+          "median": 0.163798,
+          "min": 0.0,
+          "max": 0.187297
+        },
+        "worldOnly": {
+          "mean": 0.116903,
+          "median": 0.116903,
+          "min": 0.0,
+          "max": 0.233805
+        },
+        "emptyWorld": {
+          "mean": 0.18101,
+          "median": 0.18101,
+          "min": 0.0,
+          "max": 0.36202
+        },
+        "lowerMaskIoU": {
+          "mean": 0.997764,
+          "median": 0.998146,
+          "min": 0.994548,
+          "max": 1.0
+        },
+        "lowerEdgeF1": {
+          "mean": 0.992322,
+          "median": 0.992286,
+          "min": 0.983283,
+          "max": 1.0
+        },
+        "upperMaskIoU": {
+          "mean": 0.821025,
+          "median": 0.805243,
+          "min": 0.723792,
+          "max": 1.0
+        },
+        "upperEdgeF1": {
+          "mean": 0.840643,
+          "median": 0.828525,
+          "min": 0.75996,
+          "max": 1.0
+        }
+      },
+      "sameBackground": {
+        "pairs": 60,
+        "fullChange": {
+          "mean": 0.195949,
+          "median": 0.204142,
+          "min": 0.133586,
+          "max": 0.22758
+        },
+        "actorIoU": {
+          "mean": 0.906541,
+          "median": 0.902017,
+          "min": 0.862509,
+          "max": 0.979448
+        }
+      }
+    },
+    "fox": {
+      "controlLabels": {
+        "view": [
+          "profile"
+        ],
+        "facing": [
+          "left"
+        ],
+        "design": [
+          "brush",
+          "dune",
+          "russet"
+        ],
+        "profile": null,
+        "gesture": [
+          "lifting",
+          "waiting"
+        ],
+        "pose": [
+          "seated"
+        ],
+        "bike": null,
+        "bikeDesign": null,
+        "vehicleDesign": null
+      },
+      "backgroundViews": null,
+      "foregroundRows": 10,
+      "backgroundRows": 2,
+      "anchors": {
+        "farElbow": {
+          "unique": 8,
+          "range": [
+            4,
+            2
+          ],
+          "minimum": [
+            48,
+            35
+          ],
+          "maximum": [
+            52,
+            37
+          ]
+        },
+        "farFoot": {
+          "unique": 3,
+          "range": [
+            2,
+            0
+          ],
+          "minimum": [
+            47,
+            52
+          ],
+          "maximum": [
+            49,
+            52
+          ]
+        },
+        "farGrip": {
+          "unique": 5,
+          "range": [
+            4,
+            4
+          ],
+          "minimum": [
+            41,
+            31
+          ],
+          "maximum": [
+            45,
+            35
+          ]
+        },
+        "float": {
+          "unique": 10,
+          "range": [
+            8,
+            7
+          ],
+          "minimum": [
+            15,
+            52
+          ],
+          "maximum": [
+            23,
+            59
+          ]
+        },
+        "hip": {
+          "unique": 1,
+          "range": [
+            0,
+            0
+          ],
+          "minimum": [
+            61,
+            41
+          ],
+          "maximum": [
+            61,
+            41
+          ]
+        },
+        "nearElbow": {
+          "unique": 8,
+          "range": [
+            4,
+            2
+          ],
+          "minimum": [
+            58,
+            35
+          ],
+          "maximum": [
+            62,
+            37
+          ]
+        },
+        "nearFoot": {
+          "unique": 5,
+          "range": [
+            4,
+            0
+          ],
+          "minimum": [
+            54,
+            56
+          ],
+          "maximum": [
+            58,
+            56
+          ]
+        },
+        "nearGrip": {
+          "unique": 5,
+          "range": [
+            4,
+            4
+          ],
+          "minimum": [
+            49,
+            35
+          ],
+          "maximum": [
+            53,
+            39
+          ]
+        },
+        "neck": {
+          "unique": 5,
+          "range": [
+            4,
+            0
+          ],
+          "minimum": [
+            57,
+            29
+          ],
+          "maximum": [
+            61,
+            29
+          ]
+        },
+        "rodTip": {
+          "unique": 10,
+          "range": [
+            11,
+            9
+          ],
+          "minimum": [
+            14,
+            14
+          ],
+          "maximum": [
+            25,
+            23
+          ]
+        }
+      },
+      "unique": {
+        "pixels": 16,
+        "actorAtFixedNoiseAndWorld": 10,
+        "worldAtFixedNoise": 2,
+        "visibleCounterfactualMasks": 16,
+        "actorMasks": 10,
+        "visibleBackgroundMasks": 10,
+        "actorEdges": 10
+      },
+      "noise": {
+        "changedPixelsAtFixedLayout": {
+          "mean": 0.081968,
+          "median": 0.081624,
+          "min": 0.071493,
+          "max": 0.092611
+        },
+        "resampleAtEveryLayout": {
+          "mean": 0.081085,
+          "median": 0.081604,
+          "min": 0.074504,
+          "max": 0.086426
+        },
+        "resampleEdgeF1": {
+          "mean": 0.956399,
+          "median": 0.956955,
+          "min": 0.953039,
+          "max": 0.958883
+        }
+      },
+      "geometry": {
+        "fieldAreaFraction": {
+          "mean": 0.255834,
+          "median": 0.259155,
+          "min": 0.241618,
+          "max": 0.272502
+        },
+        "centroidRangePixels": [
+          3.58,
+          5.35
+        ],
+        "renderedChangeArea": {
+          "mean": 0.256297,
+          "median": 0.258789,
+          "min": 0.241577,
+          "max": 0.273682
+        },
+        "overlapWithRenderedChange": {
+          "mean": 0.889726,
+          "median": 0.890181,
+          "min": 0.87847,
+          "max": 0.900075
+        }
+      },
+      "nearDuplicates": {
+        "0.85": {
+          "pairs": 6,
+          "of": 120,
+          "maxSeparated": 10,
+          "exampleSeeds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "0.90": {
+          "pairs": 6,
+          "of": 120,
+          "maxSeparated": 10,
+          "exampleSeeds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "0.95": {
+          "pairs": 6,
+          "of": 120,
+          "maxSeparated": 10,
+          "exampleSeeds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      },
+      "acrossForegroundRows": {
+        "maskIoU": {
+          "mean": 0.710638,
+          "median": 0.700387,
+          "min": 0.584798,
+          "max": 0.842936
+        },
+        "edgeF1": {
+          "mean": 0.776268,
+          "median": 0.771181,
+          "min": 0.672266,
+          "max": 0.91829
+        },
+        "pixelChange": {
+          "mean": 0.208375,
+          "median": 0.214152,
+          "min": 0.0896,
+          "max": 0.263184
+        }
+      },
+      "acrossBackgroundRows": {
+        "pairs": 60,
+        "worldOnlyEdgeF1": {
+          "mean": 0.598551,
+          "median": 0.598551,
+          "min": 0.598551,
+          "max": 0.598551
+        },
+        "worldOnlyChange": {
+          "mean": 0.388997,
+          "median": 0.388997,
+          "min": 0.388997,
+          "max": 0.388997
+        },
+        "withActorChange": {
+          "mean": 0.265788,
+          "median": 0.265788,
+          "min": 0.265788,
+          "max": 0.265788
+        }
+      },
+      "pairs": {
+        "actorIoU": {
+          "mean": 0.725106,
+          "median": 0.701616,
+          "min": 0.584798,
+          "max": 1.0
+        },
+        "backgroundVisibleIoU": {
+          "mean": 0.895108,
+          "median": 0.889066,
+          "min": 0.835455,
+          "max": 1.0
+        },
+        "centeredActorIoU": {
+          "mean": 0.722977,
+          "median": 0.708679,
+          "min": 0.590834,
+          "max": 1.0
+        },
+        "visibleCounterfactualIoU": {
+          "mean": 0.67812,
+          "median": 0.669779,
+          "min": 0.54161,
+          "max": 0.902164
+        },
+        "actorEdgeF1": {
+          "mean": 0.787455,
+          "median": 0.77128,
+          "min": 0.672266,
+          "max": 1.0
+        },
+        "worldEdgeF1": {
+          "mean": 0.799276,
+          "median": 0.799276,
+          "min": 0.598551,
+          "max": 1.0
+        },
+        "fullEdgeF1": {
+          "mean": 0.808538,
+          "median": 0.828578,
+          "min": 0.703675,
+          "max": 0.931823
+        },
+        "natural": {
+          "mean": 0.34719,
+          "median": 0.295369,
+          "min": 0.1545,
+          "max": 0.495402
+        },
+        "fixedNoise": {
+          "mean": 0.31823,
+          "median": 0.263774,
+          "min": 0.0896,
+          "max": 0.48641
+        },
+        "noiseOnly": {
+          "mean": 0.081968,
+          "median": 0.081624,
+          "min": 0.071493,
+          "max": 0.092611
+        },
+        "actorOnly": {
+          "mean": 0.197957,
+          "median": 0.209635,
+          "min": 0.0,
+          "max": 0.263184
+        },
+        "worldOnly": {
+          "mean": 0.132894,
+          "median": 0.132894,
+          "min": 0.0,
+          "max": 0.265788
+        },
+        "emptyWorld": {
+          "mean": 0.194499,
+          "median": 0.194499,
+          "min": 0.0,
+          "max": 0.388997
+        }
+      },
+      "sameBackground": {
+        "pairs": 60,
+        "fullChange": {
+          "mean": 0.265092,
+          "median": 0.268778,
+          "min": 0.1545,
+          "max": 0.318685
+        },
+        "actorIoU": {
+          "mean": 0.70964,
+          "median": 0.699489,
+          "min": 0.584798,
+          "max": 0.842936
+        }
+      }
+    },
+    "toad": {
+      "controlLabels": {
+        "view": [
+          "profile"
+        ],
+        "facing": [
+          "left"
+        ],
+        "design": [
+          "bark",
+          "glass",
+          "pond"
+        ],
+        "profile": null,
+        "gesture": [
+          "steering left",
+          "steering right"
+        ],
+        "pose": [
+          "seated"
+        ],
+        "bike": null,
+        "bikeDesign": null,
+        "vehicleDesign": null
+      },
+      "backgroundViews": [
+        "profile"
+      ],
+      "foregroundRows": 10,
+      "backgroundRows": 2,
+      "anchors": {
+        "farElbow": {
+          "unique": 8,
+          "range": [
+            4,
+            2
+          ],
+          "minimum": [
+            41,
+            35
+          ],
+          "maximum": [
+            45,
+            37
+          ]
+        },
+        "farFoot": {
+          "unique": 1,
+          "range": [
+            0,
+            0
+          ],
+          "minimum": [
+            38,
+            47
+          ],
+          "maximum": [
+            38,
+            47
+          ]
+        },
+        "farGrip": {
+          "unique": 10,
+          "range": [
+            4,
+            4
+          ],
+          "minimum": [
+            29,
+            29
+          ],
+          "maximum": [
+            33,
+            33
+          ]
+        },
+        "frontAxle": {
+          "unique": 1,
+          "range": [
+            0,
+            0
+          ],
+          "minimum": [
+            27,
+            51
+          ],
+          "maximum": [
+            27,
+            51
+          ]
+        },
+        "hip": {
+          "unique": 1,
+          "range": [
+            0,
+            0
+          ],
+          "minimum": [
+            55,
+            41
+          ],
+          "maximum": [
+            55,
+            41
+          ]
+        },
+        "nearElbow": {
+          "unique": 8,
+          "range": [
+            4,
+            2
+          ],
+          "minimum": [
+            51,
+            35
+          ],
+          "maximum": [
+            55,
+            37
+          ]
+        },
+        "nearFoot": {
+          "unique": 1,
+          "range": [
+            0,
+            0
+          ],
+          "minimum": [
+            47,
+            48
+          ],
+          "maximum": [
+            47,
+            48
+          ]
+        },
+        "nearGrip": {
+          "unique": 10,
+          "range": [
+            4,
+            4
+          ],
+          "minimum": [
+            39,
+            29
+          ],
+          "maximum": [
+            43,
+            33
+          ]
+        },
+        "neck": {
+          "unique": 5,
+          "range": [
+            4,
+            0
+          ],
+          "minimum": [
+            50,
+            29
+          ],
+          "maximum": [
+            54,
+            29
+          ]
+        },
+        "wheelHub": {
+          "unique": 5,
+          "range": [
+            4,
+            0
+          ],
+          "minimum": [
+            34,
+            31
+          ],
+          "maximum": [
+            38,
+            31
+          ]
+        }
+      },
+      "unique": {
+        "pixels": 16,
+        "actorAtFixedNoiseAndWorld": 10,
+        "worldAtFixedNoise": 2,
+        "visibleCounterfactualMasks": 16,
+        "actorMasks": 10,
+        "visibleBackgroundMasks": 10,
+        "actorEdges": 10
+      },
+      "noise": {
+        "changedPixelsAtFixedLayout": {
+          "mean": 0.083769,
+          "median": 0.084106,
+          "min": 0.071004,
+          "max": 0.092204
+        },
+        "resampleAtEveryLayout": {
+          "mean": 0.079768,
+          "median": 0.081502,
+          "min": 0.0684,
+          "max": 0.088501
+        },
+        "resampleEdgeF1": {
+          "mean": 0.969513,
+          "median": 0.96908,
+          "min": 0.96492,
+          "max": 0.976655
+        }
+      },
+      "geometry": {
+        "fieldAreaFraction": {
+          "mean": 0.410154,
+          "median": 0.408203,
+          "min": 0.400431,
+          "max": 0.423055
+        },
+        "centroidRangePixels": [
+          1.24,
+          2.74
+        ],
+        "renderedChangeArea": {
+          "mean": 0.376068,
+          "median": 0.384806,
+          "min": 0.32373,
+          "max": 0.400838
+        },
+        "overlapWithRenderedChange": {
+          "mean": 0.885652,
+          "median": 0.908356,
+          "min": 0.785772,
+          "max": 0.930223
+        }
+      },
+      "nearDuplicates": {
+        "0.85": {
+          "pairs": 120,
+          "of": 120,
+          "maxSeparated": 1,
+          "exampleSeeds": [
+            0
+          ]
+        },
+        "0.90": {
+          "pairs": 120,
+          "of": 120,
+          "maxSeparated": 1,
+          "exampleSeeds": [
+            0
+          ]
+        },
+        "0.95": {
+          "pairs": 40,
+          "of": 120,
+          "maxSeparated": 4,
+          "exampleSeeds": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "acrossForegroundRows": {
+        "maskIoU": {
+          "mean": 0.957853,
+          "median": 0.957938,
+          "min": 0.91744,
+          "max": 0.999402
+        },
+        "edgeF1": {
+          "mean": 0.940072,
+          "median": 0.936368,
+          "min": 0.910341,
+          "max": 0.985441
+        },
+        "pixelChange": {
+          "mean": 0.195462,
+          "median": 0.213501,
+          "min": 0.081584,
+          "max": 0.246745
+        }
+      },
+      "acrossBackgroundRows": {
+        "pairs": 60,
+        "worldOnlyEdgeF1": {
+          "mean": 0.643891,
+          "median": 0.643891,
+          "min": 0.643891,
+          "max": 0.643891
+        },
+        "worldOnlyChange": {
+          "mean": 0.436117,
+          "median": 0.436117,
+          "min": 0.436117,
+          "max": 0.436117
+        },
+        "withActorChange": {
+          "mean": 0.268229,
+          "median": 0.268229,
+          "min": 0.268229,
+          "max": 0.268229
+        }
+      },
+      "pairs": {
+        "actorIoU": {
+          "mean": 0.95996,
+          "median": 0.959626,
+          "min": 0.91744,
+          "max": 1.0
+        },
+        "backgroundVisibleIoU": {
+          "mean": 0.97189,
+          "median": 0.971236,
+          "min": 0.942413,
+          "max": 1.0
+        },
+        "centeredActorIoU": {
+          "mean": 0.93526,
+          "median": 0.936325,
+          "min": 0.877749,
+          "max": 1.0
+        },
+        "visibleCounterfactualIoU": {
+          "mean": 0.852057,
+          "median": 0.861709,
+          "min": 0.733405,
+          "max": 0.960608
+        },
+        "actorEdgeF1": {
+          "mean": 0.943069,
+          "median": 0.936409,
+          "min": 0.910341,
+          "max": 1.0
+        },
+        "worldEdgeF1": {
+          "mean": 0.821945,
+          "median": 0.821945,
+          "min": 0.643891,
+          "max": 1.0
+        },
+        "fullEdgeF1": {
+          "mean": 0.88827,
+          "median": 0.894374,
+          "min": 0.817711,
+          "max": 0.961564
+        },
+        "natural": {
+          "mean": 0.353956,
+          "median": 0.307027,
+          "min": 0.148397,
+          "max": 0.510417
+        },
+        "fixedNoise": {
+          "mean": 0.317507,
+          "median": 0.254964,
+          "min": 0.081584,
+          "max": 0.509888
+        },
+        "noiseOnly": {
+          "mean": 0.083769,
+          "median": 0.084106,
+          "min": 0.071004,
+          "max": 0.092204
+        },
+        "actorOnly": {
+          "mean": 0.185689,
+          "median": 0.213298,
+          "min": 0.0,
+          "max": 0.246745
+        },
+        "worldOnly": {
+          "mean": 0.134115,
+          "median": 0.134115,
+          "min": 0.0,
+          "max": 0.268229
+        },
+        "emptyWorld": {
+          "mean": 0.218058,
+          "median": 0.218058,
+          "min": 0.0,
+          "max": 0.436117
+        }
+      },
+      "sameBackground": {
+        "pairs": 60,
+        "fullChange": {
+          "mean": 0.264855,
+          "median": 0.282145,
+          "min": 0.148397,
+          "max": 0.322103
+        },
+        "actorIoU": {
+          "mean": 0.958136,
+          "median": 0.958226,
+          "min": 0.91744,
+          "max": 0.999402
+        }
+      }
+    },
+    "cat": {
+      "controlLabels": {
+        "view": null,
+        "facing": null,
+        "design": [
+          "cloud",
+          "tabby",
+          "tuxedo"
+        ],
+        "profile": null,
+        "gesture": [
+          "chord",
+          "melody"
+        ],
+        "pose": [
+          "standing"
+        ],
+        "bike": null,
+        "bikeDesign": null,
+        "vehicleDesign": null
+      },
+      "backgroundViews": null,
+      "foregroundRows": 10,
+      "backgroundRows": 2,
+      "anchors": {},
+      "unique": {
+        "pixels": 16,
+        "actorAtFixedNoiseAndWorld": 10,
+        "worldAtFixedNoise": 2,
+        "visibleCounterfactualMasks": 16,
+        "actorMasks": 10,
+        "visibleBackgroundMasks": 10,
+        "actorEdges": 10
+      },
+      "noise": {
+        "changedPixelsAtFixedLayout": {
+          "mean": 0.057156,
+          "median": 0.057373,
+          "min": 0.048136,
+          "max": 0.066569
+        },
+        "resampleAtEveryLayout": {
+          "mean": 0.054827,
+          "median": 0.054138,
+          "min": 0.049438,
+          "max": 0.062744
+        },
+        "resampleEdgeF1": {
+          "mean": 0.974669,
+          "median": 0.974509,
+          "min": 0.968364,
+          "max": 0.979658
+        }
+      },
+      "geometry": {
+        "fieldAreaFraction": {
+          "mean": 0.275152,
+          "median": 0.273743,
+          "min": 0.269775,
+          "max": 0.283447
+        },
+        "centroidRangePixels": [
+          3.39,
+          0.92
+        ],
+        "renderedChangeArea": {
+          "mean": 0.276764,
+          "median": 0.277039,
+          "min": 0.268514,
+          "max": 0.28654
+        },
+        "overlapWithRenderedChange": {
+          "mean": 0.936802,
+          "median": 0.937365,
+          "min": 0.917425,
+          "max": 0.95074
+        }
+      },
+      "nearDuplicates": {
+        "0.85": {
+          "pairs": 120,
+          "of": 120,
+          "maxSeparated": 1,
+          "exampleSeeds": [
+            0
+          ]
+        },
+        "0.90": {
+          "pairs": 110,
+          "of": 120,
+          "maxSeparated": 2,
+          "exampleSeeds": [
+            1,
+            3
+          ]
+        },
+        "0.95": {
+          "pairs": 30,
+          "of": 120,
+          "maxSeparated": 5,
+          "exampleSeeds": [
+            0,
+            1,
+            2,
+            7,
+            8
+          ]
+        }
+      },
+      "acrossForegroundRows": {
+        "maskIoU": {
+          "mean": 0.926288,
+          "median": 0.917444,
+          "min": 0.894217,
+          "max": 0.985744
+        },
+        "edgeF1": {
+          "mean": 0.936101,
+          "median": 0.92625,
+          "min": 0.909111,
+          "max": 0.984034
+        },
+        "pixelChange": {
+          "mean": 0.099341,
+          "median": 0.11613,
+          "min": 0.023478,
+          "max": 0.131836
+        }
+      },
+      "acrossBackgroundRows": {
+        "pairs": 60,
+        "worldOnlyEdgeF1": {
+          "mean": 0.684508,
+          "median": 0.684508,
+          "min": 0.684508,
+          "max": 0.684508
+        },
+        "worldOnlyChange": {
+          "mean": 0.303426,
+          "median": 0.303426,
+          "min": 0.303426,
+          "max": 0.303426
+        },
+        "withActorChange": {
+          "mean": 0.203369,
+          "median": 0.203369,
+          "min": 0.203369,
+          "max": 0.203369
+        }
+      },
+      "pairs": {
+        "actorIoU": {
+          "mean": 0.929973,
+          "median": 0.917709,
+          "min": 0.894217,
+          "max": 1.0
+        },
+        "backgroundVisibleIoU": {
+          "mean": 0.972709,
+          "median": 0.968045,
+          "min": 0.958055,
+          "max": 1.0
+        },
+        "centeredActorIoU": {
+          "mean": 0.901776,
+          "median": 0.89905,
+          "min": 0.830828,
+          "max": 1.0
+        },
+        "visibleCounterfactualIoU": {
+          "mean": 0.889901,
+          "median": 0.886001,
+          "min": 0.841411,
+          "max": 0.94531
+        },
+        "actorEdgeF1": {
+          "mean": 0.939296,
+          "median": 0.926953,
+          "min": 0.909111,
+          "max": 1.0
+        },
+        "worldEdgeF1": {
+          "mean": 0.842254,
+          "median": 0.842254,
+          "min": 0.684508,
+          "max": 1.0
+        },
+        "fullEdgeF1": {
+          "mean": 0.890534,
+          "median": 0.894097,
+          "min": 0.813458,
+          "max": 0.97108
+        },
+        "natural": {
+          "mean": 0.223597,
+          "median": 0.198832,
+          "min": 0.0743,
+          "max": 0.337891
+        },
+        "fixedNoise": {
+          "mean": 0.194022,
+          "median": 0.165649,
+          "min": 0.023478,
+          "max": 0.327718
+        },
+        "noiseOnly": {
+          "mean": 0.057156,
+          "median": 0.057373,
+          "min": 0.048136,
+          "max": 0.066569
+        },
+        "actorOnly": {
+          "mean": 0.094374,
+          "median": 0.11438,
+          "min": 0.0,
+          "max": 0.131836
+        },
+        "worldOnly": {
+          "mean": 0.101685,
+          "median": 0.101685,
+          "min": 0.0,
+          "max": 0.203369
+        },
+        "emptyWorld": {
+          "mean": 0.151713,
+          "median": 0.151713,
+          "min": 0.0,
+          "max": 0.303426
+        }
+      },
+      "sameBackground": {
+        "pairs": 60,
+        "fullChange": {
+          "mean": 0.148345,
+          "median": 0.163208,
+          "min": 0.0743,
+          "max": 0.181356
+        },
+        "actorIoU": {
+          "mean": 0.926033,
+          "median": 0.917444,
+          "min": 0.894217,
+          "max": 0.985744
+        }
+      }
+    }
+  }
+}

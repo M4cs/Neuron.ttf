@@ -1,0 +1,967 @@
+{
+  "source": "232c6245ea9bf2cc5fdb0a06246ab4b585d0b0afcdc9bdf3564bcc2cb937ad93",
+  "archive": "96f2f217d42fe36f6e6e3e5b4e3d8b5bbda68724123ab6e3dbbab8800baf09be",
+  "probe": "bfb949b8cea6402ebb4111838dccc8baed824ebf7d83ad32b466a1ee14a26f47",
+  "predictions": [
+    {
+      "seed": 0,
+      "bothGrips": true,
+      "gripCount": 2,
+      "bothWheels": true,
+      "frontWheel": true,
+      "rearWheel": true,
+      "peaks": [
+        {
+          "x": 50,
+          "y": 55,
+          "score": 0.995391,
+          "adjacent": 18,
+          "hand": 150,
+          "grip": 48,
+          "heat": 0.997454,
+          "support": 0.997932
+        },
+        {
+          "x": 70,
+          "y": 63,
+          "score": 0.965858,
+          "adjacent": 14,
+          "hand": 150,
+          "grip": 40,
+          "heat": 0.997552,
+          "support": 0.968228
+        }
+      ],
+      "wheels": [
+        {
+          "x": 39,
+          "y": 104,
+          "radius": 14,
+          "score": 0.638889
+        },
+        {
+          "x": 151,
+          "y": 106,
+          "radius": 14,
+          "score": 0.333333
+        }
+      ],
+      "robot": "relay",
+      "robotMargin": 0.46794,
+      "robotScores": [
+        0.38752,
+        -0.13416,
+        -0.17294,
+        -0.08042
+      ],
+      "bike": "dart",
+      "bikeMargin": 0.97907,
+      "bikeScores": [
+        0.73778,
+        -0.24634,
+        -0.25015,
+        -0.24129
+      ]
+    },
+    {
+      "seed": 1,
+      "bothGrips": true,
+      "gripCount": 2,
+      "bothWheels": true,
+      "frontWheel": true,
+      "rearWheel": true,
+      "peaks": [
+        {
+          "x": 44,
+          "y": 44,
+          "score": 0.991937,
+          "adjacent": 11,
+          "hand": 147,
+          "grip": 35,
+          "heat": 0.994077,
+          "support": 0.997847
+        },
+        {
+          "x": 64,
+          "y": 52,
+          "score": 0.96869,
+          "adjacent": 14,
+          "hand": 156,
+          "grip": 42,
+          "heat": 0.996002,
+          "support": 0.972578
+        }
+      ],
+      "wheels": [
+        {
+          "x": 37,
+          "y": 98,
+          "radius": 18,
+          "score": 0.680556
+        },
+        {
+          "x": 149,
+          "y": 100,
+          "radius": 16,
+          "score": 0.5
+        }
+      ],
+      "robot": "lens",
+      "robotMargin": 0.94162,
+      "robotScores": [
+        -0.18945,
+        0.75218,
+        -0.31469,
+        -0.24805
+      ],
+      "bike": "scrambler",
+      "bikeMargin": 0.91762,
+      "bikeScores": [
+        -0.22343,
+        0.70556,
+        -0.27008,
+        -0.21206
+      ]
+    },
+    {
+      "seed": 2,
+      "bothGrips": true,
+      "gripCount": 2,
+      "bothWheels": true,
+      "frontWheel": true,
+      "rearWheel": true,
+      "peaks": [
+        {
+          "x": 42,
+          "y": 43,
+          "score": 0.996356,
+          "adjacent": 13,
+          "hand": 151,
+          "grip": 35,
+          "heat": 0.996897,
+          "support": 0.999457
+        },
+        {
+          "x": 63,
+          "y": 51,
+          "score": 0.98726,
+          "adjacent": 16,
+          "hand": 150,
+          "grip": 44,
+          "heat": 0.997735,
+          "support": 0.989501
+        }
+      ],
+      "wheels": [
+        {
+          "x": 27,
+          "y": 104,
+          "radius": 12,
+          "score": 0.486111
+        },
+        {
+          "x": 151,
+          "y": 100,
+          "radius": 16,
+          "score": 0.236111
+        }
+      ],
+      "robot": "foundry",
+      "robotMargin": 0.60829,
+      "robotScores": [
+        -0.16996,
+        -0.1446,
+        0.46368,
+        -0.14912
+      ],
+      "bike": "cruiser",
+      "bikeMargin": 0.99216,
+      "bikeScores": [
+        -0.23919,
+        -0.28443,
+        0.75789,
+        -0.23427
+      ]
+    },
+    {
+      "seed": 3,
+      "bothGrips": true,
+      "gripCount": 2,
+      "bothWheels": true,
+      "frontWheel": true,
+      "rearWheel": true,
+      "peaks": [
+        {
+          "x": 42,
+          "y": 42,
+          "score": 0.994562,
+          "adjacent": 12,
+          "hand": 150,
+          "grip": 34,
+          "heat": 0.995812,
+          "support": 0.998745
+        },
+        {
+          "x": 62,
+          "y": 51,
+          "score": 0.994469,
+          "adjacent": 14,
+          "hand": 151,
+          "grip": 44,
+          "heat": 0.997105,
+          "support": 0.997356
+        }
+      ],
+      "wheels": [
+        {
+          "x": 43,
+          "y": 108,
+          "radius": 12,
+          "score": 0.430556
+        },
+        {
+          "x": 147,
+          "y": 104,
+          "radius": 12,
+          "score": 0.291667
+        }
+      ],
+      "robot": "kestrel",
+      "robotMargin": 0.6618,
+      "robotScores": [
+        -0.29038,
+        -0.10236,
+        -0.16669,
+        0.55944
+      ],
+      "bike": "scooter",
+      "bikeMargin": 0.9849,
+      "bikeScores": [
+        -0.26385,
+        -0.2529,
+        -0.23408,
+        0.75082
+      ]
+    },
+    {
+      "seed": 4,
+      "bothGrips": true,
+      "gripCount": 2,
+      "bothWheels": true,
+      "frontWheel": true,
+      "rearWheel": true,
+      "peaks": [
+        {
+          "x": 50,
+          "y": 45,
+          "score": 0.997261,
+          "adjacent": 11,
+          "hand": 152,
+          "grip": 36,
+          "heat": 0.997688,
+          "support": 0.999572
+        },
+        {
+          "x": 70,
+          "y": 53,
+          "score": 0.9915,
+          "adjacent": 16,
+          "hand": 150,
+          "grip": 40,
+          "heat": 0.997716,
+          "support": 0.99377
+        }
+      ],
+      "wheels": [
+        {
+          "x": 27,
+          "y": 104,
+          "radius": 12,
+          "score": 0.472222
+        },
+        {
+          "x": 149,
+          "y": 96,
+          "radius": 12,
+          "score": 0.222222
+        }
+      ],
+      "robot": "relay",
+      "robotMargin": 0.83438,
+      "robotScores": [
+        0.73228,
+        -0.16616,
+        -0.10209,
+        -0.46403
+      ],
+      "bike": "cruiser",
+      "bikeMargin": 0.98347,
+      "bikeScores": [
+        -0.25852,
+        -0.26326,
+        0.75262,
+        -0.23084
+      ]
+    },
+    {
+      "seed": 5,
+      "bothGrips": true,
+      "gripCount": 2,
+      "bothWheels": true,
+      "frontWheel": true,
+      "rearWheel": true,
+      "peaks": [
+        {
+          "x": 46,
+          "y": 46,
+          "score": 0.994812,
+          "adjacent": 12,
+          "hand": 151,
+          "grip": 36,
+          "heat": 0.995794,
+          "support": 0.999014
+        },
+        {
+          "x": 67,
+          "y": 55,
+          "score": 0.984695,
+          "adjacent": 16,
+          "hand": 157,
+          "grip": 41,
+          "heat": 0.996627,
+          "support": 0.988028
+        }
+      ],
+      "wheels": [
+        {
+          "x": 43,
+          "y": 108,
+          "radius": 12,
+          "score": 0.388889
+        },
+        {
+          "x": 147,
+          "y": 104,
+          "radius": 12,
+          "score": 0.291667
+        }
+      ],
+      "robot": "lens",
+      "robotMargin": 0.35177,
+      "robotScores": [
+        -0.18941,
+        0.40138,
+        -0.26158,
+        0.04961
+      ],
+      "bike": "scooter",
+      "bikeMargin": 0.99101,
+      "bikeScores": [
+        -0.25023,
+        -0.24221,
+        -0.25636,
+        0.7488
+      ]
+    },
+    {
+      "seed": 6,
+      "bothGrips": true,
+      "gripCount": 2,
+      "bothWheels": true,
+      "frontWheel": true,
+      "rearWheel": true,
+      "peaks": [
+        {
+          "x": 71,
+          "y": 64,
+          "score": 0.995573,
+          "adjacent": 20,
+          "hand": 153,
+          "grip": 47,
+          "heat": 0.996638,
+          "support": 0.998931
+        },
+        {
+          "x": 50,
+          "y": 57,
+          "score": 0.992909,
+          "adjacent": 20,
+          "hand": 149,
+          "grip": 44,
+          "heat": 0.997195,
+          "support": 0.995702
+        }
+      ],
+      "wheels": [
+        {
+          "x": 41,
+          "y": 100,
+          "radius": 14,
+          "score": 0.680556
+        },
+        {
+          "x": 151,
+          "y": 106,
+          "radius": 14,
+          "score": 0.333333
+        }
+      ],
+      "robot": "relay",
+      "robotMargin": 0.14973,
+      "robotScores": [
+        0.30008,
+        -0.1824,
+        0.15035,
+        -0.26803
+      ],
+      "bike": "dart",
+      "bikeMargin": 0.9352,
+      "bikeScores": [
+        0.71234,
+        -0.23609,
+        -0.2534,
+        -0.22285
+      ]
+    },
+    {
+      "seed": 7,
+      "bothGrips": true,
+      "gripCount": 2,
+      "bothWheels": true,
+      "frontWheel": true,
+      "rearWheel": true,
+      "peaks": [
+        {
+          "x": 40,
+          "y": 48,
+          "score": 0.994908,
+          "adjacent": 13,
+          "hand": 152,
+          "grip": 35,
+          "heat": 0.995122,
+          "support": 0.999785
+        },
+        {
+          "x": 61,
+          "y": 57,
+          "score": 0.99459,
+          "adjacent": 16,
+          "hand": 152,
+          "grip": 44,
+          "heat": 0.997031,
+          "support": 0.997552
+        }
+      ],
+      "wheels": [
+        {
+          "x": 37,
+          "y": 98,
+          "radius": 20,
+          "score": 0.666667
+        },
+        {
+          "x": 149,
+          "y": 100,
+          "radius": 16,
+          "score": 0.569444
+        }
+      ],
+      "robot": "kestrel",
+      "robotMargin": 0.79505,
+      "robotScores": [
+        -0.18927,
+        -0.15687,
+        -0.29204,
+        0.63818
+      ],
+      "bike": "scrambler",
+      "bikeMargin": 0.93915,
+      "bikeScores": [
+        -0.21888,
+        0.72026,
+        -0.27481,
+        -0.22657
+      ]
+    },
+    {
+      "seed": 8,
+      "bothGrips": true,
+      "gripCount": 2,
+      "bothWheels": true,
+      "frontWheel": true,
+      "rearWheel": true,
+      "peaks": [
+        {
+          "x": 42,
+          "y": 42,
+          "score": 0.995228,
+          "adjacent": 12,
+          "hand": 148,
+          "grip": 35,
+          "heat": 0.996123,
+          "support": 0.999102
+        },
+        {
+          "x": 62,
+          "y": 51,
+          "score": 0.992502,
+          "adjacent": 14,
+          "hand": 150,
+          "grip": 39,
+          "heat": 0.996297,
+          "support": 0.996191
+        }
+      ],
+      "wheels": [
+        {
+          "x": 43,
+          "y": 104,
+          "radius": 12,
+          "score": 0.361111
+        },
+        {
+          "x": 147,
+          "y": 104,
+          "radius": 12,
+          "score": 0.291667
+        }
+      ],
+      "robot": "relay",
+      "robotMargin": 0.50985,
+      "robotScores": [
+        0.53996,
+        0.03011,
+        -0.17341,
+        -0.39666
+      ],
+      "bike": "scooter",
+      "bikeMargin": 0.99352,
+      "bikeScores": [
+        -0.27182,
+        -0.24001,
+        -0.24166,
+        0.7535
+      ]
+    },
+    {
+      "seed": 9,
+      "bothGrips": true,
+      "gripCount": 2,
+      "bothWheels": true,
+      "frontWheel": true,
+      "rearWheel": true,
+      "peaks": [
+        {
+          "x": 48,
+          "y": 47,
+          "score": 0.990567,
+          "adjacent": 14,
+          "hand": 148,
+          "grip": 36,
+          "heat": 0.990793,
+          "support": 0.999772
+        },
+        {
+          "x": 69,
+          "y": 55,
+          "score": 0.933991,
+          "adjacent": 18,
+          "hand": 150,
+          "grip": 49,
+          "heat": 0.997505,
+          "support": 0.936327
+        }
+      ],
+      "wheels": [
+        {
+          "x": 37,
+          "y": 98,
+          "radius": 20,
+          "score": 0.652778
+        },
+        {
+          "x": 147,
+          "y": 98,
+          "radius": 20,
+          "score": 0.472222
+        }
+      ],
+      "robot": "foundry",
+      "robotMargin": 0.93061,
+      "robotScores": [
+        -0.57101,
+        -0.14021,
+        0.82091,
+        -0.1097
+      ],
+      "bike": "scrambler",
+      "bikeMargin": 0.86347,
+      "bikeScores": [
+        -0.19135,
+        0.67212,
+        -0.26138,
+        -0.21939
+      ]
+    },
+    {
+      "seed": 10,
+      "bothGrips": true,
+      "gripCount": 2,
+      "bothWheels": true,
+      "frontWheel": true,
+      "rearWheel": true,
+      "peaks": [
+        {
+          "x": 50,
+          "y": 55,
+          "score": 0.995634,
+          "adjacent": 16,
+          "hand": 150,
+          "grip": 45,
+          "heat": 0.997452,
+          "support": 0.998177
+        },
+        {
+          "x": 70,
+          "y": 63,
+          "score": 0.95268,
+          "adjacent": 14,
+          "hand": 150,
+          "grip": 42,
+          "heat": 0.99753,
+          "support": 0.955039
+        }
+      ],
+      "wheels": [
+        {
+          "x": 39,
+          "y": 104,
+          "radius": 14,
+          "score": 0.638889
+        },
+        {
+          "x": 155,
+          "y": 104,
+          "radius": 12,
+          "score": 0.361111
+        }
+      ],
+      "robot": "relay",
+      "robotMargin": 0.3542,
+      "robotScores": [
+        0.29906,
+        -0.09289,
+        -0.05514,
+        -0.15104
+      ],
+      "bike": "dart",
+      "bikeMargin": 0.9523,
+      "bikeScores": [
+        0.7155,
+        -0.24103,
+        -0.23767,
+        -0.2368
+      ]
+    },
+    {
+      "seed": 11,
+      "bothGrips": true,
+      "gripCount": 2,
+      "bothWheels": true,
+      "frontWheel": true,
+      "rearWheel": true,
+      "peaks": [
+        {
+          "x": 44,
+          "y": 44,
+          "score": 0.979275,
+          "adjacent": 12,
+          "hand": 150,
+          "grip": 35,
+          "heat": 0.996243,
+          "support": 0.982968
+        },
+        {
+          "x": 64,
+          "y": 52,
+          "score": 0.968667,
+          "adjacent": 14,
+          "hand": 151,
+          "grip": 44,
+          "heat": 0.996334,
+          "support": 0.972231
+        }
+      ],
+      "wheels": [
+        {
+          "x": 37,
+          "y": 98,
+          "radius": 20,
+          "score": 0.597222
+        },
+        {
+          "x": 151,
+          "y": 100,
+          "radius": 16,
+          "score": 0.625
+        }
+      ],
+      "robot": "lens",
+      "robotMargin": 0.89984,
+      "robotScores": [
+        -0.23923,
+        0.75044,
+        -0.14941,
+        -0.3618
+      ],
+      "bike": "scrambler",
+      "bikeMargin": 0.92085,
+      "bikeScores": [
+        -0.21608,
+        0.70476,
+        -0.26702,
+        -0.22167
+      ]
+    },
+    {
+      "seed": 12,
+      "bothGrips": true,
+      "gripCount": 2,
+      "bothWheels": true,
+      "frontWheel": true,
+      "rearWheel": true,
+      "peaks": [
+        {
+          "x": 42,
+          "y": 43,
+          "score": 0.994619,
+          "adjacent": 13,
+          "hand": 152,
+          "grip": 37,
+          "heat": 0.99711,
+          "support": 0.997502
+        },
+        {
+          "x": 63,
+          "y": 50,
+          "score": 0.99321,
+          "adjacent": 14,
+          "hand": 151,
+          "grip": 44,
+          "heat": 0.997893,
+          "support": 0.995307
+        }
+      ],
+      "wheels": [
+        {
+          "x": 27,
+          "y": 104,
+          "radius": 12,
+          "score": 0.444444
+        },
+        {
+          "x": 145,
+          "y": 98,
+          "radius": 16,
+          "score": 0.236111
+        }
+      ],
+      "robot": "foundry",
+      "robotMargin": 0.69751,
+      "robotScores": [
+        -0.26628,
+        -0.13077,
+        0.56674,
+        -0.1697
+      ],
+      "bike": "cruiser",
+      "bikeMargin": 0.9919,
+      "bikeScores": [
+        -0.25613,
+        -0.25966,
+        0.75385,
+        -0.23805
+      ]
+    },
+    {
+      "seed": 13,
+      "bothGrips": true,
+      "gripCount": 2,
+      "bothWheels": true,
+      "frontWheel": true,
+      "rearWheel": true,
+      "peaks": [
+        {
+          "x": 42,
+          "y": 42,
+          "score": 0.995581,
+          "adjacent": 14,
+          "hand": 153,
+          "grip": 37,
+          "heat": 0.996279,
+          "support": 0.999299
+        },
+        {
+          "x": 62,
+          "y": 51,
+          "score": 0.992571,
+          "adjacent": 14,
+          "hand": 152,
+          "grip": 43,
+          "heat": 0.997499,
+          "support": 0.99506
+        }
+      ],
+      "wheels": [
+        {
+          "x": 43,
+          "y": 108,
+          "radius": 12,
+          "score": 0.458333
+        },
+        {
+          "x": 147,
+          "y": 104,
+          "radius": 12,
+          "score": 0.291667
+        }
+      ],
+      "robot": "kestrel",
+      "robotMargin": 0.49382,
+      "robotScores": [
+        -0.41601,
+        -0.00243,
+        -0.07294,
+        0.49139
+      ],
+      "bike": "scooter",
+      "bikeMargin": 0.98474,
+      "bikeScores": [
+        -0.27514,
+        -0.24069,
+        -0.23445,
+        0.75029
+      ]
+    },
+    {
+      "seed": 14,
+      "bothGrips": true,
+      "gripCount": 2,
+      "bothWheels": true,
+      "frontWheel": true,
+      "rearWheel": true,
+      "peaks": [
+        {
+          "x": 50,
+          "y": 45,
+          "score": 0.993372,
+          "adjacent": 12,
+          "hand": 151,
+          "grip": 36,
+          "heat": 0.995998,
+          "support": 0.997363
+        },
+        {
+          "x": 71,
+          "y": 53,
+          "score": 0.980531,
+          "adjacent": 15,
+          "hand": 150,
+          "grip": 44,
+          "heat": 0.997616,
+          "support": 0.982874
+        }
+      ],
+      "wheels": [
+        {
+          "x": 27,
+          "y": 104,
+          "radius": 12,
+          "score": 0.458333
+        },
+        {
+          "x": 149,
+          "y": 100,
+          "radius": 18,
+          "score": 0.263889
+        }
+      ],
+      "robot": "relay",
+      "robotMargin": 0.46192,
+      "robotScores": [
+        0.49965,
+        -0.14838,
+        0.03773,
+        -0.389
+      ],
+      "bike": "cruiser",
+      "bikeMargin": 0.9652,
+      "bikeScores": [
+        -0.27419,
+        -0.24249,
+        0.74094,
+        -0.22426
+      ]
+    },
+    {
+      "seed": 15,
+      "bothGrips": true,
+      "gripCount": 2,
+      "bothWheels": true,
+      "frontWheel": true,
+      "rearWheel": true,
+      "peaks": [
+        {
+          "x": 46,
+          "y": 46,
+          "score": 0.991092,
+          "adjacent": 12,
+          "hand": 150,
+          "grip": 37,
+          "heat": 0.995734,
+          "support": 0.995338
+        },
+        {
+          "x": 67,
+          "y": 54,
+          "score": 0.964628,
+          "adjacent": 14,
+          "hand": 155,
+          "grip": 41,
+          "heat": 0.996458,
+          "support": 0.968057
+        }
+      ],
+      "wheels": [
+        {
+          "x": 43,
+          "y": 106,
+          "radius": 12,
+          "score": 0.402778
+        },
+        {
+          "x": 145,
+          "y": 104,
+          "radius": 12,
+          "score": 0.291667
+        }
+      ],
+      "robot": "lens",
+      "robotMargin": 0.53828,
+      "robotScores": [
+        -0.55239,
+        0.58951,
+        -0.08834,
+        0.05123
+      ],
+      "bike": "scooter",
+      "bikeMargin": 0.97703,
+      "bikeScores": [
+        -0.25691,
+        -0.24187,
+        -0.23913,
+        0.7379
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'none';font-src data:;style-src 'unsafe-inline';base-uri 'none';form-action 'none'">
+<title>Neuron.ttf · Same prompt, sixteen seeds</title>
+<style>
+@@HEAD@@
+*{box-sizing:border-box}
+:root{--paper:#f7f5ee;--line:#ccc8c0;--ink:#171921;--orange:#ff592c;--mono:Consolas,"Courier New",monospace}
+body{margin:0 auto;background:var(--paper);color:var(--ink);max-width:1624px;padding:24px 28px 42px;font:16px/1.45 system-ui,sans-serif}
+header,.choices,.one,.view,.data,.top,footer{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+header,footer{justify-content:space-between;padding-bottom:16px;border-bottom:1px solid}
+h1,h2,p,figure{margin:0}
+h1{font-size:clamp(27px,3.2vw,41px);letter-spacing:-.063em;line-height:1.15}
+em{color:#f34c20;font-style:normal}
+p{margin:13px 0 17px;max-width:78ch;letter-spacing:-.02em}
+.view,.data,figcaption,.seed,small{font:600 13px/1.35 var(--mono)}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+fieldset legend{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.one,.top{margin-top:7px}
+label{cursor:pointer;display:inline-flex;align-items:center;justify-content:center;min-height:34px;padding:0 13px;border-radius:6px;background:#e8e5dc;font-size:14px;letter-spacing:-.025em;font-weight:600;white-space:nowrap}
+label:hover{background:#ffd2bd}label:has(input:checked){background:var(--ink);color:white}
+label:has(input:focus-visible),pre:focus-visible{outline:3px solid #e24410;outline-offset:2px}
+label input{position:absolute;clip-path:inset(50%);width:1px;height:1px}
+.one>b,.view>b{width:23px;font:700 17px/1.25 var(--mono)}
+.one:last-child>b{color:#bb380e}
+.one:last-child label:has(:checked),.view label:has(:checked){background:var(--orange);color:var(--ink)}
+.view{gap:4px}.view>b{font-size:13px;width:auto;margin-right:5px}.view label{font:inherit;padding:0 11px}
+.top{justify-content:space-between;margin-top:15px}
+.data{gap:8px}
+section{display:none}h2{margin:20px 0 0;border-top:1px solid;padding:19px 0 6px;line-height:1.2;font-size:clamp(21px,2.1vw,31px);letter-spacing:-.046em}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 20px}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.seed{grid-column:span 2;padding:8px 0 2px}
+figure{min-width:0}figcaption{padding-top:6px;font-size:12px;line-height:16px;color:#53524b}
+figcaption:after{content:var(--name)}
+.sideB figcaption{color:#aa2d09}
+.tile{container-type:inline-size;aspect-ratio:3/2;position:relative;overflow:hidden;background:#171626;border-radius:6px}
+pre{position:absolute;inset:0 auto auto 0;width:768px;height:512px;transform-origin:0 0;transform:scale(tan(atan2(100cqw,768px))) perspective(100000px) rotateX(.01deg);will-change:transform;font:512px/1 var(--face);font-synthesis:none;font-kerning:normal;font-feature-settings:"rlig" 1,"kern" 1;font-variation-settings:"PLAY" var(--play);letter-spacing:0;word-spacing:0;white-space:pre;direction:ltr;overflow:hidden;color:white;margin:0;padding:0;user-select:none}
+body:has(#text:checked) pre{transform:none;will-change:auto;user-select:text;width:100%;height:100%;font:13px/1.4 var(--mono);color:#c3f8d7;white-space:pre-wrap;overflow-wrap:anywhere;overflow:auto;padding:12px}
+body:has(#large:checked) .grid{grid-template-columns:minmax(0,1fr)}
+footer{margin-top:26px;border-top:1px solid;border-bottom:0;padding-top:16px}
+footer p{font-size:14px;max-width:90ch;margin:0}
+@media(max-width:1080px){.grid{grid-template-columns:minmax(0,1fr)}.data label:has(#large){display:none}}
+@media(max-width:677px){body{padding:15px 12px}.top{gap:10px}.choices,.one{gap:5px}.one>b{width:14px}.view{gap:3px}.view label{font-size:12px;padding:0 8px}
+label{padding:0 9px;font-size:13px}figcaption{font-size:11px}.tile{border-radius:4px}p{font-size:15px}}
+</style>
+</head>
+<body>
+<header><h1>Neuron<em>.ttf</em> · Same prompt, sixteen seeds</h1><small>192 × 128 · Offline · No JavaScript</small></header>
+<p>Choose two fonts. Every pair shares the same prompt and the same 3,073 random characters. Step through the sampler or inspect either line of text.</p>
+<fieldset><legend>Compare models</legend>
+ <div class="one"><b>A</b>@@A@@</div>
+ <div class="one"><b>B</b>@@B@@</div>
+</fieldset>
+<div class="top">
+<fieldset><legend>Choose prompt</legend><div class="choices">@@TOPICS@@</div></fieldset>
+<fieldset><legend>Diffusion stage</legend><div class="view"><b>Step</b>@@STEPS@@</div></fieldset>
+<div class="data"><label><input type="checkbox" id="text">Inspect text</label><label><input type="checkbox" id="large">Larger pairs</label></div>
+</div>
+<main>@@ART@@</main>
+<footer><p>The first character after the bar selects a pose and backdrop from a finite set. The others drive local sampling. A single vocabulary of learned 4 × 4 tiles draws the scene. The numbers on the controls count training views, including variations of the same original artwork.</p><small>Max Bridgland · Research proof</small></footer>
+</body>
+</html>

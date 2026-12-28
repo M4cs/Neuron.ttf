@@ -39,7 +39,7 @@ if(projection){
 invariant(w*m.block===m.width&&h*m.block===m.height&&clusters.length===N*G,'Different training grid')
 invariant(Q===32&&T<=32&&distribution.length===Q*C*R,'Bad posterior array')
 const decoder=Buffer.concat([codebook,Buffer.alloc(m.block*m.block,m.palette.length)])
-const c=make(independent?'Neuron Latent Prior':'Neuron Latent',dir,{...m,codes:m.codes+1,palette:[...m.palette,[53,46,74]]},decoder)
+const c=make(independent?'Neuron Latent Prior':m.edition?m.edition+' '+m.width:'Neuron Latent',dir,{...m,codes:m.codes+1,palette:[...m.palette,[53,46,74]]},decoder)
 const {f,l,alloc,run,expand,drop,symbols}=c
 c.layers=args.includes('--layers')
 c.pair=args.includes('--pair')

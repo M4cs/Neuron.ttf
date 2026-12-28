@@ -1,0 +1,138 @@
+{
+  "identity": "2dbd1ae1e3ab0a8f6dd3ee21dcb81813c5a915b11acd869ca68f4b24de364e74",
+  "archive": "ddc9ee7fcd570a178641c21a3e86e3f3e42cbcd40434719a4325644ebe3c063e",
+  "imageReadout": "1ba95bec6e219c803fd3bbd43a0258b151c71665c1f35c35c8a2a161ce50e72e",
+  "plan": "e9d7077e15813e12a63385e59bfe3978b70ce72b9b760c251575c9671db49194",
+  "probe": "bfb949b8cea6402ebb4111838dccc8baed824ebf7d83ad32b466a1ee14a26f47",
+  "visual": {
+    "total": 16,
+    "numBothGrips": 16,
+    "numBothWheels": 15,
+    "robotCorrect": 16,
+    "bikeCorrect": 16,
+    "pairCorrect": 16,
+    "bothGripsLocated": 16,
+    "gripCenterPxMean": 0.903106
+  },
+  "firstPerActor": {
+    "total": 10,
+    "numBothGrips": 10,
+    "numBothWheels": 10,
+    "robotCorrect": 10,
+    "bikeCorrect": 10,
+    "pairCorrect": 10,
+    "bothGripsLocated": 10,
+    "gripCenterPxMean": 0.95355
+  },
+  "reference": {
+    "foreground": {
+      "visible": 10578.9375,
+      "pigment": 0.935485,
+      "edgeF1": 0.992023
+    },
+    "grips": {
+      "visible": 1089.625,
+      "pigment": 0.950932,
+      "edgeF1": 0.991196
+    },
+    "nearHand": {
+      "visible": 337.375,
+      "pigment": 0.956395,
+      "edgeF1": 0.982253
+    },
+    "farHand": {
+      "visible": 294.75,
+      "pigment": 0.971893,
+      "edgeF1": 0.996966
+    },
+    "frontWheel": {
+      "visible": 1566.0625,
+      "pigment": 0.937803,
+      "edgeF1": 0.990479
+    },
+    "rearWheel": {
+      "visible": 1914.5,
+      "pigment": 0.963211,
+      "edgeF1": 0.993492
+    },
+    "face": {
+      "visible": 1633.6875,
+      "pigment": 0.904333,
+      "edgeF1": 0.99278
+    },
+    "handMask": {
+      "tolerantF1": 0.999793,
+      "maskIoU": 0.924906
+    },
+    "gripMask": {
+      "tolerantF1": 0.928663,
+      "maskIoU": 0.702351
+    },
+    "tireMask": {
+      "tolerantF1": 0.792254,
+      "maskIoU": 0.433284
+    }
+  },
+  "mismatched": {
+    "foreground": {
+      "visible": 10578.9375,
+      "pigment": 0.244355,
+      "edgeF1": 0.891266
+    },
+    "grips": {
+      "visible": 1089.625,
+      "pigment": 0.275894,
+      "edgeF1": 0.917877
+    },
+    "nearHand": {
+      "visible": 337.375,
+      "pigment": 0.333867,
+      "edgeF1": 0.91946
+    },
+    "farHand": {
+      "visible": 294.75,
+      "pigment": 0.276589,
+      "edgeF1": 0.93487
+    },
+    "frontWheel": {
+      "visible": 1566.0625,
+      "pigment": 0.249547,
+      "edgeF1": 0.916387
+    },
+    "rearWheel": {
+      "visible": 1914.5,
+      "pigment": 0.270201,
+      "edgeF1": 0.915907
+    },
+    "face": {
+      "visible": 1633.6875,
+      "pigment": 0.219536,
+      "edgeF1": 0.866136
+    },
+    "handMask": {
+      "tolerantF1": 0.542713,
+      "maskIoU": 0.325285
+    },
+    "gripMask": {
+      "tolerantF1": 0.292257,
+      "maskIoU": 0.129666
+    },
+    "tireMask": {
+      "tolerantF1": 0.502123,
+      "maskIoU": 0.222935
+    }
+  },
+  "regressionPxEuclideanMean": {
+    "face": 0.75,
+    "frontAxle": 0.1875,
+    "handlebar": 0.0,
+    "hip": 0.0,
+    "nearElbow": 0.47855,
+    "nearFoot": 0.0,
+    "nearGrip": 0.0,
+    "nearKnee": 0.0,
+    "neck": 0.0,
+    "rearAxle": 0.0
+  },
+  "failedRecognition": []
+}

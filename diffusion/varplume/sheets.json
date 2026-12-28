@@ -1,0 +1,148 @@
+{
+  "pelican": [
+    {
+      "bird": 0,
+      "action": 2940,
+      "facing": "left"
+    },
+    {
+      "bird": 1,
+      "action": 2958,
+      "facing": "right"
+    },
+    {
+      "bird": 2,
+      "action": 2969,
+      "facing": "left"
+    },
+    {
+      "bird": 3,
+      "action": 2982,
+      "facing": "right"
+    }
+  ],
+  "actions": [
+    {
+      "bird": 0,
+      "action": 2940,
+      "facing": "left"
+    },
+    {
+      "bird": 4,
+      "action": 842,
+      "facing": "right"
+    },
+    {
+      "bird": 8,
+      "action": 2100,
+      "facing": "right"
+    },
+    {
+      "bird": 29,
+      "action": 290,
+      "facing": "left"
+    },
+    {
+      "bird": 12,
+      "action": 3872,
+      "facing": "left"
+    },
+    {
+      "bird": 40,
+      "action": 575,
+      "facing": "left"
+    },
+    {
+      "bird": 20,
+      "action": 3511,
+      "facing": "right"
+    },
+    {
+      "bird": 16,
+      "action": 1414,
+      "facing": "right"
+    },
+    {
+      "bird": 44,
+      "action": 1911,
+      "facing": "left"
+    },
+    {
+      "bird": 32,
+      "action": 3114,
+      "facing": "left"
+    },
+    {
+      "bird": 37,
+      "action": 2617,
+      "facing": "left"
+    },
+    {
+      "bird": 24,
+      "action": 3191,
+      "facing": "right"
+    }
+  ],
+  "cycling": [
+    {
+      "bird": 0,
+      "action": 2940,
+      "facing": "left"
+    },
+    {
+      "bird": 5,
+      "action": 2953,
+      "facing": "left"
+    },
+    {
+      "bird": 10,
+      "action": 2969,
+      "facing": "right"
+    },
+    {
+      "bird": 12,
+      "action": 3042,
+      "facing": "right"
+    },
+    {
+      "bird": 18,
+      "action": 3120,
+      "facing": "left"
+    },
+    {
+      "bird": 20,
+      "action": 3131,
+      "facing": "left"
+    },
+    {
+      "bird": 25,
+      "action": 3159,
+      "facing": "right"
+    },
+    {
+      "bird": 30,
+      "action": 3232,
+      "facing": "right"
+    },
+    {
+      "bird": 33,
+      "action": 3108,
+      "facing": "left"
+    },
+    {
+      "bird": 38,
+      "action": 3041,
+      "facing": "left"
+    },
+    {
+      "bird": 40,
+      "action": 3125,
+      "facing": "right"
+    },
+    {
+      "bird": 45,
+      "action": 3209,
+      "facing": "right"
+    }
+  ]
+}

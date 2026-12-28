@@ -1,0 +1,632 @@
+{
+  "channelCounts": [
+    491692,
+    1091842,
+    388735,
+    274976,
+    723086,
+    445002,
+    819270,
+    874287,
+    816258,
+    680322,
+    470598,
+    379686,
+    471969,
+    830843,
+    393082,
+    285536
+  ],
+  "contactStrip": {
+    "anchors": 1152,
+    "bbox": [
+      64,
+      102,
+      129,
+      107
+    ],
+    "frames": 384
+  },
+  "distinctSeeds": 192,
+  "layoutCounts": {
+    "test_design": 6,
+    "train": 18
+  },
+  "rows": 384,
+  "settings": {
+    "beach": {
+      "pairedLight": {
+        "belowOnePercent": 0,
+        "edges": {
+          "closest": [
+            273,
+            281
+          ],
+          "mean": 0.0688847,
+          "median": 0.0697504,
+          "min": 0.0373518,
+          "pairs": 32
+        },
+        "labels": {
+          "closest": [
+            308,
+            316
+          ],
+          "mean": 0.9672076,
+          "median": 0.9670614,
+          "min": 0.9578451,
+          "pairs": 32
+        }
+      },
+      "withinLayoutSameLight": {
+        "belowOnePercent": 0,
+        "edges": {
+          "closest": [
+            290,
+            295
+          ],
+          "mean": 0.8048071,
+          "median": 0.8080002,
+          "min": 0.7375506,
+          "pairs": 224
+        },
+        "labels": {
+          "closest": [
+            290,
+            295
+          ],
+          "mean": 0.5049339,
+          "median": 0.5079753,
+          "min": 0.3829346,
+          "pairs": 224
+        }
+      },
+      "withinSettingCrossSplit": {
+        "belowOnePercent": 0,
+        "edges": {
+          "closest": [
+            271,
+            318
+          ],
+          "mean": 0.8304244,
+          "median": 0.8333664,
+          "min": 0.7928625,
+          "pairs": 768
+        },
+        "labels": {
+          "closest": [
+            256,
+            310
+          ],
+          "mean": 0.7700439,
+          "median": 0.8065592,
+          "min": 0.4890137,
+          "pairs": 768
+        }
+      }
+    },
+    "desert": {
+      "pairedLight": {
+        "belowOnePercent": 0,
+        "edges": {
+          "closest": [
+            98,
+            106
+          ],
+          "mean": 0.087134,
+          "median": 0.0862285,
+          "min": 0.0516089,
+          "pairs": 32
+        },
+        "labels": {
+          "closest": [
+            84,
+            92
+          ],
+          "mean": 0.9900869,
+          "median": 0.9898275,
+          "min": 0.9785156,
+          "pairs": 32
+        }
+      },
+      "withinLayoutSameLight": {
+        "belowOnePercent": 0,
+        "edges": {
+          "closest": [
+            81,
+            83
+          ],
+          "mean": 0.8354128,
+          "median": 0.835872,
+          "min": 0.7729553,
+          "pairs": 224
+        },
+        "labels": {
+          "closest": [
+            117,
+            119
+          ],
+          "mean": 0.4229253,
+          "median": 0.4244385,
+          "min": 0.3336589,
+          "pairs": 224
+        }
+      },
+      "withinSettingCrossSplit": {
+        "belowOnePercent": 0,
+        "edges": {
+          "closest": [
+            74,
+            126
+          ],
+          "mean": 0.8687856,
+          "median": 0.869947,
+          "min": 0.8414251,
+          "pairs": 768
+        },
+        "labels": {
+          "closest": [
+            104,
+            121
+          ],
+          "mean": 0.7162239,
+          "median": 0.7399292,
+          "min": 0.4389242,
+          "pairs": 768
+        }
+      }
+    },
+    "forest": {
+      "pairedLight": {
+        "belowOnePercent": 0,
+        "edges": {
+          "closest": [
+            176,
+            184
+          ],
+          "mean": 0.06532,
+          "median": 0.0635189,
+          "min": 0.0449996,
+          "pairs": 32
+        },
+        "labels": {
+          "closest": [
+            180,
+            188
+          ],
+          "mean": 0.5359014,
+          "median": 0.5265096,
+          "min": 0.4542643,
+          "pairs": 32
+        }
+      },
+      "withinLayoutSameLight": {
+        "belowOnePercent": 0,
+        "edges": {
+          "closest": [
+            177,
+            178
+          ],
+          "mean": 0.8152242,
+          "median": 0.8161934,
+          "min": 0.785216,
+          "pairs": 224
+        },
+        "labels": {
+          "closest": [
+            162,
+            164
+          ],
+          "mean": 0.5971264,
+          "median": 0.5958659,
+          "min": 0.5185547,
+          "pairs": 224
+        }
+      },
+      "withinSettingCrossSplit": {
+        "belowOnePercent": 0,
+        "edges": {
+          "closest": [
+            128,
+            176
+          ],
+          "mean": 0.8286489,
+          "median": 0.8285707,
+          "min": 0.8118236,
+          "pairs": 768
+        },
+        "labels": {
+          "closest": [
+            131,
+            179
+          ],
+          "mean": 0.7316574,
+          "median": 0.7259521,
+          "min": 0.5960693,
+          "pairs": 768
+        }
+      }
+    },
+    "meadow": {
+      "pairedLight": {
+        "belowOnePercent": 0,
+        "edges": {
+          "closest": [
+            231,
+            239
+          ],
+          "mean": 0.144911,
+          "median": 0.1411076,
+          "min": 0.1139034,
+          "pairs": 32
+        },
+        "labels": {
+          "closest": [
+            230,
+            238
+          ],
+          "mean": 0.8928261,
+          "median": 0.8910116,
+          "min": 0.8616943,
+          "pairs": 32
+        }
+      },
+      "withinLayoutSameLight": {
+        "belowOnePercent": 0,
+        "edges": {
+          "closest": [
+            235,
+            239
+          ],
+          "mean": 0.8303856,
+          "median": 0.829077,
+          "min": 0.8059054,
+          "pairs": 224
+        },
+        "labels": {
+          "closest": [
+            209,
+            215
+          ],
+          "mean": 0.4753656,
+          "median": 0.4760539,
+          "min": 0.3893636,
+          "pairs": 224
+        }
+      },
+      "withinSettingCrossSplit": {
+        "belowOnePercent": 0,
+        "edges": {
+          "closest": [
+            237,
+            249
+          ],
+          "mean": 0.8630066,
+          "median": 0.8632791,
+          "min": 0.8418679,
+          "pairs": 768
+        },
+        "labels": {
+          "closest": [
+            192,
+            243
+          ],
+          "mean": 0.7516415,
+          "median": 0.7697754,
+          "min": 0.4973145,
+          "pairs": 768
+        }
+      }
+    },
+    "snowy mountains": {
+      "pairedLight": {
+        "belowOnePercent": 0,
+        "edges": {
+          "closest": [
+            51,
+            59
+          ],
+          "mean": 0.1057778,
+          "median": 0.1076238,
+          "min": 0.0695915,
+          "pairs": 32
+        },
+        "labels": {
+          "closest": [
+            6,
+            14
+          ],
+          "mean": 0.732666,
+          "median": 0.7330729,
+          "min": 0.7071533,
+          "pairs": 32
+        }
+      },
+      "withinLayoutSameLight": {
+        "belowOnePercent": 0,
+        "edges": {
+          "closest": [
+            19,
+            20
+          ],
+          "mean": 0.8444759,
+          "median": 0.8444652,
+          "min": 0.8157696,
+          "pairs": 224
+        },
+        "labels": {
+          "closest": [
+            8,
+            10
+          ],
+          "mean": 0.4909842,
+          "median": 0.4921875,
+          "min": 0.3694255,
+          "pairs": 224
+        }
+      },
+      "withinSettingCrossSplit": {
+        "belowOnePercent": 0,
+        "edges": {
+          "closest": [
+            1,
+            51
+          ],
+          "mean": 0.8526456,
+          "median": 0.8528802,
+          "min": 0.8310604,
+          "pairs": 768
+        },
+        "labels": {
+          "closest": [
+            35,
+            51
+          ],
+          "mean": 0.6926911,
+          "median": 0.7101644,
+          "min": 0.4616292,
+          "pairs": 768
+        }
+      }
+    },
+    "workshop": {
+      "pairedLight": {
+        "belowOnePercent": 0,
+        "edges": {
+          "closest": [
+            358,
+            366
+          ],
+          "mean": 0.0373514,
+          "median": 0.0399354,
+          "min": 0.0154568,
+          "pairs": 32
+        },
+        "labels": {
+          "closest": [
+            327,
+            335
+          ],
+          "mean": 0.7624804,
+          "median": 0.7555949,
+          "min": 0.7417806,
+          "pairs": 32
+        }
+      },
+      "withinLayoutSameLight": {
+        "belowOnePercent": 0,
+        "edges": {
+          "closest": [
+            373,
+            374
+          ],
+          "mean": 0.4755011,
+          "median": 0.4848906,
+          "min": 0.3104492,
+          "pairs": 224
+        },
+        "labels": {
+          "closest": [
+            331,
+            333
+          ],
+          "mean": 0.2073771,
+          "median": 0.2031657,
+          "min": 0.1088867,
+          "pairs": 224
+        }
+      },
+      "withinSettingCrossSplit": {
+        "belowOnePercent": 0,
+        "edges": {
+          "closest": [
+            323,
+            381
+          ],
+          "mean": 0.787205,
+          "median": 0.795201,
+          "min": 0.703637,
+          "pairs": 768
+        },
+        "labels": {
+          "closest": [
+            331,
+            381
+          ],
+          "mean": 0.6860228,
+          "median": 0.7208862,
+          "min": 0.4245605,
+          "pairs": 768
+        }
+      }
+    }
+  },
+  "source": "88f9d75bffa09f04e397b77e4ab58d78554407f19fae9d68d33c05996e47d854",
+  "split": {
+    "test_design": 96,
+    "train": 288
+  },
+  "summaries": {
+    "all": {
+      "belowOnePercent": 0,
+      "edges": {
+        "closest": [
+          358,
+          366
+        ],
+        "mean": 0.8714777,
+        "median": 0.8791917,
+        "min": 0.0154568,
+        "pairs": 73536
+      },
+      "labels": {
+        "closest": [
+          331,
+          333
+        ],
+        "mean": 0.8857902,
+        "median": 0.9216715,
+        "min": 0.1088867,
+        "pairs": 73536
+      }
+    },
+    "crossSplit": {
+      "belowOnePercent": 0,
+      "edges": {
+        "closest": [
+          323,
+          381
+        ],
+        "mean": 0.8763647,
+        "median": 0.8794789,
+        "min": 0.703637,
+        "pairs": 27648
+      },
+      "labels": {
+        "closest": [
+          331,
+          381
+        ],
+        "mean": 0.8874148,
+        "median": 0.9206543,
+        "min": 0.4245605,
+        "pairs": 27648
+      }
+    },
+    "pairedLight": {
+      "belowOnePercent": 0,
+      "edges": {
+        "closest": [
+          358,
+          366
+        ],
+        "mean": 0.0848965,
+        "median": 0.0778999,
+        "min": 0.0154568,
+        "pairs": 192
+      },
+      "labels": {
+        "closest": [
+          180,
+          188
+        ],
+        "mean": 0.8135281,
+        "median": 0.8261719,
+        "min": 0.4542643,
+        "pairs": 192
+      }
+    },
+    "withinLayoutSameLight": {
+      "belowOnePercent": 0,
+      "edges": {
+        "closest": [
+          373,
+          374
+        ],
+        "mean": 0.7676344,
+        "median": 0.8206346,
+        "min": 0.3104492,
+        "pairs": 1344
+      },
+      "labels": {
+        "closest": [
+          331,
+          333
+        ],
+        "mean": 0.4497854,
+        "median": 0.4786174,
+        "min": 0.1088867,
+        "pairs": 1344
+      }
+    },
+    "withinSettingCrossSplit": {
+      "belowOnePercent": 0,
+      "edges": {
+        "closest": [
+          323,
+          381
+        ],
+        "mean": 0.8384527,
+        "median": 0.8447364,
+        "min": 0.703637,
+        "pairs": 4608
+      },
+      "labels": {
+        "closest": [
+          331,
+          381
+        ],
+        "mean": 0.7247134,
+        "median": 0.7259521,
+        "min": 0.4245605,
+        "pairs": 4608
+      }
+    },
+    "withinSettingDifferentLayout": {
+      "belowOnePercent": 0,
+      "edges": {
+        "closest": [
+          323,
+          381
+        ],
+        "mean": 0.8370311,
+        "median": 0.8439195,
+        "min": 0.703637,
+        "pairs": 9216
+      },
+      "labels": {
+        "closest": [
+          331,
+          344
+        ],
+        "mean": 0.7236476,
+        "median": 0.7335409,
+        "min": 0.407959,
+        "pairs": 9216
+      }
+    },
+    "withinSettingDifferentSeed": {
+      "belowOnePercent": 0,
+      "edges": {
+        "closest": [
+          373,
+          374
+        ],
+        "mean": 0.8217563,
+        "median": 0.8376501,
+        "min": 0.3104492,
+        "pairs": 11904
+      },
+      "labels": {
+        "closest": [
+          331,
+          333
+        ],
+        "mean": 0.7080914,
+        "median": 0.7184448,
+        "min": 0.1088867,
+        "pairs": 11904
+      }
+    }
+  }
+}

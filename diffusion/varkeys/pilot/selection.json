@@ -1,0 +1,2386 @@
+[
+  {
+    "seed": 200,
+    "row": {
+      "actor": "cat",
+      "action": "playing keys",
+      "cat": "marmalade",
+      "instrument": "upright",
+      "design": "marmalade",
+      "split": "train",
+      "color": "golden",
+      "paint": 0,
+      "light": "daylight",
+      "cx": 57,
+      "cy": 40,
+      "floor": 55,
+      "facing": "left",
+      "view": "profile",
+      "lean": -6,
+      "bend": 2,
+      "reach": 0,
+      "pitch": -2,
+      "gesture": "upright"
+    },
+    "anchors": {
+      "face": [
+        56,
+        18
+      ],
+      "eye": [
+        56,
+        18
+      ],
+      "nose": [
+        51,
+        21
+      ],
+      "neck": [
+        57,
+        25
+      ],
+      "hip": [
+        62,
+        40
+      ],
+      "farEar": [
+        48,
+        8
+      ],
+      "nearEar": [
+        64,
+        8
+      ],
+      "seat": [
+        62,
+        43
+      ],
+      "nearShoulder": [
+        61,
+        27
+      ],
+      "farShoulder": [
+        52,
+        26
+      ],
+      "farElbow": [
+        38,
+        28
+      ],
+      "nearElbow": [
+        51,
+        28
+      ],
+      "farGrip": [
+        28,
+        35
+      ],
+      "nearGrip": [
+        40,
+        35
+      ],
+      "farKey": [
+        28,
+        38
+      ],
+      "nearKey": [
+        40,
+        38
+      ],
+      "farKnee": [
+        53,
+        40
+      ],
+      "nearKnee": [
+        56,
+        41
+      ],
+      "farFoot": [
+        57,
+        51
+      ],
+      "nearFoot": [
+        53,
+        52
+      ],
+      "nearPeg": [
+        53,
+        54
+      ],
+      "farPeg": [
+        57,
+        53
+      ],
+      "frontContact": [
+        9,
+        55
+      ],
+      "rearContact": [
+        46,
+        55
+      ],
+      "frontAxle": [
+        8,
+        37
+      ],
+      "rearAxle": [
+        49,
+        37
+      ],
+      "handlebar": [
+        29,
+        36
+      ]
+    },
+    "check": {
+      "noBorder": true,
+      "eye": true,
+      "nearHand": true,
+      "farHand": true,
+      "nearContact": true,
+      "farContact": true,
+      "nearKey": true,
+      "farKey": true,
+      "seatContact": true,
+      "pedalContact": true,
+      "frontFoot": true,
+      "rearFoot": true
+    },
+    "sha256": "6261ee3dc6285c905083aa7730181ef3366375de1ba34f33b453cfe580a1aa8c"
+  },
+  {
+    "seed": 201,
+    "row": {
+      "actor": "cat",
+      "action": "playing keys",
+      "cat": "marmalade",
+      "instrument": "grand",
+      "design": "marmalade",
+      "split": "train",
+      "color": "blue",
+      "paint": 1,
+      "light": "daylight",
+      "cx": 57,
+      "cy": 40,
+      "floor": 55,
+      "facing": "left",
+      "view": "profile",
+      "lean": -4,
+      "bend": -2,
+      "reach": 0,
+      "pitch": 0,
+      "gesture": "tucked"
+    },
+    "anchors": {
+      "face": [
+        57,
+        21
+      ],
+      "eye": [
+        57,
+        21
+      ],
+      "nose": [
+        52,
+        24
+      ],
+      "neck": [
+        58,
+        28
+      ],
+      "hip": [
+        63,
+        40
+      ],
+      "farEar": [
+        49,
+        11
+      ],
+      "nearEar": [
+        65,
+        11
+      ],
+      "seat": [
+        63,
+        43
+      ],
+      "nearShoulder": [
+        62,
+        30
+      ],
+      "farShoulder": [
+        53,
+        29
+      ],
+      "farElbow": [
+        37,
+        29
+      ],
+      "nearElbow": [
+        42,
+        35
+      ],
+      "farGrip": [
+        27,
+        35
+      ],
+      "nearGrip": [
+        35,
+        35
+      ],
+      "farKey": [
+        27,
+        38
+      ],
+      "nearKey": [
+        35,
+        38
+      ],
+      "farKnee": [
+        54,
+        40
+      ],
+      "nearKnee": [
+        57,
+        41
+      ],
+      "farFoot": [
+        58,
+        51
+      ],
+      "nearFoot": [
+        51,
+        52
+      ],
+      "nearPeg": [
+        51,
+        54
+      ],
+      "farPeg": [
+        58,
+        53
+      ],
+      "frontContact": [
+        10,
+        55
+      ],
+      "rearContact": [
+        46,
+        55
+      ],
+      "frontAxle": [
+        7,
+        37
+      ],
+      "rearAxle": [
+        49,
+        37
+      ],
+      "handlebar": [
+        28,
+        36
+      ]
+    },
+    "check": {
+      "noBorder": true,
+      "eye": true,
+      "nearHand": true,
+      "farHand": true,
+      "nearContact": true,
+      "farContact": true,
+      "nearKey": true,
+      "farKey": true,
+      "seatContact": true,
+      "pedalContact": true,
+      "frontFoot": true,
+      "rearFoot": true
+    },
+    "sha256": "d515187ccdc9e62cd6ae81251208d16ee26efe8013ba467847d81deca0b8e984"
+  },
+  {
+    "seed": 202,
+    "row": {
+      "actor": "cat",
+      "action": "playing keys",
+      "cat": "marmalade",
+      "instrument": "organ",
+      "design": "marmalade",
+      "split": "train",
+      "color": "silver",
+      "paint": 2,
+      "light": "sunset",
+      "cx": 57,
+      "cy": 40,
+      "floor": 55,
+      "facing": "left",
+      "view": "profile",
+      "lean": -10,
+      "bend": 2,
+      "reach": -2,
+      "pitch": 2,
+      "gesture": "upright"
+    },
+    "anchors": {
+      "face": [
+        53,
+        20
+      ],
+      "eye": [
+        53,
+        20
+      ],
+      "nose": [
+        48,
+        23
+      ],
+      "neck": [
+        54,
+        27
+      ],
+      "hip": [
+        61,
+        40
+      ],
+      "farEar": [
+        45,
+        10
+      ],
+      "nearEar": [
+        61,
+        10
+      ],
+      "seat": [
+        61,
+        43
+      ],
+      "nearShoulder": [
+        58,
+        29
+      ],
+      "farShoulder": [
+        49,
+        28
+      ],
+      "farElbow": [
+        35,
+        29
+      ],
+      "nearElbow": [
+        50,
+        33
+      ],
+      "farGrip": [
+        27,
+        36
+      ],
+      "nearGrip": [
+        39,
+        36
+      ],
+      "farKey": [
+        27,
+        39
+      ],
+      "nearKey": [
+        39,
+        39
+      ],
+      "farKnee": [
+        52,
+        40
+      ],
+      "nearKnee": [
+        55,
+        41
+      ],
+      "farFoot": [
+        56,
+        51
+      ],
+      "nearFoot": [
+        53,
+        52
+      ],
+      "nearPeg": [
+        53,
+        54
+      ],
+      "farPeg": [
+        56,
+        53
+      ],
+      "frontContact": [
+        8,
+        55
+      ],
+      "rearContact": [
+        47,
+        55
+      ],
+      "frontAxle": [
+        9,
+        38
+      ],
+      "rearAxle": [
+        49,
+        38
+      ],
+      "handlebar": [
+        29,
+        37
+      ]
+    },
+    "check": {
+      "noBorder": true,
+      "eye": true,
+      "nearHand": true,
+      "farHand": true,
+      "nearContact": true,
+      "farContact": true,
+      "nearKey": true,
+      "farKey": true,
+      "seatContact": true,
+      "pedalContact": true,
+      "frontFoot": true,
+      "rearFoot": true
+    },
+    "sha256": "f7331130366133048ef524c9c93ab0c6147889fd0a11620747163bba2e2b284c"
+  },
+  {
+    "seed": 203,
+    "row": {
+      "actor": "cat",
+      "action": "playing keys",
+      "cat": "lynx",
+      "instrument": "upright",
+      "design": "lynx",
+      "split": "train",
+      "color": "purple",
+      "paint": 0,
+      "light": "sunset",
+      "cx": 57,
+      "cy": 40,
+      "floor": 55,
+      "facing": "left",
+      "view": "profile",
+      "lean": -8,
+      "bend": -2,
+      "reach": -2,
+      "pitch": -2,
+      "gesture": "upright"
+    },
+    "anchors": {
+      "face": [
+        54,
+        18
+      ],
+      "eye": [
+        54,
+        18
+      ],
+      "nose": [
+        49,
+        21
+      ],
+      "neck": [
+        55,
+        25
+      ],
+      "hip": [
+        62,
+        40
+      ],
+      "farEar": [
+        46,
+        8
+      ],
+      "nearEar": [
+        62,
+        8
+      ],
+      "seat": [
+        62,
+        43
+      ],
+      "nearShoulder": [
+        59,
+        27
+      ],
+      "farShoulder": [
+        50,
+        26
+      ],
+      "farElbow": [
+        34,
+        24
+      ],
+      "nearElbow": [
+        41,
+        28
+      ],
+      "farGrip": [
+        26,
+        35
+      ],
+      "nearGrip": [
+        34,
+        35
+      ],
+      "farKey": [
+        26,
+        38
+      ],
+      "nearKey": [
+        34,
+        38
+      ],
+      "farKnee": [
+        53,
+        40
+      ],
+      "nearKnee": [
+        56,
+        41
+      ],
+      "farFoot": [
+        57,
+        51
+      ],
+      "nearFoot": [
+        51,
+        52
+      ],
+      "nearPeg": [
+        51,
+        54
+      ],
+      "farPeg": [
+        57,
+        53
+      ],
+      "frontContact": [
+        9,
+        55
+      ],
+      "rearContact": [
+        46,
+        55
+      ],
+      "frontAxle": [
+        8,
+        37
+      ],
+      "rearAxle": [
+        49,
+        37
+      ],
+      "handlebar": [
+        29,
+        36
+      ]
+    },
+    "check": {
+      "noBorder": true,
+      "eye": true,
+      "nearHand": true,
+      "farHand": true,
+      "nearContact": true,
+      "farContact": true,
+      "nearKey": true,
+      "farKey": true,
+      "seatContact": true,
+      "pedalContact": true,
+      "frontFoot": true,
+      "rearFoot": true
+    },
+    "sha256": "fff0fe25282682c5ac93f81ed40dede628f69302affff67505382b562c150359"
+  },
+  {
+    "seed": 204,
+    "row": {
+      "actor": "cat",
+      "action": "playing keys",
+      "cat": "lynx",
+      "instrument": "synth",
+      "design": "lynx",
+      "split": "train",
+      "color": "golden",
+      "paint": 1,
+      "light": "moonlight",
+      "cx": 57,
+      "cy": 40,
+      "floor": 55,
+      "facing": "left",
+      "view": "profile",
+      "lean": -6,
+      "bend": 0,
+      "reach": 2,
+      "pitch": -2,
+      "gesture": "tucked"
+    },
+    "anchors": {
+      "face": [
+        53,
+        20
+      ],
+      "eye": [
+        53,
+        20
+      ],
+      "nose": [
+        48,
+        23
+      ],
+      "neck": [
+        54,
+        27
+      ],
+      "hip": [
+        62,
+        40
+      ],
+      "farEar": [
+        45,
+        10
+      ],
+      "nearEar": [
+        61,
+        10
+      ],
+      "seat": [
+        62,
+        43
+      ],
+      "nearShoulder": [
+        58,
+        29
+      ],
+      "farShoulder": [
+        49,
+        28
+      ],
+      "farElbow": [
+        43,
+        29
+      ],
+      "nearElbow": [
+        50,
+        31
+      ],
+      "farGrip": [
+        31,
+        33
+      ],
+      "nearGrip": [
+        41,
+        33
+      ],
+      "farKey": [
+        31,
+        36
+      ],
+      "nearKey": [
+        41,
+        36
+      ],
+      "farKnee": [
+        53,
+        40
+      ],
+      "nearKnee": [
+        56,
+        41
+      ],
+      "farFoot": [
+        57,
+        51
+      ],
+      "nearFoot": [
+        52,
+        52
+      ],
+      "nearPeg": [
+        52,
+        54
+      ],
+      "farPeg": [
+        57,
+        53
+      ],
+      "frontContact": [
+        11,
+        55
+      ],
+      "rearContact": [
+        46,
+        55
+      ],
+      "frontAxle": [
+        9,
+        35
+      ],
+      "rearAxle": [
+        49,
+        35
+      ],
+      "handlebar": [
+        29,
+        34
+      ]
+    },
+    "check": {
+      "noBorder": true,
+      "eye": true,
+      "nearHand": true,
+      "farHand": true,
+      "nearContact": true,
+      "farContact": true,
+      "nearKey": true,
+      "farKey": true,
+      "seatContact": true,
+      "pedalContact": true,
+      "frontFoot": true,
+      "rearFoot": true
+    },
+    "sha256": "99c12cc2fa1595aa819a4c58a78e9447023fa9207feff27dca37fc549b2124c8"
+  },
+  {
+    "seed": 205,
+    "row": {
+      "actor": "cat",
+      "action": "playing keys",
+      "cat": "lynx",
+      "instrument": "organ",
+      "design": "lynx",
+      "split": "train",
+      "color": "blue",
+      "paint": 2,
+      "light": "moonlight",
+      "cx": 57,
+      "cy": 40,
+      "floor": 55,
+      "facing": "left",
+      "view": "profile",
+      "lean": -4,
+      "bend": 2,
+      "reach": 0,
+      "pitch": 0,
+      "gesture": "upright"
+    },
+    "anchors": {
+      "face": [
+        60,
+        19
+      ],
+      "eye": [
+        60,
+        19
+      ],
+      "nose": [
+        55,
+        22
+      ],
+      "neck": [
+        61,
+        26
+      ],
+      "hip": [
+        63,
+        40
+      ],
+      "farEar": [
+        52,
+        9
+      ],
+      "nearEar": [
+        68,
+        9
+      ],
+      "seat": [
+        63,
+        43
+      ],
+      "nearShoulder": [
+        65,
+        28
+      ],
+      "farShoulder": [
+        56,
+        27
+      ],
+      "farElbow": [
+        39,
+        29
+      ],
+      "nearElbow": [
+        52,
+        31
+      ],
+      "farGrip": [
+        29,
+        36
+      ],
+      "nearGrip": [
+        41,
+        36
+      ],
+      "farKey": [
+        29,
+        39
+      ],
+      "nearKey": [
+        41,
+        39
+      ],
+      "farKnee": [
+        54,
+        40
+      ],
+      "nearKnee": [
+        57,
+        41
+      ],
+      "farFoot": [
+        58,
+        51
+      ],
+      "nearFoot": [
+        53,
+        52
+      ],
+      "nearPeg": [
+        53,
+        54
+      ],
+      "farPeg": [
+        58,
+        53
+      ],
+      "frontContact": [
+        8,
+        55
+      ],
+      "rearContact": [
+        47,
+        55
+      ],
+      "frontAxle": [
+        9,
+        38
+      ],
+      "rearAxle": [
+        49,
+        38
+      ],
+      "handlebar": [
+        29,
+        37
+      ]
+    },
+    "check": {
+      "noBorder": true,
+      "eye": true,
+      "nearHand": true,
+      "farHand": true,
+      "nearContact": true,
+      "farContact": true,
+      "nearKey": true,
+      "farKey": true,
+      "seatContact": true,
+      "pedalContact": true,
+      "frontFoot": true,
+      "rearFoot": true
+    },
+    "sha256": "c29fdab8db40eab1dce956509ad0036770fcc3bc6725f67fabb3d2be2ea8734d"
+  },
+  {
+    "seed": 206,
+    "row": {
+      "actor": "cat",
+      "action": "playing keys",
+      "cat": "cloudcoat",
+      "instrument": "upright",
+      "design": "cloudcoat",
+      "split": "train",
+      "color": "silver",
+      "paint": 0,
+      "light": "dawn",
+      "cx": 57,
+      "cy": 40,
+      "floor": 55,
+      "facing": "left",
+      "view": "profile",
+      "lean": -10,
+      "bend": 0,
+      "reach": 0,
+      "pitch": 2,
+      "gesture": "tucked"
+    },
+    "anchors": {
+      "face": [
+        50,
+        22
+      ],
+      "eye": [
+        50,
+        22
+      ],
+      "nose": [
+        45,
+        25
+      ],
+      "neck": [
+        51,
+        29
+      ],
+      "hip": [
+        61,
+        40
+      ],
+      "farEar": [
+        42,
+        12
+      ],
+      "nearEar": [
+        58,
+        12
+      ],
+      "seat": [
+        61,
+        43
+      ],
+      "nearShoulder": [
+        55,
+        31
+      ],
+      "farShoulder": [
+        46,
+        30
+      ],
+      "farElbow": [
+        38,
+        31
+      ],
+      "nearElbow": [
+        47,
+        37
+      ],
+      "farGrip": [
+        28,
+        35
+      ],
+      "nearGrip": [
+        38,
+        35
+      ],
+      "farKey": [
+        28,
+        38
+      ],
+      "nearKey": [
+        38,
+        38
+      ],
+      "farKnee": [
+        52,
+        40
+      ],
+      "nearKnee": [
+        55,
+        41
+      ],
+      "farFoot": [
+        56,
+        51
+      ],
+      "nearFoot": [
+        52,
+        52
+      ],
+      "nearPeg": [
+        52,
+        54
+      ],
+      "farPeg": [
+        56,
+        53
+      ],
+      "frontContact": [
+        9,
+        55
+      ],
+      "rearContact": [
+        46,
+        55
+      ],
+      "frontAxle": [
+        8,
+        37
+      ],
+      "rearAxle": [
+        49,
+        37
+      ],
+      "handlebar": [
+        29,
+        36
+      ]
+    },
+    "check": {
+      "noBorder": true,
+      "eye": true,
+      "nearHand": true,
+      "farHand": true,
+      "nearContact": true,
+      "farContact": true,
+      "nearKey": true,
+      "farKey": true,
+      "seatContact": true,
+      "pedalContact": true,
+      "frontFoot": true,
+      "rearFoot": true
+    },
+    "sha256": "2630a6d270313257a6cfae0411fc69c21d4810de876fbbf36357045483f74cbf"
+  },
+  {
+    "seed": 207,
+    "row": {
+      "actor": "cat",
+      "action": "playing keys",
+      "cat": "cloudcoat",
+      "instrument": "synth",
+      "design": "cloudcoat",
+      "split": "train",
+      "color": "purple",
+      "paint": 1,
+      "light": "dawn",
+      "cx": 57,
+      "cy": 40,
+      "floor": 55,
+      "facing": "left",
+      "view": "profile",
+      "lean": -8,
+      "bend": 2,
+      "reach": -2,
+      "pitch": -2,
+      "gesture": "tucked"
+    },
+    "anchors": {
+      "face": [
+        51,
+        20
+      ],
+      "eye": [
+        51,
+        20
+      ],
+      "nose": [
+        46,
+        23
+      ],
+      "neck": [
+        52,
+        27
+      ],
+      "hip": [
+        62,
+        40
+      ],
+      "farEar": [
+        43,
+        10
+      ],
+      "nearEar": [
+        59,
+        10
+      ],
+      "seat": [
+        62,
+        43
+      ],
+      "nearShoulder": [
+        56,
+        29
+      ],
+      "farShoulder": [
+        47,
+        28
+      ],
+      "farElbow": [
+        35,
+        31
+      ],
+      "nearElbow": [
+        50,
+        31
+      ],
+      "farGrip": [
+        27,
+        33
+      ],
+      "nearGrip": [
+        39,
+        33
+      ],
+      "farKey": [
+        27,
+        36
+      ],
+      "nearKey": [
+        39,
+        36
+      ],
+      "farKnee": [
+        53,
+        40
+      ],
+      "nearKnee": [
+        56,
+        41
+      ],
+      "farFoot": [
+        57,
+        51
+      ],
+      "nearFoot": [
+        53,
+        52
+      ],
+      "nearPeg": [
+        53,
+        54
+      ],
+      "farPeg": [
+        57,
+        53
+      ],
+      "frontContact": [
+        11,
+        55
+      ],
+      "rearContact": [
+        46,
+        55
+      ],
+      "frontAxle": [
+        9,
+        35
+      ],
+      "rearAxle": [
+        49,
+        35
+      ],
+      "handlebar": [
+        29,
+        34
+      ]
+    },
+    "check": {
+      "noBorder": true,
+      "eye": true,
+      "nearHand": true,
+      "farHand": true,
+      "nearContact": true,
+      "farContact": true,
+      "nearKey": true,
+      "farKey": true,
+      "seatContact": true,
+      "pedalContact": true,
+      "frontFoot": true,
+      "rearFoot": true
+    },
+    "sha256": "6f2cd0f518521ac370959a1066588baac5e4aae463899abec394cd950cb5cfda"
+  },
+  {
+    "seed": 208,
+    "row": {
+      "actor": "cat",
+      "action": "playing keys",
+      "cat": "cloudcoat",
+      "instrument": "grand",
+      "design": "cloudcoat",
+      "split": "train",
+      "color": "golden",
+      "paint": 2,
+      "light": "daylight",
+      "cx": 57,
+      "cy": 40,
+      "floor": 55,
+      "facing": "left",
+      "view": "profile",
+      "lean": -6,
+      "bend": -2,
+      "reach": -2,
+      "pitch": 0,
+      "gesture": "upright"
+    },
+    "anchors": {
+      "face": [
+        57,
+        19
+      ],
+      "eye": [
+        57,
+        19
+      ],
+      "nose": [
+        52,
+        22
+      ],
+      "neck": [
+        58,
+        26
+      ],
+      "hip": [
+        62,
+        40
+      ],
+      "farEar": [
+        49,
+        9
+      ],
+      "nearEar": [
+        65,
+        9
+      ],
+      "seat": [
+        62,
+        43
+      ],
+      "nearShoulder": [
+        62,
+        28
+      ],
+      "farShoulder": [
+        53,
+        27
+      ],
+      "farElbow": [
+        33,
+        24
+      ],
+      "nearElbow": [
+        40,
+        30
+      ],
+      "farGrip": [
+        25,
+        35
+      ],
+      "nearGrip": [
+        33,
+        35
+      ],
+      "farKey": [
+        25,
+        38
+      ],
+      "nearKey": [
+        33,
+        38
+      ],
+      "farKnee": [
+        53,
+        40
+      ],
+      "nearKnee": [
+        56,
+        41
+      ],
+      "farFoot": [
+        57,
+        51
+      ],
+      "nearFoot": [
+        51,
+        52
+      ],
+      "nearPeg": [
+        51,
+        54
+      ],
+      "farPeg": [
+        57,
+        53
+      ],
+      "frontContact": [
+        10,
+        55
+      ],
+      "rearContact": [
+        46,
+        55
+      ],
+      "frontAxle": [
+        7,
+        37
+      ],
+      "rearAxle": [
+        49,
+        37
+      ],
+      "handlebar": [
+        28,
+        36
+      ]
+    },
+    "check": {
+      "noBorder": true,
+      "eye": true,
+      "nearHand": true,
+      "farHand": true,
+      "nearContact": true,
+      "farContact": true,
+      "nearKey": true,
+      "farKey": true,
+      "seatContact": true,
+      "pedalContact": true,
+      "frontFoot": true,
+      "rearFoot": true
+    },
+    "sha256": "449e1973956a631cbd32f38c03a165702dc169c57168b598b8bfa9bfed17e813"
+  },
+  {
+    "seed": 209,
+    "row": {
+      "actor": "cat",
+      "action": "playing keys",
+      "cat": "domino",
+      "instrument": "synth",
+      "design": "domino",
+      "split": "train",
+      "color": "blue",
+      "paint": 0,
+      "light": "daylight",
+      "cx": 57,
+      "cy": 40,
+      "floor": 55,
+      "facing": "left",
+      "view": "profile",
+      "lean": -4,
+      "bend": 0,
+      "reach": 2,
+      "pitch": 0,
+      "gesture": "tucked"
+    },
+    "anchors": {
+      "face": [
+        57,
+        21
+      ],
+      "eye": [
+        57,
+        21
+      ],
+      "nose": [
+        52,
+        24
+      ],
+      "neck": [
+        58,
+        28
+      ],
+      "hip": [
+        63,
+        40
+      ],
+      "farEar": [
+        49,
+        11
+      ],
+      "nearEar": [
+        65,
+        11
+      ],
+      "seat": [
+        63,
+        43
+      ],
+      "nearShoulder": [
+        62,
+        30
+      ],
+      "farShoulder": [
+        53,
+        29
+      ],
+      "farElbow": [
+        43,
+        29
+      ],
+      "nearElbow": [
+        50,
+        33
+      ],
+      "farGrip": [
+        31,
+        33
+      ],
+      "nearGrip": [
+        41,
+        33
+      ],
+      "farKey": [
+        31,
+        36
+      ],
+      "nearKey": [
+        41,
+        36
+      ],
+      "farKnee": [
+        54,
+        40
+      ],
+      "nearKnee": [
+        57,
+        41
+      ],
+      "farFoot": [
+        58,
+        51
+      ],
+      "nearFoot": [
+        52,
+        52
+      ],
+      "nearPeg": [
+        52,
+        54
+      ],
+      "farPeg": [
+        58,
+        53
+      ],
+      "frontContact": [
+        11,
+        55
+      ],
+      "rearContact": [
+        46,
+        55
+      ],
+      "frontAxle": [
+        9,
+        35
+      ],
+      "rearAxle": [
+        49,
+        35
+      ],
+      "handlebar": [
+        29,
+        34
+      ]
+    },
+    "check": {
+      "noBorder": true,
+      "eye": true,
+      "nearHand": true,
+      "farHand": true,
+      "nearContact": true,
+      "farContact": true,
+      "nearKey": true,
+      "farKey": true,
+      "seatContact": true,
+      "pedalContact": true,
+      "frontFoot": true,
+      "rearFoot": true
+    },
+    "sha256": "c1c479af45c449187f9f524052c73b15d259df94453fefb5f021f97595862377"
+  },
+  {
+    "seed": 210,
+    "row": {
+      "actor": "cat",
+      "action": "playing keys",
+      "cat": "domino",
+      "instrument": "grand",
+      "design": "domino",
+      "split": "train",
+      "color": "silver",
+      "paint": 1,
+      "light": "sunset",
+      "cx": 57,
+      "cy": 40,
+      "floor": 55,
+      "facing": "left",
+      "view": "profile",
+      "lean": -10,
+      "bend": -2,
+      "reach": 2,
+      "pitch": 2,
+      "gesture": "upright"
+    },
+    "anchors": {
+      "face": [
+        53,
+        20
+      ],
+      "eye": [
+        53,
+        20
+      ],
+      "nose": [
+        48,
+        23
+      ],
+      "neck": [
+        54,
+        27
+      ],
+      "hip": [
+        61,
+        40
+      ],
+      "farEar": [
+        45,
+        10
+      ],
+      "nearEar": [
+        61,
+        10
+      ],
+      "seat": [
+        61,
+        43
+      ],
+      "nearShoulder": [
+        58,
+        29
+      ],
+      "farShoulder": [
+        49,
+        28
+      ],
+      "farElbow": [
+        41,
+        24
+      ],
+      "nearElbow": [
+        44,
+        32
+      ],
+      "farGrip": [
+        29,
+        35
+      ],
+      "nearGrip": [
+        37,
+        35
+      ],
+      "farKey": [
+        29,
+        38
+      ],
+      "nearKey": [
+        37,
+        38
+      ],
+      "farKnee": [
+        52,
+        40
+      ],
+      "nearKnee": [
+        55,
+        41
+      ],
+      "farFoot": [
+        56,
+        51
+      ],
+      "nearFoot": [
+        51,
+        52
+      ],
+      "nearPeg": [
+        51,
+        54
+      ],
+      "farPeg": [
+        56,
+        53
+      ],
+      "frontContact": [
+        10,
+        55
+      ],
+      "rearContact": [
+        46,
+        55
+      ],
+      "frontAxle": [
+        7,
+        37
+      ],
+      "rearAxle": [
+        49,
+        37
+      ],
+      "handlebar": [
+        28,
+        36
+      ]
+    },
+    "check": {
+      "noBorder": true,
+      "eye": true,
+      "nearHand": true,
+      "farHand": true,
+      "nearContact": true,
+      "farContact": true,
+      "nearKey": true,
+      "farKey": true,
+      "seatContact": true,
+      "pedalContact": true,
+      "frontFoot": true,
+      "rearFoot": true
+    },
+    "sha256": "4b6d2242ff89542ed4f907fbec49f11e2faaa5bb9987cfc5795ba80a9714e133"
+  },
+  {
+    "seed": 211,
+    "row": {
+      "actor": "cat",
+      "action": "playing keys",
+      "cat": "domino",
+      "instrument": "organ",
+      "design": "domino",
+      "split": "train",
+      "color": "purple",
+      "paint": 2,
+      "light": "sunset",
+      "cx": 57,
+      "cy": 40,
+      "floor": 55,
+      "facing": "left",
+      "view": "profile",
+      "lean": -8,
+      "bend": 0,
+      "reach": 0,
+      "pitch": -2,
+      "gesture": "upright"
+    },
+    "anchors": {
+      "face": [
+        54,
+        18
+      ],
+      "eye": [
+        54,
+        18
+      ],
+      "nose": [
+        49,
+        21
+      ],
+      "neck": [
+        55,
+        25
+      ],
+      "hip": [
+        62,
+        40
+      ],
+      "farEar": [
+        46,
+        8
+      ],
+      "nearEar": [
+        62,
+        8
+      ],
+      "seat": [
+        62,
+        43
+      ],
+      "nearShoulder": [
+        59,
+        27
+      ],
+      "farShoulder": [
+        50,
+        26
+      ],
+      "farElbow": [
+        39,
+        27
+      ],
+      "nearElbow": [
+        48,
+        29
+      ],
+      "farGrip": [
+        29,
+        36
+      ],
+      "nearGrip": [
+        39,
+        36
+      ],
+      "farKey": [
+        29,
+        39
+      ],
+      "nearKey": [
+        39,
+        39
+      ],
+      "farKnee": [
+        53,
+        40
+      ],
+      "nearKnee": [
+        56,
+        41
+      ],
+      "farFoot": [
+        57,
+        51
+      ],
+      "nearFoot": [
+        52,
+        52
+      ],
+      "nearPeg": [
+        52,
+        54
+      ],
+      "farPeg": [
+        57,
+        53
+      ],
+      "frontContact": [
+        8,
+        55
+      ],
+      "rearContact": [
+        47,
+        55
+      ],
+      "frontAxle": [
+        9,
+        38
+      ],
+      "rearAxle": [
+        49,
+        38
+      ],
+      "handlebar": [
+        29,
+        37
+      ]
+    },
+    "check": {
+      "noBorder": true,
+      "eye": true,
+      "nearHand": true,
+      "farHand": true,
+      "nearContact": true,
+      "farContact": true,
+      "nearKey": true,
+      "farKey": true,
+      "seatContact": true,
+      "pedalContact": true,
+      "frontFoot": true,
+      "rearFoot": true
+    },
+    "sha256": "6fc95e516f8df31883441d8e20c0174343d01ae0205785d2f0715f338a89bc1d"
+  },
+  {
+    "seed": 212,
+    "row": {
+      "actor": "cat",
+      "action": "playing keys",
+      "cat": "sable",
+      "instrument": "upright",
+      "design": "sable",
+      "split": "test_cat",
+      "color": "golden",
+      "paint": 0,
+      "light": "moonlight",
+      "cx": 57,
+      "cy": 40,
+      "floor": 55,
+      "facing": "left",
+      "view": "profile",
+      "lean": -6,
+      "bend": 2,
+      "reach": -2,
+      "pitch": 0,
+      "gesture": "tucked"
+    },
+    "anchors": {
+      "face": [
+        54,
+        21
+      ],
+      "eye": [
+        54,
+        21
+      ],
+      "nose": [
+        49,
+        24
+      ],
+      "neck": [
+        55,
+        28
+      ],
+      "hip": [
+        62,
+        40
+      ],
+      "farEar": [
+        46,
+        11
+      ],
+      "nearEar": [
+        62,
+        11
+      ],
+      "seat": [
+        62,
+        43
+      ],
+      "nearShoulder": [
+        59,
+        30
+      ],
+      "farShoulder": [
+        50,
+        29
+      ],
+      "farElbow": [
+        34,
+        33
+      ],
+      "nearElbow": [
+        49,
+        35
+      ],
+      "farGrip": [
+        26,
+        35
+      ],
+      "nearGrip": [
+        38,
+        35
+      ],
+      "farKey": [
+        26,
+        38
+      ],
+      "nearKey": [
+        38,
+        38
+      ],
+      "farKnee": [
+        53,
+        40
+      ],
+      "nearKnee": [
+        56,
+        41
+      ],
+      "farFoot": [
+        57,
+        51
+      ],
+      "nearFoot": [
+        53,
+        52
+      ],
+      "nearPeg": [
+        53,
+        54
+      ],
+      "farPeg": [
+        57,
+        53
+      ],
+      "frontContact": [
+        9,
+        55
+      ],
+      "rearContact": [
+        46,
+        55
+      ],
+      "frontAxle": [
+        8,
+        37
+      ],
+      "rearAxle": [
+        49,
+        37
+      ],
+      "handlebar": [
+        29,
+        36
+      ]
+    },
+    "check": {
+      "noBorder": true,
+      "eye": true,
+      "nearHand": true,
+      "farHand": true,
+      "nearContact": true,
+      "farContact": true,
+      "nearKey": true,
+      "farKey": true,
+      "seatContact": true,
+      "pedalContact": true,
+      "frontFoot": true,
+      "rearFoot": true
+    },
+    "sha256": "7b684d5c1cb63a4097636fcb802c07994fe69c56f05da6026003b32b33f33e21"
+  },
+  {
+    "seed": 213,
+    "row": {
+      "actor": "cat",
+      "action": "playing keys",
+      "cat": "domino",
+      "instrument": "celesta",
+      "design": "domino",
+      "split": "test_instrument",
+      "color": "blue",
+      "paint": 1,
+      "light": "moonlight",
+      "cx": 57,
+      "cy": 40,
+      "floor": 55,
+      "facing": "left",
+      "view": "profile",
+      "lean": -4,
+      "bend": -2,
+      "reach": -2,
+      "pitch": 2,
+      "gesture": "upright"
+    },
+    "anchors": {
+      "face": [
+        61,
+        20
+      ],
+      "eye": [
+        61,
+        20
+      ],
+      "nose": [
+        56,
+        23
+      ],
+      "neck": [
+        62,
+        27
+      ],
+      "hip": [
+        63,
+        40
+      ],
+      "farEar": [
+        53,
+        10
+      ],
+      "nearEar": [
+        69,
+        10
+      ],
+      "seat": [
+        63,
+        43
+      ],
+      "nearShoulder": [
+        66,
+        29
+      ],
+      "farShoulder": [
+        57,
+        28
+      ],
+      "farElbow": [
+        34,
+        23
+      ],
+      "nearElbow": [
+        41,
+        31
+      ],
+      "farGrip": [
+        26,
+        34
+      ],
+      "nearGrip": [
+        34,
+        34
+      ],
+      "farKey": [
+        26,
+        37
+      ],
+      "nearKey": [
+        34,
+        37
+      ],
+      "farKnee": [
+        54,
+        40
+      ],
+      "nearKnee": [
+        57,
+        41
+      ],
+      "farFoot": [
+        58,
+        51
+      ],
+      "nearFoot": [
+        51,
+        52
+      ],
+      "nearPeg": [
+        51,
+        54
+      ],
+      "farPeg": [
+        58,
+        53
+      ],
+      "frontContact": [
+        9,
+        55
+      ],
+      "rearContact": [
+        46,
+        55
+      ],
+      "frontAxle": [
+        8,
+        36
+      ],
+      "rearAxle": [
+        49,
+        36
+      ],
+      "handlebar": [
+        29,
+        35
+      ]
+    },
+    "check": {
+      "noBorder": true,
+      "eye": true,
+      "nearHand": true,
+      "farHand": true,
+      "nearContact": true,
+      "farContact": true,
+      "nearKey": true,
+      "farKey": true,
+      "seatContact": true,
+      "pedalContact": true,
+      "frontFoot": true,
+      "rearFoot": true
+    },
+    "sha256": "3b06eab8f15768f213c31bca7046b3121f93c162e3ca506957675a174539b46f"
+  },
+  {
+    "seed": 214,
+    "row": {
+      "actor": "cat",
+      "action": "playing keys",
+      "cat": "curl",
+      "instrument": "toy",
+      "design": "curl",
+      "split": "test_both",
+      "color": "silver",
+      "paint": 2,
+      "light": "dawn",
+      "cx": 57,
+      "cy": 40,
+      "floor": 55,
+      "facing": "left",
+      "view": "profile",
+      "lean": -10,
+      "bend": 2,
+      "reach": 2,
+      "pitch": 2,
+      "gesture": "tucked"
+    },
+    "anchors": {
+      "face": [
+        50,
+        22
+      ],
+      "eye": [
+        50,
+        22
+      ],
+      "nose": [
+        45,
+        25
+      ],
+      "neck": [
+        51,
+        29
+      ],
+      "hip": [
+        61,
+        40
+      ],
+      "farEar": [
+        42,
+        12
+      ],
+      "nearEar": [
+        58,
+        12
+      ],
+      "seat": [
+        61,
+        43
+      ],
+      "nearShoulder": [
+        55,
+        31
+      ],
+      "farShoulder": [
+        46,
+        30
+      ],
+      "farElbow": [
+        46,
+        35
+      ],
+      "nearElbow": [
+        57,
+        39
+      ],
+      "farGrip": [
+        34,
+        37
+      ],
+      "nearGrip": [
+        46,
+        37
+      ],
+      "farKey": [
+        34,
+        40
+      ],
+      "nearKey": [
+        46,
+        40
+      ],
+      "farKnee": [
+        52,
+        40
+      ],
+      "nearKnee": [
+        55,
+        41
+      ],
+      "farFoot": [
+        56,
+        51
+      ],
+      "nearFoot": [
+        53,
+        52
+      ],
+      "nearPeg": [
+        53,
+        54
+      ],
+      "farPeg": [
+        56,
+        53
+      ],
+      "frontContact": [
+        14,
+        55
+      ],
+      "rearContact": [
+        48,
+        55
+      ],
+      "frontAxle": [
+        12,
+        39
+      ],
+      "rearAxle": [
+        49,
+        39
+      ],
+      "handlebar": [
+        31,
+        38
+      ]
+    },
+    "check": {
+      "noBorder": true,
+      "eye": true,
+      "nearHand": true,
+      "farHand": true,
+      "nearContact": true,
+      "farContact": true,
+      "nearKey": true,
+      "farKey": true,
+      "seatContact": true,
+      "pedalContact": true,
+      "frontFoot": true,
+      "rearFoot": true
+    },
+    "sha256": "19852dc96fe3581b815c73088670a245f26da4421a0c0995039e8a9cd0fcd108"
+  },
+  {
+    "seed": 215,
+    "row": {
+      "actor": "cat",
+      "action": "playing keys",
+      "cat": "sable",
+      "instrument": "celesta",
+      "design": "sable",
+      "split": "test_both",
+      "color": "purple",
+      "paint": 0,
+      "light": "dawn",
+      "cx": 57,
+      "cy": 40,
+      "floor": 55,
+      "facing": "left",
+      "view": "profile",
+      "lean": -8,
+      "bend": -2,
+      "reach": 2,
+      "pitch": -2,
+      "gesture": "tucked"
+    },
+    "anchors": {
+      "face": [
+        51,
+        20
+      ],
+      "eye": [
+        51,
+        20
+      ],
+      "nose": [
+        46,
+        23
+      ],
+      "neck": [
+        52,
+        27
+      ],
+      "hip": [
+        62,
+        40
+      ],
+      "farEar": [
+        43,
+        10
+      ],
+      "nearEar": [
+        59,
+        10
+      ],
+      "seat": [
+        62,
+        43
+      ],
+      "nearShoulder": [
+        56,
+        29
+      ],
+      "farShoulder": [
+        47,
+        28
+      ],
+      "farElbow": [
+        42,
+        28
+      ],
+      "nearElbow": [
+        45,
+        32
+      ],
+      "farGrip": [
+        30,
+        34
+      ],
+      "nearGrip": [
+        38,
+        34
+      ],
+      "farKey": [
+        30,
+        37
+      ],
+      "nearKey": [
+        38,
+        37
+      ],
+      "farKnee": [
+        53,
+        40
+      ],
+      "nearKnee": [
+        56,
+        41
+      ],
+      "farFoot": [
+        57,
+        51
+      ],
+      "nearFoot": [
+        51,
+        52
+      ],
+      "nearPeg": [
+        51,
+        54
+      ],
+      "farPeg": [
+        57,
+        53
+      ],
+      "frontContact": [
+        9,
+        55
+      ],
+      "rearContact": [
+        46,
+        55
+      ],
+      "frontAxle": [
+        8,
+        36
+      ],
+      "rearAxle": [
+        49,
+        36
+      ],
+      "handlebar": [
+        29,
+        35
+      ]
+    },
+    "check": {
+      "noBorder": true,
+      "eye": true,
+      "nearHand": true,
+      "farHand": true,
+      "nearContact": true,
+      "farContact": true,
+      "nearKey": true,
+      "farKey": true,
+      "seatContact": true,
+      "pedalContact": true,
+      "frontFoot": true,
+      "rearFoot": true
+    },
+    "sha256": "646596f1de2ace146cc935ee4bd89233641d6c02f0239f0b0bdabe5eafad1ce5"
+  }
+]

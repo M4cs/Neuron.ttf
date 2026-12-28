@@ -1,0 +1,2725 @@
+[
+  {
+    "text": "Can I get a bright blue toad driving a red convertible up in the mountains?",
+    "subjects": [
+      "toad",
+      "convertible"
+    ],
+    "verb": "driving",
+    "place": "mountains",
+    "other": [
+      "blue toad",
+      "red car"
+    ],
+    "type": "actor first",
+    "negative": false
+  },
+  {
+    "text": "In the mountains, a red convertible is being driven by a bright blue toad.",
+    "subjects": [
+      "toad",
+      "convertible"
+    ],
+    "verb": "driving",
+    "place": "mountains",
+    "other": [
+      "blue toad",
+      "red car"
+    ],
+    "type": "passive",
+    "negative": false
+  },
+  {
+    "text": "Little orange fox taking a sports car through Tokyo after dark",
+    "subjects": [
+      "fox",
+      "car"
+    ],
+    "verb": "driving",
+    "place": "tokyo",
+    "other": [
+      "orange fox",
+      "sporty car",
+      "night"
+    ],
+    "type": "actor first",
+    "negative": false
+  },
+  {
+    "text": "Tokyo at night. An orange fox at the wheel of a little sports car, please.",
+    "subjects": [
+      "fox",
+      "car"
+    ],
+    "verb": "driving",
+    "place": "tokyo",
+    "other": [
+      "orange fox",
+      "sporty car",
+      "night"
+    ],
+    "type": "indirect",
+    "negative": false
+  },
+  {
+    "text": "Picture a silver robot riding a motorcycle on a road beside a pine lake.",
+    "subjects": [
+      "robot",
+      "motorcycle"
+    ],
+    "verb": "riding",
+    "place": "pine lake",
+    "other": [
+      "silver robot",
+      "lakeside road"
+    ],
+    "type": "actor first",
+    "negative": false
+  },
+  {
+    "text": "A motorbike ridden by a silver robot, pine trees reflected in the lake behind it.",
+    "subjects": [
+      "robot",
+      "motorcycle"
+    ],
+    "verb": "riding",
+    "place": "pine lake",
+    "other": [
+      "silver robot",
+      "pine trees",
+      "reflection"
+    ],
+    "type": "passive",
+    "negative": false
+  },
+  {
+    "text": "Give the white rabbit a motorcycle to ride through the autumn village.",
+    "subjects": [
+      "rabbit",
+      "motorcycle"
+    ],
+    "verb": "riding",
+    "place": "autumn village",
+    "other": [
+      "white rabbit",
+      "autumn leaves"
+    ],
+    "type": "actor first",
+    "negative": false
+  },
+  {
+    "text": "Fall colors in a little village. A white bunny zooms past on a motorbike.",
+    "subjects": [
+      "rabbit",
+      "motorcycle"
+    ],
+    "verb": "riding",
+    "place": "autumn village",
+    "other": [
+      "white rabbit",
+      "autumn leaves"
+    ],
+    "type": "indirect",
+    "negative": false
+  },
+  {
+    "text": "The fox is fishing with a red rod under cherry blossoms by a pond.",
+    "subjects": [
+      "fox",
+      "fishing pole"
+    ],
+    "verb": "fishing",
+    "place": "cherry pond",
+    "other": [
+      "red pole",
+      "blossoms"
+    ],
+    "type": "actor first",
+    "negative": false
+  },
+  {
+    "text": "Make the cherry blossom pond quiet, with just a fox casting a line from a red fishing pole.",
+    "subjects": [
+      "fox",
+      "fishing pole"
+    ],
+    "verb": "fishing",
+    "place": "cherry pond",
+    "other": [
+      "red pole",
+      "blossoms"
+    ],
+    "type": "indirect",
+    "negative": false
+  },
+  {
+    "text": "A lonely little robot is fishing by the canal as the sun goes down.",
+    "subjects": [
+      "robot"
+    ],
+    "verb": "fishing",
+    "place": "canal",
+    "other": [
+      "lonely",
+      "sunset"
+    ],
+    "type": "actor first",
+    "negative": false
+  },
+  {
+    "text": "At sundown on the canal, a solitary robot waits for a bite.",
+    "subjects": [
+      "robot"
+    ],
+    "verb": "fishing",
+    "place": "canal",
+    "other": [
+      "lonely",
+      "sunset"
+    ],
+    "type": "indirect",
+    "negative": false
+  },
+  {
+    "text": "Show me a cat reading a blue book in a grove of flowering cherry trees.",
+    "subjects": [
+      "cat",
+      "open book"
+    ],
+    "verb": "reading",
+    "place": "cherry grove",
+    "other": [
+      "blue book",
+      "blossoms"
+    ],
+    "type": "actor first",
+    "negative": false
+  },
+  {
+    "text": "Among flowering cherry trees, a blue book is being read by a cat.",
+    "subjects": [
+      "cat",
+      "open book"
+    ],
+    "verb": "reading",
+    "place": "cherry grove",
+    "other": [
+      "blue book",
+      "blossoms"
+    ],
+    "type": "passive",
+    "negative": false
+  },
+  {
+    "text": "A green toad reads by lantern light in a mountain cabin.",
+    "subjects": [
+      "toad"
+    ],
+    "verb": "reading",
+    "place": "mountains",
+    "other": [
+      "green toad",
+      "lantern",
+      "cabin"
+    ],
+    "type": "actor first",
+    "negative": false
+  },
+  {
+    "text": "Inside a cabin high in the mountains, a green toad is lost in the pages by lantern light.",
+    "subjects": [
+      "toad"
+    ],
+    "verb": "reading",
+    "place": "mountains",
+    "other": [
+      "green toad",
+      "lantern",
+      "cabin"
+    ],
+    "type": "indirect",
+    "negative": false
+  },
+  {
+    "text": "An owl flying above a floating citadel, with its wings spread wide.",
+    "subjects": [
+      "owl"
+    ],
+    "verb": "flying",
+    "place": "floating citadel",
+    "other": [
+      "wings out",
+      "above citadel"
+    ],
+    "type": "actor first",
+    "negative": false
+  },
+  {
+    "text": "Looking up from the floating citadel you see an owl gliding overhead, wings outstretched.",
+    "subjects": [
+      "owl"
+    ],
+    "verb": "flying",
+    "place": "floating citadel",
+    "other": [
+      "wings out",
+      "above citadel"
+    ],
+    "type": "indirect",
+    "negative": false
+  },
+  {
+    "text": "A purple fox with wings is flying through deep space.",
+    "subjects": [
+      "fox"
+    ],
+    "verb": "flying",
+    "place": "deep space",
+    "other": [
+      "purple fox",
+      "visible wings"
+    ],
+    "type": "actor first",
+    "negative": false
+  },
+  {
+    "text": "Deep space, stars everywhere, a purple winged fox soaring past.",
+    "subjects": [
+      "fox"
+    ],
+    "verb": "flying",
+    "place": "deep space",
+    "other": [
+      "purple fox",
+      "visible wings",
+      "stars"
+    ],
+    "type": "indirect",
+    "negative": false
+  },
+  {
+    "text": "draw a tuxedo cat playing a grand piano up on some sea cliffs",
+    "subjects": [
+      "cat",
+      "piano"
+    ],
+    "verb": "playing keys",
+    "place": "sea cliffs",
+    "other": [
+      "black and white cat",
+      "grand piano"
+    ],
+    "type": "actor first",
+    "negative": false
+  },
+  {
+    "text": "On the cliffs overlooking the ocean, a grand piano being played by a black and white cat.",
+    "subjects": [
+      "cat",
+      "piano"
+    ],
+    "verb": "playing keys",
+    "place": "sea cliffs",
+    "other": [
+      "black and white cat",
+      "grand piano"
+    ],
+    "type": "passive",
+    "negative": false
+  },
+  {
+    "text": "A rabbit playing the electric guitar in a city square.",
+    "subjects": [
+      "rabbit",
+      "electric guitar"
+    ],
+    "verb": "playing guitar",
+    "place": "city",
+    "other": [
+      "city square",
+      "electric guitar"
+    ],
+    "type": "actor first",
+    "negative": false
+  },
+  {
+    "text": "An electric guitar is played by a bunny in the middle of the city square.",
+    "subjects": [
+      "rabbit",
+      "electric guitar"
+    ],
+    "verb": "playing guitar",
+    "place": "city",
+    "other": [
+      "city square",
+      "electric guitar"
+    ],
+    "type": "passive",
+    "negative": false
+  },
+  {
+    "text": "A red panda eating noodles with chopsticks at a little Tokyo noodle shop",
+    "subjects": [
+      "red panda",
+      "steaming bowl"
+    ],
+    "verb": "eating",
+    "place": "tokyo",
+    "other": [
+      "ramen bowl",
+      "chopsticks",
+      "noodle shop"
+    ],
+    "type": "actor first",
+    "negative": false
+  },
+  {
+    "text": "Tokyo noodle bar, a red panda slurping ramen from a bowl with chopsticks.",
+    "subjects": [
+      "red panda",
+      "steaming bowl"
+    ],
+    "verb": "eating",
+    "place": "tokyo",
+    "other": [
+      "ramen bowl",
+      "chopsticks",
+      "noodle shop"
+    ],
+    "type": "indirect",
+    "negative": false
+  },
+  {
+    "text": "A silver robot is pouring coffee into a white cup down by the harbor.",
+    "subjects": [
+      "robot",
+      "coffee"
+    ],
+    "verb": "pouring",
+    "place": "harbor",
+    "other": [
+      "silver robot",
+      "white cup",
+      "liquid stream"
+    ],
+    "type": "actor first",
+    "negative": false
+  },
+  {
+    "text": "By the harbor a white cup is being filled with coffee by a silver robot.",
+    "subjects": [
+      "robot",
+      "coffee"
+    ],
+    "verb": "pouring",
+    "place": "harbor",
+    "other": [
+      "silver robot",
+      "white cup",
+      "liquid stream"
+    ],
+    "type": "passive",
+    "negative": false
+  },
+  {
+    "text": "A wizard holding a glowing purple crystal in both hands in a dark forest.",
+    "subjects": [
+      "wizard",
+      "crystal"
+    ],
+    "verb": "holding",
+    "place": "forest",
+    "other": [
+      "purple glow",
+      "both hands",
+      "dark"
+    ],
+    "type": "actor first",
+    "negative": false
+  },
+  {
+    "text": "A purple crystal glows in the dark woods, held in both hands by a wizard.",
+    "subjects": [
+      "wizard",
+      "crystal"
+    ],
+    "verb": "holding",
+    "place": "forest",
+    "other": [
+      "purple glow",
+      "both hands",
+      "dark"
+    ],
+    "type": "passive",
+    "negative": false
+  },
+  {
+    "text": "A robot is painting a portrait of a red panda by a lake high in the pine covered mountains.",
+    "subjects": [
+      "robot",
+      "red panda"
+    ],
+    "verb": "painting",
+    "place": "pine mountain lake",
+    "other": [
+      "panda portrait on canvas",
+      "brush"
+    ],
+    "type": "actor first",
+    "negative": false
+  },
+  {
+    "text": "A red panda portrait being painted by a robot beside a mountain lake surrounded by pines.",
+    "subjects": [
+      "robot",
+      "red panda"
+    ],
+    "verb": "painting",
+    "place": "pine mountain lake",
+    "other": [
+      "panda portrait on canvas",
+      "brush"
+    ],
+    "type": "passive",
+    "negative": false
+  },
+  {
+    "text": "A cow is jumping over the moon in a starry sky.",
+    "subjects": [
+      "cow",
+      "full moon"
+    ],
+    "verb": "jumping over",
+    "place": "deep space",
+    "other": [
+      "cow airborne",
+      "moon below cow",
+      "stars"
+    ],
+    "type": "actor first",
+    "negative": false
+  },
+  {
+    "text": "Over the moon leaps a cow, stars all around.",
+    "subjects": [
+      "cow",
+      "full moon"
+    ],
+    "verb": "jumping over",
+    "place": "deep space",
+    "other": [
+      "cow airborne",
+      "moon below cow",
+      "stars"
+    ],
+    "type": "inversion",
+    "negative": false
+  },
+  {
+    "text": "A spotted puppy chases a rabbit through the snow.",
+    "subjects": [
+      "dog",
+      "rabbit"
+    ],
+    "verb": "chasing",
+    "place": "snow",
+    "other": [
+      "spots",
+      "dog follows rabbit"
+    ],
+    "type": "actor first",
+    "negative": false
+  },
+  {
+    "text": "A bunny in the snow being chased by a spotted little dog.",
+    "subjects": [
+      "dog",
+      "rabbit"
+    ],
+    "verb": "chasing",
+    "place": "snow",
+    "other": [
+      "spots",
+      "dog follows rabbit"
+    ],
+    "type": "passive",
+    "negative": false
+  },
+  {
+    "text": "A blue whale swimming past a yellow submarine over an underwater reef.",
+    "subjects": [
+      "whale",
+      "submarine"
+    ],
+    "verb": "swimming past",
+    "place": "underwater reef",
+    "other": [
+      "blue whale",
+      "yellow submarine",
+      "coral"
+    ],
+    "type": "actor first",
+    "negative": false
+  },
+  {
+    "text": "Over a coral reef, past a yellow submarine, swims a blue whale.",
+    "subjects": [
+      "whale",
+      "submarine"
+    ],
+    "verb": "swimming past",
+    "place": "underwater reef",
+    "other": [
+      "blue whale",
+      "yellow submarine",
+      "coral"
+    ],
+    "type": "inversion",
+    "negative": false
+  },
+  {
+    "text": "A fox is hugging a rabbit by the rainy harbor.",
+    "subjects": [
+      "fox",
+      "rabbit"
+    ],
+    "verb": "hugging",
+    "place": "rainy harbor",
+    "other": [
+      "rain",
+      "arms embrace"
+    ],
+    "type": "actor first",
+    "negative": false
+  },
+  {
+    "text": "At a harbor in the rain, a rabbit is getting a hug from a fox.",
+    "subjects": [
+      "fox",
+      "rabbit"
+    ],
+    "verb": "hugging",
+    "place": "rainy harbor",
+    "other": [
+      "rain",
+      "arms embrace"
+    ],
+    "type": "passive",
+    "negative": false
+  },
+  {
+    "text": "okay hear me out, a wizard on a moped stuck in city traffic",
+    "subjects": [
+      "wizard",
+      "scooter"
+    ],
+    "verb": "riding",
+    "place": "city",
+    "other": [
+      "traffic"
+    ],
+    "type": "colloquial",
+    "negative": false
+  },
+  {
+    "text": "would love a ginger cat tickling the ivories at a smoky jazz club",
+    "subjects": [
+      "cat",
+      "piano"
+    ],
+    "verb": "playing keys",
+    "place": "jazz club",
+    "other": [
+      "orange cat",
+      "smoke"
+    ],
+    "type": "colloquial",
+    "negative": false
+  },
+  {
+    "text": "make me a lil robot shredding on a guitar in the snow lol",
+    "subjects": [
+      "robot",
+      "guitar"
+    ],
+    "verb": "playing guitar",
+    "place": "snow",
+    "other": [
+      "energetic pose"
+    ],
+    "type": "colloquial",
+    "negative": false
+  },
+  {
+    "text": "can u do that thing where an owl's got its nose buried in a book?",
+    "subjects": [
+      "owl",
+      "open book"
+    ],
+    "verb": "reading",
+    "place": null,
+    "other": [
+      "head down"
+    ],
+    "type": "colloquial",
+    "negative": false
+  },
+  {
+    "text": "red panda, top down, cruising the coast in a yellow car. that's it.",
+    "subjects": [
+      "red panda",
+      "convertible"
+    ],
+    "verb": "driving",
+    "place": "sea cliffs",
+    "other": [
+      "yellow car",
+      "open roof",
+      "coastal road"
+    ],
+    "type": "colloquial",
+    "negative": false
+  },
+  {
+    "text": "could you have a toad just hanging out on a dock trying to catch fish?",
+    "subjects": [
+      "toad",
+      "fish"
+    ],
+    "verb": "fishing",
+    "place": "harbor",
+    "other": [
+      "dock",
+      "angler"
+    ],
+    "type": "colloquial",
+    "negative": false
+  },
+  {
+    "text": "gimme an owl having a slice of pepperoni pizza in tokyo",
+    "subjects": [
+      "owl",
+      "pizza"
+    ],
+    "verb": "eating",
+    "place": "tokyo",
+    "other": [
+      "single slice",
+      "pepperoni"
+    ],
+    "type": "colloquial",
+    "negative": false
+  },
+  {
+    "text": "I keep picturing this fox pouring tea into a tiny mug in a cottage kitchen.",
+    "subjects": [
+      "fox",
+      "teacup"
+    ],
+    "verb": "pouring",
+    "place": "kitchen",
+    "other": [
+      "mug",
+      "tea stream"
+    ],
+    "type": "colloquial",
+    "negative": false
+  },
+  {
+    "text": "I mean a real live bunny doing a self portrait in the woods.",
+    "subjects": [
+      "rabbit"
+    ],
+    "verb": "painting",
+    "place": "forest",
+    "other": [
+      "rabbit portrait on canvas"
+    ],
+    "type": "colloquial",
+    "negative": false
+  },
+  {
+    "text": "something like a robot with a little glowing world in its hand",
+    "subjects": [
+      "robot",
+      "planet"
+    ],
+    "verb": "holding",
+    "place": null,
+    "other": [
+      "small planet",
+      "glow"
+    ],
+    "type": "colloquial",
+    "negative": false
+  },
+  {
+    "text": "Can an owl just be sailing over the rooftops of Tokyo at night?",
+    "subjects": [
+      "owl"
+    ],
+    "verb": "flying",
+    "place": "tokyo",
+    "other": [
+      "rooftops",
+      "night"
+    ],
+    "type": "colloquial",
+    "negative": false
+  },
+  {
+    "text": "pls draw me a cat giving a frog a high five",
+    "subjects": [
+      "cat",
+      "frog"
+    ],
+    "verb": "high fiving",
+    "place": null,
+    "other": [
+      "hand contact"
+    ],
+    "type": "colloquial",
+    "negative": false
+  },
+  {
+    "text": "a couple of toads in a huge bear hug by the sea",
+    "subjects": [
+      "toad",
+      "toad"
+    ],
+    "verb": "hugging",
+    "place": "sea cliffs",
+    "other": [
+      "two toads",
+      "arms touching"
+    ],
+    "type": "colloquial",
+    "negative": false
+  },
+  {
+    "text": "two foxes playing tag at the water's edge",
+    "subjects": [
+      "fox",
+      "fox"
+    ],
+    "verb": "playing tag",
+    "place": "shore",
+    "other": [
+      "two foxes",
+      "running"
+    ],
+    "type": "colloquial",
+    "negative": false
+  },
+  {
+    "text": "a penguin catching some waves on a surfboard please",
+    "subjects": [
+      "penguin",
+      "surfboard"
+    ],
+    "verb": "surfing",
+    "place": "ocean",
+    "other": [
+      "water waves"
+    ],
+    "type": "colloquial",
+    "negative": false
+  },
+  {
+    "text": "OMG a corgi piloting a tiny UFO over the city would be so cute",
+    "subjects": [
+      "corgi",
+      "ufo"
+    ],
+    "verb": "piloting",
+    "place": "city",
+    "other": [
+      "inside aircraft",
+      "small craft"
+    ],
+    "type": "colloquial",
+    "negative": false
+  },
+  {
+    "text": "pale wizard / spellbook / reading / candlelight / midnight",
+    "subjects": [
+      "wizard",
+      "spellbook"
+    ],
+    "verb": "reading",
+    "place": null,
+    "other": [
+      "pale wizard",
+      "candlelight",
+      "night"
+    ],
+    "type": "fragment",
+    "negative": false
+  },
+  {
+    "text": "frog + skateboard. kickflip. sunset. concrete city plaza.",
+    "subjects": [
+      "frog",
+      "skateboard"
+    ],
+    "verb": "doing a kickflip",
+    "place": "city",
+    "other": [
+      "sunset",
+      "airborne"
+    ],
+    "type": "fragment",
+    "negative": false
+  },
+  {
+    "text": "RED PANDA. RAMEN. EATING. CHOPSTICKS.",
+    "subjects": [
+      "red panda",
+      "steaming bowl"
+    ],
+    "verb": "eating",
+    "place": null,
+    "other": [
+      "chopsticks",
+      "ramen"
+    ],
+    "type": "fragment",
+    "negative": false
+  },
+  {
+    "text": "Wizard, canvas, painting an owl, lots of blue.",
+    "subjects": [
+      "wizard",
+      "owl"
+    ],
+    "verb": "painting",
+    "place": null,
+    "other": [
+      "owl on canvas",
+      "blue tones"
+    ],
+    "type": "fragment",
+    "negative": false
+  },
+  {
+    "text": "Moonlit harbor. Pouring rain. Robot. Fishing.",
+    "subjects": [
+      "robot"
+    ],
+    "verb": "fishing",
+    "place": "rainy harbor",
+    "other": [
+      "rain",
+      "moonlight"
+    ],
+    "type": "fragment",
+    "negative": false
+  },
+  {
+    "text": "Pine mountain lake at dawn. Yellow canoe. A bear paddling.",
+    "subjects": [
+      "bear",
+      "canoe"
+    ],
+    "verb": "paddling",
+    "place": "pine mountain lake",
+    "other": [
+      "dawn",
+      "yellow canoe"
+    ],
+    "type": "fragment",
+    "negative": false
+  },
+  {
+    "text": "clifftop guitarist, silver robot, storm coming in off the sea",
+    "subjects": [
+      "robot",
+      "guitar"
+    ],
+    "verb": "playing guitar",
+    "place": "sea cliffs",
+    "other": [
+      "silver robot",
+      "storm"
+    ],
+    "type": "fragment",
+    "negative": false
+  },
+  {
+    "text": "tiny dragon, soaring above pink cherry blossoms",
+    "subjects": [
+      "dragon"
+    ],
+    "verb": "flying",
+    "place": "cherry grove",
+    "other": [
+      "tiny dragon",
+      "pink blossoms"
+    ],
+    "type": "fragment",
+    "negative": false
+  },
+  {
+    "text": "a blu tod drivng a car in the mountans",
+    "subjects": [
+      "toad",
+      "car"
+    ],
+    "verb": "driving",
+    "place": "mountains",
+    "other": [
+      "blue toad"
+    ],
+    "type": "typo",
+    "negative": false
+  },
+  {
+    "text": "can i get a robbot riding a motercycle past a pine lake",
+    "subjects": [
+      "robot",
+      "motorcycle"
+    ],
+    "verb": "riding",
+    "place": "pine lake",
+    "other": [],
+    "type": "typo",
+    "negative": false
+  },
+  {
+    "text": "owll fllying over a rainny harbour",
+    "subjects": [
+      "owl"
+    ],
+    "verb": "flying",
+    "place": "rainy harbor",
+    "other": [
+      "rain"
+    ],
+    "type": "typo",
+    "negative": false
+  },
+  {
+    "text": "a rabit on a motorbike in tokoyo",
+    "subjects": [
+      "rabbit",
+      "motorcycle"
+    ],
+    "verb": "riding",
+    "place": "tokyo",
+    "other": [],
+    "type": "typo",
+    "negative": false
+  },
+  {
+    "text": "would love a catt playin the paino by the canal",
+    "subjects": [
+      "cat",
+      "piano"
+    ],
+    "verb": "playing keys",
+    "place": "canal",
+    "other": [],
+    "type": "typo",
+    "negative": false
+  },
+  {
+    "text": "a wizard holdng a gloing crystl",
+    "subjects": [
+      "wizard",
+      "crystal"
+    ],
+    "verb": "holding",
+    "place": null,
+    "other": [
+      "glow"
+    ],
+    "type": "typo",
+    "negative": false
+  },
+  {
+    "text": "show a fox fishign at sunsett",
+    "subjects": [
+      "fox"
+    ],
+    "verb": "fishing",
+    "place": null,
+    "other": [
+      "sunset"
+    ],
+    "type": "typo",
+    "negative": false
+  },
+  {
+    "text": "redpanda eating noodels wit chopsticks",
+    "subjects": [
+      "red panda",
+      "steaming bowl"
+    ],
+    "verb": "eating",
+    "place": null,
+    "other": [
+      "noodles",
+      "chopsticks"
+    ],
+    "type": "typo",
+    "negative": false
+  },
+  {
+    "text": "little robot pooring coffe into a white cup",
+    "subjects": [
+      "robot",
+      "coffee"
+    ],
+    "verb": "pouring",
+    "place": null,
+    "other": [
+      "white cup",
+      "coffee stream"
+    ],
+    "type": "typo",
+    "negative": false
+  },
+  {
+    "text": "a fox playing guitarr in a snoy forest",
+    "subjects": [
+      "fox",
+      "guitar"
+    ],
+    "verb": "playing guitar",
+    "place": "forest",
+    "other": [
+      "snow"
+    ],
+    "type": "typo",
+    "negative": false
+  },
+  {
+    "text": "a sleepy toad reeding a bok on the train",
+    "subjects": [
+      "toad",
+      "open book"
+    ],
+    "verb": "reading",
+    "place": "train",
+    "other": [
+      "sleepy"
+    ],
+    "type": "typo",
+    "negative": false
+  },
+  {
+    "text": "robot paintng a pictur of a bunny",
+    "subjects": [
+      "robot",
+      "rabbit"
+    ],
+    "verb": "painting",
+    "place": null,
+    "other": [
+      "rabbit on canvas"
+    ],
+    "type": "typo",
+    "negative": false
+  },
+  {
+    "text": "a red panda riding a motor-bike through a pine-tree-lined valley",
+    "subjects": [
+      "red panda",
+      "motorcycle"
+    ],
+    "verb": "riding",
+    "place": "valley",
+    "other": [
+      "pine trees"
+    ],
+    "type": "spelling",
+    "negative": false
+  },
+  {
+    "text": "an owl perched on an old-fashioned post box outside a little shop",
+    "subjects": [
+      "owl",
+      "postbox"
+    ],
+    "verb": "perched on",
+    "place": "shopfront",
+    "other": [
+      "shop background"
+    ],
+    "type": "spelling",
+    "negative": false
+  },
+  {
+    "text": "An aqua-coloured toad in the driver's seat of a tiny open-top car",
+    "subjects": [
+      "toad",
+      "convertible"
+    ],
+    "verb": "driving",
+    "place": null,
+    "other": [
+      "aqua toad",
+      "visible inside car"
+    ],
+    "type": "spelling",
+    "negative": false
+  },
+  {
+    "text": "The wizard's holding a ruby-red gem beside a harbour in the rain.",
+    "subjects": [
+      "wizard",
+      "ruby"
+    ],
+    "verb": "holding",
+    "place": "rainy harbor",
+    "other": [
+      "red stone",
+      "rain"
+    ],
+    "type": "spelling",
+    "negative": false
+  },
+  {
+    "text": "Put a mushroom on top of a grand piano.",
+    "subjects": [
+      "mushroom",
+      "piano"
+    ],
+    "verb": "on top of",
+    "place": null,
+    "other": [
+      "mushroom above piano"
+    ],
+    "type": "relation",
+    "negative": false
+  },
+  {
+    "text": "A piano balanced on a giant mushroom in the woods.",
+    "subjects": [
+      "piano",
+      "mushroom"
+    ],
+    "verb": "on top of",
+    "place": "forest",
+    "other": [
+      "giant mushroom",
+      "piano above mushroom"
+    ],
+    "type": "relation",
+    "negative": false
+  },
+  {
+    "text": "In a village in autumn, park a motorcycle to the right of a yellow bicycle.",
+    "subjects": [
+      "motorcycle",
+      "bicycle"
+    ],
+    "verb": "right of",
+    "place": "autumn village",
+    "other": [
+      "yellow bicycle"
+    ],
+    "type": "relation",
+    "negative": false
+  },
+  {
+    "text": "Can you put the yellow bicycle on the right side of the motorbike this time?",
+    "subjects": [
+      "bicycle",
+      "motorcycle"
+    ],
+    "verb": "right of",
+    "place": null,
+    "other": [
+      "yellow bicycle"
+    ],
+    "type": "relation",
+    "negative": false
+  },
+  {
+    "text": "A small frog sitting under a much larger red umbrella.",
+    "subjects": [
+      "frog",
+      "umbrella"
+    ],
+    "verb": "under",
+    "place": null,
+    "other": [
+      "red umbrella",
+      "frog smaller"
+    ],
+    "type": "relation",
+    "negative": false
+  },
+  {
+    "text": "A penguin and a snowman side by side in a snowfield, same height.",
+    "subjects": [
+      "penguin",
+      "snowman"
+    ],
+    "verb": "beside",
+    "place": "snow",
+    "other": [
+      "equal size"
+    ],
+    "type": "relation",
+    "negative": false
+  },
+  {
+    "text": "Make the lemon float just above the teapot, with a gap.",
+    "subjects": [
+      "lemon",
+      "teapot"
+    ],
+    "verb": "above",
+    "place": null,
+    "other": [
+      "no contact"
+    ],
+    "type": "relation",
+    "negative": false
+  },
+  {
+    "text": "Wrap a green snake around the blue lantern.",
+    "subjects": [
+      "snake",
+      "lantern"
+    ],
+    "verb": "wrapped around",
+    "place": null,
+    "other": [
+      "green snake",
+      "blue lantern"
+    ],
+    "type": "relation",
+    "negative": false
+  },
+  {
+    "text": "A fox sleeping inside an old suitcase on the station platform.",
+    "subjects": [
+      "fox",
+      "luggage"
+    ],
+    "verb": "inside",
+    "place": "station",
+    "other": [
+      "sleeping",
+      "suitcase open"
+    ],
+    "type": "relation",
+    "negative": false
+  },
+  {
+    "text": "The owl should be facing the red panda across a narrow canal.",
+    "subjects": [
+      "owl",
+      "red panda"
+    ],
+    "verb": "facing",
+    "place": "canal",
+    "other": [
+      "water separates subjects"
+    ],
+    "type": "relation",
+    "negative": false
+  },
+  {
+    "text": "Show a dog's nose and paws poking up over a window sill, the rest of him hidden.",
+    "subjects": [
+      "dog",
+      "window"
+    ],
+    "verb": "behind",
+    "place": null,
+    "other": [
+      "dog partly hidden",
+      "paws visible"
+    ],
+    "type": "occlusion",
+    "negative": false
+  },
+  {
+    "text": "A blue toad's hands gripping the wheel of a red car. The door hides its legs.",
+    "subjects": [
+      "toad",
+      "car"
+    ],
+    "verb": "driving",
+    "place": null,
+    "other": [
+      "blue toad",
+      "red car",
+      "grip visible",
+      "legs occluded"
+    ],
+    "type": "occlusion",
+    "negative": false
+  },
+  {
+    "text": "The white rabbit is riding a motorcycle, both feet on the pegs and ears streaming behind.",
+    "subjects": [
+      "rabbit",
+      "motorcycle"
+    ],
+    "verb": "riding",
+    "place": null,
+    "other": [
+      "white rabbit",
+      "foot contact",
+      "ears trailing"
+    ],
+    "type": "occlusion",
+    "negative": false
+  },
+  {
+    "text": "A ginger kitten at the piano, fingers resting on the black keys, paws visible.",
+    "subjects": [
+      "cat",
+      "piano"
+    ],
+    "verb": "playing keys",
+    "place": null,
+    "other": [
+      "orange cat",
+      "paw contact"
+    ],
+    "type": "occlusion",
+    "negative": false
+  },
+  {
+    "text": "Robot tipping a coffee pot over a yellow mug. There's a thin stream of coffee hitting the middle.",
+    "subjects": [
+      "robot",
+      "coffee"
+    ],
+    "verb": "pouring",
+    "place": null,
+    "other": [
+      "pouring vessel",
+      "yellow mug",
+      "stream reaches center"
+    ],
+    "type": "occlusion",
+    "negative": false
+  },
+  {
+    "text": "A red panda lifting noodles out of a bowl with two chopsticks, one strand in its mouth.",
+    "subjects": [
+      "red panda",
+      "steaming bowl"
+    ],
+    "verb": "eating",
+    "place": null,
+    "other": [
+      "noodle reaches mouth",
+      "bowl",
+      "chopsticks"
+    ],
+    "type": "occlusion",
+    "negative": false
+  },
+  {
+    "text": "Half the submarine is hidden behind a red coral fan on the reef.",
+    "subjects": [
+      "submarine",
+      "coral"
+    ],
+    "verb": "behind",
+    "place": "underwater reef",
+    "other": [
+      "red coral",
+      "partial occlusion"
+    ],
+    "type": "occlusion",
+    "negative": false
+  },
+  {
+    "text": "A train just coming out of a mountain tunnel, rear carriages still inside.",
+    "subjects": [
+      "train",
+      "tunnel"
+    ],
+    "verb": "emerging from",
+    "place": "mountains",
+    "other": [
+      "rear hidden"
+    ],
+    "type": "occlusion",
+    "negative": false
+  },
+  {
+    "text": "A small bird asleep, dreaming of a blue toad driving a red car.",
+    "subjects": [
+      "bird",
+      "toad"
+    ],
+    "verb": "dreaming of",
+    "place": null,
+    "other": [
+      "dream bubble",
+      "blue toad driving red car"
+    ],
+    "type": "nested",
+    "negative": false
+  },
+  {
+    "text": "In the owl's dream a robot plays the piano on top of a tower.",
+    "subjects": [
+      "owl",
+      "robot"
+    ],
+    "verb": "dreaming of",
+    "place": null,
+    "other": [
+      "dream bubble",
+      "robot playing piano",
+      "tower"
+    ],
+    "type": "nested",
+    "negative": false
+  },
+  {
+    "text": "A wizard holding a snow globe with a tiny village inside it.",
+    "subjects": [
+      "wizard",
+      "snow globe"
+    ],
+    "verb": "holding",
+    "place": null,
+    "other": [
+      "miniature village inside globe"
+    ],
+    "type": "nested",
+    "negative": false
+  },
+  {
+    "text": "An old robot painting a picture of a fox who's driving a convertible.",
+    "subjects": [
+      "robot",
+      "fox"
+    ],
+    "verb": "painting",
+    "place": null,
+    "other": [
+      "fox driving convertible inside picture"
+    ],
+    "type": "nested",
+    "negative": false
+  },
+  {
+    "text": "The rabbit is staring at its own reflection in a puddle after the rain.",
+    "subjects": [
+      "rabbit",
+      "rabbit"
+    ],
+    "verb": "reflected in",
+    "place": "puddle",
+    "other": [
+      "inverted reflection",
+      "one actual rabbit"
+    ],
+    "type": "nested",
+    "negative": false
+  },
+  {
+    "text": "A cat watches a video of a dog surfing on a little television set.",
+    "subjects": [
+      "cat",
+      "dog"
+    ],
+    "verb": "watching",
+    "place": null,
+    "other": [
+      "surfing dog on TV"
+    ],
+    "type": "nested",
+    "negative": false
+  },
+  {
+    "text": "Make it a fox driving through the city, not a rabbit.",
+    "subjects": [
+      "fox"
+    ],
+    "verb": "driving",
+    "place": "city",
+    "other": [
+      "exclude rabbit"
+    ],
+    "type": "negation",
+    "negative": false
+  },
+  {
+    "text": "A red panda beside a motorcycle. Please don't put it on the bike.",
+    "subjects": [
+      "red panda",
+      "motorcycle"
+    ],
+    "verb": "beside",
+    "place": null,
+    "other": [
+      "no riding"
+    ],
+    "type": "negation",
+    "negative": false
+  },
+  {
+    "text": "No car this time, just the blue toad with a book curled up by the fire reading.",
+    "subjects": [
+      "toad",
+      "open book"
+    ],
+    "verb": "reading",
+    "place": "fireplace",
+    "other": [
+      "blue toad",
+      "no car"
+    ],
+    "type": "negation",
+    "negative": false
+  },
+  {
+    "text": "A dog, no wait, a cat playing electric guitar in the rain.",
+    "subjects": [
+      "cat",
+      "electric guitar"
+    ],
+    "verb": "playing guitar",
+    "place": null,
+    "other": [
+      "rain",
+      "exclude dog"
+    ],
+    "type": "negation",
+    "negative": false
+  },
+  {
+    "text": "I don't mean the instrument. Show a bass swimming through a reef.",
+    "subjects": [
+      "bass"
+    ],
+    "verb": "swimming",
+    "place": "underwater reef",
+    "other": [
+      "fish",
+      "no instrument"
+    ],
+    "type": "negation",
+    "negative": false
+  },
+  {
+    "text": "No people or animals, just the empty streets of Tokyo before sunrise.",
+    "subjects": [],
+    "verb": null,
+    "place": "tokyo",
+    "other": [
+      "dawn",
+      "exclude people and animals"
+    ],
+    "type": "negation",
+    "negative": false
+  },
+  {
+    "text": "On a wall there's an ad for pizza. The actual subject is a silver robot playing piano in a bar.",
+    "subjects": [
+      "robot",
+      "piano"
+    ],
+    "verb": "playing keys",
+    "place": "bar",
+    "other": [
+      "silver robot",
+      "pizza poster"
+    ],
+    "type": "distractor",
+    "negative": false
+  },
+  {
+    "text": "Shot like a travel poster, loads of pink, tiny birds in the distance, an owl reading at the canalside.",
+    "subjects": [
+      "owl"
+    ],
+    "verb": "reading",
+    "place": "canal",
+    "other": [
+      "pink",
+      "background birds",
+      "poster"
+    ],
+    "type": "distractor",
+    "negative": false
+  },
+  {
+    "text": "A coffee shop in Tokyo with the focus on the tabby playing a little guitar.",
+    "subjects": [
+      "cat",
+      "guitar"
+    ],
+    "verb": "playing guitar",
+    "place": "tokyo",
+    "other": [
+      "tabby",
+      "coffee shop"
+    ],
+    "type": "distractor",
+    "negative": false
+  },
+  {
+    "text": "A blue car on a billboard high above the street where a red fox is riding a motorbike.",
+    "subjects": [
+      "fox",
+      "motorcycle"
+    ],
+    "verb": "riding",
+    "place": "city",
+    "other": [
+      "red fox",
+      "blue car on billboard"
+    ],
+    "type": "distractor",
+    "negative": false
+  },
+  {
+    "text": "At the end of a really long day, the last thing my little wizard wants is to paint another picture of a frog. He's fishing by a cherry pond instead.",
+    "subjects": [
+      "wizard"
+    ],
+    "verb": "fishing",
+    "place": "cherry pond",
+    "other": [
+      "no painting"
+    ],
+    "type": "distractor",
+    "negative": false
+  },
+  {
+    "text": "Think of a neon album cover with lots of chrome. Center on a rabbit in leather on a motorcycle.",
+    "subjects": [
+      "rabbit",
+      "motorcycle"
+    ],
+    "verb": "riding",
+    "place": null,
+    "other": [
+      "leather jacket",
+      "chrome",
+      "neon"
+    ],
+    "type": "distractor",
+    "negative": false
+  },
+  {
+    "text": "At sunset there's a fishing boat in the distance, but up close a green cat is driving a car.",
+    "subjects": [
+      "cat",
+      "car"
+    ],
+    "verb": "driving",
+    "place": null,
+    "other": [
+      "green cat",
+      "background boat",
+      "sunset"
+    ],
+    "type": "distractor",
+    "negative": false
+  },
+  {
+    "text": "Surrounded by stars and planets a red panda in a spacesuit is pouring a drink into a little cup.",
+    "subjects": [
+      "red panda",
+      "cup"
+    ],
+    "verb": "pouring",
+    "place": "deep space",
+    "other": [
+      "spacesuit",
+      "stars"
+    ],
+    "type": "distractor",
+    "negative": false
+  },
+  {
+    "text": "An owl flies through a rainstorm above a harbor where two cats are sitting in a boat.",
+    "subjects": [
+      "owl"
+    ],
+    "verb": "flying",
+    "place": "rainy harbor",
+    "other": [
+      "cats in boat",
+      "rain"
+    ],
+    "type": "distractor",
+    "negative": false
+  },
+  {
+    "text": "Imagine a puzzle box illustration. A small silver robot holds up an emerald against the light.",
+    "subjects": [
+      "robot",
+      "emerald"
+    ],
+    "verb": "holding",
+    "place": null,
+    "other": [
+      "silver robot",
+      "green gem"
+    ],
+    "type": "distractor",
+    "negative": false
+  },
+  {
+    "text": "Can I have just a little red fire engine centered on the page?",
+    "subjects": [
+      "fire engine"
+    ],
+    "verb": null,
+    "place": null,
+    "other": [
+      "red",
+      "centered"
+    ],
+    "type": "single",
+    "negative": false
+  },
+  {
+    "text": "purple hot-air balloon, nothing else in the sky",
+    "subjects": [
+      "hot air balloon"
+    ],
+    "verb": null,
+    "place": null,
+    "other": [
+      "purple"
+    ],
+    "type": "single",
+    "negative": false
+  },
+  {
+    "text": "I want a close-up of a calico kitten looking straight at me.",
+    "subjects": [
+      "calico cat"
+    ],
+    "verb": null,
+    "place": null,
+    "other": [
+      "direct gaze",
+      "close up"
+    ],
+    "type": "single",
+    "negative": false
+  },
+  {
+    "text": "One enormous jelly donut with a bite taken out.",
+    "subjects": [
+      "donut"
+    ],
+    "verb": null,
+    "place": null,
+    "other": [
+      "bite missing",
+      "jelly filling"
+    ],
+    "type": "single",
+    "negative": false
+  },
+  {
+    "text": "Show me a silver saxophone with the light glinting off it.",
+    "subjects": [
+      "sax"
+    ],
+    "verb": null,
+    "place": null,
+    "other": [
+      "silver",
+      "glints"
+    ],
+    "type": "single",
+    "negative": false
+  },
+  {
+    "text": "A retro computer glowing green in a room lit only by its monitor.",
+    "subjects": [
+      "retro computer"
+    ],
+    "verb": null,
+    "place": "room",
+    "other": [
+      "monitor lights room",
+      "green glow"
+    ],
+    "type": "single",
+    "negative": false
+  },
+  {
+    "text": "A blue mug full of hot chocolate, a few marshmallows on top.",
+    "subjects": [
+      "mug"
+    ],
+    "verb": null,
+    "place": null,
+    "other": [
+      "blue mug",
+      "hot chocolate",
+      "marshmallows"
+    ],
+    "type": "single",
+    "negative": false
+  },
+  {
+    "text": "Looking for a chunky blue pickup parked on a mountain road.",
+    "subjects": [
+      "pickup"
+    ],
+    "verb": null,
+    "place": "mountains",
+    "other": [
+      "blue",
+      "road"
+    ],
+    "type": "single",
+    "negative": false
+  },
+  {
+    "text": "just a plain old well worn pair of jeans",
+    "subjects": [
+      "jeans"
+    ],
+    "verb": null,
+    "place": null,
+    "other": [
+      "faded"
+    ],
+    "type": "single",
+    "negative": false
+  },
+  {
+    "text": "Could we get one of those little round cactus plants with a flower on it?",
+    "subjects": [
+      "cactus flower"
+    ],
+    "verb": null,
+    "place": null,
+    "other": [
+      "round cactus"
+    ],
+    "type": "single",
+    "negative": false
+  },
+  {
+    "text": "A giant humpback whale breaching, with sea cliffs in the distance.",
+    "subjects": [
+      "whale"
+    ],
+    "verb": "breaching",
+    "place": "sea cliffs",
+    "other": [
+      "humpback"
+    ],
+    "type": "single",
+    "negative": false
+  },
+  {
+    "text": "an old fashioned record player in a cozy apartment",
+    "subjects": [
+      "turntable"
+    ],
+    "verb": null,
+    "place": "apartment",
+    "other": [
+      "vintage"
+    ],
+    "type": "single",
+    "negative": false
+  },
+  {
+    "text": "tiny hummingbird, just hovering in place with its wings a blur",
+    "subjects": [
+      "hummingbird"
+    ],
+    "verb": "hovering",
+    "place": null,
+    "other": [
+      "blurry wings"
+    ],
+    "type": "single",
+    "negative": false
+  },
+  {
+    "text": "a huge red and white striped lighthouse at a rainy harbour",
+    "subjects": [
+      "lighthouse"
+    ],
+    "verb": null,
+    "place": "rainy harbor",
+    "other": [
+      "red white stripes"
+    ],
+    "type": "single",
+    "negative": false
+  },
+  {
+    "text": "Please make a tiny pixel art version of a pink cassette tape",
+    "subjects": [
+      "cassette tape"
+    ],
+    "verb": null,
+    "place": null,
+    "other": [
+      "pink"
+    ],
+    "type": "single",
+    "negative": false
+  },
+  {
+    "text": "a bunch of yellow daffodils in the sunshine",
+    "subjects": [
+      "daffodil"
+    ],
+    "verb": null,
+    "place": null,
+    "other": [
+      "yellow",
+      "multiple",
+      "sunny"
+    ],
+    "type": "single",
+    "negative": false
+  },
+  {
+    "text": "An octopus juggling six bright oranges underwater.",
+    "subjects": [
+      "octopus",
+      "orange"
+    ],
+    "verb": "juggling",
+    "place": "underwater reef",
+    "other": [
+      "six oranges",
+      "tentacles"
+    ],
+    "type": "new action",
+    "negative": false
+  },
+  {
+    "text": "A wizard knitting a very long scarf in a rocking chair.",
+    "subjects": [
+      "wizard",
+      "scarf"
+    ],
+    "verb": "knitting",
+    "place": null,
+    "other": [
+      "long scarf",
+      "rocking chair"
+    ],
+    "type": "new action",
+    "negative": false
+  },
+  {
+    "text": "An otter taking a photo of a fox by the pine mountain lake.",
+    "subjects": [
+      "otter",
+      "fox"
+    ],
+    "verb": "photographing",
+    "place": "pine mountain lake",
+    "other": [
+      "camera"
+    ],
+    "type": "new action",
+    "negative": false
+  },
+  {
+    "text": "A pig doing ballet in front of a theater curtain.",
+    "subjects": [
+      "pig"
+    ],
+    "verb": "dancing",
+    "place": "theater",
+    "other": [
+      "ballet",
+      "stage curtain"
+    ],
+    "type": "new action",
+    "negative": false
+  },
+  {
+    "text": "Can you have a penguin carefully balancing a cup of tea on its head?",
+    "subjects": [
+      "penguin",
+      "teacup"
+    ],
+    "verb": "balancing",
+    "place": null,
+    "other": [
+      "cup on head"
+    ],
+    "type": "new action",
+    "negative": false
+  },
+  {
+    "text": "a yellow submarine towing a tiny red rowboat",
+    "subjects": [
+      "submarine",
+      "rowboat"
+    ],
+    "verb": "towing",
+    "place": "ocean",
+    "other": [
+      "tow line",
+      "red boat",
+      "yellow sub"
+    ],
+    "type": "new action",
+    "negative": false
+  },
+  {
+    "text": "A grizzly baking a birthday cake in a bright kitchen.",
+    "subjects": [
+      "grizzly",
+      "cake"
+    ],
+    "verb": "baking",
+    "place": "kitchen",
+    "other": [
+      "birthday cake"
+    ],
+    "type": "new action",
+    "negative": false
+  },
+  {
+    "text": "A tiny astronaut repairing a broken satellite far from Earth.",
+    "subjects": [
+      "astronaut",
+      "satellite"
+    ],
+    "verb": "repairing",
+    "place": "deep space",
+    "other": [
+      "small astronaut",
+      "tools"
+    ],
+    "type": "new action",
+    "negative": false
+  },
+  {
+    "text": "A mouse conducting an orchestra of frogs on a lily pad.",
+    "subjects": [
+      "mouse",
+      "frog"
+    ],
+    "verb": "conducting",
+    "place": "pond",
+    "other": [
+      "many frogs",
+      "lily pad"
+    ],
+    "type": "new action",
+    "negative": false
+  },
+  {
+    "text": "The robot is watering a sunflower on a rooftop garden in Tokyo.",
+    "subjects": [
+      "robot",
+      "sunflower"
+    ],
+    "verb": "watering",
+    "place": "tokyo",
+    "other": [
+      "rooftop",
+      "watering can"
+    ],
+    "type": "new action",
+    "negative": false
+  },
+  {
+    "text": "a purple pangolin on a mossy rock please",
+    "subjects": [
+      "pangolin",
+      "rock"
+    ],
+    "verb": "on top of",
+    "place": null,
+    "other": [
+      "purple animal",
+      "moss"
+    ],
+    "type": "outside",
+    "negative": false
+  },
+  {
+    "text": "I'd like an aardvark riding a penny farthing through a sleepy English village.",
+    "subjects": [
+      "aardvark",
+      "penny farthing"
+    ],
+    "verb": "riding",
+    "place": "village",
+    "other": [
+      "large front wheel"
+    ],
+    "type": "outside",
+    "negative": false
+  },
+  {
+    "text": "A tiny heron riding an escalator in the airport.",
+    "subjects": [
+      "heron",
+      "escalator"
+    ],
+    "verb": "riding",
+    "place": "airport",
+    "other": [
+      "tiny bird"
+    ],
+    "type": "outside",
+    "negative": false
+  },
+  {
+    "text": "A sleepy capybara in a barrel shaped hot tub in the snow.",
+    "subjects": [
+      "capybara",
+      "hot tub"
+    ],
+    "verb": "inside",
+    "place": "snow",
+    "other": [
+      "barrel tub",
+      "steam"
+    ],
+    "type": "outside",
+    "negative": false
+  },
+  {
+    "text": "A slow moving airship drifting above an endless field of lavender.",
+    "subjects": [
+      "zeppelin",
+      "lavender flower"
+    ],
+    "verb": "floating above",
+    "place": "lavender field",
+    "other": [
+      "purple flowers"
+    ],
+    "type": "outside",
+    "negative": false
+  },
+  {
+    "text": "paint me a velvet chaise longue in an art deco train station",
+    "subjects": [
+      "chaise longue"
+    ],
+    "verb": null,
+    "place": "station",
+    "other": [
+      "velvet",
+      "art deco"
+    ],
+    "type": "outside",
+    "negative": false
+  },
+  {
+    "text": "A violet moth hovering around a brass lantern at dusk.",
+    "subjects": [
+      "moth",
+      "lantern"
+    ],
+    "verb": "hovering",
+    "place": null,
+    "other": [
+      "purple wings",
+      "brass",
+      "dusk"
+    ],
+    "type": "outside",
+    "negative": false
+  },
+  {
+    "text": "A jellyfish shaped spaceship docking at an orbital research station.",
+    "subjects": [
+      "spaceship",
+      "space station"
+    ],
+    "verb": "docking",
+    "place": "deep space",
+    "other": [
+      "jellyfish silhouette"
+    ],
+    "type": "outside",
+    "negative": false
+  },
+  {
+    "text": "Do an axolotl in a diving suit riding a giant manta ray.",
+    "subjects": [
+      "axolotl",
+      "manta ray"
+    ],
+    "verb": "riding",
+    "place": "underwater reef",
+    "other": [
+      "diving suit",
+      "large manta"
+    ],
+    "type": "outside",
+    "negative": false
+  },
+  {
+    "text": "Can it draw a platypus playing a didgeridoo under a gum tree?",
+    "subjects": [
+      "platypus",
+      "didgeridoo"
+    ],
+    "verb": "playing music",
+    "place": "forest",
+    "other": [
+      "gum tree"
+    ],
+    "type": "outside",
+    "negative": false
+  },
+  {
+    "text": "A bulldozer pushing a pile of snow down Main Street.",
+    "subjects": [
+      "bulldozer",
+      "snow pile"
+    ],
+    "verb": "pushing",
+    "place": "city",
+    "other": [
+      "snow"
+    ],
+    "type": "outside",
+    "negative": false
+  },
+  {
+    "text": "a little kiwi bird asleep beneath a fern in a rainforest",
+    "subjects": [
+      "kiwi bird",
+      "fern"
+    ],
+    "verb": "sleeping under",
+    "place": "rainforest",
+    "other": [
+      "small bird"
+    ],
+    "type": "outside",
+    "negative": false
+  },
+  {
+    "text": "Empty Tokyo crossing after a downpour. No cars, no pedestrians.",
+    "subjects": [],
+    "verb": null,
+    "place": "tokyo",
+    "other": [
+      "rain",
+      "empty streets"
+    ],
+    "type": "place only",
+    "negative": false
+  },
+  {
+    "text": "Just space, as deep and dark as possible, with a few distant stars.",
+    "subjects": [],
+    "verb": null,
+    "place": "deep space",
+    "other": [
+      "dark sky",
+      "distant stars"
+    ],
+    "type": "place only",
+    "negative": false
+  },
+  {
+    "text": "A coral reef seen from underwater, sunlight shining down in ripples.",
+    "subjects": [],
+    "verb": null,
+    "place": "underwater reef",
+    "other": [
+      "coral",
+      "light rays"
+    ],
+    "type": "place only",
+    "negative": false
+  },
+  {
+    "text": "A town of towers on an island floating high above the clouds.",
+    "subjects": [],
+    "verb": null,
+    "place": "floating citadel",
+    "other": [
+      "island in sky",
+      "towers"
+    ],
+    "type": "place only",
+    "negative": false
+  },
+  {
+    "text": "A pine forest reflected almost perfectly in an alpine lake.",
+    "subjects": [],
+    "verb": null,
+    "place": "pine mountain lake",
+    "other": [
+      "pine trees",
+      "reflection",
+      "mountains"
+    ],
+    "type": "place only",
+    "negative": false
+  },
+  {
+    "text": "quiet canals at dawn with little bridges leading between houses",
+    "subjects": [],
+    "verb": null,
+    "place": "canal",
+    "other": [
+      "dawn",
+      "bridges"
+    ],
+    "type": "place only",
+    "negative": false
+  },
+  {
+    "text": "Can you do a stormy port at night, with rain lit up by the dock lights?",
+    "subjects": [],
+    "verb": null,
+    "place": "rainy harbor",
+    "other": [
+      "night",
+      "rain",
+      "dock lights"
+    ],
+    "type": "place only",
+    "negative": false
+  },
+  {
+    "text": "quiet little village on a hillside, all the leaves turning orange",
+    "subjects": [],
+    "verb": null,
+    "place": "autumn village",
+    "other": [
+      "autumn leaves",
+      "hillside"
+    ],
+    "type": "place only",
+    "negative": false
+  },
+  {
+    "text": "A deep forest in winter under a blanket of fresh snow.",
+    "subjects": [],
+    "verb": null,
+    "place": "forest",
+    "other": [
+      "snow",
+      "winter"
+    ],
+    "type": "place only",
+    "negative": false
+  },
+  {
+    "text": "Rolling sand dunes under a huge sky. No foreground characters, please.",
+    "subjects": [],
+    "verb": null,
+    "place": "desert",
+    "other": [
+      "dunes",
+      "no characters"
+    ],
+    "type": "place only",
+    "negative": false
+  },
+  {
+    "text": "I just want a candlelit library stretching off into the distance.",
+    "subjects": [],
+    "verb": null,
+    "place": "library",
+    "other": [
+      "candles",
+      "bookshelves"
+    ],
+    "type": "place only",
+    "negative": false
+  },
+  {
+    "text": "A mountain pass made of glass, glowing blue in the middle of a blizzard.",
+    "subjects": [],
+    "verb": null,
+    "place": "mountains",
+    "other": [
+      "glass",
+      "blue glow",
+      "snow"
+    ],
+    "type": "place only",
+    "negative": false
+  },
+  {
+    "text": "",
+    "subjects": [],
+    "verb": null,
+    "place": null,
+    "other": [],
+    "type": "negative empty",
+    "negative": true
+  },
+  {
+    "text": "...?!?!!?",
+    "subjects": [],
+    "verb": null,
+    "place": null,
+    "other": [],
+    "type": "negative noise",
+    "negative": true
+  },
+  {
+    "text": "912 047 268 533",
+    "subjects": [],
+    "verb": null,
+    "place": null,
+    "other": [],
+    "type": "negative noise",
+    "negative": true
+  },
+  {
+    "text": "asdflkj pqzxv mnxx",
+    "subjects": [],
+    "verb": null,
+    "place": null,
+    "other": [],
+    "type": "negative noise",
+    "negative": true
+  },
+  {
+    "text": "aaaaaa eeeee iiiii",
+    "subjects": [],
+    "verb": null,
+    "place": null,
+    "other": [],
+    "type": "negative noise",
+    "negative": true
+  },
+  {
+    "text": "zzzzxxxyyy zzx yz",
+    "subjects": [],
+    "verb": null,
+    "place": null,
+    "other": [],
+    "type": "negative noise",
+    "negative": true
+  },
+  {
+    "text": "Please, can you do it again?",
+    "subjects": [],
+    "verb": null,
+    "place": null,
+    "other": [],
+    "type": "negative language",
+    "negative": true
+  },
+  {
+    "text": "hmm idk, whatever you think works best",
+    "subjects": [],
+    "verb": null,
+    "place": null,
+    "other": [],
+    "type": "negative language",
+    "negative": true
+  },
+  {
+    "text": "This is a test.",
+    "subjects": [],
+    "verb": null,
+    "place": null,
+    "other": [],
+    "type": "negative language",
+    "negative": true
+  },
+  {
+    "text": "let me think for a sec",
+    "subjects": [],
+    "verb": null,
+    "place": null,
+    "other": [],
+    "type": "negative language",
+    "negative": true
+  },
+  {
+    "text": "a the in on and of for to by",
+    "subjects": [],
+    "verb": null,
+    "place": null,
+    "other": [],
+    "type": "negative language",
+    "negative": true
+  },
+  {
+    "text": "all the way over there",
+    "subjects": [],
+    "verb": null,
+    "place": null,
+    "other": [],
+    "type": "negative language",
+    "negative": true
+  },
+  {
+    "text": "Why is this taking so long to load?",
+    "subjects": [],
+    "verb": null,
+    "place": null,
+    "other": [],
+    "type": "negative unrelated",
+    "negative": true
+  },
+  {
+    "text": "What did I type last time?",
+    "subjects": [],
+    "verb": null,
+    "place": null,
+    "other": [],
+    "type": "negative unrelated",
+    "negative": true
+  },
+  {
+    "text": "How do I switch back to the previous version?",
+    "subjects": [],
+    "verb": null,
+    "place": null,
+    "other": [],
+    "type": "negative unrelated",
+    "negative": true
+  },
+  {
+    "text": "How much is thirteen times twenty?",
+    "subjects": [],
+    "verb": null,
+    "place": null,
+    "other": [],
+    "type": "negative unrelated",
+    "negative": true
+  },
+  {
+    "text": "Call me back when you're ready.",
+    "subjects": [],
+    "verb": null,
+    "place": null,
+    "other": [],
+    "type": "negative unrelated",
+    "negative": true
+  },
+  {
+    "text": "My order was cancelled yesterday.",
+    "subjects": [],
+    "verb": null,
+    "place": null,
+    "other": [],
+    "type": "negative unrelated",
+    "negative": true
+  },
+  {
+    "text": "Do I need to sign in to continue?",
+    "subjects": [],
+    "verb": null,
+    "place": null,
+    "other": [],
+    "type": "negative unrelated",
+    "negative": true
+  },
+  {
+    "text": "Can somebody explain why that happened?",
+    "subjects": [],
+    "verb": null,
+    "place": null,
+    "other": [],
+    "type": "negative unrelated",
+    "negative": true
+  },
+  {
+    "text": "Uncertainty, nothing more.",
+    "subjects": [],
+    "verb": null,
+    "place": null,
+    "other": [],
+    "type": "negative abstract",
+    "negative": true
+  },
+  {
+    "text": "I changed my mind.",
+    "subjects": [],
+    "verb": null,
+    "place": null,
+    "other": [],
+    "type": "negative abstract",
+    "negative": true
+  },
+  {
+    "text": "What does honesty mean?",
+    "subjects": [],
+    "verb": null,
+    "place": null,
+    "other": [],
+    "type": "negative abstract",
+    "negative": true
+  },
+  {
+    "text": "Just a vague sense of possibility.",
+    "subjects": [],
+    "verb": null,
+    "place": null,
+    "other": [],
+    "type": "negative abstract",
+    "negative": true
+  },
+  {
+    "text": "It's a little bit too much.",
+    "subjects": [],
+    "verb": null,
+    "place": null,
+    "other": [],
+    "type": "negative abstract",
+    "negative": true
+  },
+  {
+    "text": "The classification depends on the category.",
+    "subjects": [],
+    "verb": null,
+    "place": null,
+    "other": [],
+    "type": "negative partial",
+    "negative": true
+  },
+  {
+    "text": "The argument was fundamentally misguided.",
+    "subjects": [],
+    "verb": null,
+    "place": null,
+    "other": [],
+    "type": "negative partial",
+    "negative": true
+  },
+  {
+    "text": "That was a particularly difficult calculation.",
+    "subjects": [],
+    "verb": null,
+    "place": null,
+    "other": [],
+    "type": "negative partial",
+    "negative": true
+  },
+  {
+    "text": "Please reconsider your application.",
+    "subjects": [],
+    "verb": null,
+    "place": null,
+    "other": [],
+    "type": "negative partial",
+    "negative": true
+  },
+  {
+    "text": "The catalog was updated automatically.",
+    "subjects": [],
+    "verb": null,
+    "place": null,
+    "other": [],
+    "type": "negative partial",
+    "negative": true
+  }
+]

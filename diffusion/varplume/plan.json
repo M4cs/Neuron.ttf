@@ -1,0 +1,494 @@
+{
+  "name": "Varplume",
+  "version": 1,
+  "transparent": 16,
+  "radius": 11,
+  "anchorSpace": [
+    96,
+    64
+  ],
+  "width": 192,
+  "height": 128,
+  "facing": "left",
+  "poses": {
+    "train": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "test": [
+      6
+    ]
+  },
+  "designs": {
+    "train": [
+      "waterfowl",
+      "raptor",
+      "songbird",
+      "penguin",
+      "owl"
+    ],
+    "test": [
+      "swift"
+    ]
+  },
+  "colors": [
+    "white",
+    "black",
+    "brown",
+    "golden",
+    "red",
+    "blue",
+    "green",
+    "purple",
+    "pink",
+    "silver"
+  ],
+  "colorsEquipment": [
+    "blue",
+    "red",
+    "golden",
+    "golden",
+    "red",
+    "blue",
+    "green",
+    "purple",
+    "purple",
+    "silver"
+  ],
+  "profiles": {
+    "pelican": [
+      "waterfowl",
+      "white",
+      "pink",
+      "silver",
+      "brown"
+    ],
+    "duck": [
+      "waterfowl",
+      "brown",
+      "golden",
+      "red",
+      "white"
+    ],
+    "seagull": [
+      "waterfowl",
+      "white",
+      "silver",
+      "silver",
+      "white"
+    ],
+    "eagle": [
+      "raptor",
+      "brown",
+      "golden",
+      "silver",
+      "black"
+    ],
+    "parrot": [
+      "songbird",
+      "red",
+      "green",
+      "white",
+      "green"
+    ],
+    "toucan": [
+      "songbird",
+      "black",
+      "green",
+      "green",
+      "purple"
+    ],
+    "puffin": [
+      "penguin",
+      "black",
+      "silver",
+      "black",
+      "black"
+    ],
+    "owl": [
+      "owl",
+      "brown",
+      "white",
+      "brown",
+      "golden"
+    ],
+    "cardinal": [
+      "songbird",
+      "red",
+      "pink",
+      "red",
+      "brown"
+    ],
+    "raven": [
+      "raptor",
+      "black",
+      "purple",
+      "black",
+      "black"
+    ],
+    "kingfisher": [
+      "songbird",
+      "blue",
+      "blue",
+      "red",
+      "black"
+    ],
+    "penguin": [
+      "penguin",
+      "black",
+      "silver",
+      "black",
+      "black"
+    ]
+  },
+  "actions": {
+    "snowboarding": [
+      "carve",
+      "deep turn",
+      "air grab",
+      "peak",
+      "sweep",
+      "coast",
+      "tail lift"
+    ],
+    "skateboarding": [
+      "cruise",
+      "ollie",
+      "nose manual",
+      "drop",
+      "tail manual",
+      "pump",
+      "hangtime"
+    ],
+    "surfing": [
+      "bottom turn",
+      "cutback",
+      "lean out",
+      "wave crest",
+      "barrel",
+      "trim",
+      "snap"
+    ],
+    "dancing": [
+      "disco",
+      "arabesque",
+      "hand wave",
+      "kick",
+      "tango",
+      "moon step",
+      "pirouette"
+    ],
+    "running": [
+      "dash",
+      "stride",
+      "launch",
+      "recover",
+      "sprint",
+      "float",
+      "stretch"
+    ],
+    "jumping": [
+      "star",
+      "split leap",
+      "tuck",
+      "pike",
+      "reach",
+      "bound",
+      "heel kick"
+    ],
+    "sleeping": [
+      "curled",
+      "pillow hug",
+      "tucked",
+      "side nap",
+      "sprawl",
+      "dreamer",
+      "blanket wrap"
+    ],
+    "cycling": [
+      "right drive",
+      "downstroke",
+      "bottom",
+      "return",
+      "left drive",
+      "pull",
+      "top"
+    ],
+    "driving": [
+      "cruise",
+      "tight turn",
+      "upright",
+      "quick left",
+      "quick right",
+      "overtake",
+      "braking"
+    ],
+    "riding": [
+      "cruise",
+      "tuck",
+      "upright",
+      "throttle",
+      "easing off",
+      "bank",
+      "charging"
+    ]
+  },
+  "parts": [
+    "clear",
+    "torso",
+    "collar",
+    "hood",
+    "cape",
+    "scarf",
+    "farArm",
+    "nearArm",
+    "farHand",
+    "nearHand",
+    "farLeg",
+    "nearLeg",
+    "farFoot",
+    "nearFoot",
+    "belt",
+    "trim",
+    "gear",
+    "board",
+    "rail",
+    "binding",
+    "leash",
+    "frontWheel",
+    "rearWheel",
+    "truck",
+    "hub",
+    "frame",
+    "chain",
+    "crank",
+    "nearPedal",
+    "farPedal",
+    "saddle",
+    "handlebar",
+    "lamp",
+    "bottle",
+    "mat",
+    "pillow",
+    "blanket",
+    "patch",
+    "snow",
+    "foam",
+    "wave",
+    "streak",
+    "dust",
+    "spark",
+    "dream",
+    "shadow",
+    "seam",
+    "frontTire",
+    "rearTire",
+    "frontHub",
+    "rearHub",
+    "motor",
+    "bodywork",
+    "seat",
+    "controls",
+    "windshield",
+    "exhaust",
+    "cargo",
+    "footpeg",
+    "fork",
+    "farGrip",
+    "nearGrip",
+    "rearFender",
+    "frontFender",
+    "windshieldFrame",
+    "dash",
+    "door",
+    "accent",
+    "tail",
+    "fur",
+    "feather",
+    "nearWing",
+    "farWing",
+    "paw",
+    "chest",
+    "belly",
+    "nearPaw",
+    "farPaw"
+  ],
+  "roles": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "palette": [
+    [
+      23,
+      20,
+      38
+    ],
+    [
+      56,
+      50,
+      81
+    ],
+    [
+      116,
+      73,
+      151
+    ],
+    [
+      187,
+      131,
+      217
+    ],
+    [
+      119,
+      56,
+      70
+    ],
+    [
+      222,
+      87,
+      72
+    ],
+    [
+      255,
+      150,
+      84
+    ],
+    [
+      255,
+      210,
+      119
+    ],
+    [
+      255,
+      241,
+      201
+    ],
+    [
+      23,
+      75,
+      99
+    ],
+    [
+      37,
+      138,
+      150
+    ],
+    [
+      99,
+      206,
+      191
+    ],
+    [
+      182,
+      231,
+      219
+    ],
+    [
+      82,
+      132,
+      78
+    ],
+    [
+      178,
+      207,
+      95
+    ],
+    [
+      250,
+      148,
+      171
+    ]
+  ],
+  "objects": {
+    "snowboarding": "snowboard",
+    "skateboarding": "skateboard",
+    "surfing": "surfboard",
+    "dancing": null,
+    "running": null,
+    "jumping": null,
+    "sleeping": "quilt",
+    "cycling": "bicycle",
+    "driving": "car",
+    "riding": "motorcycle"
+  }
+}

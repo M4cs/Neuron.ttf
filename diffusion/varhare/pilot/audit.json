@@ -1,0 +1,307 @@
+{
+  "sum": {
+    "noBorder": 7776,
+    "eye": 7776,
+    "leftTire": 7776,
+    "rightTire": 7776,
+    "nearHand": 7776,
+    "nearContact": 7776,
+    "farHand": 7776,
+    "farContact": 7776,
+    "hub": 7776,
+    "footContact": 7776,
+    "seatContact": 7776
+  },
+  "errors": {},
+  "example": {},
+  "stats": {
+    "courier/dart": {
+      "n": 216,
+      "unique": 216,
+      "masks": 213,
+      "minArea": 10772,
+      "maxArea": 11309,
+      "issues": {}
+    },
+    "courier/scrambler": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 10232,
+      "maxArea": 10969,
+      "issues": {}
+    },
+    "courier/cruiser": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 9814,
+      "maxArea": 10780,
+      "issues": {}
+    },
+    "courier/scooter": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 9936,
+      "maxArea": 10856,
+      "issues": {}
+    },
+    "courier/tourer": {
+      "n": 216,
+      "unique": 216,
+      "masks": 215,
+      "minArea": 11238,
+      "maxArea": 11736,
+      "issues": {}
+    },
+    "courier/orbit": {
+      "n": 216,
+      "unique": 216,
+      "masks": 174,
+      "minArea": 10472,
+      "maxArea": 10907,
+      "issues": {}
+    },
+    "willow/dart": {
+      "n": 216,
+      "unique": 216,
+      "masks": 215,
+      "minArea": 10801,
+      "maxArea": 11484,
+      "issues": {}
+    },
+    "willow/scrambler": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 10285,
+      "maxArea": 11053,
+      "issues": {}
+    },
+    "willow/cruiser": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 9828,
+      "maxArea": 10801,
+      "issues": {}
+    },
+    "willow/scooter": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 9996,
+      "maxArea": 11011,
+      "issues": {}
+    },
+    "willow/tourer": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 11290,
+      "maxArea": 11782,
+      "issues": {}
+    },
+    "willow/orbit": {
+      "n": 216,
+      "unique": 216,
+      "masks": 195,
+      "minArea": 10515,
+      "maxArea": 11073,
+      "issues": {}
+    },
+    "angora/dart": {
+      "n": 216,
+      "unique": 216,
+      "masks": 215,
+      "minArea": 11050,
+      "maxArea": 11797,
+      "issues": {}
+    },
+    "angora/scrambler": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 10473,
+      "maxArea": 11423,
+      "issues": {}
+    },
+    "angora/cruiser": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 10077,
+      "maxArea": 11107,
+      "issues": {}
+    },
+    "angora/scooter": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 10220,
+      "maxArea": 11436,
+      "issues": {}
+    },
+    "angora/tourer": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 11507,
+      "maxArea": 12106,
+      "issues": {}
+    },
+    "angora/orbit": {
+      "n": 216,
+      "unique": 216,
+      "masks": 203,
+      "minArea": 10692,
+      "maxArea": 11388,
+      "issues": {}
+    },
+    "jack/dart": {
+      "n": 216,
+      "unique": 216,
+      "masks": 215,
+      "minArea": 11228,
+      "maxArea": 12027,
+      "issues": {}
+    },
+    "jack/scrambler": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 10758,
+      "maxArea": 11620,
+      "issues": {}
+    },
+    "jack/cruiser": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 10076,
+      "maxArea": 11283,
+      "issues": {}
+    },
+    "jack/scooter": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 10408,
+      "maxArea": 11421,
+      "issues": {}
+    },
+    "jack/tourer": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 11733,
+      "maxArea": 12215,
+      "issues": {}
+    },
+    "jack/orbit": {
+      "n": 216,
+      "unique": 216,
+      "masks": 197,
+      "minArea": 11007,
+      "maxArea": 11599,
+      "issues": {}
+    },
+    "snowshoe/dart": {
+      "n": 216,
+      "unique": 216,
+      "masks": 215,
+      "minArea": 10721,
+      "maxArea": 11616,
+      "issues": {}
+    },
+    "snowshoe/scrambler": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 10159,
+      "maxArea": 11231,
+      "issues": {}
+    },
+    "snowshoe/cruiser": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 9733,
+      "maxArea": 10837,
+      "issues": {}
+    },
+    "snowshoe/scooter": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 9907,
+      "maxArea": 11138,
+      "issues": {}
+    },
+    "snowshoe/tourer": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 11177,
+      "maxArea": 11932,
+      "issues": {}
+    },
+    "snowshoe/orbit": {
+      "n": 216,
+      "unique": 216,
+      "masks": 203,
+      "minArea": 10378,
+      "maxArea": 11188,
+      "issues": {}
+    },
+    "patch/dart": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 11033,
+      "maxArea": 11813,
+      "issues": {}
+    },
+    "patch/scrambler": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 10533,
+      "maxArea": 11404,
+      "issues": {}
+    },
+    "patch/cruiser": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 10059,
+      "maxArea": 10983,
+      "issues": {}
+    },
+    "patch/scooter": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 10235,
+      "maxArea": 11269,
+      "issues": {}
+    },
+    "patch/tourer": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 11509,
+      "maxArea": 12138,
+      "issues": {}
+    },
+    "patch/orbit": {
+      "n": 216,
+      "unique": 216,
+      "masks": 199,
+      "minArea": 10750,
+      "maxArea": 11395,
+      "issues": {}
+    }
+  }
+}

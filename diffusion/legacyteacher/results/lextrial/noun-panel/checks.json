@@ -1,0 +1,23 @@
+{
+  "bank": "6b7b14f2216fd902d281c6109451dbde114f442cb8d5c57fbb9baac8e5201902",
+  "model": "lextrial",
+  "observations": {
+    "192": {
+      "blank": "2597c716fd43871594670d494a389c54af1213fcba1827f52028dc553c71db11",
+      "prediction": "4e209fd796671f31aca919c3432a7958d86201ccec923a4a6c97fa01c2f61996",
+      "scores": "2024a3348c51cce48bbd65cc6c49016b94878fddf07db2106645a2a6b448409f",
+      "summary": "3826bc155a9f6176c644e93dd5ff038c64320e7f1c15b8ce60d0579b86e1c57e"
+    },
+    "96": {
+      "blank": "8bebff0963b00dce0eaf649ff9a77d966b1318b0553ddc027c7efdb0481525d2",
+      "prediction": "6aed03fc55c8191e3e4b70c8f294c024d251640d7c17da84d995794ab1b1b706",
+      "scores": "42cd414852bcbb08fd6950b1eee69c4010ab7d889620765b1bb1fca9c73481ba",
+      "summary": "bb25d8e8b7c7aff04905626dfdb5fc09c3593958500d72d1c1cfb35f6fa44c8f"
+    }
+  },
+  "procedure": "54eaa271bcb347f30e4a229d709b7b6e38d2d47536c44a3c82139a28f884ebce",
+  "sample": "2e10c236415a0504bd5171b74a4973bf3e7b0f56001c77b48364d63333529f8f",
+  "tapes": {
+    "0": 1091
+  }
+}

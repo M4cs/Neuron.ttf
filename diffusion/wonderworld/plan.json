@@ -1,0 +1,492 @@
+{
+  "version": 1,
+  "name": "Wonderworld",
+  "size": [
+    192,
+    128
+  ],
+  "other": [
+    96,
+    64
+  ],
+  "palette": [
+    [
+      23,
+      20,
+      38
+    ],
+    [
+      56,
+      50,
+      81
+    ],
+    [
+      116,
+      73,
+      151
+    ],
+    [
+      187,
+      131,
+      217
+    ],
+    [
+      119,
+      56,
+      70
+    ],
+    [
+      222,
+      87,
+      72
+    ],
+    [
+      255,
+      150,
+      84
+    ],
+    [
+      255,
+      210,
+      119
+    ],
+    [
+      255,
+      241,
+      201
+    ],
+    [
+      23,
+      75,
+      99
+    ],
+    [
+      37,
+      138,
+      150
+    ],
+    [
+      99,
+      206,
+      191
+    ],
+    [
+      182,
+      231,
+      219
+    ],
+    [
+      82,
+      132,
+      78
+    ],
+    [
+      178,
+      207,
+      95
+    ],
+    [
+      250,
+      148,
+      171
+    ]
+  ],
+  "parts": [
+    "sky",
+    "star",
+    "nebula",
+    "sun",
+    "moon",
+    "planet",
+    "cloud",
+    "ridge",
+    "water",
+    "wave",
+    "tree",
+    "leaf",
+    "rock",
+    "house",
+    "roof",
+    "light",
+    "wood",
+    "tower",
+    "cable",
+    "ground",
+    "grass",
+    "coral",
+    "ray",
+    "turret",
+    "bridge",
+    "window",
+    "reflection",
+    "boat",
+    "beacon",
+    "rain",
+    "fog",
+    "flower",
+    "comet",
+    "road",
+    "arch",
+    "ruin",
+    "sand",
+    "sign",
+    "wall",
+    "path",
+    "stream",
+    "gate",
+    "reef",
+    "island",
+    "waterfall",
+    "pier",
+    "constellation"
+  ],
+  "depth": [
+    "sky",
+    "distance",
+    "midground",
+    "support",
+    "foreground"
+  ],
+  "groups": [
+    {
+      "name": "deep space",
+      "world": 0,
+      "prop": "a ringed planet",
+      "lights": [
+        "violet",
+        "aqua",
+        "rose"
+      ],
+      "layouts": [
+        {
+          "layout": 0,
+          "name": "Veil",
+          "source": "wonderworld/0/0",
+          "split": "train"
+        },
+        {
+          "layout": 1,
+          "name": "Hourglass",
+          "source": "wonderworld/0/1",
+          "split": "train"
+        },
+        {
+          "layout": 2,
+          "name": "Ember arc",
+          "source": "wonderworld/0/2",
+          "split": "train"
+        },
+        {
+          "layout": 3,
+          "name": "Orion spur",
+          "source": "wonderworld/0/3",
+          "split": "train"
+        },
+        {
+          "layout": 4,
+          "name": "Echo shell",
+          "source": "wonderworld/0/4",
+          "split": "calibration"
+        },
+        {
+          "layout": 5,
+          "name": "Lagrange",
+          "source": "wonderworld/0/5",
+          "split": "test_design"
+        }
+      ]
+    },
+    {
+      "name": "autumn Japanese village",
+      "world": 1,
+      "prop": "a vermilion torii gate",
+      "lights": [
+        "afternoon",
+        "sunset",
+        "moonlight"
+      ],
+      "layouts": [
+        {
+          "layout": 0,
+          "name": "Kaya row",
+          "source": "wonderworld/1/0",
+          "split": "train"
+        },
+        {
+          "layout": 1,
+          "name": "Pond lane",
+          "source": "wonderworld/1/1",
+          "split": "train"
+        },
+        {
+          "layout": 2,
+          "name": "East rise",
+          "source": "wonderworld/1/2",
+          "split": "train"
+        },
+        {
+          "layout": 3,
+          "name": "Stone stream",
+          "source": "wonderworld/1/3",
+          "split": "train"
+        },
+        {
+          "layout": 4,
+          "name": "Hillside",
+          "source": "wonderworld/1/4",
+          "split": "calibration"
+        },
+        {
+          "layout": 5,
+          "name": "River bend",
+          "source": "wonderworld/1/5",
+          "split": "test_design"
+        }
+      ]
+    },
+    {
+      "name": "Tokyo at night",
+      "world": 2,
+      "prop": "a crescent moon",
+      "lights": [
+        "blue hour",
+        "midnight",
+        "neon dusk"
+      ],
+      "layouts": [
+        {
+          "layout": 0,
+          "name": "Shiba quay",
+          "source": "wonderworld/2/0",
+          "split": "train"
+        },
+        {
+          "layout": 1,
+          "name": "Canal train",
+          "source": "wonderworld/2/1",
+          "split": "train"
+        },
+        {
+          "layout": 2,
+          "name": "Rooftop",
+          "source": "wonderworld/2/2",
+          "split": "train"
+        },
+        {
+          "layout": 3,
+          "name": "Bay road",
+          "source": "wonderworld/2/3",
+          "split": "train"
+        },
+        {
+          "layout": 4,
+          "name": "Hills",
+          "source": "wonderworld/2/4",
+          "split": "calibration"
+        },
+        {
+          "layout": 5,
+          "name": "Skywalk",
+          "source": "wonderworld/2/5",
+          "split": "test_design"
+        }
+      ]
+    },
+    {
+      "name": "underwater reef",
+      "world": 3,
+      "prop": "a sunken arch",
+      "lights": [
+        "aquamarine",
+        "sunbeams",
+        "twilight"
+      ],
+      "layouts": [
+        {
+          "layout": 0,
+          "name": "Twin fans",
+          "source": "wonderworld/3/0",
+          "split": "train"
+        },
+        {
+          "layout": 1,
+          "name": "Lagoon",
+          "source": "wonderworld/3/1",
+          "split": "train"
+        },
+        {
+          "layout": 2,
+          "name": "Cleft",
+          "source": "wonderworld/3/2",
+          "split": "train"
+        },
+        {
+          "layout": 3,
+          "name": "Sand falls",
+          "source": "wonderworld/3/3",
+          "split": "train"
+        },
+        {
+          "layout": 4,
+          "name": "Blue hole",
+          "source": "wonderworld/3/4",
+          "split": "calibration"
+        },
+        {
+          "layout": 5,
+          "name": "Spur",
+          "source": "wonderworld/3/5",
+          "split": "test_design"
+        }
+      ]
+    },
+    {
+      "name": "floating citadel",
+      "world": 4,
+      "prop": "a pale moon",
+      "lights": [
+        "daylight",
+        "sunset",
+        "dawn"
+      ],
+      "layouts": [
+        {
+          "layout": 0,
+          "name": "Stone crown",
+          "source": "wonderworld/4/0",
+          "split": "train"
+        },
+        {
+          "layout": 1,
+          "name": "Pillar keep",
+          "source": "wonderworld/4/1",
+          "split": "train"
+        },
+        {
+          "layout": 2,
+          "name": "Mist gates",
+          "source": "wonderworld/4/2",
+          "split": "train"
+        },
+        {
+          "layout": 3,
+          "name": "Terrace spires",
+          "source": "wonderworld/4/3",
+          "split": "train"
+        },
+        {
+          "layout": 4,
+          "name": "Two courts",
+          "source": "wonderworld/4/4",
+          "split": "calibration"
+        },
+        {
+          "layout": 5,
+          "name": "Walled chapel",
+          "source": "wonderworld/4/5",
+          "split": "test_design"
+        }
+      ]
+    },
+    {
+      "name": "pine mountain lake",
+      "world": 5,
+      "prop": "a lake cabin",
+      "lights": [
+        "daylight",
+        "sunset",
+        "moonlight"
+      ],
+      "layouts": [
+        {
+          "layout": 0,
+          "name": "High lake",
+          "source": "wonderworld/5/0",
+          "split": "train"
+        },
+        {
+          "layout": 1,
+          "name": "Fir ridge",
+          "source": "wonderworld/5/1",
+          "split": "train"
+        },
+        {
+          "layout": 2,
+          "name": "Glacier pass",
+          "source": "wonderworld/5/2",
+          "split": "train"
+        },
+        {
+          "layout": 3,
+          "name": "Two peaks",
+          "source": "wonderworld/5/3",
+          "split": "train"
+        },
+        {
+          "layout": 4,
+          "name": "North bank",
+          "source": "wonderworld/5/4",
+          "split": "calibration"
+        },
+        {
+          "layout": 5,
+          "name": "Reed inlet",
+          "source": "wonderworld/5/5",
+          "split": "test_design"
+        }
+      ]
+    },
+    {
+      "name": "rainy harbor",
+      "world": 6,
+      "prop": "a moored sailboat",
+      "lights": [
+        "dusk",
+        "night",
+        "overcast"
+      ],
+      "layouts": [
+        {
+          "layout": 0,
+          "name": "Western light",
+          "source": "wonderworld/6/0",
+          "split": "train"
+        },
+        {
+          "layout": 1,
+          "name": "Wet jetty",
+          "source": "wonderworld/6/1",
+          "split": "train"
+        },
+        {
+          "layout": 2,
+          "name": "Mudflats",
+          "source": "wonderworld/6/2",
+          "split": "train"
+        },
+        {
+          "layout": 3,
+          "name": "Breakwater",
+          "source": "wonderworld/6/3",
+          "split": "train"
+        },
+        {
+          "layout": 4,
+          "name": "Old pier",
+          "source": "wonderworld/6/4",
+          "split": "calibration"
+        },
+        {
+          "layout": 5,
+          "name": "Steps",
+          "source": "wonderworld/6/5",
+          "split": "test_design"
+        }
+      ]
+    }
+  ],
+  "variants": 16,
+  "recipe": "Split by world and layout before lighting, variation or optional props. For each split, both resolutions use the same seeded geometry controls.",
+  "provenance": "Original authored procedural paths and integer rasterizers. No external images, fonts, trained image model or real photos.",
+  "selection": "ac4d89238dcb36e6cf1bbfab2a221985ff55bb96dff767b5160939a1057cd247"
+}

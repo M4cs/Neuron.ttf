@@ -1,0 +1,275 @@
+{
+  "192": {
+    "sources": 42,
+    "seedGroups": 672,
+    "splits": {
+      "train": 2688,
+      "calibration": 672,
+      "test_design": 672
+    },
+    "designSplit": {
+      "train": 28,
+      "calibration": 7,
+      "test_design": 7
+    },
+    "unique": 4032,
+    "duplicates": {
+      "pairs": 8126496,
+      "limit": 245,
+      "groups": 256,
+      "required": 11,
+      "candidates": 864,
+      "underOnePercent": 0,
+      "crossSplit": 0,
+      "examples": []
+    },
+    "overlayPairs": 2016,
+    "settings": {
+      "deep space": {
+        "sourceLayouts": 6,
+        "rows": 576,
+        "propPixelRange": [
+          999,
+          2073
+        ],
+        "pairedVariantComparisons": 4320,
+        "meanChanged": 0.4251,
+        "meanCoarseBoundaryChange": 0.5457,
+        "worstForegroundFractionInSuggestedZone": 0.0,
+        "foregroundAtAnchors": 0,
+        "supportAtAnchors": 0,
+        "anchorQueries": 1728
+      },
+      "autumn Japanese village": {
+        "sourceLayouts": 6,
+        "rows": 576,
+        "propPixelRange": [
+          640,
+          904
+        ],
+        "pairedVariantComparisons": 4320,
+        "meanChanged": 0.4276,
+        "meanCoarseBoundaryChange": 0.306,
+        "worstForegroundFractionInSuggestedZone": 0.0086,
+        "foregroundAtAnchors": 54,
+        "supportAtAnchors": 1674,
+        "anchorQueries": 1728
+      },
+      "Tokyo at night": {
+        "sourceLayouts": 6,
+        "rows": 576,
+        "propPixelRange": [
+          298,
+          401
+        ],
+        "pairedVariantComparisons": 4320,
+        "meanChanged": 0.2836,
+        "meanCoarseBoundaryChange": 0.3048,
+        "worstForegroundFractionInSuggestedZone": 0.0,
+        "foregroundAtAnchors": 0,
+        "supportAtAnchors": 1728,
+        "anchorQueries": 1728
+      },
+      "underwater reef": {
+        "sourceLayouts": 6,
+        "rows": 576,
+        "propPixelRange": [
+          674,
+          1118
+        ],
+        "pairedVariantComparisons": 4320,
+        "meanChanged": 0.5059,
+        "meanCoarseBoundaryChange": 0.3707,
+        "worstForegroundFractionInSuggestedZone": 0.0466,
+        "foregroundAtAnchors": 0,
+        "supportAtAnchors": 1728,
+        "anchorQueries": 1728
+      },
+      "floating citadel": {
+        "sourceLayouts": 6,
+        "rows": 576,
+        "propPixelRange": [
+          290,
+          849
+        ],
+        "pairedVariantComparisons": 4320,
+        "meanChanged": 0.3782,
+        "meanCoarseBoundaryChange": 0.3162,
+        "worstForegroundFractionInSuggestedZone": 0.0,
+        "foregroundAtAnchors": 0,
+        "supportAtAnchors": 1728,
+        "anchorQueries": 1728
+      },
+      "pine mountain lake": {
+        "sourceLayouts": 6,
+        "rows": 576,
+        "propPixelRange": [
+          425,
+          1155
+        ],
+        "pairedVariantComparisons": 4320,
+        "meanChanged": 0.3857,
+        "meanCoarseBoundaryChange": 0.3648,
+        "worstForegroundFractionInSuggestedZone": 0.0264,
+        "foregroundAtAnchors": 0,
+        "supportAtAnchors": 1728,
+        "anchorQueries": 1728
+      },
+      "rainy harbor": {
+        "sourceLayouts": 6,
+        "rows": 576,
+        "propPixelRange": [
+          755,
+          1075
+        ],
+        "pairedVariantComparisons": 4320,
+        "meanChanged": 0.4392,
+        "meanCoarseBoundaryChange": 0.347,
+        "worstForegroundFractionInSuggestedZone": 0.0,
+        "foregroundAtAnchors": 0,
+        "supportAtAnchors": 1704,
+        "anchorQueries": 1728
+      }
+    }
+  },
+  "96": {
+    "sources": 42,
+    "seedGroups": 672,
+    "splits": {
+      "train": 2688,
+      "calibration": 672,
+      "test_design": 672
+    },
+    "designSplit": {
+      "train": 28,
+      "calibration": 7,
+      "test_design": 7
+    },
+    "unique": 4032,
+    "duplicates": {
+      "pairs": 8126496,
+      "limit": 61,
+      "groups": 64,
+      "required": 3,
+      "candidates": 941,
+      "underOnePercent": 0,
+      "crossSplit": 0,
+      "examples": []
+    },
+    "overlayPairs": 2016,
+    "settings": {
+      "deep space": {
+        "sourceLayouts": 6,
+        "rows": 576,
+        "propPixelRange": [
+          272,
+          567
+        ],
+        "pairedVariantComparisons": 4320,
+        "meanChanged": 0.4469,
+        "meanCoarseBoundaryChange": 0.538,
+        "worstForegroundFractionInSuggestedZone": 0.0,
+        "foregroundAtAnchors": 0,
+        "supportAtAnchors": 0,
+        "anchorQueries": 1728
+      },
+      "autumn Japanese village": {
+        "sourceLayouts": 6,
+        "rows": 576,
+        "propPixelRange": [
+          164,
+          245
+        ],
+        "pairedVariantComparisons": 4320,
+        "meanChanged": 0.4558,
+        "meanCoarseBoundaryChange": 0.3283,
+        "worstForegroundFractionInSuggestedZone": 0.0124,
+        "foregroundAtAnchors": 54,
+        "supportAtAnchors": 1674,
+        "anchorQueries": 1728
+      },
+      "Tokyo at night": {
+        "sourceLayouts": 6,
+        "rows": 576,
+        "propPixelRange": [
+          79,
+          119
+        ],
+        "pairedVariantComparisons": 4320,
+        "meanChanged": 0.3255,
+        "meanCoarseBoundaryChange": 0.3037,
+        "worstForegroundFractionInSuggestedZone": 0.0,
+        "foregroundAtAnchors": 0,
+        "supportAtAnchors": 1728,
+        "anchorQueries": 1728
+      },
+      "underwater reef": {
+        "sourceLayouts": 6,
+        "rows": 576,
+        "propPixelRange": [
+          184,
+          300
+        ],
+        "pairedVariantComparisons": 4320,
+        "meanChanged": 0.5045,
+        "meanCoarseBoundaryChange": 0.3832,
+        "worstForegroundFractionInSuggestedZone": 0.0212,
+        "foregroundAtAnchors": 0,
+        "supportAtAnchors": 1728,
+        "anchorQueries": 1728
+      },
+      "floating citadel": {
+        "sourceLayouts": 6,
+        "rows": 576,
+        "propPixelRange": [
+          72,
+          221
+        ],
+        "pairedVariantComparisons": 4320,
+        "meanChanged": 0.3868,
+        "meanCoarseBoundaryChange": 0.3212,
+        "worstForegroundFractionInSuggestedZone": 0.0,
+        "foregroundAtAnchors": 0,
+        "supportAtAnchors": 1728,
+        "anchorQueries": 1728
+      },
+      "pine mountain lake": {
+        "sourceLayouts": 6,
+        "rows": 576,
+        "propPixelRange": [
+          94,
+          297
+        ],
+        "pairedVariantComparisons": 4320,
+        "meanChanged": 0.4179,
+        "meanCoarseBoundaryChange": 0.3781,
+        "worstForegroundFractionInSuggestedZone": 0.0214,
+        "foregroundAtAnchors": 0,
+        "supportAtAnchors": 1728,
+        "anchorQueries": 1728
+      },
+      "rainy harbor": {
+        "sourceLayouts": 6,
+        "rows": 576,
+        "propPixelRange": [
+          210,
+          309
+        ],
+        "pairedVariantComparisons": 4320,
+        "meanChanged": 0.5066,
+        "meanCoarseBoundaryChange": 0.3768,
+        "worstForegroundFractionInSuggestedZone": 0.0,
+        "foregroundAtAnchors": 0,
+        "supportAtAnchors": 1656,
+        "anchorQueries": 1728
+      }
+    }
+  },
+  "pairedSupport": {
+    "groundAnchors": 10368,
+    "rowsAdjusted": 144,
+    "anchorsAdjusted": 162
+  },
+  "pairedRows": 4032,
+  "lowVsEvenPixelDecimation": 0.17134
+}

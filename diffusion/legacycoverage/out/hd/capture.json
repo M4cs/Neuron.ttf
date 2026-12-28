@@ -1,0 +1,71 @@
+{
+  "activation_fields": 8,
+  "all_placements": true,
+  "arrays": {
+    "colors": {
+      "dtype": "<u2",
+      "file": "colors.u16",
+      "sha256": "9386b0dde3be016600702d7dd362ea108e45cb0b59f10466b874f3300da219be"
+    },
+    "conditioning": {
+      "dtype": "<u2",
+      "file": "conditioning.u16",
+      "sha256": "7fd85ab841ba4002a5737f469a979d0eeab44b67f2b05fea9ebf3a550fb05451"
+    },
+    "owner": {
+      "dtype": "u1",
+      "file": "owner.u8",
+      "sha256": "d7708bb23738b7be0677678d0fe1d9a6bfe692959f543e396e3de6a5df7e3446"
+    },
+    "states": {
+      "dtype": "u1",
+      "file": "states.u8",
+      "sha256": "4d22309db71bacec6e4dfe6953ecd3f7b13fe0e4fe45bf12fedb4ed96db90dcf"
+    }
+  },
+  "cells": 3932160,
+  "checked": 640,
+  "exact": true,
+  "hb": "15.0.0",
+  "labels": "f131c7ed96a28ad016afe833fa541d624bcaaf55ca9eefed651fd9808b07fdb4",
+  "reference": {
+    "fit_reference.py": "01135499d96c20b5586d86fe7420d2f377a0d7b0391bd4cb71f3d773de28352f",
+    "reference.py": "232b169004e1ad9f5405bd8ed1e4a9797da363466d78514cb614789e64491a82"
+  },
+  "seed_order": [
+    0,
+    33,
+    258,
+    131,
+    2052,
+    517,
+    742,
+    999,
+    3400,
+    9897
+  ],
+  "shape": [
+    640,
+    64,
+    96
+  ],
+  "source": {
+    "Neuron.json": "3d90beba24ca8820e0e44d9f535311ef58aafc5569c3efb175c9aec07963a8d4",
+    "Parser.json": "95ef4558e57838d00bded0346e67f2f7c8c2efa239ad566361e99f1b0a10147d",
+    "Parser.ttf": "d43fef8f6e10f6abcc8bc02a4c46d85e2c05f07726d81a5e8c4462c3a73cff07",
+    "bias.i16": "6aed86fb4ab196d8fe0fd8da9b74ed84fc18d87cbbf15ae3026ce5a0efca9692",
+    "learned.bin": "718f44202ad75c3c4064f32d19bfc24ae001e9519b4dfbf17f1b50e9dad35214",
+    "matrix.i8": "2a9ebb6c541807b98851cb3564a18d62d4160ee3ad9c3734dd5c205ac6ee8d5f",
+    "noise.txt": "804df574add6c0da9b3f6eedb91e3a662804f28224caa7be3023e34476268982",
+    "reverse.u8": "d3c61ead6d3c1fafa53cc05c75b28522ea62a6b71a4d831d7f447f9fd26196fe",
+    "vocab.json": "bba691f9e03b2dcbb6e9c0dbed0b5c9ab479007085261dbaa8ab6777a8fecd3b"
+  },
+  "suite": "c36e1ca3b65a3ae57ef8512b442eb0e5aa7ae2daa0114921d01dc531571f8c97",
+  "tier": "Neuron Ultra",
+  "traced_gsub": [
+    1063,
+    1064,
+    1065
+  ],
+  "ttf": "694caef4bce2302db2f5ba7f345369701769e0cee9dbbd4455a2456893208ddb"
+}

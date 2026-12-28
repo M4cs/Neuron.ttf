@@ -1,0 +1,1033 @@
+[
+  {
+    "text": "a pelican riding a bicycle in a rainbow valley",
+    "seeds": [
+      107,
+      0
+    ],
+    "ultra": {
+      "input": "8559c5a6aed31d75fb3bb40e1b34896cde10024ce4ad57ded0c4e3bd99e491ba",
+      "rgb": "f27eb7034b8e9374b25013e8a5fa3237e2239376a9e0af76e1c6308128bd9862",
+      "raw": {
+        "seed": 107,
+        "objects": [
+          "pelican",
+          "action-bicycle",
+          null,
+          null
+        ],
+        "colors": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "scene": "rainbowvalley",
+        "light": null,
+        "mode": "sitting",
+        "layout": 26,
+        "framing": null
+      },
+      "route": {
+        "seed": 107,
+        "objects": [
+          "pelican",
+          "action-bicycle",
+          null,
+          null
+        ],
+        "colors": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "scene": "rainbowvalley",
+        "light": null,
+        "mode": "sitting",
+        "layout": 26,
+        "framing": "Offset right"
+      }
+    },
+    "vartone": {
+      "input": "eb2b81bcb6c7780a09ba40339132d0a93debd83917846241bc70615e8f0f5559",
+      "rgb": "d521c153f57c3703a5f26d6e4e757b448e9411e378d7aafb8d5bb8d090aa850d",
+      "paletteIndex": "3c54fdf1c18a7c0de47c44e2c3ee54f44f195e89611aad007dbdde58ec32a9ee",
+      "pool": [
+        955,
+        19,
+        -1,
+        -1,
+        87
+      ],
+      "tokens": [
+        [
+          "a",
+          null
+        ],
+        [
+          "pelican",
+          [
+            955,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        [
+          "riding a bicycle",
+          [
+            -1,
+            19,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        [
+          "in a rainbow valley",
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            87
+          ]
+        ]
+      ],
+      "route": {
+        "subject": "pelican",
+        "action": "cycling",
+        "foreground": "pelican / a study bz cycling",
+        "secondary": null,
+        "relation": null,
+        "stamp": [
+          771,
+          771
+        ],
+        "template": 1941,
+        "place": "rainbow valley",
+        "light": "daylight",
+        "view": "profile",
+        "explicit": true,
+        "rows": [
+          6761,
+          717,
+          null
+        ]
+      }
+    }
+  },
+  {
+    "text": "a pelican",
+    "seeds": [
+      107,
+      0
+    ],
+    "ultra": {
+      "input": "5cb09398cbc8be221255c2dbc8446d063498cdb186a874767082db01684c58f3",
+      "rgb": "50adeedf2406220ad738f0f13a0f0be8c447c655acc62bf651e5eaf688378edc",
+      "raw": {
+        "seed": 107,
+        "objects": [
+          "pelican",
+          null,
+          null,
+          null
+        ],
+        "colors": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "scene": "paper",
+        "light": null,
+        "mode": "solo",
+        "layout": 0,
+        "framing": null
+      },
+      "route": {
+        "seed": 107,
+        "objects": [
+          "pelican",
+          null,
+          null,
+          null
+        ],
+        "colors": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "scene": "paper",
+        "light": null,
+        "mode": "solo",
+        "layout": 0,
+        "framing": "Offset right"
+      }
+    },
+    "vartone": {
+      "input": "08976c4bb9d60db6209d967f78ad135a2c7cd6a91e6c4341e48d926b7613d19f",
+      "rgb": "eb65538fc0c63c0ef9fce4d5d2ae1aaa55d0b349f9753299bcd5682f5a7fc96a",
+      "paletteIndex": "acbf3e28031543f04a1de697b2e9cfb62fa31993f959b920edd838bb6f3f4ab3",
+      "pool": [
+        955,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "tokens": [
+        [
+          "a",
+          null
+        ],
+        [
+          "pelican",
+          [
+            955,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ]
+      ],
+      "route": {
+        "subject": "pelican",
+        "action": "show ground",
+        "foreground": "a pelican",
+        "secondary": null,
+        "place": "mountains",
+        "light": "sunset",
+        "view": "profile",
+        "explicit": false,
+        "rows": [
+          4238,
+          0,
+          null
+        ]
+      }
+    }
+  },
+  {
+    "text": "a bicycle",
+    "seeds": [
+      107,
+      0
+    ],
+    "ultra": {
+      "input": "56714cb6078e53b23af6e5f50633579bdcbe7b768cfd9cc7f6e4bfb6dc295052",
+      "rgb": "278380ff986617979a62f790bb645fb27caf37b0ab735b964daed9c9820189b6",
+      "raw": {
+        "seed": 107,
+        "objects": [
+          "bicycle",
+          null,
+          null,
+          null
+        ],
+        "colors": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "scene": "paper",
+        "light": null,
+        "mode": "solo",
+        "layout": 0,
+        "framing": null
+      },
+      "route": {
+        "seed": 107,
+        "objects": [
+          "bicycle",
+          null,
+          null,
+          null
+        ],
+        "colors": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "scene": "paper",
+        "light": null,
+        "mode": "solo",
+        "layout": 0,
+        "framing": "Offset right"
+      }
+    },
+    "vartone": {
+      "input": "d9bb24c1c616a0d95af771cef3e845f2ca2f73c33e49c21548894b3f2bd9a817",
+      "rgb": "067c8d7298026c7540a87f3fbb043e464f864e701055b83058f854147b4ff8ff",
+      "paletteIndex": "ccd6742ea81d2bde4fc601ddea94ae0793a4e0f7e1c3bba27b0f73e269cadebe",
+      "pool": [
+        638,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "tokens": [
+        [
+          "a",
+          null
+        ],
+        [
+          "bicycle",
+          [
+            638,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ]
+      ],
+      "route": {
+        "subject": "bicycle",
+        "action": "show ground",
+        "foreground": "a bicycle",
+        "secondary": null,
+        "place": "mountains",
+        "light": "sunset",
+        "view": "profile",
+        "explicit": false,
+        "rows": [
+          3921,
+          0,
+          null
+        ]
+      }
+    }
+  },
+  {
+    "text": "a pelican riding a bicycle",
+    "seeds": [
+      107,
+      0
+    ],
+    "ultra": {
+      "input": "1d4b945f37be850aeca0408129b7bff1ec110358f07cf364ed67ba1cd814d4ac",
+      "rgb": "594dd264a58282eca5c39b518444204ec607a9010debe0a995e8ba0fedfeea6d",
+      "raw": {
+        "seed": 107,
+        "objects": [
+          "pelican",
+          "action-bicycle",
+          null,
+          null
+        ],
+        "colors": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "scene": "park",
+        "light": null,
+        "mode": "sitting",
+        "layout": 26,
+        "framing": null
+      },
+      "route": {
+        "seed": 107,
+        "objects": [
+          "pelican",
+          "action-bicycle",
+          null,
+          null
+        ],
+        "colors": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "scene": "park",
+        "light": null,
+        "mode": "sitting",
+        "layout": 26,
+        "framing": "Offset right"
+      }
+    },
+    "vartone": {
+      "input": "9b90a73ce91ef09b495c8befe5d8c83c796490857bf3c4c224391598b05d4a25",
+      "rgb": "a821b34d78a06a102595a4636c1299019973c9e635909c194f5e022743f1dabf",
+      "paletteIndex": "f4d72ca89eb3c79686d0b7ac1e49666a1ec8ec9dac253324d281b097d0175594",
+      "pool": [
+        955,
+        19,
+        -1,
+        -1,
+        -1
+      ],
+      "tokens": [
+        [
+          "a",
+          null
+        ],
+        [
+          "pelican",
+          [
+            955,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        [
+          "riding a bicycle",
+          [
+            -1,
+            19,
+            -1,
+            -1,
+            -1
+          ]
+        ]
+      ],
+      "route": {
+        "subject": "pelican",
+        "action": "cycling",
+        "foreground": "pelican / a study bz cycling",
+        "secondary": null,
+        "relation": null,
+        "stamp": [
+          771,
+          771
+        ],
+        "template": 1941,
+        "place": "meadow",
+        "light": "daylight",
+        "view": "profile",
+        "explicit": false,
+        "rows": [
+          6761,
+          693,
+          null
+        ]
+      }
+    }
+  },
+  {
+    "text": "a pelican in a rainbow valley",
+    "seeds": [
+      107,
+      0
+    ],
+    "ultra": {
+      "input": "99772b5dbb7b27a686f7be5d9b009fc1f60d544b2a3c83ecbd750bebdb2d3c2a",
+      "rgb": "18751348dc6fae69393dc8ac9e5fa0a31745cbc96da636ba50b002c918f31672",
+      "raw": {
+        "seed": 107,
+        "objects": [
+          "pelican",
+          null,
+          null,
+          null
+        ],
+        "colors": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "scene": "rainbowvalley",
+        "light": null,
+        "mode": "solo",
+        "layout": 0,
+        "framing": null
+      },
+      "route": {
+        "seed": 107,
+        "objects": [
+          "pelican",
+          null,
+          null,
+          null
+        ],
+        "colors": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "scene": "rainbowvalley",
+        "light": null,
+        "mode": "solo",
+        "layout": 0,
+        "framing": "Offset right"
+      }
+    },
+    "vartone": {
+      "input": "8188fe505c904244d614e7872d1d022d9eedb1ad1706bbf08fdf563da7547ab5",
+      "rgb": "f491c8096c40dd744c9d6afb58936efbbf46fa6089e37bc9b44eec34c0b6b67f",
+      "paletteIndex": "60960dc298affccd0548203458d3d780740f69a966d3df817ee40cd45e1e67f7",
+      "pool": [
+        955,
+        -1,
+        -1,
+        -1,
+        87
+      ],
+      "tokens": [
+        [
+          "a",
+          null
+        ],
+        [
+          "pelican",
+          [
+            955,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        [
+          "in a rainbow valley",
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            87
+          ]
+        ]
+      ],
+      "route": {
+        "subject": "pelican",
+        "action": "show ground",
+        "foreground": "a pelican",
+        "secondary": null,
+        "place": "rainbow valley",
+        "light": "daylight",
+        "view": "profile",
+        "explicit": true,
+        "rows": [
+          4238,
+          717,
+          null
+        ]
+      }
+    }
+  },
+  {
+    "text": "a pelican and a bicycle in a rainbow valley",
+    "seeds": [
+      107,
+      0
+    ],
+    "ultra": {
+      "input": "3fd7f163c5724bbc2a54553d0bf1f527c16ae102cae350b213004b9f65980525",
+      "rgb": "c55001e26e79cd48387c1c17f44148764e295676fec4de8a1c97e7de65175536",
+      "raw": {
+        "seed": 107,
+        "objects": [
+          "pelican",
+          "bicycle",
+          null,
+          null
+        ],
+        "colors": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "scene": "rainbowvalley",
+        "light": null,
+        "mode": "beside",
+        "layout": 1,
+        "framing": null
+      },
+      "route": {
+        "seed": 107,
+        "objects": [
+          "pelican",
+          "bicycle",
+          null,
+          null
+        ],
+        "colors": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "scene": "rainbowvalley",
+        "light": null,
+        "mode": "beside",
+        "layout": 1,
+        "framing": "Offset right"
+      }
+    },
+    "vartone": {
+      "input": "eae72d106fcfbf2df0130fb183f2badcba3d2884cda0239deb34826088575a1d",
+      "rgb": "e078080ce753d6c272c9be8665e6d177f52988e6405b82043668f05604aa244a",
+      "paletteIndex": "fd715951164558837858ff6fd5a13aaad163d013290a5595225c9109b057307b",
+      "pool": [
+        955,
+        -1,
+        -1,
+        -1,
+        87
+      ],
+      "tokens": [
+        [
+          "a",
+          null
+        ],
+        [
+          "pelican",
+          [
+            955,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        [
+          "and",
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ]
+        ],
+        [
+          "a",
+          null
+        ],
+        [
+          "bicycle",
+          [
+            638,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        [
+          "in a rainbow valley",
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            87
+          ]
+        ]
+      ],
+      "route": {
+        "subject": "pelican",
+        "action": "show ground",
+        "foreground": "pelican / a composition beside",
+        "secondary": "bicycle",
+        "relation": "beside",
+        "stamp": [
+          771,
+          454
+        ],
+        "template": 1415,
+        "place": "rainbow valley",
+        "light": "daylight",
+        "view": "profile",
+        "explicit": true,
+        "rows": [
+          5678,
+          717,
+          null
+        ]
+      }
+    }
+  },
+  {
+    "text": "a pelican riding a motorcycle in a rainbow valley",
+    "seeds": [
+      107,
+      0
+    ],
+    "ultra": {
+      "input": "5f4ff13461dc3fea386f2719f28fa1209415d9e46bfae27eb171c9ea49b857f1",
+      "rgb": "d91a88aa38890a7889890d03807c413b36c5bb34bdabc49475bd28604c6a206f",
+      "raw": {
+        "seed": 107,
+        "objects": [
+          "pelican",
+          "open-motorcycle",
+          null,
+          null
+        ],
+        "colors": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "scene": "rainbowvalley",
+        "light": null,
+        "mode": "driving",
+        "layout": 2,
+        "framing": null
+      },
+      "route": {
+        "seed": 107,
+        "objects": [
+          "pelican",
+          "open-motorcycle",
+          null,
+          null
+        ],
+        "colors": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "scene": "rainbowvalley",
+        "light": null,
+        "mode": "driving",
+        "layout": 2,
+        "framing": "Offset right"
+      }
+    },
+    "vartone": {
+      "input": "55cdb393ae739e00d3951dc59532693b51b858e1a21b7d79670f08478136676b",
+      "rgb": "8785f4dd5245c31b65847cdbb7a2b58d652a0f25b832becf9ccdb78dbdec13b4",
+      "paletteIndex": "7ba6e06dbec3efb86f7e38780fdd7c275e9a05372f5f01d5870e1582b2e3ccd5",
+      "pool": [
+        955,
+        1,
+        -1,
+        -1,
+        87
+      ],
+      "tokens": [
+        [
+          "a",
+          null
+        ],
+        [
+          "pelican",
+          [
+            955,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        [
+          "riding",
+          [
+            -1,
+            1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        [
+          "a",
+          null
+        ],
+        [
+          "motorcycle",
+          [
+            684,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        [
+          "in a rainbow valley",
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            87
+          ]
+        ]
+      ],
+      "route": {
+        "subject": "pelican",
+        "action": "riding",
+        "foreground": "pelican / a study bz riding",
+        "secondary": null,
+        "relation": null,
+        "stamp": [
+          771,
+          771
+        ],
+        "template": 1942,
+        "place": "rainbow valley",
+        "light": "daylight",
+        "view": "profile",
+        "explicit": true,
+        "rows": [
+          6767,
+          717,
+          null
+        ]
+      }
+    }
+  },
+  {
+    "text": "a pelican riding a bicycle in the city",
+    "seeds": [
+      107,
+      0
+    ],
+    "ultra": {
+      "input": "480db29482a3c1dee908c6a880d08825f486c8583a8170aa88ed4ed3598e8a96",
+      "rgb": "5fa9228aa8a0fbf07b3a6bbdfcc86f010048eab10a1a0a8a479c6bffcad2d0b2",
+      "raw": {
+        "seed": 107,
+        "objects": [
+          "pelican",
+          "action-bicycle",
+          null,
+          null
+        ],
+        "colors": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "scene": "city",
+        "light": null,
+        "mode": "sitting",
+        "layout": 26,
+        "framing": null
+      },
+      "route": {
+        "seed": 107,
+        "objects": [
+          "pelican",
+          "action-bicycle",
+          null,
+          null
+        ],
+        "colors": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "scene": "city",
+        "light": null,
+        "mode": "sitting",
+        "layout": 26,
+        "framing": "Offset right"
+      }
+    },
+    "vartone": {
+      "input": "a2c86b58f84735d4c184db429b4a12965f3f1463921e94ef44f0e48d132553a0",
+      "rgb": "e8f1712f25ecd9963d94d321031e155263645000ba3d8fa8aa380a93190602e3",
+      "paletteIndex": "a2c7271381938edec5be4d854bb0a49d43e3de7bcf3c6c2662abb9d0099670de",
+      "pool": [
+        955,
+        19,
+        -1,
+        -1,
+        27
+      ],
+      "tokens": [
+        [
+          "a",
+          null
+        ],
+        [
+          "pelican",
+          [
+            955,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        [
+          "riding a bicycle",
+          [
+            -1,
+            19,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        [
+          "in the city",
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            27
+          ]
+        ]
+      ],
+      "route": {
+        "subject": "pelican",
+        "action": "cycling",
+        "foreground": "pelican / a study bz cycling",
+        "secondary": null,
+        "relation": null,
+        "stamp": [
+          771,
+          771
+        ],
+        "template": 1941,
+        "place": "city",
+        "light": "sunset",
+        "view": "profile",
+        "explicit": true,
+        "rows": [
+          6761,
+          441,
+          null
+        ]
+      }
+    }
+  },
+  {
+    "text": "a pelican riding a bicycle in the mountains",
+    "seeds": [
+      107,
+      0
+    ],
+    "ultra": {
+      "input": "da00b9271b5f09e7ea942c1afd985b9f79d028335673e343e35da36743245c88",
+      "rgb": "e1790f9a4182827e48105c05a8730a5b5c3a6fc10f824ec919ef6520d95341ab",
+      "raw": {
+        "seed": 107,
+        "objects": [
+          "pelican",
+          "action-bicycle",
+          null,
+          null
+        ],
+        "colors": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "scene": "mountains",
+        "light": null,
+        "mode": "sitting",
+        "layout": 26,
+        "framing": null
+      },
+      "route": {
+        "seed": 107,
+        "objects": [
+          "pelican",
+          "action-bicycle",
+          null,
+          null
+        ],
+        "colors": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "scene": "mountains",
+        "light": null,
+        "mode": "sitting",
+        "layout": 26,
+        "framing": "Offset right"
+      }
+    },
+    "vartone": {
+      "input": "db4ee5db54a7c258b56cf366c1b8a3e523e4f7d0375c19cc2191af3e98d280b6",
+      "rgb": "471c4e80bc3008749cb22d52cc3bc4a514cae7b588b8aabca4793e643211f2a3",
+      "paletteIndex": "2014fe3b10b970c0b1373bb87a2c6fde6a4c4ad94c857d0f8531ec2334934b98",
+      "pool": [
+        955,
+        19,
+        -1,
+        -1,
+        0
+      ],
+      "tokens": [
+        [
+          "a",
+          null
+        ],
+        [
+          "pelican",
+          [
+            955,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        [
+          "riding a bicycle",
+          [
+            -1,
+            19,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        [
+          "in the mountains",
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ]
+        ]
+      ],
+      "route": {
+        "subject": "pelican",
+        "action": "cycling",
+        "foreground": "pelican / a study bz cycling",
+        "secondary": null,
+        "relation": null,
+        "stamp": [
+          771,
+          771
+        ],
+        "template": 1941,
+        "place": "mountains",
+        "light": "sunset",
+        "view": "profile",
+        "explicit": true,
+        "rows": [
+          6761,
+          360,
+          null
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "varlong": {
+    "absoluteIsolated": 92.359375,
+    "changedVsFirst": 0.013079961140950521,
+    "colorMAE": 12.189719518025717,
+    "edgeF1": 0.9730794287650518,
+    "exactEdgeF1": 0.723560921139935,
+    "face": 0.795583878361004,
+    "ink": 0.8450791961856531,
+    "isolatedSpotsOffTarget": 79.0859375,
+    "paletteMatch": 0.8397782643636068,
+    "sourceSpots": 136.7265625,
+    "vsFirstWins": 67
+  },
+  "varstretch": {
+    "absoluteIsolated": 91.6875,
+    "changedVsFirst": 0.0019168853759765625,
+    "colorMAE": 12.196136262681748,
+    "edgeF1": 0.9730730265253907,
+    "exactEdgeF1": 0.7232683940859959,
+    "face": 0.7952037564984068,
+    "ink": 0.8448681859404322,
+    "isolatedSpotsOffTarget": 78.3515625,
+    "paletteMatch": 0.8395646413167318,
+    "sourceSpots": 136.7265625,
+    "vsFirstWins": 50
+  },
+  "varwings": {
+    "absoluteIsolated": 91.671875,
+    "changedVsFirst": 0.0,
+    "colorMAE": 12.19066333770752,
+    "edgeF1": 0.9731027714319758,
+    "exactEdgeF1": 0.7234308732215126,
+    "face": 0.7951422661971044,
+    "ink": 0.8449411416103224,
+    "isolatedSpotsOffTarget": 78.2890625,
+    "paletteMatch": 0.8396422068277994,
+    "sourceSpots": 136.7265625,
+    "vsFirstWins": 0
+  }
+}

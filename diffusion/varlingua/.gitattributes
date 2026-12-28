@@ -1,0 +1,12 @@
+* text eol=lf
+*.txt -text
+*.f32 binary
+*.u16 binary
+*.zip binary
+*.png binary
+*.pt binary
+*.npz binary
+*.u8 binary
+*.csv -text
+*.ttf binary
+*.z binary

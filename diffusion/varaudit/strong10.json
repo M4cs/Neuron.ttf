@@ -1,0 +1,296 @@
+{
+  "corpus": "strong10",
+  "crossSourceSemanticExposure": {
+    "cast/toad/driving via base/overland": 288,
+    "cast/toad/driving via extra/overland": 61,
+    "overland/fox/driving via base/cast": 72,
+    "overland/fox/driving via extra/cast": 125,
+    "overland/robot/riding via extra/varcast": 2304,
+    "overland/toad/fishing via base/cast": 57,
+    "overland/toad/fishing via extra/cast": 124
+  },
+  "distinctLegacyActorRows": 6892,
+  "exampleViolation": {},
+  "extraRows": 6544,
+  "groups": 256,
+  "historicalTestRows": 3888,
+  "historicalTestRowsSharingTrainMasksOrActors": {
+    "foregrounds": 0,
+    "silhouettes": 3
+  },
+  "holdoutViolations": {},
+  "legacyActorRowUses": 7696,
+  "matchingMaskExamples": [
+    [
+      [
+        "extra/cast",
+        5170
+      ],
+      [
+        "test/cast",
+        17291
+      ],
+      17605
+    ],
+    [
+      [
+        "extra/cast",
+        4381
+      ],
+      [
+        "test/cast",
+        17329
+      ],
+      16862
+    ],
+    [
+      [
+        "extra/cast",
+        5421
+      ],
+      [
+        "test/cast",
+        17336
+      ],
+      15641
+    ]
+  ],
+  "maxChanges": 245,
+  "originalTrainingRows": 3456,
+  "permutationSeed": 250309,
+  "pixels": 24576,
+  "recordSHA256": "8a9087f967b2619b44443de3a4a1697edca3dabaacdcdd68e7dabc7e80d64c28",
+  "requiredMatches": 11,
+  "sampling": "Only sampledNearestFrame uses the lowest 128 silhouette SHA256s within source. Exact mask minima use every unique silhouette. [changed pixels, [source,row], [source,row]].",
+  "screen": {
+    "train": {
+      "bySource": {},
+      "candidates": 0,
+      "exact": 0,
+      "examples": [],
+      "nonExactUnder1pct": 0,
+      "pairs": 49995000
+    },
+    "versusUnibankTest": {
+      "bySource": {},
+      "candidates": 0,
+      "exact": 0,
+      "examples": [],
+      "nonExactUnder1pct": 0,
+      "pairs": 38880000
+    }
+  },
+  "sourceSummary": {
+    "base/cast": {
+      "exactNearestDistinctMask": [
+        6,
+        [
+          "base/cast",
+          18483
+        ],
+        [
+          "base/cast",
+          20785
+        ]
+      ],
+      "foregrounds": {
+        "equalPairs": 0,
+        "unique": 1728
+      },
+      "frames": {
+        "equalPairs": 0,
+        "unique": 1728
+      },
+      "rows": 1728,
+      "sampledDistinctSilhouettes": 128,
+      "sampledNearestFrame": [
+        12077,
+        [
+          "base/cast",
+          16425
+        ],
+        [
+          "base/cast",
+          2602
+        ]
+      ],
+      "silhouettes": {
+        "equalPairs": 3,
+        "unique": 1725
+      }
+    },
+    "base/overland": {
+      "exactNearestDistinctMask": [
+        12,
+        [
+          "base/overland",
+          1649
+        ],
+        [
+          "base/overland",
+          1622
+        ]
+      ],
+      "foregrounds": {
+        "equalPairs": 0,
+        "unique": 1728
+      },
+      "frames": {
+        "equalPairs": 0,
+        "unique": 1728
+      },
+      "rows": 1728,
+      "sampledDistinctSilhouettes": 128,
+      "sampledNearestFrame": [
+        10207,
+        [
+          "base/overland",
+          447
+        ],
+        [
+          "base/overland",
+          527
+        ]
+      ],
+      "silhouettes": {
+        "equalPairs": 1,
+        "unique": 1727
+      }
+    },
+    "extra/cast": {
+      "exactNearestDistinctMask": [
+        7,
+        [
+          "extra/cast",
+          6020
+        ],
+        [
+          "extra/cast",
+          5360
+        ]
+      ],
+      "foregrounds": {
+        "equalPairs": 0,
+        "unique": 3849
+      },
+      "frames": {
+        "equalPairs": 0,
+        "unique": 3849
+      },
+      "layoutFamilies": 20,
+      "rows": 3849,
+      "sampledDistinctSilhouettes": 128,
+      "sampledNearestFrame": [
+        9769,
+        [
+          "extra/cast",
+          3535
+        ],
+        [
+          "extra/cast",
+          3465
+        ]
+      ],
+      "silhouettes": {
+        "equalPairs": 26,
+        "unique": 3823
+      }
+    },
+    "extra/overland": {
+      "exactNearestDistinctMask": [
+        75,
+        [
+          "extra/overland",
+          6162
+        ],
+        [
+          "extra/overland",
+          6251
+        ]
+      ],
+      "foregrounds": {
+        "equalPairs": 0,
+        "unique": 391
+      },
+      "frames": {
+        "equalPairs": 0,
+        "unique": 391
+      },
+      "layoutFamilies": 20,
+      "rows": 391,
+      "sampledDistinctSilhouettes": 128,
+      "sampledNearestFrame": [
+        10626,
+        [
+          "extra/overland",
+          2485
+        ],
+        [
+          "extra/overland",
+          5617
+        ]
+      ],
+      "silhouettes": {
+        "equalPairs": 0,
+        "unique": 391
+      }
+    },
+    "extra/varcast": {
+      "exactNearestDistinctMask": [
+        1,
+        [
+          "extra/varcast",
+          871
+        ],
+        [
+          "extra/varcast",
+          1774
+        ]
+      ],
+      "foregrounds": {
+        "equalPairs": 0,
+        "unique": 2304
+      },
+      "frames": {
+        "equalPairs": 0,
+        "unique": 2304
+      },
+      "layoutFamilies": 20,
+      "riderBikePoseTuples": 2304,
+      "rows": 2304,
+      "sampledDistinctSilhouettes": 128,
+      "sampledNearestFrame": [
+        8621,
+        [
+          "extra/varcast",
+          139
+        ],
+        [
+          "extra/varcast",
+          799
+        ]
+      ],
+      "silhouettes": {
+        "equalPairs": 4,
+        "unique": 2300
+      }
+    },
+    "total": {
+      "foregrounds": {
+        "equalPairs": 804,
+        "unique": 9196
+      },
+      "frames": {
+        "equalPairs": 0,
+        "unique": 10000
+      },
+      "rows": 10000,
+      "silhouettes": {
+        "equalPairs": 868,
+        "unique": 9142
+      }
+    }
+  },
+  "splitSHA256": "c3c70275b451eb6fd2877b6ff930461f2f4955f6e2642a68a7417deb5c846050",
+  "trainingRows": 10000
+}

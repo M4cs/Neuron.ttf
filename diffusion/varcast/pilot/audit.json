@@ -1,0 +1,307 @@
+{
+  "sum": {
+    "noBorder": 7776,
+    "eye": 7776,
+    "leftTire": 7776,
+    "rightTire": 7776,
+    "nearHand": 7776,
+    "nearContact": 7776,
+    "farHand": 7776,
+    "farContact": 7776,
+    "hub": 7776,
+    "footContact": 7776,
+    "seatContact": 7776
+  },
+  "errors": {},
+  "example": {},
+  "stats": {
+    "relay/dart": {
+      "n": 216,
+      "unique": 216,
+      "masks": 215,
+      "minArea": 10682,
+      "maxArea": 11647,
+      "issues": {}
+    },
+    "relay/scrambler": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 10112,
+      "maxArea": 11203,
+      "issues": {}
+    },
+    "relay/cruiser": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 9598,
+      "maxArea": 10636,
+      "issues": {}
+    },
+    "relay/scooter": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 9860,
+      "maxArea": 10982,
+      "issues": {}
+    },
+    "relay/tourer": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 11113,
+      "maxArea": 11863,
+      "issues": {}
+    },
+    "relay/orbit": {
+      "n": 216,
+      "unique": 216,
+      "masks": 149,
+      "minArea": 10399,
+      "maxArea": 11243,
+      "issues": {}
+    },
+    "lens/dart": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 10522,
+      "maxArea": 11231,
+      "issues": {}
+    },
+    "lens/scrambler": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 9957,
+      "maxArea": 10882,
+      "issues": {}
+    },
+    "lens/cruiser": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 9420,
+      "maxArea": 10476,
+      "issues": {}
+    },
+    "lens/scooter": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 9585,
+      "maxArea": 10660,
+      "issues": {}
+    },
+    "lens/tourer": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 10973,
+      "maxArea": 11651,
+      "issues": {}
+    },
+    "lens/orbit": {
+      "n": 216,
+      "unique": 216,
+      "masks": 175,
+      "minArea": 10269,
+      "maxArea": 10837,
+      "issues": {}
+    },
+    "foundry/dart": {
+      "n": 216,
+      "unique": 216,
+      "masks": 209,
+      "minArea": 10659,
+      "maxArea": 11514,
+      "issues": {}
+    },
+    "foundry/scrambler": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 10097,
+      "maxArea": 11177,
+      "issues": {}
+    },
+    "foundry/cruiser": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 9877,
+      "maxArea": 10634,
+      "issues": {}
+    },
+    "foundry/scooter": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 9844,
+      "maxArea": 11024,
+      "issues": {}
+    },
+    "foundry/tourer": {
+      "n": 216,
+      "unique": 216,
+      "masks": 215,
+      "minArea": 11106,
+      "maxArea": 11965,
+      "issues": {}
+    },
+    "foundry/orbit": {
+      "n": 216,
+      "unique": 216,
+      "masks": 129,
+      "minArea": 10387,
+      "maxArea": 11134,
+      "issues": {}
+    },
+    "kestrel/dart": {
+      "n": 216,
+      "unique": 216,
+      "masks": 215,
+      "minArea": 10752,
+      "maxArea": 11710,
+      "issues": {}
+    },
+    "kestrel/scrambler": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 10212,
+      "maxArea": 11310,
+      "issues": {}
+    },
+    "kestrel/cruiser": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 9801,
+      "maxArea": 10697,
+      "issues": {}
+    },
+    "kestrel/scooter": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 9921,
+      "maxArea": 11112,
+      "issues": {}
+    },
+    "kestrel/tourer": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 11223,
+      "maxArea": 12099,
+      "issues": {}
+    },
+    "kestrel/orbit": {
+      "n": 216,
+      "unique": 216,
+      "masks": 151,
+      "minArea": 10497,
+      "maxArea": 11311,
+      "issues": {}
+    },
+    "survey/dart": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 10561,
+      "maxArea": 11255,
+      "issues": {}
+    },
+    "survey/scrambler": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 10000,
+      "maxArea": 10926,
+      "issues": {}
+    },
+    "survey/cruiser": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 9452,
+      "maxArea": 10499,
+      "issues": {}
+    },
+    "survey/scooter": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 9619,
+      "maxArea": 10644,
+      "issues": {}
+    },
+    "survey/tourer": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 11009,
+      "maxArea": 11697,
+      "issues": {}
+    },
+    "survey/orbit": {
+      "n": 216,
+      "unique": 216,
+      "masks": 186,
+      "minArea": 10316,
+      "maxArea": 10856,
+      "issues": {}
+    },
+    "kettle/dart": {
+      "n": 216,
+      "unique": 216,
+      "masks": 207,
+      "minArea": 10155,
+      "maxArea": 10897,
+      "issues": {}
+    },
+    "kettle/scrambler": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 9573,
+      "maxArea": 10597,
+      "issues": {}
+    },
+    "kettle/cruiser": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 9441,
+      "maxArea": 10124,
+      "issues": {}
+    },
+    "kettle/scooter": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 9319,
+      "maxArea": 10464,
+      "issues": {}
+    },
+    "kettle/tourer": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 10589,
+      "maxArea": 11390,
+      "issues": {}
+    },
+    "kettle/orbit": {
+      "n": 216,
+      "unique": 216,
+      "masks": 121,
+      "minArea": 9872,
+      "maxArea": 10511,
+      "issues": {}
+    }
+  }
+}

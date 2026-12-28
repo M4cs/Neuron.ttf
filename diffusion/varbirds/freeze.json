@@ -1,0 +1,110 @@
+{
+  "hashes": {
+    "bodies.u8": "5f73ef2b0460f7d7e3d19148fa5406e5e375874800ab54510468158d2353a1d6",
+    "bodyParts.u8": "4bdbcfdaf5a00b714122599e63a86d650f6f61fd3637219e16ab8249672a5ed0",
+    "headParts.u8": "3f1ec4923b622968b851187825746a881c3776265f604e0503f54a15ee21d6e4",
+    "heads.u8": "ff76834edefce7613857e5032b62dfdce14f93b0ccbc403c255e4a08efcf3ed9",
+    "rows.jsonl": "7b85c2faba5d863ca45bcd58d0919af8be0dd3a0ebbadfb72796a195060a730d"
+  },
+  "palette": [
+    [
+      23,
+      20,
+      38
+    ],
+    [
+      56,
+      50,
+      81
+    ],
+    [
+      116,
+      73,
+      151
+    ],
+    [
+      187,
+      131,
+      217
+    ],
+    [
+      119,
+      56,
+      70
+    ],
+    [
+      222,
+      87,
+      72
+    ],
+    [
+      255,
+      150,
+      84
+    ],
+    [
+      255,
+      210,
+      119
+    ],
+    [
+      255,
+      241,
+      201
+    ],
+    [
+      23,
+      75,
+      99
+    ],
+    [
+      37,
+      138,
+      150
+    ],
+    [
+      99,
+      206,
+      191
+    ],
+    [
+      182,
+      231,
+      219
+    ],
+    [
+      82,
+      132,
+      78
+    ],
+    [
+      178,
+      207,
+      95
+    ],
+    [
+      250,
+      148,
+      171
+    ]
+  ],
+  "shape": [
+    48,
+    128,
+    192
+  ],
+  "source": {
+    "body.py": "54d8e3e6dc98b7e834563a8965b37e38a2b1ccb6e01d089a03cd25e10ae965b0",
+    "build.py": "2fd0ba7466390295cbb07216b3038c565ff9bc39075aa14625f3ffb13db33b9e",
+    "ink.py": "06c31cae270f28849648eb6d9555588bd8ca225d2dc47e2041de403c558c81eb",
+    "land.py": "0ea46f9650026c9709e69f4774995968e8a7435aa6d1b7a501dd88212c21e0ee",
+    "paint.py": "ba36c2000f48ee9154ca09defdb7eb4df2ddf2fe05cfaa651c812ce9b3ff17d5",
+    "plan.json": "7eb6a747818a6bee2b79dc5856cd49a094fe6224837d86542ef92ff3f52fdb77",
+    "water.py": "28a710ac27e7a2d14809271a0295d503878a0744b4433040e94e2cd96adac883"
+  },
+  "split": {
+    "test_design": 12,
+    "train": 36
+  },
+  "transparent": 16
+}

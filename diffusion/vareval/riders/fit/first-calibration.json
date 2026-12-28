@@ -1,0 +1,32 @@
+{
+  "grip": {
+    "threshold": 0.95,
+    "correctPositive": 60,
+    "totalPositive": 60,
+    "falsePositive": 106,
+    "totalNegative": 180,
+    "balancedAccuracy": 0.70556,
+    "positiveMedian": 0.99597,
+    "negativeMedian": 0.9896225
+  },
+  "wheel": {
+    "threshold": 0.2,
+    "correctPositive": 59,
+    "totalPositive": 60,
+    "falsePositive": 1,
+    "totalNegative": 60,
+    "balancedAccuracy": 0.98333,
+    "positiveMedian": 0.333333,
+    "negativeMedian": 0.055556
+  },
+  "weights": "ac1d6169ce86ecbd45b76a000f53774a85a31d643f2495f85b69171a7402be4e",
+  "split": "ba5e28613676fe5259c518b39597cd51fb31a4b6346bd30e95f83f5baf0d55e7",
+  "decisionSource": "6abc4cea81d48532cfc8c9c96f53e94ff113fdb5a60b1e1767d899fea0a264ac",
+  "negatives": [
+    "erase one hand",
+    "erase one grip",
+    "move one hand up 14 pixels",
+    "erase one tire and hub"
+  ],
+  "criterion": "Maximize calibration balanced accuracy on a 0.05 to 0.95 grid by 0.025, ties toward 0.50."
+}

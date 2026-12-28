@@ -7,7 +7,7 @@ import {range,invariant,sfnt} from '../../glyph/binary.mjs'
 import {Layout,positionTables} from '../engine/layout.mjs'
 import {layers} from './layers.mjs'
 import {compact} from './compact.mjs'
-import {directory} from '../atlas/paint.mjs'
+import {directory,creditTable} from '../atlas/paint.mjs'
 import {lig,table,reverse,axis} from '../type.mjs'
 export const digits='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_'
 export function make(name,dir,spec=null,dec=null){
@@ -76,7 +76,14 @@ export function decode(c,book){
  return {gpos:positionTables(pigments,mx,my),info:{x,y,pigments,em:f.em,square,end:f.end}}
 }
 export function emitFont(c,gsub,gpos){
+ if(c.selectorTop)invariant(c.f.glyphs.length>=c.selectorTop,'Temporary glyphs exceed final font')
  const bytes=c.f.write(gsub,gpos)
+ if(c.data.credits){
+    const tables=directory(bytes)
+    tables.name=creditTable(tables.name,c.data.credits)
+    if(c.gdef)tables.GDEF=c.gdef
+    return sfnt(tables)
+ }
  if(!c.gdef)return bytes
  return sfnt({...directory(bytes),GDEF:c.gdef})
 }

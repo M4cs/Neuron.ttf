@@ -1,0 +1,1938 @@
+[
+  {
+    "noun": "lion",
+    "field_id": 126,
+    "source": "Fluent",
+    "row": {
+      "id": 0,
+      "vehicle": "dart",
+      "action": "riding",
+      "verb": "riding",
+      "design": "ridge",
+      "costume": "ridge",
+      "object": "motorcycle",
+      "pose": "cruise",
+      "gesture": 0,
+      "color": "blue",
+      "split": "train",
+      "radius": 11,
+      "facing": "left",
+      "source": "varmotor/ridge/riding/0",
+      "anchors": {
+        "hip": [
+          55,
+          34
+        ],
+        "seat": [
+          55,
+          35
+        ],
+        "neck": [
+          45,
+          26
+        ],
+        "face": [
+          45,
+          17
+        ],
+        "nearShoulder": [
+          52,
+          28
+        ],
+        "farShoulder": [
+          42,
+          28
+        ],
+        "nearElbow": [
+          49,
+          33
+        ],
+        "farElbow": [
+          33,
+          28
+        ],
+        "nearGrip": [
+          35,
+          30
+        ],
+        "farGrip": [
+          25,
+          26
+        ],
+        "nearKnee": [
+          45,
+          35
+        ],
+        "farKnee": [
+          39,
+          36
+        ],
+        "nearFoot": [
+          54,
+          48
+        ],
+        "farFoot": [
+          44,
+          46
+        ],
+        "nearPeg": [
+          54,
+          50
+        ],
+        "farPeg": [
+          44,
+          48
+        ],
+        "handlebar": [
+          30,
+          28
+        ],
+        "frontAxle": [
+          18,
+          48.5
+        ],
+        "rearAxle": [
+          75,
+          48
+        ],
+        "frontContact": [
+          18,
+          59
+        ],
+        "rearContact": [
+          75,
+          59
+        ],
+        "saddle": [
+          55,
+          35
+        ]
+      },
+      "face": [
+        45,
+        17
+      ],
+      "neck": [
+        45,
+        26
+      ]
+    }
+  },
+  {
+    "noun": "pug",
+    "field_id": 579,
+    "source": "Studio",
+    "row": {
+      "id": 55,
+      "vehicle": "scrambler",
+      "action": "riding",
+      "verb": "riding",
+      "design": "relay",
+      "costume": "relay",
+      "object": "motorcycle",
+      "pose": "tuck",
+      "gesture": 1,
+      "color": "red",
+      "split": "train",
+      "radius": 11,
+      "facing": "left",
+      "source": "varmotor/relay/riding/1",
+      "anchors": {
+        "hip": [
+          50,
+          33
+        ],
+        "seat": [
+          51,
+          34
+        ],
+        "neck": [
+          40,
+          29
+        ],
+        "face": [
+          40,
+          20
+        ],
+        "nearShoulder": [
+          47,
+          31
+        ],
+        "farShoulder": [
+          37,
+          31
+        ],
+        "nearElbow": [
+          45,
+          34
+        ],
+        "farElbow": [
+          28,
+          32
+        ],
+        "nearGrip": [
+          31,
+          26
+        ],
+        "farGrip": [
+          21,
+          22
+        ],
+        "nearKnee": [
+          41,
+          35
+        ],
+        "farKnee": [
+          35,
+          35
+        ],
+        "nearFoot": [
+          49,
+          46
+        ],
+        "farFoot": [
+          39,
+          44
+        ],
+        "nearPeg": [
+          49,
+          48
+        ],
+        "farPeg": [
+          39,
+          46
+        ],
+        "handlebar": [
+          26,
+          24
+        ],
+        "frontAxle": [
+          18,
+          47
+        ],
+        "rearAxle": [
+          74,
+          48
+        ],
+        "frontContact": [
+          18,
+          59
+        ],
+        "rearContact": [
+          74,
+          59
+        ],
+        "saddle": [
+          51,
+          34
+        ]
+      },
+      "face": [
+        40,
+        20
+      ],
+      "neck": [
+        40,
+        29
+      ]
+    }
+  },
+  {
+    "noun": "fennec fox",
+    "field_id": 697,
+    "source": "Studio",
+    "row": {
+      "id": 110,
+      "vehicle": "cruiser",
+      "action": "riding",
+      "verb": "riding",
+      "design": "starling",
+      "costume": "starling",
+      "object": "motorcycle",
+      "pose": "upright",
+      "gesture": 2,
+      "color": "golden",
+      "split": "train",
+      "radius": 11,
+      "facing": "left",
+      "source": "varmotor/starling/riding/2",
+      "anchors": {
+        "hip": [
+          55,
+          38
+        ],
+        "seat": [
+          54,
+          39
+        ],
+        "neck": [
+          52,
+          26
+        ],
+        "face": [
+          52,
+          17
+        ],
+        "nearShoulder": [
+          58,
+          28
+        ],
+        "farShoulder": [
+          48,
+          28
+        ],
+        "nearElbow": [
+          52,
+          32
+        ],
+        "farElbow": [
+          35,
+          30
+        ],
+        "nearGrip": [
+          34,
+          24
+        ],
+        "farGrip": [
+          24,
+          20
+        ],
+        "nearKnee": [
+          42,
+          39
+        ],
+        "farKnee": [
+          41,
+          40
+        ],
+        "nearFoot": [
+          39,
+          49
+        ],
+        "farFoot": [
+          29,
+          47
+        ],
+        "nearPeg": [
+          39,
+          51
+        ],
+        "farPeg": [
+          29,
+          49
+        ],
+        "handlebar": [
+          29,
+          22
+        ],
+        "frontAxle": [
+          14,
+          50
+        ],
+        "rearAxle": [
+          73,
+          47
+        ],
+        "frontContact": [
+          14,
+          59
+        ],
+        "rearContact": [
+          73,
+          59
+        ],
+        "saddle": [
+          54,
+          39
+        ]
+      },
+      "face": [
+        52,
+        17
+      ],
+      "neck": [
+        52,
+        26
+      ]
+    }
+  },
+  {
+    "noun": "panda",
+    "field_id": 144,
+    "source": "Fluent",
+    "row": {
+      "id": 165,
+      "vehicle": "orbit",
+      "action": "riding",
+      "verb": "riding",
+      "design": "orbit",
+      "costume": "orbit",
+      "object": "motorcycle",
+      "pose": "throttle",
+      "gesture": 3,
+      "color": "purple",
+      "split": "test_design",
+      "radius": 11,
+      "facing": "left",
+      "source": "varmotor/orbit/riding/3",
+      "anchors": {
+        "hip": [
+          54,
+          34
+        ],
+        "seat": [
+          54,
+          35
+        ],
+        "neck": [
+          43,
+          27
+        ],
+        "face": [
+          43,
+          18
+        ],
+        "nearShoulder": [
+          50,
+          29
+        ],
+        "farShoulder": [
+          40,
+          29
+        ],
+        "nearElbow": [
+          49,
+          35
+        ],
+        "farElbow": [
+          33,
+          29
+        ],
+        "nearGrip": [
+          37,
+          32
+        ],
+        "farGrip": [
+          27,
+          28
+        ],
+        "nearKnee": [
+          42,
+          36
+        ],
+        "farKnee": [
+          36,
+          36
+        ],
+        "nearFoot": [
+          54,
+          47
+        ],
+        "farFoot": [
+          44,
+          45
+        ],
+        "nearPeg": [
+          54,
+          49
+        ],
+        "farPeg": [
+          44,
+          47
+        ],
+        "handlebar": [
+          32,
+          30
+        ],
+        "frontAxle": [
+          20,
+          46
+        ],
+        "rearAxle": [
+          74,
+          46
+        ],
+        "frontContact": [
+          20,
+          59
+        ],
+        "rearContact": [
+          74,
+          59
+        ],
+        "saddle": [
+          54,
+          35
+        ]
+      },
+      "face": [
+        43,
+        18
+      ],
+      "neck": [
+        43,
+        27
+      ]
+    }
+  },
+  {
+    "noun": "golden retriever",
+    "field_id": 580,
+    "source": "Studio",
+    "row": {
+      "id": 25,
+      "vehicle": "dart",
+      "action": "riding",
+      "verb": "riding",
+      "design": "ridge",
+      "costume": "ridge",
+      "object": "motorcycle",
+      "pose": "easing off",
+      "gesture": 4,
+      "color": "red",
+      "split": "train",
+      "radius": 11,
+      "facing": "left",
+      "source": "varmotor/ridge/riding/4",
+      "anchors": {
+        "hip": [
+          56,
+          34
+        ],
+        "seat": [
+          55,
+          35
+        ],
+        "neck": [
+          48,
+          27
+        ],
+        "face": [
+          48,
+          18
+        ],
+        "nearShoulder": [
+          55,
+          29
+        ],
+        "farShoulder": [
+          45,
+          29
+        ],
+        "nearElbow": [
+          50,
+          33
+        ],
+        "farElbow": [
+          34,
+          30
+        ],
+        "nearGrip": [
+          34,
+          29
+        ],
+        "farGrip": [
+          24,
+          25
+        ],
+        "nearKnee": [
+          46,
+          35
+        ],
+        "farKnee": [
+          40,
+          36
+        ],
+        "nearFoot": [
+          54,
+          48
+        ],
+        "farFoot": [
+          44,
+          46
+        ],
+        "nearPeg": [
+          54,
+          50
+        ],
+        "farPeg": [
+          44,
+          48
+        ],
+        "handlebar": [
+          29,
+          27
+        ],
+        "frontAxle": [
+          18,
+          48.5
+        ],
+        "rearAxle": [
+          75,
+          48
+        ],
+        "frontContact": [
+          18,
+          59
+        ],
+        "rearContact": [
+          75,
+          59
+        ],
+        "saddle": [
+          55,
+          35
+        ]
+      },
+      "face": [
+        48,
+        18
+      ],
+      "neck": [
+        48,
+        27
+      ]
+    }
+  },
+  {
+    "noun": "dalmatian",
+    "field_id": 703,
+    "source": "Studio",
+    "row": {
+      "id": 80,
+      "vehicle": "scrambler",
+      "action": "riding",
+      "verb": "riding",
+      "design": "relay",
+      "costume": "relay",
+      "object": "motorcycle",
+      "pose": "bank",
+      "gesture": 5,
+      "color": "golden",
+      "split": "train",
+      "radius": 11,
+      "facing": "left",
+      "source": "varmotor/relay/riding/5",
+      "anchors": {
+        "hip": [
+          49,
+          33
+        ],
+        "seat": [
+          51,
+          34
+        ],
+        "neck": [
+          41,
+          25
+        ],
+        "face": [
+          41,
+          16
+        ],
+        "nearShoulder": [
+          48,
+          27
+        ],
+        "farShoulder": [
+          38,
+          27
+        ],
+        "nearElbow": [
+          46,
+          31
+        ],
+        "farElbow": [
+          30,
+          29
+        ],
+        "nearGrip": [
+          33,
+          26
+        ],
+        "farGrip": [
+          23,
+          22
+        ],
+        "nearKnee": [
+          38,
+          35
+        ],
+        "farKnee": [
+          32,
+          35
+        ],
+        "nearFoot": [
+          49,
+          46
+        ],
+        "farFoot": [
+          39,
+          44
+        ],
+        "nearPeg": [
+          49,
+          48
+        ],
+        "farPeg": [
+          39,
+          46
+        ],
+        "handlebar": [
+          28,
+          24
+        ],
+        "frontAxle": [
+          18,
+          47
+        ],
+        "rearAxle": [
+          74,
+          48
+        ],
+        "frontContact": [
+          18,
+          59
+        ],
+        "rearContact": [
+          74,
+          59
+        ],
+        "saddle": [
+          51,
+          34
+        ]
+      },
+      "face": [
+        41,
+        16
+      ],
+      "neck": [
+        41,
+        25
+      ]
+    }
+  },
+  {
+    "noun": "polar bear",
+    "field_id": 150,
+    "source": "Fluent",
+    "row": {
+      "id": 135,
+      "vehicle": "cruiser",
+      "action": "riding",
+      "verb": "riding",
+      "design": "starling",
+      "costume": "starling",
+      "object": "motorcycle",
+      "pose": "charging",
+      "gesture": 6,
+      "color": "purple",
+      "split": "test_pose",
+      "radius": 11,
+      "facing": "left",
+      "source": "varmotor/starling/riding/6",
+      "anchors": {
+        "hip": [
+          53,
+          38
+        ],
+        "seat": [
+          54,
+          39
+        ],
+        "neck": [
+          42,
+          29
+        ],
+        "face": [
+          42,
+          20
+        ],
+        "nearShoulder": [
+          49,
+          31
+        ],
+        "farShoulder": [
+          39,
+          31
+        ],
+        "nearElbow": [
+          46,
+          33
+        ],
+        "farElbow": [
+          30,
+          31
+        ],
+        "nearGrip": [
+          33,
+          25
+        ],
+        "farGrip": [
+          23,
+          21
+        ],
+        "nearKnee": [
+          40,
+          39
+        ],
+        "farKnee": [
+          39,
+          40
+        ],
+        "nearFoot": [
+          39,
+          49
+        ],
+        "farFoot": [
+          29,
+          47
+        ],
+        "nearPeg": [
+          39,
+          51
+        ],
+        "farPeg": [
+          29,
+          49
+        ],
+        "handlebar": [
+          28,
+          23
+        ],
+        "frontAxle": [
+          14,
+          50
+        ],
+        "rearAxle": [
+          73,
+          47
+        ],
+        "frontContact": [
+          14,
+          59
+        ],
+        "rearContact": [
+          73,
+          59
+        ],
+        "saddle": [
+          54,
+          39
+        ]
+      },
+      "face": [
+        42,
+        20
+      ],
+      "neck": [
+        42,
+        29
+      ]
+    }
+  },
+  {
+    "noun": "calico cat",
+    "field_id": 582,
+    "source": "Studio",
+    "row": {
+      "id": 190,
+      "vehicle": "orbit",
+      "action": "riding",
+      "verb": "riding",
+      "design": "orbit",
+      "costume": "orbit",
+      "object": "motorcycle",
+      "pose": "long reach",
+      "gesture": 7,
+      "color": "green",
+      "split": "test_both",
+      "radius": 11,
+      "facing": "left",
+      "source": "varmotor/orbit/riding/7",
+      "anchors": {
+        "hip": [
+          54,
+          34
+        ],
+        "seat": [
+          54,
+          35
+        ],
+        "neck": [
+          49,
+          26
+        ],
+        "face": [
+          49,
+          17
+        ],
+        "nearShoulder": [
+          55,
+          28
+        ],
+        "farShoulder": [
+          45,
+          28
+        ],
+        "nearElbow": [
+          51,
+          35
+        ],
+        "farElbow": [
+          33,
+          29
+        ],
+        "nearGrip": [
+          33,
+          31
+        ],
+        "farGrip": [
+          23,
+          27
+        ],
+        "nearKnee": [
+          42,
+          36
+        ],
+        "farKnee": [
+          36,
+          36
+        ],
+        "nearFoot": [
+          54,
+          47
+        ],
+        "farFoot": [
+          44,
+          45
+        ],
+        "nearPeg": [
+          54,
+          49
+        ],
+        "farPeg": [
+          44,
+          47
+        ],
+        "handlebar": [
+          28,
+          29
+        ],
+        "frontAxle": [
+          20,
+          46
+        ],
+        "rearAxle": [
+          74,
+          46
+        ],
+        "frontContact": [
+          20,
+          59
+        ],
+        "rearContact": [
+          74,
+          59
+        ],
+        "saddle": [
+          54,
+          35
+        ]
+      },
+      "face": [
+        49,
+        17
+      ],
+      "neck": [
+        49,
+        26
+      ]
+    }
+  },
+  {
+    "noun": "border collie",
+    "field_id": 705,
+    "source": "Studio",
+    "row": {
+      "id": 193,
+      "vehicle": "roadster",
+      "action": "driving",
+      "verb": "driving",
+      "design": "ridge",
+      "costume": "ridge",
+      "object": "car",
+      "pose": "cruise",
+      "gesture": 0,
+      "color": "red",
+      "split": "train",
+      "radius": 11,
+      "facing": "left",
+      "source": "varmotor/ridge/driving/0",
+      "anchors": {
+        "hip": [
+          55,
+          41
+        ],
+        "neck": [
+          51,
+          27
+        ],
+        "face": [
+          51,
+          18
+        ],
+        "nearShoulder": [
+          57,
+          29
+        ],
+        "farShoulder": [
+          47,
+          29
+        ],
+        "nearElbow": [
+          54,
+          32
+        ],
+        "farElbow": [
+          38,
+          30
+        ],
+        "nearGrip": [
+          41.5,
+          29
+        ],
+        "farGrip": [
+          30.5,
+          29
+        ],
+        "nearKnee": [
+          43,
+          41
+        ],
+        "farKnee": [
+          39,
+          40
+        ],
+        "nearFoot": [
+          43,
+          47
+        ],
+        "farFoot": [
+          38,
+          46
+        ],
+        "wheelHub": [
+          36,
+          29
+        ],
+        "handlebar": [
+          36,
+          29
+        ],
+        "seat": [
+          63,
+          29
+        ],
+        "door": [
+          55,
+          37
+        ],
+        "windshield": [
+          28,
+          20
+        ],
+        "windshieldFoot": [
+          20,
+          36
+        ],
+        "frontAxle": [
+          19,
+          50.5
+        ],
+        "rearAxle": [
+          75,
+          50
+        ],
+        "frontContact": [
+          19,
+          59
+        ],
+        "rearContact": [
+          75,
+          59
+        ]
+      },
+      "face": [
+        51,
+        18
+      ],
+      "neck": [
+        51,
+        27
+      ]
+    }
+  },
+  {
+    "noun": "raccoon",
+    "field_id": 154,
+    "source": "Fluent",
+    "row": {
+      "id": 248,
+      "vehicle": "fin",
+      "action": "driving",
+      "verb": "driving",
+      "design": "relay",
+      "costume": "relay",
+      "object": "car",
+      "pose": "tight turn",
+      "gesture": 1,
+      "color": "golden",
+      "split": "train",
+      "radius": 11,
+      "facing": "left",
+      "source": "varmotor/relay/driving/1",
+      "anchors": {
+        "hip": [
+          55,
+          41
+        ],
+        "neck": [
+          46,
+          29
+        ],
+        "face": [
+          46,
+          20
+        ],
+        "nearShoulder": [
+          53,
+          31
+        ],
+        "farShoulder": [
+          43,
+          31
+        ],
+        "nearElbow": [
+          52,
+          34
+        ],
+        "farElbow": [
+          35,
+          33
+        ],
+        "nearGrip": [
+          40.5,
+          27
+        ],
+        "farGrip": [
+          29.5,
+          31
+        ],
+        "nearKnee": [
+          43,
+          41
+        ],
+        "farKnee": [
+          39,
+          40
+        ],
+        "nearFoot": [
+          43,
+          47
+        ],
+        "farFoot": [
+          38,
+          46
+        ],
+        "wheelHub": [
+          35,
+          29
+        ],
+        "handlebar": [
+          35,
+          29
+        ],
+        "seat": [
+          64,
+          29
+        ],
+        "door": [
+          55,
+          36
+        ],
+        "windshield": [
+          29,
+          19
+        ],
+        "windshieldFoot": [
+          22,
+          35
+        ],
+        "frontAxle": [
+          20,
+          51
+        ],
+        "rearAxle": [
+          73,
+          51
+        ],
+        "frontContact": [
+          20,
+          59
+        ],
+        "rearContact": [
+          73,
+          59
+        ]
+      },
+      "face": [
+        46,
+        20
+      ],
+      "neck": [
+        46,
+        29
+      ]
+    }
+  },
+  {
+    "noun": "panther",
+    "field_id": 583,
+    "source": "Studio",
+    "row": {
+      "id": 303,
+      "vehicle": "buggy",
+      "action": "driving",
+      "verb": "driving",
+      "design": "starling",
+      "costume": "starling",
+      "object": "car",
+      "pose": "upright",
+      "gesture": 2,
+      "color": "purple",
+      "split": "train",
+      "radius": 11,
+      "facing": "left",
+      "source": "varmotor/starling/driving/2",
+      "anchors": {
+        "hip": [
+          55,
+          41
+        ],
+        "neck": [
+          55,
+          25
+        ],
+        "face": [
+          55,
+          16
+        ],
+        "nearShoulder": [
+          60,
+          27
+        ],
+        "farShoulder": [
+          50,
+          27
+        ],
+        "nearElbow": [
+          57,
+          32
+        ],
+        "farElbow": [
+          40,
+          30
+        ],
+        "nearGrip": [
+          43.5,
+          27
+        ],
+        "farGrip": [
+          32.5,
+          27
+        ],
+        "nearKnee": [
+          43,
+          41
+        ],
+        "farKnee": [
+          39,
+          40
+        ],
+        "nearFoot": [
+          43,
+          47
+        ],
+        "farFoot": [
+          38,
+          46
+        ],
+        "wheelHub": [
+          38,
+          27
+        ],
+        "handlebar": [
+          38,
+          27
+        ],
+        "seat": [
+          64,
+          28
+        ],
+        "door": [
+          55,
+          37
+        ],
+        "windshield": [
+          26,
+          18
+        ],
+        "windshieldFoot": [
+          21,
+          34
+        ],
+        "frontAxle": [
+          17,
+          48
+        ],
+        "rearAxle": [
+          77,
+          47
+        ],
+        "frontContact": [
+          17,
+          59
+        ],
+        "rearContact": [
+          77,
+          59
+        ]
+      },
+      "face": [
+        55,
+        16
+      ],
+      "neck": [
+        55,
+        25
+      ]
+    }
+  },
+  {
+    "noun": "french bulldog",
+    "field_id": 709,
+    "source": "Studio",
+    "row": {
+      "id": 358,
+      "vehicle": "racer",
+      "action": "driving",
+      "verb": "driving",
+      "design": "orbit",
+      "costume": "orbit",
+      "object": "car",
+      "pose": "quick left",
+      "gesture": 3,
+      "color": "green",
+      "split": "test_design",
+      "radius": 11,
+      "facing": "left",
+      "source": "varmotor/orbit/driving/3",
+      "anchors": {
+        "hip": [
+          55,
+          41
+        ],
+        "neck": [
+          49,
+          26
+        ],
+        "face": [
+          49,
+          17
+        ],
+        "nearShoulder": [
+          55,
+          28
+        ],
+        "farShoulder": [
+          45,
+          28
+        ],
+        "nearElbow": [
+          54,
+          32
+        ],
+        "farElbow": [
+          38,
+          34
+        ],
+        "nearGrip": [
+          43.5,
+          29
+        ],
+        "farGrip": [
+          32.5,
+          33
+        ],
+        "nearKnee": [
+          43,
+          41
+        ],
+        "farKnee": [
+          39,
+          40
+        ],
+        "nearFoot": [
+          43,
+          47
+        ],
+        "farFoot": [
+          38,
+          46
+        ],
+        "wheelHub": [
+          38,
+          31
+        ],
+        "handlebar": [
+          38,
+          31
+        ],
+        "seat": [
+          63,
+          29
+        ],
+        "door": [
+          55,
+          38
+        ],
+        "windshield": [
+          27,
+          24
+        ],
+        "windshieldFoot": [
+          20,
+          36
+        ],
+        "frontAxle": [
+          17,
+          50
+        ],
+        "rearAxle": [
+          77,
+          48
+        ],
+        "frontContact": [
+          17,
+          59
+        ],
+        "rearContact": [
+          77,
+          59
+        ]
+      },
+      "face": [
+        49,
+        17
+      ],
+      "neck": [
+        49,
+        26
+      ]
+    }
+  },
+  {
+    "noun": "wolf",
+    "field_id": 188,
+    "source": "Fluent",
+    "row": {
+      "id": 218,
+      "vehicle": "roadster",
+      "action": "driving",
+      "verb": "driving",
+      "design": "ridge",
+      "costume": "ridge",
+      "object": "car",
+      "pose": "quick right",
+      "gesture": 4,
+      "color": "golden",
+      "split": "train",
+      "radius": 11,
+      "facing": "left",
+      "source": "varmotor/ridge/driving/4",
+      "anchors": {
+        "hip": [
+          55,
+          41
+        ],
+        "neck": [
+          52,
+          28
+        ],
+        "face": [
+          52,
+          19
+        ],
+        "nearShoulder": [
+          58,
+          30
+        ],
+        "farShoulder": [
+          48,
+          30
+        ],
+        "nearElbow": [
+          54,
+          34
+        ],
+        "farElbow": [
+          38,
+          31
+        ],
+        "nearGrip": [
+          40.5,
+          30
+        ],
+        "farGrip": [
+          29.5,
+          26
+        ],
+        "nearKnee": [
+          43,
+          41
+        ],
+        "farKnee": [
+          39,
+          40
+        ],
+        "nearFoot": [
+          43,
+          47
+        ],
+        "farFoot": [
+          38,
+          46
+        ],
+        "wheelHub": [
+          35,
+          28
+        ],
+        "handlebar": [
+          35,
+          28
+        ],
+        "seat": [
+          63,
+          29
+        ],
+        "door": [
+          55,
+          37
+        ],
+        "windshield": [
+          28,
+          20
+        ],
+        "windshieldFoot": [
+          20,
+          36
+        ],
+        "frontAxle": [
+          19,
+          50.5
+        ],
+        "rearAxle": [
+          75,
+          50
+        ],
+        "frontContact": [
+          19,
+          59
+        ],
+        "rearContact": [
+          75,
+          59
+        ]
+      },
+      "face": [
+        52,
+        19
+      ],
+      "neck": [
+        52,
+        28
+      ]
+    }
+  },
+  {
+    "noun": "chinchilla",
+    "field_id": 677,
+    "source": "Studio",
+    "row": {
+      "id": 273,
+      "vehicle": "fin",
+      "action": "driving",
+      "verb": "driving",
+      "design": "relay",
+      "costume": "relay",
+      "object": "car",
+      "pose": "overtake",
+      "gesture": 5,
+      "color": "purple",
+      "split": "train",
+      "radius": 11,
+      "facing": "left",
+      "source": "varmotor/relay/driving/5",
+      "anchors": {
+        "hip": [
+          55,
+          41
+        ],
+        "neck": [
+          47,
+          27
+        ],
+        "face": [
+          47,
+          18
+        ],
+        "nearShoulder": [
+          54,
+          29
+        ],
+        "farShoulder": [
+          44,
+          29
+        ],
+        "nearElbow": [
+          53,
+          34
+        ],
+        "farElbow": [
+          36,
+          32
+        ],
+        "nearGrip": [
+          41.5,
+          31
+        ],
+        "farGrip": [
+          30.5,
+          29
+        ],
+        "nearKnee": [
+          43,
+          41
+        ],
+        "farKnee": [
+          39,
+          40
+        ],
+        "nearFoot": [
+          43,
+          47
+        ],
+        "farFoot": [
+          38,
+          46
+        ],
+        "wheelHub": [
+          36,
+          30
+        ],
+        "handlebar": [
+          36,
+          30
+        ],
+        "seat": [
+          64,
+          29
+        ],
+        "door": [
+          55,
+          36
+        ],
+        "windshield": [
+          29,
+          19
+        ],
+        "windshieldFoot": [
+          22,
+          35
+        ],
+        "frontAxle": [
+          20,
+          51
+        ],
+        "rearAxle": [
+          73,
+          51
+        ],
+        "frontContact": [
+          20,
+          59
+        ],
+        "rearContact": [
+          73,
+          59
+        ]
+      },
+      "face": [
+        47,
+        18
+      ],
+      "neck": [
+        47,
+        27
+      ]
+    }
+  },
+  {
+    "noun": "tuxedo cat",
+    "field_id": 719,
+    "source": "Studio",
+    "row": {
+      "id": 328,
+      "vehicle": "buggy",
+      "action": "driving",
+      "verb": "driving",
+      "design": "starling",
+      "costume": "starling",
+      "object": "car",
+      "pose": "braking",
+      "gesture": 6,
+      "color": "green",
+      "split": "test_pose",
+      "radius": 11,
+      "facing": "left",
+      "source": "varmotor/starling/driving/6",
+      "anchors": {
+        "hip": [
+          55,
+          41
+        ],
+        "neck": [
+          53,
+          26
+        ],
+        "face": [
+          53,
+          17
+        ],
+        "nearShoulder": [
+          58,
+          28
+        ],
+        "farShoulder": [
+          48,
+          28
+        ],
+        "nearElbow": [
+          56,
+          34
+        ],
+        "farElbow": [
+          40,
+          28
+        ],
+        "nearGrip": [
+          44.5,
+          31
+        ],
+        "farGrip": [
+          33.5,
+          27
+        ],
+        "nearKnee": [
+          43,
+          41
+        ],
+        "farKnee": [
+          39,
+          40
+        ],
+        "nearFoot": [
+          43,
+          47
+        ],
+        "farFoot": [
+          38,
+          46
+        ],
+        "wheelHub": [
+          39,
+          29
+        ],
+        "handlebar": [
+          39,
+          29
+        ],
+        "seat": [
+          64,
+          28
+        ],
+        "door": [
+          55,
+          37
+        ],
+        "windshield": [
+          26,
+          18
+        ],
+        "windshieldFoot": [
+          21,
+          34
+        ],
+        "frontAxle": [
+          17,
+          48
+        ],
+        "rearAxle": [
+          77,
+          47
+        ],
+        "frontContact": [
+          17,
+          59
+        ],
+        "rearContact": [
+          77,
+          59
+        ]
+      },
+      "face": [
+        53,
+        17
+      ],
+      "neck": [
+        53,
+        26
+      ]
+    }
+  },
+  {
+    "noun": "axolotl",
+    "field_id": 572,
+    "source": "Studio",
+    "row": {
+      "id": 383,
+      "vehicle": "racer",
+      "action": "driving",
+      "verb": "driving",
+      "design": "orbit",
+      "costume": "orbit",
+      "object": "car",
+      "pose": "sprint",
+      "gesture": 7,
+      "color": "silver",
+      "split": "test_both",
+      "radius": 11,
+      "facing": "left",
+      "source": "varmotor/orbit/driving/7",
+      "anchors": {
+        "hip": [
+          55,
+          41
+        ],
+        "neck": [
+          45,
+          30
+        ],
+        "face": [
+          45,
+          21
+        ],
+        "nearShoulder": [
+          52,
+          32
+        ],
+        "farShoulder": [
+          42,
+          32
+        ],
+        "nearElbow": [
+          52,
+          34
+        ],
+        "farElbow": [
+          35,
+          33
+        ],
+        "nearGrip": [
+          41.5,
+          29
+        ],
+        "farGrip": [
+          30.5,
+          31
+        ],
+        "nearKnee": [
+          43,
+          41
+        ],
+        "farKnee": [
+          39,
+          40
+        ],
+        "nearFoot": [
+          43,
+          47
+        ],
+        "farFoot": [
+          38,
+          46
+        ],
+        "wheelHub": [
+          36,
+          30
+        ],
+        "handlebar": [
+          36,
+          30
+        ],
+        "seat": [
+          63,
+          29
+        ],
+        "door": [
+          55,
+          38
+        ],
+        "windshield": [
+          27,
+          24
+        ],
+        "windshieldFoot": [
+          20,
+          36
+        ],
+        "frontAxle": [
+          17,
+          50
+        ],
+        "rearAxle": [
+          77,
+          48
+        ],
+        "frontContact": [
+          17,
+          59
+        ],
+        "rearContact": [
+          77,
+          59
+        ]
+      },
+      "face": [
+        45,
+        21
+      ],
+      "neck": [
+        45,
+        30
+      ]
+    }
+  }
+]

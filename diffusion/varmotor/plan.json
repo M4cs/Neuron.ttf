@@ -1,0 +1,140 @@
+{
+  "name": "Varmotor",
+  "version": 1,
+  "width": 192,
+  "height": 128,
+  "transparent": 16,
+  "anchorSpace": [
+    96,
+    64
+  ],
+  "radius": 11,
+  "facing": "left",
+  "poses": {
+    "train": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "test": [
+      6,
+      7
+    ]
+  },
+  "designs": {
+    "train": [
+      "ridge",
+      "relay",
+      "starling"
+    ],
+    "test": [
+      "orbit"
+    ]
+  },
+  "colors": [
+    "blue",
+    "red",
+    "golden",
+    "purple",
+    "green",
+    "silver"
+  ],
+  "actions": {
+    "riding": [
+      "cruise",
+      "tuck",
+      "upright",
+      "throttle",
+      "easing off",
+      "bank",
+      "charging",
+      "long reach"
+    ],
+    "driving": [
+      "cruise",
+      "tight turn",
+      "upright",
+      "quick left",
+      "quick right",
+      "overtake",
+      "braking",
+      "sprint"
+    ]
+  },
+  "objects": {
+    "riding": "motorcycle",
+    "driving": "car"
+  },
+  "parts": [
+    "clear",
+    "torso",
+    "collar",
+    "hood",
+    "cape",
+    "scarf",
+    "farArm",
+    "nearArm",
+    "farHand",
+    "nearHand",
+    "farLeg",
+    "nearLeg",
+    "farFoot",
+    "nearFoot",
+    "belt",
+    "seam",
+    "gear",
+    "frontTire",
+    "rearTire",
+    "frontHub",
+    "rearHub",
+    "trim",
+    "frame",
+    "motor",
+    "bodywork",
+    "seat",
+    "controls",
+    "lamp",
+    "windshield",
+    "exhaust",
+    "cargo",
+    "footpeg",
+    "fork",
+    "farGrip",
+    "nearGrip",
+    "rearFender",
+    "frontFender",
+    "windshieldFrame",
+    "dash",
+    "door",
+    "accent"
+  ],
+  "roles": [
+    "transparent",
+    "body",
+    "equipment",
+    "accent"
+  ],
+  "counts": {
+    "train": 216,
+    "test_pose": 72,
+    "test_design": 72,
+    "test_both": 24
+  },
+  "props": {
+    "riding": [
+      "dart",
+      "scrambler",
+      "cruiser",
+      "orbit"
+    ],
+    "driving": [
+      "roadster",
+      "fin",
+      "buggy",
+      "racer"
+    ]
+  }
+}

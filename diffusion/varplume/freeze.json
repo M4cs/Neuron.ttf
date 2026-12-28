@@ -1,0 +1,33 @@
+{
+  "border": 0,
+  "counts": {
+    "test_both": 100,
+    "test_design": 600,
+    "test_pose": 500,
+    "train": 3000
+  },
+  "hashes": {
+    "back.u8": "b96f7119640f4831ad5ada7b88a6ba7fb17d8783f901634cb276ae823e6e04f4",
+    "backParts.u8": "e1f8eda36139078ce1424ebace6f8641ed1f1cf19f6467ce61be2b15db90c018",
+    "front.u8": "323fec206bcb8a3d11a5023e072dcf0dfa836bf65ef3f0f07595c4ab0e656135",
+    "frontParts.u8": "38b6596821d299fa2c88dc3ac4f9b4a9744e70ebefbb7b7cefe869dc947afe8d",
+    "rows.jsonl": "a745344b9fc434c69445944769218b41e3d52693941e76f2e8842114047f4627"
+  },
+  "layerBank": "99b41bcf6841881b972099c946d394c3da79be8c62b366a9827c55cf122d8324",
+  "name": "Varplume",
+  "plan": "dd1ecbed13c4a504a9ba332ed9db8e7a0c72edd464e54135370a00005f2d358a",
+  "rigMetadata": "d549c237fd7f2927f6c4c35d48bc28bbff113de3fbcdfcfa54592d6e8831d947",
+  "selection": "dd1ecbed13c4a504a9ba332ed9db8e7a0c72edd464e54135370a00005f2d358a",
+  "shape": [
+    4200,
+    128,
+    192
+  ],
+  "source": {
+    "art.py": "917585a763e1786d1f9dfdaf61c44665339568114eb1258d32ef776abd03bd4c",
+    "build.py": "83d964e4021e0e489210115ab10ef5aeb0dc59a53819d01a8810d3d5d7c7554b",
+    "ink.py": "b4a83f8bced4406005f9c3830983f5a1fb6f1aea6433df7e8b26dae927654a13",
+    "plan.json": "dd1ecbed13c4a504a9ba332ed9db8e7a0c72edd464e54135370a00005f2d358a"
+  },
+  "unique": 4200
+}

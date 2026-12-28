@@ -1,0 +1,912 @@
+{
+  "batch": 24576,
+  "channels": 1,
+  "checkpoint": "56d30959082e6ccea495be66b4b8fa000ebb2e0a5e2142a29f34215662bca15c",
+  "corpus": "8929c8d4cd421dff3fc1fd1797e104b278c229eb5f73607fa3dcf3ac2f4888e7",
+  "detail": [
+    [
+      "snowy mountains",
+      0,
+      0
+    ],
+    [
+      "snowy mountains",
+      0,
+      1
+    ],
+    [
+      "snowy mountains",
+      0,
+      2
+    ],
+    [
+      "snowy mountains",
+      0,
+      3
+    ],
+    [
+      "snowy mountains",
+      0,
+      4
+    ],
+    [
+      "snowy mountains",
+      0,
+      5
+    ],
+    [
+      "snowy mountains",
+      0,
+      6
+    ],
+    [
+      "snowy mountains",
+      0,
+      7
+    ],
+    [
+      "snowy mountains",
+      1,
+      0
+    ],
+    [
+      "snowy mountains",
+      1,
+      1
+    ],
+    [
+      "snowy mountains",
+      1,
+      2
+    ],
+    [
+      "snowy mountains",
+      1,
+      3
+    ],
+    [
+      "snowy mountains",
+      1,
+      4
+    ],
+    [
+      "snowy mountains",
+      1,
+      5
+    ],
+    [
+      "snowy mountains",
+      1,
+      6
+    ],
+    [
+      "snowy mountains",
+      1,
+      7
+    ],
+    [
+      "snowy mountains",
+      2,
+      0
+    ],
+    [
+      "snowy mountains",
+      2,
+      1
+    ],
+    [
+      "snowy mountains",
+      2,
+      2
+    ],
+    [
+      "snowy mountains",
+      2,
+      3
+    ],
+    [
+      "snowy mountains",
+      2,
+      4
+    ],
+    [
+      "snowy mountains",
+      2,
+      5
+    ],
+    [
+      "snowy mountains",
+      2,
+      6
+    ],
+    [
+      "snowy mountains",
+      2,
+      7
+    ],
+    [
+      "desert",
+      0,
+      0
+    ],
+    [
+      "desert",
+      0,
+      1
+    ],
+    [
+      "desert",
+      0,
+      2
+    ],
+    [
+      "desert",
+      0,
+      3
+    ],
+    [
+      "desert",
+      0,
+      4
+    ],
+    [
+      "desert",
+      0,
+      5
+    ],
+    [
+      "desert",
+      0,
+      6
+    ],
+    [
+      "desert",
+      0,
+      7
+    ],
+    [
+      "desert",
+      1,
+      0
+    ],
+    [
+      "desert",
+      1,
+      1
+    ],
+    [
+      "desert",
+      1,
+      2
+    ],
+    [
+      "desert",
+      1,
+      3
+    ],
+    [
+      "desert",
+      1,
+      4
+    ],
+    [
+      "desert",
+      1,
+      5
+    ],
+    [
+      "desert",
+      1,
+      6
+    ],
+    [
+      "desert",
+      1,
+      7
+    ],
+    [
+      "desert",
+      2,
+      0
+    ],
+    [
+      "desert",
+      2,
+      1
+    ],
+    [
+      "desert",
+      2,
+      2
+    ],
+    [
+      "desert",
+      2,
+      3
+    ],
+    [
+      "desert",
+      2,
+      4
+    ],
+    [
+      "desert",
+      2,
+      5
+    ],
+    [
+      "desert",
+      2,
+      6
+    ],
+    [
+      "desert",
+      2,
+      7
+    ],
+    [
+      "forest",
+      0,
+      0
+    ],
+    [
+      "forest",
+      0,
+      1
+    ],
+    [
+      "forest",
+      0,
+      2
+    ],
+    [
+      "forest",
+      0,
+      3
+    ],
+    [
+      "forest",
+      0,
+      4
+    ],
+    [
+      "forest",
+      0,
+      5
+    ],
+    [
+      "forest",
+      0,
+      6
+    ],
+    [
+      "forest",
+      0,
+      7
+    ],
+    [
+      "forest",
+      1,
+      0
+    ],
+    [
+      "forest",
+      1,
+      1
+    ],
+    [
+      "forest",
+      1,
+      2
+    ],
+    [
+      "forest",
+      1,
+      3
+    ],
+    [
+      "forest",
+      1,
+      4
+    ],
+    [
+      "forest",
+      1,
+      5
+    ],
+    [
+      "forest",
+      1,
+      6
+    ],
+    [
+      "forest",
+      1,
+      7
+    ],
+    [
+      "forest",
+      2,
+      0
+    ],
+    [
+      "forest",
+      2,
+      1
+    ],
+    [
+      "forest",
+      2,
+      2
+    ],
+    [
+      "forest",
+      2,
+      3
+    ],
+    [
+      "forest",
+      2,
+      4
+    ],
+    [
+      "forest",
+      2,
+      5
+    ],
+    [
+      "forest",
+      2,
+      6
+    ],
+    [
+      "forest",
+      2,
+      7
+    ],
+    [
+      "meadow",
+      0,
+      0
+    ],
+    [
+      "meadow",
+      0,
+      1
+    ],
+    [
+      "meadow",
+      0,
+      2
+    ],
+    [
+      "meadow",
+      0,
+      3
+    ],
+    [
+      "meadow",
+      0,
+      4
+    ],
+    [
+      "meadow",
+      0,
+      5
+    ],
+    [
+      "meadow",
+      0,
+      6
+    ],
+    [
+      "meadow",
+      0,
+      7
+    ],
+    [
+      "meadow",
+      1,
+      0
+    ],
+    [
+      "meadow",
+      1,
+      1
+    ],
+    [
+      "meadow",
+      1,
+      2
+    ],
+    [
+      "meadow",
+      1,
+      3
+    ],
+    [
+      "meadow",
+      1,
+      4
+    ],
+    [
+      "meadow",
+      1,
+      5
+    ],
+    [
+      "meadow",
+      1,
+      6
+    ],
+    [
+      "meadow",
+      1,
+      7
+    ],
+    [
+      "meadow",
+      2,
+      0
+    ],
+    [
+      "meadow",
+      2,
+      1
+    ],
+    [
+      "meadow",
+      2,
+      2
+    ],
+    [
+      "meadow",
+      2,
+      3
+    ],
+    [
+      "meadow",
+      2,
+      4
+    ],
+    [
+      "meadow",
+      2,
+      5
+    ],
+    [
+      "meadow",
+      2,
+      6
+    ],
+    [
+      "meadow",
+      2,
+      7
+    ],
+    [
+      "beach",
+      0,
+      0
+    ],
+    [
+      "beach",
+      0,
+      1
+    ],
+    [
+      "beach",
+      0,
+      2
+    ],
+    [
+      "beach",
+      0,
+      3
+    ],
+    [
+      "beach",
+      0,
+      4
+    ],
+    [
+      "beach",
+      0,
+      5
+    ],
+    [
+      "beach",
+      0,
+      6
+    ],
+    [
+      "beach",
+      0,
+      7
+    ],
+    [
+      "beach",
+      1,
+      0
+    ],
+    [
+      "beach",
+      1,
+      1
+    ],
+    [
+      "beach",
+      1,
+      2
+    ],
+    [
+      "beach",
+      1,
+      3
+    ],
+    [
+      "beach",
+      1,
+      4
+    ],
+    [
+      "beach",
+      1,
+      5
+    ],
+    [
+      "beach",
+      1,
+      6
+    ],
+    [
+      "beach",
+      1,
+      7
+    ],
+    [
+      "beach",
+      2,
+      0
+    ],
+    [
+      "beach",
+      2,
+      1
+    ],
+    [
+      "beach",
+      2,
+      2
+    ],
+    [
+      "beach",
+      2,
+      3
+    ],
+    [
+      "beach",
+      2,
+      4
+    ],
+    [
+      "beach",
+      2,
+      5
+    ],
+    [
+      "beach",
+      2,
+      6
+    ],
+    [
+      "beach",
+      2,
+      7
+    ],
+    [
+      "workshop",
+      0,
+      0
+    ],
+    [
+      "workshop",
+      0,
+      1
+    ],
+    [
+      "workshop",
+      0,
+      2
+    ],
+    [
+      "workshop",
+      0,
+      3
+    ],
+    [
+      "workshop",
+      0,
+      4
+    ],
+    [
+      "workshop",
+      0,
+      5
+    ],
+    [
+      "workshop",
+      0,
+      6
+    ],
+    [
+      "workshop",
+      0,
+      7
+    ],
+    [
+      "workshop",
+      1,
+      0
+    ],
+    [
+      "workshop",
+      1,
+      1
+    ],
+    [
+      "workshop",
+      1,
+      2
+    ],
+    [
+      "workshop",
+      1,
+      3
+    ],
+    [
+      "workshop",
+      1,
+      4
+    ],
+    [
+      "workshop",
+      1,
+      5
+    ],
+    [
+      "workshop",
+      1,
+      6
+    ],
+    [
+      "workshop",
+      1,
+      7
+    ],
+    [
+      "workshop",
+      2,
+      0
+    ],
+    [
+      "workshop",
+      2,
+      1
+    ],
+    [
+      "workshop",
+      2,
+      2
+    ],
+    [
+      "workshop",
+      2,
+      3
+    ],
+    [
+      "workshop",
+      2,
+      4
+    ],
+    [
+      "workshop",
+      2,
+      5
+    ],
+    [
+      "workshop",
+      2,
+      6
+    ],
+    [
+      "workshop",
+      2,
+      7
+    ]
+  ],
+  "history": [
+    {
+      "ce": 2.7714977264404297,
+      "ink": 0.0656636580824852,
+      "step": 1
+    },
+    {
+      "ce": 0.29112643003463745,
+      "ink": 0.8901469111442566,
+      "step": 1000
+    },
+    {
+      "ce": 0.1529237926006317,
+      "ink": 0.9413554072380066,
+      "step": 2000
+    },
+    {
+      "ce": 0.07809615880250931,
+      "ink": 0.9723917841911316,
+      "step": 3000
+    },
+    {
+      "ce": 0.041828107088804245,
+      "ink": 0.9853922724723816,
+      "step": 4000
+    },
+    {
+      "ce": 0.023378392681479454,
+      "ink": 0.9925537109375,
+      "step": 5000
+    },
+    {
+      "ce": 0.01169805508106947,
+      "ink": 0.996337890625,
+      "step": 6000
+    },
+    {
+      "ce": 0.004934842232614756,
+      "ink": 0.99871826171875,
+      "step": 7000
+    },
+    {
+      "ce": 0.001918383059091866,
+      "ink": 0.9996439814567566,
+      "step": 8000
+    },
+    {
+      "ce": 0.0010861107148230076,
+      "ink": 0.9998372793197632,
+      "step": 9000
+    },
+    {
+      "ce": 0.0006722898106090724,
+      "ink": 1.0,
+      "step": 10000
+    },
+    {
+      "ce": 0.0005376998451538384,
+      "ink": 0.9999796748161316,
+      "step": 11000
+    }
+  ],
+  "keys": [
+    "setting",
+    "layout",
+    "variant",
+    "light"
+  ],
+  "keysHash": "240680ca7c689f7845d58702291dc3f1a5238984aed3d92a6560bd5cc24e2767",
+  "n": 16,
+  "params": 4960888,
+  "rowCount": 288,
+  "seconds": 43.28099999999904,
+  "seed": 432109,
+  "split": "train",
+  "steps": 11000,
+  "structures": [
+    [
+      "snowy mountains",
+      0
+    ],
+    [
+      "snowy mountains",
+      1
+    ],
+    [
+      "snowy mountains",
+      2
+    ],
+    [
+      "desert",
+      0
+    ],
+    [
+      "desert",
+      1
+    ],
+    [
+      "desert",
+      2
+    ],
+    [
+      "forest",
+      0
+    ],
+    [
+      "forest",
+      1
+    ],
+    [
+      "forest",
+      2
+    ],
+    [
+      "meadow",
+      0
+    ],
+    [
+      "meadow",
+      1
+    ],
+    [
+      "meadow",
+      2
+    ],
+    [
+      "beach",
+      0
+    ],
+    [
+      "beach",
+      1
+    ],
+    [
+      "beach",
+      2
+    ],
+    [
+      "workshop",
+      0
+    ],
+    [
+      "workshop",
+      1
+    ],
+    [
+      "workshop",
+      2
+    ]
+  ],
+  "trainingOnly": {
+    "fitInk": 0.9999875669126157,
+    "fitMask": 1.0,
+    "unique": 288
+  },
+  "vocab": {
+    "layout": [
+      0,
+      1,
+      2
+    ],
+    "light": [
+      "daylight",
+      "sunset"
+    ],
+    "setting": [
+      "snowy mountains",
+      "desert",
+      "forest",
+      "meadow",
+      "beach",
+      "workshop"
+    ],
+    "variant": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  }
+}

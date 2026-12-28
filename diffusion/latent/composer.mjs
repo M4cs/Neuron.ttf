@@ -1,6 +1,8 @@
 // Independent phrase and setting selectors, then per-site inference.
 // Input text contains the prompt and random digits, never numeric poses,
 // patch assignments, coordinates or literal scene identifiers.
+import {paged} from './paged.mjs'
+import {loose} from './loose.mjs'
 import {range,invariant} from '../../glyph/binary.mjs'
 import {scatter,typedSingles} from '../engine/columns.mjs'
 import {tileCounter} from '../engine/address.mjs'
@@ -21,8 +23,18 @@ export function compose(c,meta,u16,{glyph,codes,bar,pending,T,Q}) {
     invariant(actorIds.every(row=>row.length===styles&&row.every(i=>i>=0&&i<A))&&worldIds.every(row=>row.length===worldCount&&row.every(i=>i>=0&&i<W)),'Control outside bank')
     invariant(R>=A+W&&!c.outputGroup,'Unexpected direct route size')
  } else invariant(A===styles*subjects.length&&W===settings.length*actions.length*worldCount&&(routing||settings.length===16)&&R>=A+W,'Unexpected dispatch width')
+ const packed=!!routing?.packed
+ const early=packed?alloc(A+W):null
+ const junk=packed?f.allocate():null
+ if(dictionary.dyes)c.tints=alloc(dictionary.dyes.length)
+ if(dictionary.stencil)c.stamps=[alloc(dictionary.stencil.count),alloc(dictionary.stencil.count)]
+ const scratch=f.glyphs.length
  const heads=alloc(subjects.length),solo=alloc(heads.length)
  const worlds=alloc(settings.length),activities=alloc(actions.length*worlds.length)
+ if(dictionary.loose){
+    invariant(packed&&routing.direct,'Free parser requires shared direct controls')
+    loose(c,dictionary,{glyph,bar,solo,heads,worlds})
+ } else {
  const variants=[]
  // The expanded grammar shares entire word tokens. Keep the trailing
  // delimiter, so a complete noun phrase and a prefix remain distinct.
@@ -80,6 +92,16 @@ export function compose(c,meta,u16,{glyph,codes,bar,pending,T,Q}) {
        }
     }
  }
+ if(packed){
+    // Restrict nouns to the beginning. An object named "beach" or
+    // "moon" in the setting must stay available to the world reader.
+    const keys=[...new Set(variants.map(([g])=>g[0]))]
+    const initial=alloc(keys.length)
+    const starts=new Map(keys.map((k,j)=>[k,initial[j]]))
+    run(l.single(starts))
+    run(l.add(8,[reverse(l,initial,keys,[range(f.glyphs.length)])]))
+    for(const [v] of variants)v[0]=starts.get(v[0])
+ }
  run(lig(l,variants))
  run(lig(l,settings.flatMap((s,i)=>s.forms.map(k=>[spell(k,true),worlds[i]]))))
  expand(solo.map((g,i)=>[g,[heads[i],worlds[defaults[subjects[i].phrase]]]]))
@@ -88,12 +110,13 @@ export function compose(c,meta,u16,{glyph,codes,bar,pending,T,Q}) {
     const invalid=f.allocate()
     run(l.add(8,[reverse(l,heads,heads.map(()=>invalid),[range(f.glyphs.length)])]))
  }
+ }
  const actionRows=actions.map((_,i)=>table(l,worlds[0],activities.slice(i*worlds.length,(i+1)*worlds.length)))
  run(scatter(l,heads[0],subjects.map(s=>actionRows[actions.indexOf(s.action)]),1))
  // Lower four bits choose style and gesture, plus a matched orientation.
  // The fifth bit switches between two learned sky layouts.
  const choice=alloc(styles),encoded=alloc(routing?.direct?0:activities.length*32)
- const header=alloc(A+W),a0=header.slice(0,A),b0=header.slice(A)
+ const header=early??alloc(A+W),a0=header.slice(0,A),b0=header.slice(A)
  if(routing?.direct){
     // A single word can serve many camera/pose combinations. Select its
     // world and climate independently, without allocating 32 copies of
@@ -123,8 +146,17 @@ export function compose(c,meta,u16,{glyph,codes,bar,pending,T,Q}) {
  }),3000)
  run(lig(l,heads.flatMap((g,i)=>choice.map((q,k)=>[[g,q],a0[i*styles+k]]))))
  }
+ if(packed){
+    // Remap residual words to an inert glyph. Every live sequence now
+    // uses only header + tape, so blank parser slots are recyclable.
+    const top=f.glyphs.length
+    for(let g=scratch;g<top;g+=30000)run(table(l,g,range(Math.min(30000,top-g)).map(()=>junk)))
+    invariant(f.glyphs.slice(scratch).every(g=>!g.rects.length&&!g.advance),'Live outline in parser range')
+    f.glyphs.length=scratch
+    c.selectorTop=top
+ }
  c.selector={first:header[0],a:A,w:W,passes:l.main.length,items:l.items.length}
- if(!u16)return
+ if(!u16){if(c.tints)drop(c.tints);if(c.stamps)drop(c.stamps.flat());return}
  const actorCodes=u16('actors.u16'),worldCodes=u16('worlds.u16'),fusion=u16('fusion.u16')
  const pool=meta.boundaryRows||0
  const route=pool?u16('route.u16'):null
@@ -139,7 +171,9 @@ export function compose(c,meta,u16,{glyph,codes,bar,pending,T,Q}) {
     run(l.chain([codes],[[0,mark]],[[...b0,...live]]))
  }
  run(lig(l,live.flatMap((a,i)=>live.map((b,j)=>[[a,b],pending[Math.floor(i*T/32)*Q+j]]))))
+ if(meta.pages)return paged(c,meta,u16,{header,a0,b0,pending})
  const [copy,wall]=alloc(2),addr=alloc(N),back=alloc(N),fore=alloc(N)
+ const donateWorld=packed?f.allocate():copy
  const markers=alloc(A+W),actors=markers.slice(0,A),skies=markers.slice(A),start=alloc(A)
  const priors=alloc(R),localWorld=pool?Array.from(new Set(worldCodes)).sort((a,b)=>a-b):range(R)
  const worldR=alloc(localWorld.length),local=alloc(mix+1)
@@ -150,14 +184,17 @@ export function compose(c,meta,u16,{glyph,codes,bar,pending,T,Q}) {
  run(tileCounter(l,x,steps(x)))
  run(tileCounter(l,y,steps(y),x[0]))
  run(lig(l,addr.map((g,i)=>[[x[i%w],y[Math.floor(i/w)]],g])))
- expand(addr.map((g,i)=>[g,[copy,copy,back[i],fore[i]]]),2200)
+ expand(addr.map((g,i)=>[g,[copy,donateWorld,back[i],fore[i]]]),2200)
  // Child rows share a lookup slot when the destination alphabets are
  // disjoint. Only a guarded, typed parent may request a child lookup.
- const rows=range(pool?Math.max(pool,A+W):R).map(i=>{
+ const rows=range(pool?Math.max(pool,packed?Math.max(A,W):A+W):R).map(i=>{
      const size=pool?mix:mix+1
      const begin=i*size
      const row=pool&&i>=pool?[]:[[local[pool?1:0],Array.from(fusion.subarray(begin,begin+size),k=>priors[k])]]
-     if(i<markers.length)row.push([copy,[markers[i]]])
+     if(packed){
+        if(i<A)row.push([copy,[actors[i]]])
+        if(i<W)row.push([donateWorld,[skies[i]]])
+     } else if(i<markers.length)row.push([copy,[markers[i]]])
      if(i<A){
         const values=Array.from(actorCodes.subarray(i*N,(i+1)*N),k=>k<R?priors[k]:local[k-R])
         if(!meta.sparse)row.push([fore[0],values])
@@ -182,7 +219,7 @@ export function compose(c,meta,u16,{glyph,codes,bar,pending,T,Q}) {
      return row
  })
  const children=typedSingles(l,rows)
- const donate=children.slice(0,markers.length)
+ const donate=packed?[...children.slice(0,A),...children.slice(0,W)]:children.slice(0,markers.length)
  // Class zero is required in the skipped positions of a class rule.
  // Keep the two consecutive donors in distinct classes, one pass each.
  for(const [src,idx] of [[a0,donate.slice(0,A)],[b0,donate.slice(A)]])

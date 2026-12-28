@@ -1,0 +1,186 @@
+{
+  "name": "Varvalley",
+  "version": 1,
+  "size": [
+    192,
+    128
+  ],
+  "palette": [
+    [
+      23,
+      20,
+      38
+    ],
+    [
+      56,
+      50,
+      81
+    ],
+    [
+      116,
+      73,
+      151
+    ],
+    [
+      187,
+      131,
+      217
+    ],
+    [
+      119,
+      56,
+      70
+    ],
+    [
+      222,
+      87,
+      72
+    ],
+    [
+      255,
+      150,
+      84
+    ],
+    [
+      255,
+      210,
+      119
+    ],
+    [
+      255,
+      241,
+      201
+    ],
+    [
+      23,
+      75,
+      99
+    ],
+    [
+      37,
+      138,
+      150
+    ],
+    [
+      99,
+      206,
+      191
+    ],
+    [
+      182,
+      231,
+      219
+    ],
+    [
+      82,
+      132,
+      78
+    ],
+    [
+      178,
+      207,
+      95
+    ],
+    [
+      250,
+      148,
+      171
+    ]
+  ],
+  "variants": 8,
+  "lights": [
+    "daylight",
+    "sunset"
+  ],
+  "anchors": {
+    "left": [
+      34,
+      52
+    ],
+    "center": [
+      48,
+      52
+    ],
+    "right": [
+      62,
+      52
+    ]
+  },
+  "depthLayers": [
+    "sky",
+    "distant",
+    "cliffs",
+    "water",
+    "shore",
+    "trees",
+    "structures",
+    "path",
+    "foreground"
+  ],
+  "bands": [
+    15,
+    5,
+    6,
+    7,
+    14,
+    11,
+    9,
+    2
+  ],
+  "groups": [
+    {
+      "name": "valley",
+      "surface": "path",
+      "caption": "a mountain valley with a lake and a riverside path",
+      "layouts": [
+        {
+          "name": "Glasswater Pass",
+          "source": "varvalley/0",
+          "split": "train"
+        },
+        {
+          "name": "Copper Falls",
+          "source": "varvalley/1",
+          "split": "train"
+        },
+        {
+          "name": "Bellflower Reach",
+          "source": "varvalley/2",
+          "split": "train"
+        },
+        {
+          "name": "Lantern Sound",
+          "source": "varvalley/3",
+          "split": "test_design"
+        }
+      ]
+    },
+    {
+      "name": "rainbow valley",
+      "surface": "path",
+      "caption": "a bright rainbow above a mountain valley with a lake and a riverside path",
+      "layouts": [
+        {
+          "name": "Glasswater Pass",
+          "source": "varvalley/0",
+          "split": "train"
+        },
+        {
+          "name": "Copper Falls",
+          "source": "varvalley/1",
+          "split": "train"
+        },
+        {
+          "name": "Bellflower Reach",
+          "source": "varvalley/2",
+          "split": "train"
+        },
+        {
+          "name": "Lantern Sound",
+          "source": "varvalley/3",
+          "split": "test_design"
+        }
+      ]
+    }
+  ]
+}

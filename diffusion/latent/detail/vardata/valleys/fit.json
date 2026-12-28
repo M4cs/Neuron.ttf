@@ -1,0 +1,360 @@
+{
+  "batch": 24576,
+  "channels": 1,
+  "checkpoint": "b387763b26e3fc24df7e950a059ca9417c6db2bcfc6cbbe466c00940f89aba9d",
+  "corpus": "178334f4a730e30e71232e7f396cbb9eabfb3e1b2a4f90bdd050cb3f882ab048",
+  "detail": [
+    [
+      "valley",
+      0,
+      0
+    ],
+    [
+      "valley",
+      0,
+      1
+    ],
+    [
+      "valley",
+      0,
+      2
+    ],
+    [
+      "valley",
+      0,
+      3
+    ],
+    [
+      "valley",
+      0,
+      4
+    ],
+    [
+      "valley",
+      0,
+      5
+    ],
+    [
+      "valley",
+      0,
+      6
+    ],
+    [
+      "valley",
+      0,
+      7
+    ],
+    [
+      "valley",
+      1,
+      0
+    ],
+    [
+      "valley",
+      1,
+      1
+    ],
+    [
+      "valley",
+      1,
+      2
+    ],
+    [
+      "valley",
+      1,
+      3
+    ],
+    [
+      "valley",
+      1,
+      4
+    ],
+    [
+      "valley",
+      1,
+      5
+    ],
+    [
+      "valley",
+      1,
+      6
+    ],
+    [
+      "valley",
+      1,
+      7
+    ],
+    [
+      "valley",
+      2,
+      0
+    ],
+    [
+      "valley",
+      2,
+      1
+    ],
+    [
+      "valley",
+      2,
+      2
+    ],
+    [
+      "valley",
+      2,
+      3
+    ],
+    [
+      "valley",
+      2,
+      4
+    ],
+    [
+      "valley",
+      2,
+      5
+    ],
+    [
+      "valley",
+      2,
+      6
+    ],
+    [
+      "valley",
+      2,
+      7
+    ],
+    [
+      "rainbow valley",
+      0,
+      0
+    ],
+    [
+      "rainbow valley",
+      0,
+      1
+    ],
+    [
+      "rainbow valley",
+      0,
+      2
+    ],
+    [
+      "rainbow valley",
+      0,
+      3
+    ],
+    [
+      "rainbow valley",
+      0,
+      4
+    ],
+    [
+      "rainbow valley",
+      0,
+      5
+    ],
+    [
+      "rainbow valley",
+      0,
+      6
+    ],
+    [
+      "rainbow valley",
+      0,
+      7
+    ],
+    [
+      "rainbow valley",
+      1,
+      0
+    ],
+    [
+      "rainbow valley",
+      1,
+      1
+    ],
+    [
+      "rainbow valley",
+      1,
+      2
+    ],
+    [
+      "rainbow valley",
+      1,
+      3
+    ],
+    [
+      "rainbow valley",
+      1,
+      4
+    ],
+    [
+      "rainbow valley",
+      1,
+      5
+    ],
+    [
+      "rainbow valley",
+      1,
+      6
+    ],
+    [
+      "rainbow valley",
+      1,
+      7
+    ],
+    [
+      "rainbow valley",
+      2,
+      0
+    ],
+    [
+      "rainbow valley",
+      2,
+      1
+    ],
+    [
+      "rainbow valley",
+      2,
+      2
+    ],
+    [
+      "rainbow valley",
+      2,
+      3
+    ],
+    [
+      "rainbow valley",
+      2,
+      4
+    ],
+    [
+      "rainbow valley",
+      2,
+      5
+    ],
+    [
+      "rainbow valley",
+      2,
+      6
+    ],
+    [
+      "rainbow valley",
+      2,
+      7
+    ]
+  ],
+  "history": [
+    {
+      "ce": 2.774028778076172,
+      "ink": 0.053375244140625,
+      "step": 1
+    },
+    {
+      "ce": 0.16532160341739655,
+      "ink": 0.9383341670036316,
+      "step": 1000
+    },
+    {
+      "ce": 0.04505801200866699,
+      "ink": 0.9850972890853882,
+      "step": 2000
+    },
+    {
+      "ce": 0.009490964002907276,
+      "ink": 0.997344970703125,
+      "step": 3000
+    },
+    {
+      "ce": 0.0008526499732397497,
+      "ink": 0.9999898672103882,
+      "step": 4000
+    },
+    {
+      "ce": 0.00031596963526681066,
+      "ink": 1.0,
+      "step": 5000
+    },
+    {
+      "ce": 0.00021880005078855902,
+      "ink": 1.0,
+      "step": 6000
+    },
+    {
+      "ce": 0.00017614733951631933,
+      "ink": 1.0,
+      "step": 7000
+    }
+  ],
+  "keys": [
+    "setting",
+    "layout",
+    "variant",
+    "light"
+  ],
+  "keysHash": "e12ce638f731240fbdda8a0b20d7f367023b59c81777a4310910c538fe02bb5f",
+  "n": 16,
+  "params": 1716856,
+  "rowCount": 96,
+  "seconds": 28.03099999999904,
+  "seed": 432109,
+  "split": "train",
+  "steps": 7000,
+  "structures": [
+    [
+      "valley",
+      0
+    ],
+    [
+      "valley",
+      1
+    ],
+    [
+      "valley",
+      2
+    ],
+    [
+      "rainbow valley",
+      0
+    ],
+    [
+      "rainbow valley",
+      1
+    ],
+    [
+      "rainbow valley",
+      2
+    ]
+  ],
+  "trainingOnly": {
+    "fitInk": 1.0,
+    "fitMask": 1.0,
+    "unique": 96
+  },
+  "vocab": {
+    "layout": [
+      0,
+      1,
+      2
+    ],
+    "light": [
+      "daylight",
+      "sunset"
+    ],
+    "setting": [
+      "valley",
+      "rainbow valley"
+    ],
+    "variant": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  }
+}

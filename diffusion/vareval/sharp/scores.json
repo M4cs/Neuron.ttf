@@ -1,0 +1,28 @@
+{
+  "varprism": {
+    "absoluteIsolated": 92.7578125,
+    "changedVsFirst": 0.08266003926595052,
+    "colorMAE": 10.944700664944117,
+    "edgeF1": 0.970280391412568,
+    "exactEdgeF1": 0.7279075841654027,
+    "face": 0.8105483816870702,
+    "ink": 0.8551493234203413,
+    "isolatedSpotsOffTarget": 77.859375,
+    "paletteMatch": 0.8512061436971029,
+    "sourceSpots": 136.7265625,
+    "vsFirstWins": 128
+  },
+  "varwings": {
+    "absoluteIsolated": 91.671875,
+    "changedVsFirst": 0.0,
+    "colorMAE": 12.19066333770752,
+    "edgeF1": 0.9731027714319758,
+    "exactEdgeF1": 0.7234308732215126,
+    "face": 0.7951422661971044,
+    "ink": 0.8449411416103224,
+    "isolatedSpotsOffTarget": 78.2890625,
+    "paletteMatch": 0.8396422068277994,
+    "sourceSpots": 136.7265625,
+    "vsFirstWins": 0
+  }
+}

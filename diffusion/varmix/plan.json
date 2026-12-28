@@ -1,0 +1,341 @@
+{
+  "name": "Varmix",
+  "version": 1,
+  "size": [
+    192,
+    128
+  ],
+  "faceLayouts": [
+    0,
+    1,
+    2
+  ],
+  "gestures": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "worldLayouts": [
+    0,
+    1,
+    2
+  ],
+  "lights": [
+    "daylight",
+    "sunset"
+  ],
+  "variants": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "seed": "VMIX 01",
+  "settings": [
+    "snowy mountains",
+    "desert",
+    "forest",
+    "meadow",
+    "beach",
+    "workshop",
+    "valley",
+    "rainbow valley"
+  ],
+  "reservations": {
+    "pelican": "cycling",
+    "duck": "running",
+    "seagull": "surfing",
+    "eagle": "riding",
+    "parrot": "dancing",
+    "toucan": "skateboarding",
+    "puffin": "jumping",
+    "owl": "driving",
+    "cardinal": "sleeping",
+    "raven": "snowboarding",
+    "kingfisher": "skateboarding",
+    "penguin": "running",
+    "cow": "jumping",
+    "tiger": "riding",
+    "dog": "driving",
+    "elephant": "surfing",
+    "giraffe": "cycling",
+    "horse": "sleeping",
+    "deer": "snowboarding",
+    "ewe": "dancing",
+    "pig": "skateboarding",
+    "goat": "running",
+    "mouse": "cycling",
+    "monkey": "dancing",
+    "zebra": "driving",
+    "rhinoceros": "riding"
+  },
+  "settingsByGesture": {
+    "snowboarding": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        6
+      ]
+    ],
+    "skateboarding": [
+      [
+        1,
+        7
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        7,
+        4
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "surfing": [
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "dancing": [
+      [
+        5,
+        4
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        7,
+        5
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        2,
+        5
+      ]
+    ],
+    "running": [
+      [
+        3,
+        4
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        6
+      ]
+    ],
+    "jumping": [
+      [
+        7,
+        3
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        1,
+        5
+      ]
+    ],
+    "sleeping": [
+      [
+        5,
+        3
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "cycling": [
+      [
+        7,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        7,
+        0
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        7
+      ]
+    ],
+    "driving": [
+      [
+        6,
+        7
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        4,
+        6
+      ]
+    ],
+    "riding": [
+      [
+        7,
+        1
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        7,
+        0
+      ],
+      [
+        1,
+        6
+      ]
+    ]
+  }
+}

@@ -1,0 +1,5857 @@
+{
+  "panel": "1fd043cbca2bf7ad537254b6b60c57be4ef4240e0f53bcbd3f18d5f89baaeb8a",
+  "directory": "varsize10",
+  "sourceHashes": {
+    "prior.json": "2924bba13792a0c2c9d56d2b3ebf2062ce9050600217b9b42f8d7d25b28ff418",
+    "sampler.json": "df2ec5c6a3ce0b6a81d883a87aace7290e089e85b52fe1c1abbcc41d9aeab57e",
+    "actors.u16": "0f0d3f54dd5dadeca98b782f3e2981890cf9d9a4aaba92f4cd482110f0ad1c4d",
+    "worlds.u16": "4c3ff2bbb093e89737416ef90d01b80486fe107ccae12876e6cd16bd1297e39c",
+    "fusion.u16": "e3ceb180c370a1d27ae9d81f565761b3202fbec23d0846b64473da8acc07c47d",
+    "transition.u16": "045c0ffa20ed74870e834b959378b4d1ba872176098e80370d3926be24003ca5",
+    "decoder.u8": "4feccc59a71bc7f4f77738bab1617ab6e3474f34660fb1085c982044cc475a4a",
+    "factors.npz": "ed05bf43ac4952615a00d0a4b72484bbb0f82ac4c79f77f5df846025805c4179",
+    "route.u16": "776743bfd02f9600482754b9a7cf6092b8e0ad4dfe6087e53e909f2608b694b9",
+    "codec.json": "ed278637789ef8af316a19468167c78bb876dbadcfedb45ba9688dbe42b2fe9b",
+    "export-check.json": "d6444de8ec11a4b8500c25967f6a54826ff12c54df0d0f3af6a801ace2182cda",
+    "sourcePlan": "b5b0268a794fa44c21a0f7ae987493ea88d29d41d8ccbc217e0a9cb1efebbda2",
+    "ttf": "ce297c81efbd063444bddafc412d11f17fcd783ded886dc63bfb55efbc61fe41",
+    "ttfMeta": "008d4b6bcc7ec1b088400a98b9e0bd9480a1e83163dc656b684629a637389a49"
+  },
+  "render": "numerical and native TTF verified",
+  "nativeFrames": 80,
+  "steps": 8,
+  "codes": 12288,
+  "conditions": 12480,
+  "slots": 10,
+  "worlds": 3,
+  "poseControls": "Direct routing uses the first character. The remaining 3072 characters select update times and draws.",
+  "alpha": "mixed centroids and foreground field",
+  "prompts": {
+    "robot": {
+      "meaning": {
+        "action": "riding",
+        "actor": "robot",
+        "color": "silver",
+        "light": "sunset",
+        "setting": "mountains",
+        "view": "profile"
+      },
+      "controls": [
+        {
+          "actorRow": 580,
+          "worldRow": 360,
+          "actor": {
+            "actor": "robot",
+            "anchors": {
+              "farElbow": [
+                36,
+                30
+              ],
+              "farFoot": [
+                39,
+                48
+              ],
+              "farGrip": [
+                32,
+                27
+              ],
+              "frontAxle": [
+                27,
+                50
+              ],
+              "handlebar": [
+                36,
+                28
+              ],
+              "hip": [
+                52,
+                38
+              ],
+              "nearElbow": [
+                49,
+                30
+              ],
+              "nearFoot": [
+                51,
+                50
+              ],
+              "nearGrip": [
+                40,
+                30
+              ],
+              "neck": [
+                47,
+                26
+              ]
+            },
+            "bodyPaint": "3",
+            "color": "silver",
+            "cx": 52,
+            "cy": 38,
+            "design": "harbor",
+            "facing": "left",
+            "gesture": "upright",
+            "height": 0,
+            "hx": -8,
+            "hy": -15,
+            "kind": "over",
+            "lean": -5,
+            "object": "motorbike",
+            "outfit": "aviator jacket",
+            "paint": 3,
+            "pose": "riding",
+            "slot": 0,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "floor": 60,
+            "height": 0,
+            "horizon": 33,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "mountains",
+            "slot": 0,
+            "style": 425396305,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 581,
+          "worldRow": 360,
+          "actor": {
+            "actor": "robot",
+            "anchors": {
+              "farElbow": [
+                35,
+                30
+              ],
+              "farFoot": [
+                39,
+                48
+              ],
+              "farGrip": [
+                31,
+                26
+              ],
+              "frontAxle": [
+                27,
+                50
+              ],
+              "handlebar": [
+                35,
+                27
+              ],
+              "hip": [
+                52,
+                38
+              ],
+              "nearElbow": [
+                48,
+                30
+              ],
+              "nearFoot": [
+                50,
+                50
+              ],
+              "nearGrip": [
+                39,
+                29
+              ],
+              "neck": [
+                46,
+                26
+              ]
+            },
+            "bodyPaint": "2",
+            "color": "silver",
+            "cx": 52,
+            "cy": 38,
+            "design": "gauge",
+            "facing": "left",
+            "gesture": "upright",
+            "height": 0,
+            "hx": -8,
+            "hy": -16,
+            "kind": "over",
+            "lean": -6,
+            "object": "motorbike",
+            "outfit": "padded vest",
+            "paint": 2,
+            "pose": "riding",
+            "slot": 1,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "floor": 60,
+            "height": 0,
+            "horizon": 33,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "mountains",
+            "slot": 0,
+            "style": 425396305,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 582,
+          "worldRow": 360,
+          "actor": {
+            "actor": "robot",
+            "anchors": {
+              "farElbow": [
+                32,
+                30
+              ],
+              "farFoot": [
+                39,
+                48
+              ],
+              "farGrip": [
+                30,
+                28
+              ],
+              "frontAxle": [
+                27,
+                50
+              ],
+              "handlebar": [
+                34,
+                29
+              ],
+              "hip": [
+                52,
+                38
+              ],
+              "nearElbow": [
+                45,
+                30
+              ],
+              "nearFoot": [
+                49,
+                50
+              ],
+              "nearGrip": [
+                38,
+                31
+              ],
+              "neck": [
+                43,
+                26
+              ]
+            },
+            "bodyPaint": "0",
+            "color": "silver",
+            "cx": 52,
+            "cy": 38,
+            "design": "arc",
+            "facing": "left",
+            "gesture": "tucked",
+            "height": 0,
+            "hx": -10,
+            "hy": -18,
+            "kind": "over",
+            "lean": -9,
+            "object": "motorbike",
+            "outfit": "hoodie",
+            "paint": 0,
+            "pose": "riding",
+            "slot": 2,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "floor": 60,
+            "height": 0,
+            "horizon": 33,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "mountains",
+            "slot": 0,
+            "style": 425396305,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 583,
+          "worldRow": 360,
+          "actor": {
+            "actor": "robot",
+            "anchors": {
+              "farElbow": [
+                34,
+                30
+              ],
+              "farFoot": [
+                39,
+                48
+              ],
+              "farGrip": [
+                28,
+                26
+              ],
+              "frontAxle": [
+                27,
+                50
+              ],
+              "handlebar": [
+                32,
+                27
+              ],
+              "hip": [
+                52,
+                38
+              ],
+              "nearElbow": [
+                47,
+                30
+              ],
+              "nearFoot": [
+                47,
+                50
+              ],
+              "nearGrip": [
+                36,
+                29
+              ],
+              "neck": [
+                45,
+                26
+              ]
+            },
+            "bodyPaint": "1",
+            "color": "silver",
+            "cx": 52,
+            "cy": 38,
+            "design": "harbor",
+            "facing": "left",
+            "gesture": "tucked",
+            "height": 0,
+            "hx": -10,
+            "hy": -17,
+            "kind": "over",
+            "lean": -7,
+            "object": "motorbike",
+            "outfit": "padded vest",
+            "paint": 1,
+            "pose": "riding",
+            "slot": 3,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "floor": 60,
+            "height": 0,
+            "horizon": 33,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "mountains",
+            "slot": 0,
+            "style": 425396305,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 584,
+          "worldRow": 360,
+          "actor": {
+            "actor": "robot",
+            "anchors": {
+              "farElbow": [
+                37,
+                30
+              ],
+              "farFoot": [
+                39,
+                48
+              ],
+              "farGrip": [
+                29,
+                28
+              ],
+              "frontAxle": [
+                27,
+                50
+              ],
+              "handlebar": [
+                33,
+                29
+              ],
+              "hip": [
+                52,
+                38
+              ],
+              "nearElbow": [
+                50,
+                30
+              ],
+              "nearFoot": [
+                48,
+                50
+              ],
+              "nearGrip": [
+                37,
+                31
+              ],
+              "neck": [
+                48,
+                26
+              ]
+            },
+            "bodyPaint": "2",
+            "color": "silver",
+            "cx": 52,
+            "cy": 38,
+            "design": "gauge",
+            "facing": "left",
+            "gesture": "upright",
+            "height": 0,
+            "hx": -6,
+            "hy": -19,
+            "kind": "over",
+            "lean": -4,
+            "object": "motorbike",
+            "outfit": "hoodie",
+            "paint": 2,
+            "pose": "riding",
+            "slot": 4,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "floor": 60,
+            "height": 0,
+            "horizon": 33,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "mountains",
+            "slot": 0,
+            "style": 425396305,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 585,
+          "worldRow": 360,
+          "actor": {
+            "actor": "robot",
+            "anchors": {
+              "farElbow": [
+                33,
+                30
+              ],
+              "farFoot": [
+                39,
+                48
+              ],
+              "farGrip": [
+                31,
+                27
+              ],
+              "frontAxle": [
+                27,
+                50
+              ],
+              "handlebar": [
+                35,
+                28
+              ],
+              "hip": [
+                52,
+                38
+              ],
+              "nearElbow": [
+                46,
+                30
+              ],
+              "nearFoot": [
+                50,
+                50
+              ],
+              "nearGrip": [
+                39,
+                30
+              ],
+              "neck": [
+                44,
+                26
+              ]
+            },
+            "bodyPaint": "0",
+            "color": "silver",
+            "cx": 52,
+            "cy": 38,
+            "design": "arc",
+            "facing": "left",
+            "gesture": "tucked",
+            "height": 0,
+            "hx": -9,
+            "hy": -16,
+            "kind": "over",
+            "lean": -8,
+            "object": "motorbike",
+            "outfit": "aviator jacket",
+            "paint": 0,
+            "pose": "riding",
+            "slot": 5,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "floor": 60,
+            "height": 0,
+            "horizon": 33,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "mountains",
+            "slot": 0,
+            "style": 425396305,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 586,
+          "worldRow": 360,
+          "actor": {
+            "actor": "robot",
+            "anchors": {
+              "farElbow": [
+                35,
+                30
+              ],
+              "farFoot": [
+                39,
+                48
+              ],
+              "farGrip": [
+                30,
+                28
+              ],
+              "frontAxle": [
+                27,
+                50
+              ],
+              "handlebar": [
+                34,
+                29
+              ],
+              "hip": [
+                52,
+                38
+              ],
+              "nearElbow": [
+                48,
+                30
+              ],
+              "nearFoot": [
+                49,
+                50
+              ],
+              "nearGrip": [
+                38,
+                31
+              ],
+              "neck": [
+                46,
+                26
+              ]
+            },
+            "bodyPaint": "1",
+            "color": "silver",
+            "cx": 52,
+            "cy": 38,
+            "design": "harbor",
+            "facing": "left",
+            "gesture": "upright",
+            "height": 0,
+            "hx": -9,
+            "hy": -18,
+            "kind": "over",
+            "lean": -6,
+            "object": "motorbike",
+            "outfit": "hoodie",
+            "paint": 1,
+            "pose": "riding",
+            "slot": 6,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "floor": 60,
+            "height": 0,
+            "horizon": 33,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "mountains",
+            "slot": 0,
+            "style": 425396305,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 587,
+          "worldRow": 360,
+          "actor": {
+            "actor": "robot",
+            "anchors": {
+              "farElbow": [
+                32,
+                30
+              ],
+              "farFoot": [
+                39,
+                48
+              ],
+              "farGrip": [
+                28,
+                27
+              ],
+              "frontAxle": [
+                27,
+                50
+              ],
+              "handlebar": [
+                32,
+                28
+              ],
+              "hip": [
+                52,
+                38
+              ],
+              "nearElbow": [
+                45,
+                30
+              ],
+              "nearFoot": [
+                47,
+                50
+              ],
+              "nearGrip": [
+                36,
+                30
+              ],
+              "neck": [
+                43,
+                26
+              ]
+            },
+            "bodyPaint": "3",
+            "color": "silver",
+            "cx": 52,
+            "cy": 38,
+            "design": "gauge",
+            "facing": "left",
+            "gesture": "tucked",
+            "height": 0,
+            "hx": -11,
+            "hy": -17,
+            "kind": "over",
+            "lean": -9,
+            "object": "motorbike",
+            "outfit": "aviator jacket",
+            "paint": 3,
+            "pose": "riding",
+            "slot": 7,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "floor": 60,
+            "height": 0,
+            "horizon": 33,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "mountains",
+            "slot": 0,
+            "style": 425396305,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 588,
+          "worldRow": 360,
+          "actor": {
+            "actor": "robot",
+            "anchors": {
+              "farElbow": [
+                34,
+                30
+              ],
+              "farFoot": [
+                39,
+                48
+              ],
+              "farGrip": [
+                29,
+                26
+              ],
+              "frontAxle": [
+                27,
+                50
+              ],
+              "handlebar": [
+                33,
+                27
+              ],
+              "hip": [
+                52,
+                38
+              ],
+              "nearElbow": [
+                47,
+                30
+              ],
+              "nearFoot": [
+                48,
+                50
+              ],
+              "nearGrip": [
+                37,
+                29
+              ],
+              "neck": [
+                45,
+                26
+              ]
+            },
+            "bodyPaint": "0",
+            "color": "silver",
+            "cx": 52,
+            "cy": 38,
+            "design": "arc",
+            "facing": "left",
+            "gesture": "tucked",
+            "height": 0,
+            "hx": -8,
+            "hy": -19,
+            "kind": "over",
+            "lean": -7,
+            "object": "motorbike",
+            "outfit": "padded vest",
+            "paint": 0,
+            "pose": "riding",
+            "slot": 8,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "floor": 60,
+            "height": 0,
+            "horizon": 33,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "mountains",
+            "slot": 0,
+            "style": 425396305,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 589,
+          "worldRow": 360,
+          "actor": {
+            "actor": "robot",
+            "anchors": {
+              "farElbow": [
+                37,
+                30
+              ],
+              "farFoot": [
+                39,
+                48
+              ],
+              "farGrip": [
+                32,
+                27
+              ],
+              "frontAxle": [
+                27,
+                50
+              ],
+              "handlebar": [
+                36,
+                28
+              ],
+              "hip": [
+                52,
+                38
+              ],
+              "nearElbow": [
+                50,
+                30
+              ],
+              "nearFoot": [
+                51,
+                50
+              ],
+              "nearGrip": [
+                40,
+                30
+              ],
+              "neck": [
+                48,
+                26
+              ]
+            },
+            "bodyPaint": "1",
+            "color": "silver",
+            "cx": 52,
+            "cy": 38,
+            "design": "harbor",
+            "facing": "left",
+            "gesture": "upright",
+            "height": 0,
+            "hx": -7,
+            "hy": -15,
+            "kind": "over",
+            "lean": -4,
+            "object": "motorbike",
+            "outfit": "aviator jacket",
+            "paint": 1,
+            "pose": "riding",
+            "slot": 9,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "floor": 60,
+            "height": 0,
+            "horizon": 33,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "mountains",
+            "slot": 0,
+            "style": 425396305,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 580,
+          "worldRow": 361,
+          "actor": {
+            "actor": "robot",
+            "anchors": {
+              "farElbow": [
+                36,
+                30
+              ],
+              "farFoot": [
+                39,
+                48
+              ],
+              "farGrip": [
+                32,
+                27
+              ],
+              "frontAxle": [
+                27,
+                50
+              ],
+              "handlebar": [
+                36,
+                28
+              ],
+              "hip": [
+                52,
+                38
+              ],
+              "nearElbow": [
+                49,
+                30
+              ],
+              "nearFoot": [
+                51,
+                50
+              ],
+              "nearGrip": [
+                40,
+                30
+              ],
+              "neck": [
+                47,
+                26
+              ]
+            },
+            "bodyPaint": "3",
+            "color": "silver",
+            "cx": 52,
+            "cy": 38,
+            "design": "harbor",
+            "facing": "left",
+            "gesture": "upright",
+            "height": 0,
+            "hx": -8,
+            "hy": -15,
+            "kind": "over",
+            "lean": -5,
+            "object": "motorbike",
+            "outfit": "aviator jacket",
+            "paint": 3,
+            "pose": "riding",
+            "slot": 0,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "floor": 60,
+            "height": 0,
+            "horizon": 34,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 7,
+            "setting": "mountains",
+            "slot": 1,
+            "style": 1274652176,
+            "sunX": 18,
+            "sunY": 14,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 581,
+          "worldRow": 361,
+          "actor": {
+            "actor": "robot",
+            "anchors": {
+              "farElbow": [
+                35,
+                30
+              ],
+              "farFoot": [
+                39,
+                48
+              ],
+              "farGrip": [
+                31,
+                26
+              ],
+              "frontAxle": [
+                27,
+                50
+              ],
+              "handlebar": [
+                35,
+                27
+              ],
+              "hip": [
+                52,
+                38
+              ],
+              "nearElbow": [
+                48,
+                30
+              ],
+              "nearFoot": [
+                50,
+                50
+              ],
+              "nearGrip": [
+                39,
+                29
+              ],
+              "neck": [
+                46,
+                26
+              ]
+            },
+            "bodyPaint": "2",
+            "color": "silver",
+            "cx": 52,
+            "cy": 38,
+            "design": "gauge",
+            "facing": "left",
+            "gesture": "upright",
+            "height": 0,
+            "hx": -8,
+            "hy": -16,
+            "kind": "over",
+            "lean": -6,
+            "object": "motorbike",
+            "outfit": "padded vest",
+            "paint": 2,
+            "pose": "riding",
+            "slot": 1,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "floor": 60,
+            "height": 0,
+            "horizon": 34,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 7,
+            "setting": "mountains",
+            "slot": 1,
+            "style": 1274652176,
+            "sunX": 18,
+            "sunY": 14,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 582,
+          "worldRow": 361,
+          "actor": {
+            "actor": "robot",
+            "anchors": {
+              "farElbow": [
+                32,
+                30
+              ],
+              "farFoot": [
+                39,
+                48
+              ],
+              "farGrip": [
+                30,
+                28
+              ],
+              "frontAxle": [
+                27,
+                50
+              ],
+              "handlebar": [
+                34,
+                29
+              ],
+              "hip": [
+                52,
+                38
+              ],
+              "nearElbow": [
+                45,
+                30
+              ],
+              "nearFoot": [
+                49,
+                50
+              ],
+              "nearGrip": [
+                38,
+                31
+              ],
+              "neck": [
+                43,
+                26
+              ]
+            },
+            "bodyPaint": "0",
+            "color": "silver",
+            "cx": 52,
+            "cy": 38,
+            "design": "arc",
+            "facing": "left",
+            "gesture": "tucked",
+            "height": 0,
+            "hx": -10,
+            "hy": -18,
+            "kind": "over",
+            "lean": -9,
+            "object": "motorbike",
+            "outfit": "hoodie",
+            "paint": 0,
+            "pose": "riding",
+            "slot": 2,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "floor": 60,
+            "height": 0,
+            "horizon": 34,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 7,
+            "setting": "mountains",
+            "slot": 1,
+            "style": 1274652176,
+            "sunX": 18,
+            "sunY": 14,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 583,
+          "worldRow": 361,
+          "actor": {
+            "actor": "robot",
+            "anchors": {
+              "farElbow": [
+                34,
+                30
+              ],
+              "farFoot": [
+                39,
+                48
+              ],
+              "farGrip": [
+                28,
+                26
+              ],
+              "frontAxle": [
+                27,
+                50
+              ],
+              "handlebar": [
+                32,
+                27
+              ],
+              "hip": [
+                52,
+                38
+              ],
+              "nearElbow": [
+                47,
+                30
+              ],
+              "nearFoot": [
+                47,
+                50
+              ],
+              "nearGrip": [
+                36,
+                29
+              ],
+              "neck": [
+                45,
+                26
+              ]
+            },
+            "bodyPaint": "1",
+            "color": "silver",
+            "cx": 52,
+            "cy": 38,
+            "design": "harbor",
+            "facing": "left",
+            "gesture": "tucked",
+            "height": 0,
+            "hx": -10,
+            "hy": -17,
+            "kind": "over",
+            "lean": -7,
+            "object": "motorbike",
+            "outfit": "padded vest",
+            "paint": 1,
+            "pose": "riding",
+            "slot": 3,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "floor": 60,
+            "height": 0,
+            "horizon": 34,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 7,
+            "setting": "mountains",
+            "slot": 1,
+            "style": 1274652176,
+            "sunX": 18,
+            "sunY": 14,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 584,
+          "worldRow": 361,
+          "actor": {
+            "actor": "robot",
+            "anchors": {
+              "farElbow": [
+                37,
+                30
+              ],
+              "farFoot": [
+                39,
+                48
+              ],
+              "farGrip": [
+                29,
+                28
+              ],
+              "frontAxle": [
+                27,
+                50
+              ],
+              "handlebar": [
+                33,
+                29
+              ],
+              "hip": [
+                52,
+                38
+              ],
+              "nearElbow": [
+                50,
+                30
+              ],
+              "nearFoot": [
+                48,
+                50
+              ],
+              "nearGrip": [
+                37,
+                31
+              ],
+              "neck": [
+                48,
+                26
+              ]
+            },
+            "bodyPaint": "2",
+            "color": "silver",
+            "cx": 52,
+            "cy": 38,
+            "design": "gauge",
+            "facing": "left",
+            "gesture": "upright",
+            "height": 0,
+            "hx": -6,
+            "hy": -19,
+            "kind": "over",
+            "lean": -4,
+            "object": "motorbike",
+            "outfit": "hoodie",
+            "paint": 2,
+            "pose": "riding",
+            "slot": 4,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "floor": 60,
+            "height": 0,
+            "horizon": 34,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 7,
+            "setting": "mountains",
+            "slot": 1,
+            "style": 1274652176,
+            "sunX": 18,
+            "sunY": 14,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 585,
+          "worldRow": 361,
+          "actor": {
+            "actor": "robot",
+            "anchors": {
+              "farElbow": [
+                33,
+                30
+              ],
+              "farFoot": [
+                39,
+                48
+              ],
+              "farGrip": [
+                31,
+                27
+              ],
+              "frontAxle": [
+                27,
+                50
+              ],
+              "handlebar": [
+                35,
+                28
+              ],
+              "hip": [
+                52,
+                38
+              ],
+              "nearElbow": [
+                46,
+                30
+              ],
+              "nearFoot": [
+                50,
+                50
+              ],
+              "nearGrip": [
+                39,
+                30
+              ],
+              "neck": [
+                44,
+                26
+              ]
+            },
+            "bodyPaint": "0",
+            "color": "silver",
+            "cx": 52,
+            "cy": 38,
+            "design": "arc",
+            "facing": "left",
+            "gesture": "tucked",
+            "height": 0,
+            "hx": -9,
+            "hy": -16,
+            "kind": "over",
+            "lean": -8,
+            "object": "motorbike",
+            "outfit": "aviator jacket",
+            "paint": 0,
+            "pose": "riding",
+            "slot": 5,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "floor": 60,
+            "height": 0,
+            "horizon": 34,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 7,
+            "setting": "mountains",
+            "slot": 1,
+            "style": 1274652176,
+            "sunX": 18,
+            "sunY": 14,
+            "view": "profile"
+          }
+        }
+      ],
+      "archive": "dc25c75a9868f59a7407fd69110335caa3c321d7fd52793a4a59dc81b201fa88"
+    },
+    "rabbit": {
+      "meaning": {
+        "action": "riding",
+        "actor": "rabbit",
+        "color": "purple",
+        "light": "sunset",
+        "setting": "mountains",
+        "view": "profile"
+      },
+      "controls": [
+        {
+          "actorRow": 2608,
+          "worldRow": 360,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "farElbow": [
+                36,
+                30
+              ],
+              "farFoot": [
+                39,
+                48
+              ],
+              "farGrip": [
+                32,
+                27
+              ],
+              "frontAxle": [
+                27,
+                50
+              ],
+              "handlebar": [
+                36,
+                28
+              ],
+              "hip": [
+                52,
+                38
+              ],
+              "nearElbow": [
+                49,
+                30
+              ],
+              "nearFoot": [
+                51,
+                50
+              ],
+              "nearGrip": [
+                40,
+                30
+              ],
+              "neck": [
+                47,
+                26
+              ]
+            },
+            "bodyPaint": "3",
+            "color": "purple",
+            "cx": 52,
+            "cy": 38,
+            "design": "russet",
+            "facing": "left",
+            "gesture": "upright",
+            "height": 0,
+            "hx": -8,
+            "hy": -15,
+            "identity": "rabbit",
+            "kind": "over",
+            "lean": -5,
+            "object": "motorbike",
+            "outfit": "aviator jacket",
+            "paint": 3,
+            "pose": "riding",
+            "profile": "harespring",
+            "slot": 0,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "floor": 60,
+            "height": 0,
+            "horizon": 33,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "mountains",
+            "slot": 0,
+            "style": 425396305,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 2609,
+          "worldRow": 360,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "farElbow": [
+                35,
+                30
+              ],
+              "farFoot": [
+                39,
+                48
+              ],
+              "farGrip": [
+                31,
+                26
+              ],
+              "frontAxle": [
+                27,
+                50
+              ],
+              "handlebar": [
+                35,
+                27
+              ],
+              "hip": [
+                52,
+                38
+              ],
+              "nearElbow": [
+                48,
+                30
+              ],
+              "nearFoot": [
+                50,
+                50
+              ],
+              "nearGrip": [
+                39,
+                29
+              ],
+              "neck": [
+                46,
+                26
+              ]
+            },
+            "bodyPaint": "2",
+            "color": "purple",
+            "cx": 52,
+            "cy": 38,
+            "design": "dune",
+            "facing": "left",
+            "gesture": "upright",
+            "height": 0,
+            "hx": -8,
+            "hy": -16,
+            "identity": "rabbit",
+            "kind": "over",
+            "lean": -6,
+            "object": "motorbike",
+            "outfit": "padded vest",
+            "paint": 2,
+            "pose": "riding",
+            "profile": "velvet",
+            "slot": 1,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "floor": 60,
+            "height": 0,
+            "horizon": 33,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "mountains",
+            "slot": 0,
+            "style": 425396305,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 2610,
+          "worldRow": 360,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "farElbow": [
+                32,
+                30
+              ],
+              "farFoot": [
+                39,
+                48
+              ],
+              "farGrip": [
+                30,
+                28
+              ],
+              "frontAxle": [
+                27,
+                50
+              ],
+              "handlebar": [
+                34,
+                29
+              ],
+              "hip": [
+                52,
+                38
+              ],
+              "nearElbow": [
+                45,
+                30
+              ],
+              "nearFoot": [
+                49,
+                50
+              ],
+              "nearGrip": [
+                38,
+                31
+              ],
+              "neck": [
+                43,
+                26
+              ]
+            },
+            "bodyPaint": "0",
+            "color": "purple",
+            "cx": 52,
+            "cy": 38,
+            "design": "brush",
+            "facing": "left",
+            "gesture": "tucked",
+            "height": 0,
+            "hx": -10,
+            "hy": -18,
+            "identity": "rabbit",
+            "kind": "over",
+            "lean": -9,
+            "object": "motorbike",
+            "outfit": "hoodie",
+            "paint": 0,
+            "pose": "riding",
+            "profile": "lop",
+            "slot": 2,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "floor": 60,
+            "height": 0,
+            "horizon": 33,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "mountains",
+            "slot": 0,
+            "style": 425396305,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 2611,
+          "worldRow": 360,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "farElbow": [
+                34,
+                30
+              ],
+              "farFoot": [
+                39,
+                48
+              ],
+              "farGrip": [
+                28,
+                26
+              ],
+              "frontAxle": [
+                27,
+                50
+              ],
+              "handlebar": [
+                32,
+                27
+              ],
+              "hip": [
+                52,
+                38
+              ],
+              "nearElbow": [
+                47,
+                30
+              ],
+              "nearFoot": [
+                47,
+                50
+              ],
+              "nearGrip": [
+                36,
+                29
+              ],
+              "neck": [
+                45,
+                26
+              ]
+            },
+            "bodyPaint": "1",
+            "color": "purple",
+            "cx": 52,
+            "cy": 38,
+            "design": "russet",
+            "facing": "left",
+            "gesture": "tucked",
+            "height": 0,
+            "hx": -10,
+            "hy": -17,
+            "identity": "rabbit",
+            "kind": "over",
+            "lean": -7,
+            "object": "motorbike",
+            "outfit": "padded vest",
+            "paint": 1,
+            "pose": "riding",
+            "profile": "harespring",
+            "slot": 3,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "floor": 60,
+            "height": 0,
+            "horizon": 33,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "mountains",
+            "slot": 0,
+            "style": 425396305,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 2612,
+          "worldRow": 360,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "farElbow": [
+                37,
+                30
+              ],
+              "farFoot": [
+                39,
+                48
+              ],
+              "farGrip": [
+                29,
+                28
+              ],
+              "frontAxle": [
+                27,
+                50
+              ],
+              "handlebar": [
+                33,
+                29
+              ],
+              "hip": [
+                52,
+                38
+              ],
+              "nearElbow": [
+                50,
+                30
+              ],
+              "nearFoot": [
+                48,
+                50
+              ],
+              "nearGrip": [
+                37,
+                31
+              ],
+              "neck": [
+                48,
+                26
+              ]
+            },
+            "bodyPaint": "2",
+            "color": "purple",
+            "cx": 52,
+            "cy": 38,
+            "design": "dune",
+            "facing": "left",
+            "gesture": "upright",
+            "height": 0,
+            "hx": -6,
+            "hy": -19,
+            "identity": "rabbit",
+            "kind": "over",
+            "lean": -4,
+            "object": "motorbike",
+            "outfit": "hoodie",
+            "paint": 2,
+            "pose": "riding",
+            "profile": "velvet",
+            "slot": 4,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "floor": 60,
+            "height": 0,
+            "horizon": 33,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "mountains",
+            "slot": 0,
+            "style": 425396305,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 2613,
+          "worldRow": 360,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "farElbow": [
+                33,
+                30
+              ],
+              "farFoot": [
+                39,
+                48
+              ],
+              "farGrip": [
+                31,
+                27
+              ],
+              "frontAxle": [
+                27,
+                50
+              ],
+              "handlebar": [
+                35,
+                28
+              ],
+              "hip": [
+                52,
+                38
+              ],
+              "nearElbow": [
+                46,
+                30
+              ],
+              "nearFoot": [
+                50,
+                50
+              ],
+              "nearGrip": [
+                39,
+                30
+              ],
+              "neck": [
+                44,
+                26
+              ]
+            },
+            "bodyPaint": "0",
+            "color": "purple",
+            "cx": 52,
+            "cy": 38,
+            "design": "brush",
+            "facing": "left",
+            "gesture": "tucked",
+            "height": 0,
+            "hx": -9,
+            "hy": -16,
+            "identity": "rabbit",
+            "kind": "over",
+            "lean": -8,
+            "object": "motorbike",
+            "outfit": "aviator jacket",
+            "paint": 0,
+            "pose": "riding",
+            "profile": "lop",
+            "slot": 5,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "floor": 60,
+            "height": 0,
+            "horizon": 33,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "mountains",
+            "slot": 0,
+            "style": 425396305,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 2614,
+          "worldRow": 360,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "farElbow": [
+                35,
+                30
+              ],
+              "farFoot": [
+                39,
+                48
+              ],
+              "farGrip": [
+                30,
+                28
+              ],
+              "frontAxle": [
+                27,
+                50
+              ],
+              "handlebar": [
+                34,
+                29
+              ],
+              "hip": [
+                52,
+                38
+              ],
+              "nearElbow": [
+                48,
+                30
+              ],
+              "nearFoot": [
+                49,
+                50
+              ],
+              "nearGrip": [
+                38,
+                31
+              ],
+              "neck": [
+                46,
+                26
+              ]
+            },
+            "bodyPaint": "1",
+            "color": "purple",
+            "cx": 52,
+            "cy": 38,
+            "design": "russet",
+            "facing": "left",
+            "gesture": "upright",
+            "height": 0,
+            "hx": -9,
+            "hy": -18,
+            "identity": "rabbit",
+            "kind": "over",
+            "lean": -6,
+            "object": "motorbike",
+            "outfit": "hoodie",
+            "paint": 1,
+            "pose": "riding",
+            "profile": "harespring",
+            "slot": 6,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "floor": 60,
+            "height": 0,
+            "horizon": 33,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "mountains",
+            "slot": 0,
+            "style": 425396305,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 2615,
+          "worldRow": 360,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "farElbow": [
+                32,
+                30
+              ],
+              "farFoot": [
+                39,
+                48
+              ],
+              "farGrip": [
+                28,
+                27
+              ],
+              "frontAxle": [
+                27,
+                50
+              ],
+              "handlebar": [
+                32,
+                28
+              ],
+              "hip": [
+                52,
+                38
+              ],
+              "nearElbow": [
+                45,
+                30
+              ],
+              "nearFoot": [
+                47,
+                50
+              ],
+              "nearGrip": [
+                36,
+                30
+              ],
+              "neck": [
+                43,
+                26
+              ]
+            },
+            "bodyPaint": "3",
+            "color": "purple",
+            "cx": 52,
+            "cy": 38,
+            "design": "dune",
+            "facing": "left",
+            "gesture": "tucked",
+            "height": 0,
+            "hx": -11,
+            "hy": -17,
+            "identity": "rabbit",
+            "kind": "over",
+            "lean": -9,
+            "object": "motorbike",
+            "outfit": "aviator jacket",
+            "paint": 3,
+            "pose": "riding",
+            "profile": "velvet",
+            "slot": 7,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "floor": 60,
+            "height": 0,
+            "horizon": 33,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "mountains",
+            "slot": 0,
+            "style": 425396305,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 2616,
+          "worldRow": 360,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "farElbow": [
+                34,
+                30
+              ],
+              "farFoot": [
+                39,
+                48
+              ],
+              "farGrip": [
+                29,
+                26
+              ],
+              "frontAxle": [
+                27,
+                50
+              ],
+              "handlebar": [
+                33,
+                27
+              ],
+              "hip": [
+                52,
+                38
+              ],
+              "nearElbow": [
+                47,
+                30
+              ],
+              "nearFoot": [
+                48,
+                50
+              ],
+              "nearGrip": [
+                37,
+                29
+              ],
+              "neck": [
+                45,
+                26
+              ]
+            },
+            "bodyPaint": "0",
+            "color": "purple",
+            "cx": 52,
+            "cy": 38,
+            "design": "brush",
+            "facing": "left",
+            "gesture": "tucked",
+            "height": 0,
+            "hx": -8,
+            "hy": -19,
+            "identity": "rabbit",
+            "kind": "over",
+            "lean": -7,
+            "object": "motorbike",
+            "outfit": "padded vest",
+            "paint": 0,
+            "pose": "riding",
+            "profile": "lop",
+            "slot": 8,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "floor": 60,
+            "height": 0,
+            "horizon": 33,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "mountains",
+            "slot": 0,
+            "style": 425396305,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 2617,
+          "worldRow": 360,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "farElbow": [
+                37,
+                30
+              ],
+              "farFoot": [
+                39,
+                48
+              ],
+              "farGrip": [
+                32,
+                27
+              ],
+              "frontAxle": [
+                27,
+                50
+              ],
+              "handlebar": [
+                36,
+                28
+              ],
+              "hip": [
+                52,
+                38
+              ],
+              "nearElbow": [
+                50,
+                30
+              ],
+              "nearFoot": [
+                51,
+                50
+              ],
+              "nearGrip": [
+                40,
+                30
+              ],
+              "neck": [
+                48,
+                26
+              ]
+            },
+            "bodyPaint": "1",
+            "color": "purple",
+            "cx": 52,
+            "cy": 38,
+            "design": "russet",
+            "facing": "left",
+            "gesture": "upright",
+            "height": 0,
+            "hx": -7,
+            "hy": -15,
+            "identity": "rabbit",
+            "kind": "over",
+            "lean": -4,
+            "object": "motorbike",
+            "outfit": "aviator jacket",
+            "paint": 1,
+            "pose": "riding",
+            "profile": "harespring",
+            "slot": 9,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "floor": 60,
+            "height": 0,
+            "horizon": 33,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "mountains",
+            "slot": 0,
+            "style": 425396305,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 2608,
+          "worldRow": 361,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "farElbow": [
+                36,
+                30
+              ],
+              "farFoot": [
+                39,
+                48
+              ],
+              "farGrip": [
+                32,
+                27
+              ],
+              "frontAxle": [
+                27,
+                50
+              ],
+              "handlebar": [
+                36,
+                28
+              ],
+              "hip": [
+                52,
+                38
+              ],
+              "nearElbow": [
+                49,
+                30
+              ],
+              "nearFoot": [
+                51,
+                50
+              ],
+              "nearGrip": [
+                40,
+                30
+              ],
+              "neck": [
+                47,
+                26
+              ]
+            },
+            "bodyPaint": "3",
+            "color": "purple",
+            "cx": 52,
+            "cy": 38,
+            "design": "russet",
+            "facing": "left",
+            "gesture": "upright",
+            "height": 0,
+            "hx": -8,
+            "hy": -15,
+            "identity": "rabbit",
+            "kind": "over",
+            "lean": -5,
+            "object": "motorbike",
+            "outfit": "aviator jacket",
+            "paint": 3,
+            "pose": "riding",
+            "profile": "harespring",
+            "slot": 0,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "floor": 60,
+            "height": 0,
+            "horizon": 34,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 7,
+            "setting": "mountains",
+            "slot": 1,
+            "style": 1274652176,
+            "sunX": 18,
+            "sunY": 14,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 2609,
+          "worldRow": 361,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "farElbow": [
+                35,
+                30
+              ],
+              "farFoot": [
+                39,
+                48
+              ],
+              "farGrip": [
+                31,
+                26
+              ],
+              "frontAxle": [
+                27,
+                50
+              ],
+              "handlebar": [
+                35,
+                27
+              ],
+              "hip": [
+                52,
+                38
+              ],
+              "nearElbow": [
+                48,
+                30
+              ],
+              "nearFoot": [
+                50,
+                50
+              ],
+              "nearGrip": [
+                39,
+                29
+              ],
+              "neck": [
+                46,
+                26
+              ]
+            },
+            "bodyPaint": "2",
+            "color": "purple",
+            "cx": 52,
+            "cy": 38,
+            "design": "dune",
+            "facing": "left",
+            "gesture": "upright",
+            "height": 0,
+            "hx": -8,
+            "hy": -16,
+            "identity": "rabbit",
+            "kind": "over",
+            "lean": -6,
+            "object": "motorbike",
+            "outfit": "padded vest",
+            "paint": 2,
+            "pose": "riding",
+            "profile": "velvet",
+            "slot": 1,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "floor": 60,
+            "height": 0,
+            "horizon": 34,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 7,
+            "setting": "mountains",
+            "slot": 1,
+            "style": 1274652176,
+            "sunX": 18,
+            "sunY": 14,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 2610,
+          "worldRow": 361,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "farElbow": [
+                32,
+                30
+              ],
+              "farFoot": [
+                39,
+                48
+              ],
+              "farGrip": [
+                30,
+                28
+              ],
+              "frontAxle": [
+                27,
+                50
+              ],
+              "handlebar": [
+                34,
+                29
+              ],
+              "hip": [
+                52,
+                38
+              ],
+              "nearElbow": [
+                45,
+                30
+              ],
+              "nearFoot": [
+                49,
+                50
+              ],
+              "nearGrip": [
+                38,
+                31
+              ],
+              "neck": [
+                43,
+                26
+              ]
+            },
+            "bodyPaint": "0",
+            "color": "purple",
+            "cx": 52,
+            "cy": 38,
+            "design": "brush",
+            "facing": "left",
+            "gesture": "tucked",
+            "height": 0,
+            "hx": -10,
+            "hy": -18,
+            "identity": "rabbit",
+            "kind": "over",
+            "lean": -9,
+            "object": "motorbike",
+            "outfit": "hoodie",
+            "paint": 0,
+            "pose": "riding",
+            "profile": "lop",
+            "slot": 2,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "floor": 60,
+            "height": 0,
+            "horizon": 34,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 7,
+            "setting": "mountains",
+            "slot": 1,
+            "style": 1274652176,
+            "sunX": 18,
+            "sunY": 14,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 2611,
+          "worldRow": 361,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "farElbow": [
+                34,
+                30
+              ],
+              "farFoot": [
+                39,
+                48
+              ],
+              "farGrip": [
+                28,
+                26
+              ],
+              "frontAxle": [
+                27,
+                50
+              ],
+              "handlebar": [
+                32,
+                27
+              ],
+              "hip": [
+                52,
+                38
+              ],
+              "nearElbow": [
+                47,
+                30
+              ],
+              "nearFoot": [
+                47,
+                50
+              ],
+              "nearGrip": [
+                36,
+                29
+              ],
+              "neck": [
+                45,
+                26
+              ]
+            },
+            "bodyPaint": "1",
+            "color": "purple",
+            "cx": 52,
+            "cy": 38,
+            "design": "russet",
+            "facing": "left",
+            "gesture": "tucked",
+            "height": 0,
+            "hx": -10,
+            "hy": -17,
+            "identity": "rabbit",
+            "kind": "over",
+            "lean": -7,
+            "object": "motorbike",
+            "outfit": "padded vest",
+            "paint": 1,
+            "pose": "riding",
+            "profile": "harespring",
+            "slot": 3,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "floor": 60,
+            "height": 0,
+            "horizon": 34,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 7,
+            "setting": "mountains",
+            "slot": 1,
+            "style": 1274652176,
+            "sunX": 18,
+            "sunY": 14,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 2612,
+          "worldRow": 361,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "farElbow": [
+                37,
+                30
+              ],
+              "farFoot": [
+                39,
+                48
+              ],
+              "farGrip": [
+                29,
+                28
+              ],
+              "frontAxle": [
+                27,
+                50
+              ],
+              "handlebar": [
+                33,
+                29
+              ],
+              "hip": [
+                52,
+                38
+              ],
+              "nearElbow": [
+                50,
+                30
+              ],
+              "nearFoot": [
+                48,
+                50
+              ],
+              "nearGrip": [
+                37,
+                31
+              ],
+              "neck": [
+                48,
+                26
+              ]
+            },
+            "bodyPaint": "2",
+            "color": "purple",
+            "cx": 52,
+            "cy": 38,
+            "design": "dune",
+            "facing": "left",
+            "gesture": "upright",
+            "height": 0,
+            "hx": -6,
+            "hy": -19,
+            "identity": "rabbit",
+            "kind": "over",
+            "lean": -4,
+            "object": "motorbike",
+            "outfit": "hoodie",
+            "paint": 2,
+            "pose": "riding",
+            "profile": "velvet",
+            "slot": 4,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "floor": 60,
+            "height": 0,
+            "horizon": 34,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 7,
+            "setting": "mountains",
+            "slot": 1,
+            "style": 1274652176,
+            "sunX": 18,
+            "sunY": 14,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 2613,
+          "worldRow": 361,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "farElbow": [
+                33,
+                30
+              ],
+              "farFoot": [
+                39,
+                48
+              ],
+              "farGrip": [
+                31,
+                27
+              ],
+              "frontAxle": [
+                27,
+                50
+              ],
+              "handlebar": [
+                35,
+                28
+              ],
+              "hip": [
+                52,
+                38
+              ],
+              "nearElbow": [
+                46,
+                30
+              ],
+              "nearFoot": [
+                50,
+                50
+              ],
+              "nearGrip": [
+                39,
+                30
+              ],
+              "neck": [
+                44,
+                26
+              ]
+            },
+            "bodyPaint": "0",
+            "color": "purple",
+            "cx": 52,
+            "cy": 38,
+            "design": "brush",
+            "facing": "left",
+            "gesture": "tucked",
+            "height": 0,
+            "hx": -9,
+            "hy": -16,
+            "identity": "rabbit",
+            "kind": "over",
+            "lean": -8,
+            "object": "motorbike",
+            "outfit": "aviator jacket",
+            "paint": 0,
+            "pose": "riding",
+            "profile": "lop",
+            "slot": 5,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "floor": 60,
+            "height": 0,
+            "horizon": 34,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 7,
+            "setting": "mountains",
+            "slot": 1,
+            "style": 1274652176,
+            "sunX": 18,
+            "sunY": 14,
+            "view": "profile"
+          }
+        }
+      ],
+      "archive": "c80cccfa2c3554320bf0ed15445fa5540ee4d7e5e7446e7e0a58f2c042a01851"
+    },
+    "fox": {
+      "meaning": {
+        "action": "fishing",
+        "actor": "fox",
+        "color": "blue",
+        "light": "dawn",
+        "setting": "canal",
+        "view": "profile"
+      },
+      "controls": [
+        {
+          "actorRow": 924,
+          "worldRow": 357,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "farElbow": [
+                49,
+                35
+              ],
+              "farFoot": [
+                47,
+                52
+              ],
+              "farGrip": [
+                45,
+                31
+              ],
+              "float": [
+                17,
+                52
+              ],
+              "hip": [
+                61,
+                41
+              ],
+              "nearElbow": [
+                59,
+                35
+              ],
+              "nearFoot": [
+                58,
+                56
+              ],
+              "nearGrip": [
+                53,
+                35
+              ],
+              "neck": [
+                58,
+                29
+              ],
+              "rodTip": [
+                19,
+                14
+              ]
+            },
+            "bodyPaint": "none",
+            "color": "blue",
+            "cx": 61,
+            "cy": 41,
+            "design": "russet",
+            "facing": "left",
+            "gesture": "lifting",
+            "height": 0,
+            "hx": -6,
+            "hy": -21,
+            "kind": "over",
+            "lean": -3,
+            "object": "fishing rod",
+            "outfit": "padded vest",
+            "paint": 0,
+            "pose": "seated",
+            "slot": 0,
+            "view": "profile"
+          },
+          "world": {
+            "action": "fishing",
+            "cx": 59,
+            "floor": 48,
+            "horizon": 39,
+            "kind": "sky",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "canal",
+            "style": 1112547268,
+            "sunX": 18,
+            "sunY": 20
+          }
+        },
+        {
+          "actorRow": 925,
+          "worldRow": 357,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "farElbow": [
+                52,
+                36
+              ],
+              "farFoot": [
+                48,
+                52
+              ],
+              "farGrip": [
+                42,
+                34
+              ],
+              "float": [
+                22,
+                59
+              ],
+              "hip": [
+                61,
+                41
+              ],
+              "nearElbow": [
+                62,
+                36
+              ],
+              "nearFoot": [
+                55,
+                56
+              ],
+              "nearGrip": [
+                50,
+                38
+              ],
+              "neck": [
+                61,
+                29
+              ],
+              "rodTip": [
+                22,
+                21
+              ]
+            },
+            "bodyPaint": "none",
+            "color": "blue",
+            "cx": 61,
+            "cy": 41,
+            "design": "dune",
+            "facing": "left",
+            "gesture": "waiting",
+            "height": 0,
+            "hx": -2,
+            "hy": -18,
+            "kind": "over",
+            "lean": 0,
+            "object": "fishing rod",
+            "outfit": "hoodie",
+            "paint": 3,
+            "pose": "seated",
+            "slot": 1,
+            "view": "profile"
+          },
+          "world": {
+            "action": "fishing",
+            "cx": 59,
+            "floor": 48,
+            "horizon": 39,
+            "kind": "sky",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "canal",
+            "style": 1112547268,
+            "sunX": 18,
+            "sunY": 20
+          }
+        },
+        {
+          "actorRow": 926,
+          "worldRow": 357,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "farElbow": [
+                48,
+                37
+              ],
+              "farFoot": [
+                49,
+                52
+              ],
+              "farGrip": [
+                44,
+                35
+              ],
+              "float": [
+                21,
+                53
+              ],
+              "hip": [
+                61,
+                41
+              ],
+              "nearElbow": [
+                58,
+                37
+              ],
+              "nearFoot": [
+                57,
+                56
+              ],
+              "nearGrip": [
+                52,
+                39
+              ],
+              "neck": [
+                57,
+                29
+              ],
+              "rodTip": [
+                22,
+                19
+              ]
+            },
+            "bodyPaint": "none",
+            "color": "blue",
+            "cx": 61,
+            "cy": 41,
+            "design": "brush",
+            "facing": "left",
+            "gesture": "waiting",
+            "height": 0,
+            "hx": -5,
+            "hy": -17,
+            "kind": "over",
+            "lean": -4,
+            "object": "fishing rod",
+            "outfit": "aviator jacket",
+            "paint": 2,
+            "pose": "seated",
+            "slot": 2,
+            "view": "profile"
+          },
+          "world": {
+            "action": "fishing",
+            "cx": 59,
+            "floor": 48,
+            "horizon": 39,
+            "kind": "sky",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "canal",
+            "style": 1112547268,
+            "sunX": 18,
+            "sunY": 20
+          }
+        },
+        {
+          "actorRow": 927,
+          "worldRow": 357,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "farElbow": [
+                51,
+                36
+              ],
+              "farFoot": [
+                48,
+                52
+              ],
+              "farGrip": [
+                41,
+                32
+              ],
+              "float": [
+                15,
+                57
+              ],
+              "hip": [
+                61,
+                41
+              ],
+              "nearElbow": [
+                61,
+                36
+              ],
+              "nearFoot": [
+                54,
+                56
+              ],
+              "nearGrip": [
+                49,
+                36
+              ],
+              "neck": [
+                60,
+                29
+              ],
+              "rodTip": [
+                14,
+                22
+              ]
+            },
+            "bodyPaint": "none",
+            "color": "blue",
+            "cx": 61,
+            "cy": 41,
+            "design": "russet",
+            "facing": "left",
+            "gesture": "lifting",
+            "height": 0,
+            "hx": -4,
+            "hy": -20,
+            "kind": "over",
+            "lean": -1,
+            "object": "fishing rod",
+            "outfit": "hoodie",
+            "paint": 1,
+            "pose": "seated",
+            "slot": 3,
+            "view": "profile"
+          },
+          "world": {
+            "action": "fishing",
+            "cx": 59,
+            "floor": 48,
+            "horizon": 39,
+            "kind": "sky",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "canal",
+            "style": 1112547268,
+            "sunX": 18,
+            "sunY": 20
+          }
+        },
+        {
+          "actorRow": 928,
+          "worldRow": 357,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "farElbow": [
+                50,
+                37
+              ],
+              "farFoot": [
+                49,
+                52
+              ],
+              "farGrip": [
+                43,
+                33
+              ],
+              "float": [
+                20,
+                55
+              ],
+              "hip": [
+                61,
+                41
+              ],
+              "nearElbow": [
+                60,
+                37
+              ],
+              "nearFoot": [
+                56,
+                56
+              ],
+              "nearGrip": [
+                51,
+                37
+              ],
+              "neck": [
+                59,
+                29
+              ],
+              "rodTip": [
+                18,
+                19
+              ]
+            },
+            "bodyPaint": "none",
+            "color": "blue",
+            "cx": 61,
+            "cy": 41,
+            "design": "dune",
+            "facing": "left",
+            "gesture": "waiting",
+            "height": 0,
+            "hx": -4,
+            "hy": -19,
+            "kind": "over",
+            "lean": -2,
+            "object": "fishing rod",
+            "outfit": "aviator jacket",
+            "paint": 3,
+            "pose": "seated",
+            "slot": 4,
+            "view": "profile"
+          },
+          "world": {
+            "action": "fishing",
+            "cx": 59,
+            "floor": 48,
+            "horizon": 39,
+            "kind": "sky",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "canal",
+            "style": 1112547268,
+            "sunX": 18,
+            "sunY": 20
+          }
+        },
+        {
+          "actorRow": 929,
+          "worldRow": 357,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "farElbow": [
+                52,
+                35
+              ],
+              "farFoot": [
+                47,
+                52
+              ],
+              "farGrip": [
+                42,
+                34
+              ],
+              "float": [
+                23,
+                56
+              ],
+              "hip": [
+                61,
+                41
+              ],
+              "nearElbow": [
+                62,
+                35
+              ],
+              "nearFoot": [
+                55,
+                56
+              ],
+              "nearGrip": [
+                50,
+                38
+              ],
+              "neck": [
+                61,
+                29
+              ],
+              "rodTip": [
+                23,
+                23
+              ]
+            },
+            "bodyPaint": "none",
+            "color": "blue",
+            "cx": 61,
+            "cy": 41,
+            "design": "brush",
+            "facing": "left",
+            "gesture": "waiting",
+            "height": 0,
+            "hx": -1,
+            "hy": -18,
+            "kind": "over",
+            "lean": 0,
+            "object": "fishing rod",
+            "outfit": "padded vest",
+            "paint": 2,
+            "pose": "seated",
+            "slot": 5,
+            "view": "profile"
+          },
+          "world": {
+            "action": "fishing",
+            "cx": 59,
+            "floor": 48,
+            "horizon": 39,
+            "kind": "sky",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "canal",
+            "style": 1112547268,
+            "sunX": 18,
+            "sunY": 20
+          }
+        },
+        {
+          "actorRow": 930,
+          "worldRow": 357,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "farElbow": [
+                48,
+                37
+              ],
+              "farFoot": [
+                49,
+                52
+              ],
+              "farGrip": [
+                44,
+                35
+              ],
+              "float": [
+                20,
+                54
+              ],
+              "hip": [
+                61,
+                41
+              ],
+              "nearElbow": [
+                58,
+                37
+              ],
+              "nearFoot": [
+                57,
+                56
+              ],
+              "nearGrip": [
+                52,
+                39
+              ],
+              "neck": [
+                57,
+                29
+              ],
+              "rodTip": [
+                21,
+                23
+              ]
+            },
+            "bodyPaint": "none",
+            "color": "blue",
+            "cx": 61,
+            "cy": 41,
+            "design": "russet",
+            "facing": "left",
+            "gesture": "waiting",
+            "height": 0,
+            "hx": -7,
+            "hy": -17,
+            "kind": "over",
+            "lean": -4,
+            "object": "fishing rod",
+            "outfit": "aviator jacket",
+            "paint": 1,
+            "pose": "seated",
+            "slot": 6,
+            "view": "profile"
+          },
+          "world": {
+            "action": "fishing",
+            "cx": 59,
+            "floor": 48,
+            "horizon": 39,
+            "kind": "sky",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "canal",
+            "style": 1112547268,
+            "sunX": 18,
+            "sunY": 20
+          }
+        },
+        {
+          "actorRow": 931,
+          "worldRow": 357,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "farElbow": [
+                51,
+                35
+              ],
+              "farFoot": [
+                47,
+                52
+              ],
+              "farGrip": [
+                41,
+                32
+              ],
+              "float": [
+                21,
+                58
+              ],
+              "hip": [
+                61,
+                41
+              ],
+              "nearElbow": [
+                61,
+                35
+              ],
+              "nearFoot": [
+                54,
+                56
+              ],
+              "nearGrip": [
+                49,
+                36
+              ],
+              "neck": [
+                60,
+                29
+              ],
+              "rodTip": [
+                20,
+                17
+              ]
+            },
+            "bodyPaint": "none",
+            "color": "blue",
+            "cx": 61,
+            "cy": 41,
+            "design": "dune",
+            "facing": "left",
+            "gesture": "lifting",
+            "height": 0,
+            "hx": -3,
+            "hy": -20,
+            "kind": "over",
+            "lean": -1,
+            "object": "fishing rod",
+            "outfit": "padded vest",
+            "paint": 0,
+            "pose": "seated",
+            "slot": 7,
+            "view": "profile"
+          },
+          "world": {
+            "action": "fishing",
+            "cx": 59,
+            "floor": 48,
+            "horizon": 39,
+            "kind": "sky",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "canal",
+            "style": 1112547268,
+            "sunX": 18,
+            "sunY": 20
+          }
+        },
+        {
+          "actorRow": 932,
+          "worldRow": 357,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "farElbow": [
+                50,
+                36
+              ],
+              "farFoot": [
+                48,
+                52
+              ],
+              "farGrip": [
+                43,
+                33
+              ],
+              "float": [
+                21,
+                59
+              ],
+              "hip": [
+                61,
+                41
+              ],
+              "nearElbow": [
+                60,
+                36
+              ],
+              "nearFoot": [
+                56,
+                56
+              ],
+              "nearGrip": [
+                51,
+                37
+              ],
+              "neck": [
+                59,
+                29
+              ],
+              "rodTip": [
+                19,
+                15
+              ]
+            },
+            "bodyPaint": "none",
+            "color": "blue",
+            "cx": 61,
+            "cy": 41,
+            "design": "brush",
+            "facing": "left",
+            "gesture": "waiting",
+            "height": 0,
+            "hx": -3,
+            "hy": -19,
+            "kind": "over",
+            "lean": -2,
+            "object": "fishing rod",
+            "outfit": "hoodie",
+            "paint": 2,
+            "pose": "seated",
+            "slot": 8,
+            "view": "profile"
+          },
+          "world": {
+            "action": "fishing",
+            "cx": 59,
+            "floor": 48,
+            "horizon": 39,
+            "kind": "sky",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "canal",
+            "style": 1112547268,
+            "sunX": 18,
+            "sunY": 20
+          }
+        },
+        {
+          "actorRow": 933,
+          "worldRow": 357,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "farElbow": [
+                49,
+                35
+              ],
+              "farFoot": [
+                47,
+                52
+              ],
+              "farGrip": [
+                45,
+                31
+              ],
+              "float": [
+                23,
+                53
+              ],
+              "hip": [
+                61,
+                41
+              ],
+              "nearElbow": [
+                59,
+                35
+              ],
+              "nearFoot": [
+                58,
+                56
+              ],
+              "nearGrip": [
+                53,
+                35
+              ],
+              "neck": [
+                58,
+                29
+              ],
+              "rodTip": [
+                25,
+                18
+              ]
+            },
+            "bodyPaint": "none",
+            "color": "blue",
+            "cx": 61,
+            "cy": 41,
+            "design": "russet",
+            "facing": "left",
+            "gesture": "lifting",
+            "height": 0,
+            "hx": -6,
+            "hy": -21,
+            "kind": "over",
+            "lean": -3,
+            "object": "fishing rod",
+            "outfit": "padded vest",
+            "paint": 1,
+            "pose": "seated",
+            "slot": 9,
+            "view": "profile"
+          },
+          "world": {
+            "action": "fishing",
+            "cx": 59,
+            "floor": 48,
+            "horizon": 39,
+            "kind": "sky",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "canal",
+            "style": 1112547268,
+            "sunX": 18,
+            "sunY": 20
+          }
+        },
+        {
+          "actorRow": 924,
+          "worldRow": 358,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "farElbow": [
+                49,
+                35
+              ],
+              "farFoot": [
+                47,
+                52
+              ],
+              "farGrip": [
+                45,
+                31
+              ],
+              "float": [
+                17,
+                52
+              ],
+              "hip": [
+                61,
+                41
+              ],
+              "nearElbow": [
+                59,
+                35
+              ],
+              "nearFoot": [
+                58,
+                56
+              ],
+              "nearGrip": [
+                53,
+                35
+              ],
+              "neck": [
+                58,
+                29
+              ],
+              "rodTip": [
+                19,
+                14
+              ]
+            },
+            "bodyPaint": "none",
+            "color": "blue",
+            "cx": 61,
+            "cy": 41,
+            "design": "russet",
+            "facing": "left",
+            "gesture": "lifting",
+            "height": 0,
+            "hx": -6,
+            "hy": -21,
+            "kind": "over",
+            "lean": -3,
+            "object": "fishing rod",
+            "outfit": "padded vest",
+            "paint": 0,
+            "pose": "seated",
+            "slot": 0,
+            "view": "profile"
+          },
+          "world": {
+            "action": "fishing",
+            "cx": 57,
+            "floor": 47,
+            "horizon": 38,
+            "kind": "sky",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "canal",
+            "style": 796281346,
+            "sunX": 21,
+            "sunY": 21
+          }
+        },
+        {
+          "actorRow": 925,
+          "worldRow": 358,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "farElbow": [
+                52,
+                36
+              ],
+              "farFoot": [
+                48,
+                52
+              ],
+              "farGrip": [
+                42,
+                34
+              ],
+              "float": [
+                22,
+                59
+              ],
+              "hip": [
+                61,
+                41
+              ],
+              "nearElbow": [
+                62,
+                36
+              ],
+              "nearFoot": [
+                55,
+                56
+              ],
+              "nearGrip": [
+                50,
+                38
+              ],
+              "neck": [
+                61,
+                29
+              ],
+              "rodTip": [
+                22,
+                21
+              ]
+            },
+            "bodyPaint": "none",
+            "color": "blue",
+            "cx": 61,
+            "cy": 41,
+            "design": "dune",
+            "facing": "left",
+            "gesture": "waiting",
+            "height": 0,
+            "hx": -2,
+            "hy": -18,
+            "kind": "over",
+            "lean": 0,
+            "object": "fishing rod",
+            "outfit": "hoodie",
+            "paint": 3,
+            "pose": "seated",
+            "slot": 1,
+            "view": "profile"
+          },
+          "world": {
+            "action": "fishing",
+            "cx": 57,
+            "floor": 47,
+            "horizon": 38,
+            "kind": "sky",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "canal",
+            "style": 796281346,
+            "sunX": 21,
+            "sunY": 21
+          }
+        },
+        {
+          "actorRow": 926,
+          "worldRow": 358,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "farElbow": [
+                48,
+                37
+              ],
+              "farFoot": [
+                49,
+                52
+              ],
+              "farGrip": [
+                44,
+                35
+              ],
+              "float": [
+                21,
+                53
+              ],
+              "hip": [
+                61,
+                41
+              ],
+              "nearElbow": [
+                58,
+                37
+              ],
+              "nearFoot": [
+                57,
+                56
+              ],
+              "nearGrip": [
+                52,
+                39
+              ],
+              "neck": [
+                57,
+                29
+              ],
+              "rodTip": [
+                22,
+                19
+              ]
+            },
+            "bodyPaint": "none",
+            "color": "blue",
+            "cx": 61,
+            "cy": 41,
+            "design": "brush",
+            "facing": "left",
+            "gesture": "waiting",
+            "height": 0,
+            "hx": -5,
+            "hy": -17,
+            "kind": "over",
+            "lean": -4,
+            "object": "fishing rod",
+            "outfit": "aviator jacket",
+            "paint": 2,
+            "pose": "seated",
+            "slot": 2,
+            "view": "profile"
+          },
+          "world": {
+            "action": "fishing",
+            "cx": 57,
+            "floor": 47,
+            "horizon": 38,
+            "kind": "sky",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "canal",
+            "style": 796281346,
+            "sunX": 21,
+            "sunY": 21
+          }
+        },
+        {
+          "actorRow": 927,
+          "worldRow": 358,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "farElbow": [
+                51,
+                36
+              ],
+              "farFoot": [
+                48,
+                52
+              ],
+              "farGrip": [
+                41,
+                32
+              ],
+              "float": [
+                15,
+                57
+              ],
+              "hip": [
+                61,
+                41
+              ],
+              "nearElbow": [
+                61,
+                36
+              ],
+              "nearFoot": [
+                54,
+                56
+              ],
+              "nearGrip": [
+                49,
+                36
+              ],
+              "neck": [
+                60,
+                29
+              ],
+              "rodTip": [
+                14,
+                22
+              ]
+            },
+            "bodyPaint": "none",
+            "color": "blue",
+            "cx": 61,
+            "cy": 41,
+            "design": "russet",
+            "facing": "left",
+            "gesture": "lifting",
+            "height": 0,
+            "hx": -4,
+            "hy": -20,
+            "kind": "over",
+            "lean": -1,
+            "object": "fishing rod",
+            "outfit": "hoodie",
+            "paint": 1,
+            "pose": "seated",
+            "slot": 3,
+            "view": "profile"
+          },
+          "world": {
+            "action": "fishing",
+            "cx": 57,
+            "floor": 47,
+            "horizon": 38,
+            "kind": "sky",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "canal",
+            "style": 796281346,
+            "sunX": 21,
+            "sunY": 21
+          }
+        },
+        {
+          "actorRow": 928,
+          "worldRow": 358,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "farElbow": [
+                50,
+                37
+              ],
+              "farFoot": [
+                49,
+                52
+              ],
+              "farGrip": [
+                43,
+                33
+              ],
+              "float": [
+                20,
+                55
+              ],
+              "hip": [
+                61,
+                41
+              ],
+              "nearElbow": [
+                60,
+                37
+              ],
+              "nearFoot": [
+                56,
+                56
+              ],
+              "nearGrip": [
+                51,
+                37
+              ],
+              "neck": [
+                59,
+                29
+              ],
+              "rodTip": [
+                18,
+                19
+              ]
+            },
+            "bodyPaint": "none",
+            "color": "blue",
+            "cx": 61,
+            "cy": 41,
+            "design": "dune",
+            "facing": "left",
+            "gesture": "waiting",
+            "height": 0,
+            "hx": -4,
+            "hy": -19,
+            "kind": "over",
+            "lean": -2,
+            "object": "fishing rod",
+            "outfit": "aviator jacket",
+            "paint": 3,
+            "pose": "seated",
+            "slot": 4,
+            "view": "profile"
+          },
+          "world": {
+            "action": "fishing",
+            "cx": 57,
+            "floor": 47,
+            "horizon": 38,
+            "kind": "sky",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "canal",
+            "style": 796281346,
+            "sunX": 21,
+            "sunY": 21
+          }
+        },
+        {
+          "actorRow": 929,
+          "worldRow": 358,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "farElbow": [
+                52,
+                35
+              ],
+              "farFoot": [
+                47,
+                52
+              ],
+              "farGrip": [
+                42,
+                34
+              ],
+              "float": [
+                23,
+                56
+              ],
+              "hip": [
+                61,
+                41
+              ],
+              "nearElbow": [
+                62,
+                35
+              ],
+              "nearFoot": [
+                55,
+                56
+              ],
+              "nearGrip": [
+                50,
+                38
+              ],
+              "neck": [
+                61,
+                29
+              ],
+              "rodTip": [
+                23,
+                23
+              ]
+            },
+            "bodyPaint": "none",
+            "color": "blue",
+            "cx": 61,
+            "cy": 41,
+            "design": "brush",
+            "facing": "left",
+            "gesture": "waiting",
+            "height": 0,
+            "hx": -1,
+            "hy": -18,
+            "kind": "over",
+            "lean": 0,
+            "object": "fishing rod",
+            "outfit": "padded vest",
+            "paint": 2,
+            "pose": "seated",
+            "slot": 5,
+            "view": "profile"
+          },
+          "world": {
+            "action": "fishing",
+            "cx": 57,
+            "floor": 47,
+            "horizon": 38,
+            "kind": "sky",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "canal",
+            "style": 796281346,
+            "sunX": 21,
+            "sunY": 21
+          }
+        }
+      ],
+      "archive": "085cb6f8100160cd76b69124c6ae5e8060625f22ad50cbfa99821a2e6a306fed"
+    },
+    "toad": {
+      "meaning": {
+        "action": "driving",
+        "actor": "toad",
+        "color": "blue",
+        "light": "sunset",
+        "setting": "cherry grove",
+        "view": "profile"
+      },
+      "controls": [
+        {
+          "actorRow": 1370,
+          "worldRow": 27,
+          "actor": {
+            "actor": "toad",
+            "anchors": {
+              "farElbow": [
+                44,
+                37
+              ],
+              "farFoot": [
+                38,
+                47
+              ],
+              "farGrip": [
+                32,
+                33
+              ],
+              "frontAxle": [
+                27,
+                51
+              ],
+              "hip": [
+                55,
+                41
+              ],
+              "nearElbow": [
+                54,
+                37
+              ],
+              "nearFoot": [
+                47,
+                48
+              ],
+              "nearGrip": [
+                42,
+                29
+              ],
+              "neck": [
+                53,
+                29
+              ],
+              "wheelHub": [
+                37,
+                31
+              ]
+            },
+            "bodyPaint": "3",
+            "color": "blue",
+            "cx": 55,
+            "cy": 41,
+            "design": "pond",
+            "facing": "left",
+            "gesture": "steering right",
+            "height": 0,
+            "hx": -5,
+            "hy": -19,
+            "kind": "over",
+            "lean": -2,
+            "object": "convertible",
+            "outfit": "aviator jacket",
+            "paint": 3,
+            "pose": "seated",
+            "slot": 0,
+            "view": "profile"
+          },
+          "world": {
+            "action": "driving",
+            "cx": 55,
+            "cy": 41,
+            "floor": 59,
+            "height": 0,
+            "horizon": 33,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "cherry grove",
+            "slot": 0,
+            "style": 142344452,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 1371,
+          "worldRow": 27,
+          "actor": {
+            "actor": "toad",
+            "anchors": {
+              "farElbow": [
+                45,
+                36
+              ],
+              "farFoot": [
+                38,
+                47
+              ],
+              "farGrip": [
+                29,
+                29
+              ],
+              "frontAxle": [
+                27,
+                51
+              ],
+              "hip": [
+                55,
+                41
+              ],
+              "nearElbow": [
+                55,
+                36
+              ],
+              "nearFoot": [
+                47,
+                48
+              ],
+              "nearGrip": [
+                39,
+                33
+              ],
+              "neck": [
+                54,
+                29
+              ],
+              "wheelHub": [
+                34,
+                31
+              ]
+            },
+            "bodyPaint": "0",
+            "color": "blue",
+            "cx": 55,
+            "cy": 41,
+            "design": "bark",
+            "facing": "left",
+            "gesture": "steering left",
+            "height": 0,
+            "hx": -3,
+            "hy": -17,
+            "kind": "over",
+            "lean": -1,
+            "object": "convertible",
+            "outfit": "hoodie",
+            "paint": 0,
+            "pose": "seated",
+            "slot": 1,
+            "view": "profile"
+          },
+          "world": {
+            "action": "driving",
+            "cx": 55,
+            "cy": 41,
+            "floor": 59,
+            "height": 0,
+            "horizon": 33,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "cherry grove",
+            "slot": 0,
+            "style": 142344452,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 1372,
+          "worldRow": 27,
+          "actor": {
+            "actor": "toad",
+            "anchors": {
+              "farElbow": [
+                42,
+                35
+              ],
+              "farFoot": [
+                38,
+                47
+              ],
+              "farGrip": [
+                31,
+                30
+              ],
+              "frontAxle": [
+                27,
+                51
+              ],
+              "hip": [
+                55,
+                41
+              ],
+              "nearElbow": [
+                52,
+                35
+              ],
+              "nearFoot": [
+                47,
+                48
+              ],
+              "nearGrip": [
+                41,
+                32
+              ],
+              "neck": [
+                51,
+                29
+              ],
+              "wheelHub": [
+                36,
+                31
+              ]
+            },
+            "bodyPaint": "1",
+            "color": "blue",
+            "cx": 55,
+            "cy": 41,
+            "design": "glass",
+            "facing": "left",
+            "gesture": "steering left",
+            "height": 0,
+            "hx": -5,
+            "hy": -21,
+            "kind": "over",
+            "lean": -4,
+            "object": "convertible",
+            "outfit": "padded vest",
+            "paint": 1,
+            "pose": "seated",
+            "slot": 2,
+            "view": "profile"
+          },
+          "world": {
+            "action": "driving",
+            "cx": 55,
+            "cy": 41,
+            "floor": 59,
+            "height": 0,
+            "horizon": 33,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "cherry grove",
+            "slot": 0,
+            "style": 142344452,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 1373,
+          "worldRow": 27,
+          "actor": {
+            "actor": "toad",
+            "anchors": {
+              "farElbow": [
+                41,
+                36
+              ],
+              "farFoot": [
+                38,
+                47
+              ],
+              "farGrip": [
+                33,
+                32
+              ],
+              "frontAxle": [
+                27,
+                51
+              ],
+              "hip": [
+                55,
+                41
+              ],
+              "nearElbow": [
+                51,
+                36
+              ],
+              "nearFoot": [
+                47,
+                48
+              ],
+              "nearGrip": [
+                43,
+                30
+              ],
+              "neck": [
+                50,
+                29
+              ],
+              "wheelHub": [
+                38,
+                31
+              ]
+            },
+            "bodyPaint": "2",
+            "color": "blue",
+            "cx": 55,
+            "cy": 41,
+            "design": "pond",
+            "facing": "left",
+            "gesture": "steering right",
+            "height": 0,
+            "hx": -8,
+            "hy": -20,
+            "kind": "over",
+            "lean": -5,
+            "object": "convertible",
+            "outfit": "hoodie",
+            "paint": 2,
+            "pose": "seated",
+            "slot": 3,
+            "view": "profile"
+          },
+          "world": {
+            "action": "driving",
+            "cx": 55,
+            "cy": 41,
+            "floor": 59,
+            "height": 0,
+            "horizon": 33,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "cherry grove",
+            "slot": 0,
+            "style": 142344452,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 1374,
+          "worldRow": 27,
+          "actor": {
+            "actor": "toad",
+            "anchors": {
+              "farElbow": [
+                43,
+                35
+              ],
+              "farFoot": [
+                38,
+                47
+              ],
+              "farGrip": [
+                30,
+                29
+              ],
+              "frontAxle": [
+                27,
+                51
+              ],
+              "hip": [
+                55,
+                41
+              ],
+              "nearElbow": [
+                53,
+                35
+              ],
+              "nearFoot": [
+                47,
+                48
+              ],
+              "nearGrip": [
+                40,
+                33
+              ],
+              "neck": [
+                52,
+                29
+              ],
+              "wheelHub": [
+                35,
+                31
+              ]
+            },
+            "bodyPaint": "0",
+            "color": "blue",
+            "cx": 55,
+            "cy": 41,
+            "design": "bark",
+            "facing": "left",
+            "gesture": "steering left",
+            "height": 0,
+            "hx": -5,
+            "hy": -18,
+            "kind": "over",
+            "lean": -3,
+            "object": "convertible",
+            "outfit": "padded vest",
+            "paint": 0,
+            "pose": "seated",
+            "slot": 4,
+            "view": "profile"
+          },
+          "world": {
+            "action": "driving",
+            "cx": 55,
+            "cy": 41,
+            "floor": 59,
+            "height": 0,
+            "horizon": 33,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "cherry grove",
+            "slot": 0,
+            "style": 142344452,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 1375,
+          "worldRow": 27,
+          "actor": {
+            "actor": "toad",
+            "anchors": {
+              "farElbow": [
+                45,
+                37
+              ],
+              "farFoot": [
+                38,
+                47
+              ],
+              "farGrip": [
+                29,
+                30
+              ],
+              "frontAxle": [
+                27,
+                51
+              ],
+              "hip": [
+                55,
+                41
+              ],
+              "nearElbow": [
+                55,
+                37
+              ],
+              "nearFoot": [
+                47,
+                48
+              ],
+              "nearGrip": [
+                39,
+                32
+              ],
+              "neck": [
+                54,
+                29
+              ],
+              "wheelHub": [
+                34,
+                31
+              ]
+            },
+            "bodyPaint": "1",
+            "color": "blue",
+            "cx": 55,
+            "cy": 41,
+            "design": "glass",
+            "facing": "left",
+            "gesture": "steering left",
+            "height": 0,
+            "hx": -2,
+            "hy": -17,
+            "kind": "over",
+            "lean": -1,
+            "object": "convertible",
+            "outfit": "aviator jacket",
+            "paint": 1,
+            "pose": "seated",
+            "slot": 5,
+            "view": "profile"
+          },
+          "world": {
+            "action": "driving",
+            "cx": 55,
+            "cy": 41,
+            "floor": 59,
+            "height": 0,
+            "horizon": 33,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "cherry grove",
+            "slot": 0,
+            "style": 142344452,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 1376,
+          "worldRow": 27,
+          "actor": {
+            "actor": "toad",
+            "anchors": {
+              "farElbow": [
+                42,
+                35
+              ],
+              "farFoot": [
+                38,
+                47
+              ],
+              "farGrip": [
+                31,
+                32
+              ],
+              "frontAxle": [
+                27,
+                51
+              ],
+              "hip": [
+                55,
+                41
+              ],
+              "nearElbow": [
+                52,
+                35
+              ],
+              "nearFoot": [
+                47,
+                48
+              ],
+              "nearGrip": [
+                41,
+                30
+              ],
+              "neck": [
+                51,
+                29
+              ],
+              "wheelHub": [
+                36,
+                31
+              ]
+            },
+            "bodyPaint": "2",
+            "color": "blue",
+            "cx": 55,
+            "cy": 41,
+            "design": "pond",
+            "facing": "left",
+            "gesture": "steering right",
+            "height": 0,
+            "hx": -7,
+            "hy": -21,
+            "kind": "over",
+            "lean": -4,
+            "object": "convertible",
+            "outfit": "padded vest",
+            "paint": 2,
+            "pose": "seated",
+            "slot": 6,
+            "view": "profile"
+          },
+          "world": {
+            "action": "driving",
+            "cx": 55,
+            "cy": 41,
+            "floor": 59,
+            "height": 0,
+            "horizon": 33,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "cherry grove",
+            "slot": 0,
+            "style": 142344452,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 1377,
+          "worldRow": 27,
+          "actor": {
+            "actor": "toad",
+            "anchors": {
+              "farElbow": [
+                41,
+                37
+              ],
+              "farFoot": [
+                38,
+                47
+              ],
+              "farGrip": [
+                33,
+                33
+              ],
+              "frontAxle": [
+                27,
+                51
+              ],
+              "hip": [
+                55,
+                41
+              ],
+              "nearElbow": [
+                51,
+                37
+              ],
+              "nearFoot": [
+                47,
+                48
+              ],
+              "nearGrip": [
+                43,
+                29
+              ],
+              "neck": [
+                50,
+                29
+              ],
+              "wheelHub": [
+                38,
+                31
+              ]
+            },
+            "bodyPaint": "3",
+            "color": "blue",
+            "cx": 55,
+            "cy": 41,
+            "design": "bark",
+            "facing": "left",
+            "gesture": "steering right",
+            "height": 0,
+            "hx": -7,
+            "hy": -20,
+            "kind": "over",
+            "lean": -5,
+            "object": "convertible",
+            "outfit": "aviator jacket",
+            "paint": 3,
+            "pose": "seated",
+            "slot": 7,
+            "view": "profile"
+          },
+          "world": {
+            "action": "driving",
+            "cx": 55,
+            "cy": 41,
+            "floor": 59,
+            "height": 0,
+            "horizon": 33,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "cherry grove",
+            "slot": 0,
+            "style": 142344452,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 1378,
+          "worldRow": 27,
+          "actor": {
+            "actor": "toad",
+            "anchors": {
+              "farElbow": [
+                43,
+                36
+              ],
+              "farFoot": [
+                38,
+                47
+              ],
+              "farGrip": [
+                30,
+                30
+              ],
+              "frontAxle": [
+                27,
+                51
+              ],
+              "hip": [
+                55,
+                41
+              ],
+              "nearElbow": [
+                53,
+                36
+              ],
+              "nearFoot": [
+                47,
+                48
+              ],
+              "nearGrip": [
+                40,
+                32
+              ],
+              "neck": [
+                52,
+                29
+              ],
+              "wheelHub": [
+                35,
+                31
+              ]
+            },
+            "bodyPaint": "1",
+            "color": "blue",
+            "cx": 55,
+            "cy": 41,
+            "design": "glass",
+            "facing": "left",
+            "gesture": "steering left",
+            "height": 0,
+            "hx": -4,
+            "hy": -18,
+            "kind": "over",
+            "lean": -3,
+            "object": "convertible",
+            "outfit": "hoodie",
+            "paint": 1,
+            "pose": "seated",
+            "slot": 8,
+            "view": "profile"
+          },
+          "world": {
+            "action": "driving",
+            "cx": 55,
+            "cy": 41,
+            "floor": 59,
+            "height": 0,
+            "horizon": 33,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "cherry grove",
+            "slot": 0,
+            "style": 142344452,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 1379,
+          "worldRow": 27,
+          "actor": {
+            "actor": "toad",
+            "anchors": {
+              "farElbow": [
+                44,
+                37
+              ],
+              "farFoot": [
+                38,
+                47
+              ],
+              "farGrip": [
+                32,
+                32
+              ],
+              "frontAxle": [
+                27,
+                51
+              ],
+              "hip": [
+                55,
+                41
+              ],
+              "nearElbow": [
+                54,
+                37
+              ],
+              "nearFoot": [
+                47,
+                48
+              ],
+              "nearGrip": [
+                42,
+                30
+              ],
+              "neck": [
+                53,
+                29
+              ],
+              "wheelHub": [
+                37,
+                31
+              ]
+            },
+            "bodyPaint": "2",
+            "color": "blue",
+            "cx": 55,
+            "cy": 41,
+            "design": "pond",
+            "facing": "left",
+            "gesture": "steering right",
+            "height": 0,
+            "hx": -5,
+            "hy": -19,
+            "kind": "over",
+            "lean": -2,
+            "object": "convertible",
+            "outfit": "aviator jacket",
+            "paint": 2,
+            "pose": "seated",
+            "slot": 9,
+            "view": "profile"
+          },
+          "world": {
+            "action": "driving",
+            "cx": 55,
+            "cy": 41,
+            "floor": 59,
+            "height": 0,
+            "horizon": 33,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "cherry grove",
+            "slot": 0,
+            "style": 142344452,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 1370,
+          "worldRow": 28,
+          "actor": {
+            "actor": "toad",
+            "anchors": {
+              "farElbow": [
+                44,
+                37
+              ],
+              "farFoot": [
+                38,
+                47
+              ],
+              "farGrip": [
+                32,
+                33
+              ],
+              "frontAxle": [
+                27,
+                51
+              ],
+              "hip": [
+                55,
+                41
+              ],
+              "nearElbow": [
+                54,
+                37
+              ],
+              "nearFoot": [
+                47,
+                48
+              ],
+              "nearGrip": [
+                42,
+                29
+              ],
+              "neck": [
+                53,
+                29
+              ],
+              "wheelHub": [
+                37,
+                31
+              ]
+            },
+            "bodyPaint": "3",
+            "color": "blue",
+            "cx": 55,
+            "cy": 41,
+            "design": "pond",
+            "facing": "left",
+            "gesture": "steering right",
+            "height": 0,
+            "hx": -5,
+            "hy": -19,
+            "kind": "over",
+            "lean": -2,
+            "object": "convertible",
+            "outfit": "aviator jacket",
+            "paint": 3,
+            "pose": "seated",
+            "slot": 0,
+            "view": "profile"
+          },
+          "world": {
+            "action": "driving",
+            "cx": 55,
+            "cy": 41,
+            "floor": 59,
+            "height": 0,
+            "horizon": 34,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 6,
+            "setting": "cherry grove",
+            "slot": 1,
+            "style": 572618726,
+            "sunX": 18,
+            "sunY": 13,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 1371,
+          "worldRow": 28,
+          "actor": {
+            "actor": "toad",
+            "anchors": {
+              "farElbow": [
+                45,
+                36
+              ],
+              "farFoot": [
+                38,
+                47
+              ],
+              "farGrip": [
+                29,
+                29
+              ],
+              "frontAxle": [
+                27,
+                51
+              ],
+              "hip": [
+                55,
+                41
+              ],
+              "nearElbow": [
+                55,
+                36
+              ],
+              "nearFoot": [
+                47,
+                48
+              ],
+              "nearGrip": [
+                39,
+                33
+              ],
+              "neck": [
+                54,
+                29
+              ],
+              "wheelHub": [
+                34,
+                31
+              ]
+            },
+            "bodyPaint": "0",
+            "color": "blue",
+            "cx": 55,
+            "cy": 41,
+            "design": "bark",
+            "facing": "left",
+            "gesture": "steering left",
+            "height": 0,
+            "hx": -3,
+            "hy": -17,
+            "kind": "over",
+            "lean": -1,
+            "object": "convertible",
+            "outfit": "hoodie",
+            "paint": 0,
+            "pose": "seated",
+            "slot": 1,
+            "view": "profile"
+          },
+          "world": {
+            "action": "driving",
+            "cx": 55,
+            "cy": 41,
+            "floor": 59,
+            "height": 0,
+            "horizon": 34,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 6,
+            "setting": "cherry grove",
+            "slot": 1,
+            "style": 572618726,
+            "sunX": 18,
+            "sunY": 13,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 1372,
+          "worldRow": 28,
+          "actor": {
+            "actor": "toad",
+            "anchors": {
+              "farElbow": [
+                42,
+                35
+              ],
+              "farFoot": [
+                38,
+                47
+              ],
+              "farGrip": [
+                31,
+                30
+              ],
+              "frontAxle": [
+                27,
+                51
+              ],
+              "hip": [
+                55,
+                41
+              ],
+              "nearElbow": [
+                52,
+                35
+              ],
+              "nearFoot": [
+                47,
+                48
+              ],
+              "nearGrip": [
+                41,
+                32
+              ],
+              "neck": [
+                51,
+                29
+              ],
+              "wheelHub": [
+                36,
+                31
+              ]
+            },
+            "bodyPaint": "1",
+            "color": "blue",
+            "cx": 55,
+            "cy": 41,
+            "design": "glass",
+            "facing": "left",
+            "gesture": "steering left",
+            "height": 0,
+            "hx": -5,
+            "hy": -21,
+            "kind": "over",
+            "lean": -4,
+            "object": "convertible",
+            "outfit": "padded vest",
+            "paint": 1,
+            "pose": "seated",
+            "slot": 2,
+            "view": "profile"
+          },
+          "world": {
+            "action": "driving",
+            "cx": 55,
+            "cy": 41,
+            "floor": 59,
+            "height": 0,
+            "horizon": 34,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 6,
+            "setting": "cherry grove",
+            "slot": 1,
+            "style": 572618726,
+            "sunX": 18,
+            "sunY": 13,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 1373,
+          "worldRow": 28,
+          "actor": {
+            "actor": "toad",
+            "anchors": {
+              "farElbow": [
+                41,
+                36
+              ],
+              "farFoot": [
+                38,
+                47
+              ],
+              "farGrip": [
+                33,
+                32
+              ],
+              "frontAxle": [
+                27,
+                51
+              ],
+              "hip": [
+                55,
+                41
+              ],
+              "nearElbow": [
+                51,
+                36
+              ],
+              "nearFoot": [
+                47,
+                48
+              ],
+              "nearGrip": [
+                43,
+                30
+              ],
+              "neck": [
+                50,
+                29
+              ],
+              "wheelHub": [
+                38,
+                31
+              ]
+            },
+            "bodyPaint": "2",
+            "color": "blue",
+            "cx": 55,
+            "cy": 41,
+            "design": "pond",
+            "facing": "left",
+            "gesture": "steering right",
+            "height": 0,
+            "hx": -8,
+            "hy": -20,
+            "kind": "over",
+            "lean": -5,
+            "object": "convertible",
+            "outfit": "hoodie",
+            "paint": 2,
+            "pose": "seated",
+            "slot": 3,
+            "view": "profile"
+          },
+          "world": {
+            "action": "driving",
+            "cx": 55,
+            "cy": 41,
+            "floor": 59,
+            "height": 0,
+            "horizon": 34,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 6,
+            "setting": "cherry grove",
+            "slot": 1,
+            "style": 572618726,
+            "sunX": 18,
+            "sunY": 13,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 1374,
+          "worldRow": 28,
+          "actor": {
+            "actor": "toad",
+            "anchors": {
+              "farElbow": [
+                43,
+                35
+              ],
+              "farFoot": [
+                38,
+                47
+              ],
+              "farGrip": [
+                30,
+                29
+              ],
+              "frontAxle": [
+                27,
+                51
+              ],
+              "hip": [
+                55,
+                41
+              ],
+              "nearElbow": [
+                53,
+                35
+              ],
+              "nearFoot": [
+                47,
+                48
+              ],
+              "nearGrip": [
+                40,
+                33
+              ],
+              "neck": [
+                52,
+                29
+              ],
+              "wheelHub": [
+                35,
+                31
+              ]
+            },
+            "bodyPaint": "0",
+            "color": "blue",
+            "cx": 55,
+            "cy": 41,
+            "design": "bark",
+            "facing": "left",
+            "gesture": "steering left",
+            "height": 0,
+            "hx": -5,
+            "hy": -18,
+            "kind": "over",
+            "lean": -3,
+            "object": "convertible",
+            "outfit": "padded vest",
+            "paint": 0,
+            "pose": "seated",
+            "slot": 4,
+            "view": "profile"
+          },
+          "world": {
+            "action": "driving",
+            "cx": 55,
+            "cy": 41,
+            "floor": 59,
+            "height": 0,
+            "horizon": 34,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 6,
+            "setting": "cherry grove",
+            "slot": 1,
+            "style": 572618726,
+            "sunX": 18,
+            "sunY": 13,
+            "view": "profile"
+          }
+        },
+        {
+          "actorRow": 1375,
+          "worldRow": 28,
+          "actor": {
+            "actor": "toad",
+            "anchors": {
+              "farElbow": [
+                45,
+                37
+              ],
+              "farFoot": [
+                38,
+                47
+              ],
+              "farGrip": [
+                29,
+                30
+              ],
+              "frontAxle": [
+                27,
+                51
+              ],
+              "hip": [
+                55,
+                41
+              ],
+              "nearElbow": [
+                55,
+                37
+              ],
+              "nearFoot": [
+                47,
+                48
+              ],
+              "nearGrip": [
+                39,
+                32
+              ],
+              "neck": [
+                54,
+                29
+              ],
+              "wheelHub": [
+                34,
+                31
+              ]
+            },
+            "bodyPaint": "1",
+            "color": "blue",
+            "cx": 55,
+            "cy": 41,
+            "design": "glass",
+            "facing": "left",
+            "gesture": "steering left",
+            "height": 0,
+            "hx": -2,
+            "hy": -17,
+            "kind": "over",
+            "lean": -1,
+            "object": "convertible",
+            "outfit": "aviator jacket",
+            "paint": 1,
+            "pose": "seated",
+            "slot": 5,
+            "view": "profile"
+          },
+          "world": {
+            "action": "driving",
+            "cx": 55,
+            "cy": 41,
+            "floor": 59,
+            "height": 0,
+            "horizon": 34,
+            "kind": "over",
+            "light": "sunset",
+            "radius": 6,
+            "setting": "cherry grove",
+            "slot": 1,
+            "style": 572618726,
+            "sunX": 18,
+            "sunY": 13,
+            "view": "profile"
+          }
+        }
+      ],
+      "archive": "403f900788d7327903b223065ccf1a89c2e3dccd612dcb35c9968ee5934436b0"
+    },
+    "cat": {
+      "meaning": {
+        "action": "playing keys",
+        "actor": "cat",
+        "color": "golden",
+        "light": "dawn",
+        "setting": "pine lake",
+        "view": "profile"
+      },
+      "controls": [
+        {
+          "actorRow": 2700,
+          "worldRow": 177,
+          "actor": {
+            "actor": "cat",
+            "color": "golden",
+            "design": "tabby",
+            "gesture": "melody",
+            "kind": "cast",
+            "outfit": "silk sash",
+            "pose": "standing"
+          },
+          "world": {
+            "action": "playing keys",
+            "cx": 55,
+            "floor": 54,
+            "horizon": 35,
+            "kind": "sky",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "pine lake",
+            "style": 1950144449,
+            "sunX": 15,
+            "sunY": 19
+          }
+        },
+        {
+          "actorRow": 2701,
+          "worldRow": 177,
+          "actor": {
+            "actor": "cat",
+            "color": "golden",
+            "design": "cloud",
+            "gesture": "chord",
+            "kind": "cast",
+            "outfit": "shoulder cape",
+            "pose": "standing"
+          },
+          "world": {
+            "action": "playing keys",
+            "cx": 55,
+            "floor": 54,
+            "horizon": 35,
+            "kind": "sky",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "pine lake",
+            "style": 1950144449,
+            "sunX": 15,
+            "sunY": 19
+          }
+        },
+        {
+          "actorRow": 2702,
+          "worldRow": 177,
+          "actor": {
+            "actor": "cat",
+            "color": "golden",
+            "design": "tuxedo",
+            "gesture": "chord",
+            "kind": "cast",
+            "outfit": "silk sash",
+            "pose": "standing"
+          },
+          "world": {
+            "action": "playing keys",
+            "cx": 55,
+            "floor": 54,
+            "horizon": 35,
+            "kind": "sky",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "pine lake",
+            "style": 1950144449,
+            "sunX": 15,
+            "sunY": 19
+          }
+        },
+        {
+          "actorRow": 2703,
+          "worldRow": 177,
+          "actor": {
+            "actor": "cat",
+            "color": "golden",
+            "design": "tabby",
+            "gesture": "melody",
+            "kind": "cast",
+            "outfit": "travel coat",
+            "pose": "standing"
+          },
+          "world": {
+            "action": "playing keys",
+            "cx": 55,
+            "floor": 54,
+            "horizon": 35,
+            "kind": "sky",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "pine lake",
+            "style": 1950144449,
+            "sunX": 15,
+            "sunY": 19
+          }
+        },
+        {
+          "actorRow": 2704,
+          "worldRow": 177,
+          "actor": {
+            "actor": "cat",
+            "color": "golden",
+            "design": "cloud",
+            "gesture": "chord",
+            "kind": "cast",
+            "outfit": "striped jersey",
+            "pose": "standing"
+          },
+          "world": {
+            "action": "playing keys",
+            "cx": 55,
+            "floor": 54,
+            "horizon": 35,
+            "kind": "sky",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "pine lake",
+            "style": 1950144449,
+            "sunX": 15,
+            "sunY": 19
+          }
+        },
+        {
+          "actorRow": 2705,
+          "worldRow": 177,
+          "actor": {
+            "actor": "cat",
+            "color": "golden",
+            "design": "tuxedo",
+            "gesture": "melody",
+            "kind": "cast",
+            "outfit": "work vest",
+            "pose": "standing"
+          },
+          "world": {
+            "action": "playing keys",
+            "cx": 55,
+            "floor": 54,
+            "horizon": 35,
+            "kind": "sky",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "pine lake",
+            "style": 1950144449,
+            "sunX": 15,
+            "sunY": 19
+          }
+        },
+        {
+          "actorRow": 2706,
+          "worldRow": 177,
+          "actor": {
+            "actor": "cat",
+            "color": "golden",
+            "design": "tabby",
+            "gesture": "chord",
+            "kind": "cast",
+            "outfit": "striped jersey",
+            "pose": "standing"
+          },
+          "world": {
+            "action": "playing keys",
+            "cx": 55,
+            "floor": 54,
+            "horizon": 35,
+            "kind": "sky",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "pine lake",
+            "style": 1950144449,
+            "sunX": 15,
+            "sunY": 19
+          }
+        },
+        {
+          "actorRow": 2707,
+          "worldRow": 177,
+          "actor": {
+            "actor": "cat",
+            "color": "golden",
+            "design": "cloud",
+            "gesture": "melody",
+            "kind": "cast",
+            "outfit": "work vest",
+            "pose": "standing"
+          },
+          "world": {
+            "action": "playing keys",
+            "cx": 55,
+            "floor": 54,
+            "horizon": 35,
+            "kind": "sky",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "pine lake",
+            "style": 1950144449,
+            "sunX": 15,
+            "sunY": 19
+          }
+        },
+        {
+          "actorRow": 2708,
+          "worldRow": 177,
+          "actor": {
+            "actor": "cat",
+            "color": "golden",
+            "design": "tuxedo",
+            "gesture": "chord",
+            "kind": "cast",
+            "outfit": "striped jersey",
+            "pose": "standing"
+          },
+          "world": {
+            "action": "playing keys",
+            "cx": 55,
+            "floor": 54,
+            "horizon": 35,
+            "kind": "sky",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "pine lake",
+            "style": 1950144449,
+            "sunX": 15,
+            "sunY": 19
+          }
+        },
+        {
+          "actorRow": 2709,
+          "worldRow": 177,
+          "actor": {
+            "actor": "cat",
+            "color": "golden",
+            "design": "tabby",
+            "gesture": "melody",
+            "kind": "cast",
+            "outfit": "pilot jacket",
+            "pose": "standing"
+          },
+          "world": {
+            "action": "playing keys",
+            "cx": 55,
+            "floor": 54,
+            "horizon": 35,
+            "kind": "sky",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "pine lake",
+            "style": 1950144449,
+            "sunX": 15,
+            "sunY": 19
+          }
+        },
+        {
+          "actorRow": 2700,
+          "worldRow": 178,
+          "actor": {
+            "actor": "cat",
+            "color": "golden",
+            "design": "tabby",
+            "gesture": "melody",
+            "kind": "cast",
+            "outfit": "silk sash",
+            "pose": "standing"
+          },
+          "world": {
+            "action": "playing keys",
+            "cx": 54,
+            "floor": 55,
+            "horizon": 36,
+            "kind": "sky",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "pine lake",
+            "style": 2122560224,
+            "sunX": 21,
+            "sunY": 17
+          }
+        },
+        {
+          "actorRow": 2701,
+          "worldRow": 178,
+          "actor": {
+            "actor": "cat",
+            "color": "golden",
+            "design": "cloud",
+            "gesture": "chord",
+            "kind": "cast",
+            "outfit": "shoulder cape",
+            "pose": "standing"
+          },
+          "world": {
+            "action": "playing keys",
+            "cx": 54,
+            "floor": 55,
+            "horizon": 36,
+            "kind": "sky",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "pine lake",
+            "style": 2122560224,
+            "sunX": 21,
+            "sunY": 17
+          }
+        },
+        {
+          "actorRow": 2702,
+          "worldRow": 178,
+          "actor": {
+            "actor": "cat",
+            "color": "golden",
+            "design": "tuxedo",
+            "gesture": "chord",
+            "kind": "cast",
+            "outfit": "silk sash",
+            "pose": "standing"
+          },
+          "world": {
+            "action": "playing keys",
+            "cx": 54,
+            "floor": 55,
+            "horizon": 36,
+            "kind": "sky",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "pine lake",
+            "style": 2122560224,
+            "sunX": 21,
+            "sunY": 17
+          }
+        },
+        {
+          "actorRow": 2703,
+          "worldRow": 178,
+          "actor": {
+            "actor": "cat",
+            "color": "golden",
+            "design": "tabby",
+            "gesture": "melody",
+            "kind": "cast",
+            "outfit": "travel coat",
+            "pose": "standing"
+          },
+          "world": {
+            "action": "playing keys",
+            "cx": 54,
+            "floor": 55,
+            "horizon": 36,
+            "kind": "sky",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "pine lake",
+            "style": 2122560224,
+            "sunX": 21,
+            "sunY": 17
+          }
+        },
+        {
+          "actorRow": 2704,
+          "worldRow": 178,
+          "actor": {
+            "actor": "cat",
+            "color": "golden",
+            "design": "cloud",
+            "gesture": "chord",
+            "kind": "cast",
+            "outfit": "striped jersey",
+            "pose": "standing"
+          },
+          "world": {
+            "action": "playing keys",
+            "cx": 54,
+            "floor": 55,
+            "horizon": 36,
+            "kind": "sky",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "pine lake",
+            "style": 2122560224,
+            "sunX": 21,
+            "sunY": 17
+          }
+        },
+        {
+          "actorRow": 2705,
+          "worldRow": 178,
+          "actor": {
+            "actor": "cat",
+            "color": "golden",
+            "design": "tuxedo",
+            "gesture": "melody",
+            "kind": "cast",
+            "outfit": "work vest",
+            "pose": "standing"
+          },
+          "world": {
+            "action": "playing keys",
+            "cx": 54,
+            "floor": 55,
+            "horizon": 36,
+            "kind": "sky",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "pine lake",
+            "style": 2122560224,
+            "sunX": 21,
+            "sunY": 17
+          }
+        }
+      ],
+      "archive": "e1c642180f6c9ac70be253e601cef6132ff00b17a995ff94d8a76fbd8e00e482"
+    }
+  },
+  "shapeMedianMs": 9.169
+}

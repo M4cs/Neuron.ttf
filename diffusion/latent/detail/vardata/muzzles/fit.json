@@ -1,0 +1,683 @@
+{
+  "batch": 24576,
+  "channels": 1,
+  "checkpoint": "35da26f4b37a69314f344d54bf90c36eb2dc44f47d995b55750814ed82848b65",
+  "corpus": "025fd9b01f790258fb2627aaeaccfa1064d57ed433d8d32abb127c0f6140ba34",
+  "detail": [
+    [
+      "cow",
+      "Holstein calf",
+      0
+    ],
+    [
+      "cow",
+      "Chestnut longhorn",
+      0
+    ],
+    [
+      "cow",
+      "Highland fringe",
+      0
+    ],
+    [
+      "tiger",
+      "River stripes",
+      0
+    ],
+    [
+      "tiger",
+      "Snow tiger",
+      0
+    ],
+    [
+      "tiger",
+      "Copper cheek",
+      0
+    ],
+    [
+      "dog",
+      "Floppy hound",
+      0
+    ],
+    [
+      "dog",
+      "Sunny retriever",
+      0
+    ],
+    [
+      "dog",
+      "Prick ear shepherd",
+      0
+    ],
+    [
+      "elephant",
+      "Acacia calf",
+      0
+    ],
+    [
+      "elephant",
+      "Spring tusk",
+      0
+    ],
+    [
+      "elephant",
+      "Violet lotus",
+      0
+    ],
+    [
+      "giraffe",
+      "Saffron mosaic",
+      0
+    ],
+    [
+      "giraffe",
+      "Russet crown",
+      0
+    ],
+    [
+      "giraffe",
+      "Honey spots",
+      0
+    ],
+    [
+      "horse",
+      "Chestnut blaze",
+      0
+    ],
+    [
+      "horse",
+      "Moon mane",
+      0
+    ],
+    [
+      "horse",
+      "Midnight runner",
+      0
+    ],
+    [
+      "deer",
+      "Forked antlers",
+      0
+    ],
+    [
+      "deer",
+      "Spotted fawn",
+      0
+    ],
+    [
+      "deer",
+      "Winter stag",
+      0
+    ],
+    [
+      "ewe",
+      "Daisy fleece",
+      0
+    ],
+    [
+      "ewe",
+      "Charcoal wool",
+      0
+    ],
+    [
+      "ewe",
+      "Butter curls",
+      0
+    ],
+    [
+      "pig",
+      "Rose snout",
+      0
+    ],
+    [
+      "pig",
+      "Forest boar",
+      0
+    ],
+    [
+      "pig",
+      "Patch piglet",
+      0
+    ],
+    [
+      "goat",
+      "Hill beard",
+      0
+    ],
+    [
+      "goat",
+      "Chestnut kid",
+      0
+    ],
+    [
+      "goat",
+      "Alpine blaze",
+      0
+    ],
+    [
+      "mouse",
+      "Thimble",
+      0
+    ],
+    [
+      "mouse",
+      "Acorn",
+      0
+    ],
+    [
+      "mouse",
+      "Snow drop",
+      0
+    ],
+    [
+      "monkey",
+      "Little capuchin",
+      0
+    ],
+    [
+      "monkey",
+      "Squirrel monkey",
+      0
+    ],
+    [
+      "monkey",
+      "White brow",
+      0
+    ],
+    [
+      "zebra",
+      "Savanna bands",
+      0
+    ],
+    [
+      "zebra",
+      "Slate mane",
+      0
+    ],
+    [
+      "zebra",
+      "Pinstripe foal",
+      0
+    ],
+    [
+      "rhinoceros",
+      "Granite horn",
+      0
+    ],
+    [
+      "rhinoceros",
+      "River calf",
+      0
+    ],
+    [
+      "rhinoceros",
+      "Clay ridge",
+      0
+    ]
+  ],
+  "faces": [
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ]
+  ],
+  "history": [
+    {
+      "ce": 2.8360700607299805,
+      "ink": 0.06416504085063934,
+      "step": 1
+    },
+    {
+      "ce": 0.011082814075052738,
+      "ink": 0.9964544177055359,
+      "step": 1000
+    },
+    {
+      "ce": 0.00039206500514410436,
+      "ink": 0.9999796748161316,
+      "step": 2000
+    },
+    {
+      "ce": 0.00011701249604811892,
+      "ink": 1.0,
+      "step": 3000
+    },
+    {
+      "ce": 7.064468081807718e-05,
+      "ink": 1.0,
+      "step": 4000
+    },
+    {
+      "ce": 5.850911475135945e-05,
+      "ink": 1.0,
+      "step": 5000
+    },
+    {
+      "ce": 5.322078141034581e-05,
+      "ink": 1.0,
+      "step": 5150
+    }
+  ],
+  "keys": [
+    "noun",
+    "design",
+    "variant",
+    "tone"
+  ],
+  "keysHash": "4f457b8f85d19a84a92dda6d15153acf1e087ef3b291e980b37dd6285b1e90a0",
+  "n": 17,
+  "params": 4224188,
+  "rowCount": 84,
+  "seconds": 20.687999999998283,
+  "seed": 432109,
+  "split": "train",
+  "steps": 5150,
+  "structures": [
+    [
+      "cow",
+      "Holstein calf"
+    ],
+    [
+      "cow",
+      "Chestnut longhorn"
+    ],
+    [
+      "cow",
+      "Highland fringe"
+    ],
+    [
+      "tiger",
+      "River stripes"
+    ],
+    [
+      "tiger",
+      "Snow tiger"
+    ],
+    [
+      "tiger",
+      "Copper cheek"
+    ],
+    [
+      "dog",
+      "Floppy hound"
+    ],
+    [
+      "dog",
+      "Sunny retriever"
+    ],
+    [
+      "dog",
+      "Prick ear shepherd"
+    ],
+    [
+      "elephant",
+      "Acacia calf"
+    ],
+    [
+      "elephant",
+      "Spring tusk"
+    ],
+    [
+      "elephant",
+      "Violet lotus"
+    ],
+    [
+      "giraffe",
+      "Saffron mosaic"
+    ],
+    [
+      "giraffe",
+      "Russet crown"
+    ],
+    [
+      "giraffe",
+      "Honey spots"
+    ],
+    [
+      "horse",
+      "Chestnut blaze"
+    ],
+    [
+      "horse",
+      "Moon mane"
+    ],
+    [
+      "horse",
+      "Midnight runner"
+    ],
+    [
+      "deer",
+      "Forked antlers"
+    ],
+    [
+      "deer",
+      "Spotted fawn"
+    ],
+    [
+      "deer",
+      "Winter stag"
+    ],
+    [
+      "ewe",
+      "Daisy fleece"
+    ],
+    [
+      "ewe",
+      "Charcoal wool"
+    ],
+    [
+      "ewe",
+      "Butter curls"
+    ],
+    [
+      "pig",
+      "Rose snout"
+    ],
+    [
+      "pig",
+      "Forest boar"
+    ],
+    [
+      "pig",
+      "Patch piglet"
+    ],
+    [
+      "goat",
+      "Hill beard"
+    ],
+    [
+      "goat",
+      "Chestnut kid"
+    ],
+    [
+      "goat",
+      "Alpine blaze"
+    ],
+    [
+      "mouse",
+      "Thimble"
+    ],
+    [
+      "mouse",
+      "Acorn"
+    ],
+    [
+      "mouse",
+      "Snow drop"
+    ],
+    [
+      "monkey",
+      "Little capuchin"
+    ],
+    [
+      "monkey",
+      "Squirrel monkey"
+    ],
+    [
+      "monkey",
+      "White brow"
+    ],
+    [
+      "zebra",
+      "Savanna bands"
+    ],
+    [
+      "zebra",
+      "Slate mane"
+    ],
+    [
+      "zebra",
+      "Pinstripe foal"
+    ],
+    [
+      "rhinoceros",
+      "Granite horn"
+    ],
+    [
+      "rhinoceros",
+      "River calf"
+    ],
+    [
+      "rhinoceros",
+      "Clay ridge"
+    ]
+  ],
+  "trainingOnly": {
+    "fitInk": 1.0,
+    "fitMask": 1.0,
+    "unique": 84
+  },
+  "vocab": {
+    "design": [
+      "Holstein calf",
+      "Chestnut longhorn",
+      "Highland fringe",
+      "River stripes",
+      "Snow tiger",
+      "Copper cheek",
+      "Floppy hound",
+      "Sunny retriever",
+      "Prick ear shepherd",
+      "Acacia calf",
+      "Spring tusk",
+      "Violet lotus",
+      "Saffron mosaic",
+      "Russet crown",
+      "Honey spots",
+      "Chestnut blaze",
+      "Moon mane",
+      "Midnight runner",
+      "Forked antlers",
+      "Spotted fawn",
+      "Winter stag",
+      "Daisy fleece",
+      "Charcoal wool",
+      "Butter curls",
+      "Rose snout",
+      "Forest boar",
+      "Patch piglet",
+      "Hill beard",
+      "Chestnut kid",
+      "Alpine blaze",
+      "Thimble",
+      "Acorn",
+      "Snow drop",
+      "Little capuchin",
+      "Squirrel monkey",
+      "White brow",
+      "Savanna bands",
+      "Slate mane",
+      "Pinstripe foal",
+      "Granite horn",
+      "River calf",
+      "Clay ridge"
+    ],
+    "noun": [
+      "cow",
+      "tiger",
+      "dog",
+      "elephant",
+      "giraffe",
+      "horse",
+      "deer",
+      "ewe",
+      "pig",
+      "goat",
+      "mouse",
+      "monkey",
+      "zebra",
+      "rhinoceros"
+    ],
+    "tone": [
+      0,
+      1
+    ],
+    "variant": [
+      0
+    ]
+  }
+}

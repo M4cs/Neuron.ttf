@@ -1,0 +1,1548 @@
+{
+  "referenceSHA256": {
+    "latent\\detail\\overparts\\train.jsonl": "af2f0be0fdffa26d7699ca05ea9f4c86eb354da1a1329a6e9db1791117518917",
+    "latent\\detail\\overparts\\train.u8": "82a49679c24c48a1a48253f67ec22498a912cc9670a6b82c2e9cb204ff2672cb",
+    "latent\\detail\\overparts\\calibration.jsonl": "11a8921f710dcca444bc9b3fa316feec3454aa339574501462a129223b3b3728",
+    "latent\\detail\\overparts\\calibration.u8": "a289b910268a5e724a3757380c0ea6b8877be4c2c68f189a482b1864a214be15",
+    "latent\\detail\\vardata\\strong10\\rows.jsonl": "c22d55459965b5668c1de315cf3bfdbdb8a3dbbf2c0091ba3dcf85381ecf1779",
+    "latent\\detail\\vardata\\strong10\\world.u8": "0cc260b531b542618244a89b96d3505b2082c9c5a86869b85b58277cf91e2885"
+  },
+  "train": 768,
+  "classes": [
+    "mountains",
+    "city",
+    "sea cliffs",
+    "cherry grove"
+  ],
+  "validation": {
+    "fine": {
+      "overlandLowView": {
+        "n": 192,
+        "positives": 48,
+        "accuracy": 0.969,
+        "tp": 0.938,
+        "fp": 0.0,
+        "auc": 0.995,
+        "pos": 0.437,
+        "neg": -0.21
+      },
+      "overlandCalibration": {
+        "n": 72,
+        "positives": 18,
+        "accuracy": 0.944,
+        "tp": 0.833,
+        "fp": 0.0,
+        "auc": 1.0,
+        "pos": 0.461,
+        "neg": -0.217
+      },
+      "varworldProfile": {
+        "n": 360,
+        "positives": 90,
+        "accuracy": 0.983,
+        "tp": 0.956,
+        "fp": 0.0,
+        "auc": 0.991,
+        "pos": 0.489,
+        "neg": -0.201
+      },
+      "varworldSideViews": {
+        "n": 83,
+        "positives": 18,
+        "accuracy": 0.964,
+        "tp": 0.944,
+        "fp": 0.0,
+        "auc": 0.997,
+        "pos": 0.56,
+        "neg": -0.191
+      },
+      "mirror": {
+        "n": 360,
+        "positives": 90,
+        "accuracy": 0.925,
+        "tp": 0.933,
+        "fp": 0.03,
+        "auc": 0.985,
+        "pos": 0.46,
+        "neg": -0.148
+      },
+      "rowSorted": {
+        "n": 360,
+        "positives": 90,
+        "accuracy": 0.272,
+        "tp": 0.011,
+        "fp": 0.0,
+        "auc": 0.835,
+        "pos": -0.008,
+        "neg": -0.274
+      },
+      "rowShuffled": {
+        "n": 360,
+        "positives": 90,
+        "accuracy": 0.336,
+        "tp": 0.344,
+        "fp": 0.248,
+        "auc": 0.59,
+        "pos": 0.472,
+        "neg": 0.422
+      }
+    },
+    "coarse": {
+      "overlandLowView": {
+        "n": 192,
+        "positives": 48,
+        "accuracy": 0.958,
+        "tp": 0.938,
+        "fp": 0.0,
+        "auc": 0.972,
+        "pos": 0.444,
+        "neg": -0.168
+      },
+      "overlandCalibration": {
+        "n": 72,
+        "positives": 18,
+        "accuracy": 0.972,
+        "tp": 0.889,
+        "fp": 0.0,
+        "auc": 0.981,
+        "pos": 0.47,
+        "neg": -0.204
+      },
+      "varworldProfile": {
+        "n": 360,
+        "positives": 90,
+        "accuracy": 0.931,
+        "tp": 0.867,
+        "fp": 0.019,
+        "auc": 0.967,
+        "pos": 0.343,
+        "neg": -0.146
+      },
+      "varworldSideViews": {
+        "n": 83,
+        "positives": 18,
+        "accuracy": 0.892,
+        "tp": 0.667,
+        "fp": 0.0,
+        "auc": 0.931,
+        "pos": 0.317,
+        "neg": -0.148
+      },
+      "mirror": {
+        "n": 360,
+        "positives": 90,
+        "accuracy": 0.819,
+        "tp": 0.811,
+        "fp": 0.089,
+        "auc": 0.926,
+        "pos": 0.297,
+        "neg": -0.081
+      },
+      "rowSorted": {
+        "n": 360,
+        "positives": 90,
+        "accuracy": 0.417,
+        "tp": 0.544,
+        "fp": 0.207,
+        "auc": 0.776,
+        "pos": 0.255,
+        "neg": 0.043
+      },
+      "rowShuffled": {
+        "n": 360,
+        "positives": 90,
+        "accuracy": 0.467,
+        "tp": 0.989,
+        "fp": 0.541,
+        "auc": 0.837,
+        "pos": 0.313,
+        "neg": 0.151
+      }
+    }
+  },
+  "runs": {
+    "unified": {
+      "input": "58b2bb575f128364da3c9ac082904c17704801d1af61df7b6b58a7fd550d4c65",
+      "panel": "1fd043cbca2bf7ad537254b6b60c57be4ef4240e0f53bcbd3f18d5f89baaeb8a",
+      "render": "numerical and native TTF verified",
+      "rows": [
+        360,
+        361
+      ],
+      "seeds": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      ],
+      "meaning": {
+        "action": "riding",
+        "actor": "robot",
+        "color": "silver",
+        "light": "sunset",
+        "setting": "mountains",
+        "view": "profile"
+      },
+      "visiblePixelFraction": 0.7135,
+      "visibleTileFraction": 0.5983,
+      "uniqueFixedNoiseWorlds": 2,
+      "sunsetRidge": [
+        {
+          "medianY": 40.0,
+          "medianDrop": 85.1029,
+          "jumpRate": 0.0314,
+          "lightLevel": 111.8799
+        },
+        {
+          "medianY": 42.0,
+          "medianDrop": 105.7663,
+          "jumpRate": 0.0126,
+          "lightLevel": 120.7044
+        }
+      ],
+      "fine": {
+        "fixedNoiseWorlds": [
+          {
+            "votes": {
+              "mountains": 1
+            },
+            "mountainGap": 0.2373
+          },
+          {
+            "votes": {
+              "mountains": 1
+            },
+            "mountainGap": 0.4958
+          }
+        ],
+        "composedVisible": {
+          "votes": {
+            "mountains": 16
+          },
+          "mountainGap": 0.3794
+        },
+        "visibleByWorld": [
+          {
+            "votes": {
+              "mountains": 10
+            },
+            "mountainGap": 0.3328
+          },
+          {
+            "votes": {
+              "mountains": 6
+            },
+            "mountainGap": 0.457
+          }
+        ],
+        "isolatedMatchedTapes": {
+          "votes": {
+            "mountains": 16
+          },
+          "mountainGap": 0.2989
+        },
+        "referenceMaskedSameWay": {
+          "n": 11312,
+          "positives": 2784,
+          "accuracy": 0.881,
+          "tp": 0.884,
+          "fp": 0.016,
+          "auc": 0.978,
+          "pos": 0.265,
+          "neg": -0.12
+        }
+      },
+      "coarse": {
+        "fixedNoiseWorlds": [
+          {
+            "votes": {
+              "mountains": 1
+            },
+            "mountainGap": 0.342
+          },
+          {
+            "votes": {
+              "mountains": 1
+            },
+            "mountainGap": 0.581
+          }
+        ],
+        "composedVisible": {
+          "votes": {
+            "mountains": 16
+          },
+          "mountainGap": 0.451
+        },
+        "visibleByWorld": [
+          {
+            "votes": {
+              "mountains": 10
+            },
+            "mountainGap": 0.3554
+          },
+          {
+            "votes": {
+              "mountains": 6
+            },
+            "mountainGap": 0.6103
+          }
+        ],
+        "isolatedMatchedTapes": {
+          "votes": {
+            "mountains": 16
+          },
+          "mountainGap": 0.4049
+        },
+        "referenceMaskedSameWay": {
+          "n": 11312,
+          "positives": 2784,
+          "accuracy": 0.804,
+          "tp": 0.778,
+          "fp": 0.064,
+          "auc": 0.923,
+          "pos": 0.218,
+          "neg": -0.089
+        }
+      },
+      "worldDifferences": {
+        "upperSky": {
+          "isolatedMatchedNoise": {
+            "changedLabels": 0.1917,
+            "paletteTV": 0.1734,
+            "coarseBoundaryChange": 0.6075,
+            "fineEdgeFlip": 0.0785
+          },
+          "noiseAtSameWorld": {
+            "changedLabels": 0.0224,
+            "paletteTV": 0.0069,
+            "coarseBoundaryChange": 0.1311,
+            "fineEdgeFlip": 0.0159
+          },
+          "sameActorVisible": {
+            "changedLabels": 0.1965,
+            "paletteTV": 0.1833,
+            "coarseBoundaryChange": 0.6059,
+            "fineEdgeFlip": 0.0786
+          },
+          "matchedActorPairs": 6
+        },
+        "ridgeZone": {
+          "isolatedMatchedNoise": {
+            "changedLabels": 0.4746,
+            "paletteTV": 0.0875,
+            "coarseBoundaryChange": 0.6358,
+            "fineEdgeFlip": 0.1584
+          },
+          "noiseAtSameWorld": {
+            "changedLabels": 0.0666,
+            "paletteTV": 0.0122,
+            "coarseBoundaryChange": 0.1983,
+            "fineEdgeFlip": 0.0491
+          },
+          "sameActorVisible": {
+            "changedLabels": 0.4506,
+            "paletteTV": 0.1306,
+            "coarseBoundaryChange": 0.6284,
+            "fineEdgeFlip": 0.1467
+          },
+          "matchedActorPairs": 6
+        },
+        "pavement": {
+          "isolatedMatchedNoise": {
+            "changedLabels": 0.4328,
+            "paletteTV": 0.088,
+            "coarseBoundaryChange": 0.4658,
+            "fineEdgeFlip": 0.1213
+          },
+          "noiseAtSameWorld": {
+            "changedLabels": 0.0371,
+            "paletteTV": 0.0102,
+            "coarseBoundaryChange": 0.1192,
+            "fineEdgeFlip": 0.0209
+          },
+          "sameActorVisible": {
+            "changedLabels": 0.4347,
+            "paletteTV": 0.0812,
+            "coarseBoundaryChange": 0.4325,
+            "fineEdgeFlip": 0.1135
+          },
+          "matchedActorPairs": 6
+        }
+      }
+    },
+    "varsize10": {
+      "input": "dc25c75a9868f59a7407fd69110335caa3c321d7fd52793a4a59dc81b201fa88",
+      "panel": "1fd043cbca2bf7ad537254b6b60c57be4ef4240e0f53bcbd3f18d5f89baaeb8a",
+      "render": "numerical and native TTF verified",
+      "rows": [
+        360,
+        361
+      ],
+      "seeds": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      ],
+      "meaning": {
+        "action": "riding",
+        "actor": "robot",
+        "color": "silver",
+        "light": "sunset",
+        "setting": "mountains",
+        "view": "profile"
+      },
+      "visiblePixelFraction": 0.7137,
+      "visibleTileFraction": 0.5951,
+      "uniqueFixedNoiseWorlds": 2,
+      "sunsetRidge": [
+        {
+          "medianY": 42.0,
+          "medianDrop": 83.727,
+          "jumpRate": 0.0503,
+          "lightLevel": 111.6405
+        },
+        {
+          "medianY": 42.0,
+          "medianDrop": 111.4172,
+          "jumpRate": 0.0126,
+          "lightLevel": 120.1668
+        }
+      ],
+      "fine": {
+        "fixedNoiseWorlds": [
+          {
+            "votes": {
+              "mountains": 1
+            },
+            "mountainGap": 0.1032
+          },
+          {
+            "votes": {
+              "mountains": 1
+            },
+            "mountainGap": 0.4581
+          }
+        ],
+        "composedVisible": {
+          "votes": {
+            "mountains": 16
+          },
+          "mountainGap": 0.3529
+        },
+        "visibleByWorld": [
+          {
+            "votes": {
+              "mountains": 10
+            },
+            "mountainGap": 0.2844
+          },
+          {
+            "votes": {
+              "mountains": 6
+            },
+            "mountainGap": 0.467
+          }
+        ],
+        "isolatedMatchedTapes": {
+          "votes": {
+            "mountains": 15,
+            "sea cliffs": 1
+          },
+          "mountainGap": 0.231
+        },
+        "referenceMaskedSameWay": {
+          "n": 11312,
+          "positives": 2784,
+          "accuracy": 0.879,
+          "tp": 0.883,
+          "fp": 0.017,
+          "auc": 0.977,
+          "pos": 0.262,
+          "neg": -0.118
+        }
+      },
+      "coarse": {
+        "fixedNoiseWorlds": [
+          {
+            "votes": {
+              "mountains": 1
+            },
+            "mountainGap": 0.1952
+          },
+          {
+            "votes": {
+              "mountains": 1
+            },
+            "mountainGap": 0.6127
+          }
+        ],
+        "composedVisible": {
+          "votes": {
+            "mountains": 16
+          },
+          "mountainGap": 0.4484
+        },
+        "visibleByWorld": [
+          {
+            "votes": {
+              "mountains": 10
+            },
+            "mountainGap": 0.3311
+          },
+          {
+            "votes": {
+              "mountains": 6
+            },
+            "mountainGap": 0.644
+          }
+        ],
+        "isolatedMatchedTapes": {
+          "votes": {
+            "mountains": 16
+          },
+          "mountainGap": 0.3635
+        },
+        "referenceMaskedSameWay": {
+          "n": 11312,
+          "positives": 2784,
+          "accuracy": 0.801,
+          "tp": 0.774,
+          "fp": 0.064,
+          "auc": 0.922,
+          "pos": 0.217,
+          "neg": -0.088
+        }
+      },
+      "worldDifferences": {
+        "upperSky": {
+          "isolatedMatchedNoise": {
+            "changedLabels": 0.1888,
+            "paletteTV": 0.1737,
+            "coarseBoundaryChange": 0.5832,
+            "fineEdgeFlip": 0.0763
+          },
+          "noiseAtSameWorld": {
+            "changedLabels": 0.0207,
+            "paletteTV": 0.0078,
+            "coarseBoundaryChange": 0.1086,
+            "fineEdgeFlip": 0.0153
+          },
+          "sameActorVisible": {
+            "changedLabels": 0.1821,
+            "paletteTV": 0.1717,
+            "coarseBoundaryChange": 0.5892,
+            "fineEdgeFlip": 0.0711
+          },
+          "matchedActorPairs": 6
+        },
+        "ridgeZone": {
+          "isolatedMatchedNoise": {
+            "changedLabels": 0.4745,
+            "paletteTV": 0.0818,
+            "coarseBoundaryChange": 0.6651,
+            "fineEdgeFlip": 0.1611
+          },
+          "noiseAtSameWorld": {
+            "changedLabels": 0.0635,
+            "paletteTV": 0.0126,
+            "coarseBoundaryChange": 0.2,
+            "fineEdgeFlip": 0.0464
+          },
+          "sameActorVisible": {
+            "changedLabels": 0.4415,
+            "paletteTV": 0.1315,
+            "coarseBoundaryChange": 0.6451,
+            "fineEdgeFlip": 0.1453
+          },
+          "matchedActorPairs": 6
+        },
+        "pavement": {
+          "isolatedMatchedNoise": {
+            "changedLabels": 0.4352,
+            "paletteTV": 0.1049,
+            "coarseBoundaryChange": 0.47,
+            "fineEdgeFlip": 0.1168
+          },
+          "noiseAtSameWorld": {
+            "changedLabels": 0.0445,
+            "paletteTV": 0.0088,
+            "coarseBoundaryChange": 0.1393,
+            "fineEdgeFlip": 0.0248
+          },
+          "sameActorVisible": {
+            "changedLabels": 0.4283,
+            "paletteTV": 0.0861,
+            "coarseBoundaryChange": 0.4427,
+            "fineEdgeFlip": 0.1179
+          },
+          "matchedActorPairs": 6
+        }
+      }
+    },
+    "varnarrow10": {
+      "input": "576f80d5b00c3c8c800d7e70f5ab7704f10191aa6efd0a1f2344e16b8e6a8272",
+      "panel": "1fd043cbca2bf7ad537254b6b60c57be4ef4240e0f53bcbd3f18d5f89baaeb8a",
+      "render": "numerical and native TTF verified",
+      "rows": [
+        360,
+        361
+      ],
+      "seeds": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      ],
+      "meaning": {
+        "action": "riding",
+        "actor": "robot",
+        "color": "silver",
+        "light": "sunset",
+        "setting": "mountains",
+        "view": "profile"
+      },
+      "visiblePixelFraction": 0.6189,
+      "visibleTileFraction": 0.4922,
+      "uniqueFixedNoiseWorlds": 2,
+      "sunsetRidge": [
+        {
+          "medianY": 46.0,
+          "medianDrop": 76.8866,
+          "jumpRate": 0.044,
+          "lightLevel": 81.2242
+        },
+        {
+          "medianY": 44.0,
+          "medianDrop": 79.9399,
+          "jumpRate": 0.0503,
+          "lightLevel": 71.3709
+        }
+      ],
+      "fine": {
+        "fixedNoiseWorlds": [
+          {
+            "votes": {
+              "sea cliffs": 1
+            },
+            "mountainGap": -0.2702
+          },
+          {
+            "votes": {
+              "sea cliffs": 1
+            },
+            "mountainGap": -0.4443
+          }
+        ],
+        "composedVisible": {
+          "votes": {
+            "cherry grove": 10,
+            "sea cliffs": 6
+          },
+          "mountainGap": -0.1939
+        },
+        "visibleByWorld": [
+          {
+            "votes": {
+              "cherry grove": 10
+            },
+            "mountainGap": -0.1377
+          },
+          {
+            "votes": {
+              "sea cliffs": 6
+            },
+            "mountainGap": -0.2875
+          }
+        ],
+        "isolatedMatchedTapes": {
+          "votes": {
+            "sea cliffs": 15,
+            "cherry grove": 1
+          },
+          "mountainGap": -0.3598
+        },
+        "referenceMaskedSameWay": {
+          "n": 11312,
+          "positives": 2784,
+          "accuracy": 0.868,
+          "tp": 0.868,
+          "fp": 0.028,
+          "auc": 0.965,
+          "pos": 0.232,
+          "neg": -0.088
+        }
+      },
+      "coarse": {
+        "fixedNoiseWorlds": [
+          {
+            "votes": {
+              "cherry grove": 1
+            },
+            "mountainGap": -0.2544
+          },
+          {
+            "votes": {
+              "sea cliffs": 1
+            },
+            "mountainGap": -0.0334
+          }
+        ],
+        "composedVisible": {
+          "votes": {
+            "cherry grove": 9,
+            "mountains": 1,
+            "sea cliffs": 6
+          },
+          "mountainGap": -0.1442
+        },
+        "visibleByWorld": [
+          {
+            "votes": {
+              "cherry grove": 9,
+              "mountains": 1
+            },
+            "mountainGap": -0.1203
+          },
+          {
+            "votes": {
+              "sea cliffs": 6
+            },
+            "mountainGap": -0.1841
+          }
+        ],
+        "isolatedMatchedTapes": {
+          "votes": {
+            "cherry grove": 10,
+            "sea cliffs": 6
+          },
+          "mountainGap": -0.2051
+        },
+        "referenceMaskedSameWay": {
+          "n": 11312,
+          "positives": 2784,
+          "accuracy": 0.766,
+          "tp": 0.741,
+          "fp": 0.097,
+          "auc": 0.898,
+          "pos": 0.193,
+          "neg": -0.062
+        }
+      },
+      "worldDifferences": {
+        "upperSky": {
+          "isolatedMatchedNoise": {
+            "changedLabels": 0.1987,
+            "paletteTV": 0.0909,
+            "coarseBoundaryChange": 0.7448,
+            "fineEdgeFlip": 0.1146
+          },
+          "noiseAtSameWorld": {
+            "changedLabels": 0.0557,
+            "paletteTV": 0.0072,
+            "coarseBoundaryChange": 0.2317,
+            "fineEdgeFlip": 0.0437
+          },
+          "sameActorVisible": {
+            "changedLabels": 0.2027,
+            "paletteTV": 0.1037,
+            "coarseBoundaryChange": 0.7543,
+            "fineEdgeFlip": 0.1103
+          },
+          "matchedActorPairs": 6
+        },
+        "ridgeZone": {
+          "isolatedMatchedNoise": {
+            "changedLabels": 0.551,
+            "paletteTV": 0.1499,
+            "coarseBoundaryChange": 0.6602,
+            "fineEdgeFlip": 0.2166
+          },
+          "noiseAtSameWorld": {
+            "changedLabels": 0.1609,
+            "paletteTV": 0.0182,
+            "coarseBoundaryChange": 0.358,
+            "fineEdgeFlip": 0.1118
+          },
+          "sameActorVisible": {
+            "changedLabels": 0.5517,
+            "paletteTV": 0.1279,
+            "coarseBoundaryChange": 0.6773,
+            "fineEdgeFlip": 0.2031
+          },
+          "matchedActorPairs": 6
+        },
+        "pavement": {
+          "isolatedMatchedNoise": {
+            "changedLabels": 0.2409,
+            "paletteTV": 0.1255,
+            "coarseBoundaryChange": 0.4075,
+            "fineEdgeFlip": 0.1035
+          },
+          "noiseAtSameWorld": {
+            "changedLabels": 0.0215,
+            "paletteTV": 0.0068,
+            "coarseBoundaryChange": 0.0763,
+            "fineEdgeFlip": 0.0132
+          },
+          "sameActorVisible": {
+            "changedLabels": 0.2207,
+            "paletteTV": 0.1164,
+            "coarseBoundaryChange": 0.3959,
+            "fineEdgeFlip": 0.1018
+          },
+          "matchedActorPairs": 6
+        }
+      }
+    },
+    "varstrong10": {
+      "input": "96f2f217d42fe36f6e6e3e5b4e3d8b5bbda68724123ab6e3dbbab8800baf09be",
+      "panel": "1fd043cbca2bf7ad537254b6b60c57be4ef4240e0f53bcbd3f18d5f89baaeb8a",
+      "render": "numerical and native TTF verified",
+      "rows": [
+        360,
+        361
+      ],
+      "seeds": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      ],
+      "meaning": {
+        "action": "riding",
+        "actor": "robot",
+        "color": "silver",
+        "light": "sunset",
+        "setting": "mountains",
+        "view": "profile"
+      },
+      "visiblePixelFraction": 0.6287,
+      "visibleTileFraction": 0.5039,
+      "uniqueFixedNoiseWorlds": 2,
+      "sunsetRidge": [
+        {
+          "medianY": 48.0,
+          "medianDrop": 70.2008,
+          "jumpRate": 0.0566,
+          "lightLevel": 72.2552
+        },
+        {
+          "medianY": 48.5,
+          "medianDrop": 73.4016,
+          "jumpRate": 0.1006,
+          "lightLevel": 71.257
+        }
+      ],
+      "fine": {
+        "fixedNoiseWorlds": [
+          {
+            "votes": {
+              "sea cliffs": 1
+            },
+            "mountainGap": -0.3043
+          },
+          {
+            "votes": {
+              "sea cliffs": 1
+            },
+            "mountainGap": -0.3311
+          }
+        ],
+        "composedVisible": {
+          "votes": {
+            "mountains": 9,
+            "sea cliffs": 7
+          },
+          "mountainGap": 0.0195
+        },
+        "visibleByWorld": [
+          {
+            "votes": {
+              "mountains": 8,
+              "sea cliffs": 2
+            },
+            "mountainGap": 0.0629
+          },
+          {
+            "votes": {
+              "sea cliffs": 5,
+              "mountains": 1
+            },
+            "mountainGap": -0.0527
+          }
+        ],
+        "isolatedMatchedTapes": {
+          "votes": {
+            "sea cliffs": 16
+          },
+          "mountainGap": -0.2022
+        },
+        "referenceMaskedSameWay": {
+          "n": 11312,
+          "positives": 2784,
+          "accuracy": 0.872,
+          "tp": 0.872,
+          "fp": 0.024,
+          "auc": 0.968,
+          "pos": 0.237,
+          "neg": -0.097
+        }
+      },
+      "coarse": {
+        "fixedNoiseWorlds": [
+          {
+            "votes": {
+              "city": 1
+            },
+            "mountainGap": -0.2823
+          },
+          {
+            "votes": {
+              "mountains": 1
+            },
+            "mountainGap": 0.1772
+          }
+        ],
+        "composedVisible": {
+          "votes": {
+            "mountains": 15,
+            "sea cliffs": 1
+          },
+          "mountainGap": 0.2091
+        },
+        "visibleByWorld": [
+          {
+            "votes": {
+              "mountains": 10
+            },
+            "mountainGap": 0.2174
+          },
+          {
+            "votes": {
+              "mountains": 5,
+              "sea cliffs": 1
+            },
+            "mountainGap": 0.1953
+          }
+        ],
+        "isolatedMatchedTapes": {
+          "votes": {
+            "city": 10,
+            "mountains": 6
+          },
+          "mountainGap": 0.0076
+        },
+        "referenceMaskedSameWay": {
+          "n": 11312,
+          "positives": 2784,
+          "accuracy": 0.759,
+          "tp": 0.742,
+          "fp": 0.087,
+          "auc": 0.899,
+          "pos": 0.191,
+          "neg": -0.068
+        }
+      },
+      "worldDifferences": {
+        "upperSky": {
+          "isolatedMatchedNoise": {
+            "changedLabels": 0.1112,
+            "paletteTV": 0.0427,
+            "coarseBoundaryChange": 0.564,
+            "fineEdgeFlip": 0.0676
+          },
+          "noiseAtSameWorld": {
+            "changedLabels": 0.0344,
+            "paletteTV": 0.0055,
+            "coarseBoundaryChange": 0.2099,
+            "fineEdgeFlip": 0.028
+          },
+          "sameActorVisible": {
+            "changedLabels": 0.106,
+            "paletteTV": 0.0388,
+            "coarseBoundaryChange": 0.5602,
+            "fineEdgeFlip": 0.0636
+          },
+          "matchedActorPairs": 6
+        },
+        "ridgeZone": {
+          "isolatedMatchedNoise": {
+            "changedLabels": 0.558,
+            "paletteTV": 0.1813,
+            "coarseBoundaryChange": 0.6505,
+            "fineEdgeFlip": 0.2051
+          },
+          "noiseAtSameWorld": {
+            "changedLabels": 0.1533,
+            "paletteTV": 0.0176,
+            "coarseBoundaryChange": 0.3632,
+            "fineEdgeFlip": 0.1051
+          },
+          "sameActorVisible": {
+            "changedLabels": 0.5274,
+            "paletteTV": 0.1734,
+            "coarseBoundaryChange": 0.6715,
+            "fineEdgeFlip": 0.1757
+          },
+          "matchedActorPairs": 6
+        },
+        "pavement": {
+          "isolatedMatchedNoise": {
+            "changedLabels": 0.1698,
+            "paletteTV": 0.0828,
+            "coarseBoundaryChange": 0.47,
+            "fineEdgeFlip": 0.1042
+          },
+          "noiseAtSameWorld": {
+            "changedLabels": 0.0189,
+            "paletteTV": 0.0076,
+            "coarseBoundaryChange": 0.108,
+            "fineEdgeFlip": 0.0175
+          },
+          "sameActorVisible": {
+            "changedLabels": 0.1796,
+            "paletteTV": 0.0728,
+            "coarseBoundaryChange": 0.5123,
+            "fineEdgeFlip": 0.1174
+          },
+          "matchedActorPairs": 6
+        }
+      }
+    },
+    "varjoint10": {
+      "input": "ddc9ee7fcd570a178641c21a3e86e3f3e42cbcd40434719a4325644ebe3c063e",
+      "panel": "1fd043cbca2bf7ad537254b6b60c57be4ef4240e0f53bcbd3f18d5f89baaeb8a",
+      "render": "numerical and native TTF verified",
+      "rows": [
+        360,
+        361
+      ],
+      "seeds": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      ],
+      "meaning": {
+        "action": "riding",
+        "actor": "robot",
+        "color": "silver",
+        "light": "sunset",
+        "setting": "mountains",
+        "view": "profile"
+      },
+      "visiblePixelFraction": 0.6296,
+      "visibleTileFraction": 0.5033,
+      "uniqueFixedNoiseWorlds": 2,
+      "sunsetRidge": [
+        {
+          "medianY": 44.0,
+          "medianDrop": 67.429,
+          "jumpRate": 0.044,
+          "lightLevel": 86.8551
+        },
+        {
+          "medianY": 48.0,
+          "medianDrop": 73.4016,
+          "jumpRate": 0.0692,
+          "lightLevel": 79.1054
+        }
+      ],
+      "fine": {
+        "fixedNoiseWorlds": [
+          {
+            "votes": {
+              "sea cliffs": 1
+            },
+            "mountainGap": -0.4194
+          },
+          {
+            "votes": {
+              "sea cliffs": 1
+            },
+            "mountainGap": -0.5375
+          }
+        ],
+        "composedVisible": {
+          "votes": {
+            "sea cliffs": 13,
+            "cherry grove": 1,
+            "city": 2
+          },
+          "mountainGap": -0.1381
+        },
+        "visibleByWorld": [
+          {
+            "votes": {
+              "sea cliffs": 9,
+              "cherry grove": 1
+            },
+            "mountainGap": -0.1315
+          },
+          {
+            "votes": {
+              "city": 2,
+              "sea cliffs": 4
+            },
+            "mountainGap": -0.1491
+          }
+        ],
+        "isolatedMatchedTapes": {
+          "votes": {
+            "sea cliffs": 16
+          },
+          "mountainGap": -0.4605
+        },
+        "referenceMaskedSameWay": {
+          "n": 11312,
+          "positives": 2784,
+          "accuracy": 0.871,
+          "tp": 0.866,
+          "fp": 0.024,
+          "auc": 0.967,
+          "pos": 0.236,
+          "neg": -0.096
+        }
+      },
+      "coarse": {
+        "fixedNoiseWorlds": [
+          {
+            "votes": {
+              "mountains": 1
+            },
+            "mountainGap": 0.2563
+          },
+          {
+            "votes": {
+              "mountains": 1
+            },
+            "mountainGap": 0.0006
+          }
+        ],
+        "composedVisible": {
+          "votes": {
+            "mountains": 12,
+            "city": 3,
+            "cherry grove": 1
+          },
+          "mountainGap": 0.0566
+        },
+        "visibleByWorld": [
+          {
+            "votes": {
+              "mountains": 6,
+              "city": 3,
+              "cherry grove": 1
+            },
+            "mountainGap": 0.0419
+          },
+          {
+            "votes": {
+              "mountains": 6
+            },
+            "mountainGap": 0.0812
+          }
+        ],
+        "isolatedMatchedTapes": {
+          "votes": {
+            "mountains": 14,
+            "sea cliffs": 2
+          },
+          "mountainGap": 0.1366
+        },
+        "referenceMaskedSameWay": {
+          "n": 11312,
+          "positives": 2784,
+          "accuracy": 0.761,
+          "tp": 0.746,
+          "fp": 0.088,
+          "auc": 0.898,
+          "pos": 0.191,
+          "neg": -0.068
+        }
+      },
+      "worldDifferences": {
+        "upperSky": {
+          "isolatedMatchedNoise": {
+            "changedLabels": 0.1815,
+            "paletteTV": 0.1445,
+            "coarseBoundaryChange": 0.686,
+            "fineEdgeFlip": 0.0933
+          },
+          "noiseAtSameWorld": {
+            "changedLabels": 0.0412,
+            "paletteTV": 0.0063,
+            "coarseBoundaryChange": 0.1914,
+            "fineEdgeFlip": 0.0341
+          },
+          "sameActorVisible": {
+            "changedLabels": 0.2024,
+            "paletteTV": 0.1617,
+            "coarseBoundaryChange": 0.7283,
+            "fineEdgeFlip": 0.0993
+          },
+          "matchedActorPairs": 6
+        },
+        "ridgeZone": {
+          "isolatedMatchedNoise": {
+            "changedLabels": 0.5088,
+            "paletteTV": 0.2047,
+            "coarseBoundaryChange": 0.6131,
+            "fineEdgeFlip": 0.1932
+          },
+          "noiseAtSameWorld": {
+            "changedLabels": 0.1347,
+            "paletteTV": 0.0132,
+            "coarseBoundaryChange": 0.3434,
+            "fineEdgeFlip": 0.0999
+          },
+          "sameActorVisible": {
+            "changedLabels": 0.4938,
+            "paletteTV": 0.1537,
+            "coarseBoundaryChange": 0.5793,
+            "fineEdgeFlip": 0.1956
+          },
+          "matchedActorPairs": 6
+        },
+        "pavement": {
+          "isolatedMatchedNoise": {
+            "changedLabels": 0.2141,
+            "paletteTV": 0.1336,
+            "coarseBoundaryChange": 0.3426,
+            "fineEdgeFlip": 0.1121
+          },
+          "noiseAtSameWorld": {
+            "changedLabels": 0.0117,
+            "paletteTV": 0.0033,
+            "coarseBoundaryChange": 0.0558,
+            "fineEdgeFlip": 0.0055
+          },
+          "sameActorVisible": {
+            "changedLabels": 0.1969,
+            "paletteTV": 0.1264,
+            "coarseBoundaryChange": 0.3604,
+            "fineEdgeFlip": 0.1061
+          },
+          "matchedActorPairs": 6
+        }
+      }
+    },
+    "varjoint50": {
+      "input": "be97481304a7f8ab6562a4f50e3dbd128c265678c60f51dcbae0150cb2adc757",
+      "panel": "1fd043cbca2bf7ad537254b6b60c57be4ef4240e0f53bcbd3f18d5f89baaeb8a",
+      "render": "numerical and native TTF verified",
+      "rows": [
+        360,
+        361
+      ],
+      "seeds": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      ],
+      "meaning": {
+        "action": "riding",
+        "actor": "robot",
+        "color": "silver",
+        "light": "sunset",
+        "setting": "mountains",
+        "view": "profile"
+      },
+      "visiblePixelFraction": 0.6282,
+      "visibleTileFraction": 0.4993,
+      "uniqueFixedNoiseWorlds": 2,
+      "sunsetRidge": [
+        {
+          "medianY": 47.0,
+          "medianDrop": 76.7469,
+          "jumpRate": 0.0503,
+          "lightLevel": 84.7786
+        },
+        {
+          "medianY": 45.5,
+          "medianDrop": 73.635,
+          "jumpRate": 0.0629,
+          "lightLevel": 79.3242
+        }
+      ],
+      "fine": {
+        "fixedNoiseWorlds": [
+          {
+            "votes": {
+              "sea cliffs": 1
+            },
+            "mountainGap": -0.3913
+          },
+          {
+            "votes": {
+              "sea cliffs": 1
+            },
+            "mountainGap": -0.1483
+          }
+        ],
+        "composedVisible": {
+          "votes": {
+            "sea cliffs": 12,
+            "city": 2,
+            "mountains": 2
+          },
+          "mountainGap": -0.1319
+        },
+        "visibleByWorld": [
+          {
+            "votes": {
+              "sea cliffs": 8,
+              "city": 2
+            },
+            "mountainGap": -0.2138
+          },
+          {
+            "votes": {
+              "sea cliffs": 4,
+              "mountains": 2
+            },
+            "mountainGap": 0.0047
+          }
+        ],
+        "isolatedMatchedTapes": {
+          "votes": {
+            "sea cliffs": 16
+          },
+          "mountainGap": -0.4159
+        },
+        "referenceMaskedSameWay": {
+          "n": 11312,
+          "positives": 2784,
+          "accuracy": 0.869,
+          "tp": 0.869,
+          "fp": 0.024,
+          "auc": 0.968,
+          "pos": 0.234,
+          "neg": -0.096
+        }
+      },
+      "coarse": {
+        "fixedNoiseWorlds": [
+          {
+            "votes": {
+              "mountains": 1
+            },
+            "mountainGap": 0.1362
+          },
+          {
+            "votes": {
+              "mountains": 1
+            },
+            "mountainGap": 0.2593
+          }
+        ],
+        "composedVisible": {
+          "votes": {
+            "city": 7,
+            "sea cliffs": 4,
+            "mountains": 5
+          },
+          "mountainGap": -0.0647
+        },
+        "visibleByWorld": [
+          {
+            "votes": {
+              "city": 4,
+              "sea cliffs": 4,
+              "mountains": 2
+            },
+            "mountainGap": -0.0939
+          },
+          {
+            "votes": {
+              "mountains": 3,
+              "city": 3
+            },
+            "mountainGap": -0.016
+          }
+        ],
+        "isolatedMatchedTapes": {
+          "votes": {
+            "mountains": 7,
+            "sea cliffs": 8,
+            "city": 1
+          },
+          "mountainGap": -0.0381
+        },
+        "referenceMaskedSameWay": {
+          "n": 11312,
+          "positives": 2784,
+          "accuracy": 0.755,
+          "tp": 0.741,
+          "fp": 0.087,
+          "auc": 0.898,
+          "pos": 0.188,
+          "neg": -0.068
+        }
+      },
+      "worldDifferences": {
+        "upperSky": {
+          "isolatedMatchedNoise": {
+            "changedLabels": 0.1818,
+            "paletteTV": 0.1302,
+            "coarseBoundaryChange": 0.738,
+            "fineEdgeFlip": 0.0848
+          },
+          "noiseAtSameWorld": {
+            "changedLabels": 0.0289,
+            "paletteTV": 0.0048,
+            "coarseBoundaryChange": 0.1792,
+            "fineEdgeFlip": 0.0287
+          },
+          "sameActorVisible": {
+            "changedLabels": 0.1852,
+            "paletteTV": 0.1283,
+            "coarseBoundaryChange": 0.7458,
+            "fineEdgeFlip": 0.0844
+          },
+          "matchedActorPairs": 6
+        },
+        "ridgeZone": {
+          "isolatedMatchedNoise": {
+            "changedLabels": 0.4716,
+            "paletteTV": 0.1129,
+            "coarseBoundaryChange": 0.6259,
+            "fineEdgeFlip": 0.2114
+          },
+          "noiseAtSameWorld": {
+            "changedLabels": 0.1411,
+            "paletteTV": 0.0124,
+            "coarseBoundaryChange": 0.3335,
+            "fineEdgeFlip": 0.1122
+          },
+          "sameActorVisible": {
+            "changedLabels": 0.4973,
+            "paletteTV": 0.1607,
+            "coarseBoundaryChange": 0.6076,
+            "fineEdgeFlip": 0.211
+          },
+          "matchedActorPairs": 6
+        },
+        "pavement": {
+          "isolatedMatchedNoise": {
+            "changedLabels": 0.2372,
+            "paletteTV": 0.0849,
+            "coarseBoundaryChange": 0.3745,
+            "fineEdgeFlip": 0.1243
+          },
+          "noiseAtSameWorld": {
+            "changedLabels": 0.0092,
+            "paletteTV": 0.003,
+            "coarseBoundaryChange": 0.0419,
+            "fineEdgeFlip": 0.0088
+          },
+          "sameActorVisible": {
+            "changedLabels": 0.2245,
+            "paletteTV": 0.0517,
+            "coarseBoundaryChange": 0.3812,
+            "fineEdgeFlip": 0.1261
+          },
+          "matchedActorPairs": 6
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,338 @@
+[
+  {
+    "id": 0,
+    "noun": "cow",
+    "action": "jumping",
+    "design": "bear",
+    "color": "white",
+    "gesture": 0,
+    "face": [
+      26,
+      18
+    ]
+  },
+  {
+    "id": 1,
+    "noun": "cow",
+    "action": "surfing",
+    "design": "bear",
+    "color": "brown",
+    "gesture": 4,
+    "face": [
+      42,
+      26
+    ]
+  },
+  {
+    "id": 4,
+    "noun": "tiger",
+    "action": "cycling",
+    "design": "cat",
+    "color": "golden",
+    "gesture": 1,
+    "face": [
+      42,
+      18
+    ]
+  },
+  {
+    "id": 5,
+    "noun": "tiger",
+    "action": "snowboarding",
+    "design": "cat",
+    "color": "white",
+    "gesture": 5,
+    "face": [
+      48,
+      18
+    ]
+  },
+  {
+    "id": 8,
+    "noun": "dog",
+    "action": "skateboarding",
+    "design": "dog",
+    "color": "brown",
+    "gesture": 2,
+    "face": [
+      50,
+      20
+    ]
+  },
+  {
+    "id": 9,
+    "noun": "dog",
+    "action": "jumping",
+    "design": "dog",
+    "color": "golden",
+    "gesture": 0,
+    "face": [
+      26,
+      18
+    ]
+  },
+  {
+    "id": 12,
+    "noun": "elephant",
+    "action": "sleeping",
+    "design": "bear",
+    "color": "silver",
+    "gesture": 3,
+    "face": [
+      32,
+      36
+    ]
+  },
+  {
+    "id": 13,
+    "noun": "elephant",
+    "action": "cycling",
+    "design": "bear",
+    "color": "blue",
+    "gesture": 1,
+    "face": [
+      42,
+      18
+    ]
+  },
+  {
+    "id": 16,
+    "noun": "giraffe",
+    "action": "running",
+    "design": "dog",
+    "color": "golden",
+    "gesture": 4,
+    "face": [
+      24,
+      26
+    ]
+  },
+  {
+    "id": 17,
+    "noun": "giraffe",
+    "action": "skateboarding",
+    "design": "dog",
+    "color": "brown",
+    "gesture": 2,
+    "face": [
+      50,
+      20
+    ]
+  },
+  {
+    "id": 20,
+    "noun": "horse",
+    "action": "driving",
+    "design": "dog",
+    "color": "brown",
+    "gesture": 5,
+    "face": [
+      48,
+      18
+    ]
+  },
+  {
+    "id": 21,
+    "noun": "horse",
+    "action": "sleeping",
+    "design": "dog",
+    "color": "white",
+    "gesture": 3,
+    "face": [
+      32,
+      36
+    ]
+  },
+  {
+    "id": 24,
+    "noun": "deer",
+    "action": "dancing",
+    "design": "dog",
+    "color": "brown",
+    "gesture": 0,
+    "face": [
+      52,
+      18
+    ]
+  },
+  {
+    "id": 25,
+    "noun": "deer",
+    "action": "running",
+    "design": "dog",
+    "color": "golden",
+    "gesture": 4,
+    "face": [
+      24,
+      26
+    ]
+  },
+  {
+    "id": 28,
+    "noun": "ewe",
+    "action": "riding",
+    "design": "bear",
+    "color": "white",
+    "gesture": 1,
+    "face": [
+      42,
+      20
+    ]
+  },
+  {
+    "id": 29,
+    "noun": "ewe",
+    "action": "driving",
+    "design": "bear",
+    "color": "black",
+    "gesture": 5,
+    "face": [
+      48,
+      18
+    ]
+  },
+  {
+    "id": 32,
+    "noun": "pig",
+    "action": "surfing",
+    "design": "bear",
+    "color": "pink",
+    "gesture": 2,
+    "face": [
+      38,
+      22
+    ]
+  },
+  {
+    "id": 33,
+    "noun": "pig",
+    "action": "dancing",
+    "design": "bear",
+    "color": "brown",
+    "gesture": 0,
+    "face": [
+      52,
+      18
+    ]
+  },
+  {
+    "id": 36,
+    "noun": "goat",
+    "action": "snowboarding",
+    "design": "dog",
+    "color": "white",
+    "gesture": 3,
+    "face": [
+      50,
+      16
+    ]
+  },
+  {
+    "id": 37,
+    "noun": "goat",
+    "action": "riding",
+    "design": "dog",
+    "color": "brown",
+    "gesture": 1,
+    "face": [
+      42,
+      20
+    ]
+  },
+  {
+    "id": 40,
+    "noun": "mouse",
+    "action": "jumping",
+    "design": "cat",
+    "color": "silver",
+    "gesture": 4,
+    "face": [
+      30,
+      18
+    ]
+  },
+  {
+    "id": 41,
+    "noun": "mouse",
+    "action": "surfing",
+    "design": "cat",
+    "color": "brown",
+    "gesture": 2,
+    "face": [
+      38,
+      22
+    ]
+  },
+  {
+    "id": 44,
+    "noun": "monkey",
+    "action": "cycling",
+    "design": "cat",
+    "color": "brown",
+    "gesture": 5,
+    "face": [
+      46,
+      20
+    ]
+  },
+  {
+    "id": 45,
+    "noun": "monkey",
+    "action": "snowboarding",
+    "design": "cat",
+    "color": "golden",
+    "gesture": 3,
+    "face": [
+      50,
+      16
+    ]
+  },
+  {
+    "id": 48,
+    "noun": "zebra",
+    "action": "skateboarding",
+    "design": "dog",
+    "color": "white",
+    "gesture": 0,
+    "face": [
+      46,
+      20
+    ]
+  },
+  {
+    "id": 49,
+    "noun": "zebra",
+    "action": "jumping",
+    "design": "dog",
+    "color": "silver",
+    "gesture": 4,
+    "face": [
+      30,
+      18
+    ]
+  },
+  {
+    "id": 52,
+    "noun": "rhinoceros",
+    "action": "sleeping",
+    "design": "bear",
+    "color": "silver",
+    "gesture": 1,
+    "face": [
+      36,
+      38
+    ]
+  },
+  {
+    "id": 53,
+    "noun": "rhinoceros",
+    "action": "cycling",
+    "design": "bear",
+    "color": "blue",
+    "gesture": 5,
+    "face": [
+      46,
+      20
+    ]
+  }
+]

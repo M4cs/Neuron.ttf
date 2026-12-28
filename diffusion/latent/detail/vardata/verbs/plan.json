@@ -1,0 +1,137 @@
+{
+  "control": "one direction, full training gestures 0..6 + matched painting swaps",
+  "data": "5b8e3f7af419a022d8752b2bac8c1e6b9f40b79727ff9e7f1226d9f1b0edc926",
+  "extra": 280,
+  "rows": 1400,
+  "selection": "17546a096549fe0c50317c33a7c9e70f63432764037c84b53d6c7b066c094dbb",
+  "sources": {
+    "cat": {
+      "colors": [
+        "golden",
+        "silver",
+        "blue",
+        "rose"
+      ],
+      "held": [
+        "eating"
+      ],
+      "test": [
+        "sphinx"
+      ],
+      "train": [
+        "tabby",
+        "cloud"
+      ]
+    },
+    "fox": {
+      "colors": [
+        "red",
+        "golden",
+        "blue",
+        "purple"
+      ],
+      "held": [
+        "pouring"
+      ],
+      "test": [
+        "fjord"
+      ],
+      "train": [
+        "russet",
+        "brush"
+      ]
+    },
+    "rabbit": {
+      "colors": [
+        "silver",
+        "blue",
+        "rose",
+        "golden"
+      ],
+      "held": [
+        "holding"
+      ],
+      "test": [
+        "snowcap"
+      ],
+      "train": [
+        "harespring",
+        "lop"
+      ]
+    },
+    "red panda": {
+      "colors": [
+        "red",
+        "golden",
+        "blue",
+        "rose"
+      ],
+      "held": [
+        "eating"
+      ],
+      "test": [
+        "summit"
+      ],
+      "train": [
+        "bracken",
+        "maple"
+      ]
+    },
+    "robot": {
+      "colors": [
+        "silver",
+        "blue",
+        "golden",
+        "purple"
+      ],
+      "held": [
+        "pouring",
+        "painting"
+      ],
+      "test": [
+        "beacon"
+      ],
+      "train": [
+        "harbor",
+        "gauge"
+      ]
+    },
+    "toad": {
+      "colors": [
+        "blue",
+        "green",
+        "golden",
+        "rose"
+      ],
+      "held": [
+        "painting"
+      ],
+      "test": [
+        "crest"
+      ],
+      "train": [
+        "pond",
+        "bark"
+      ]
+    },
+    "wizard": {
+      "colors": [
+        "purple",
+        "blue",
+        "red",
+        "green"
+      ],
+      "held": [
+        "holding"
+      ],
+      "test": [
+        "astral"
+      ],
+      "train": [
+        "midnight",
+        "wayfarer"
+      ]
+    }
+  },
+  "train": 1120
+}

@@ -1,0 +1,164 @@
+{
+ "sha": "bf5686ccf89f8de6e4a539f6abd12b3abbed7bf40a8c1d7d4b7a7a944b884db4",
+ "total": 2250,
+ "nouns": 2062,
+ "actions": 188,
+ "ordinaryExpanded": 384334,
+ "validNounLabels": 742,
+ "keptBeforeCap": 3725,
+ "filters": {
+  "initial": 1193,
+  "model_or_gate": 1904,
+  "plural": 2198,
+  "competing_word": 1314,
+  "short": 550,
+  "inflection": 156
+ },
+ "pilotFiltered": {
+  "initial": 354,
+  "competing_word": 533,
+  "plural": 84,
+  "short": 127,
+  "inflection": 26
+ },
+ "pilotInflectionConflicts": [
+  [
+   "jaguas",
+   "jaguars"
+  ],
+  [
+   "flamings",
+   "flamingos"
+  ],
+  [
+   "acing",
+   "racing"
+  ],
+  [
+   "liones",
+   "lioness"
+  ],
+  [
+   "ashers",
+   "rashers"
+  ],
+  [
+   "turkes",
+   "turkeys"
+  ],
+  [
+   "bows",
+   "bowls"
+  ],
+  [
+   "sluring",
+   "slurping"
+  ],
+  [
+   "slurs",
+   "slurps"
+  ],
+  [
+   "fshes",
+   "fishes"
+  ],
+  [
+   "lories",
+   "lorries"
+  ],
+  [
+   "munchs",
+   "munches"
+  ],
+  [
+   "holing",
+   "holding"
+  ],
+  [
+   "moos",
+   "moose"
+  ],
+  [
+   "flaping",
+   "flapping"
+  ],
+  [
+   "arps",
+   "harps"
+  ],
+  [
+   "struming",
+   "strumming"
+  ],
+  [
+   "drivees",
+   "drives"
+  ],
+  [
+   "readiing",
+   "reading"
+  ],
+  [
+   "readding",
+   "reading"
+  ],
+  [
+   "bikeer",
+   "biker"
+  ],
+  [
+   "shadess",
+   "shades"
+  ],
+  [
+   "iriss",
+   "iris"
+  ],
+  [
+   "basss",
+   "bass"
+  ],
+  [
+   "piees",
+   "pies"
+  ],
+  [
+   "fliess",
+   "flies"
+  ]
+ ],
+ "commands": {
+  "driving": 20,
+  "eating": 24,
+  "playing guitar": 16,
+  "holding": 28,
+  "riding": 15,
+  "reading": 11,
+  "flying": 28,
+  "painting": 15,
+  "pouring": 10,
+  "fishing": 15,
+  "playing keys": 6
+ },
+ "spellingOrigins": {
+  "transpose": 1480,
+  "repeat": 369,
+  "deletion": 381,
+  "adjacent": 20
+ },
+ "proposalAgreement": {
+  "n": 2250,
+  "correct": 2250,
+  "accepted": 2250,
+  "abstained": 0,
+  "false_positive": 0,
+  "wrong_label": 0,
+  "recall": 1.0,
+  "precision": 1.0,
+  "false_positive_rate": null
+ },
+ "priorHeldOverlap": 0,
+ "knownDictionaryOverlap": 0,
+ "shortest": 5,
+ "longest": 14
+}

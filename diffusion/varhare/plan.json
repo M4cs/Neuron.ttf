@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "name": "Varhare",
+  "actor": "rabbit",
+  "action": "riding",
+  "object": "motorbike",
+  "width": 192,
+  "height": 128,
+  "transparent": 16,
+  "defaultColor": "blue",
+  "colors": [
+    "blue",
+    "rose",
+    "silver",
+    "golden",
+    "purple"
+  ],
+  "rabbits": {
+    "train": [
+      "courier",
+      "willow",
+      "angora",
+      "jack"
+    ],
+    "test": [
+      "snowshoe",
+      "patch"
+    ]
+  },
+  "bikes": {
+    "train": [
+      "dart",
+      "scrambler",
+      "cruiser",
+      "scooter"
+    ],
+    "test": [
+      "tourer",
+      "orbit"
+    ]
+  },
+  "heldPairs": [
+    [
+      "courier",
+      "scrambler"
+    ],
+    [
+      "willow",
+      "cruiser"
+    ],
+    [
+      "angora",
+      "scooter"
+    ],
+    [
+      "jack",
+      "dart"
+    ]
+  ],
+  "trainingWorlds": [
+    "cherry grove",
+    "city",
+    "sea cliffs",
+    "cherry pond",
+    "pine lake",
+    "harbor",
+    "canal"
+  ],
+  "reservedWorlds": [
+    "mountains"
+  ],
+  "base": "45c86a3c24133a0b1267e04f2de34a1e8a7d5a7c63c78c09042b4710bcd45047",
+  "generator": "Original rabbit anatomy and garment paths with independent kinematics, over the frozen project motorbike chassis. No outside assets."
+}

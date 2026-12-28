@@ -1,0 +1,258 @@
+{
+  "plan": "1968c7bea29ee103264b9dedab3834e5c16551775c417e3a6a9c308be65f2057",
+  "selection": "45c86a3c24133a0b1267e04f2de34a1e8a7d5a7c63c78c09042b4710bcd45047",
+  "groups": [
+    {
+      "robot": "relay",
+      "bike": "dart",
+      "robotKey": "varcast/robots/relay",
+      "bikeKey": "varcast/bikes/dart",
+      "split": "train"
+    },
+    {
+      "robot": "relay",
+      "bike": "scrambler",
+      "robotKey": "varcast/robots/relay",
+      "bikeKey": "varcast/bikes/scrambler",
+      "split": "test_pair"
+    },
+    {
+      "robot": "relay",
+      "bike": "cruiser",
+      "robotKey": "varcast/robots/relay",
+      "bikeKey": "varcast/bikes/cruiser",
+      "split": "train"
+    },
+    {
+      "robot": "relay",
+      "bike": "scooter",
+      "robotKey": "varcast/robots/relay",
+      "bikeKey": "varcast/bikes/scooter",
+      "split": "train"
+    },
+    {
+      "robot": "relay",
+      "bike": "tourer",
+      "robotKey": "varcast/robots/relay",
+      "bikeKey": "varcast/bikes/tourer",
+      "split": "test_bike"
+    },
+    {
+      "robot": "relay",
+      "bike": "orbit",
+      "robotKey": "varcast/robots/relay",
+      "bikeKey": "varcast/bikes/orbit",
+      "split": "test_bike"
+    },
+    {
+      "robot": "lens",
+      "bike": "dart",
+      "robotKey": "varcast/robots/lens",
+      "bikeKey": "varcast/bikes/dart",
+      "split": "train"
+    },
+    {
+      "robot": "lens",
+      "bike": "scrambler",
+      "robotKey": "varcast/robots/lens",
+      "bikeKey": "varcast/bikes/scrambler",
+      "split": "train"
+    },
+    {
+      "robot": "lens",
+      "bike": "cruiser",
+      "robotKey": "varcast/robots/lens",
+      "bikeKey": "varcast/bikes/cruiser",
+      "split": "test_pair"
+    },
+    {
+      "robot": "lens",
+      "bike": "scooter",
+      "robotKey": "varcast/robots/lens",
+      "bikeKey": "varcast/bikes/scooter",
+      "split": "train"
+    },
+    {
+      "robot": "lens",
+      "bike": "tourer",
+      "robotKey": "varcast/robots/lens",
+      "bikeKey": "varcast/bikes/tourer",
+      "split": "test_bike"
+    },
+    {
+      "robot": "lens",
+      "bike": "orbit",
+      "robotKey": "varcast/robots/lens",
+      "bikeKey": "varcast/bikes/orbit",
+      "split": "test_bike"
+    },
+    {
+      "robot": "foundry",
+      "bike": "dart",
+      "robotKey": "varcast/robots/foundry",
+      "bikeKey": "varcast/bikes/dart",
+      "split": "train"
+    },
+    {
+      "robot": "foundry",
+      "bike": "scrambler",
+      "robotKey": "varcast/robots/foundry",
+      "bikeKey": "varcast/bikes/scrambler",
+      "split": "train"
+    },
+    {
+      "robot": "foundry",
+      "bike": "cruiser",
+      "robotKey": "varcast/robots/foundry",
+      "bikeKey": "varcast/bikes/cruiser",
+      "split": "train"
+    },
+    {
+      "robot": "foundry",
+      "bike": "scooter",
+      "robotKey": "varcast/robots/foundry",
+      "bikeKey": "varcast/bikes/scooter",
+      "split": "test_pair"
+    },
+    {
+      "robot": "foundry",
+      "bike": "tourer",
+      "robotKey": "varcast/robots/foundry",
+      "bikeKey": "varcast/bikes/tourer",
+      "split": "test_bike"
+    },
+    {
+      "robot": "foundry",
+      "bike": "orbit",
+      "robotKey": "varcast/robots/foundry",
+      "bikeKey": "varcast/bikes/orbit",
+      "split": "test_bike"
+    },
+    {
+      "robot": "kestrel",
+      "bike": "dart",
+      "robotKey": "varcast/robots/kestrel",
+      "bikeKey": "varcast/bikes/dart",
+      "split": "test_pair"
+    },
+    {
+      "robot": "kestrel",
+      "bike": "scrambler",
+      "robotKey": "varcast/robots/kestrel",
+      "bikeKey": "varcast/bikes/scrambler",
+      "split": "train"
+    },
+    {
+      "robot": "kestrel",
+      "bike": "cruiser",
+      "robotKey": "varcast/robots/kestrel",
+      "bikeKey": "varcast/bikes/cruiser",
+      "split": "train"
+    },
+    {
+      "robot": "kestrel",
+      "bike": "scooter",
+      "robotKey": "varcast/robots/kestrel",
+      "bikeKey": "varcast/bikes/scooter",
+      "split": "train"
+    },
+    {
+      "robot": "kestrel",
+      "bike": "tourer",
+      "robotKey": "varcast/robots/kestrel",
+      "bikeKey": "varcast/bikes/tourer",
+      "split": "test_bike"
+    },
+    {
+      "robot": "kestrel",
+      "bike": "orbit",
+      "robotKey": "varcast/robots/kestrel",
+      "bikeKey": "varcast/bikes/orbit",
+      "split": "test_bike"
+    },
+    {
+      "robot": "survey",
+      "bike": "dart",
+      "robotKey": "varcast/robots/survey",
+      "bikeKey": "varcast/bikes/dart",
+      "split": "test_robot"
+    },
+    {
+      "robot": "survey",
+      "bike": "scrambler",
+      "robotKey": "varcast/robots/survey",
+      "bikeKey": "varcast/bikes/scrambler",
+      "split": "test_robot"
+    },
+    {
+      "robot": "survey",
+      "bike": "cruiser",
+      "robotKey": "varcast/robots/survey",
+      "bikeKey": "varcast/bikes/cruiser",
+      "split": "test_robot"
+    },
+    {
+      "robot": "survey",
+      "bike": "scooter",
+      "robotKey": "varcast/robots/survey",
+      "bikeKey": "varcast/bikes/scooter",
+      "split": "test_robot"
+    },
+    {
+      "robot": "survey",
+      "bike": "tourer",
+      "robotKey": "varcast/robots/survey",
+      "bikeKey": "varcast/bikes/tourer",
+      "split": "test_both"
+    },
+    {
+      "robot": "survey",
+      "bike": "orbit",
+      "robotKey": "varcast/robots/survey",
+      "bikeKey": "varcast/bikes/orbit",
+      "split": "test_both"
+    },
+    {
+      "robot": "kettle",
+      "bike": "dart",
+      "robotKey": "varcast/robots/kettle",
+      "bikeKey": "varcast/bikes/dart",
+      "split": "test_robot"
+    },
+    {
+      "robot": "kettle",
+      "bike": "scrambler",
+      "robotKey": "varcast/robots/kettle",
+      "bikeKey": "varcast/bikes/scrambler",
+      "split": "test_robot"
+    },
+    {
+      "robot": "kettle",
+      "bike": "cruiser",
+      "robotKey": "varcast/robots/kettle",
+      "bikeKey": "varcast/bikes/cruiser",
+      "split": "test_robot"
+    },
+    {
+      "robot": "kettle",
+      "bike": "scooter",
+      "robotKey": "varcast/robots/kettle",
+      "bikeKey": "varcast/bikes/scooter",
+      "split": "test_robot"
+    },
+    {
+      "robot": "kettle",
+      "bike": "tourer",
+      "robotKey": "varcast/robots/kettle",
+      "bikeKey": "varcast/bikes/tourer",
+      "split": "test_both"
+    },
+    {
+      "robot": "kettle",
+      "bike": "orbit",
+      "robotKey": "varcast/robots/kettle",
+      "bikeKey": "varcast/bikes/orbit",
+      "split": "test_both"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "rows": 64,
+  "riders": 128,
+  "combinations": 8192,
+  "bands": [
+    15,
+    5,
+    6,
+    7,
+    14,
+    11,
+    9,
+    2
+  ],
+  "minVisible192": [
+    412,
+    337,
+    274,
+    218,
+    144,
+    89,
+    23,
+    4
+  ],
+  "minFullyVisible96": [
+    63,
+    51,
+    44,
+    29,
+    20,
+    12,
+    3,
+    0
+  ],
+  "motionSelection": "00946e72ab1ecd317b12894e78ec68574431b71c44e1ca8d840dbad51b1de949",
+  "birdSources": {
+    "ink.py": "ef2d8f7c51be6621947685de77cedf5220478ac1bd5860dac2a536a23a5ac611",
+    "water.py": "ffda36dcf774b7803a1991bc9346c3aa7ecd7608ad914318b5063f88bddcb6ba"
+  },
+  "full96misses": 4,
+  "full192misses": 0,
+  "skyRowsWithHiddenBand96": [
+    82,
+    84,
+    90,
+    92
+  ],
+  "skyRowsWithHiddenBand192": []
+}

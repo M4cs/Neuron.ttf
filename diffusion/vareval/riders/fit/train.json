@@ -1,0 +1,50 @@
+{
+  "split": "ba5e28613676fe5259c518b39597cd51fb31a4b6346bd30e95f83f5baf0d55e7",
+  "weights": "ac1d6169ce86ecbd45b76a000f53774a85a31d643f2495f85b69171a7402be4e",
+  "seed": 18191,
+  "torch": "2.9.1+cpu",
+  "device": "cpu",
+  "threads": 1,
+  "steps": 750,
+  "detectorParams": 11598,
+  "sourceImages": 288,
+  "recognitionSamples": 576,
+  "patches": 2880,
+  "history": [
+    {
+      "step": 1,
+      "crossEntropy": 1.6767704486846924,
+      "heatLoss": 0.7232333421707153
+    },
+    {
+      "step": 125,
+      "crossEntropy": 1.0922777652740479,
+      "heatLoss": 0.0702914297580719
+    },
+    {
+      "step": 250,
+      "crossEntropy": 0.5158579349517822,
+      "heatLoss": 0.006727706175297499
+    },
+    {
+      "step": 375,
+      "crossEntropy": 0.251526415348053,
+      "heatLoss": 0.015565518289804459
+    },
+    {
+      "step": 500,
+      "crossEntropy": 0.3283621072769165,
+      "heatLoss": 0.00831567868590355
+    },
+    {
+      "step": 625,
+      "crossEntropy": 0.36844274401664734,
+      "heatLoss": 0.021559644490480423
+    },
+    {
+      "step": 750,
+      "crossEntropy": 0.1842603087425232,
+      "heatLoss": 0.020813841372728348
+    }
+  ]
+}

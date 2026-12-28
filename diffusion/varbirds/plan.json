@@ -1,0 +1,364 @@
+{
+  "name": "Varbirds",
+  "version": 1,
+  "size": [
+    192,
+    128
+  ],
+  "scale": 2,
+  "face": [
+    48,
+    24
+  ],
+  "neck": [
+    48,
+    33
+  ],
+  "radius": 11,
+  "facing": "left",
+  "clear": 16,
+  "palette": [
+    [23, 20, 38],
+    [56, 50, 81],
+    [116, 73, 151],
+    [187, 131, 217],
+    [119, 56, 70],
+    [222, 87, 72],
+    [255, 150, 84],
+    [255, 210, 119],
+    [255, 241, 201],
+    [23, 75, 99],
+    [37, 138, 150],
+    [99, 206, 191],
+    [182, 231, 219],
+    [82, 132, 78],
+    [178, 207, 95],
+    [250, 148, 171]
+  ],
+  "groups": [
+    {
+      "noun": "pelican",
+      "legacyId": 771,
+      "sourceId": 1375,
+      "layouts": [
+        {
+          "name": "Harbor elder",
+          "source": "varbirds/pelican/0",
+          "split": "train"
+        },
+        {
+          "name": "Rose pouched",
+          "source": "varbirds/pelican/1",
+          "split": "train"
+        },
+        {
+          "name": "Crested voyager",
+          "source": "varbirds/pelican/2",
+          "split": "train"
+        },
+        {
+          "name": "Brown fisher",
+          "source": "varbirds/pelican/3",
+          "split": "test_design"
+        }
+      ]
+    },
+    {
+      "noun": "duck",
+      "legacyId": 92,
+      "sourceId": 123,
+      "layouts": [
+        {
+          "name": "Mallard",
+          "source": "varbirds/duck/0",
+          "split": "train"
+        },
+        {
+          "name": "Buttercup",
+          "source": "varbirds/duck/1",
+          "split": "train"
+        },
+        {
+          "name": "Mandarin",
+          "source": "varbirds/duck/2",
+          "split": "train"
+        },
+        {
+          "name": "White buff",
+          "source": "varbirds/duck/3",
+          "split": "test_design"
+        }
+      ]
+    },
+    {
+      "noun": "seagull",
+      "legacyId": 772,
+      "sourceId": 1376,
+      "layouts": [
+        {
+          "name": "Breakwater",
+          "source": "varbirds/seagull/0",
+          "split": "train"
+        },
+        {
+          "name": "Black hood",
+          "source": "varbirds/seagull/1",
+          "split": "train"
+        },
+        {
+          "name": "Storm crest",
+          "source": "varbirds/seagull/2",
+          "split": "train"
+        },
+        {
+          "name": "Tidewatch",
+          "source": "varbirds/seagull/3",
+          "split": "test_design"
+        }
+      ]
+    },
+    {
+      "noun": "eagle",
+      "legacyId": 93,
+      "sourceId": 124,
+      "layouts": [
+        {
+          "name": "White crown",
+          "source": "varbirds/eagle/0",
+          "split": "train"
+        },
+        {
+          "name": "Gold mantle",
+          "source": "varbirds/eagle/1",
+          "split": "train"
+        },
+        {
+          "name": "Harpy crest",
+          "source": "varbirds/eagle/2",
+          "split": "train"
+        },
+        {
+          "name": "Sea eagle",
+          "source": "varbirds/eagle/3",
+          "split": "test_design"
+        }
+      ]
+    },
+    {
+      "noun": "parrot",
+      "legacyId": 145,
+      "sourceId": 180,
+      "layouts": [
+        {
+          "name": "Scarlet macaw",
+          "source": "varbirds/parrot/0",
+          "split": "train"
+        },
+        {
+          "name": "Budgie",
+          "source": "varbirds/parrot/1",
+          "split": "train"
+        },
+        {
+          "name": "Sulphur crest",
+          "source": "varbirds/parrot/2",
+          "split": "train"
+        },
+        {
+          "name": "Amazon",
+          "source": "varbirds/parrot/3",
+          "split": "test_design"
+        }
+      ]
+    },
+    {
+      "noun": "toucan",
+      "legacyId": 600,
+      "sourceId": 1169,
+      "layouts": [
+        {
+          "name": "Toco",
+          "source": "varbirds/toucan/0",
+          "split": "train"
+        },
+        {
+          "name": "Keel bill",
+          "source": "varbirds/toucan/1",
+          "split": "train"
+        },
+        {
+          "name": "Emerald",
+          "source": "varbirds/toucan/2",
+          "split": "train"
+        },
+        {
+          "name": "Chestnut",
+          "source": "varbirds/toucan/3",
+          "split": "test_design"
+        }
+      ]
+    },
+    {
+      "noun": "puffin",
+      "legacyId": 601,
+      "sourceId": 1170,
+      "layouts": [
+        {
+          "name": "North cliff",
+          "source": "varbirds/puffin/0",
+          "split": "train"
+        },
+        {
+          "name": "Puffling",
+          "source": "varbirds/puffin/1",
+          "split": "train"
+        },
+        {
+          "name": "Tufted",
+          "source": "varbirds/puffin/2",
+          "split": "train"
+        },
+        {
+          "name": "Horned",
+          "source": "varbirds/puffin/3",
+          "split": "test_design"
+        }
+      ]
+    },
+    {
+      "noun": "owl",
+      "legacyId": 141,
+      "sourceId": 176,
+      "layouts": [
+        {
+          "name": "Horned",
+          "source": "varbirds/owl/0",
+          "split": "train"
+        },
+        {
+          "name": "Snowy",
+          "source": "varbirds/owl/1",
+          "split": "train"
+        },
+        {
+          "name": "Scops",
+          "source": "varbirds/owl/2",
+          "split": "train"
+        },
+        {
+          "name": "Barn",
+          "source": "varbirds/owl/3",
+          "split": "test_design"
+        }
+      ]
+    },
+    {
+      "noun": "cardinal",
+      "legacyId": 597,
+      "sourceId": 1166,
+      "layouts": [
+        {
+          "name": "Vermilion",
+          "source": "varbirds/cardinal/0",
+          "split": "train"
+        },
+        {
+          "name": "Rose",
+          "source": "varbirds/cardinal/1",
+          "split": "train"
+        },
+        {
+          "name": "Long crest",
+          "source": "varbirds/cardinal/2",
+          "split": "train"
+        },
+        {
+          "name": "Dusk",
+          "source": "varbirds/cardinal/3",
+          "split": "test_design"
+        }
+      ]
+    },
+    {
+      "noun": "raven",
+      "legacyId": 599,
+      "sourceId": 1168,
+      "layouts": [
+        {
+          "name": "Midnight",
+          "source": "varbirds/raven/0",
+          "split": "train"
+        },
+        {
+          "name": "Indigo",
+          "source": "varbirds/raven/1",
+          "split": "train"
+        },
+        {
+          "name": "Ruffled",
+          "source": "varbirds/raven/2",
+          "split": "train"
+        },
+        {
+          "name": "Pied",
+          "source": "varbirds/raven/3",
+          "split": "test_design"
+        }
+      ]
+    },
+    {
+      "noun": "kingfisher",
+      "legacyId": 768,
+      "sourceId": 1372,
+      "layouts": [
+        {
+          "name": "River jewel",
+          "source": "varbirds/kingfisher/0",
+          "split": "train"
+        },
+        {
+          "name": "Belted",
+          "source": "varbirds/kingfisher/1",
+          "split": "train"
+        },
+        {
+          "name": "Oriental",
+          "source": "varbirds/kingfisher/2",
+          "split": "train"
+        },
+        {
+          "name": "Pied",
+          "source": "varbirds/kingfisher/3",
+          "split": "test_design"
+        }
+      ]
+    },
+    {
+      "noun": "penguin",
+      "legacyId": 147,
+      "sourceId": 183,
+      "layouts": [
+        {
+          "name": "Emperor",
+          "source": "varbirds/penguin/0",
+          "split": "train"
+        },
+        {
+          "name": "Chick",
+          "source": "varbirds/penguin/1",
+          "split": "train"
+        },
+        {
+          "name": "Rockhopper",
+          "source": "varbirds/penguin/2",
+          "split": "train"
+        },
+        {
+          "name": "Gentoo",
+          "source": "varbirds/penguin/3",
+          "split": "test_design"
+        }
+      ]
+    }
+  ]
+}

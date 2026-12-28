@@ -76,6 +76,7 @@ class Sampler:
                 from overgrammar import select
                 i,j=select(grammar,subj,place,value)
                 a=self.actors[i];b=self.worlds[j]
+                if "dyes" in grammar:a=self.parse.flex.recolor(phrase,a,i)
             else:
                 a=self.actors[16*subj+value%16]
                 b=self.worlds[4*place+int(value%16>=10)+2*(value//16)]

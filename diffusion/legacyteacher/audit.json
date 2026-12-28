@@ -1,0 +1,499 @@
+{
+  "counts": {
+    "ground": 459,
+    "sky": 65,
+    "table": 490,
+    "water": 77
+  },
+  "duplicates": {
+    "decoded": {
+      "collisions": 0,
+      "crossSplit": 0,
+      "distinct": 1091,
+      "groups": []
+    },
+    "disjointHeldMasks": {
+      "count": 160,
+      "exact": 0.9938547770182292,
+      "ink": 0.9802591376239727,
+      "iou": 1.0
+    },
+    "foreground": {
+      "collisions": 0,
+      "crossSplit": 0,
+      "distinct": 1091,
+      "groups": []
+    },
+    "grid": {
+      "collisions": 0,
+      "crossSplit": 0,
+      "distinct": 1091,
+      "groups": []
+    },
+    "matte": {
+      "collisions": 15,
+      "crossSplit": 5,
+      "distinct": 1055,
+      "groups": [
+        [
+          "soccer-ball",
+          "softball",
+          "sushi-roll",
+          "magic-orb"
+        ],
+        [
+          "blue-book",
+          "closed-book",
+          "green-book",
+          "notebook"
+        ],
+        [
+          "first-quarter-moon",
+          "full-moon",
+          "last-quarter-moon",
+          "new-moon",
+          "waning-crescent-moon",
+          "waning-gibbous-moon",
+          "waxing-crescent-moon"
+        ],
+        [
+          "siamese-cat",
+          "calico-cat",
+          "tabby-cat",
+          "tuxedo-cat"
+        ],
+        [
+          "panther",
+          "cheetah",
+          "lioness"
+        ],
+        [
+          "blue-tang",
+          "bass",
+          "tuna",
+          "carp",
+          "whale-shark"
+        ],
+        [
+          "apple-tree",
+          "jacaranda"
+        ],
+        [
+          "school-bus",
+          "van"
+        ],
+        [
+          "neptune",
+          "mercury-planet",
+          "orange-slice",
+          "grapefruit",
+          "cantaloupe",
+          "honeydew"
+        ],
+        [
+          "europa",
+          "lemon-slice"
+        ],
+        [
+          "shiitake",
+          "morel"
+        ],
+        [
+          "radish",
+          "turnip",
+          "beetroot"
+        ],
+        [
+          "omelette",
+          "bacon-and-eggs",
+          "ravioli"
+        ],
+        [
+          "tortellini",
+          "spaghetti-and-meatballs"
+        ],
+        [
+          "orange-juice",
+          "iced-tea"
+        ]
+      ]
+    },
+    "motifs": {
+      "active": 1024,
+      "emptyIDFraction": 0.6664840646959975,
+      "mattePosterior": 1.0,
+      "meanPosterior": 0.9950599063390151
+    }
+  },
+  "lineage": {
+    "counts": {
+      "Fluent": 550,
+      "Studio": 541
+    },
+    "notices": {
+      "Fluent-LICENSE.txt": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+      "WordNet-LICENSE.txt": "7731175a77952e259390b496fab905e57118b8d19ad3a8383c67eee724ff443f"
+    },
+    "rows": "d8017a1512105e50f91e93717a7d088e5b59d8eef49c321cdc9a6a8d2465dc06",
+    "sha": {
+      "atlas/data/iconify-json-fluent-emoji-flat-1.2.6.tgz": "7d064769dee690815f823bc5bcc511d957198caf9f5edd8dd9c1aa48a6aeb175",
+      "atlas/data/wordnet.zip": "cbda5ea6eef7f36a97a43d4a75f85e07fccbb4f23657d27b4ccbc93e2646ab59",
+      "atlas/out/vocab.json": "0fbebfc0894b6821ef398e649cc141a000d8c72f5205471e2de5dd79fd7329a1",
+      "expand/SOURCES.md": "f0640b3746cf40e881c238034d1766e684e98a5f30ff256dadeda8a99f58afba",
+      "expand/out/extra84.json": "e1e69ae128ac9995166c43a00f5e14240318e4048ba6de185a827e3879a09267",
+      "expand/out/inventory.json": "ffc4da142fbe45d62987e8d9b9d5931f49ff922e03e5040a7f20e83eac03eab8",
+      "hd/out/Neuron.ttf": "694caef4bce2302db2f5ba7f345369701769e0cee9dbbd4455a2456893208ddb",
+      "hd/out/Parser.ttf": "d43fef8f6e10f6abcc8bc02a4c46d85e2c05f07726d81a5e8c4462c3a73cff07",
+      "hd/out/scenes.json": "bc3e7fc2f43cf57e6e6b595db3026257d32fdc652d7926631321283d3e88dc8c",
+      "hd/out/subjects.json": "8365fab17bc325d0241fa83cc41e5fb446ee85a5573f1cfc0df0e0751595b6af",
+      "hd/out/vocab.json": "bba691f9e03b2dcbb6e9c0dbed0b5c9ab479007085261dbaa8ab6777a8fecd3b",
+      "ultra/corpus/shapes.json": "d628ed64f9d6cc129178d98db3e3328021c1f333ce0a521a0c6c1314c58eece5"
+    }
+  },
+  "parser": {
+    "failureDigest": "52ce8501927b3f0e234c9301c7cba0d10bf0ca18ba9016758cf05a6bcb5a49d8",
+    "rows": {
+      "blue | by the harbor": {
+        "color": 3,
+        "exact": 1163,
+        "extra": 1,
+        "failed": 3,
+        "layout": 1,
+        "object": 3,
+        "total": 1166
+      },
+      "blue | by the lake at sunrise": {
+        "color": 3,
+        "exact": 1163,
+        "extra": 1,
+        "failed": 3,
+        "layout": 1,
+        "object": 3,
+        "total": 1166
+      },
+      "blue | in a forest at night": {
+        "color": 3,
+        "extra": 1,
+        "failed": 1166,
+        "layout": 1,
+        "light": 1166,
+        "object": 3,
+        "scene": 1166,
+        "total": 1166
+      },
+      "blue | in space": {
+        "color": 3,
+        "exact": 1163,
+        "extra": 1,
+        "failed": 3,
+        "layout": 1,
+        "object": 3,
+        "total": 1166
+      },
+      "blue | in the city at sunset": {
+        "color": 3,
+        "exact": 1163,
+        "extra": 1,
+        "failed": 3,
+        "layout": 1,
+        "object": 3,
+        "total": 1166
+      },
+      "blue | in the mountains": {
+        "color": 3,
+        "exact": 1163,
+        "extra": 1,
+        "failed": 3,
+        "layout": 1,
+        "object": 3,
+        "total": 1166
+      },
+      "blue | in the ocean": {
+        "color": 3,
+        "exact": 1163,
+        "extra": 1,
+        "failed": 3,
+        "layout": 1,
+        "object": 3,
+        "total": 1166
+      },
+      "blue | underwater": {
+        "color": 3,
+        "exact": 1163,
+        "extra": 1,
+        "failed": 3,
+        "layout": 1,
+        "object": 3,
+        "total": 1166
+      },
+      "default | by the harbor": {
+        "exact": 1162,
+        "extra": 3,
+        "failed": 4,
+        "layout": 3,
+        "object": 4,
+        "total": 1166
+      },
+      "default | by the lake at sunrise": {
+        "exact": 1162,
+        "extra": 3,
+        "failed": 4,
+        "layout": 3,
+        "object": 4,
+        "total": 1166
+      },
+      "default | in a forest at night": {
+        "extra": 3,
+        "failed": 1166,
+        "layout": 3,
+        "light": 1166,
+        "object": 4,
+        "scene": 1166,
+        "total": 1166
+      },
+      "default | in space": {
+        "exact": 1162,
+        "extra": 3,
+        "failed": 4,
+        "layout": 3,
+        "object": 4,
+        "total": 1166
+      },
+      "default | in the city at sunset": {
+        "exact": 1162,
+        "extra": 3,
+        "failed": 4,
+        "layout": 3,
+        "object": 4,
+        "total": 1166
+      },
+      "default | in the mountains": {
+        "exact": 1162,
+        "extra": 3,
+        "failed": 4,
+        "layout": 3,
+        "object": 4,
+        "total": 1166
+      },
+      "default | in the ocean": {
+        "exact": 1162,
+        "extra": 3,
+        "failed": 4,
+        "layout": 3,
+        "object": 4,
+        "total": 1166
+      },
+      "default | underwater": {
+        "exact": 1162,
+        "extra": 3,
+        "failed": 4,
+        "layout": 3,
+        "object": 4,
+        "total": 1166
+      }
+    },
+    "total": {
+      "color": 24,
+      "exact": 16275,
+      "extra": 32,
+      "failed": 2381,
+      "layout": 32,
+      "light": 2332,
+      "object": 56,
+      "scene": 2332,
+      "total": 18656
+    }
+  },
+  "quantization": {
+    "decodedColors": {
+      "3": 10,
+      "4": 45,
+      "5": 108,
+      "6": 133,
+      "7": 138,
+      "8": 166,
+      "9": 133,
+      "10": 132,
+      "11": 101,
+      "12": 56,
+      "13": 39,
+      "14": 20,
+      "15": 8,
+      "16": 2
+    },
+    "inkColors": {
+      "2": 1,
+      "3": 22,
+      "4": 70,
+      "5": 267,
+      "6": 385,
+      "7": 273,
+      "8": 73
+    },
+    "meanOKLab": 0.07186500918726675,
+    "rawSlots": {
+      "5": 3,
+      "6": 6,
+      "7": 20,
+      "8": 1062
+    },
+    "uniqueMasks": {
+      "1": 53,
+      "2": 149,
+      "3": 231,
+      "4": 244,
+      "5": 192,
+      "6": 110,
+      "7": 72,
+      "8": 29,
+      "9": 8,
+      "10": 3
+    },
+    "uniqueRemappedSeeds": {
+      "1": 13,
+      "2": 54,
+      "3": 165,
+      "4": 221,
+      "5": 232,
+      "6": 174,
+      "7": 113,
+      "8": 66,
+      "9": 34,
+      "10": 19
+    },
+    "uniqueSeeds": {
+      "1": 13,
+      "2": 52,
+      "3": 154,
+      "4": 215,
+      "5": 237,
+      "6": 177,
+      "7": 113,
+      "8": 70,
+      "9": 40,
+      "10": 20
+    },
+    "worst10": [
+      {
+        "decodedColors": 10,
+        "id": 28,
+        "inkAgreement": 0.8738170347003155,
+        "inkColors": 6,
+        "meanOKLab": 0.09843205679123042,
+        "name": "knot",
+        "rawSlots": 8,
+        "uniqueMasks": 8,
+        "uniqueRemappedSeeds": 10,
+        "uniqueSeeds": 10
+      },
+      {
+        "decodedColors": 11,
+        "id": 910,
+        "inkAgreement": 0.89272030651341,
+        "inkColors": 7,
+        "meanOKLab": 0.05728080240660197,
+        "name": "lime-slice",
+        "rawSlots": 8,
+        "uniqueMasks": 6,
+        "uniqueRemappedSeeds": 9,
+        "uniqueSeeds": 9
+      },
+      {
+        "decodedColors": 15,
+        "id": 190,
+        "inkAgreement": 0.8941176470588236,
+        "inkColors": 7,
+        "meanOKLab": 0.08878980118821655,
+        "name": "zebra",
+        "rawSlots": 8,
+        "uniqueMasks": 3,
+        "uniqueRemappedSeeds": 3,
+        "uniqueSeeds": 3
+      },
+      {
+        "decodedColors": 14,
+        "id": 472,
+        "inkAgreement": 0.9064856711915535,
+        "inkColors": 7,
+        "meanOKLab": 0.07451206247945687,
+        "name": "ferris-wheel",
+        "rawSlots": 8,
+        "uniqueMasks": 10,
+        "uniqueRemappedSeeds": 10,
+        "uniqueSeeds": 10
+      },
+      {
+        "decodedColors": 12,
+        "id": 784,
+        "inkAgreement": 0.9153846153846154,
+        "inkColors": 7,
+        "meanOKLab": 0.048143846911368346,
+        "name": "memory-stick",
+        "rawSlots": 8,
+        "uniqueMasks": 4,
+        "uniqueRemappedSeeds": 5,
+        "uniqueSeeds": 5
+      },
+      {
+        "decodedColors": 10,
+        "id": 811,
+        "inkAgreement": 0.9212707182320442,
+        "inkColors": 8,
+        "meanOKLab": 0.047176148982514016,
+        "name": "harmonica",
+        "rawSlots": 8,
+        "uniqueMasks": 6,
+        "uniqueRemappedSeeds": 7,
+        "uniqueSeeds": 7
+      },
+      {
+        "decodedColors": 8,
+        "id": 295,
+        "inkAgreement": 0.923626619026351,
+        "inkColors": 6,
+        "meanOKLab": 0.11167618037226865,
+        "name": "squid",
+        "rawSlots": 8,
+        "uniqueMasks": 9,
+        "uniqueRemappedSeeds": 9,
+        "uniqueSeeds": 9
+      },
+      {
+        "decodedColors": 15,
+        "id": 582,
+        "inkAgreement": 0.9249757986447241,
+        "inkColors": 6,
+        "meanOKLab": 0.05233198500898954,
+        "name": "calico-cat",
+        "rawSlots": 8,
+        "uniqueMasks": 3,
+        "uniqueRemappedSeeds": 7,
+        "uniqueSeeds": 9
+      },
+      {
+        "decodedColors": 11,
+        "id": 614,
+        "inkAgreement": 0.92643391521197,
+        "inkColors": 8,
+        "meanOKLab": 0.050555214458063324,
+        "name": "dandelion",
+        "rawSlots": 8,
+        "uniqueMasks": 5,
+        "uniqueRemappedSeeds": 10,
+        "uniqueSeeds": 10
+      },
+      {
+        "decodedColors": 13,
+        "id": 810,
+        "inkAgreement": 0.9359296482412061,
+        "inkColors": 7,
+        "meanOKLab": 0.03588755010398735,
+        "name": "clarinet",
+        "rawSlots": 8,
+        "uniqueMasks": 6,
+        "uniqueRemappedSeeds": 8,
+        "uniqueSeeds": 8
+      }
+    ]
+  }
+}

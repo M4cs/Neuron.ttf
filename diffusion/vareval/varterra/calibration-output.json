@@ -1,0 +1,291 @@
+[
+  {
+    "abstain": false,
+    "detail": [
+      "a green toad driving a car",
+      "in the city at sunset"
+    ],
+    "place": "city",
+    "subjects": [
+      "toad",
+      "car"
+    ],
+    "text": "I want a lime green toad steering a shiny car in the city.",
+    "verb": "driving"
+  },
+  {
+    "abstain": false,
+    "detail": [
+      "a blue rabbit riding a motorbike",
+      "through the mountains at sunset"
+    ],
+    "place": "mountains",
+    "subjects": [
+      "rabbit",
+      "motorcycle"
+    ],
+    "text": "Bunny on a motorbike with the mountain range behind her",
+    "verb": "riding"
+  },
+  {
+    "abstain": false,
+    "detail": [
+      "a silver robot fishing",
+      "beside a city canal at sunset"
+    ],
+    "place": "canal",
+    "subjects": [
+      "robot"
+    ],
+    "text": "Robot. Fishing. Canal. Sunset.",
+    "verb": "fishing"
+  },
+  {
+    "abstain": false,
+    "detail": [
+      "a red panda eating noodles",
+      "through tokyo at night"
+    ],
+    "place": null,
+    "subjects": [
+      "red panda",
+      "steaming bowl"
+    ],
+    "text": "red panda eating a bowl of noodles",
+    "verb": "eating"
+  },
+  {
+    "abstain": false,
+    "detail": [
+      "a blue owl flying",
+      "by a rainy harbor at sunset"
+    ],
+    "place": "rainy harbor",
+    "subjects": [
+      "owl"
+    ],
+    "text": "An owl in flight above a rainy harbor",
+    "verb": "flying"
+  },
+  {
+    "abstain": false,
+    "detail": [
+      "a purple wizard pouring coffee into a cup",
+      "in the city at night"
+    ],
+    "place": null,
+    "subjects": [
+      "wizard",
+      "coffee"
+    ],
+    "text": "Wizard pouring coffee into a plain cup.",
+    "verb": "pouring"
+  },
+  {
+    "abstain": false,
+    "detail": [
+      "a blue cat reading a book",
+      "by a cherry pond at sunset"
+    ],
+    "place": null,
+    "subjects": [
+      "cat",
+      "open book"
+    ],
+    "text": "show me a kitten reading a very big book",
+    "verb": "reading"
+  },
+  {
+    "abstain": false,
+    "detail": [
+      "a red fox playing guitar",
+      "by the sea cliffs at sunset"
+    ],
+    "place": "sea cliffs",
+    "subjects": [
+      "fox",
+      "guitar"
+    ],
+    "text": "fox playing a guitar, tall sea cliffs",
+    "verb": "playing guitar"
+  },
+  {
+    "abstain": false,
+    "detail": [
+      "a blue cat playing the piano",
+      "in a quiet harbor at dawn"
+    ],
+    "place": null,
+    "subjects": [
+      "cat",
+      "piano"
+    ],
+    "text": "Draw a cat playing a piano.",
+    "verb": "playing keys"
+  },
+  {
+    "abstain": false,
+    "detail": [
+      "a silver robot holding a glowing crystal",
+      "beneath a cherry blossom tree at night"
+    ],
+    "place": null,
+    "subjects": [
+      "robot",
+      "crystal"
+    ],
+    "text": "a robot holding a crystal",
+    "verb": "holding"
+  },
+  {
+    "abstain": false,
+    "detail": [
+      "a purple wizard painting a landscape",
+      "beside a pine forest lake on a sunny day"
+    ],
+    "place": null,
+    "subjects": [
+      "wizard"
+    ],
+    "text": "The wizard paints a portrait of a frog.",
+    "verb": "painting"
+  },
+  {
+    "abstain": false,
+    "detail": [
+      "a sunflower",
+      "through the mountains at sunset"
+    ],
+    "place": null,
+    "subjects": [
+      "sunflower"
+    ],
+    "text": "a sunflower to the left of a red mailbox",
+    "verb": null
+  },
+  {
+    "abstain": false,
+    "detail": [
+      "a dog",
+      "through the mountains at sunset"
+    ],
+    "place": null,
+    "subjects": [
+      "dog"
+    ],
+    "text": "the puppy is chasing a duck",
+    "verb": null
+  },
+  {
+    "abstain": false,
+    "detail": [
+      "a mug",
+      "in a quiet harbor at dawn"
+    ],
+    "place": null,
+    "subjects": [
+      "mug"
+    ],
+    "text": "just a blue kitchen mug",
+    "verb": null
+  },
+  {
+    "abstain": false,
+    "detail": [
+      "a jellyfish",
+      "by the sea cliffs in daylight"
+    ],
+    "place": null,
+    "subjects": [
+      "jellyfish"
+    ],
+    "text": "What would a jellyfish look like here?",
+    "verb": null
+  },
+  {
+    "abstain": false,
+    "detail": [
+      "a blue toad driving a car",
+      "through the mountains at sunset"
+    ],
+    "place": null,
+    "subjects": [
+      "toad",
+      "car"
+    ],
+    "text": "A toad dirving a car",
+    "verb": "driving"
+  },
+  {
+    "abstain": false,
+    "detail": [
+      "a piano",
+      "in a quiet harbor at sunset"
+    ],
+    "place": "harbor",
+    "subjects": [
+      "piano"
+    ],
+    "text": "A piano is played by a robot on a pier.",
+    "verb": null
+  },
+  {
+    "abstain": false,
+    "detail": [
+      "a wombat",
+      "through the mountains at sunset"
+    ],
+    "place": null,
+    "subjects": [
+      "wombat"
+    ],
+    "text": "Wombat on a skateboard in the desert",
+    "verb": null
+  },
+  {
+    "abstain": false,
+    "detail": [
+      "a driving",
+      "under the sea in daylight"
+    ],
+    "place": "underwater reef",
+    "subjects": [],
+    "text": "Give me a clean underwater coral reef scene",
+    "verb": null
+  },
+  {
+    "abstain": true,
+    "place": null,
+    "subjects": [],
+    "text": "  ",
+    "verb": null
+  },
+  {
+    "abstain": true,
+    "place": null,
+    "subjects": [],
+    "text": "Try again please.",
+    "verb": null
+  },
+  {
+    "abstain": true,
+    "place": null,
+    "subjects": [],
+    "text": "wqzqpw 111",
+    "verb": null
+  },
+  {
+    "abstain": true,
+    "place": null,
+    "subjects": [],
+    "text": "What time is it?",
+    "verb": null
+  },
+  {
+    "abstain": true,
+    "place": null,
+    "subjects": [],
+    "text": "just the concept of permission",
+    "verb": null
+  }
+]

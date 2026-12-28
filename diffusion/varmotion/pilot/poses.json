@@ -1,0 +1,2850 @@
+[
+  {
+    "id": 0,
+    "action": "snowboarding",
+    "verb": "snowboarding",
+    "design": "ridge",
+    "costume": "ridge",
+    "object": "snowboard",
+    "pose": "carve",
+    "gesture": 0,
+    "color": "blue",
+    "split": "train",
+    "radius": 11,
+    "facing": "left",
+    "source": "varmotion/ridge/snowboarding/0",
+    "face": [
+      39,
+      20
+    ],
+    "neck": [
+      39,
+      29
+    ],
+    "anchors": {
+      "farFoot": [
+        33,
+        47
+      ],
+      "farContact": [
+        33,
+        50
+      ],
+      "farKnee": [
+        36,
+        41
+      ],
+      "nearFoot": [
+        62,
+        49
+      ],
+      "nearContact": [
+        62,
+        52
+      ],
+      "nearKnee": [
+        59,
+        42
+      ],
+      "deckNose": [
+        16,
+        46
+      ],
+      "deckTail": [
+        80,
+        52
+      ],
+      "face": [
+        39,
+        20
+      ],
+      "neck": [
+        39,
+        29
+      ],
+      "hip": [
+        50,
+        38
+      ],
+      "farShoulder": [
+        36,
+        31
+      ],
+      "nearShoulder": [
+        46,
+        31
+      ],
+      "farElbow": [
+        25,
+        31
+      ],
+      "farGrip": [
+        15,
+        26
+      ],
+      "nearElbow": [
+        57,
+        30
+      ],
+      "nearGrip": [
+        71,
+        32
+      ]
+    }
+  },
+  {
+    "id": 61,
+    "action": "snowboarding",
+    "verb": "snowboarding",
+    "design": "relay",
+    "costume": "relay",
+    "object": "snowboard",
+    "pose": "air grab",
+    "gesture": 2,
+    "color": "red",
+    "split": "train",
+    "radius": 11,
+    "facing": "left",
+    "source": "varmotion/relay/snowboarding/2",
+    "face": [
+      40,
+      18
+    ],
+    "neck": [
+      40,
+      27
+    ],
+    "anchors": {
+      "farFoot": [
+        35,
+        40
+      ],
+      "farContact": [
+        35,
+        43
+      ],
+      "farKnee": [
+        37,
+        33
+      ],
+      "nearFoot": [
+        61,
+        46
+      ],
+      "nearContact": [
+        61,
+        49
+      ],
+      "nearKnee": [
+        59,
+        36
+      ],
+      "deckNose": [
+        16,
+        37
+      ],
+      "deckTail": [
+        80,
+        51
+      ],
+      "face": [
+        40,
+        18
+      ],
+      "neck": [
+        40,
+        27
+      ],
+      "hip": [
+        50,
+        34
+      ],
+      "farShoulder": [
+        37,
+        29
+      ],
+      "nearShoulder": [
+        47,
+        29
+      ],
+      "farElbow": [
+        25,
+        24
+      ],
+      "farGrip": [
+        19,
+        15
+      ],
+      "nearElbow": [
+        49,
+        39
+      ],
+      "nearGrip": [
+        42,
+        43
+      ]
+    }
+  },
+  {
+    "id": 122,
+    "action": "snowboarding",
+    "verb": "snowboarding",
+    "design": "starling",
+    "costume": "starling",
+    "object": "snowboard",
+    "pose": "sweep",
+    "gesture": 4,
+    "color": "golden",
+    "split": "train",
+    "radius": 11,
+    "facing": "left",
+    "source": "varmotion/starling/snowboarding/4",
+    "face": [
+      38,
+      23
+    ],
+    "neck": [
+      38,
+      32
+    ],
+    "anchors": {
+      "farFoot": [
+        32,
+        47
+      ],
+      "farContact": [
+        32,
+        50
+      ],
+      "farKnee": [
+        35,
+        41
+      ],
+      "nearFoot": [
+        61,
+        51
+      ],
+      "nearContact": [
+        61,
+        54
+      ],
+      "nearKnee": [
+        59,
+        43
+      ],
+      "deckNose": [
+        16,
+        46
+      ],
+      "deckTail": [
+        80,
+        54
+      ],
+      "face": [
+        38,
+        23
+      ],
+      "neck": [
+        38,
+        32
+      ],
+      "hip": [
+        50,
+        40
+      ],
+      "farShoulder": [
+        35,
+        34
+      ],
+      "nearShoulder": [
+        45,
+        34
+      ],
+      "farElbow": [
+        25,
+        36
+      ],
+      "farGrip": [
+        22,
+        45
+      ],
+      "nearElbow": [
+        55,
+        26
+      ],
+      "nearGrip": [
+        66,
+        18
+      ]
+    }
+  },
+  {
+    "id": 183,
+    "action": "snowboarding",
+    "verb": "snowboarding",
+    "design": "orbit",
+    "costume": "orbit",
+    "object": "snowboard",
+    "pose": "tail lift",
+    "gesture": 6,
+    "color": "purple",
+    "split": "test_both",
+    "radius": 11,
+    "facing": "left",
+    "source": "varmotion/orbit/snowboarding/6",
+    "face": [
+      42,
+      16
+    ],
+    "neck": [
+      42,
+      25
+    ],
+    "anchors": {
+      "farFoot": [
+        34,
+        49
+      ],
+      "farContact": [
+        34,
+        52
+      ],
+      "farKnee": [
+        38,
+        40
+      ],
+      "nearFoot": [
+        62,
+        42
+      ],
+      "nearContact": [
+        62,
+        45
+      ],
+      "nearKnee": [
+        61,
+        36
+      ],
+      "deckNose": [
+        16,
+        54
+      ],
+      "deckTail": [
+        80,
+        38
+      ],
+      "face": [
+        42,
+        16
+      ],
+      "neck": [
+        42,
+        25
+      ],
+      "hip": [
+        54,
+        34
+      ],
+      "farShoulder": [
+        39,
+        27
+      ],
+      "nearShoulder": [
+        49,
+        27
+      ],
+      "farElbow": [
+        26,
+        22
+      ],
+      "farGrip": [
+        16,
+        18
+      ],
+      "nearElbow": [
+        63,
+        33
+      ],
+      "nearGrip": [
+        67,
+        41
+      ]
+    }
+  },
+  {
+    "id": 199,
+    "action": "skateboarding",
+    "verb": "skateboarding",
+    "design": "ridge",
+    "costume": "ridge",
+    "object": "skateboard",
+    "pose": "ollie",
+    "gesture": 1,
+    "color": "red",
+    "split": "train",
+    "radius": 11,
+    "facing": "left",
+    "source": "varmotion/ridge/skateboarding/1",
+    "face": [
+      40,
+      17
+    ],
+    "neck": [
+      40,
+      26
+    ],
+    "anchors": {
+      "farFoot": [
+        33,
+        39
+      ],
+      "farContact": [
+        33,
+        42
+      ],
+      "farKnee": [
+        36,
+        34
+      ],
+      "nearFoot": [
+        62,
+        45
+      ],
+      "nearContact": [
+        62,
+        48
+      ],
+      "nearKnee": [
+        60,
+        37
+      ],
+      "deckNose": [
+        22,
+        37
+      ],
+      "deckTail": [
+        74,
+        49
+      ],
+      "frontAxle": [
+        32,
+        46
+      ],
+      "rearAxle": [
+        64,
+        54
+      ],
+      "face": [
+        40,
+        17
+      ],
+      "neck": [
+        40,
+        26
+      ],
+      "hip": [
+        51,
+        34
+      ],
+      "farShoulder": [
+        37,
+        28
+      ],
+      "nearShoulder": [
+        47,
+        28
+      ],
+      "farElbow": [
+        24,
+        24
+      ],
+      "farGrip": [
+        16,
+        17
+      ],
+      "nearElbow": [
+        60,
+        24
+      ],
+      "nearGrip": [
+        68,
+        14
+      ]
+    }
+  },
+  {
+    "id": 260,
+    "action": "skateboarding",
+    "verb": "skateboarding",
+    "design": "relay",
+    "costume": "relay",
+    "object": "skateboard",
+    "pose": "drop",
+    "gesture": 3,
+    "color": "golden",
+    "split": "train",
+    "radius": 11,
+    "facing": "left",
+    "source": "varmotion/relay/skateboarding/3",
+    "face": [
+      38,
+      21
+    ],
+    "neck": [
+      38,
+      30
+    ],
+    "anchors": {
+      "farFoot": [
+        33,
+        48
+      ],
+      "farContact": [
+        33,
+        51
+      ],
+      "farKnee": [
+        34,
+        42
+      ],
+      "nearFoot": [
+        62,
+        44
+      ],
+      "nearContact": [
+        62,
+        47
+      ],
+      "nearKnee": [
+        58,
+        40
+      ],
+      "deckNose": [
+        22,
+        50
+      ],
+      "deckTail": [
+        74,
+        44
+      ],
+      "frontAxle": [
+        32,
+        56
+      ],
+      "rearAxle": [
+        64,
+        52
+      ],
+      "face": [
+        38,
+        21
+      ],
+      "neck": [
+        38,
+        30
+      ],
+      "hip": [
+        47,
+        39
+      ],
+      "farShoulder": [
+        35,
+        32
+      ],
+      "nearShoulder": [
+        45,
+        32
+      ],
+      "farElbow": [
+        25,
+        32
+      ],
+      "farGrip": [
+        19,
+        23
+      ],
+      "nearElbow": [
+        57,
+        31
+      ],
+      "nearGrip": [
+        70,
+        35
+      ]
+    }
+  },
+  {
+    "id": 321,
+    "action": "skateboarding",
+    "verb": "skateboarding",
+    "design": "starling",
+    "costume": "starling",
+    "object": "skateboard",
+    "pose": "pump",
+    "gesture": 5,
+    "color": "purple",
+    "split": "train",
+    "radius": 11,
+    "facing": "left",
+    "source": "varmotion/starling/skateboarding/5",
+    "face": [
+      43,
+      24
+    ],
+    "neck": [
+      43,
+      33
+    ],
+    "anchors": {
+      "farFoot": [
+        33,
+        48
+      ],
+      "farContact": [
+        33,
+        51
+      ],
+      "farKnee": [
+        37,
+        41
+      ],
+      "nearFoot": [
+        63,
+        48
+      ],
+      "nearContact": [
+        63,
+        51
+      ],
+      "nearKnee": [
+        61,
+        41
+      ],
+      "deckNose": [
+        22,
+        49
+      ],
+      "deckTail": [
+        74,
+        49
+      ],
+      "frontAxle": [
+        32,
+        56
+      ],
+      "rearAxle": [
+        64,
+        56
+      ],
+      "face": [
+        43,
+        24
+      ],
+      "neck": [
+        43,
+        33
+      ],
+      "hip": [
+        52,
+        41
+      ],
+      "farShoulder": [
+        40,
+        35
+      ],
+      "nearShoulder": [
+        50,
+        35
+      ],
+      "farElbow": [
+        29,
+        35
+      ],
+      "farGrip": [
+        26,
+        44
+      ],
+      "nearElbow": [
+        58,
+        37
+      ],
+      "nearGrip": [
+        65,
+        43
+      ]
+    }
+  },
+  {
+    "id": 382,
+    "action": "skateboarding",
+    "verb": "skateboarding",
+    "design": "orbit",
+    "costume": "orbit",
+    "object": "skateboard",
+    "pose": "low sweep",
+    "gesture": 7,
+    "color": "green",
+    "split": "test_both",
+    "radius": 11,
+    "facing": "left",
+    "source": "varmotion/orbit/skateboarding/7",
+    "face": [
+      38,
+      23
+    ],
+    "neck": [
+      38,
+      32
+    ],
+    "anchors": {
+      "farFoot": [
+        33,
+        46
+      ],
+      "farContact": [
+        33,
+        49
+      ],
+      "farKnee": [
+        36,
+        40
+      ],
+      "nearFoot": [
+        62,
+        48
+      ],
+      "nearContact": [
+        62,
+        51
+      ],
+      "nearKnee": [
+        60,
+        41
+      ],
+      "deckNose": [
+        22,
+        47
+      ],
+      "deckTail": [
+        74,
+        49
+      ],
+      "frontAxle": [
+        32,
+        54
+      ],
+      "rearAxle": [
+        64,
+        56
+      ],
+      "face": [
+        38,
+        23
+      ],
+      "neck": [
+        38,
+        32
+      ],
+      "hip": [
+        51,
+        40
+      ],
+      "farShoulder": [
+        36,
+        34
+      ],
+      "nearShoulder": [
+        46,
+        34
+      ],
+      "farElbow": [
+        26,
+        37
+      ],
+      "farGrip": [
+        21,
+        46
+      ],
+      "nearElbow": [
+        58,
+        29
+      ],
+      "nearGrip": [
+        71,
+        31
+      ]
+    }
+  },
+  {
+    "id": 398,
+    "action": "surfing",
+    "verb": "surfing",
+    "design": "ridge",
+    "costume": "ridge",
+    "object": "surfboard",
+    "pose": "lean out",
+    "gesture": 2,
+    "color": "golden",
+    "split": "train",
+    "radius": 11,
+    "facing": "left",
+    "source": "varmotion/ridge/surfing/2",
+    "face": [
+      37,
+      21
+    ],
+    "neck": [
+      37,
+      30
+    ],
+    "anchors": {
+      "farFoot": [
+        30,
+        47
+      ],
+      "farContact": [
+        30,
+        50
+      ],
+      "farKnee": [
+        33,
+        39
+      ],
+      "nearFoot": [
+        64,
+        51
+      ],
+      "nearContact": [
+        64,
+        54
+      ],
+      "nearKnee": [
+        59,
+        41
+      ],
+      "deckNose": [
+        11,
+        45
+      ],
+      "deckTail": [
+        85,
+        55
+      ],
+      "face": [
+        37,
+        21
+      ],
+      "neck": [
+        37,
+        30
+      ],
+      "hip": [
+        47,
+        38
+      ],
+      "farShoulder": [
+        34,
+        32
+      ],
+      "nearShoulder": [
+        44,
+        32
+      ],
+      "farElbow": [
+        23,
+        30
+      ],
+      "farGrip": [
+        13,
+        32
+      ],
+      "nearElbow": [
+        51,
+        21
+      ],
+      "nearGrip": [
+        61,
+        12
+      ]
+    }
+  },
+  {
+    "id": 459,
+    "action": "surfing",
+    "verb": "surfing",
+    "design": "relay",
+    "costume": "relay",
+    "object": "surfboard",
+    "pose": "barrel",
+    "gesture": 4,
+    "color": "purple",
+    "split": "train",
+    "radius": 11,
+    "facing": "left",
+    "source": "varmotion/relay/surfing/4",
+    "face": [
+      42,
+      25
+    ],
+    "neck": [
+      42,
+      34
+    ],
+    "anchors": {
+      "farFoot": [
+        32,
+        50
+      ],
+      "farContact": [
+        32,
+        53
+      ],
+      "farKnee": [
+        37,
+        43
+      ],
+      "nearFoot": [
+        64,
+        50
+      ],
+      "nearContact": [
+        64,
+        53
+      ],
+      "nearKnee": [
+        62,
+        43
+      ],
+      "deckNose": [
+        11,
+        51
+      ],
+      "deckTail": [
+        85,
+        51
+      ],
+      "face": [
+        42,
+        25
+      ],
+      "neck": [
+        42,
+        34
+      ],
+      "hip": [
+        54,
+        42
+      ],
+      "farShoulder": [
+        39,
+        36
+      ],
+      "nearShoulder": [
+        49,
+        36
+      ],
+      "farElbow": [
+        27,
+        38
+      ],
+      "farGrip": [
+        16,
+        44
+      ],
+      "nearElbow": [
+        59,
+        33
+      ],
+      "nearGrip": [
+        67,
+        26
+      ]
+    }
+  },
+  {
+    "id": 520,
+    "action": "surfing",
+    "verb": "surfing",
+    "design": "starling",
+    "costume": "starling",
+    "object": "surfboard",
+    "pose": "snap",
+    "gesture": 6,
+    "color": "green",
+    "split": "test_pose",
+    "radius": 11,
+    "facing": "left",
+    "source": "varmotion/starling/surfing/6",
+    "face": [
+      56,
+      20
+    ],
+    "neck": [
+      56,
+      29
+    ],
+    "anchors": {
+      "farFoot": [
+        31,
+        50
+      ],
+      "farContact": [
+        31,
+        53
+      ],
+      "farKnee": [
+        32,
+        42
+      ],
+      "nearFoot": [
+        64,
+        44
+      ],
+      "nearContact": [
+        64,
+        47
+      ],
+      "nearKnee": [
+        57,
+        39
+      ],
+      "deckNose": [
+        11,
+        54
+      ],
+      "deckTail": [
+        85,
+        42
+      ],
+      "face": [
+        56,
+        20
+      ],
+      "neck": [
+        56,
+        29
+      ],
+      "hip": [
+        44,
+        38
+      ],
+      "farShoulder": [
+        49,
+        31
+      ],
+      "nearShoulder": [
+        59,
+        31
+      ],
+      "farElbow": [
+        37,
+        29
+      ],
+      "farGrip": [
+        27,
+        21
+      ],
+      "nearElbow": [
+        70,
+        26
+      ],
+      "nearGrip": [
+        78,
+        16
+      ]
+    }
+  },
+  {
+    "id": 533,
+    "action": "surfing",
+    "verb": "surfing",
+    "design": "orbit",
+    "costume": "orbit",
+    "object": "surfboard",
+    "pose": "bottom turn",
+    "gesture": 0,
+    "color": "silver",
+    "split": "test_design",
+    "radius": 11,
+    "facing": "left",
+    "source": "varmotion/orbit/surfing/0",
+    "face": [
+      40,
+      21
+    ],
+    "neck": [
+      40,
+      30
+    ],
+    "anchors": {
+      "farFoot": [
+        31,
+        48
+      ],
+      "farContact": [
+        31,
+        51
+      ],
+      "farKnee": [
+        35,
+        42
+      ],
+      "nearFoot": [
+        65,
+        50
+      ],
+      "nearContact": [
+        65,
+        53
+      ],
+      "nearKnee": [
+        61,
+        43
+      ],
+      "deckNose": [
+        11,
+        48
+      ],
+      "deckTail": [
+        85,
+        52
+      ],
+      "face": [
+        40,
+        21
+      ],
+      "neck": [
+        40,
+        30
+      ],
+      "hip": [
+        50,
+        39
+      ],
+      "farShoulder": [
+        37,
+        32
+      ],
+      "nearShoulder": [
+        47,
+        32
+      ],
+      "farElbow": [
+        25,
+        32
+      ],
+      "farGrip": [
+        14,
+        26
+      ],
+      "nearElbow": [
+        58,
+        28
+      ],
+      "nearGrip": [
+        72,
+        33
+      ]
+    }
+  },
+  {
+    "id": 597,
+    "action": "dancing",
+    "verb": "dancing",
+    "design": "ridge",
+    "costume": "ridge",
+    "object": null,
+    "pose": "kick",
+    "gesture": 3,
+    "color": "purple",
+    "split": "train",
+    "radius": 11,
+    "facing": "left",
+    "source": "varmotion/ridge/dancing/3",
+    "face": [
+      53,
+      18
+    ],
+    "neck": [
+      53,
+      27
+    ],
+    "anchors": {
+      "farKnee": [
+        36,
+        38
+      ],
+      "farFoot": [
+        25,
+        32
+      ],
+      "nearKnee": [
+        54,
+        45
+      ],
+      "nearFoot": [
+        55,
+        55
+      ],
+      "face": [
+        53,
+        18
+      ],
+      "neck": [
+        53,
+        27
+      ],
+      "hip": [
+        48,
+        36
+      ],
+      "farShoulder": [
+        47,
+        29
+      ],
+      "nearShoulder": [
+        57,
+        29
+      ],
+      "farElbow": [
+        37,
+        25
+      ],
+      "farGrip": [
+        29,
+        18
+      ],
+      "nearElbow": [
+        69,
+        24
+      ],
+      "nearGrip": [
+        74,
+        15
+      ]
+    }
+  },
+  {
+    "id": 658,
+    "action": "dancing",
+    "verb": "dancing",
+    "design": "relay",
+    "costume": "relay",
+    "object": null,
+    "pose": "moon step",
+    "gesture": 5,
+    "color": "green",
+    "split": "train",
+    "radius": 11,
+    "facing": "left",
+    "source": "varmotion/relay/dancing/5",
+    "face": [
+      48,
+      20
+    ],
+    "neck": [
+      48,
+      29
+    ],
+    "anchors": {
+      "farKnee": [
+        36,
+        45
+      ],
+      "farFoot": [
+        27,
+        55
+      ],
+      "nearKnee": [
+        53,
+        46
+      ],
+      "nearFoot": [
+        63,
+        51
+      ],
+      "face": [
+        48,
+        20
+      ],
+      "neck": [
+        48,
+        29
+      ],
+      "hip": [
+        45,
+        37
+      ],
+      "farShoulder": [
+        42,
+        31
+      ],
+      "nearShoulder": [
+        52,
+        31
+      ],
+      "farElbow": [
+        32,
+        31
+      ],
+      "farGrip": [
+        32,
+        20
+      ],
+      "nearElbow": [
+        64,
+        32
+      ],
+      "nearGrip": [
+        58,
+        41
+      ]
+    }
+  },
+  {
+    "id": 719,
+    "action": "dancing",
+    "verb": "dancing",
+    "design": "starling",
+    "costume": "starling",
+    "object": null,
+    "pose": "jive",
+    "gesture": 7,
+    "color": "silver",
+    "split": "test_pose",
+    "radius": 11,
+    "facing": "left",
+    "source": "varmotion/starling/dancing/7",
+    "face": [
+      48,
+      18
+    ],
+    "neck": [
+      48,
+      27
+    ],
+    "anchors": {
+      "farKnee": [
+        37,
+        40
+      ],
+      "farFoot": [
+        37,
+        52
+      ],
+      "nearKnee": [
+        56,
+        46
+      ],
+      "nearFoot": [
+        60,
+        55
+      ],
+      "face": [
+        48,
+        18
+      ],
+      "neck": [
+        48,
+        27
+      ],
+      "hip": [
+        51,
+        36
+      ],
+      "farShoulder": [
+        44,
+        29
+      ],
+      "nearShoulder": [
+        54,
+        29
+      ],
+      "farElbow": [
+        32,
+        30
+      ],
+      "farGrip": [
+        23,
+        23
+      ],
+      "nearElbow": [
+        62,
+        20
+      ],
+      "nearGrip": [
+        66,
+        10
+      ]
+    }
+  },
+  {
+    "id": 726,
+    "action": "dancing",
+    "verb": "dancing",
+    "design": "orbit",
+    "costume": "orbit",
+    "object": null,
+    "pose": "arabesque",
+    "gesture": 1,
+    "color": "blue",
+    "split": "test_design",
+    "radius": 11,
+    "facing": "left",
+    "source": "varmotion/orbit/dancing/1",
+    "face": [
+      41,
+      19
+    ],
+    "neck": [
+      41,
+      28
+    ],
+    "anchors": {
+      "farKnee": [
+        45,
+        45
+      ],
+      "farFoot": [
+        44,
+        55
+      ],
+      "nearKnee": [
+        62,
+        40
+      ],
+      "nearFoot": [
+        73,
+        33
+      ],
+      "face": [
+        41,
+        19
+      ],
+      "neck": [
+        41,
+        28
+      ],
+      "hip": [
+        50,
+        36
+      ],
+      "farShoulder": [
+        38,
+        30
+      ],
+      "nearShoulder": [
+        48,
+        30
+      ],
+      "farElbow": [
+        26,
+        23
+      ],
+      "farGrip": [
+        19,
+        14
+      ],
+      "nearElbow": [
+        58,
+        27
+      ],
+      "nearGrip": [
+        70,
+        24
+      ]
+    }
+  },
+  {
+    "id": 796,
+    "action": "running",
+    "verb": "running",
+    "design": "ridge",
+    "costume": "ridge",
+    "object": null,
+    "pose": "sprint",
+    "gesture": 4,
+    "color": "green",
+    "split": "train",
+    "radius": 11,
+    "facing": "left",
+    "source": "varmotion/ridge/running/4",
+    "face": [
+      38,
+      20
+    ],
+    "neck": [
+      38,
+      29
+    ],
+    "anchors": {
+      "farKnee": [
+        63,
+        42
+      ],
+      "farFoot": [
+        75,
+        39
+      ],
+      "nearKnee": [
+        38,
+        42
+      ],
+      "nearFoot": [
+        29,
+        52
+      ],
+      "face": [
+        38,
+        20
+      ],
+      "neck": [
+        38,
+        29
+      ],
+      "hip": [
+        50,
+        38
+      ],
+      "farShoulder": [
+        35,
+        31
+      ],
+      "nearShoulder": [
+        45,
+        31
+      ],
+      "farElbow": [
+        28,
+        38
+      ],
+      "farGrip": [
+        22,
+        27
+      ],
+      "nearElbow": [
+        57,
+        38
+      ],
+      "nearGrip": [
+        67,
+        31
+      ]
+    }
+  },
+  {
+    "id": 857,
+    "action": "running",
+    "verb": "running",
+    "design": "relay",
+    "costume": "relay",
+    "object": null,
+    "pose": "stretch",
+    "gesture": 6,
+    "color": "silver",
+    "split": "test_pose",
+    "radius": 11,
+    "facing": "left",
+    "source": "varmotion/relay/running/6",
+    "face": [
+      41,
+      18
+    ],
+    "neck": [
+      41,
+      27
+    ],
+    "anchors": {
+      "farKnee": [
+        65,
+        42
+      ],
+      "farFoot": [
+        75,
+        34
+      ],
+      "nearKnee": [
+        47,
+        46
+      ],
+      "nearFoot": [
+        42,
+        55
+      ],
+      "face": [
+        41,
+        18
+      ],
+      "neck": [
+        41,
+        27
+      ],
+      "hip": [
+        52,
+        36
+      ],
+      "farShoulder": [
+        38,
+        29
+      ],
+      "nearShoulder": [
+        48,
+        29
+      ],
+      "farElbow": [
+        32,
+        34
+      ],
+      "farGrip": [
+        22,
+        28
+      ],
+      "nearElbow": [
+        62,
+        30
+      ],
+      "nearGrip": [
+        66,
+        39
+      ]
+    }
+  },
+  {
+    "id": 864,
+    "action": "running",
+    "verb": "running",
+    "design": "starling",
+    "costume": "starling",
+    "object": null,
+    "pose": "dash",
+    "gesture": 0,
+    "color": "blue",
+    "split": "train",
+    "radius": 11,
+    "facing": "left",
+    "source": "varmotion/starling/running/0",
+    "face": [
+      40,
+      19
+    ],
+    "neck": [
+      40,
+      28
+    ],
+    "anchors": {
+      "farKnee": [
+        41,
+        45
+      ],
+      "farFoot": [
+        34,
+        55
+      ],
+      "nearKnee": [
+        63,
+        42
+      ],
+      "nearFoot": [
+        73,
+        36
+      ],
+      "face": [
+        40,
+        19
+      ],
+      "neck": [
+        40,
+        28
+      ],
+      "hip": [
+        51,
+        37
+      ],
+      "farShoulder": [
+        37,
+        30
+      ],
+      "nearShoulder": [
+        47,
+        30
+      ],
+      "farElbow": [
+        57,
+        34
+      ],
+      "farGrip": [
+        68,
+        25
+      ],
+      "nearElbow": [
+        37,
+        39
+      ],
+      "nearGrip": [
+        27,
+        30
+      ]
+    }
+  },
+  {
+    "id": 925,
+    "action": "running",
+    "verb": "running",
+    "design": "orbit",
+    "costume": "orbit",
+    "object": null,
+    "pose": "launch",
+    "gesture": 2,
+    "color": "red",
+    "split": "test_design",
+    "radius": 11,
+    "facing": "left",
+    "source": "varmotion/orbit/running/2",
+    "face": [
+      39,
+      21
+    ],
+    "neck": [
+      39,
+      30
+    ],
+    "anchors": {
+      "farKnee": [
+        39,
+        41
+      ],
+      "farFoot": [
+        32,
+        54
+      ],
+      "nearKnee": [
+        62,
+        46
+      ],
+      "nearFoot": [
+        71,
+        55
+      ],
+      "face": [
+        39,
+        21
+      ],
+      "neck": [
+        39,
+        30
+      ],
+      "hip": [
+        50,
+        39
+      ],
+      "farShoulder": [
+        36,
+        32
+      ],
+      "nearShoulder": [
+        46,
+        32
+      ],
+      "farElbow": [
+        56,
+        24
+      ],
+      "farGrip": [
+        66,
+        18
+      ],
+      "nearElbow": [
+        32,
+        39
+      ],
+      "nearGrip": [
+        22,
+        32
+      ]
+    }
+  },
+  {
+    "id": 995,
+    "action": "jumping",
+    "verb": "jumping",
+    "design": "ridge",
+    "costume": "ridge",
+    "object": null,
+    "pose": "bound",
+    "gesture": 5,
+    "color": "silver",
+    "split": "train",
+    "radius": 11,
+    "facing": "left",
+    "source": "varmotion/ridge/jumping/5",
+    "face": [
+      42,
+      17
+    ],
+    "neck": [
+      42,
+      26
+    ],
+    "anchors": {
+      "farKnee": [
+        40,
+        38
+      ],
+      "farFoot": [
+        34,
+        49
+      ],
+      "nearKnee": [
+        62,
+        43
+      ],
+      "nearFoot": [
+        73,
+        37
+      ],
+      "face": [
+        42,
+        17
+      ],
+      "neck": [
+        42,
+        26
+      ],
+      "hip": [
+        51,
+        34
+      ],
+      "farShoulder": [
+        39,
+        28
+      ],
+      "nearShoulder": [
+        49,
+        28
+      ],
+      "farElbow": [
+        28,
+        27
+      ],
+      "farGrip": [
+        21,
+        17
+      ],
+      "nearElbow": [
+        59,
+        32
+      ],
+      "nearGrip": [
+        68,
+        24
+      ]
+    }
+  },
+  {
+    "id": 1050,
+    "action": "jumping",
+    "verb": "jumping",
+    "design": "relay",
+    "costume": "relay",
+    "object": null,
+    "pose": "leap",
+    "gesture": 7,
+    "color": "blue",
+    "split": "test_pose",
+    "radius": 11,
+    "facing": "left",
+    "source": "varmotion/relay/jumping/7",
+    "face": [
+      46,
+      17
+    ],
+    "neck": [
+      46,
+      26
+    ],
+    "anchors": {
+      "farKnee": [
+        66,
+        37
+      ],
+      "farFoot": [
+        73,
+        29
+      ],
+      "nearKnee": [
+        40,
+        38
+      ],
+      "nearFoot": [
+        29,
+        48
+      ],
+      "face": [
+        46,
+        17
+      ],
+      "neck": [
+        46,
+        26
+      ],
+      "hip": [
+        53,
+        34
+      ],
+      "farShoulder": [
+        42,
+        28
+      ],
+      "nearShoulder": [
+        52,
+        28
+      ],
+      "farElbow": [
+        27,
+        27
+      ],
+      "farGrip": [
+        17,
+        23
+      ],
+      "nearElbow": [
+        58,
+        23
+      ],
+      "nearGrip": [
+        64,
+        12
+      ]
+    }
+  },
+  {
+    "id": 1063,
+    "action": "jumping",
+    "verb": "jumping",
+    "design": "starling",
+    "costume": "starling",
+    "object": null,
+    "pose": "split leap",
+    "gesture": 1,
+    "color": "red",
+    "split": "train",
+    "radius": 11,
+    "facing": "left",
+    "source": "varmotion/starling/jumping/1",
+    "face": [
+      44,
+      16
+    ],
+    "neck": [
+      44,
+      25
+    ],
+    "anchors": {
+      "farKnee": [
+        36,
+        36
+      ],
+      "farFoot": [
+        24,
+        39
+      ],
+      "nearKnee": [
+        65,
+        38
+      ],
+      "nearFoot": [
+        77,
+        43
+      ],
+      "face": [
+        44,
+        16
+      ],
+      "neck": [
+        44,
+        25
+      ],
+      "hip": [
+        50,
+        33
+      ],
+      "farShoulder": [
+        40,
+        27
+      ],
+      "nearShoulder": [
+        50,
+        27
+      ],
+      "farElbow": [
+        27,
+        26
+      ],
+      "farGrip": [
+        17,
+        20
+      ],
+      "nearElbow": [
+        60,
+        26
+      ],
+      "nearGrip": [
+        73,
+        26
+      ]
+    }
+  },
+  {
+    "id": 1124,
+    "action": "jumping",
+    "verb": "jumping",
+    "design": "orbit",
+    "costume": "orbit",
+    "object": null,
+    "pose": "pike",
+    "gesture": 3,
+    "color": "golden",
+    "split": "test_design",
+    "radius": 11,
+    "facing": "left",
+    "source": "varmotion/orbit/jumping/3",
+    "face": [
+      44,
+      17
+    ],
+    "neck": [
+      44,
+      26
+    ],
+    "anchors": {
+      "farKnee": [
+        42,
+        38
+      ],
+      "farFoot": [
+        29,
+        38
+      ],
+      "nearKnee": [
+        46,
+        42
+      ],
+      "nearFoot": [
+        34,
+        44
+      ],
+      "face": [
+        44,
+        17
+      ],
+      "neck": [
+        44,
+        26
+      ],
+      "hip": [
+        54,
+        34
+      ],
+      "farShoulder": [
+        41,
+        28
+      ],
+      "nearShoulder": [
+        51,
+        28
+      ],
+      "farElbow": [
+        30,
+        30
+      ],
+      "farGrip": [
+        22,
+        35
+      ],
+      "nearElbow": [
+        45,
+        34
+      ],
+      "nearGrip": [
+        36,
+        37
+      ]
+    }
+  },
+  {
+    "id": 1188,
+    "action": "sleeping",
+    "verb": "sleeping",
+    "design": "ridge",
+    "costume": "ridge",
+    "object": "quilt",
+    "pose": "blanket wrap",
+    "gesture": 6,
+    "color": "blue",
+    "split": "test_pose",
+    "radius": 11,
+    "facing": "left",
+    "source": "varmotion/ridge/sleeping/6",
+    "face": [
+      29,
+      38
+    ],
+    "neck": [
+      29,
+      47
+    ],
+    "anchors": {
+      "farKnee": [
+        65,
+        43
+      ],
+      "farFoot": [
+        78,
+        43
+      ],
+      "nearKnee": [
+        62,
+        48
+      ],
+      "nearFoot": [
+        79,
+        49
+      ],
+      "pillow": [
+        29,
+        44
+      ],
+      "mattress": [
+        48,
+        55
+      ],
+      "face": [
+        29,
+        38
+      ],
+      "neck": [
+        29,
+        47
+      ],
+      "hip": [
+        55,
+        46
+      ],
+      "farShoulder": [
+        31,
+        45
+      ],
+      "nearShoulder": [
+        35,
+        49
+      ],
+      "farElbow": [
+        17,
+        48
+      ],
+      "farGrip": [
+        13,
+        43
+      ],
+      "nearElbow": [
+        40,
+        49
+      ],
+      "nearGrip": [
+        32,
+        49
+      ]
+    }
+  },
+  {
+    "id": 1201,
+    "action": "sleeping",
+    "verb": "sleeping",
+    "design": "relay",
+    "costume": "relay",
+    "object": "quilt",
+    "pose": "curled",
+    "gesture": 0,
+    "color": "red",
+    "split": "train",
+    "radius": 11,
+    "facing": "left",
+    "source": "varmotion/relay/sleeping/0",
+    "face": [
+      29,
+      35
+    ],
+    "neck": [
+      29,
+      44
+    ],
+    "anchors": {
+      "farKnee": [
+        64,
+        41
+      ],
+      "farFoot": [
+        77,
+        43
+      ],
+      "nearKnee": [
+        61,
+        46
+      ],
+      "nearFoot": [
+        78,
+        49
+      ],
+      "pillow": [
+        29,
+        41
+      ],
+      "mattress": [
+        48,
+        55
+      ],
+      "face": [
+        29,
+        35
+      ],
+      "neck": [
+        29,
+        44
+      ],
+      "hip": [
+        54,
+        44
+      ],
+      "farShoulder": [
+        31,
+        42
+      ],
+      "nearShoulder": [
+        35,
+        46
+      ],
+      "farElbow": [
+        31,
+        43
+      ],
+      "farGrip": [
+        21,
+        46
+      ],
+      "nearElbow": [
+        41,
+        49
+      ],
+      "nearGrip": [
+        31,
+        48
+      ]
+    }
+  },
+  {
+    "id": 1262,
+    "action": "sleeping",
+    "verb": "sleeping",
+    "design": "starling",
+    "costume": "starling",
+    "object": "quilt",
+    "pose": "tucked",
+    "gesture": 2,
+    "color": "golden",
+    "split": "train",
+    "radius": 11,
+    "facing": "left",
+    "source": "varmotion/starling/sleeping/2",
+    "face": [
+      31,
+      33
+    ],
+    "neck": [
+      31,
+      42
+    ],
+    "anchors": {
+      "farKnee": [
+        67,
+        39
+      ],
+      "farFoot": [
+        77,
+        45
+      ],
+      "nearKnee": [
+        64,
+        44
+      ],
+      "nearFoot": [
+        78,
+        49
+      ],
+      "pillow": [
+        31,
+        39
+      ],
+      "mattress": [
+        48,
+        55
+      ],
+      "face": [
+        31,
+        33
+      ],
+      "neck": [
+        31,
+        42
+      ],
+      "hip": [
+        57,
+        42
+      ],
+      "farShoulder": [
+        33,
+        40
+      ],
+      "nearShoulder": [
+        37,
+        44
+      ],
+      "farElbow": [
+        31,
+        46
+      ],
+      "farGrip": [
+        23,
+        45
+      ],
+      "nearElbow": [
+        47,
+        44
+      ],
+      "nearGrip": [
+        38,
+        47
+      ]
+    }
+  },
+  {
+    "id": 1323,
+    "action": "sleeping",
+    "verb": "sleeping",
+    "design": "orbit",
+    "costume": "orbit",
+    "object": "quilt",
+    "pose": "sprawl",
+    "gesture": 4,
+    "color": "purple",
+    "split": "test_design",
+    "radius": 11,
+    "facing": "left",
+    "source": "varmotion/orbit/sleeping/4",
+    "face": [
+      25,
+      36
+    ],
+    "neck": [
+      25,
+      45
+    ],
+    "anchors": {
+      "farKnee": [
+        63,
+        41
+      ],
+      "farFoot": [
+        81,
+        44
+      ],
+      "nearKnee": [
+        60,
+        46
+      ],
+      "nearFoot": [
+        82,
+        49
+      ],
+      "pillow": [
+        25,
+        42
+      ],
+      "mattress": [
+        48,
+        55
+      ],
+      "face": [
+        25,
+        36
+      ],
+      "neck": [
+        25,
+        45
+      ],
+      "hip": [
+        53,
+        44
+      ],
+      "farShoulder": [
+        27,
+        43
+      ],
+      "nearShoulder": [
+        31,
+        47
+      ],
+      "farElbow": [
+        19,
+        46
+      ],
+      "farGrip": [
+        11,
+        42
+      ],
+      "nearElbow": [
+        43,
+        48
+      ],
+      "nearGrip": [
+        34,
+        50
+      ]
+    }
+  },
+  {
+    "id": 1387,
+    "action": "cycling",
+    "verb": "cycling",
+    "design": "ridge",
+    "costume": "ridge",
+    "object": "bicycle",
+    "pose": "catch",
+    "gesture": 7,
+    "color": "red",
+    "split": "test_pose",
+    "radius": 11,
+    "facing": "left",
+    "source": "varmotion/ridge/cycling/7",
+    "face": [
+      44,
+      17
+    ],
+    "neck": [
+      44,
+      26
+    ],
+    "anchors": {
+      "frontAxle": [
+        23,
+        46
+      ],
+      "rearAxle": [
+        70,
+        46
+      ],
+      "saddle": [
+        55,
+        34
+      ],
+      "crank": [
+        49,
+        48
+      ],
+      "frontContact": [
+        23,
+        59
+      ],
+      "rearContact": [
+        70,
+        59
+      ],
+      "farPedal": [
+        42,
+        52
+      ],
+      "farFoot": [
+        43,
+        49
+      ],
+      "farKnee": [
+        37,
+        37
+      ],
+      "nearPedal": [
+        56,
+        44
+      ],
+      "nearFoot": [
+        57,
+        41
+      ],
+      "nearKnee": [
+        51,
+        33
+      ],
+      "face": [
+        44,
+        17
+      ],
+      "neck": [
+        44,
+        26
+      ],
+      "hip": [
+        55,
+        31
+      ],
+      "farShoulder": [
+        41,
+        28
+      ],
+      "nearShoulder": [
+        51,
+        28
+      ],
+      "farElbow": [
+        35,
+        31
+      ],
+      "farGrip": [
+        24,
+        28
+      ],
+      "nearElbow": [
+        43,
+        32
+      ],
+      "nearGrip": [
+        32,
+        29
+      ]
+    }
+  },
+  {
+    "id": 1400,
+    "action": "cycling",
+    "verb": "cycling",
+    "design": "relay",
+    "costume": "relay",
+    "object": "bicycle",
+    "pose": "downstroke",
+    "gesture": 1,
+    "color": "golden",
+    "split": "train",
+    "radius": 11,
+    "facing": "left",
+    "source": "varmotion/relay/cycling/1",
+    "face": [
+      41,
+      18
+    ],
+    "neck": [
+      41,
+      27
+    ],
+    "anchors": {
+      "frontAxle": [
+        23,
+        46
+      ],
+      "rearAxle": [
+        70,
+        46
+      ],
+      "saddle": [
+        55,
+        34
+      ],
+      "crank": [
+        49,
+        48
+      ],
+      "frontContact": [
+        23,
+        59
+      ],
+      "rearContact": [
+        70,
+        59
+      ],
+      "farPedal": [
+        42,
+        44
+      ],
+      "farFoot": [
+        43,
+        41
+      ],
+      "farKnee": [
+        35,
+        33
+      ],
+      "nearPedal": [
+        56,
+        52
+      ],
+      "nearFoot": [
+        57,
+        49
+      ],
+      "nearKnee": [
+        53,
+        37
+      ],
+      "face": [
+        41,
+        18
+      ],
+      "neck": [
+        41,
+        27
+      ],
+      "hip": [
+        55,
+        31
+      ],
+      "farShoulder": [
+        39,
+        29
+      ],
+      "nearShoulder": [
+        49,
+        29
+      ],
+      "farElbow": [
+        32,
+        32
+      ],
+      "farGrip": [
+        24,
+        28
+      ],
+      "nearElbow": [
+        40,
+        33
+      ],
+      "nearGrip": [
+        32,
+        29
+      ]
+    }
+  },
+  {
+    "id": 1461,
+    "action": "cycling",
+    "verb": "cycling",
+    "design": "starling",
+    "costume": "starling",
+    "object": "bicycle",
+    "pose": "return",
+    "gesture": 3,
+    "color": "purple",
+    "split": "train",
+    "radius": 11,
+    "facing": "left",
+    "source": "varmotion/starling/cycling/3",
+    "face": [
+      42,
+      17
+    ],
+    "neck": [
+      42,
+      26
+    ],
+    "anchors": {
+      "frontAxle": [
+        23,
+        46
+      ],
+      "rearAxle": [
+        70,
+        46
+      ],
+      "saddle": [
+        55,
+        34
+      ],
+      "crank": [
+        49,
+        48
+      ],
+      "frontContact": [
+        23,
+        59
+      ],
+      "rearContact": [
+        70,
+        59
+      ],
+      "farPedal": [
+        50,
+        44
+      ],
+      "farFoot": [
+        51,
+        41
+      ],
+      "farKnee": [
+        43,
+        33
+      ],
+      "nearPedal": [
+        48,
+        52
+      ],
+      "nearFoot": [
+        49,
+        49
+      ],
+      "nearKnee": [
+        45,
+        37
+      ],
+      "face": [
+        42,
+        17
+      ],
+      "neck": [
+        42,
+        26
+      ],
+      "hip": [
+        55,
+        31
+      ],
+      "farShoulder": [
+        40,
+        28
+      ],
+      "nearShoulder": [
+        50,
+        28
+      ],
+      "farElbow": [
+        33,
+        31
+      ],
+      "farGrip": [
+        24,
+        28
+      ],
+      "nearElbow": [
+        41,
+        32
+      ],
+      "nearGrip": [
+        32,
+        29
+      ]
+    }
+  },
+  {
+    "id": 1522,
+    "action": "cycling",
+    "verb": "cycling",
+    "design": "orbit",
+    "costume": "orbit",
+    "object": "bicycle",
+    "pose": "pull",
+    "gesture": 5,
+    "color": "green",
+    "split": "test_design",
+    "radius": 11,
+    "facing": "left",
+    "source": "varmotion/orbit/cycling/5",
+    "face": [
+      46,
+      19
+    ],
+    "neck": [
+      46,
+      28
+    ],
+    "anchors": {
+      "frontAxle": [
+        23,
+        46
+      ],
+      "rearAxle": [
+        70,
+        46
+      ],
+      "saddle": [
+        55,
+        34
+      ],
+      "crank": [
+        49,
+        48
+      ],
+      "frontContact": [
+        23,
+        59
+      ],
+      "rearContact": [
+        70,
+        59
+      ],
+      "farPedal": [
+        50,
+        52
+      ],
+      "farFoot": [
+        51,
+        49
+      ],
+      "farKnee": [
+        45,
+        37
+      ],
+      "nearPedal": [
+        48,
+        44
+      ],
+      "nearFoot": [
+        49,
+        41
+      ],
+      "nearKnee": [
+        43,
+        33
+      ],
+      "face": [
+        46,
+        19
+      ],
+      "neck": [
+        46,
+        28
+      ],
+      "hip": [
+        55,
+        31
+      ],
+      "farShoulder": [
+        43,
+        30
+      ],
+      "nearShoulder": [
+        53,
+        30
+      ],
+      "farElbow": [
+        37,
+        33
+      ],
+      "farGrip": [
+        24,
+        28
+      ],
+      "nearElbow": [
+        45,
+        34
+      ],
+      "nearGrip": [
+        32,
+        29
+      ]
+    }
+  }
+]

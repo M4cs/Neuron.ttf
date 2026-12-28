@@ -1,0 +1,100 @@
+{
+  "all_model_seed_routes_agree": true,
+  "counts": {
+    "cast": {
+      "full": 4,
+      "partial": 4
+    },
+    "challenge": {
+      "equivalent": 1,
+      "full": 3,
+      "partial": 4
+    },
+    "control_all": {
+      "avoid": 4,
+      "empty": 1,
+      "violation": 3
+    },
+    "interaction": {
+      "full": 4,
+      "partial": 4
+    },
+    "landscape": {
+      "equivalent": 1,
+      "partial": 7
+    },
+    "legacy": {
+      "full": 6,
+      "partial": 2
+    },
+    "negative": {
+      "avoid": 4,
+      "empty": 1,
+      "violation": 3
+    },
+    "overland": {
+      "equivalent": 2,
+      "full": 1,
+      "partial": 5
+    },
+    "positive_all": {
+      "equivalent": 6,
+      "full": 21,
+      "partial": 29
+    },
+    "transfer": {
+      "equivalent": 2,
+      "full": 3,
+      "partial": 3
+    }
+  },
+  "per_tier": {
+    "hd": {
+      "browser_cells": 393216,
+      "browser_wrong": 0,
+      "cells": 3932160,
+      "exact": true,
+      "max_distinct": 10,
+      "nounless": 10,
+      "unique_camera_labels": [
+        "Fixed",
+        "High left",
+        "Offset left",
+        "Offset right",
+        "Raised"
+      ]
+    },
+    "max": {
+      "browser_cells": 884736,
+      "browser_wrong": 0,
+      "cells": 8847360,
+      "exact": true,
+      "max_distinct": 10,
+      "nounless": 10,
+      "unique_camera_labels": [
+        "Fixed",
+        "High left",
+        "Offset left",
+        "Offset right",
+        "Raised"
+      ]
+    },
+    "xl": {
+      "browser_cells": 221184,
+      "browser_wrong": 0,
+      "cells": 2211840,
+      "exact": true,
+      "max_distinct": 10,
+      "nounless": 10,
+      "unique_camera_labels": [
+        "Fixed",
+        "High left",
+        "Offset left",
+        "Offset right",
+        "Raised"
+      ]
+    }
+  },
+  "runs": 1920,
+  "study": "c36e1ca3b65a3ae57ef8512b442eb0e5aa7ae2daa0114921d01dc531571f8c97"
+}

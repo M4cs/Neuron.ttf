@@ -1,0 +1,128 @@
+{
+ "sources": {
+  "vocab": "bba691f9e03b2dcbb6e9c0dbed0b5c9ab479007085261dbaa8ab6777a8fecd3b",
+  "rows": "11b1320b396d0bb0eff4f3765cf34bb288e0540154ef5b5f54be6fdb07fa14e9",
+  "lexical": "918d898e5824914641bef6485c6475158e3e0e8ba580afc526f6e6cd89d07ef2",
+  "wordnet": "cbda5ea6eef7f36a97a43d4a75f85e07fccbb4f23657d27b4ccbc93e2646ab59",
+  "qa": "2b59cbf955557f0765928bc59e526fc65833a223765a9b2cc66dedb246e2cfff"
+ },
+ "rawCandidates": 28392,
+ "rawRanks": {
+  "1": 2529,
+  "0": 2221,
+  "2": 23642
+ },
+ "oldApproved": 1166,
+ "earlierAudit": 39,
+ "strict": {
+  "terms": 5577,
+  "targets": 1091,
+  "canonical": 1091,
+  "approved": 1166,
+  "positiveTotal": 93,
+  "positiveCorrect": 92,
+  "misses": {
+   "sports car": {
+    "expected": 512,
+    "predicted": null
+   }
+  },
+  "negativeTotal": 156,
+  "falsePositive": {},
+  "oldExact": 4291,
+  "oldChanged": 79,
+  "oldMissing": 1207,
+  "auditTargets": 39,
+  "auditReproduced": 37,
+  "auditMiss": {
+   "dragon flying": [
+    91
+   ],
+   "a robot": [
+    443
+   ]
+  },
+  "lengths": {
+   "1": 2251,
+   "2": 3029,
+   "3": 283,
+   "4": 14
+  },
+  "maxChars": 28
+ },
+ "extended": {
+  "terms": 8331,
+  "targets": 1091,
+  "canonical": 1091,
+  "approved": 1166,
+  "positiveTotal": 93,
+  "positiveCorrect": 92,
+  "misses": {
+   "sports car": {
+    "expected": 512,
+    "predicted": null
+   }
+  },
+  "negativeTotal": 156,
+  "falsePositive": {
+   "apple pie": 275,
+   "goat cheese": 213
+  },
+  "oldExact": 5828,
+  "oldChanged": 86,
+  "oldMissing": 2417,
+  "auditTargets": 39,
+  "auditReproduced": 37,
+  "auditMiss": {
+   "dragon flying": [
+    91
+   ],
+   "a robot": [
+    443
+   ]
+  },
+  "lengths": {
+   "1": 2522,
+   "2": 5100,
+   "3": 695,
+   "4": 14
+  },
+  "maxChars": 28
+ },
+ "origins": {
+  "approved": 1166,
+  "reviewed": 1934,
+  "plural": 2477
+ },
+ "changes": {
+  "prior": 79,
+  "reserved": 35,
+  "duplicate": 1
+ },
+ "proposed": 3228,
+ "rejectedCollisions": 547,
+ "inferred": {
+  "reviewed_sense": 421,
+  "head_agreement": 1306,
+  "inflected_sense": 1027
+ },
+ "addedNounFamilies": 202,
+ "addedFirstSenseTerms": 1727,
+ "addedInflections": 1027,
+ "domains": {
+  "6": 473,
+  "5": 1350,
+  "20": 722,
+  "13": 203,
+  "17": 6
+ },
+ "depths": {
+  "0": 43,
+  "1": 1480,
+  "2": 809,
+  "3": 280,
+  "4": 142
+ },
+ "ordered": "1e80ebe982327a2076b001036151bf3b3801fc3c6cf9f7c05d03ac38cd35bdf5",
+ "extendedOrder": "2569115ffbe219fcfda3ce463b577a0593fed2094ff234267a8f22ef09a60c34"
+}

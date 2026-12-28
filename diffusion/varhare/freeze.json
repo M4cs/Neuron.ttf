@@ -1,0 +1,2024 @@
+{
+  "plan": "7c04de61efbbc8f6ae52b9ea1126ce75bc7b49e21436db04b1f297e0edebdd3d",
+  "selection": "8927506b679207eaf99fbbd6fc6d992af5121ae96c199201cc12e88277f92fea",
+  "groups": [
+    {
+      "rabbit": "courier",
+      "bike": "dart",
+      "actor": "rabbit",
+      "rabbitKey": "varhare/riders/courier",
+      "bikeKey": "varcast/bikes/dart",
+      "split": "train"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "scrambler",
+      "actor": "rabbit",
+      "rabbitKey": "varhare/riders/courier",
+      "bikeKey": "varcast/bikes/scrambler",
+      "split": "test_pair"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "cruiser",
+      "actor": "rabbit",
+      "rabbitKey": "varhare/riders/courier",
+      "bikeKey": "varcast/bikes/cruiser",
+      "split": "train"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "scooter",
+      "actor": "rabbit",
+      "rabbitKey": "varhare/riders/courier",
+      "bikeKey": "varcast/bikes/scooter",
+      "split": "train"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "tourer",
+      "actor": "rabbit",
+      "rabbitKey": "varhare/riders/courier",
+      "bikeKey": "varcast/bikes/tourer",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "orbit",
+      "actor": "rabbit",
+      "rabbitKey": "varhare/riders/courier",
+      "bikeKey": "varcast/bikes/orbit",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "dart",
+      "actor": "rabbit",
+      "rabbitKey": "varhare/riders/willow",
+      "bikeKey": "varcast/bikes/dart",
+      "split": "train"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "scrambler",
+      "actor": "rabbit",
+      "rabbitKey": "varhare/riders/willow",
+      "bikeKey": "varcast/bikes/scrambler",
+      "split": "train"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "cruiser",
+      "actor": "rabbit",
+      "rabbitKey": "varhare/riders/willow",
+      "bikeKey": "varcast/bikes/cruiser",
+      "split": "test_pair"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "scooter",
+      "actor": "rabbit",
+      "rabbitKey": "varhare/riders/willow",
+      "bikeKey": "varcast/bikes/scooter",
+      "split": "train"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "tourer",
+      "actor": "rabbit",
+      "rabbitKey": "varhare/riders/willow",
+      "bikeKey": "varcast/bikes/tourer",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "orbit",
+      "actor": "rabbit",
+      "rabbitKey": "varhare/riders/willow",
+      "bikeKey": "varcast/bikes/orbit",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "dart",
+      "actor": "rabbit",
+      "rabbitKey": "varhare/riders/angora",
+      "bikeKey": "varcast/bikes/dart",
+      "split": "train"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "scrambler",
+      "actor": "rabbit",
+      "rabbitKey": "varhare/riders/angora",
+      "bikeKey": "varcast/bikes/scrambler",
+      "split": "train"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "cruiser",
+      "actor": "rabbit",
+      "rabbitKey": "varhare/riders/angora",
+      "bikeKey": "varcast/bikes/cruiser",
+      "split": "train"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "scooter",
+      "actor": "rabbit",
+      "rabbitKey": "varhare/riders/angora",
+      "bikeKey": "varcast/bikes/scooter",
+      "split": "test_pair"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "tourer",
+      "actor": "rabbit",
+      "rabbitKey": "varhare/riders/angora",
+      "bikeKey": "varcast/bikes/tourer",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "orbit",
+      "actor": "rabbit",
+      "rabbitKey": "varhare/riders/angora",
+      "bikeKey": "varcast/bikes/orbit",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "dart",
+      "actor": "rabbit",
+      "rabbitKey": "varhare/riders/jack",
+      "bikeKey": "varcast/bikes/dart",
+      "split": "test_pair"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "scrambler",
+      "actor": "rabbit",
+      "rabbitKey": "varhare/riders/jack",
+      "bikeKey": "varcast/bikes/scrambler",
+      "split": "train"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "cruiser",
+      "actor": "rabbit",
+      "rabbitKey": "varhare/riders/jack",
+      "bikeKey": "varcast/bikes/cruiser",
+      "split": "train"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "scooter",
+      "actor": "rabbit",
+      "rabbitKey": "varhare/riders/jack",
+      "bikeKey": "varcast/bikes/scooter",
+      "split": "train"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "tourer",
+      "actor": "rabbit",
+      "rabbitKey": "varhare/riders/jack",
+      "bikeKey": "varcast/bikes/tourer",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "orbit",
+      "actor": "rabbit",
+      "rabbitKey": "varhare/riders/jack",
+      "bikeKey": "varcast/bikes/orbit",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "dart",
+      "actor": "rabbit",
+      "rabbitKey": "varhare/riders/snowshoe",
+      "bikeKey": "varcast/bikes/dart",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "scrambler",
+      "actor": "rabbit",
+      "rabbitKey": "varhare/riders/snowshoe",
+      "bikeKey": "varcast/bikes/scrambler",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "cruiser",
+      "actor": "rabbit",
+      "rabbitKey": "varhare/riders/snowshoe",
+      "bikeKey": "varcast/bikes/cruiser",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "scooter",
+      "actor": "rabbit",
+      "rabbitKey": "varhare/riders/snowshoe",
+      "bikeKey": "varcast/bikes/scooter",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "tourer",
+      "actor": "rabbit",
+      "rabbitKey": "varhare/riders/snowshoe",
+      "bikeKey": "varcast/bikes/tourer",
+      "split": "test_both"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "orbit",
+      "actor": "rabbit",
+      "rabbitKey": "varhare/riders/snowshoe",
+      "bikeKey": "varcast/bikes/orbit",
+      "split": "test_both"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "dart",
+      "actor": "rabbit",
+      "rabbitKey": "varhare/riders/patch",
+      "bikeKey": "varcast/bikes/dart",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "scrambler",
+      "actor": "rabbit",
+      "rabbitKey": "varhare/riders/patch",
+      "bikeKey": "varcast/bikes/scrambler",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "cruiser",
+      "actor": "rabbit",
+      "rabbitKey": "varhare/riders/patch",
+      "bikeKey": "varcast/bikes/cruiser",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "scooter",
+      "actor": "rabbit",
+      "rabbitKey": "varhare/riders/patch",
+      "bikeKey": "varcast/bikes/scooter",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "tourer",
+      "actor": "rabbit",
+      "rabbitKey": "varhare/riders/patch",
+      "bikeKey": "varcast/bikes/tourer",
+      "split": "test_both"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "orbit",
+      "actor": "rabbit",
+      "rabbitKey": "varhare/riders/patch",
+      "bikeKey": "varcast/bikes/orbit",
+      "split": "test_both"
+    }
+  ],
+  "worlds": [
+    {
+      "rabbit": "courier",
+      "bike": "dart",
+      "setting": "cherry grove",
+      "split": "train"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "dart",
+      "setting": "city",
+      "split": "train"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "dart",
+      "setting": "sea cliffs",
+      "split": "train"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "dart",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "dart",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "dart",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "dart",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "dart",
+      "setting": "mountains",
+      "split": "test_transfer"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "scrambler",
+      "setting": "cherry grove",
+      "split": "test_pair"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "scrambler",
+      "setting": "city",
+      "split": "test_pair"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "scrambler",
+      "setting": "sea cliffs",
+      "split": "test_pair"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "scrambler",
+      "setting": "cherry pond",
+      "split": "test_pair"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "scrambler",
+      "setting": "pine lake",
+      "split": "test_pair"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "scrambler",
+      "setting": "harbor",
+      "split": "test_pair"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "scrambler",
+      "setting": "canal",
+      "split": "test_pair"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "scrambler",
+      "setting": "mountains",
+      "split": "transfer_test_pair"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "cruiser",
+      "setting": "cherry grove",
+      "split": "train"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "cruiser",
+      "setting": "city",
+      "split": "train"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "cruiser",
+      "setting": "sea cliffs",
+      "split": "train"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "cruiser",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "cruiser",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "cruiser",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "cruiser",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "cruiser",
+      "setting": "mountains",
+      "split": "test_transfer"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "scooter",
+      "setting": "cherry grove",
+      "split": "train"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "scooter",
+      "setting": "city",
+      "split": "train"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "scooter",
+      "setting": "sea cliffs",
+      "split": "train"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "scooter",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "scooter",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "scooter",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "scooter",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "scooter",
+      "setting": "mountains",
+      "split": "test_transfer"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "tourer",
+      "setting": "cherry grove",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "tourer",
+      "setting": "city",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "tourer",
+      "setting": "sea cliffs",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "tourer",
+      "setting": "cherry pond",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "tourer",
+      "setting": "pine lake",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "tourer",
+      "setting": "harbor",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "tourer",
+      "setting": "canal",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "tourer",
+      "setting": "mountains",
+      "split": "transfer_test_bike"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "orbit",
+      "setting": "cherry grove",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "orbit",
+      "setting": "city",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "orbit",
+      "setting": "sea cliffs",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "orbit",
+      "setting": "cherry pond",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "orbit",
+      "setting": "pine lake",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "orbit",
+      "setting": "harbor",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "orbit",
+      "setting": "canal",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "courier",
+      "bike": "orbit",
+      "setting": "mountains",
+      "split": "transfer_test_bike"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "dart",
+      "setting": "cherry grove",
+      "split": "train"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "dart",
+      "setting": "city",
+      "split": "train"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "dart",
+      "setting": "sea cliffs",
+      "split": "train"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "dart",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "dart",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "dart",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "dart",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "dart",
+      "setting": "mountains",
+      "split": "test_transfer"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "scrambler",
+      "setting": "cherry grove",
+      "split": "train"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "scrambler",
+      "setting": "city",
+      "split": "train"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "scrambler",
+      "setting": "sea cliffs",
+      "split": "train"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "scrambler",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "scrambler",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "scrambler",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "scrambler",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "scrambler",
+      "setting": "mountains",
+      "split": "test_transfer"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "cruiser",
+      "setting": "cherry grove",
+      "split": "test_pair"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "cruiser",
+      "setting": "city",
+      "split": "test_pair"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "cruiser",
+      "setting": "sea cliffs",
+      "split": "test_pair"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "cruiser",
+      "setting": "cherry pond",
+      "split": "test_pair"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "cruiser",
+      "setting": "pine lake",
+      "split": "test_pair"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "cruiser",
+      "setting": "harbor",
+      "split": "test_pair"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "cruiser",
+      "setting": "canal",
+      "split": "test_pair"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "cruiser",
+      "setting": "mountains",
+      "split": "transfer_test_pair"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "scooter",
+      "setting": "cherry grove",
+      "split": "train"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "scooter",
+      "setting": "city",
+      "split": "train"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "scooter",
+      "setting": "sea cliffs",
+      "split": "train"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "scooter",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "scooter",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "scooter",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "scooter",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "scooter",
+      "setting": "mountains",
+      "split": "test_transfer"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "tourer",
+      "setting": "cherry grove",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "tourer",
+      "setting": "city",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "tourer",
+      "setting": "sea cliffs",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "tourer",
+      "setting": "cherry pond",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "tourer",
+      "setting": "pine lake",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "tourer",
+      "setting": "harbor",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "tourer",
+      "setting": "canal",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "tourer",
+      "setting": "mountains",
+      "split": "transfer_test_bike"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "orbit",
+      "setting": "cherry grove",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "orbit",
+      "setting": "city",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "orbit",
+      "setting": "sea cliffs",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "orbit",
+      "setting": "cherry pond",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "orbit",
+      "setting": "pine lake",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "orbit",
+      "setting": "harbor",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "orbit",
+      "setting": "canal",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "willow",
+      "bike": "orbit",
+      "setting": "mountains",
+      "split": "transfer_test_bike"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "dart",
+      "setting": "cherry grove",
+      "split": "train"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "dart",
+      "setting": "city",
+      "split": "train"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "dart",
+      "setting": "sea cliffs",
+      "split": "train"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "dart",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "dart",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "dart",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "dart",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "dart",
+      "setting": "mountains",
+      "split": "test_transfer"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "scrambler",
+      "setting": "cherry grove",
+      "split": "train"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "scrambler",
+      "setting": "city",
+      "split": "train"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "scrambler",
+      "setting": "sea cliffs",
+      "split": "train"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "scrambler",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "scrambler",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "scrambler",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "scrambler",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "scrambler",
+      "setting": "mountains",
+      "split": "test_transfer"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "cruiser",
+      "setting": "cherry grove",
+      "split": "train"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "cruiser",
+      "setting": "city",
+      "split": "train"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "cruiser",
+      "setting": "sea cliffs",
+      "split": "train"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "cruiser",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "cruiser",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "cruiser",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "cruiser",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "cruiser",
+      "setting": "mountains",
+      "split": "test_transfer"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "scooter",
+      "setting": "cherry grove",
+      "split": "test_pair"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "scooter",
+      "setting": "city",
+      "split": "test_pair"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "scooter",
+      "setting": "sea cliffs",
+      "split": "test_pair"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "scooter",
+      "setting": "cherry pond",
+      "split": "test_pair"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "scooter",
+      "setting": "pine lake",
+      "split": "test_pair"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "scooter",
+      "setting": "harbor",
+      "split": "test_pair"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "scooter",
+      "setting": "canal",
+      "split": "test_pair"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "scooter",
+      "setting": "mountains",
+      "split": "transfer_test_pair"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "tourer",
+      "setting": "cherry grove",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "tourer",
+      "setting": "city",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "tourer",
+      "setting": "sea cliffs",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "tourer",
+      "setting": "cherry pond",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "tourer",
+      "setting": "pine lake",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "tourer",
+      "setting": "harbor",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "tourer",
+      "setting": "canal",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "tourer",
+      "setting": "mountains",
+      "split": "transfer_test_bike"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "orbit",
+      "setting": "cherry grove",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "orbit",
+      "setting": "city",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "orbit",
+      "setting": "sea cliffs",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "orbit",
+      "setting": "cherry pond",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "orbit",
+      "setting": "pine lake",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "orbit",
+      "setting": "harbor",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "orbit",
+      "setting": "canal",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "angora",
+      "bike": "orbit",
+      "setting": "mountains",
+      "split": "transfer_test_bike"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "dart",
+      "setting": "cherry grove",
+      "split": "test_pair"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "dart",
+      "setting": "city",
+      "split": "test_pair"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "dart",
+      "setting": "sea cliffs",
+      "split": "test_pair"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "dart",
+      "setting": "cherry pond",
+      "split": "test_pair"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "dart",
+      "setting": "pine lake",
+      "split": "test_pair"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "dart",
+      "setting": "harbor",
+      "split": "test_pair"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "dart",
+      "setting": "canal",
+      "split": "test_pair"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "dart",
+      "setting": "mountains",
+      "split": "transfer_test_pair"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "scrambler",
+      "setting": "cherry grove",
+      "split": "train"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "scrambler",
+      "setting": "city",
+      "split": "train"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "scrambler",
+      "setting": "sea cliffs",
+      "split": "train"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "scrambler",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "scrambler",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "scrambler",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "scrambler",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "scrambler",
+      "setting": "mountains",
+      "split": "test_transfer"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "cruiser",
+      "setting": "cherry grove",
+      "split": "train"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "cruiser",
+      "setting": "city",
+      "split": "train"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "cruiser",
+      "setting": "sea cliffs",
+      "split": "train"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "cruiser",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "cruiser",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "cruiser",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "cruiser",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "cruiser",
+      "setting": "mountains",
+      "split": "test_transfer"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "scooter",
+      "setting": "cherry grove",
+      "split": "train"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "scooter",
+      "setting": "city",
+      "split": "train"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "scooter",
+      "setting": "sea cliffs",
+      "split": "train"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "scooter",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "scooter",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "scooter",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "scooter",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "scooter",
+      "setting": "mountains",
+      "split": "test_transfer"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "tourer",
+      "setting": "cherry grove",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "tourer",
+      "setting": "city",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "tourer",
+      "setting": "sea cliffs",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "tourer",
+      "setting": "cherry pond",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "tourer",
+      "setting": "pine lake",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "tourer",
+      "setting": "harbor",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "tourer",
+      "setting": "canal",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "tourer",
+      "setting": "mountains",
+      "split": "transfer_test_bike"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "orbit",
+      "setting": "cherry grove",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "orbit",
+      "setting": "city",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "orbit",
+      "setting": "sea cliffs",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "orbit",
+      "setting": "cherry pond",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "orbit",
+      "setting": "pine lake",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "orbit",
+      "setting": "harbor",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "orbit",
+      "setting": "canal",
+      "split": "test_bike"
+    },
+    {
+      "rabbit": "jack",
+      "bike": "orbit",
+      "setting": "mountains",
+      "split": "transfer_test_bike"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "dart",
+      "setting": "cherry grove",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "dart",
+      "setting": "city",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "dart",
+      "setting": "sea cliffs",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "dart",
+      "setting": "cherry pond",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "dart",
+      "setting": "pine lake",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "dart",
+      "setting": "harbor",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "dart",
+      "setting": "canal",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "dart",
+      "setting": "mountains",
+      "split": "transfer_test_rabbit"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "scrambler",
+      "setting": "cherry grove",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "scrambler",
+      "setting": "city",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "scrambler",
+      "setting": "sea cliffs",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "scrambler",
+      "setting": "cherry pond",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "scrambler",
+      "setting": "pine lake",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "scrambler",
+      "setting": "harbor",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "scrambler",
+      "setting": "canal",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "scrambler",
+      "setting": "mountains",
+      "split": "transfer_test_rabbit"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "cruiser",
+      "setting": "cherry grove",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "cruiser",
+      "setting": "city",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "cruiser",
+      "setting": "sea cliffs",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "cruiser",
+      "setting": "cherry pond",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "cruiser",
+      "setting": "pine lake",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "cruiser",
+      "setting": "harbor",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "cruiser",
+      "setting": "canal",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "cruiser",
+      "setting": "mountains",
+      "split": "transfer_test_rabbit"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "scooter",
+      "setting": "cherry grove",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "scooter",
+      "setting": "city",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "scooter",
+      "setting": "sea cliffs",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "scooter",
+      "setting": "cherry pond",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "scooter",
+      "setting": "pine lake",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "scooter",
+      "setting": "harbor",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "scooter",
+      "setting": "canal",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "scooter",
+      "setting": "mountains",
+      "split": "transfer_test_rabbit"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "tourer",
+      "setting": "cherry grove",
+      "split": "test_both"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "tourer",
+      "setting": "city",
+      "split": "test_both"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "tourer",
+      "setting": "sea cliffs",
+      "split": "test_both"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "tourer",
+      "setting": "cherry pond",
+      "split": "test_both"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "tourer",
+      "setting": "pine lake",
+      "split": "test_both"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "tourer",
+      "setting": "harbor",
+      "split": "test_both"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "tourer",
+      "setting": "canal",
+      "split": "test_both"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "tourer",
+      "setting": "mountains",
+      "split": "transfer_test_both"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "orbit",
+      "setting": "cherry grove",
+      "split": "test_both"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "orbit",
+      "setting": "city",
+      "split": "test_both"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "orbit",
+      "setting": "sea cliffs",
+      "split": "test_both"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "orbit",
+      "setting": "cherry pond",
+      "split": "test_both"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "orbit",
+      "setting": "pine lake",
+      "split": "test_both"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "orbit",
+      "setting": "harbor",
+      "split": "test_both"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "orbit",
+      "setting": "canal",
+      "split": "test_both"
+    },
+    {
+      "rabbit": "snowshoe",
+      "bike": "orbit",
+      "setting": "mountains",
+      "split": "transfer_test_both"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "dart",
+      "setting": "cherry grove",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "dart",
+      "setting": "city",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "dart",
+      "setting": "sea cliffs",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "dart",
+      "setting": "cherry pond",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "dart",
+      "setting": "pine lake",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "dart",
+      "setting": "harbor",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "dart",
+      "setting": "canal",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "dart",
+      "setting": "mountains",
+      "split": "transfer_test_rabbit"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "scrambler",
+      "setting": "cherry grove",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "scrambler",
+      "setting": "city",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "scrambler",
+      "setting": "sea cliffs",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "scrambler",
+      "setting": "cherry pond",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "scrambler",
+      "setting": "pine lake",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "scrambler",
+      "setting": "harbor",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "scrambler",
+      "setting": "canal",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "scrambler",
+      "setting": "mountains",
+      "split": "transfer_test_rabbit"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "cruiser",
+      "setting": "cherry grove",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "cruiser",
+      "setting": "city",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "cruiser",
+      "setting": "sea cliffs",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "cruiser",
+      "setting": "cherry pond",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "cruiser",
+      "setting": "pine lake",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "cruiser",
+      "setting": "harbor",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "cruiser",
+      "setting": "canal",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "cruiser",
+      "setting": "mountains",
+      "split": "transfer_test_rabbit"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "scooter",
+      "setting": "cherry grove",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "scooter",
+      "setting": "city",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "scooter",
+      "setting": "sea cliffs",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "scooter",
+      "setting": "cherry pond",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "scooter",
+      "setting": "pine lake",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "scooter",
+      "setting": "harbor",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "scooter",
+      "setting": "canal",
+      "split": "test_rabbit"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "scooter",
+      "setting": "mountains",
+      "split": "transfer_test_rabbit"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "tourer",
+      "setting": "cherry grove",
+      "split": "test_both"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "tourer",
+      "setting": "city",
+      "split": "test_both"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "tourer",
+      "setting": "sea cliffs",
+      "split": "test_both"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "tourer",
+      "setting": "cherry pond",
+      "split": "test_both"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "tourer",
+      "setting": "pine lake",
+      "split": "test_both"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "tourer",
+      "setting": "harbor",
+      "split": "test_both"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "tourer",
+      "setting": "canal",
+      "split": "test_both"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "tourer",
+      "setting": "mountains",
+      "split": "transfer_test_both"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "orbit",
+      "setting": "cherry grove",
+      "split": "test_both"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "orbit",
+      "setting": "city",
+      "split": "test_both"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "orbit",
+      "setting": "sea cliffs",
+      "split": "test_both"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "orbit",
+      "setting": "cherry pond",
+      "split": "test_both"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "orbit",
+      "setting": "pine lake",
+      "split": "test_both"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "orbit",
+      "setting": "harbor",
+      "split": "test_both"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "orbit",
+      "setting": "canal",
+      "split": "test_both"
+    },
+    {
+      "rabbit": "patch",
+      "bike": "orbit",
+      "setting": "mountains",
+      "split": "transfer_test_both"
+    }
+  ]
+}

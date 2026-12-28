@@ -1,0 +1,2130 @@
+[
+ {
+  "controls": {
+   "actor": "fox",
+   "action": "fishing",
+   "fox": "fern",
+   "prop": "jetty",
+   "design": "fern",
+   "split": "train",
+   "color": "blue",
+   "paint": 0,
+   "light": "dawn",
+   "cx": 61,
+   "cy": 42,
+   "floor": 46,
+   "facing": "left",
+   "view": "profile",
+   "lean": -6,
+   "bend": 0,
+   "reach": 0,
+   "pitch": 0,
+   "gesture": "upright",
+   "setting": "pine lake",
+   "worldSplit": "train"
+  },
+  "pose": 0,
+  "anchors": {
+   "face": [
+    58.0,
+    23.5
+   ],
+   "eye": [
+    54.5,
+    23.0
+   ],
+   "neck": [
+    58.5,
+    32.5
+   ],
+   "hip": [
+    60.5,
+    42.0
+   ],
+   "nearShoulder": [
+    61.5,
+    34.5
+   ],
+   "farShoulder": [
+    56.5,
+    33.0
+   ],
+   "nearElbow": [
+    60.0,
+    37.5
+   ],
+   "farElbow": [
+    53.5,
+    34.5
+   ],
+   "nearGrip": [
+    50.0,
+    35.0
+   ],
+   "farGrip": [
+    43.5,
+    31.5
+   ],
+   "nearKnee": [
+    56.0,
+    41.0
+   ],
+   "nearFoot": [
+    54.5,
+    53.5
+   ],
+   "farFoot": [
+    49.0,
+    50.5
+   ],
+   "nearPeg": [
+    54.5,
+    53.5
+   ],
+   "frontAxle": [
+    16.5,
+    14.5
+   ],
+   "rearAxle": [
+    15.0,
+    54.0
+   ],
+   "seat": [
+    60.5,
+    44.0
+   ],
+   "rodTip": [
+    16.5,
+    14.5
+   ],
+   "float": [
+    15.0,
+    54.0
+   ],
+   "bobber": [
+    15.0,
+    54.0
+   ],
+   "handlebar": [
+    50.0,
+    35.0
+   ],
+   "frontContact": [
+    15.0,
+    55.5
+   ],
+   "rearContact": [
+    60.5,
+    44.0
+   ]
+  },
+  "checks": {
+   "nearContact": true,
+   "farContact": true,
+   "nearHand": true,
+   "farHand": true,
+   "eye": true,
+   "lineAtTip": true,
+   "lineAtFloat": true,
+   "floatAtWater": true,
+   "noBorder": true
+  },
+  "sha256": "098f2ca56d91dffd2e1197296c987292f549817b6177c93c11a72c2af6dcac20",
+  "coverage": 5757
+ },
+ {
+  "controls": {
+   "actor": "fox",
+   "action": "fishing",
+   "fox": "fern",
+   "prop": "creel",
+   "design": "fern",
+   "split": "train",
+   "color": "golden",
+   "paint": 1,
+   "light": "sunset",
+   "cx": 61,
+   "cy": 42,
+   "floor": 46,
+   "facing": "left",
+   "view": "profile",
+   "lean": -8,
+   "bend": -2,
+   "reach": 0,
+   "pitch": 0,
+   "gesture": "upright",
+   "setting": "harbor",
+   "worldSplit": "train"
+  },
+  "pose": 11,
+  "anchors": {
+   "face": [
+    57.5,
+    21.5
+   ],
+   "eye": [
+    54.0,
+    21.0
+   ],
+   "neck": [
+    58.0,
+    30.5
+   ],
+   "hip": [
+    61.0,
+    40.0
+   ],
+   "nearShoulder": [
+    62.0,
+    32.5
+   ],
+   "farShoulder": [
+    56.0,
+    31.0
+   ],
+   "nearElbow": [
+    59.5,
+    34.5
+   ],
+   "farElbow": [
+    53.0,
+    32.5
+   ],
+   "nearGrip": [
+    49.5,
+    33.0
+   ],
+   "farGrip": [
+    43.0,
+    29.5
+   ],
+   "nearKnee": [
+    55.5,
+    39.0
+   ],
+   "nearFoot": [
+    56.0,
+    51.5
+   ],
+   "farFoot": [
+    48.5,
+    48.5
+   ],
+   "nearPeg": [
+    56.0,
+    51.5
+   ],
+   "frontAxle": [
+    18.0,
+    13.5
+   ],
+   "rearAxle": [
+    15.5,
+    53.0
+   ],
+   "seat": [
+    61.0,
+    42.0
+   ],
+   "rodTip": [
+    18.0,
+    13.5
+   ],
+   "float": [
+    15.5,
+    53.0
+   ],
+   "bobber": [
+    15.5,
+    53.0
+   ],
+   "handlebar": [
+    49.5,
+    33.0
+   ],
+   "frontContact": [
+    15.5,
+    54.5
+   ],
+   "rearContact": [
+    61.0,
+    42.0
+   ]
+  },
+  "checks": {
+   "nearContact": true,
+   "farContact": true,
+   "nearHand": true,
+   "farHand": true,
+   "eye": true,
+   "lineAtTip": true,
+   "lineAtFloat": true,
+   "floatAtWater": true,
+   "noBorder": true
+  },
+  "sha256": "a9bdfa01d5074e6de32d3477d8ba73800fc5ad2d2094b59d02b88bcec9871c05",
+  "coverage": 6363
+ },
+ {
+  "controls": {
+   "actor": "fox",
+   "action": "fishing",
+   "fox": "fern",
+   "prop": "stool",
+   "design": "fern",
+   "split": "train",
+   "color": "red",
+   "paint": 2,
+   "light": "daylight",
+   "cx": 61,
+   "cy": 42,
+   "floor": 46,
+   "facing": "left",
+   "view": "profile",
+   "lean": -4,
+   "bend": -2,
+   "reach": 2,
+   "pitch": 0,
+   "gesture": "upright",
+   "setting": "cherry pond",
+   "worldSplit": "train"
+  },
+  "pose": 153,
+  "anchors": {
+   "face": [
+    60.0,
+    19.5
+   ],
+   "eye": [
+    56.5,
+    19.0
+   ],
+   "neck": [
+    60.5,
+    28.5
+   ],
+   "hip": [
+    61.5,
+    38.0
+   ],
+   "nearShoulder": [
+    62.5,
+    30.5
+   ],
+   "farShoulder": [
+    58.5,
+    29.0
+   ],
+   "nearElbow": [
+    60.0,
+    32.5
+   ],
+   "farElbow": [
+    55.5,
+    30.5
+   ],
+   "nearGrip": [
+    53.0,
+    31.0
+   ],
+   "farGrip": [
+    46.5,
+    27.5
+   ],
+   "nearKnee": [
+    56.0,
+    37.0
+   ],
+   "nearFoot": [
+    56.5,
+    49.5
+   ],
+   "farFoot": [
+    49.0,
+    46.5
+   ],
+   "nearPeg": [
+    56.5,
+    49.5
+   ],
+   "frontAxle": [
+    25.5,
+    11.0
+   ],
+   "rearAxle": [
+    23.0,
+    53.0
+   ],
+   "seat": [
+    61.5,
+    40.0
+   ],
+   "rodTip": [
+    25.5,
+    11.0
+   ],
+   "float": [
+    23.0,
+    53.0
+   ],
+   "bobber": [
+    23.0,
+    53.0
+   ],
+   "handlebar": [
+    53.0,
+    31.0
+   ],
+   "frontContact": [
+    23.0,
+    54.5
+   ],
+   "rearContact": [
+    61.5,
+    40.0
+   ]
+  },
+  "checks": {
+   "nearContact": true,
+   "farContact": true,
+   "nearHand": true,
+   "farHand": true,
+   "eye": true,
+   "lineAtTip": true,
+   "lineAtFloat": true,
+   "floatAtWater": true,
+   "noBorder": true
+  },
+  "sha256": "b9b86bac90eeb9eb79808c1e905a2a7dcdccf3d39a46b2efb5fd141c8ef3b411",
+  "coverage": 6235
+ },
+ {
+  "controls": {
+   "actor": "fox",
+   "action": "fishing",
+   "fox": "dune",
+   "prop": "jetty",
+   "design": "dune",
+   "split": "train",
+   "color": "purple",
+   "paint": 3,
+   "light": "sunset",
+   "cx": 61,
+   "cy": 42,
+   "floor": 46,
+   "facing": "left",
+   "view": "profile",
+   "lean": -6,
+   "bend": 2,
+   "reach": 2,
+   "pitch": -2,
+   "gesture": "upright",
+   "setting": "city",
+   "worldSplit": "train"
+  },
+  "pose": 44,
+  "anchors": {
+   "face": [
+    58.5,
+    23.5
+   ],
+   "eye": [
+    55.0,
+    23.0
+   ],
+   "neck": [
+    58.5,
+    32.5
+   ],
+   "hip": [
+    60.5,
+    42.0
+   ],
+   "nearShoulder": [
+    61.5,
+    34.5
+   ],
+   "farShoulder": [
+    56.5,
+    33.0
+   ],
+   "nearElbow": [
+    61.0,
+    37.5
+   ],
+   "farElbow": [
+    53.5,
+    33.5
+   ],
+   "nearGrip": [
+    51.0,
+    34.0
+   ],
+   "farGrip": [
+    44.5,
+    30.5
+   ],
+   "nearKnee": [
+    57.0,
+    41.0
+   ],
+   "nearFoot": [
+    53.5,
+    52.5
+   ],
+   "farFoot": [
+    50.0,
+    49.5
+   ],
+   "nearPeg": [
+    53.5,
+    52.5
+   ],
+   "frontAxle": [
+    19.5,
+    9.5
+   ],
+   "rearAxle": [
+    19.0,
+    55.0
+   ],
+   "seat": [
+    60.5,
+    44.0
+   ],
+   "rodTip": [
+    19.5,
+    9.5
+   ],
+   "float": [
+    19.0,
+    55.0
+   ],
+   "bobber": [
+    19.0,
+    55.0
+   ],
+   "handlebar": [
+    51.0,
+    34.0
+   ],
+   "frontContact": [
+    19.0,
+    56.5
+   ],
+   "rearContact": [
+    60.5,
+    44.0
+   ]
+  },
+  "checks": {
+   "nearContact": true,
+   "farContact": true,
+   "nearHand": true,
+   "farHand": true,
+   "eye": true,
+   "lineAtTip": true,
+   "lineAtFloat": true,
+   "floatAtWater": true,
+   "noBorder": true
+  },
+  "sha256": "d2b5f029eeb9242e270d53522ef34c91549eb53b52b922579f58009e389bcb0c",
+  "coverage": 5472
+ },
+ {
+  "controls": {
+   "actor": "fox",
+   "action": "fishing",
+   "fox": "dune",
+   "prop": "skiff",
+   "design": "dune",
+   "split": "train",
+   "color": "golden",
+   "paint": 0,
+   "light": "daylight",
+   "cx": 61,
+   "cy": 42,
+   "floor": 46,
+   "facing": "left",
+   "view": "profile",
+   "lean": -4,
+   "bend": 0,
+   "reach": -2,
+   "pitch": 2,
+   "gesture": "tucked",
+   "setting": "sea cliffs",
+   "worldSplit": "train"
+  },
+  "pose": 53,
+  "anchors": {
+   "face": [
+    62.5,
+    26.5
+   ],
+   "eye": [
+    59.0,
+    26.0
+   ],
+   "neck": [
+    62.5,
+    33.5
+   ],
+   "hip": [
+    63.5,
+    41.5
+   ],
+   "nearShoulder": [
+    64.5,
+    35.5
+   ],
+   "farShoulder": [
+    60.5,
+    34.0
+   ],
+   "nearElbow": [
+    63.0,
+    39.5
+   ],
+   "farElbow": [
+    57.5,
+    36.5
+   ],
+   "nearGrip": [
+    53.0,
+    37.0
+   ],
+   "farGrip": [
+    46.5,
+    33.5
+   ],
+   "nearKnee": [
+    59.0,
+    40.5
+   ],
+   "nearFoot": [
+    57.5,
+    54.0
+   ],
+   "farFoot": [
+    52.0,
+    51.0
+   ],
+   "nearPeg": [
+    57.5,
+    54.0
+   ],
+   "frontAxle": [
+    15.5,
+    18.5
+   ],
+   "rearAxle": [
+    14.0,
+    54.0
+   ],
+   "seat": [
+    63.5,
+    43.5
+   ],
+   "rodTip": [
+    15.5,
+    18.5
+   ],
+   "float": [
+    14.0,
+    54.0
+   ],
+   "bobber": [
+    14.0,
+    54.0
+   ],
+   "handlebar": [
+    53.0,
+    37.0
+   ],
+   "frontContact": [
+    14.0,
+    55.5
+   ],
+   "rearContact": [
+    63.5,
+    43.5
+   ]
+  },
+  "checks": {
+   "nearContact": true,
+   "farContact": true,
+   "nearHand": true,
+   "farHand": true,
+   "eye": true,
+   "lineAtTip": true,
+   "lineAtFloat": true,
+   "floatAtWater": true,
+   "noBorder": true
+  },
+  "sha256": "2e1b4c993a4a290497c58f06ade8893369fa9d247ba305180cd7cd247c6d59d3",
+  "coverage": 6763
+ },
+ {
+  "controls": {
+   "actor": "fox",
+   "action": "fishing",
+   "fox": "dune",
+   "prop": "stool",
+   "design": "dune",
+   "split": "train",
+   "color": "red",
+   "paint": 1,
+   "light": "moonlight",
+   "cx": 61,
+   "cy": 42,
+   "floor": 46,
+   "facing": "left",
+   "view": "profile",
+   "lean": -4,
+   "bend": 0,
+   "reach": 2,
+   "pitch": 2,
+   "gesture": "upright",
+   "setting": "cherry grove",
+   "worldSplit": "train"
+  },
+  "pose": 65,
+  "anchors": {
+   "face": [
+    60.5,
+    21.5
+   ],
+   "eye": [
+    57.0,
+    21.0
+   ],
+   "neck": [
+    60.5,
+    28.5
+   ],
+   "hip": [
+    61.5,
+    38.0
+   ],
+   "nearShoulder": [
+    62.5,
+    30.5
+   ],
+   "farShoulder": [
+    58.5,
+    29.0
+   ],
+   "nearElbow": [
+    61.0,
+    34.5
+   ],
+   "farElbow": [
+    55.5,
+    31.5
+   ],
+   "nearGrip": [
+    53.0,
+    32.0
+   ],
+   "farGrip": [
+    46.5,
+    28.5
+   ],
+   "nearKnee": [
+    57.0,
+    37.0
+   ],
+   "nearFoot": [
+    55.5,
+    50.5
+   ],
+   "farFoot": [
+    50.0,
+    47.5
+   ],
+   "nearPeg": [
+    55.5,
+    50.5
+   ],
+   "frontAxle": [
+    25.5,
+    16.0
+   ],
+   "rearAxle": [
+    24.0,
+    54.0
+   ],
+   "seat": [
+    61.5,
+    40.0
+   ],
+   "rodTip": [
+    25.5,
+    16.0
+   ],
+   "float": [
+    24.0,
+    54.0
+   ],
+   "bobber": [
+    24.0,
+    54.0
+   ],
+   "handlebar": [
+    53.0,
+    32.0
+   ],
+   "frontContact": [
+    24.0,
+    55.5
+   ],
+   "rearContact": [
+    61.5,
+    40.0
+   ]
+  },
+  "checks": {
+   "nearContact": true,
+   "farContact": true,
+   "nearHand": true,
+   "farHand": true,
+   "eye": true,
+   "lineAtTip": true,
+   "lineAtFloat": true,
+   "floatAtWater": true,
+   "noBorder": true
+  },
+  "sha256": "5bce6805faddac769114523bc9aa6a420a0f57dcf890bb3615c37c80616b49fa",
+  "coverage": 5795
+ },
+ {
+  "controls": {
+   "actor": "fox",
+   "action": "fishing",
+   "fox": "spur",
+   "prop": "jetty",
+   "design": "spur",
+   "split": "train",
+   "color": "purple",
+   "paint": 2,
+   "light": "sunset",
+   "cx": 61,
+   "cy": 42,
+   "floor": 46,
+   "facing": "left",
+   "view": "profile",
+   "lean": -8,
+   "bend": 2,
+   "reach": 2,
+   "pitch": -2,
+   "gesture": "tucked",
+   "setting": "mountains",
+   "worldSplit": "train"
+  },
+  "pose": 111,
+  "anchors": {
+   "face": [
+    58.0,
+    24.0
+   ],
+   "eye": [
+    54.5,
+    23.5
+   ],
+   "neck": [
+    57.5,
+    34.0
+   ],
+   "hip": [
+    60.5,
+    42.0
+   ],
+   "nearShoulder": [
+    61.5,
+    36.0
+   ],
+   "farShoulder": [
+    55.5,
+    34.5
+   ],
+   "nearElbow": [
+    61.0,
+    39.0
+   ],
+   "farElbow": [
+    52.5,
+    35.0
+   ],
+   "nearGrip": [
+    50.0,
+    35.5
+   ],
+   "farGrip": [
+    43.5,
+    32.0
+   ],
+   "nearKnee": [
+    57.0,
+    41.0
+   ],
+   "nearFoot": [
+    53.5,
+    52.5
+   ],
+   "farFoot": [
+    50.0,
+    49.5
+   ],
+   "nearPeg": [
+    53.5,
+    52.5
+   ],
+   "frontAxle": [
+    18.5,
+    11.0
+   ],
+   "rearAxle": [
+    18.0,
+    55.0
+   ],
+   "seat": [
+    60.5,
+    44.0
+   ],
+   "rodTip": [
+    18.5,
+    11.0
+   ],
+   "float": [
+    18.0,
+    55.0
+   ],
+   "bobber": [
+    18.0,
+    55.0
+   ],
+   "handlebar": [
+    50.0,
+    35.5
+   ],
+   "frontContact": [
+    18.0,
+    56.5
+   ],
+   "rearContact": [
+    60.5,
+    44.0
+   ]
+  },
+  "checks": {
+   "nearContact": true,
+   "farContact": true,
+   "nearHand": true,
+   "farHand": true,
+   "eye": true,
+   "lineAtTip": true,
+   "lineAtFloat": true,
+   "floatAtWater": true,
+   "noBorder": true
+  },
+  "sha256": "5fdcb08ed0d823e9d9ef8bf680cfe2c10df5f4184c0bd91ba551d77f4d386299",
+  "coverage": 5388
+ },
+ {
+  "controls": {
+   "actor": "fox",
+   "action": "fishing",
+   "fox": "spur",
+   "prop": "skiff",
+   "design": "spur",
+   "split": "train",
+   "color": "blue",
+   "paint": 3,
+   "light": "moonlight",
+   "cx": 61,
+   "cy": 42,
+   "floor": 46,
+   "facing": "left",
+   "view": "profile",
+   "lean": -6,
+   "bend": 2,
+   "reach": 2,
+   "pitch": -2,
+   "gesture": "tucked",
+   "setting": "pine lake",
+   "worldSplit": "train"
+  },
+  "pose": 152,
+  "anchors": {
+   "face": [
+    62.0,
+    23.5
+   ],
+   "eye": [
+    58.5,
+    23.0
+   ],
+   "neck": [
+    61.5,
+    33.5
+   ],
+   "hip": [
+    63.5,
+    41.5
+   ],
+   "nearShoulder": [
+    64.5,
+    35.5
+   ],
+   "farShoulder": [
+    59.5,
+    34.0
+   ],
+   "nearElbow": [
+    64.0,
+    38.5
+   ],
+   "farElbow": [
+    56.5,
+    34.5
+   ],
+   "nearGrip": [
+    54.0,
+    35.0
+   ],
+   "farGrip": [
+    47.5,
+    31.5
+   ],
+   "nearKnee": [
+    60.0,
+    40.5
+   ],
+   "nearFoot": [
+    56.5,
+    52.0
+   ],
+   "farFoot": [
+    53.0,
+    49.0
+   ],
+   "nearPeg": [
+    56.5,
+    52.0
+   ],
+   "frontAxle": [
+    20.5,
+    8.5
+   ],
+   "rearAxle": [
+    20.0,
+    55.0
+   ],
+   "seat": [
+    63.5,
+    43.5
+   ],
+   "rodTip": [
+    20.5,
+    8.5
+   ],
+   "float": [
+    20.0,
+    55.0
+   ],
+   "bobber": [
+    20.0,
+    55.0
+   ],
+   "handlebar": [
+    54.0,
+    35.0
+   ],
+   "frontContact": [
+    20.0,
+    56.5
+   ],
+   "rearContact": [
+    63.5,
+    43.5
+   ]
+  },
+  "checks": {
+   "nearContact": true,
+   "farContact": true,
+   "nearHand": true,
+   "farHand": true,
+   "eye": true,
+   "lineAtTip": true,
+   "lineAtFloat": true,
+   "floatAtWater": true,
+   "noBorder": true
+  },
+  "sha256": "497077085d4ee61620cd094382a530d0002b5cf2bbe09d63ad06a256593775f0",
+  "coverage": 6886
+ },
+ {
+  "controls": {
+   "actor": "fox",
+   "action": "fishing",
+   "fox": "spur",
+   "prop": "creel",
+   "design": "spur",
+   "split": "train",
+   "color": "red",
+   "paint": 0,
+   "light": "dawn",
+   "cx": 61,
+   "cy": 42,
+   "floor": 46,
+   "facing": "left",
+   "view": "profile",
+   "lean": -10,
+   "bend": 0,
+   "reach": 2,
+   "pitch": -2,
+   "gesture": "upright",
+   "setting": "harbor",
+   "worldSplit": "train"
+  },
+  "pose": 14,
+  "anchors": {
+   "face": [
+    57.5,
+    20.5
+   ],
+   "eye": [
+    54.0,
+    20.0
+   ],
+   "neck": [
+    57.0,
+    30.5
+   ],
+   "hip": [
+    61.0,
+    40.0
+   ],
+   "nearShoulder": [
+    62.0,
+    32.5
+   ],
+   "farShoulder": [
+    55.0,
+    31.0
+   ],
+   "nearElbow": [
+    60.5,
+    34.5
+   ],
+   "farElbow": [
+    52.0,
+    31.5
+   ],
+   "nearGrip": [
+    49.5,
+    32.0
+   ],
+   "farGrip": [
+    43.0,
+    28.5
+   ],
+   "nearKnee": [
+    56.5,
+    39.0
+   ],
+   "nearFoot": [
+    55.0,
+    50.5
+   ],
+   "farFoot": [
+    49.5,
+    47.5
+   ],
+   "nearPeg": [
+    55.0,
+    50.5
+   ],
+   "frontAxle": [
+    20.0,
+    8.5
+   ],
+   "rearAxle": [
+    18.5,
+    54.0
+   ],
+   "seat": [
+    61.0,
+    42.0
+   ],
+   "rodTip": [
+    20.0,
+    8.5
+   ],
+   "float": [
+    18.5,
+    54.0
+   ],
+   "bobber": [
+    18.5,
+    54.0
+   ],
+   "handlebar": [
+    49.5,
+    32.0
+   ],
+   "frontContact": [
+    18.5,
+    55.5
+   ],
+   "rearContact": [
+    61.0,
+    42.0
+   ]
+  },
+  "checks": {
+   "nearContact": true,
+   "farContact": true,
+   "nearHand": true,
+   "farHand": true,
+   "eye": true,
+   "lineAtTip": true,
+   "lineAtFloat": true,
+   "floatAtWater": true,
+   "noBorder": true
+  },
+  "sha256": "e6c8b1bca513d23fe4c0703575e802582dc16ede2a0da3f68f76e87eb8ef551c",
+  "coverage": 6097
+ },
+ {
+  "controls": {
+   "actor": "fox",
+   "action": "fishing",
+   "fox": "brook",
+   "prop": "skiff",
+   "design": "brook",
+   "split": "train",
+   "color": "purple",
+   "paint": 1,
+   "light": "sunset",
+   "cx": 61,
+   "cy": 42,
+   "floor": 46,
+   "facing": "left",
+   "view": "profile",
+   "lean": -10,
+   "bend": 2,
+   "reach": -2,
+   "pitch": 2,
+   "gesture": "tucked",
+   "setting": "cherry pond",
+   "worldSplit": "train"
+  },
+  "pose": 94,
+  "anchors": {
+   "face": [
+    59.0,
+    26.0
+   ],
+   "eye": [
+    55.5,
+    25.5
+   ],
+   "neck": [
+    59.5,
+    33.5
+   ],
+   "hip": [
+    63.5,
+    41.5
+   ],
+   "nearShoulder": [
+    64.5,
+    35.5
+   ],
+   "farShoulder": [
+    57.5,
+    34.0
+   ],
+   "nearElbow": [
+    64.0,
+    40.5
+   ],
+   "farElbow": [
+    54.5,
+    36.5
+   ],
+   "nearGrip": [
+    50.0,
+    37.0
+   ],
+   "farGrip": [
+    43.5,
+    33.5
+   ],
+   "nearKnee": [
+    60.0,
+    40.5
+   ],
+   "nearFoot": [
+    56.5,
+    54.0
+   ],
+   "farFoot": [
+    53.0,
+    51.0
+   ],
+   "nearPeg": [
+    56.5,
+    54.0
+   ],
+   "frontAxle": [
+    12.5,
+    18.5
+   ],
+   "rearAxle": [
+    12.0,
+    55.0
+   ],
+   "seat": [
+    63.5,
+    43.5
+   ],
+   "rodTip": [
+    12.5,
+    18.5
+   ],
+   "float": [
+    12.0,
+    55.0
+   ],
+   "bobber": [
+    12.0,
+    55.0
+   ],
+   "handlebar": [
+    50.0,
+    37.0
+   ],
+   "frontContact": [
+    12.0,
+    56.5
+   ],
+   "rearContact": [
+    63.5,
+    43.5
+   ]
+  },
+  "checks": {
+   "nearContact": true,
+   "farContact": true,
+   "nearHand": true,
+   "farHand": true,
+   "eye": true,
+   "lineAtTip": true,
+   "lineAtFloat": true,
+   "floatAtWater": true,
+   "noBorder": true
+  },
+  "sha256": "5e4c3d9cd26c574cc2146313176a074ca95b72714004262ae84b9ff18d6ef6e3",
+  "coverage": 6967
+ },
+ {
+  "controls": {
+   "actor": "fox",
+   "action": "fishing",
+   "fox": "brook",
+   "prop": "creel",
+   "design": "brook",
+   "split": "train",
+   "color": "blue",
+   "paint": 2,
+   "light": "daylight",
+   "cx": 61,
+   "cy": 42,
+   "floor": 46,
+   "facing": "left",
+   "view": "profile",
+   "lean": -6,
+   "bend": -2,
+   "reach": 0,
+   "pitch": 0,
+   "gesture": "tucked",
+   "setting": "city",
+   "worldSplit": "train"
+  },
+  "pose": 160,
+  "anchors": {
+   "face": [
+    58.5,
+    23.5
+   ],
+   "eye": [
+    55.0,
+    23.0
+   ],
+   "neck": [
+    59.0,
+    32.0
+   ],
+   "hip": [
+    61.0,
+    40.0
+   ],
+   "nearShoulder": [
+    62.0,
+    34.0
+   ],
+   "farShoulder": [
+    57.0,
+    32.5
+   ],
+   "nearElbow": [
+    59.5,
+    36.0
+   ],
+   "farElbow": [
+    54.0,
+    34.0
+   ],
+   "nearGrip": [
+    50.5,
+    34.5
+   ],
+   "farGrip": [
+    44.0,
+    31.0
+   ],
+   "nearKnee": [
+    55.5,
+    39.0
+   ],
+   "nearFoot": [
+    56.0,
+    51.5
+   ],
+   "farFoot": [
+    48.5,
+    48.5
+   ],
+   "nearPeg": [
+    56.0,
+    51.5
+   ],
+   "frontAxle": [
+    19.0,
+    15.0
+   ],
+   "rearAxle": [
+    16.5,
+    53.0
+   ],
+   "seat": [
+    61.0,
+    42.0
+   ],
+   "rodTip": [
+    19.0,
+    15.0
+   ],
+   "float": [
+    16.5,
+    53.0
+   ],
+   "bobber": [
+    16.5,
+    53.0
+   ],
+   "handlebar": [
+    50.5,
+    34.5
+   ],
+   "frontContact": [
+    16.5,
+    54.5
+   ],
+   "rearContact": [
+    61.0,
+    42.0
+   ]
+  },
+  "checks": {
+   "nearContact": true,
+   "farContact": true,
+   "nearHand": true,
+   "farHand": true,
+   "eye": true,
+   "lineAtTip": true,
+   "lineAtFloat": true,
+   "floatAtWater": true,
+   "noBorder": true
+  },
+  "sha256": "890eb8302db71657b25e3f67fcaaff9bfdd5c97c011da5d3aae44b270f511310",
+  "coverage": 6105
+ },
+ {
+  "controls": {
+   "actor": "fox",
+   "action": "fishing",
+   "fox": "brook",
+   "prop": "stool",
+   "design": "brook",
+   "split": "train",
+   "color": "golden",
+   "paint": 3,
+   "light": "moonlight",
+   "cx": 61,
+   "cy": 42,
+   "floor": 46,
+   "facing": "left",
+   "view": "profile",
+   "lean": -4,
+   "bend": 2,
+   "reach": 2,
+   "pitch": 2,
+   "gesture": "upright",
+   "setting": "sea cliffs",
+   "worldSplit": "train"
+  },
+  "pose": 13,
+  "anchors": {
+   "face": [
+    60.0,
+    21.0
+   ],
+   "eye": [
+    56.5,
+    20.5
+   ],
+   "neck": [
+    60.5,
+    28.5
+   ],
+   "hip": [
+    61.5,
+    38.0
+   ],
+   "nearShoulder": [
+    62.5,
+    30.5
+   ],
+   "farShoulder": [
+    58.5,
+    29.0
+   ],
+   "nearElbow": [
+    62.0,
+    35.5
+   ],
+   "farElbow": [
+    55.5,
+    31.5
+   ],
+   "nearGrip": [
+    53.0,
+    32.0
+   ],
+   "farGrip": [
+    46.5,
+    28.5
+   ],
+   "nearKnee": [
+    58.0,
+    37.0
+   ],
+   "nearFoot": [
+    54.5,
+    50.5
+   ],
+   "farFoot": [
+    51.0,
+    47.5
+   ],
+   "nearPeg": [
+    54.5,
+    50.5
+   ],
+   "frontAxle": [
+    25.5,
+    16.0
+   ],
+   "rearAxle": [
+    25.0,
+    55.0
+   ],
+   "seat": [
+    61.5,
+    40.0
+   ],
+   "rodTip": [
+    25.5,
+    16.0
+   ],
+   "float": [
+    25.0,
+    55.0
+   ],
+   "bobber": [
+    25.0,
+    55.0
+   ],
+   "handlebar": [
+    53.0,
+    32.0
+   ],
+   "frontContact": [
+    25.0,
+    56.5
+   ],
+   "rearContact": [
+    61.5,
+    40.0
+   ]
+  },
+  "checks": {
+   "nearContact": true,
+   "farContact": true,
+   "nearHand": true,
+   "farHand": true,
+   "eye": true,
+   "lineAtTip": true,
+   "lineAtFloat": true,
+   "floatAtWater": true,
+   "noBorder": true
+  },
+  "sha256": "d2d810ba0f0d559dc57ecbc6b4080f3a5cbe97dbb21f750e8c74159f679fb8b1",
+  "coverage": 5807
+ },
+ {
+  "controls": {
+   "actor": "fox",
+   "action": "fishing",
+   "fox": "frost",
+   "prop": "jetty",
+   "design": "frost",
+   "split": "test_fox",
+   "color": "purple",
+   "paint": 0,
+   "light": "sunset",
+   "cx": 61,
+   "cy": 42,
+   "floor": 46,
+   "facing": "left",
+   "view": "profile",
+   "lean": -4,
+   "bend": 2,
+   "reach": 0,
+   "pitch": 0,
+   "gesture": "upright",
+   "setting": "cherry grove",
+   "worldSplit": "test_fox"
+  },
+  "pose": 205,
+  "anchors": {
+   "face": [
+    59.0,
+    23.0
+   ],
+   "eye": [
+    55.5,
+    22.5
+   ],
+   "neck": [
+    59.5,
+    32.5
+   ],
+   "hip": [
+    60.5,
+    42.0
+   ],
+   "nearShoulder": [
+    61.5,
+    34.5
+   ],
+   "farShoulder": [
+    57.5,
+    33.0
+   ],
+   "nearElbow": [
+    61.0,
+    38.5
+   ],
+   "farElbow": [
+    54.5,
+    34.5
+   ],
+   "nearGrip": [
+    51.0,
+    35.0
+   ],
+   "farGrip": [
+    44.5,
+    31.5
+   ],
+   "nearKnee": [
+    57.0,
+    41.0
+   ],
+   "nearFoot": [
+    53.5,
+    53.5
+   ],
+   "farFoot": [
+    50.0,
+    50.5
+   ],
+   "nearPeg": [
+    53.5,
+    53.5
+   ],
+   "frontAxle": [
+    17.5,
+    14.5
+   ],
+   "rearAxle": [
+    17.0,
+    55.0
+   ],
+   "seat": [
+    60.5,
+    44.0
+   ],
+   "rodTip": [
+    17.5,
+    14.5
+   ],
+   "float": [
+    17.0,
+    55.0
+   ],
+   "bobber": [
+    17.0,
+    55.0
+   ],
+   "handlebar": [
+    51.0,
+    35.0
+   ],
+   "frontContact": [
+    17.0,
+    56.5
+   ],
+   "rearContact": [
+    60.5,
+    44.0
+   ]
+  },
+  "checks": {
+   "nearContact": true,
+   "farContact": true,
+   "nearHand": true,
+   "farHand": true,
+   "eye": true,
+   "lineAtTip": true,
+   "lineAtFloat": true,
+   "floatAtWater": true,
+   "noBorder": true
+  },
+  "sha256": "593e3df72598aac55419895a911c21794c6f3c849fff1b7ebea22a40d9e1a8bf",
+  "coverage": 5894
+ },
+ {
+  "controls": {
+   "actor": "fox",
+   "action": "fishing",
+   "fox": "kit",
+   "prop": "stool",
+   "design": "kit",
+   "split": "test_fox",
+   "color": "blue",
+   "paint": 1,
+   "light": "daylight",
+   "cx": 61,
+   "cy": 42,
+   "floor": 46,
+   "facing": "left",
+   "view": "profile",
+   "lean": -4,
+   "bend": -2,
+   "reach": 0,
+   "pitch": 0,
+   "gesture": "tucked",
+   "setting": "mountains",
+   "worldSplit": "test_fox"
+  },
+  "pose": 201,
+  "anchors": {
+   "face": [
+    60.5,
+    23.0
+   ],
+   "eye": [
+    57.0,
+    22.5
+   ],
+   "neck": [
+    60.5,
+    30.0
+   ],
+   "hip": [
+    61.5,
+    38.0
+   ],
+   "nearShoulder": [
+    62.5,
+    32.0
+   ],
+   "farShoulder": [
+    58.5,
+    30.5
+   ],
+   "nearElbow": [
+    60.0,
+    34.0
+   ],
+   "farElbow": [
+    55.5,
+    32.0
+   ],
+   "nearGrip": [
+    52.0,
+    32.5
+   ],
+   "farGrip": [
+    45.5,
+    29.0
+   ],
+   "nearKnee": [
+    56.0,
+    37.0
+   ],
+   "nearFoot": [
+    56.5,
+    49.5
+   ],
+   "farFoot": [
+    49.0,
+    46.5
+   ],
+   "nearPeg": [
+    56.5,
+    49.5
+   ],
+   "frontAxle": [
+    22.5,
+    12.5
+   ],
+   "rearAxle": [
+    20.0,
+    53.0
+   ],
+   "seat": [
+    61.5,
+    40.0
+   ],
+   "rodTip": [
+    22.5,
+    12.5
+   ],
+   "float": [
+    20.0,
+    53.0
+   ],
+   "bobber": [
+    20.0,
+    53.0
+   ],
+   "handlebar": [
+    52.0,
+    32.5
+   ],
+   "frontContact": [
+    20.0,
+    54.5
+   ],
+   "rearContact": [
+    61.5,
+    40.0
+   ]
+  },
+  "checks": {
+   "nearContact": true,
+   "farContact": true,
+   "nearHand": true,
+   "farHand": true,
+   "eye": true,
+   "lineAtTip": true,
+   "lineAtFloat": true,
+   "floatAtWater": true,
+   "noBorder": true
+  },
+  "sha256": "9713c33bed09a426033d8cf7e79cc51037e68b888047476b6f782294bcc5eb96",
+  "coverage": 5608
+ },
+ {
+  "controls": {
+   "actor": "fox",
+   "action": "fishing",
+   "fox": "dune",
+   "prop": "raft",
+   "design": "dune",
+   "split": "test_prop",
+   "color": "golden",
+   "paint": 2,
+   "light": "daylight",
+   "cx": 61,
+   "cy": 42,
+   "floor": 46,
+   "facing": "left",
+   "view": "profile",
+   "lean": -8,
+   "bend": 0,
+   "reach": 0,
+   "pitch": -2,
+   "gesture": "upright",
+   "setting": "pine lake",
+   "worldSplit": "test_prop"
+  },
+  "pose": 211,
+  "anchors": {
+   "face": [
+    59.5,
+    22.5
+   ],
+   "eye": [
+    56.0,
+    22.0
+   ],
+   "neck": [
+    59.5,
+    31.5
+   ],
+   "hip": [
+    62.5,
+    41.0
+   ],
+   "nearShoulder": [
+    63.5,
+    33.5
+   ],
+   "farShoulder": [
+    57.5,
+    32.0
+   ],
+   "nearElbow": [
+    62.0,
+    35.5
+   ],
+   "farElbow": [
+    54.5,
+    32.5
+   ],
+   "nearGrip": [
+    51.0,
+    33.0
+   ],
+   "farGrip": [
+    44.5,
+    29.5
+   ],
+   "nearKnee": [
+    58.0,
+    40.0
+   ],
+   "nearFoot": [
+    56.5,
+    51.5
+   ],
+   "farFoot": [
+    51.0,
+    48.5
+   ],
+   "nearPeg": [
+    56.5,
+    51.5
+   ],
+   "frontAxle": [
+    17.5,
+    7.5
+   ],
+   "rearAxle": [
+    16.0,
+    54.0
+   ],
+   "seat": [
+    62.5,
+    43.0
+   ],
+   "rodTip": [
+    17.5,
+    7.5
+   ],
+   "float": [
+    16.0,
+    54.0
+   ],
+   "bobber": [
+    16.0,
+    54.0
+   ],
+   "handlebar": [
+    51.0,
+    33.0
+   ],
+   "frontContact": [
+    16.0,
+    55.5
+   ],
+   "rearContact": [
+    62.5,
+    43.0
+   ]
+  },
+  "checks": {
+   "nearContact": true,
+   "farContact": true,
+   "nearHand": true,
+   "farHand": true,
+   "eye": true,
+   "lineAtTip": true,
+   "lineAtFloat": true,
+   "floatAtWater": true,
+   "noBorder": true
+  },
+  "sha256": "c05c3e6af31852babba364168daf46ce4f102fd73efe1d2fd000d12a6d80f3cc",
+  "coverage": 5993
+ },
+ {
+  "controls": {
+   "actor": "fox",
+   "action": "fishing",
+   "fox": "fern",
+   "prop": "lantern",
+   "design": "fern",
+   "split": "test_prop",
+   "color": "red",
+   "paint": 3,
+   "light": "moonlight",
+   "cx": 61,
+   "cy": 42,
+   "floor": 46,
+   "facing": "left",
+   "view": "profile",
+   "lean": -8,
+   "bend": -2,
+   "reach": -2,
+   "pitch": -2,
+   "gesture": "upright",
+   "setting": "harbor",
+   "worldSplit": "test_prop"
+  },
+  "pose": 203,
+  "anchors": {
+   "face": [
+    56.5,
+    22.5
+   ],
+   "eye": [
+    53.0,
+    22.0
+   ],
+   "neck": [
+    57.0,
+    32.5
+   ],
+   "hip": [
+    60.0,
+    42.0
+   ],
+   "nearShoulder": [
+    61.0,
+    34.5
+   ],
+   "farShoulder": [
+    55.0,
+    33.0
+   ],
+   "nearElbow": [
+    58.5,
+    35.5
+   ],
+   "farElbow": [
+    52.0,
+    33.5
+   ],
+   "nearGrip": [
+    47.5,
+    34.0
+   ],
+   "farGrip": [
+    41.0,
+    30.5
+   ],
+   "nearKnee": [
+    54.5,
+    41.0
+   ],
+   "nearFoot": [
+    55.0,
+    52.5
+   ],
+   "farFoot": [
+    47.5,
+    49.5
+   ],
+   "nearPeg": [
+    55.0,
+    52.5
+   ],
+   "frontAxle": [
+    13.5,
+    7.0
+   ],
+   "rearAxle": [
+    11.0,
+    53.0
+   ],
+   "seat": [
+    60.0,
+    44.0
+   ],
+   "rodTip": [
+    13.5,
+    7.0
+   ],
+   "float": [
+    11.0,
+    53.0
+   ],
+   "bobber": [
+    11.0,
+    53.0
+   ],
+   "handlebar": [
+    47.5,
+    34.0
+   ],
+   "frontContact": [
+    11.0,
+    54.5
+   ],
+   "rearContact": [
+    60.0,
+    44.0
+   ]
+  },
+  "checks": {
+   "nearContact": true,
+   "farContact": true,
+   "nearHand": true,
+   "farHand": true,
+   "eye": true,
+   "lineAtTip": true,
+   "lineAtFloat": true,
+   "floatAtWater": true,
+   "noBorder": true
+  },
+  "sha256": "c52ff0fb7900fc3c37f1d8ff1a2ed15536140915e4dfa9b3553218bb381d68ae",
+  "coverage": 6101
+ }
+]

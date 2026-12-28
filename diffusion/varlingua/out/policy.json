@@ -1,0 +1,218 @@
+{
+ "ambiguous": {
+  "rules": {
+   "n": 205,
+   "correct": 0,
+   "accepted": 0,
+   "abstained": 205,
+   "false_positive": 0,
+   "wrong_label": 0,
+   "recall": null,
+   "precision": null,
+   "false_positive_rate": 0.0
+  },
+  "learned_filter": {
+   "n": 205,
+   "correct": 0,
+   "accepted": 0,
+   "abstained": 205,
+   "false_positive": 0,
+   "wrong_label": 0,
+   "recall": null,
+   "precision": null,
+   "false_positive_rate": 0.0
+  }
+ },
+ "inflection": {
+  "rules": {
+   "n": 183,
+   "correct": 0,
+   "accepted": 0,
+   "abstained": 183,
+   "false_positive": 0,
+   "wrong_label": 0,
+   "recall": 0.0,
+   "precision": null,
+   "false_positive_rate": null
+  },
+  "learned_filter": {
+   "n": 183,
+   "correct": 0,
+   "accepted": 0,
+   "abstained": 183,
+   "false_positive": 0,
+   "wrong_label": 0,
+   "recall": 0.0,
+   "precision": null,
+   "false_positive_rate": null
+  }
+ },
+ "one_edit": {
+  "rules": {
+   "n": 1800,
+   "correct": 776,
+   "accepted": 776,
+   "abstained": 1024,
+   "false_positive": 0,
+   "wrong_label": 0,
+   "recall": 0.431111,
+   "precision": 1.0,
+   "false_positive_rate": null
+  },
+  "learned_filter": {
+   "n": 1800,
+   "correct": 738,
+   "accepted": 738,
+   "abstained": 1062,
+   "false_positive": 0,
+   "wrong_label": 0,
+   "recall": 0.41,
+   "precision": 1.0,
+   "false_positive_rate": null
+  }
+ },
+ "pronounceable": {
+  "rules": {
+   "n": 1000,
+   "correct": 0,
+   "accepted": 0,
+   "abstained": 1000,
+   "false_positive": 0,
+   "wrong_label": 0,
+   "recall": null,
+   "precision": null,
+   "false_positive_rate": 0.0
+  },
+  "learned_filter": {
+   "n": 1000,
+   "correct": 0,
+   "accepted": 0,
+   "abstained": 1000,
+   "false_positive": 0,
+   "wrong_label": 0,
+   "recall": null,
+   "precision": null,
+   "false_positive_rate": 0.0
+  }
+ },
+ "random": {
+  "rules": {
+   "n": 1000,
+   "correct": 0,
+   "accepted": 0,
+   "abstained": 1000,
+   "false_positive": 0,
+   "wrong_label": 0,
+   "recall": null,
+   "precision": null,
+   "false_positive_rate": 0.0
+  },
+  "learned_filter": {
+   "n": 1000,
+   "correct": 0,
+   "accepted": 0,
+   "abstained": 1000,
+   "false_positive": 0,
+   "wrong_label": 0,
+   "recall": null,
+   "precision": null,
+   "false_positive_rate": 0.0
+  }
+ },
+ "real_far": {
+  "rules": {
+   "n": 1000,
+   "correct": 0,
+   "accepted": 0,
+   "abstained": 1000,
+   "false_positive": 0,
+   "wrong_label": 0,
+   "recall": null,
+   "precision": null,
+   "false_positive_rate": 0.0
+  },
+  "learned_filter": {
+   "n": 1000,
+   "correct": 0,
+   "accepted": 0,
+   "abstained": 1000,
+   "false_positive": 0,
+   "wrong_label": 0,
+   "recall": null,
+   "precision": null,
+   "false_positive_rate": 0.0
+  }
+ },
+ "real_neighbor": {
+  "rules": {
+   "n": 694,
+   "correct": 0,
+   "accepted": 0,
+   "abstained": 694,
+   "false_positive": 0,
+   "wrong_label": 0,
+   "recall": null,
+   "precision": null,
+   "false_positive_rate": 0.0
+  },
+  "learned_filter": {
+   "n": 694,
+   "correct": 0,
+   "accepted": 0,
+   "abstained": 694,
+   "false_positive": 0,
+   "wrong_label": 0,
+   "recall": null,
+   "precision": null,
+   "false_positive_rate": 0.0
+  }
+ },
+ "root": {
+  "rules": {
+   "n": 285,
+   "correct": 0,
+   "accepted": 0,
+   "abstained": 285,
+   "false_positive": 0,
+   "wrong_label": 0,
+   "recall": 0.0,
+   "precision": null,
+   "false_positive_rate": null
+  },
+  "learned_filter": {
+   "n": 285,
+   "correct": 0,
+   "accepted": 0,
+   "abstained": 285,
+   "false_positive": 0,
+   "wrong_label": 0,
+   "recall": 0.0,
+   "precision": null,
+   "false_positive_rate": null
+  }
+ },
+ "two_edit": {
+  "rules": {
+   "n": 700,
+   "correct": 0,
+   "accepted": 0,
+   "abstained": 700,
+   "false_positive": 0,
+   "wrong_label": 0,
+   "recall": 0.0,
+   "precision": null,
+   "false_positive_rate": null
+  },
+  "learned_filter": {
+   "n": 700,
+   "correct": 0,
+   "accepted": 0,
+   "abstained": 700,
+   "false_positive": 0,
+   "wrong_label": 0,
+   "recall": 0.0,
+   "precision": null,
+   "false_positive_rate": null
+  }
+ }
+}
