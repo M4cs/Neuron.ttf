@@ -135,11 +135,14 @@ def effect(stats, cue, seed):
 
 
 def cue_text(stats):
-    typed = [token if name==token else f'{token} ({name})' for name,token in stats['forms'].items()]
-    environment = [stats['forms'][c] for c in stats['scenery'] if c in stats['forms']]
+    typed = [token if name==token else f'{token} ({name})' for name,token in stats['forms'].items() if name not in stats['fallback']]
+    approximate=[name+' → '+stats['fallback'][name] for name in stats['forms'] if name in stats['fallback']]
+    environment = [stats['forms'][c] for c in stats['scenery'] if c in stats['forms'] and c not in stats['fallback']]
     text = 'Supported cues · '+', '.join(typed) if typed else 'No supported cues'
     if environment:
         text += '\nScenery cues · '+', '.join(environment)
+    if approximate:
+        text += '\nApproximate cues · '+', '.join(approximate)
     return text
 
 
@@ -214,7 +217,7 @@ def render(m, plan, built, fixture, pairs, summaries, lines, proof, out):
         lead='Try a pose and a setting together, such as a sleeping fox on the beach.' if m.b.get('combinations') else 'Enter one subject and an optional cue.'
         form = f'''<h2>Try a prompt</h2>
         <p>{lead} Change the seed to sample again.</p>
-        <form id="editor" autocomplete="off"><label class="eyebrow" for="prompt">Prompt</label>
+        <form id="editor" autocomplete="off"><div class="live-line"><label class="eyebrow" for="prompt">Prompt</label><label class="live-toggle"><input type="checkbox" id="livePreview" checked>Live preview</label></div>
         <input class="term" id="prompt" type="text" maxlength="132" required spellcheck="false" value="{esc(pairs[0][0])}">
         <div class="row"><label class="seed" for="seed"><small>Seed</small><input id="seed" type="text"
         inputmode="numeric" maxlength="10" value="{pairs[0][1]}"></label>

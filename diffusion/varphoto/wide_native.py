@@ -496,7 +496,9 @@ def validate(out, depth):
         if j%10==9:print('Verified',j+1,'new classes',flush=True)
     for row in plan.get('worldFit',{}).get('links',[]):
         k=plan['classes'].index(row['label'])
-        for cue in row['cues']:
+        wanted=row['cues']
+        if depth=='smoke':wanted=wanted[:1]
+        for cue in wanted:
             cue_id=m.b['atmospheres'].index(cue)
             word=cue.replace('+',' ') if '+' in cue else next(w for w,j in m.b['sky'].items() if j==cue_id)
             prompt=m.prior['prompts'][k]+' '+word
@@ -508,6 +510,13 @@ def validate(out, depth):
             if i is not None:
                 check(meaning(m.b,text)==(i,0 if c is None else c+1),text)
                 test(text,13,[16])
+    if m.b.get('actorFirst'):
+        for phrase in ['forest fox','a fox in the woods','the fox in a forest','a wolf on the coast','a dog by the creek','a bear on a peak','a fox at sunrise','a mountain bike']:
+            if 'bike' in phrase and 'bicycle' not in plan['classes']:continue
+            i,j=meaning(m.b,phrase)
+            actor=next(w for w in phrase.split()if w in ('fox','wolf','dog','bear','bike'))
+            check(plan['classes'][i]==('bicycle'if actor=='bike'else actor)and j>0,'Missing actor or location '+phrase)
+            test(phrase,130,[16])
     evidence=dict(what=plan['provenance']['kind'],font=manifest['font'],depth=depth,
                   parser=parser,parentFrames=len(baseline)*len(original_steps),
                   frames=sum(len(r['stages'])for r in results),seeds0and64CoarseRMSE=controls,

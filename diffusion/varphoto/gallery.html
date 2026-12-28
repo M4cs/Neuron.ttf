@@ -113,7 +113,12 @@ textarea{width:100%;height:130px;overflow-wrap:anywhere;resize:vertical}
 #laboratory{padding-bottom:25px}
 @media(max-width:850px){.compare{grid-template-columns:1fr;gap:12px}}
 @media(max-width:520px){.promptbar{font-size:12px}.controls{display:grid;grid-template-columns:1fr 1fr;row-gap:10px;column-gap:10px}#stage{grid-row:1;grid-column:1;width:100%;min-width:80px}#step{grid-column:2;grid-row:1;text-align:right}#replay,#toggle{grid-row:2;min-height:39px}.controls button{font-size:14px}#step{font-size:13px}#stage{width:calc(200% - 72px)}#step{pointer-events:none}.example-cap{font-size:12px}.example-cap b{overflow-wrap:anywhere}.actions button{font-size:13px}.caption{font-size:11px}}
-</style>
+
+.live-line{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+label.live-toggle{display:inline-flex;align-items:center;gap:7px;cursor:pointer;font:600 13px/20px system-ui,sans-serif;letter-spacing:0;text-transform:none;white-space:nowrap;margin:0;min-height:28px;color:inherit}
+label.live-toggle input[type=checkbox]{appearance:auto;display:block;position:static;width:16px;height:16px;flex:none;opacity:1;margin:0;padding:0;accent-color:var(--live-accent,#02664e);cursor:pointer}
+label.live-toggle:has(:focus-visible){outline:2px solid currentColor;outline-offset:3px;border-radius:4px}
+#editor .live-toggle{margin-top:4px;--live-accent:#096664}</style>
 <noscript><style>.controls,form,#copy,nav,.caption .small,#laboratory{display:none}.example{cursor:default}</style></noscript>
 </head>
 <body>
@@ -130,6 +135,7 @@ textarea{width:100%;height:130px;overflow-wrap:anywhere;resize:vertical}
 <div class="promptbar"><label for="prompt">Prompt</label><button id="browse" class="small" type="button" aria-expanded="false" aria-controls="words">Browse subjects ↓</button></div>
 <input id="prompt" required maxlength="128" value="@@PROMPT@@" autocomplete="off" spellcheck="false" autocapitalize="off">
 <div id="words" hidden>@@VOCAB@@</div>
+<label class="live-toggle"><input type="checkbox" id="livePreview" checked>Live preview</label>
 <div class="generate">
 <div><label for="seed">Seed</label><div class="seed"><button type="button" id="prev" aria-label="Previous seed">−</button><input id="seed" type="number" value="@@SEED@@" min="0" max="4294967295" required><button type="button" id="next" aria-label="Next seed">+</button></div></div>
 <button class="primary" type="submit" id="go">Generate ↗</button>

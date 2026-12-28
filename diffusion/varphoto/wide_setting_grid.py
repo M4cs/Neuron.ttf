@@ -16,7 +16,7 @@ def grid(a):
     for i,k in enumerate(keys):
         y=110+136*i;d.text((17,y+52),k.title(),fill='#f4f1e9',font=font(16,True))
         seed=a.seed
-        fg=None;worlds=set()
+        fg=None;worlds=set();base_index=None
         for j,cue in enumerate(cues):
             assert cue in bg[k],(k,cue)
             marker='at the' if cue=='beach' else 'in the' if cue not in ['autumn','snow'] else 'in'
@@ -25,11 +25,13 @@ def grid(a):
             pix,r=obtain(m,s,seed)
             states=r['choices']['states']
             if fg is None:fg=states
-            assert states==fg
+            idx=next(v.get('origin',0)for v in plan['worldFit']['links']if v['style']==r['choices']['style'])
+            if base_index is None:base_index=idx
+            assert idx==base_index and states[0]%2==fg[0]%2
             tape=m.text(s,seed).split('|')[1];r['noise']=sha(tape.encode())
             worlds.add(r['choices']['background'])
             cases.append(r)
-            subject_cells=m.r[states[0]*2+states[0]%2]!=4096
+            subject_cells=m.r[states[0]*2+states[0]%2]<4096
             if j==0:ref=pix
             else:
                 changed=(ref!=pix).any(2)

@@ -60,18 +60,49 @@ function show(display){
   screen.scrollTop=0;screen.scrollLeft=0;
 }
 const meta=$('info').textContent;
-function generate(phrase,value){
+function bindLivePreview(fields, renderPreview, pausePreview, message, delay) {
+  const toggle = document.getElementById('livePreview')
+  let pending = 0, composing = false
+  function cancel() {
+    clearTimeout(pending)
+    pending = 0
+  }
+  function schedule(event) {
+    cancel()
+    if (composing || event?.isComposing) return
+    if (!toggle.checked) return message(false)
+    pausePreview()
+    message(true)
+    pending = setTimeout(() => {
+      pending = 0
+      if (toggle.checked && !composing) renderPreview()
+    }, delay)
+  }
+  for (const field of fields) {
+    field.addEventListener('compositionstart', () => { composing = true; cancel() })
+    field.addEventListener('compositionend', event => { composing = false; schedule(event) })
+    field.addEventListener('input', schedule)
+  }
+  toggle.addEventListener('change', schedule)
+  window.addEventListener('pagehide', cancel)
+  return cancel
+}
+const cancelPreview=bindLivePreview([input,seed],()=>generate(input.value,seed.value,true),pause,
+  live=>status(live?'Updating preview…':'Live preview is off. Press Enter or Generate to apply edits.'),235);
+function generate(phrase,value,preview=false){
+  cancelPreview();
+  if(String(value).trim()===''){status('Use a whole seed from 0 to 4294967295.',true);return}
   const p=clean(phrase), n=Number(value);
   if(!explain(p))return;
   if(!Number.isInteger(n)||n<0||n>4294967295){status('Use a whole seed from 0 to 4294967295.',true);return}
-  pause(); current=[p,n]; input.value=p; seed.value=n;
+  pause(); current=[p,n];
+  if(!preview){input.value=p; seed.value=n;}
   textNode.data=p+'|'+tape(n)+'.'; show(false);step(SPEC.steps);
   refresh(true);
   screen.setAttribute('aria-label',p+', seed '+n+'. Select Show text to read the input.');
   for(const [i,el] of examples.entries())el.setAttribute('aria-pressed',String(SPEC.examples[i][0]===p&&SPEC.examples[i][1]===n));
 }
 $('editor').addEventListener('submit',e=>{e.preventDefault();generate(input.value,seed.value)});
-for(const el of [input,seed])el.addEventListener('input',()=>status('Press Generate to apply your changes.'));
 $('prev').onclick=()=>generate(input.value,(Number(seed.value)-1)>>>0);
 $('next').onclick=()=>generate(input.value,(Number(seed.value)+1)>>>0);
 for(const [i,el] of examples.entries())el.onclick=()=>{
@@ -116,6 +147,7 @@ inspect.ontoggle=()=>refresh(true);
 alternate.oninput=()=>refresh(false);
 $('reload').onclick=()=>refresh(true);
 $('apply').onclick=()=>{
+  cancelPreview();
   const full=$('line').value.trim(), parts=full.split('|'), phrase=parts[0];
   const raw=parts.length===2?parts[1].slice(0,-1):'';
   if(phrase.length>128||clean(phrase)!==phrase||!full.endsWith('.')||raw.length!==2*SPEC.sites+SPEC.prefix||[...raw].some(c=>!SPEC.alphabet.includes(c))){
@@ -127,8 +159,8 @@ $('apply').onclick=()=>{
   screen.setAttribute('aria-label',phrase+' with pasted noise. Select Show text to read this input.');
   examples.forEach(el=>el.setAttribute('aria-pressed','false'));
   show(false);step(SPEC.steps);refresh(false);
-  report.textContent='Using your entire line. Generate will replace the pasted noise with a new seed.';
-  status('Loaded a custom line. Generate uses the number shown for the next seed.');
+  report.textContent='Using your entire line. Editing the prompt or seed replaces this noise.';
+  status('Loaded a custom line. The next preview uses the seed shown.');
 };
 $('browse').onclick=()=>{
   const box=$('words');box.hidden=!box.hidden;

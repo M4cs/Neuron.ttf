@@ -22,10 +22,16 @@ if __name__=='__main__':
     cli.add_argument('--cap',type=int,default=32)
     cli.add_argument('--threads',type=int,default=3)
     cli.add_argument('--check',action='store_true')
+    cli.add_argument('--players',action='store_true')
     a=cli.parse_args()
     items=[]
     for k,j in [(k,0)for k in GROUND if k not in FLIERS]+jobs():
         key=f'{k}-{j:02d}'
         if (STORE.parent/'reference/r1'/(key+'.npy')).exists() and not (STORE/'r1'/(key+'.npz')).exists() and key not in items:items.append(key)
+    if a.players:
+        from wide_players import LABELS
+        for label in LABELS:
+            key=label+'-00'
+            if (STORE.parent/'reference/r1'/(key+'.json')).exists() and not (STORE/'r1'/(key+'.npz')).exists():items.append(key)
     print('Unprocessed',len(items),items[:5],flush=True)
     if items and not a.check:study(*session(a.threads),items[:a.cap])

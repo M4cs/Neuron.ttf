@@ -12,6 +12,9 @@ def family(group):
     else:raise ValueError(group)
     return module
 def training_pair(label,slot):
+    if label.startswith('pose-'):
+        import wide_players
+        return wide_players.pair(label,slot)
     if label.startswith('plate-'):
         import wide_ground
         return wide_ground.pair(label[6:],slot)

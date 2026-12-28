@@ -42,6 +42,9 @@ def build(a):
         from wide_ground import LABELS
         names=['plate-'+k for k in LABELS]
         specials.update(names)
+    if a.group=='players':
+        from wide_players import LABELS
+        names=LABELS;specials.update(names)
     if a.labels:names=a.labels
     assert set(names)<=set(TEXT)|specials and 0<=a.start<a.end<=32
     def count(k,i):
@@ -69,7 +72,7 @@ if __name__=='__main__':
     cli=argparse.ArgumentParser()
     cli.add_argument('out')
     cli.add_argument('start',type=int);cli.add_argument('end',type=int)
-    cli.add_argument('--group',choices=('all','panel','rest','original','full','animals','scenes','ground'),default='all')
+    cli.add_argument('--group',choices=('all','panel','rest','original','full','animals','scenes','ground','players'),default='all')
     cli.add_argument('--labels',nargs='+')
     cli.add_argument('--draws',type=int,choices=(4,8),default=8)
     cli.add_argument('--batch',type=int,default=4)

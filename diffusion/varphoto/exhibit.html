@@ -87,7 +87,12 @@ footer{border-top:1px solid var(--ink);padding:22px 0 36px;flex-wrap:wrap}
 @media(max-width:990px){main{gap:24px;grid-template-columns:minmax(305px,.89fr) minmax(0,1.18fr);margin:28px 0 32px}h1{font-size:49px}.lead{font-size:16px}#examples{gap:16px 11px}.controls{gap:7px}.controls button{padding:9px 10px}.explain{gap:22px}.status{display:none}}
 @media(max-width:790px){main{grid-template-columns:1fr;margin:22px 0 27px;gap:16px}.eyebrow{display:none}h1{font-size:clamp(38px,7vw,54px);margin:0 0 9px}h1 br{display:none}.lead{max-width:62ch}form{margin-top:16px}.generate{margin:10px 0}.brand span{padding-left:11px}.brand{gap:10px}.logo{font-size:26px}#hint{min-height:0}#examples{grid-template-columns:repeat(3,minmax(0,1fr))}.explain{grid-template-columns:1fr;gap:19px}.between{align-items:start;flex-direction:column;gap:5px}header{padding:15px 0}.chip{font-size:13px;padding:8px}figure{padding:6px}}
 @media(max-width:505px){body{padding-inline:15px}h1{font-size:38px}#examples{grid-template-columns:repeat(2,minmax(0,1fr))}.brand span{display:none}.controls{gap:5px}.controls button{padding:8px;min-width:60px;font-size:13px}.caption{gap:5px}#step,.caption,small,#hint{font-size:12px}.generate{grid-template-columns:minmax(121px,1fr) minmax(113px,1fr);gap:10px}#prompt,.seed,.primary{height:44px}.seed button{width:36px}.primary{padding:9px 8px;font-size:16px}.lead{font-size:15px}#seed{width:62px;font-size:14px}}
-</style>
+
+.live-line{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+label.live-toggle{display:inline-flex;align-items:center;gap:7px;cursor:pointer;font:600 13px/20px system-ui,sans-serif;letter-spacing:0;text-transform:none;white-space:nowrap;margin:0;min-height:28px;color:inherit}
+label.live-toggle input[type=checkbox]{appearance:auto;display:block;position:static;width:16px;height:16px;flex:none;opacity:1;margin:0;padding:0;accent-color:var(--live-accent,#02664e);cursor:pointer}
+label.live-toggle:has(:focus-visible){outline:2px solid currentColor;outline-offset:3px;border-radius:4px}
+#editor .live-toggle{margin-top:4px;--live-accent:#096664}</style>
 <noscript><style>.controls,form,#copy,nav,.caption .small{display:none}</style></noscript>
 </head>
 <body>
@@ -103,6 +108,7 @@ footer{border-top:1px solid var(--ink);padding:22px 0 36px;flex-wrap:wrap}
 <form id="editor">
 <label for="prompt">Prompt</label>
 <input id="prompt" required maxlength="128" value="@@PROMPT@@" autocomplete="off" spellcheck="false" autocapitalize="off">
+<label class="live-toggle"><input type="checkbox" id="livePreview" checked>Live preview</label>
 <div class="generate">
 <div><label for="seed">Seed</label><div class="seed"><button type="button" id="prev" aria-label="Previous seed">−</button><input id="seed" type="number" value="@@SEED@@" min="0" max="4294967295" required><button type="button" id="next" aria-label="Next seed">+</button></div></div>
 <button class="primary" type="submit" id="go">Generate ↗</button>

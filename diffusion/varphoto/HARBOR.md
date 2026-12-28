@@ -4,7 +4,7 @@ These are private photo experiments in Neuron.ttf. Both accept a single text run
 
 ## Start or resume
 
-On Max’s machine, open `~/glyphs/outputs/Neuron-Photography/harbor.html`. The directory is a junction to the camera folder on E. For the offline single-file demonstration use `camera/downloads/Harbor-One-Character.html`. For all 19 subject families extract `camera/downloads/Neuron-Harbor-local.zip`. Keep the credits in both. Neither experiment is published.
+On Max’s machine, open `~/glyphs/outputs/Neuron-Photography/harbor.html`. The directory is a junction to the camera folder on E. For the offline single-file demonstration use `camera/downloads/Harbor-One-Character.html`. For all 19 subject families extract `camera/downloads/Neuron-Harbor-local.zip`. Keep the credits in both. The original Harbor 19 is now [archived publicly](https://glyphs.maxbridgland.com/neuron/harbor-19/). [Harbor 85](WIDE-TRAINING.md) is the current live model. Solis remains private.
 
 From this directory in PowerShell 7, run `& ./PhotoStorage.ps1 -PlannedGiB 1` before local verification. Choose a realistic planned size for a new training or download job. This sets process-level cache and temporary paths on E. The script checks the physical store and available space and rejects the Windows volume. It makes no machine-level changes. The store defaults to `E:/Glyphs/Neuron-Research`. An existing pinned visual encoder in the user cache is read offline. An alternate copy can be specified with NEURON_VIS_ENCODER. No images, downloaded models, crop coordinates, per-photo records, font binaries, source notices or generated pages belong in Git.
 

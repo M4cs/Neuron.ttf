@@ -1,5 +1,7 @@
 # Wide photographic student
 
+For the released, fully refitted Harbor 85, start with [the release and repeat run](WIDE-TRAINING.md). The protocol below also covers earlier additive and synthetic tests.
+
 This experimental compiler keeps Harbor's existing 19 subjects and their 608 starting modes. It appends new subjects using neighborhoods sampled by an offline teacher. The resulting 192 × 128 TrueType font takes the same prompt and noise as Harbor. A single face runs the word recognizer, region choices, 16 local masked steps and learned decoder in OpenType. No website or public model is changed by these commands.
 
 ## Inputs and isolation

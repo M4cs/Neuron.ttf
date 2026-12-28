@@ -79,6 +79,11 @@ button.primary:hover{background:#004c36}
 .scope:empty{display:none}
 article{display:none}
 form .term,.seed input{width:100%;font:17px/22px "Segoe UI",system-ui,sans-serif;letter-spacing:.005em;border:1px solid #85948b;border-radius:8px;background:#fffefa;padding:12px}
+.live-line{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+label.live-toggle{display:inline-flex;align-items:center;gap:7px;cursor:pointer;font:600 13px/20px system-ui,sans-serif;letter-spacing:0;text-transform:none;white-space:nowrap;margin:0;min-height:28px;color:inherit}
+label.live-toggle input[type=checkbox]{appearance:auto;display:block;position:static;width:16px;height:16px;flex:none;opacity:1;margin:0;padding:0;accent-color:var(--live-accent,#02664e);cursor:pointer}
+label.live-toggle:has(:focus-visible){outline:2px solid currentColor;outline-offset:3px;border-radius:4px}
+.live-line{margin:6px 0}.live-line .eyebrow{margin:0}
 .row{display:flex;align-items:stretch;gap:8px;margin-top:10px}
 .row .seed{display:flex;flex:1;min-width:0;align-items:center;border:1px solid #85948b;border-radius:8px;background:#fffefa;padding-left:12px}
 .row .seed input{min-width:0;flex:1;border:0;padding:8px;font:16px/22px var(--mono)}

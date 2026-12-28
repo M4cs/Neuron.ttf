@@ -79,8 +79,9 @@
     for (const t of merged) if (t !== noun && t !== attr && t !== attr?.also) ignored.push(t.word)
     const cue = attr ? spec.atmospheres[attr.id] : null
     const {styles, changes, scenery, forms, fallback} = spec.summaries[noun.id]
-    const supported = Object.entries(forms).map(([name,t]) => t === name ? t : t+' ('+name+')')
-    const environment = scenery.map(c => forms[c]).filter(Boolean)
+    const supported = Object.entries(forms).filter(([name]) => !fallback[name]).map(([name,t]) => t === name ? t : t+' ('+name+')')
+    const approximate = Object.keys(forms).filter(name=>fallback[name]).map(name => name+' → '+fallback[name])
+    const environment = scenery.filter(c=>!fallback[c]).map(c => forms[c]).filter(Boolean)
     let effect = ''
     if (cue && fallback[cue]) effect = ' (closest available cue is '+fallback[cue]+')'
     else if (cue && !Object.hasOwn(changes, cue)) effect = ' (ignored for this subject)'
@@ -94,7 +95,8 @@
     if (spec.fixture && noun.id >= spec.parent) fields.push('Synthetic test label')
     const support = styles+' trained style'+(styles === 1 ? '' : 's')+' · '+
       (supported.length ? 'Supported cues · '+supported.join(', ') : 'No supported cues')+
-      (environment.length ? '\nScenery cues · '+environment.join(', ') : '')
+      (environment.length ? '\nScenery cues · '+environment.join(', ') : '')+
+      (approximate.length ? '\nApproximate cues · '+approximate.join(', ') : '')
     return {message:fields.join('     /     '), support, id:noun.id}
   }
   function step(i) {
@@ -106,7 +108,39 @@
     timer = 0
     $('replay').textContent = 'Replay'
   }
-  function go() {
+  function bindLivePreview(fields, renderPreview, pausePreview, message, delay) {
+    const toggle = document.getElementById('livePreview')
+    let pending = 0, composing = false
+    function cancel() {
+      clearTimeout(pending)
+      pending = 0
+    }
+    function schedule(event) {
+      cancel()
+      if (composing || event?.isComposing) return
+      if (!toggle.checked) return message(false)
+      pausePreview()
+      message(true)
+      pending = setTimeout(() => {
+        pending = 0
+        if (toggle.checked && !composing) renderPreview()
+      }, delay)
+    }
+    for (const field of fields) {
+      field.addEventListener('compositionstart', () => { composing = true; cancel() })
+      field.addEventListener('compositionend', event => { composing = false; schedule(event) })
+      field.addEventListener('input', schedule)
+    }
+    toggle.addEventListener('change', schedule)
+    window.addEventListener('pagehide', cancel)
+    return cancel
+  }
+  const cancelPreview = bindLivePreview([prompt,seed], () => go(true), pause, live => {
+    hint.classList.remove('bad')
+    hint.textContent = live ? 'Updating preview…' : 'Live preview is off. Press Enter or Generate to apply edits.'
+  }, 230)
+  function go(preview = false) {
+    cancelPreview()
     const phrase = prompt.value.toLowerCase().replace(/[^a-z]+/g,' ').trim()
     const n = Number(seed.value)
     if (!/^\d{1,10}$/.test(seed.value) || n > 4294967295) return alert('Use a whole seed from 0 to 4294967295. The displayed line is unchanged.', true)
@@ -122,8 +156,10 @@
     if (line.data !== text) line.data = text
     art.scrollTop = art.scrollLeft = 0
     art.setAttribute('aria-label', phrase+', seed '+n)
-    prompt.value = phrase
-    seed.value = String(n)
+    if (!preview) {
+      prompt.value = phrase
+      seed.value = String(n)
+    }
     $('current').textContent = phrase
     $('currentSeed').textContent = 'Seed '+n
     $('count').textContent = text.length.toLocaleString('en-US')+' characters'
@@ -137,7 +173,6 @@
     alert(diag.message, false, diag.support)
   }
   $('editor').addEventListener('submit', e => {e.preventDefault();go()})
-  for (const el of [prompt,seed]) el.addEventListener('input', () => alert('Press Generate to apply your changes.'))
   for (const [id,d] of [['prev',-1],['next',1]]) {
     $(id).onclick = () => {seed.value = String((Number(seed.value)+d)>>>0);go()}
   }

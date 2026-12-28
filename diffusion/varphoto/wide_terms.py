@@ -226,6 +226,12 @@ def lexicon(classes, atmospheres, aliases=None):
             if preferred.get(w,cue)!=cue:continue
             if w not in words and sky.setdefault(w, j) != j:
                 raise ValueError(f"Ambiguous cue {w}")
+    # If a dual-role location is absent as a subject, preserve its
+    # vocabulary as scenery. Dedicated cues (e.g. sunrise) keep priority.
+    for noun,cue in LOC.items():
+        if noun in index or cue not in mods:continue
+        for spelling in NOUNS[noun]:
+            if spelling not in words:sky.setdefault(spelling,mods[cue])
     if aliases is not None:
         for k, forms in (aliases.items() if isinstance(aliases, dict) else enumerate(aliases)):
             if not forms:
@@ -402,7 +408,7 @@ def cases(classes, atmospheres, b=None):
             continue
         if b and b.get('combinations'):
             tagged={'a fox walking through snow':('walking','snow'),'turtles swimming under the waves':('swimming','water'),
-                    'a fox at night in the forest':('night','forest'),'those kittens sitting patiently':None}
+                    'a fox at night in the forest':('night','forest'),'butterflies in flight over the flowers':('flying','blossom')}
             k=tagged.get(prompt)
             if k:
                 match=next((o for x,y,o in b['combinations'] if {x,y}=={mods[q]for q in k}),None)
