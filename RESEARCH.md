@@ -2,14 +2,17 @@
 
 How capable can a learned, generalizable text-to-image model become when its entire inference runtime is restricted to native, unmodified OpenType shaping?
 
-## Resume here · 2026-12-28 01:59 UTC
+**Product objective.** Build one general-purpose text-to-image model with different resolution tiers. Choose a resolution once, then type any supported prompt into that one self-contained font. All tiers should understand the same words, relationships, poses, styles and scenes. Improve the smaller tiers alongside the larger ones. All runtime routing, sampling and rendering belong in the font.
 
-**Priority 6 is first.** Preserve both advances. Sky V runs two stochastic stages in the font, while Overland improves character interaction and landscape detail within 32 MB using one stochastic latent grid. Its fine hand and steering details degrade. The eight numbered goals below are permanent.
+## Resume here · 2026-12-28 02:07 UTC
+
+**Goal 9 sets the integration objective. Goal 6 remains the leading research track.** Read all nine permanent goals on resume and run the shared regression panel before combining capabilities. Preserve both advances. Sky V runs two stochastic stages in the font, while Overland improves character interaction and landscape detail within 32 MB using one stochastic latent grid. Its fine hand and steering details degrade.
 
 - **Release boundary** — `main` at `c3948f3` contains the XL, Ultra and Max release. Later documentation commits on main do not promote research models. Keep the public site, deployment, DNS and release binaries unchanged. Use the private `research/latent` worktree for experiments. Check `git worktree list` and `git status --short --branch` before writing. Do not replace unrelated edits.
 - **Evidence** — [measurement index](research/evidence.json), [Wide samples](research/wide.png), [Sky stages](research/sky.png), [matched decoders](research/decoders.png). All paths below are repository-relative on `research/latent` unless marked otherwise. Until the private research checkpoint is pushed, use the existing worktree. The main checkout is the authoritative copy of this guide.
 - **Checkpoints** — preserve the first 24 × 16 → 96 × 64 proof and `diffusion/latent/design/fit/split`. From `diffusion/latent` run `python -B -X utf8 rebuild_hd.py context cast cast96 wide wide96 overland overland96` and `python -B skyfreeze.py` for script-independent binary comparisons. Rebuild the staged research packages before any handoff. Release instructions remain in [README](README.md).
-- **Next** — in `diffusion/latent`, check `detail/focus-train.log`, `detail/overland{,96}-qa.log` and the corresponding `sampler.json` and `validation.json` before relaunching. The current 2 × 2 experiment compares weighted vs uniform training for the shared visual dictionary and the spatial condition dictionary independently. Keep the compiler, 11,000 updates, sampling temperature 0.52, eight quantiles, poses and tapes fixed. Fit with `python -B overfocus.py`, then build each arm via `overbuild.py` and export matching runs via `oversample.py`. Recheck contacts, readability, layer order and seams. Sky is testing predicted neighboring edges before the second stage. Raw training directories and logs are local. Repository checkpoints contain the fitted statistics for rebuilding.
+- **Next** — freeze the inventory and common evaluation inputs under `research/` before training a joint candidate. Measure exact parsing and rejection by checkpoint first. Train a shared student for a pair of domains with disjoint skills, then compare the same inputs across resolutions. Recheck the specialist results when any model gains a capability.
+- **Active work** — the four importance-weighting arms and both Overland resolution checks completed. In `diffusion/latent` check `detail/focusplus-denoise.log`, `detail/focusplus/sampler.json` and `detail/focusplus/programs.json` before resuming. The 15,616-condition fit is complete. Compile the larger bank under the byte ceiling, test contact against the frozen readers, and preserve the controls. `diffusion/{scalingstudy,overlanguage}` cover scaling and language. Raw training directories and logs are local.
 - **Dataset lanes** — Atlas screening → 2 and 4. Rights-checked photo conversion and rider geometry → 2 and 3. Original Overland scenes → 2, 3 and 4. Shared vocabulary → 5, 6 and 8. Check `diffusion/{atlasstudy,photostudy,scenestudy}` and `diffusion/latent/detail/vocab`. These are small research subsets. Keep outside material quarantined until item-level provenance and visual review. No bulk download is planned.
 - **Blocking questions** — can the second pass recover meaningful detail, can unseen interactions stay legible, and can the model add nouns without proportional storage? No current result establishes arbitrary language understanding or open-domain synthesis.
 
@@ -80,6 +83,28 @@ Reconstruction encodes a reference and tests a decoder. Free generation must use
 **Under the byte ceiling.** Overland high is 29,615,832 bytes, 53,490 glyphs and 3,826 lookups. The 29,444,128-byte lower-resolution build uses identical GSUB bytes. All 3,675,600 supported spellings select the intended controls. These collapse to 1,296 semantic combinations. High matched 23,224,320 intermediate states and 371,589,120 cells, median shaping 6.17 ms on this machine. GSUB takes 28,453,610 bytes, so visual dictionary compression alone has modest benefit.
 
 **Proposed sweep.** Cap raw TTF size at 32,000,000 bytes. Train at 10k, 50k, 100k, 500k and 1M unique examples as rights, disk and data permit. Track support, quality, distinct nouns, lookup count, live glyphs, peak RAM, load, shaping and browser parity. Separate format limits from shaper, sanitizer and compiler limits. No large-scale sweep has been completed.
+
+## 9. Model unification and knowledge consolidation
+
+**Hypothesis.** A shared language representation, spatial latent vocabulary and decoder can retain specialist skills, combine them in previously unseen scenes and transfer improvements to smaller outputs. A single self-contained font at each resolution must handle all supported prompts. Users should never choose a subject-specific font. No external runtime chooses a specialist. Preserve native OpenType shaping and script-free proof.
+
+**Status and evidence.** Overland is an initial two-tier control. Its 96 × 64 and 192 × 128 fonts have identical GSUB programs. Each matched 23,224,320 latent states. The two-tier result covers three characters and three activities. The shared visual dictionary test in Goal 5 supports local motif reuse. Neither establishes a general-purpose model. Preserve every specialist as a frozen baseline and possible teacher.
+
+| Source of knowledge | Contribution to test | Checkpoint or code |
+| --- | --- | --- |
+| XL, Ultra and Max | Broad nouns, modifiers and scene vocabulary | `diffusion/{xl,ultra,max}` at release `c3948f3` |
+| Latent First and HD | Stochastic spatial codes and learned high-resolution decoding | `diffusion/latent/{audit,design/fit,detail/context}` |
+| Cast and Wide | Character design, geometry, visibility, grips and contact | `diffusion/latent/detail/{cast,wide}` |
+| Sky V | Coarse-to-fine landscape generation | `diffusion/latent/detail/sky-v` |
+| Overland | Integrated interactions, lighting and scenery within a bounded font | `diffusion/latent/detail/{overland,overland96}` |
+
+**First experiment.** Inventory coverage and freeze a shared, versioned regression suite of prompts and seeds before training. Include previous skills, unsupported requests, held combinations and cross-domain challenges. Examples include a blue toad riding a motorcycle through Tokyo, a floating medieval castle, a red panda eating noodles, a spaceship approaching a planet, an autumn village, a robot painting a wizard, a purple whale in space and a house inside a mushroom. Keep exact wording alongside paraphrases, same-object negatives and nonsense. Separate publicly discussed probes from genuinely unseen evaluation. Unsupported cases remain in the denominator.
+
+**Candidates.** Compare joint training with shared semantic and latent representations and a shared decoder, internal learned routing between reusable modules that compose within one font, and distillation from several specialist teachers into a compact student. Mix original art with external training data only after it is vetted. Test hybrids, capacity allocation, knowledge transfer and catastrophic forgetting. Merely packing the old demos into one file does not demonstrate shared knowledge.
+
+**Acceptance and reporting.** Score the best appropriate specialist per task on the same frozen inputs. Compare every tier to that reference and to its previous version. Report exact parsing, semantic equivalence, subject and relation recognition, contact, occlusion and depth, scene detail, diversity at fixed camera, earlier-skill retention, bytes, latency, memory, and numerical and browser parity. Show per-skill gains and regressions, including rejected prompts and failed renders. Require a self-contained TTF and a script-disabled comparison with zero reference mismatches on the verification panel. Cross-domain gains must be visible and previous-skill losses disclosed. No claim of consolidation on parser counts alone.
+
+**Open questions.** How many distinct subjects can a shared representation support before geometry or vocabulary is lost? Can routing generalize to a previously unseen pairing? Can a smaller decoder preserve an interaction that occupies only a few pixels? Compare 72 × 48 at 8–16 MB, 96 × 64 at 16–32 MB, 192 × 128 at 32–64 MB and 384 × 256 at 64–120 MB as illustrative planning ranges only. The one-model, multiple-resolution requirement is firm. These ranges are neither release commitments nor required names.
 
 ## Handoff protocol
 

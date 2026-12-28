@@ -2,7 +2,7 @@
 
 A line of text becomes a little scene, one denoising step at a time. The text engine does the sampling. Change the words, seed or noise and shape the line again. No network, custom renderer or font installation is required.
 
-Start or resume model research with the [eight research goals and current checkpoints](RESEARCH.md).
+Start or resume model research with the [nine research goals and current checkpoints](RESEARCH.md).
 
 ## Try it
 
