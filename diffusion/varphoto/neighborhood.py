@@ -34,12 +34,21 @@ def observations(shortlist,dest,copies=16,rho=.992,steps=None):
                 # Common perturbation streams across classes. No actual photo
                 # or reference pixels enter the generation or compression API.
                 offset=702006901+j*1090781+t*877
-                rows.append((k,c['seed'],offset,rho,c['cfg']))
-        batches=[]
-        for offset in range(0,len(rows),48):
-            cl,atoms,extras,levels,scales=map(list,zip(*rows[offset:offset+48]))
-            batches.append(distill.evoke(net,cl,atoms,extras,levels,conf['steps'],scales))
-        x=np.concatenate(batches).reshape(len(NAMES),copies,64,96,3)
+                rows.append((k,c['seed'],offset,rho,c['cfg'],c.get('mix',k),c.get('weight',0.)))
+        pool=np.empty((len(rows),64,96,3),dtype='u1')
+        for paired in [False,True]:
+            selected=[i for i,r in enumerate(rows) if (r[-1]>0)==paired]
+            stride=32 if paired else 48
+            for startID in range(0,len(selected),stride):
+                ix=selected[startID:startID+stride]
+                cl,atoms,extras,levels,scales,other,weights=map(list,zip(*(rows[jj] for jj in ix)))
+                if paired:
+                    from blendteacher import mix
+                    coeff=torch.tensor(levels,device='cuda',dtype=torch.float32).view(-1,1,1,1)
+                    initial=varvista.initial_noise(atoms,'cuda')*coeff+varvista.initial_noise(extras,'cuda')*(1-coeff.square()).sqrt()
+                    pool[ix]=mix(net,cl,other,extras,weights,steps=conf['steps'],cfg=scales,initial=initial)
+                else:pool[ix]=distill.evoke(net,cl,atoms,extras,levels,conf['steps'],scales)
+        x=pool.reshape(len(NAMES),copies,64,96,3)
         with out.with_suffix('.part').open('wb') as payload:np.save(payload,x)
         os.replace(out.with_suffix('.part'),out)
         print('Fitted noise neighborhood',j+1,'of',src['n'],'shape',x.shape,'secs',round(time.perf_counter()-start,1),flush=True)

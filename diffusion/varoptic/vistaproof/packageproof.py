@@ -36,7 +36,7 @@ def page(m,lines):
         steps.append(f'<label title="Step {k}"><input type="radio" name="step" id="step-{k}" value="{k}"{marked}>{k}</label>')
         css.append('.viewer:has(#step-'+str(k)+':checked){--play:'+str(k)+'}')
     template=(HERE/'proof.html').read_text(encoding='utf-8-sig')
-    if len(m['title'])>5:
+    if len(m['title'])>5 or m['key']=='vista':
         # Longer edition names need room for an unbroken download action at 320px.
         template=template.replace('</style>',"""
 header h1{letter-spacing:-.055em;font-weight:700}

@@ -1,5 +1,7 @@
 # Script-free photographic font proof
 
+See [One line, three resolutions](Layers.md) for the separate 96, 192 and 384 comparison and cross-check.
+
 The offline viewer opens from the model's `plain/index.html`. Keep the adjacent TTF, input files and the three attribution files with it. The page uses one relative OpenType font, CSS and radio controls. It contains no scripts or image resources. The gallery thumbnails are copies of the exact same input strings in the same font at PLAY 16. Every selected picture and its raw string use one unchanged, selectable text node. The model recognizes a limited set of words and draws from learned probabilities. Its larger training teacher runs separately.
 
 ## Reproduce

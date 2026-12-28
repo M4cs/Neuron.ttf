@@ -88,3 +88,21 @@ The final private report is `E:/Glyphs/Neuron-Research/vista/report.html`. The a
 ## Follow-up
 
 [Matched category follow-up](FOCUS.md) documents the two experimental continuations from the frozen Vista checkpoint, their sampling controls, and the limitations of the repeated holdout.
+
+## Recorded run
+
+Vista reached 56,000 updates in 2,178.69 seconds on the shared RTX 4090. The 7,324,876-parameter teacher checkpoint SHA256 is `208a5a7f989d38c2b807eb0eda194857809ed14533bd8a793ae8d636e9d552c3`. The main split contains 7,389 training photos and 1,212 held photos across the 19 labels. The training loader used 15 flower slots and 41 Commons slots in each batch. The local report verified 47 links. The evidence manifest verified 193 files, with SHA256 `52d374952fc8804990dc0c05d4b91d1a15a80806d93b8764493a0c7a5fbb473c`.
+
+| Check | Observed |
+| --- | --- |
+| 685 held Commons photos, mean velocity error | Correct 0.081226, paired training peers 0.080974 |
+| Held Commons wrong label minus correct | +0.001920, approximate 95% interval 0.001739 to 0.002129 |
+| Held Commons unconditional minus correct | +0.000521, interval 0.000401 to 0.000661 |
+| 527 held flower photos | Vista 0.108100, Petals 0.108843 |
+| 19-label CPU probe on real held images | 56.33% RGB, 43.60% grayscale, 25.11% shuffled, class-balanced |
+| Same probe on generated samples at guidance 1.7 | 83.88% RGB, 72.04% grayscale, 35.69% shuffled |
+| Exact training RGB matches among 1,824 distinct generated images | Zero, minimum native RMSE 20.66 on a 0–255 scale |
+| 12-view normalized crop and reflection search | 13 generated examples above the 0.95428 held 99th percentile, six mountains and seven sunsets |
+| Search controls | Recovered 180 of 180 exact synthetic copies and 171 of 180 approximate copies |
+
+The CPU probe overstates recognition for several classes. For example, its car agreement increases from 19 of 32 to 23 of 32 after tile shuffling. On the seven held pandas, correct conditioning raises mean velocity error by 0.001731 relative to the unconditional label. Those seven photos represent five held groups, while the 103 training photos form one connected group. The red panda results do not support a strong claim of transfer to new sources. Original flower skill and several landscape types are more convincing than dog, cat and bird anatomy on the unselected output sheets.
