@@ -992,7 +992,44 @@ function explain(rec) {
     rec.state.unknown.length || rec.ignored.length || rec.state.unused.length || rec.state.negated
   readout([...rec.changes, summary(rec.state)].join(' · '), !!warning, rec)
 }
-function update(rec, animate = true) {
+function bindLivePreview(fields, renderPreview, pausePreview, message, delay) {
+  const toggle = document.getElementById('livePreview')
+  let pending = 0, composing = false
+  function cancel() {
+    clearTimeout(pending)
+    pending = 0
+  }
+  function schedule(event) {
+    cancel()
+    if (composing || event?.isComposing) return
+    if (!toggle.checked) return message(false)
+    pausePreview()
+    message(true)
+    pending = setTimeout(() => {
+      pending = 0
+      if (toggle.checked && !composing) renderPreview()
+    }, delay)
+  }
+  for (const field of fields) {
+    field.addEventListener('compositionstart', () => { composing = true; cancel() })
+    field.addEventListener('compositionend', event => { composing = false; schedule(event) })
+    field.addEventListener('input', schedule)
+  }
+  toggle.addEventListener('change', schedule)
+  window.addEventListener('pagehide', cancel)
+  return cancel
+}
+// A preview changes the one live text run. Escape still restores the
+// last explicitly accepted line, including a custom seed and noise.
+let accepted
+const cancelPreview = bindLivePreview([prompt, seed], () => {
+  if (!current) return
+  if (!seed.value.trim()) return readout('Enter a seed from 0000 to 9999.', true)
+  const next = parsePrompt(prompt.value.trim(), current.noise, seed.value.trim(), false, language.value)
+  update(next, false, true)
+}, () => { if (playing) pause() }, () => {}, cfg.w >= 192 ? 320 : 235)
+function update(rec, animate = true, preview = false) {
+  cancelPreview()
   if (rec.error) {
     if (rec.state) showWords(rec.state, true)
     readout(rec.error, true, rec)
@@ -1005,13 +1042,16 @@ function update(rec, animate = true) {
   $('shuffle').title = 'Shuffle example prompts using seed ' + rec.key
   prompt.removeAttribute('aria-invalid')
   seed.removeAttribute('aria-invalid')
-  prompt.value = rec.original
-  seed.value = rec.key
-  language.value = rec.locale
+  if (!preview) {
+    accepted = rec
+    prompt.value = rec.original
+    seed.value = rec.key
+    language.value = rec.locale
+  }
   prompt.lang = rec.locale || 'en'
   explain(rec)
   configure(rec.state)
-  art.textContent = rec.line
+  if (art.textContent !== rec.line) art.textContent = rec.line
   art.setAttribute('aria-label', rec.whole)
   $('rawHint').textContent = rec.line.slice(0, 200) + '…'
   if (!animate) frame(steps)
@@ -1034,6 +1074,9 @@ function submit(value = prompt.value, key = seed.value, noise = current.noise, l
     visible()
   }
 }
+$('livePreview').addEventListener('change', () => {
+  readout($('livePreview').checked ? 'Updating preview…' : 'Live preview is off. Press Enter or Generate to apply edits.')
+})
 $('studio').onsubmit = (e) => {
   e.preventDefault()
   submit()
@@ -1044,6 +1087,8 @@ prompt.onkeydown = (e) => {
     submit()
   }
   if (e.key === 'Escape') {
+    cancelPreview()
+    if (accepted && accepted !== current) return update(accepted, false)
     prompt.value = current.original
     language.value = current.locale
     prompt.lang = current.locale || 'en'
@@ -1060,11 +1105,13 @@ prompt.onbeforeinput = (e) => {
   }
 }
 seed.onkeydown = (e) => {
-  if (e.key === 'Enter') {
+  if (e.key === 'Enter' && !e.isComposing) {
     e.preventDefault()
     submit()
   }
   if (e.key === 'Escape') {
+    cancelPreview()
+    if (accepted && accepted !== current) return update(accepted, false)
     seed.value = current.key
     seed.removeAttribute('aria-invalid')
     explain(current)
@@ -1078,7 +1125,7 @@ for (const el of [prompt, seed]) {
     el.removeAttribute('aria-invalid')
     if (el === seed) {
       if (!$('wordPanel').hidden) showWords(draft().info, true)
-      if (!prompt.hasAttribute('aria-invalid')) readout('Press Generate to apply your seed.')
+      if (!prompt.hasAttribute('aria-invalid')) readout($('livePreview').checked ? 'Updating preview…' : 'Press Generate to apply your seed.')
     }
     if (el === prompt) {
       const state = draft().info
@@ -1086,7 +1133,7 @@ for (const el of [prompt, seed]) {
       configure(state)
       readout(
         state.slots.o || state.slots.s
-          ? 'Press Generate to apply your changes.'
+          ? ($('livePreview').checked ? 'Updating preview…' : 'Press Generate to apply your changes.')
           : 'Try a subject, a scene or both.',
       )
     }
@@ -1097,7 +1144,7 @@ language.onchange = () => {
   prompt.lang = locale || 'en'
   const sample = samples[locale]?.[1]
   prompt.placeholder = sample || 'Try a rocket on the moon'
-  prompt.oninput()
+  prompt.dispatchEvent(new Event('input'))
   if (!sample) return
   readout('Adds “' + languages.get(locale) + '” before the prompt. ')
   const example = create('button', 'Try “' + sample + '”', 'suggestion')

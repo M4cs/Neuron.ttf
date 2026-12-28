@@ -13,7 +13,12 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{{favicon}}">
 <style id="typeface">{{typeface}}</style>
-<style>{{css}}</style>
+<style>{{css}}
+.live-line{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+label.live-toggle{display:inline-flex;align-items:center;gap:7px;cursor:pointer;font:600 13px/20px system-ui,sans-serif;letter-spacing:0;text-transform:none;white-space:nowrap;margin:0;min-height:28px;color:inherit}
+label.live-toggle input[type=checkbox]{appearance:auto;display:block;position:static;width:16px;height:16px;flex:none;opacity:1;margin:0;padding:0;accent-color:var(--live-accent,#02664e);cursor:pointer}
+label.live-toggle:has(:focus-visible){outline:2px solid currentColor;outline-offset:3px;border-radius:4px}
+#studio .live-toggle{--live-accent:#dd4323;min-height:27px;margin-top:5px}#studio .live-toggle+.commands{margin-top:6px}</style>
 </head>
 <body>
 <header>
@@ -85,6 +90,7 @@
      <button type="button" class="smallBtn" id="browse">[book] Dictionary</button>
     </div>
     <textarea id="prompt" maxlength="160" spellcheck="false" enterkeyhint="go" autocorrect="off" autocapitalize="sentences" aria-describedby="readout" rows="2" placeholder="Try a rocket on the moon">{{opening}}</textarea>
+    <label class="live-toggle"><input type="checkbox" id="livePreview" checked>Live preview</label>
     <div class="commands">
       <button class="button accent" type="submit" id="generate">Generate [enter]</button>
       <button class="button outline" type="button" id="surprise">[shuffle] Surprise me</button>
