@@ -10,17 +10,34 @@ def meaning(b,phrase):
     lex=b['words'];colors=b['sky']
     terms=[('noun',lex[q]) if q in lex else ('attr',colors[q]) for q in phrase.split() if q in lex or q in colors]
     def tok(w):return ('noun',lex[w]) if w in lex else ('attr',colors[w])
-    names={(tok(a),tok(d)):('noun',i) for a,d,i in b.get('names',[])}
+    flags=b.get('phraseCues',{})
+    names={(tok(a),tok(d)):[('noun',i)]+([('attr',flags[str(j)])] if str(j) in flags else [])
+           for j,(a,d,i) in enumerate(b.get('names',[]))}
     if names:
         clean=[];i=0
         while i<len(terms):
             c=names.get(tuple(terms[i:i+2]))
-            clean.append(c if c else terms[i]);i+=2 if c else 1
+            clean.extend(c if c else [terms[i]]);i+=2 if c else 1
         terms=clean
     loc=dict(b.get('locations',[]))
     for i in range(len(terms)-1,0,-1):
         role,j=terms[i]
         if role=='noun' and terms[i-1][0]=='noun' and j in loc:terms[i]=('attr',loc[j])
+    actors=set(b.get('actorFirst',[]))
+    def actor(i):return 0<=i<len(terms) and terms[i][0]=='noun' and terms[i][1] in actors
+    def attr(i):return 0<=i<len(terms) and terms[i][0]=='attr'
+    for i in range(len(terms)-1,-1,-1):
+        role,j=terms[i]
+        if role=='noun' and j in loc and (actor(i+1) or (attr(i+1) and actor(i+2)) or (actor(i-2) and attr(i-1))):
+            terms[i]=('attr',loc[j])
+    if b.get('combinations'):
+        pairs={p:c for a,h,c in b['combinations']for p in ((a,h),(h,a))}
+        for i in range(len(terms)-2,-1,-1):
+            if not attr(i):continue
+            after=i+1 if attr(i+1)else i+2
+            if attr(after):
+                k=pairs.get((terms[i][1],terms[after][1]))
+                if k is not None:terms[i]=('attr',k)
     which=next((i for k,i in terms if k=='noun'),None)
     if which is None:raise ValueError(phrase)
     return which,next((i+1 for k,i in terms if k=='attr'),0)
@@ -55,7 +72,11 @@ class Iris(Sampler):
         pairs=[left*b['V']+right%b['V'] for left,right in zip(states,states[1:]+states[:1])]
         photo=b['background'][sky][draw[len(states)+1]]
         r=np.choose(self.directions,self.r[pairs])
-        r=np.where(r==self.prior['R'],self.world[photo],r)
+        if b.get('shadowPlanes')==3:
+            outside=r>=self.prior['R']
+            y,x=np.where(outside)
+            r[y,x]=self.world[(r[y,x].astype('i')-self.prior['R'])*b['M']+photo,y,x]
+        else:r=np.where(r==self.prior['R'],self.world[photo],r)
         return r,dict(label=which,style=style,states=states,background=photo)
     def sample(self,line):
         phrase,noise=line[:-1].split('|')

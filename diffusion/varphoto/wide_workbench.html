@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; font-src data:; style-src 'unsafe-inline'; script-src @@POLICY@@; base-uri 'none'; form-action 'none'">
+<title>Neuron.ttf @@EDITION@@ · @@TITLE@@</title>
+<style>
+@font-face{font-family:Wide;src:url("data:font/ttf;base64,@@TTF@@") format("truetype");font-display:block}
+:root{--paper:#f7f5ee;--ink:#172623;--green:#00684d;--muted:#50615c;--rule:#c7cec5;--mint:#b7f7d3;--mono:Consolas,"Courier New",monospace}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font:16px/24px "Segoe UI",system-ui,sans-serif;max-width:1344px;margin:0 auto;padding:28px 40px}
+body,pre{font-synthesis:none}
+h1,h2,p,figure,fieldset,pre{margin:0;padding:0}
+button,input,summary,label,a{font:inherit;color:inherit}
+button,label.pick,summary,input[type=radio],input[type=checkbox],a{cursor:pointer}
+button,label.pick,.save{border:1px solid var(--rule);border-radius:7px;background:#fffefa;font-size:15px;line-height:20px;font-weight:600;padding:8px 12px;text-decoration:none}
+button:hover,label.pick:hover,.save:hover{background:#e0f1e8}
+button:focus-visible,input:focus-visible,pre:focus-visible,summary:focus-visible,label:has(input:focus-visible),a:focus-visible{outline:3px solid #ed7750;outline-offset:3px}
+small,.micro,.step,label.pick .tag,.meter,footer{font:14px/20px var(--mono)}
+small,.micro,footer{color:var(--muted)}
+header,.flex,.bar,.toolbar,.numbers,footer,.mark{display:flex;align-items:center;gap:10px}
+header,.bar,.numbers,footer{justify-content:space-between}
+header{border-bottom:1px solid var(--ink);padding-bottom:18px}
+h1{font-size:54px;line-height:58px;font-weight:720;letter-spacing:-.072em}
+h1 em{font-style:normal;color:var(--green)}
+.stamp{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:6px 20px;text-align:right}
+.mark{font:600 14px/20px var(--mono);color:var(--green)}
+.mark::before{content:"";width:9px;height:9px;background:currentColor}
+.notice{font-size:15px;line-height:22px;margin-top:16px;background:#e2ede5;padding:10px 16px;border-left:4px solid var(--green)}
+.fixture .notice{background:#f9e8cc;border-color:#af480b;color:#69330d}
+.fixture .mark{color:#9d3e07}
+main{display:grid;grid-template-columns:minmax(0,1fr) 768px;grid-template-areas:"side view" "examples view" "extra view";align-items:start;grid-template-rows:auto auto 1fr;gap:22px 38px;padding-top:26px}
+main>*{min-width:0}
+.side{grid-area:side}
+.examples{grid-area:examples;border:0}
+.extra{grid-area:extra}
+.viewer{grid-area:view;align-self:start;position:sticky;top:16px}
+h2{font-size:27px;line-height:32px;letter-spacing:-.043em;font-weight:660}
+.side p{font-size:16px;line-height:22px;margin:8px 0 12px;color:var(--muted)}
+legend,.eyebrow{display:block;color:var(--muted);font:14px/20px var(--mono);margin-bottom:9px;letter-spacing:.05em;text-transform:uppercase}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.grid .pick{display:flex;align-items:center;gap:8px;justify-content:space-between;min-height:46px;text-align:left;overflow-wrap:anywhere;padding:8px 10px}
+.grid .pick .tag{font-size:13px;color:var(--muted);white-space:nowrap}
+.pick{position:relative}
+.pick input{position:absolute;width:100%;height:100%;inset:0;opacity:0;margin:0}
+button[aria-pressed=true],.pick:has(input:checked),button.primary{background:var(--green);border-color:var(--green);color:white}
+.grid [aria-pressed=true] .tag,.grid .pick:has(input:checked) .tag{color:var(--mint)}
+button.primary:hover{background:#004c36}
+.window{background:#0e2a25;color:white;border-radius:12px;overflow:hidden;box-shadow:0 3px 0 #0a1c18}
+.bar{min-height:52px;padding:12px 16px;font:600 16px/22px var(--mono)}
+.bar b{overflow-wrap:anywhere;min-width:0}
+.bar b::before{content:"› ";color:var(--mint)}
+.bar small{color:#c8dfd8;flex-shrink:0}
+.viewport{position:relative;container-type:inline-size;aspect-ratio:3/2;overflow:hidden;background:#172623}
+.print{position:absolute;inset:0 auto auto 0;display:block;width:768px;height:512px;margin:0;transform-origin:0 0;transform:scale(tan(atan2(100cqw,768px))) perspective(100000px) rotateX(.01deg);white-space:pre;text-align:left;font:512px/1 Wide;font-kerning:normal;font-feature-settings:"rlig" 1,"kern" 1;font-variation-settings:"PLAY" var(--play,16);letter-spacing:0;word-spacing:0;color:#fff;overflow:hidden;direction:ltr;will-change:transform;user-select:all}
+.window:has(#raw:checked) .print{width:100%;height:100%;transform:none;will-change:auto;white-space:pre-wrap;overflow-wrap:anywhere;overflow:auto;font:15px/21px var(--mono);padding:14px;color:var(--mint);cursor:text}
+.print::selection{background:transparent;color:inherit}
+.window:has(#raw:checked) .print::selection{color:#06231c;background:var(--mint)}
+.toolbar{padding:12px;gap:10px;flex-wrap:wrap}
+.steps{display:grid;grid-template-columns:repeat(17,minmax(0,1fr));gap:3px;flex:1;min-width:0}
+.steps .pick,.toolbar label.toggle,.toolbar button,.save{background:#274940;border-color:#37584e;color:#fff;line-height:20px;min-height:36px;padding:7px 6px;text-align:center}
+.toggle{min-width:101px}
+.toggle:has(input:checked) .show-text,.toggle:has(input:not(:checked)) .show-picture{display:none}
+.steps .pick{padding:7px 0;font:14px/20px var(--mono)}
+.toolbar .pick:hover,.toolbar button:hover,.save:hover{background:#376557}
+.toolbar .pick:has(input:checked),.toolbar button#replay{background:var(--mint);color:#06271d}
+.meter{font-size:13px;line-height:18px;display:flex;align-items:center;gap:12px;padding:0 14px 12px;color:#d6f0e6}
+.meter .last{margin-left:auto}
+.meter a,.meter button{color:var(--mint);font:inherit;text-decoration:underline;text-underline-offset:3px;padding:0;border:none;background:none}
+.meter a:hover,.meter button:hover{text-decoration-thickness:2px}
+.meter span{min-width:0}
+.proofmeter{padding-block:8px 0}
+.diagnosis{min-height:64px;overflow-wrap:anywhere;font:15px/22px var(--mono);margin-top:14px;color:var(--muted)}
+.diagnosis b{color:var(--ink)}
+.diagnosis .bad{color:#8a320c}
+.scope{font:15px/21px "Segoe UI",system-ui,sans-serif;margin-top:6px;color:#334d44;white-space:pre-line}
+.scope:empty{display:none}
+article{display:none}
+form .term,.seed input{width:100%;font:17px/22px "Segoe UI",system-ui,sans-serif;letter-spacing:.005em;border:1px solid #85948b;border-radius:8px;background:#fffefa;padding:12px}
+.row{display:flex;align-items:stretch;gap:8px;margin-top:10px}
+.row .seed{display:flex;flex:1;min-width:0;align-items:center;border:1px solid #85948b;border-radius:8px;background:#fffefa;padding-left:12px}
+.row .seed input{min-width:0;flex:1;border:0;padding:8px;font:16px/22px var(--mono)}
+.row button{padding:10px}
+.row button.primary{padding-inline:18px}
+details{border-top:1px solid var(--rule);padding:12px 0}
+summary{font-size:16px;font-weight:650}
+.filter{display:flex;align-items:center;gap:8px;margin:10px 0}
+.filter input{font-size:16px;min-width:0;flex:1;border:1px solid #85948b;background:#fffefa;border-radius:7px;padding:7px 10px}
+.filter small{flex:none}
+.choices{display:flex;flex-wrap:wrap;gap:6px;max-height:min(420px,45vh);overflow:auto;padding:5px;margin:-5px;scroll-padding:5px}
+.choices button{font-size:14px;line-height:19px;padding:5px 8px}
+.choices button[hidden]{display:none}
+.fine{font-size:14px;line-height:20px;color:var(--muted);margin-top:10px;overflow-wrap:anywhere}
+footer{align-items:flex-start;gap:10px 30px;flex-wrap:wrap;padding:18px 0 10px;margin-top:24px;border-top:1px solid var(--rule)}
+footer .links{display:flex;flex-wrap:wrap;gap:8px 18px}
+footer a{text-underline-offset:3px}
+@@STYLES@@
+@media(max-width:1220px){
+ body{padding:20px}
+ main{grid-template-columns:minmax(304px,1fr) minmax(0,1.6fr);column-gap:24px}
+ .steps{order:2;flex:0 0 100%}
+ .toolbar{gap:6px}
+ .toggle{margin-left:auto}
+}
+@media(max-width:870px){
+ body{max-width:808px}
+ main{grid-template-columns:1fr;grid-template-rows:auto;grid-template-areas:"side" "view" "examples" "extra";gap:18px}
+ .viewer{position:static}
+ .diagnosis{min-height:0}
+ .stamp{flex-direction:column;align-items:flex-end;gap:0}
+ h1{font-size:42px;line-height:46px}
+ .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .stamp small{font-size:12px}
+ .steps{order:unset;flex:1}
+}
+@media(max-width:660px){
+ h1{font-size:36px;line-height:40px}
+ header{flex-wrap:wrap;gap:4px;padding-bottom:12px}
+ .stamp{flex-direction:row;justify-content:space-between;flex:1 0 100%;gap:6px}
+ .mark,.stamp small{font-size:12px}
+ .notice{margin-top:12px;font-size:14px;line-height:19px;padding:8px 10px}
+ main{padding-top:16px;gap:16px}
+ .bar{min-height:44px;font-size:14px;line-height:18px}
+ .bar small{font-size:12px}
+ .toolbar{padding:8px}
+ .steps{order:2;flex:0 0 100%;grid-template-columns:repeat(9,minmax(0,1fr))}
+ .steps .pick{min-width:0;padding:5px 0;min-height:32px}
+ .grid{grid-template-columns:1fr 1fr}
+ .row button.primary{padding-inline:12px}
+ .side p{font-size:15px;line-height:20px}
+ h2{font-size:23px;line-height:26px}
+ .meter{gap:8px;flex-wrap:wrap;font-size:12px}
+}
+@media(max-width:430px){
+ body{padding:14px 0}
+ header,.notice,.side,.examples,.extra,footer,.diagnosis{margin-left:14px;margin-right:14px}
+ .viewer{width:min(100%,384px);margin:auto}
+ .window{border-radius:8px}
+ .grid .pick{font-size:14px;line-height:17px}
+}
+</style>
+</head>
+<body class="@@MODE@@">
+<header>
+ <h1>Neuron<em>.ttf</em> &nbsp; @@EDITION@@</h1>
+ <div class="stamp"><span class="mark">@@BADGE@@</span><small>192 × 128 &nbsp; / &nbsp; @@SIZE@@ MB</small></div>
+</header>
+<aside class="notice">@@NOTICE@@</aside>
+<main>
+ <section class="side">@@FORM@@</section>
+ <fieldset class="examples"><legend>@@LISTTITLE@@</legend><div class="grid">@@PICKS@@</div></fieldset>
+ <section class="extra">
+  @@BROWSE@@
+  <details><summary>How the picture is made</summary>
+   <p class="fine">The full line contains a prompt, a bar, 12,296 noise characters and a period. Each step sets the font’s PLAY axis. The same line stays in a single visible text run.</p>
+   <p class="fine">The vocabulary is finite. @@GRAMMAR@@ The word rules are handwritten. A supported cue can favor a different style for some seeds. It affects the scene as a whole. Extra subjects, unsupported actions and other cues can be ignored.</p>
+   <p class="fine">Training produced @@STYLESLOTS@@ style slots across all subjects. Each holds learned spatial fields that describe which local patterns fit where. A seed selects a style and coordinates six regions. With one style, changing the seed can leave the composition almost identical.</p>
+   @@SCENERY@@
+   <p class="fine">A discrete sampler fills 6,144 masked sites over 16 steps, using nearby sites and seeded noise. The decoder turns these codes into color patches. All three operations run through the font’s shaping tables. @@ROLE@@</p>
+   <p class="fine">To reproduce, keep the line unbroken. Use this exact TTF at 512 pixels, line height 1, with required ligatures and kerning enabled. Choose a PLAY value from 0 to 16.</p>
+  </details>
+ </section>
+ <figure class="viewer">
+  <div class="window">
+   @@ART@@
+   <div class="toolbar">@@REPLAY@@<div class="steps" role="radiogroup" aria-label="Denoising step">@@STEPS@@</div>
+    <label class="pick toggle"><input type="checkbox" id="raw"><span class="show-text">Show text</span><span class="show-picture">Show image</span></label>
+   </div>
+   @@METER@@
+  </div>
+  <figcaption class="diagnosis" id="diagnosis" aria-live="polite">@@DIAGNOSIS@@</figcaption>
+ </figure>
+</main>
+<footer>
+ <div>Max Bridgland · research copy<br>TTF @@HASH@@</div>
+ <div class="links">@@CREDITS@@</div>
+</footer>
+@@SCRIPT@@
+</body>
+</html>
