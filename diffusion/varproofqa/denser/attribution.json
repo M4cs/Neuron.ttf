@@ -1,0 +1,2731 @@
+{
+  "cases": [
+    {
+      "branching": {
+        "bits": 0.073789,
+        "branches": 1.126994,
+        "deterministic": 0.921977,
+        "differentFromMasked": 0.047567,
+        "modeProbability": 0.979857,
+        "sameRollChanged": 0.013662
+      },
+      "classification": {
+        "accuracy": 100.0,
+        "classes": 10
+      },
+      "crossedSpread": {
+        "varySelector": 41.798806,
+        "varyTape": 1.500206
+      },
+      "paired": {
+        "histogramMode": {
+          "latent": 2.386475,
+          "mixed": 0.846354,
+          "newIsolatedColorsPerImage": 0.9375,
+          "object": 0.915698,
+          "opaque": 0.961468,
+          "pixels": 1.144409,
+          "rgb8MAE": 0.936836,
+          "strongCells": 0.179036,
+          "world": 1.226408
+        },
+        "learnedGreedy": {
+          "latent": 2.141317,
+          "mixed": 0.846354,
+          "newIsolatedColorsPerImage": 1.5625,
+          "object": 0.922965,
+          "opaque": 0.920907,
+          "pixels": 1.000977,
+          "rgb8MAE": 0.751721,
+          "strongCells": 0.032552,
+          "world": 1.037674
+        },
+        "naturalMode": {
+          "latent": 2.286784,
+          "newIsolatedColorsPerImage": 1.3125,
+          "pixels": 1.019796,
+          "rgb8MAE": 0.806062,
+          "strongCells": 0.08138
+        },
+        "noNeighborMode": {
+          "latent": 2.382406,
+          "mixed": 0.846354,
+          "newIsolatedColorsPerImage": 0.9375,
+          "object": 0.915698,
+          "opaque": 0.961468,
+          "pixels": 1.142375,
+          "rgb8MAE": 0.936541,
+          "strongCells": 0.179036,
+          "world": 1.223505
+        },
+        "noNeighbors": {
+          "latent": 1.36617,
+          "mixed": 0.661892,
+          "newIsolatedColorsPerImage": 0.25,
+          "object": 0.34157,
+          "opaque": 0.641593,
+          "pixels": 0.71462,
+          "rgb8MAE": 0.568001,
+          "strongCells": 0.032552,
+          "world": 0.745136
+        },
+        "priorSample": {
+          "latent": 1.445516,
+          "mixed": 0.78125,
+          "newIsolatedColorsPerImage": 0.4375,
+          "object": 0.436047,
+          "opaque": 0.65542,
+          "pixels": 0.762939,
+          "rgb8MAE": 0.616481,
+          "strongCells": 0.048828,
+          "world": 0.80466
+        },
+        "rollOnly": {
+          "latent": 1.611328,
+          "mixed": 0.585938,
+          "newIsolatedColorsPerImage": 1.125,
+          "object": 0.443314,
+          "opaque": 0.747603,
+          "pixels": 0.852203,
+          "rgb8MAE": 0.615868,
+          "strongCells": 0.016276,
+          "world": 0.902294
+        },
+        "timingOnly": {
+          "latent": 2.891032,
+          "mixed": 1.236979,
+          "newIsolatedColorsPerImage": 0.75,
+          "object": 1.395349,
+          "opaque": 1.387353,
+          "pixels": 1.336161,
+          "rgb8MAE": 0.843122,
+          "strongCells": 0.032552,
+          "world": 1.319323
+        }
+      },
+      "prompt": "a wizard eating a blackberry",
+      "scope": {
+        "activeTapedSites": 9.195964,
+        "mixedSites": 144,
+        "objectCells": 215,
+        "opaqueSites": 1695,
+        "worldSites": 4305
+      },
+      "spread": {
+        "fixed": {
+          "componentsPerPair": 164.933333,
+          "isolatedChangesPerPair": 72.341667,
+          "isolatedColorsPerImage": 9.25,
+          "latent": 3.443197,
+          "meanLargestCluster": 20.816667,
+          "meanLargestStrongBlock": 0.216667,
+          "mixed": 1.481481,
+          "object": 1.531008,
+          "opaque": 1.611603,
+          "pctChangesInClusters16plus": 6.848543,
+          "pctChangesIsolated": 18.120147,
+          "pixels": 1.624485,
+          "rgb8MAE": 1.014815,
+          "strongCells": 0.058594,
+          "unique": 16,
+          "world": 1.63434
+        },
+        "learnedGreedy": {
+          "isolatedColorsPerImage": 10.5,
+          "latent": 0.860053,
+          "mixed": 0.0,
+          "object": 0.053295,
+          "opaque": 0.268559,
+          "pixels": 0.491333,
+          "rgb8MAE": 0.444287,
+          "strongCells": 0.141059,
+          "unique": 16,
+          "world": 0.59548
+        },
+        "noNeighbors": {
+          "isolatedColorsPerImage": 12.25,
+          "latent": 2.69477,
+          "mixed": 1.128472,
+          "object": 1.147287,
+          "opaque": 1.024582,
+          "pixels": 1.212701,
+          "rgb8MAE": 0.696065,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 1.289586
+        },
+        "normal": {
+          "componentsPerPair": 87.9,
+          "isolatedChangesPerPair": 35.566667,
+          "isolatedColorsPerImage": 10.8125,
+          "latent": 49.540066,
+          "meanLargestCluster": 9551.425,
+          "meanLargestStrongBlock": 122.575,
+          "pctChangesInClusters16plus": 98.019387,
+          "pctChangesIsolated": 0.341408,
+          "pixels": 42.389526,
+          "rgb8MAE": 26.431959,
+          "strongCells": 37.226562,
+          "unique": 16
+        },
+        "priorSample": {
+          "isolatedColorsPerImage": 12.0,
+          "latent": 2.691515,
+          "mixed": 0.896991,
+          "object": 1.062016,
+          "opaque": 1.00295,
+          "pixels": 1.21677,
+          "rgb8MAE": 0.684442,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 1.311653
+        },
+        "rollOnly": {
+          "isolatedColorsPerImage": 9.875,
+          "latent": 3.060574,
+          "mixed": 1.128472,
+          "object": 1.344961,
+          "opaque": 1.369346,
+          "pixels": 1.446364,
+          "rgb8MAE": 0.887953,
+          "strongCells": 0.041233,
+          "unique": 16,
+          "world": 1.487321
+        },
+        "selector": {
+          "componentsPerPair": 31.675,
+          "isolatedChangesPerPair": 11.808333,
+          "isolatedColorsPerImage": 10.875,
+          "latent": 48.283285,
+          "meanLargestCluster": 9544.958333,
+          "meanLargestStrongBlock": 122.516667,
+          "pctChangesInClusters16plus": 99.271596,
+          "pctChangesIsolated": 0.114977,
+          "pixels": 41.789415,
+          "rgb8MAE": 26.112253,
+          "strongCells": 37.148438,
+          "unique": 10
+        },
+        "timingOnly": {
+          "isolatedColorsPerImage": 12.0,
+          "latent": 1.703423,
+          "mixed": 0.951968,
+          "object": 0.408915,
+          "opaque": 0.975295,
+          "pixels": 0.926344,
+          "rgb8MAE": 0.68264,
+          "strongCells": 0.026042,
+          "unique": 16,
+          "world": 0.906214
+        }
+      },
+      "variance": {
+        "labels": {
+          "header": 96.467125,
+          "interaction": 1.965981,
+          "residualAfterHeader": 3.532875,
+          "tape": 1.566893,
+          "total": 0.398102
+        },
+        "rgb8": {
+          "header": 99.703944,
+          "interaction": 0.152136,
+          "residualAfterHeader": 0.296056,
+          "tape": 0.14392,
+          "total": 1066.714138
+        }
+      }
+    },
+    {
+      "branching": {
+        "bits": 0.04801,
+        "branches": 1.082021,
+        "deterministic": 0.94046,
+        "differentFromMasked": 0.036255,
+        "modeProbability": 0.987132,
+        "sameRollChanged": 0.008128
+      },
+      "classification": {
+        "accuracy": 100.0,
+        "classes": 10
+      },
+      "crossedSpread": {
+        "varySelector": 43.427143,
+        "varyTape": 0.849938
+      },
+      "paired": {
+        "histogramMode": {
+          "latent": 1.403809,
+          "mixed": 0.424757,
+          "newIsolatedColorsPerImage": 0.375,
+          "object": 2.85967,
+          "opaque": 0.871646,
+          "pixels": 0.519053,
+          "rgb8MAE": 0.321235,
+          "strongCells": 0.0,
+          "world": 0.371701
+        },
+        "learnedGreedy": {
+          "latent": 1.304118,
+          "mixed": 0.439927,
+          "newIsolatedColorsPerImage": 0.375,
+          "object": 2.579599,
+          "opaque": 0.77732,
+          "pixels": 0.479126,
+          "rgb8MAE": 0.298863,
+          "strongCells": 0.0,
+          "world": 0.352495
+        },
+        "naturalMode": {
+          "latent": 1.431274,
+          "newIsolatedColorsPerImage": 0.5625,
+          "pixels": 0.529734,
+          "rgb8MAE": 0.33676,
+          "strongCells": 0.0
+        },
+        "noNeighborMode": {
+          "latent": 1.393636,
+          "mixed": 0.424757,
+          "newIsolatedColorsPerImage": 0.375,
+          "object": 2.840016,
+          "opaque": 0.861165,
+          "pixels": 0.516001,
+          "rgb8MAE": 0.322237,
+          "strongCells": 0.0,
+          "world": 0.371701
+        },
+        "noNeighbors": {
+          "latent": 0.812785,
+          "mixed": 0.250303,
+          "newIsolatedColorsPerImage": 0.25,
+          "object": 1.906447,
+          "opaque": 0.586047,
+          "pixels": 0.3479,
+          "rgb8MAE": 0.237656,
+          "strongCells": 0.0,
+          "world": 0.25006
+        },
+        "priorSample": {
+          "latent": 0.866699,
+          "mixed": 0.295813,
+          "newIsolatedColorsPerImage": 0.25,
+          "object": 2.102987,
+          "opaque": 0.640197,
+          "pixels": 0.377909,
+          "rgb8MAE": 0.25244,
+          "strongCells": 0.0,
+          "world": 0.26889
+        },
+        "rollOnly": {
+          "latent": 0.953166,
+          "mixed": 0.265473,
+          "newIsolatedColorsPerImage": 0.125,
+          "object": 2.112814,
+          "opaque": 0.670766,
+          "pixels": 0.418091,
+          "rgb8MAE": 0.277818,
+          "strongCells": 0.0,
+          "world": 0.316718
+        },
+        "timingOnly": {
+          "latent": 1.839193,
+          "mixed": 0.606796,
+          "newIsolatedColorsPerImage": 0.375,
+          "object": 3.572131,
+          "opaque": 1.135411,
+          "pixels": 0.665283,
+          "rgb8MAE": 0.38023,
+          "strongCells": 0.0,
+          "world": 0.465474
+        }
+      },
+      "prompt": "a cat throwing a ball",
+      "scope": {
+        "activeTapedSites": 6.754557,
+        "mixedSites": 206,
+        "objectCells": 318,
+        "opaqueSites": 1789,
+        "worldSites": 4149
+      },
+      "spread": {
+        "fixed": {
+          "componentsPerPair": 120.858333,
+          "isolatedChangesPerPair": 73.15,
+          "isolatedColorsPerImage": 9.25,
+          "latent": 2.202555,
+          "meanLargestCluster": 8.5,
+          "meanLargestStrongBlock": 0.0,
+          "mixed": 0.73928,
+          "object": 4.211216,
+          "opaque": 1.332798,
+          "pctChangesInClusters16plus": 0.06472,
+          "pctChangesIsolated": 35.506836,
+          "pixels": 0.838284,
+          "rgb8MAE": 0.489181,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 0.629971
+        },
+        "learnedGreedy": {
+          "isolatedColorsPerImage": 9.0,
+          "latent": 0.334608,
+          "mixed": 0.058657,
+          "object": 0.969602,
+          "opaque": 0.270402,
+          "pixels": 0.147942,
+          "rgb8MAE": 0.114478,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 0.099572
+        },
+        "noNeighbors": {
+          "isolatedColorsPerImage": 9.125,
+          "latent": 1.623264,
+          "mixed": 0.554207,
+          "object": 2.877358,
+          "opaque": 0.915782,
+          "pixels": 0.561795,
+          "rgb8MAE": 0.309326,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 0.409536
+        },
+        "normal": {
+          "componentsPerPair": 57.758333,
+          "isolatedChangesPerPair": 29.625,
+          "isolatedColorsPerImage": 12.0,
+          "latent": 52.518446,
+          "meanLargestCluster": 10250.4,
+          "meanLargestStrongBlock": 130.191667,
+          "pctChangesInClusters16plus": 98.956267,
+          "pctChangesIsolated": 0.275953,
+          "pixels": 43.682895,
+          "rgb8MAE": 22.891808,
+          "strongCells": 38.085938,
+          "unique": 16
+        },
+        "priorSample": {
+          "isolatedColorsPerImage": 9.125,
+          "latent": 1.665582,
+          "mixed": 0.610841,
+          "object": 3.016247,
+          "opaque": 0.933017,
+          "pixels": 0.593397,
+          "rgb8MAE": 0.323107,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 0.446091
+        },
+        "rollOnly": {
+          "isolatedColorsPerImage": 9.375,
+          "latent": 1.95204,
+          "mixed": 0.643204,
+          "object": 3.544287,
+          "opaque": 1.097214,
+          "pixels": 0.723131,
+          "rgb8MAE": 0.417862,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 0.565799
+        },
+        "selector": {
+          "componentsPerPair": 21.008333,
+          "isolatedChangesPerPair": 6.241667,
+          "isolatedColorsPerImage": 12.1875,
+          "latent": 51.818169,
+          "meanLargestCluster": 10244.666667,
+          "meanLargestStrongBlock": 129.016667,
+          "pctChangesInClusters16plus": 99.497344,
+          "pctChangesIsolated": 0.058461,
+          "pixels": 43.443264,
+          "rgb8MAE": 22.729927,
+          "strongCells": 37.758247,
+          "unique": 10
+        },
+        "timingOnly": {
+          "isolatedColorsPerImage": 9.0,
+          "latent": 0.937364,
+          "mixed": 0.155744,
+          "object": 2.393868,
+          "opaque": 0.708962,
+          "pixels": 0.394694,
+          "rgb8MAE": 0.249294,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 0.271049
+        }
+      },
+      "variance": {
+        "labels": {
+          "header": 98.055961,
+          "interaction": 1.273699,
+          "residualAfterHeader": 1.944039,
+          "tape": 0.670339,
+          "total": 0.409877
+        },
+        "rgb8": {
+          "header": 99.854802,
+          "interaction": 0.097481,
+          "residualAfterHeader": 0.145198,
+          "tape": 0.047717,
+          "total": 720.383116
+        }
+      }
+    },
+    {
+      "branching": {
+        "bits": 0.047316,
+        "branches": 1.07958,
+        "deterministic": 0.943848,
+        "differentFromMasked": 0.032684,
+        "modeProbability": 0.987006,
+        "sameRollChanged": 0.007029
+      },
+      "classification": {
+        "accuracy": 100.0,
+        "classes": 10
+      },
+      "crossedSpread": {
+        "varySelector": 44.259442,
+        "varyTape": 0.817418
+      },
+      "paired": {
+        "histogramMode": {
+          "latent": 1.364136,
+          "mixed": 0.647703,
+          "newIsolatedColorsPerImage": 0.1875,
+          "object": 5.105065,
+          "opaque": 0.585187,
+          "pixels": 0.495656,
+          "rgb8MAE": 0.28947,
+          "strongCells": 0.0,
+          "world": 0.447084
+        },
+        "learnedGreedy": {
+          "latent": 1.302083,
+          "mixed": 0.620994,
+          "newIsolatedColorsPerImage": 0.1875,
+          "object": 4.741379,
+          "opaque": 0.560303,
+          "pixels": 0.471497,
+          "rgb8MAE": 0.271962,
+          "strongCells": 0.0,
+          "world": 0.423392
+        },
+        "naturalMode": {
+          "latent": 1.426188,
+          "newIsolatedColorsPerImage": 0.375,
+          "pixels": 0.528463,
+          "rgb8MAE": 0.320809,
+          "strongCells": 0.0
+        },
+        "noNeighborMode": {
+          "latent": 1.369222,
+          "mixed": 0.647703,
+          "newIsolatedColorsPerImage": 0.1875,
+          "object": 5.091595,
+          "opaque": 0.584329,
+          "pixels": 0.498708,
+          "rgb8MAE": 0.292464,
+          "strongCells": 0.0,
+          "world": 0.452051
+        },
+        "noNeighbors": {
+          "latent": 0.702922,
+          "mixed": 0.340545,
+          "newIsolatedColorsPerImage": 0.1875,
+          "object": 2.734375,
+          "opaque": 0.308896,
+          "pixels": 0.302378,
+          "rgb8MAE": 0.20866,
+          "strongCells": 0.0,
+          "world": 0.297292
+        },
+        "priorSample": {
+          "latent": 0.732422,
+          "mixed": 0.367254,
+          "newIsolatedColorsPerImage": 0.1875,
+          "object": 2.976832,
+          "opaque": 0.327773,
+          "pixels": 0.323232,
+          "rgb8MAE": 0.216467,
+          "strongCells": 0.0,
+          "world": 0.31869
+        },
+        "rollOnly": {
+          "latent": 0.846354,
+          "mixed": 0.487447,
+          "newIsolatedColorsPerImage": 0.125,
+          "object": 2.855603,
+          "opaque": 0.34236,
+          "pixels": 0.376638,
+          "rgb8MAE": 0.252477,
+          "strongCells": 0.0,
+          "world": 0.385562
+        },
+        "timingOnly": {
+          "latent": 1.823934,
+          "mixed": 1.075053,
+          "newIsolatedColorsPerImage": 0.1875,
+          "object": 6.074892,
+          "opaque": 0.79884,
+          "pixels": 0.654856,
+          "rgb8MAE": 0.356179,
+          "strongCells": 0.0,
+          "world": 0.566688
+        }
+      },
+      "prompt": "a red panda holding a guitar",
+      "scope": {
+        "activeTapedSites": 6.33138,
+        "mixedSites": 234,
+        "objectCells": 116,
+        "opaqueSites": 1821,
+        "worldSites": 4089
+      },
+      "spread": {
+        "fixed": {
+          "componentsPerPair": 111.691667,
+          "isolatedChangesPerPair": 69.9,
+          "isolatedColorsPerImage": 8.1875,
+          "latent": 2.086046,
+          "meanLargestCluster": 9.75,
+          "meanLargestStrongBlock": 0.0,
+          "mixed": 1.031873,
+          "object": 6.855244,
+          "opaque": 0.873604,
+          "pctChangesInClusters16plus": 0.751133,
+          "pctChangesIsolated": 36.209799,
+          "pixels": 0.785489,
+          "rgb8MAE": 0.435268,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 0.732147
+        },
+        "learnedGreedy": {
+          "isolatedColorsPerImage": 8.75,
+          "latent": 0.29758,
+          "mixed": 0.178063,
+          "object": 2.024066,
+          "opaque": 0.205359,
+          "pixels": 0.146586,
+          "rgb8MAE": 0.119901,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 0.118611
+        },
+        "noNeighbors": {
+          "isolatedColorsPerImage": 8.5,
+          "latent": 1.623806,
+          "mixed": 0.747863,
+          "object": 5.423851,
+          "opaque": 0.633809,
+          "pixels": 0.548638,
+          "rgb8MAE": 0.278469,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 0.499307
+        },
+        "normal": {
+          "componentsPerPair": 55.2,
+          "isolatedChangesPerPair": 28.283333,
+          "isolatedColorsPerImage": 12.375,
+          "latent": 53.210178,
+          "meanLargestCluster": 10580.883333,
+          "meanLargestStrongBlock": 124.9,
+          "pctChangesInClusters16plus": 98.996836,
+          "pctChangesIsolated": 0.258424,
+          "pixels": 44.53342,
+          "rgb8MAE": 23.497395,
+          "strongCells": 37.324219,
+          "unique": 16
+        },
+        "priorSample": {
+          "isolatedColorsPerImage": 8.5,
+          "latent": 1.662869,
+          "mixed": 0.790598,
+          "object": 5.466954,
+          "opaque": 0.643877,
+          "pixels": 0.575358,
+          "rgb8MAE": 0.296411,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 0.532526
+        },
+        "rollOnly": {
+          "isolatedColorsPerImage": 8.625,
+          "latent": 1.836073,
+          "mixed": 0.779915,
+          "object": 5.436422,
+          "opaque": 0.690898,
+          "pixels": 0.662231,
+          "rgb8MAE": 0.378788,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 0.64273
+        },
+        "selector": {
+          "componentsPerPair": 17.8,
+          "isolatedChangesPerPair": 5.1,
+          "isolatedColorsPerImage": 12.375,
+          "latent": 52.488471,
+          "meanLargestCluster": 10600.125,
+          "meanLargestStrongBlock": 124.625,
+          "pctChangesInClusters16plus": 99.568615,
+          "pctChangesIsolated": 0.046893,
+          "pixels": 44.253879,
+          "rgb8MAE": 23.31587,
+          "strongCells": 37.022569,
+          "unique": 10
+        },
+        "timingOnly": {
+          "isolatedColorsPerImage": 8.0,
+          "latent": 0.846354,
+          "mixed": 0.712251,
+          "object": 2.808908,
+          "opaque": 0.372163,
+          "pixels": 0.374925,
+          "rgb8MAE": 0.255488,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 0.356852
+        }
+      },
+      "variance": {
+        "labels": {
+          "header": 98.165571,
+          "interaction": 1.160427,
+          "residualAfterHeader": 1.834429,
+          "tape": 0.674003,
+          "total": 0.417748
+        },
+        "rgb8": {
+          "header": 99.867247,
+          "interaction": 0.084845,
+          "residualAfterHeader": 0.132753,
+          "tape": 0.047908,
+          "total": 782.867502
+        }
+      }
+    },
+    {
+      "branching": {
+        "bits": 0.052029,
+        "branches": 1.086924,
+        "deterministic": 0.938446,
+        "differentFromMasked": 0.043152,
+        "modeProbability": 0.985455,
+        "sameRollChanged": 0.010366
+      },
+      "classification": {
+        "accuracy": 100.0,
+        "classes": 12
+      },
+      "crossedSpread": {
+        "varySelector": 42.805983,
+        "varyTape": 1.106175
+      },
+      "paired": {
+        "histogramMode": {
+          "latent": 1.668294,
+          "mixed": 2.403604,
+          "newIsolatedColorsPerImage": 1.3125,
+          "opaque": 0.549384,
+          "pixels": 0.632477,
+          "rgb8MAE": 0.447123,
+          "strongCells": 0.0,
+          "world": 0.442885
+        },
+        "learnedGreedy": {
+          "latent": 1.460775,
+          "mixed": 2.03503,
+          "newIsolatedColorsPerImage": 0.75,
+          "opaque": 0.464597,
+          "pixels": 0.554911,
+          "rgb8MAE": 0.382171,
+          "strongCells": 0.0,
+          "world": 0.406283
+        },
+        "naturalMode": {
+          "latent": 1.807658,
+          "newIsolatedColorsPerImage": 1.0,
+          "pixels": 0.727844,
+          "rgb8MAE": 0.508286,
+          "strongCells": 0.0
+        },
+        "noNeighborMode": {
+          "latent": 1.668294,
+          "mixed": 2.403604,
+          "newIsolatedColorsPerImage": 1.3125,
+          "opaque": 0.549384,
+          "pixels": 0.632477,
+          "rgb8MAE": 0.447123,
+          "strongCells": 0.0,
+          "world": 0.442885
+        },
+        "noNeighbors": {
+          "latent": 1.03658,
+          "mixed": 1.5688,
+          "newIsolatedColorsPerImage": 1.125,
+          "opaque": 0.410091,
+          "pixels": 0.456238,
+          "rgb8MAE": 0.336097,
+          "strongCells": 0.0,
+          "world": 0.334299
+        },
+        "priorSample": {
+          "latent": 1.073201,
+          "mixed": 1.675907,
+          "newIsolatedColorsPerImage": 1.0625,
+          "opaque": 0.411822,
+          "pixels": 0.472768,
+          "rgb8MAE": 0.34639,
+          "strongCells": 0.0,
+          "world": 0.346093
+        },
+        "rollOnly": {
+          "latent": 1.243083,
+          "mixed": 1.631804,
+          "newIsolatedColorsPerImage": 0.6875,
+          "opaque": 0.527755,
+          "pixels": 0.553894,
+          "rgb8MAE": 0.395553,
+          "strongCells": 0.0,
+          "world": 0.427024
+        },
+        "timingOnly": {
+          "latent": 1.976522,
+          "mixed": 2.709173,
+          "newIsolatedColorsPerImage": 1.3125,
+          "opaque": 0.665317,
+          "pixels": 0.779978,
+          "rgb8MAE": 0.484158,
+          "strongCells": 0.0,
+          "world": 0.584819
+        }
+      },
+      "prompt": "a pelican riding a bicycle in a rainbow valley",
+      "scope": {
+        "activeTapedSites": 7.486979,
+        "mixedSites": 496,
+        "objectCells": 0,
+        "opaqueSites": 1806,
+        "worldSites": 3842
+      },
+      "spread": {
+        "fixed": {
+          "componentsPerPair": 139.9,
+          "isolatedChangesPerPair": 82.916667,
+          "isolatedColorsPerImage": 21.9375,
+          "latent": 2.481283,
+          "meanLargestCluster": 7.116667,
+          "meanLargestStrongBlock": 0.0,
+          "mixed": 3.336694,
+          "opaque": 0.831026,
+          "pctChangesInClusters16plus": 0.0,
+          "pctChangesIsolated": 34.693166,
+          "pixels": 0.972493,
+          "rgb8MAE": 0.617227,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 0.733776
+        },
+        "learnedGreedy": {
+          "isolatedColorsPerImage": 21.625,
+          "latent": 0.585395,
+          "mixed": 1.017305,
+          "opaque": 0.263474,
+          "pixels": 0.241801,
+          "rgb8MAE": 0.196854,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 0.131496
+        },
+        "noNeighbors": {
+          "isolatedColorsPerImage": 21.125,
+          "latent": 1.669922,
+          "mixed": 2.363911,
+          "opaque": 0.504799,
+          "pixels": 0.622287,
+          "rgb8MAE": 0.385709,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 0.452672
+        },
+        "normal": {
+          "componentsPerPair": 77.091667,
+          "isolatedChangesPerPair": 32.683333,
+          "isolatedColorsPerImage": 18.75,
+          "latent": 52.011583,
+          "meanLargestCluster": 8977.941667,
+          "meanLargestStrongBlock": 126.666667,
+          "pctChangesInClusters16plus": 98.380843,
+          "pctChangesIsolated": 0.308224,
+          "pixels": 43.146837,
+          "rgb8MAE": 21.601692,
+          "strongCells": 35.297309,
+          "unique": 16
+        },
+        "priorSample": {
+          "isolatedColorsPerImage": 21.25,
+          "latent": 1.698676,
+          "mixed": 2.464718,
+          "opaque": 0.51495,
+          "pixels": 0.637478,
+          "rgb8MAE": 0.4039,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 0.459179
+        },
+        "rollOnly": {
+          "isolatedColorsPerImage": 22.25,
+          "latent": 2.183431,
+          "mixed": 2.943548,
+          "opaque": 0.687523,
+          "pixels": 0.860392,
+          "rgb8MAE": 0.523121,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 0.672718
+        },
+        "selector": {
+          "componentsPerPair": 35.216667,
+          "isolatedChangesPerPair": 8.333333,
+          "isolatedColorsPerImage": 18.875,
+          "latent": 51.174723,
+          "meanLargestCluster": 8920.6,
+          "meanLargestStrongBlock": 127.533333,
+          "pctChangesInClusters16plus": 99.061264,
+          "pctChangesIsolated": 0.079225,
+          "pixels": 42.800191,
+          "rgb8MAE": 21.427315,
+          "strongCells": 35.273438,
+          "unique": 12
+        },
+        "timingOnly": {
+          "isolatedColorsPerImage": 21.25,
+          "latent": 1.293267,
+          "mixed": 1.445312,
+          "opaque": 0.63146,
+          "pixels": 0.604079,
+          "rgb8MAE": 0.413308,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 0.482605
+        }
+      },
+      "variance": {
+        "labels": {
+          "header": 97.438254,
+          "interaction": 1.694355,
+          "residualAfterHeader": 2.561746,
+          "tape": 0.867391,
+          "total": 0.404817
+        },
+        "rgb8": {
+          "header": 99.781295,
+          "interaction": 0.150529,
+          "residualAfterHeader": 0.218705,
+          "tape": 0.068175,
+          "total": 705.802594
+        }
+      }
+    },
+    {
+      "branching": {
+        "bits": 0.034561,
+        "branches": 1.056437,
+        "deterministic": 0.961039,
+        "differentFromMasked": 0.024089,
+        "modeProbability": 0.990088,
+        "sameRollChanged": 0.006419
+      },
+      "classification": {
+        "accuracy": 100.0,
+        "classes": 16
+      },
+      "crossedSpread": {
+        "varySelector": 43.334709,
+        "varyTape": 0.876935
+      },
+      "paired": {
+        "histogramMode": {
+          "latent": 1.130168,
+          "mixed": 1.071948,
+          "newIsolatedColorsPerImage": 1.5,
+          "opaque": 0.267292,
+          "pixels": 0.511169,
+          "rgb8MAE": 0.315817,
+          "strongCells": 0.0,
+          "world": 0.691359
+        },
+        "learnedGreedy": {
+          "latent": 0.991821,
+          "mixed": 0.953852,
+          "newIsolatedColorsPerImage": 0.6875,
+          "opaque": 0.2283,
+          "pixels": 0.447083,
+          "rgb8MAE": 0.278197,
+          "strongCells": 0.0,
+          "world": 0.608532
+        },
+        "naturalMode": {
+          "latent": 1.299032,
+          "newIsolatedColorsPerImage": 0.5625,
+          "pixels": 0.577799,
+          "rgb8MAE": 0.354756,
+          "strongCells": 0.0
+        },
+        "noNeighborMode": {
+          "latent": 1.132202,
+          "mixed": 1.071948,
+          "newIsolatedColorsPerImage": 1.5,
+          "opaque": 0.267292,
+          "pixels": 0.510406,
+          "rgb8MAE": 0.320346,
+          "strongCells": 0.0,
+          "world": 0.689897
+        },
+        "noNeighbors": {
+          "latent": 0.641886,
+          "mixed": 0.635901,
+          "newIsolatedColorsPerImage": 1.25,
+          "opaque": 0.202871,
+          "pixels": 0.345357,
+          "rgb8MAE": 0.241812,
+          "strongCells": 0.0,
+          "world": 0.452623
+        },
+        "priorSample": {
+          "latent": 0.668335,
+          "mixed": 0.690407,
+          "newIsolatedColorsPerImage": 1.25,
+          "opaque": 0.220954,
+          "pixels": 0.356038,
+          "rgb8MAE": 0.256571,
+          "strongCells": 0.0,
+          "world": 0.454572
+        },
+        "rollOnly": {
+          "latent": 0.802612,
+          "mixed": 0.635901,
+          "newIsolatedColorsPerImage": 1.0625,
+          "opaque": 0.265597,
+          "pixels": 0.408427,
+          "rgb8MAE": 0.297332,
+          "strongCells": 0.0,
+          "world": 0.519372
+        },
+        "timingOnly": {
+          "latent": 1.386515,
+          "mixed": 1.235465,
+          "newIsolatedColorsPerImage": 0.75,
+          "opaque": 0.31363,
+          "pixels": 0.643921,
+          "rgb8MAE": 0.378844,
+          "strongCells": 0.0,
+          "world": 0.896964
+        }
+      },
+      "prompt": "a robot riding a motorcycle in the mountains",
+      "scope": {
+        "activeTapedSites": 4.703776,
+        "mixedSites": 172,
+        "objectCells": 0,
+        "opaqueSites": 2765,
+        "worldSites": 3207
+      },
+      "spread": {
+        "fixed": {
+          "componentsPerPair": 80.425,
+          "isolatedChangesPerPair": 30.483333,
+          "isolatedColorsPerImage": 6.6875,
+          "latent": 1.636556,
+          "meanLargestCluster": 10.116667,
+          "meanLargestStrongBlock": 0.0,
+          "mixed": 1.637597,
+          "opaque": 0.417119,
+          "pctChangesInClusters16plus": 0.388452,
+          "pctChangesIsolated": 16.147259,
+          "pixels": 0.768161,
+          "rgb8MAE": 0.461814,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 1.024192
+        },
+        "learnedGreedy": {
+          "isolatedColorsPerImage": 7.125,
+          "latent": 0.464138,
+          "mixed": 0.272529,
+          "opaque": 0.129295,
+          "pixels": 0.213114,
+          "rgb8MAE": 0.147158,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 0.282195
+        },
+        "noNeighbors": {
+          "isolatedColorsPerImage": 5.5,
+          "latent": 1.117622,
+          "mixed": 1.022287,
+          "opaque": 0.187161,
+          "pixels": 0.505507,
+          "rgb8MAE": 0.259696,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 0.752261
+        },
+        "normal": {
+          "componentsPerPair": 49.375,
+          "isolatedChangesPerPair": 13.533333,
+          "isolatedColorsPerImage": 7.625,
+          "latent": 51.703016,
+          "meanLargestCluster": 9896.375,
+          "meanLargestStrongBlock": 117.833333,
+          "pctChangesInClusters16plus": 98.752114,
+          "pctChangesIsolated": 0.126305,
+          "pixels": 43.598565,
+          "rgb8MAE": 20.430965,
+          "strongCells": 33.58941,
+          "unique": 16
+        },
+        "priorSample": {
+          "isolatedColorsPerImage": 5.5,
+          "latent": 1.141493,
+          "mixed": 1.065891,
+          "opaque": 0.196504,
+          "pixels": 0.533854,
+          "rgb8MAE": 0.276658,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 0.796175
+        },
+        "rollOnly": {
+          "isolatedColorsPerImage": 6.0625,
+          "latent": 1.421577,
+          "mixed": 1.134932,
+          "opaque": 0.351944,
+          "pixels": 0.637919,
+          "rgb8MAE": 0.400396,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 0.857824
+        },
+        "selector": {
+          "componentsPerPair": 25.691667,
+          "isolatedChangesPerPair": 5.916667,
+          "isolatedColorsPerImage": 7.5625,
+          "latent": 51.156955,
+          "meanLargestCluster": 9859.075,
+          "meanLargestStrongBlock": 116.85,
+          "pctChangesInClusters16plus": 99.272971,
+          "pctChangesIsolated": 0.055528,
+          "pixels": 43.356289,
+          "rgb8MAE": 20.359592,
+          "strongCells": 33.569878,
+          "unique": 16
+        },
+        "timingOnly": {
+          "isolatedColorsPerImage": 6.8125,
+          "latent": 0.844591,
+          "mixed": 0.681928,
+          "opaque": 0.251507,
+          "pixels": 0.426873,
+          "rgb8MAE": 0.304829,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 0.56439
+        }
+      },
+      "variance": {
+        "labels": {
+          "header": 97.990547,
+          "interaction": 1.30877,
+          "residualAfterHeader": 2.009453,
+          "tape": 0.700684,
+          "total": 0.40913
+        },
+        "rgb8": {
+          "header": 99.766728,
+          "interaction": 0.152492,
+          "residualAfterHeader": 0.233272,
+          "tape": 0.080781,
+          "total": 577.315714
+        }
+      }
+    },
+    {
+      "branching": {
+        "bits": 0.063137,
+        "branches": 1.108643,
+        "deterministic": 0.938446,
+        "differentFromMasked": 0.038615,
+        "modeProbability": 0.982671,
+        "sameRollChanged": 0.010386
+      },
+      "classification": {
+        "accuracy": 100.0,
+        "classes": 16
+      },
+      "crossedSpread": {
+        "varySelector": 36.229528,
+        "varyTape": 1.544435
+      },
+      "paired": {
+        "histogramMode": {
+          "latent": 1.965332,
+          "mixed": 1.63923,
+          "newIsolatedColorsPerImage": 1.25,
+          "opaque": 0.302381,
+          "pixels": 0.945791,
+          "rgb8MAE": 0.664955,
+          "strongCells": 0.0,
+          "world": 1.098037
+        },
+        "learnedGreedy": {
+          "latent": 1.800537,
+          "mixed": 1.457868,
+          "newIsolatedColorsPerImage": 1.25,
+          "opaque": 0.296498,
+          "pixels": 0.86085,
+          "rgb8MAE": 0.589836,
+          "strongCells": 0.0,
+          "world": 0.994937
+        },
+        "naturalMode": {
+          "latent": 2.167765,
+          "newIsolatedColorsPerImage": 1.0,
+          "pixels": 1.016744,
+          "rgb8MAE": 0.689357,
+          "strongCells": 0.0
+        },
+        "noNeighborMode": {
+          "latent": 1.95516,
+          "mixed": 1.63923,
+          "newIsolatedColorsPerImage": 1.25,
+          "opaque": 0.302381,
+          "pixels": 0.937907,
+          "rgb8MAE": 0.661547,
+          "strongCells": 0.0,
+          "world": 1.087489
+        },
+        "noNeighbors": {
+          "latent": 1.038615,
+          "mixed": 1.199777,
+          "newIsolatedColorsPerImage": 0.5625,
+          "opaque": 0.205902,
+          "pixels": 0.566355,
+          "rgb8MAE": 0.432643,
+          "strongCells": 0.0,
+          "world": 0.639699
+        },
+        "priorSample": {
+          "latent": 1.066081,
+          "mixed": 1.269531,
+          "newIsolatedColorsPerImage": 0.6875,
+          "opaque": 0.201195,
+          "pixels": 0.588481,
+          "rgb8MAE": 0.458839,
+          "strongCells": 0.0,
+          "world": 0.667261
+        },
+        "rollOnly": {
+          "latent": 1.261393,
+          "mixed": 1.290458,
+          "newIsolatedColorsPerImage": 0.875,
+          "opaque": 0.287086,
+          "pixels": 0.700633,
+          "rgb8MAE": 0.539074,
+          "strongCells": 0.0,
+          "world": 0.791458
+        },
+        "timingOnly": {
+          "latent": 2.339681,
+          "mixed": 2.155413,
+          "newIsolatedColorsPerImage": 1.1875,
+          "opaque": 0.398861,
+          "pixels": 1.163737,
+          "rgb8MAE": 0.729028,
+          "strongCells": 0.0,
+          "world": 1.336564
+        }
+      },
+      "prompt": "a fox fishing beside a city canal at dawn",
+      "scope": {
+        "activeTapedSites": 7.259115,
+        "mixedSites": 224,
+        "objectCells": 0,
+        "opaqueSites": 1328,
+        "worldSites": 4592
+      },
+      "spread": {
+        "fixed": {
+          "componentsPerPair": 137.683333,
+          "isolatedChangesPerPair": 45.175,
+          "isolatedColorsPerImage": 12.875,
+          "latent": 2.830675,
+          "meanLargestCluster": 13.783333,
+          "meanLargestStrongBlock": 0.008333,
+          "mixed": 2.375372,
+          "opaque": 0.51346,
+          "pctChangesInClusters16plus": 1.722704,
+          "pctChangesIsolated": 12.881074,
+          "pixels": 1.427036,
+          "rgb8MAE": 0.90911,
+          "strongCells": 0.00217,
+          "unique": 16,
+          "world": 1.64498
+        },
+        "learnedGreedy": {
+          "isolatedColorsPerImage": 12.9375,
+          "latent": 0.626899,
+          "mixed": 0.301339,
+          "opaque": 0.1015,
+          "pixels": 0.295037,
+          "rgb8MAE": 0.247686,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 0.3507
+        },
+        "noNeighbors": {
+          "isolatedColorsPerImage": 13.75,
+          "latent": 2.128364,
+          "mixed": 1.688988,
+          "opaque": 0.240336,
+          "pixels": 1.047499,
+          "rgb8MAE": 0.610665,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 1.249637
+        },
+        "normal": {
+          "componentsPerPair": 80.366667,
+          "isolatedChangesPerPair": 22.633333,
+          "isolatedColorsPerImage": 15.875,
+          "latent": 43.674859,
+          "meanLargestCluster": 8121.191667,
+          "meanLargestStrongBlock": 103.833333,
+          "pctChangesInClusters16plus": 97.597763,
+          "pctChangesIsolated": 0.250181,
+          "pixels": 36.811422,
+          "rgb8MAE": 20.549927,
+          "strongCells": 32.983941,
+          "unique": 16
+        },
+        "priorSample": {
+          "isolatedColorsPerImage": 13.5,
+          "latent": 2.127821,
+          "mixed": 1.677827,
+          "opaque": 0.247866,
+          "pixels": 1.060248,
+          "rgb8MAE": 0.637995,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 1.265062
+        },
+        "rollOnly": {
+          "isolatedColorsPerImage": 13.375,
+          "latent": 2.500814,
+          "mixed": 2.323289,
+          "opaque": 0.401293,
+          "pixels": 1.2343,
+          "rgb8MAE": 0.780352,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 1.422084
+        },
+        "selector": {
+          "componentsPerPair": 35.058333,
+          "isolatedChangesPerPair": 8.241667,
+          "isolatedColorsPerImage": 16.5625,
+          "latent": 42.525499,
+          "meanLargestCluster": 8095.75,
+          "meanLargestStrongBlock": 102.625,
+          "pctChangesInClusters16plus": 98.880813,
+          "pctChangesIsolated": 0.092626,
+          "pixels": 36.205343,
+          "rgb8MAE": 20.246241,
+          "strongCells": 32.860243,
+          "unique": 16
+        },
+        "timingOnly": {
+          "isolatedColorsPerImage": 13.9375,
+          "latent": 1.229519,
+          "mixed": 1.609003,
+          "opaque": 0.286929,
+          "pixels": 0.652805,
+          "rgb8MAE": 0.47998,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 0.711972
+        }
+      },
+      "variance": {
+        "labels": {
+          "header": 95.810773,
+          "interaction": 2.460552,
+          "residualAfterHeader": 4.189227,
+          "tape": 1.728674,
+          "total": 0.345627
+        },
+        "rgb8": {
+          "header": 99.513671,
+          "interaction": 0.274031,
+          "residualAfterHeader": 0.486329,
+          "tape": 0.212298,
+          "total": 627.875685
+        }
+      }
+    },
+    {
+      "branching": {
+        "bits": 0.047859,
+        "branches": 1.081004,
+        "deterministic": 0.956106,
+        "differentFromMasked": 0.029938,
+        "modeProbability": 0.986121,
+        "sameRollChanged": 0.008952
+      },
+      "classification": {
+        "accuracy": 100.0,
+        "classes": 16
+      },
+      "crossedSpread": {
+        "varySelector": 27.889646,
+        "varyTape": 1.011094
+      },
+      "paired": {
+        "histogramMode": {
+          "latent": 1.609294,
+          "mixed": 0.959158,
+          "newIsolatedColorsPerImage": 2.1875,
+          "opaque": 0.54428,
+          "pixels": 0.725555,
+          "rgb8MAE": 0.51955,
+          "strongCells": 0.016276,
+          "world": 0.829727
+        },
+        "learnedGreedy": {
+          "latent": 1.488241,
+          "mixed": 1.02104,
+          "newIsolatedColorsPerImage": 2.125,
+          "opaque": 0.484184,
+          "pixels": 0.681305,
+          "rgb8MAE": 0.459315,
+          "strongCells": 0.0,
+          "world": 0.792277
+        },
+        "naturalMode": {
+          "latent": 1.454671,
+          "newIsolatedColorsPerImage": 1.3125,
+          "pixels": 0.664775,
+          "rgb8MAE": 0.473688,
+          "strongCells": 0.016276
+        },
+        "noNeighborMode": {
+          "latent": 1.61438,
+          "mixed": 0.959158,
+          "newIsolatedColorsPerImage": 2.1875,
+          "opaque": 0.54428,
+          "pixels": 0.726064,
+          "rgb8MAE": 0.524768,
+          "strongCells": 0.016276,
+          "world": 0.830559
+        },
+        "noNeighbors": {
+          "latent": 0.895182,
+          "mixed": 0.665223,
+          "newIsolatedColorsPerImage": 1.4375,
+          "opaque": 0.390625,
+          "pixels": 0.460561,
+          "rgb8MAE": 0.344396,
+          "strongCells": 0.0,
+          "world": 0.49767
+        },
+        "priorSample": {
+          "latent": 0.930786,
+          "mixed": 0.665223,
+          "newIsolatedColorsPerImage": 1.4375,
+          "opaque": 0.411112,
+          "pixels": 0.482432,
+          "rgb8MAE": 0.368156,
+          "strongCells": 0.0,
+          "world": 0.520972
+        },
+        "rollOnly": {
+          "latent": 1.146444,
+          "mixed": 0.680693,
+          "newIsolatedColorsPerImage": 0.75,
+          "opaque": 0.536085,
+          "pixels": 0.614929,
+          "rgb8MAE": 0.393988,
+          "strongCells": 0.0,
+          "world": 0.661202
+        },
+        "timingOnly": {
+          "latent": 1.8514,
+          "mixed": 1.253094,
+          "newIsolatedColorsPerImage": 4.0,
+          "opaque": 0.665155,
+          "pixels": 0.887044,
+          "rgb8MAE": 0.532939,
+          "strongCells": 0.0,
+          "world": 1.0124
+        }
+      },
+      "prompt": "an owl driving a car in a city",
+      "scope": {
+        "activeTapedSites": 5.371094,
+        "mixedSites": 101,
+        "objectCells": 0,
+        "opaqueSites": 2288,
+        "worldSites": 3755
+      },
+      "spread": {
+        "fixed": {
+          "componentsPerPair": 109.658333,
+          "isolatedChangesPerPair": 40.366667,
+          "isolatedColorsPerImage": 11.3125,
+          "latent": 2.244059,
+          "meanLargestCluster": 12.183333,
+          "meanLargestStrongBlock": 0.025,
+          "mixed": 1.64604,
+          "opaque": 0.858191,
+          "pctChangesInClusters16plus": 0.911176,
+          "pctChangesIsolated": 15.219782,
+          "pixels": 1.079203,
+          "rgb8MAE": 0.632405,
+          "strongCells": 0.00651,
+          "unique": 16,
+          "world": 1.198624
+        },
+        "learnedGreedy": {
+          "isolatedColorsPerImage": 15.125,
+          "latent": 0.743951,
+          "mixed": 0.346535,
+          "opaque": 0.318783,
+          "pixels": 0.322876,
+          "rgb8MAE": 0.236083,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 0.324734
+        },
+        "noNeighbors": {
+          "isolatedColorsPerImage": 10.375,
+          "latent": 1.567383,
+          "mixed": 1.163366,
+          "opaque": 0.353293,
+          "pixels": 0.725098,
+          "rgb8MAE": 0.419002,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 0.939858
+        },
+        "normal": {
+          "componentsPerPair": 85.891667,
+          "isolatedChangesPerPair": 28.183333,
+          "isolatedColorsPerImage": 8.4375,
+          "latent": 33.492839,
+          "meanLargestCluster": 4162.391667,
+          "meanLargestStrongBlock": 70.725,
+          "pctChangesInClusters16plus": 97.098789,
+          "pctChangesIsolated": 0.402903,
+          "pixels": 28.462999,
+          "rgb8MAE": 15.49612,
+          "strongCells": 23.59375,
+          "unique": 16
+        },
+        "priorSample": {
+          "isolatedColorsPerImage": 10.375,
+          "latent": 1.579861,
+          "mixed": 1.19637,
+          "opaque": 0.344187,
+          "pixels": 0.725098,
+          "rgb8MAE": 0.416767,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 0.944518
+        },
+        "rollOnly": {
+          "isolatedColorsPerImage": 11.5,
+          "latent": 1.998969,
+          "mixed": 1.386139,
+          "opaque": 0.746467,
+          "pixels": 0.973748,
+          "rgb8MAE": 0.559894,
+          "strongCells": 0.00434,
+          "unique": 16,
+          "world": 1.101143
+        },
+        "selector": {
+          "componentsPerPair": 34.258333,
+          "isolatedChangesPerPair": 11.241667,
+          "isolatedColorsPerImage": 7.1875,
+          "latent": 32.368978,
+          "meanLargestCluster": 4223.025,
+          "meanLargestStrongBlock": 69.475,
+          "pctChangesInClusters16plus": 98.981705,
+          "pctChangesIsolated": 0.164218,
+          "pixels": 27.854784,
+          "rgb8MAE": 15.227309,
+          "strongCells": 23.632812,
+          "unique": 16
+        },
+        "timingOnly": {
+          "isolatedColorsPerImage": 11.25,
+          "latent": 1.123861,
+          "mixed": 0.336221,
+          "opaque": 0.650131,
+          "pixels": 0.598551,
+          "rgb8MAE": 0.428569,
+          "strongCells": 0.015191,
+          "unique": 16,
+          "world": 0.574179
+        }
+      },
+      "variance": {
+        "labels": {
+          "header": 96.449926,
+          "interaction": 1.474009,
+          "residualAfterHeader": 3.550074,
+          "tape": 2.076065,
+          "total": 0.267009
+        },
+        "rgb8": {
+          "header": 99.640518,
+          "interaction": 0.145399,
+          "residualAfterHeader": 0.359482,
+          "tape": 0.214083,
+          "total": 487.774099
+        }
+      }
+    },
+    {
+      "branching": {
+        "bits": 0.044843,
+        "branches": 1.075673,
+        "deterministic": 0.951589,
+        "differentFromMasked": 0.026957,
+        "modeProbability": 0.987555,
+        "sameRollChanged": 0.006276
+      },
+      "classification": {
+        "accuracy": 100.0,
+        "classes": 12
+      },
+      "crossedSpread": {
+        "varySelector": 42.525853,
+        "varyTape": 0.77948
+      },
+      "paired": {
+        "histogramMode": {
+          "latent": 1.367188,
+          "mixed": 1.682151,
+          "newIsolatedColorsPerImage": 0.75,
+          "opaque": 0.883365,
+          "pixels": 0.505829,
+          "rgb8MAE": 0.289327,
+          "strongCells": 0.0,
+          "world": 0.305777
+        },
+        "learnedGreedy": {
+          "latent": 1.2736,
+          "mixed": 1.597691,
+          "newIsolatedColorsPerImage": 0.75,
+          "opaque": 0.800305,
+          "pixels": 0.465139,
+          "rgb8MAE": 0.264553,
+          "strongCells": 0.0,
+          "world": 0.283007
+        },
+        "naturalMode": {
+          "latent": 1.383464,
+          "newIsolatedColorsPerImage": 0.8125,
+          "pixels": 0.514984,
+          "rgb8MAE": 0.295957,
+          "strongCells": 0.0
+        },
+        "noNeighborMode": {
+          "latent": 1.367188,
+          "mixed": 1.682151,
+          "newIsolatedColorsPerImage": 0.75,
+          "opaque": 0.883365,
+          "pixels": 0.505829,
+          "rgb8MAE": 0.289327,
+          "strongCells": 0.0,
+          "world": 0.305777
+        },
+        "noNeighbors": {
+          "latent": 0.627645,
+          "mixed": 0.879786,
+          "newIsolatedColorsPerImage": 0.25,
+          "opaque": 0.427025,
+          "pixels": 0.266774,
+          "rgb8MAE": 0.180318,
+          "strongCells": 0.0,
+          "world": 0.176021
+        },
+        "priorSample": {
+          "latent": 0.670369,
+          "mixed": 0.936092,
+          "newIsolatedColorsPerImage": 0.3125,
+          "opaque": 0.430933,
+          "pixels": 0.281016,
+          "rgb8MAE": 0.187663,
+          "strongCells": 0.0,
+          "world": 0.191924
+        },
+        "rollOnly": {
+          "latent": 0.771077,
+          "mixed": 1.119088,
+          "newIsolatedColorsPerImage": 0.375,
+          "opaque": 0.500313,
+          "pixels": 0.340525,
+          "rgb8MAE": 0.216316,
+          "strongCells": 0.0,
+          "world": 0.241441
+        },
+        "timingOnly": {
+          "latent": 1.685588,
+          "mixed": 1.8933,
+          "newIsolatedColorsPerImage": 2.6875,
+          "opaque": 1.109092,
+          "pixels": 0.629425,
+          "rgb8MAE": 0.328262,
+          "strongCells": 0.0,
+          "world": 0.387101
+        }
+      },
+      "prompt": "a raccoon running in a forest",
+      "scope": {
+        "activeTapedSites": 5.582682,
+        "mixedSites": 222,
+        "objectCells": 0,
+        "opaqueSites": 1599,
+        "worldSites": 4323
+      },
+      "spread": {
+        "fixed": {
+          "componentsPerPair": 111.55,
+          "isolatedChangesPerPair": 73.425,
+          "isolatedColorsPerImage": 48.3125,
+          "latent": 1.993815,
+          "meanLargestCluster": 8.583333,
+          "meanLargestStrongBlock": 0.0,
+          "mixed": 2.484985,
+          "opaque": 1.276319,
+          "pctChangesInClusters16plus": 0.214477,
+          "pctChangesIsolated": 39.369973,
+          "pixels": 0.75887,
+          "rgb8MAE": 0.4049,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 0.478834
+        },
+        "learnedGreedy": {
+          "isolatedColorsPerImage": 49.0,
+          "latent": 0.333252,
+          "mixed": 0.36036,
+          "opaque": 0.241166,
+          "pixels": 0.127563,
+          "rgb8MAE": 0.086646,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 0.073589
+        },
+        "noNeighbors": {
+          "isolatedColorsPerImage": 48.5,
+          "latent": 1.589084,
+          "mixed": 2.012012,
+          "opaque": 1.062643,
+          "pixels": 0.574409,
+          "rgb8MAE": 0.283764,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 0.319994
+        },
+        "normal": {
+          "componentsPerPair": 76.55,
+          "isolatedChangesPerPair": 41.958333,
+          "isolatedColorsPerImage": 46.875,
+          "latent": 54.093696,
+          "meanLargestCluster": 9837.325,
+          "meanLargestStrongBlock": 60.058333,
+          "pctChangesInClusters16plus": 98.524227,
+          "pctChangesIsolated": 0.399447,
+          "pixels": 42.741292,
+          "rgb8MAE": 17.644361,
+          "strongCells": 24.939236,
+          "unique": 16
+        },
+        "priorSample": {
+          "isolatedColorsPerImage": 48.375,
+          "latent": 1.568468,
+          "mixed": 2.012012,
+          "opaque": 1.032937,
+          "pixels": 0.567763,
+          "rgb8MAE": 0.281014,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 0.321536
+        },
+        "rollOnly": {
+          "isolatedColorsPerImage": 48.375,
+          "latent": 1.869575,
+          "mixed": 2.315128,
+          "opaque": 1.189415,
+          "pixels": 0.72347,
+          "rgb8MAE": 0.378007,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 0.469389
+        },
+        "selector": {
+          "componentsPerPair": 44.475,
+          "isolatedChangesPerPair": 20.141667,
+          "isolatedColorsPerImage": 45.4375,
+          "latent": 53.526611,
+          "meanLargestCluster": 9840.491667,
+          "meanLargestStrongBlock": 60.325,
+          "pctChangesInClusters16plus": 99.009752,
+          "pctChangesIsolated": 0.192599,
+          "pixels": 42.552965,
+          "rgb8MAE": 17.545338,
+          "strongCells": 25.008681,
+          "unique": 12
+        },
+        "timingOnly": {
+          "isolatedColorsPerImage": 47.125,
+          "latent": 0.774875,
+          "mixed": 0.975976,
+          "opaque": 0.495231,
+          "pixels": 0.326911,
+          "rgb8MAE": 0.216236,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 0.231321
+        }
+      },
+      "variance": {
+        "labels": {
+          "header": 98.177727,
+          "interaction": 1.239417,
+          "residualAfterHeader": 1.822273,
+          "tape": 0.582856,
+          "total": 0.401017
+        },
+        "rgb8": {
+          "header": 99.835411,
+          "interaction": 0.113543,
+          "residualAfterHeader": 0.164589,
+          "tape": 0.051046,
+          "total": 490.39716
+        }
+      }
+    },
+    {
+      "branching": {
+        "bits": 0.020831,
+        "branches": 1.036143,
+        "deterministic": 0.978617,
+        "differentFromMasked": 0.01297,
+        "modeProbability": 0.99428,
+        "sameRollChanged": 0.003001
+      },
+      "classification": {
+        "accuracy": 100.0,
+        "classes": 2
+      },
+      "crossedSpread": {
+        "varySelector": 17.542521,
+        "varyTape": 0.541835
+      },
+      "paired": {
+        "histogramMode": {
+          "latent": 0.59611,
+          "mixed": 0.134698,
+          "newIsolatedColorsPerImage": 0.0625,
+          "opaque": 1.431669,
+          "pixels": 0.262197,
+          "rgb8MAE": 0.157473,
+          "strongCells": 0.0,
+          "world": 0.076741
+        },
+        "learnedGreedy": {
+          "latent": 0.551351,
+          "mixed": 0.134698,
+          "newIsolatedColorsPerImage": 0.0625,
+          "opaque": 1.330742,
+          "pixels": 0.241343,
+          "rgb8MAE": 0.143675,
+          "strongCells": 0.0,
+          "world": 0.068314
+        },
+        "naturalMode": {
+          "latent": 0.790405,
+          "newIsolatedColorsPerImage": 0.0625,
+          "pixels": 0.351206,
+          "rgb8MAE": 0.216203,
+          "strongCells": 0.0
+        },
+        "noNeighborMode": {
+          "latent": 0.59611,
+          "mixed": 0.134698,
+          "newIsolatedColorsPerImage": 0.0625,
+          "opaque": 1.431669,
+          "pixels": 0.262197,
+          "rgb8MAE": 0.157473,
+          "strongCells": 0.0,
+          "world": 0.076741
+        },
+        "noNeighbors": {
+          "latent": 0.30009,
+          "mixed": 0.134698,
+          "newIsolatedColorsPerImage": 0.0625,
+          "opaque": 0.775643,
+          "pixels": 0.153097,
+          "rgb8MAE": 0.118046,
+          "strongCells": 0.0,
+          "world": 0.053267
+        },
+        "priorSample": {
+          "latent": 0.327555,
+          "mixed": 0.134698,
+          "newIsolatedColorsPerImage": 0.0625,
+          "opaque": 0.91395,
+          "pixels": 0.176748,
+          "rgb8MAE": 0.137806,
+          "strongCells": 0.0,
+          "world": 0.058985
+        },
+        "rollOnly": {
+          "latent": 0.363159,
+          "mixed": 0.134698,
+          "newIsolatedColorsPerImage": 0.0625,
+          "opaque": 0.983104,
+          "pixels": 0.184377,
+          "rgb8MAE": 0.135744,
+          "strongCells": 0.0,
+          "world": 0.056878
+        },
+        "timingOnly": {
+          "latent": 0.744629,
+          "mixed": 0.161638,
+          "newIsolatedColorsPerImage": 0.875,
+          "opaque": 1.887709,
+          "pixels": 0.349935,
+          "rgb8MAE": 0.185999,
+          "strongCells": 0.0,
+          "world": 0.106534
+        }
+      },
+      "prompt": "a spaceship approaching a planet",
+      "scope": {
+        "activeTapedSites": 2.26237,
+        "mixedSites": 116,
+        "objectCells": 0,
+        "opaqueSites": 836,
+        "worldSites": 5192
+      },
+      "spread": {
+        "fixed": {
+          "componentsPerPair": 41.841667,
+          "isolatedChangesPerPair": 19.175,
+          "isolatedColorsPerImage": 1.875,
+          "latent": 0.866157,
+          "meanLargestCluster": 9.941667,
+          "meanLargestStrongBlock": 0.0,
+          "mixed": 0.258621,
+          "opaque": 2.16258,
+          "pctChangesInClusters16plus": 1.074345,
+          "pctChangesIsolated": 19.776536,
+          "pixels": 0.394524,
+          "rgb8MAE": 0.225368,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 0.112874
+        },
+        "learnedGreedy": {
+          "isolatedColorsPerImage": 2.0,
+          "latent": 0.145128,
+          "mixed": 0.0,
+          "opaque": 0.338417,
+          "pixels": 0.071682,
+          "rgb8MAE": 0.054597,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 0.030335
+        },
+        "noNeighbors": {
+          "isolatedColorsPerImage": 2.125,
+          "latent": 0.710178,
+          "mixed": 0.136494,
+          "opaque": 1.819179,
+          "pixels": 0.328505,
+          "rgb8MAE": 0.185943,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 0.092771
+        },
+        "normal": {
+          "componentsPerPair": 56.191667,
+          "isolatedChangesPerPair": 19.95,
+          "isolatedColorsPerImage": 8.0625,
+          "latent": 19.472385,
+          "meanLargestCluster": 2642.616667,
+          "meanLargestStrongBlock": 40.4,
+          "pctChangesInClusters16plus": 96.390314,
+          "pctChangesIsolated": 0.452605,
+          "pixels": 17.935452,
+          "rgb8MAE": 13.25048,
+          "strongCells": 17.335069,
+          "unique": 16
+        },
+        "priorSample": {
+          "isolatedColorsPerImage": 2.125,
+          "latent": 0.741102,
+          "mixed": 0.136494,
+          "opaque": 1.928828,
+          "pixels": 0.344238,
+          "rgb8MAE": 0.196945,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 0.093734
+        },
+        "rollOnly": {
+          "isolatedColorsPerImage": 2.125,
+          "latent": 0.789931,
+          "mixed": 0.136494,
+          "opaque": 2.092055,
+          "pixels": 0.371975,
+          "rgb8MAE": 0.208369,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 0.100274
+        },
+        "selector": {
+          "componentsPerPair": 14.5,
+          "isolatedChangesPerPair": 2.0,
+          "isolatedColorsPerImage": 6.625,
+          "latent": 18.58724,
+          "meanLargestCluster": 2635.5,
+          "meanLargestStrongBlock": 40.5,
+          "pctChangesInClusters16plus": 98.525998,
+          "pctChangesIsolated": 0.046425,
+          "pixels": 17.529297,
+          "rgb8MAE": 13.042868,
+          "strongCells": 17.317708,
+          "unique": 2
+        },
+        "timingOnly": {
+          "isolatedColorsPerImage": 1.0,
+          "latent": 0.323079,
+          "mixed": 0.086207,
+          "opaque": 0.910088,
+          "pixels": 0.166796,
+          "rgb8MAE": 0.115698,
+          "strongCells": 0.0,
+          "unique": 16,
+          "world": 0.048913
+        }
+      },
+      "variance": {
+        "labels": {
+          "header": 96.980503,
+          "interaction": 0.77907,
+          "residualAfterHeader": 3.019497,
+          "tape": 2.240427,
+          "total": 0.16823
+        },
+        "rgb8": {
+          "header": 99.861443,
+          "interaction": 0.038309,
+          "residualAfterHeader": 0.138557,
+          "tape": 0.100249,
+          "total": 557.612653
+        }
+      }
+    }
+  ],
+  "groups": {
+    "all": {
+      "branching": {
+        "bits": 0.048042,
+        "branches": 1.081491,
+        "deterministic": 0.947836,
+        "differentFromMasked": 0.03247,
+        "modeProbability": 0.986685,
+        "sameRollChanged": 0.008247
+      },
+      "classification": {
+        "accuracy": 100.0,
+        "classes": 11.555556
+      },
+      "crossedSpread": {
+        "varySelector": 37.75707,
+        "varyTape": 1.003057
+      },
+      "paired": {
+        "histogramMode": {
+          "latent": 1.498978,
+          "mixed": 1.089956,
+          "newIsolatedColorsPerImage": 0.951389,
+          "opaque": 0.710741,
+          "pixels": 0.638015,
+          "rgb8MAE": 0.437976,
+          "strongCells": 0.021701,
+          "world": 0.609969
+        },
+        "learnedGreedy": {
+          "latent": 1.368205,
+          "mixed": 1.011939,
+          "newIsolatedColorsPerImage": 0.861111,
+          "opaque": 0.651462,
+          "pixels": 0.578026,
+          "rgb8MAE": 0.382255,
+          "strongCells": 0.003617,
+          "world": 0.551879
+        },
+        "naturalMode": {
+          "latent": 1.560805,
+          "newIsolatedColorsPerImage": 0.777778,
+          "pixels": 0.659038,
+          "rgb8MAE": 0.444653,
+          "strongCells": 0.010851
+        },
+        "noNeighborMode": {
+          "latent": 1.497622,
+          "mixed": 1.089956,
+          "newIsolatedColorsPerImage": 0.951389,
+          "opaque": 0.709481,
+          "pixels": 0.636885,
+          "rgb8MAE": 0.439092,
+          "strongCells": 0.021701,
+          "world": 0.608956
+        },
+        "noNeighbors": {
+          "latent": 0.824653,
+          "mixed": 0.704103,
+          "newIsolatedColorsPerImage": 0.597222,
+          "opaque": 0.438744,
+          "pixels": 0.401476,
+          "rgb8MAE": 0.296403,
+          "strongCells": 0.003617,
+          "world": 0.382896
+        },
+        "priorSample": {
+          "latent": 0.864552,
+          "mixed": 0.757353,
+          "newIsolatedColorsPerImage": 0.631944,
+          "opaque": 0.468151,
+          "pixels": 0.424618,
+          "rgb8MAE": 0.315646,
+          "strongCells": 0.005425,
+          "world": 0.403561
+        },
+        "rollOnly": {
+          "latent": 0.999846,
+          "mixed": 0.759056,
+          "newIsolatedColorsPerImage": 0.576389,
+          "opaque": 0.540074,
+          "pixels": 0.494413,
+          "rgb8MAE": 0.34713,
+          "strongCells": 0.001808,
+          "world": 0.477994
+        },
+        "timingOnly": {
+          "latent": 1.83761,
+          "mixed": 1.369657,
+          "newIsolatedColorsPerImage": 1.347222,
+          "opaque": 0.929041,
+          "pixels": 0.790038,
+          "rgb8MAE": 0.468751,
+          "strongCells": 0.003617,
+          "world": 0.741763
+        }
+      },
+      "scope": {
+        "activeTapedSites": 6.105324,
+        "mixedSites": 212.777778,
+        "objectCells": 72.111111,
+        "opaqueSites": 1769.666667,
+        "worldSites": 4161.555556
+      },
+      "spread": {
+        "fixed": {
+          "componentsPerPair": 113.171296,
+          "isolatedChangesPerPair": 56.325926,
+          "isolatedColorsPerImage": 14.409722,
+          "latent": 2.19826,
+          "meanLargestCluster": 11.199074,
+          "meanLargestStrongBlock": 0.027778,
+          "mixed": 1.665771,
+          "opaque": 1.097411,
+          "pctChangesInClusters16plus": 1.330617,
+          "pctChangesIsolated": 25.324952,
+          "pixels": 0.96095,
+          "rgb8MAE": 0.576677,
+          "strongCells": 0.007475,
+          "unique": 16.0,
+          "world": 0.909971
+        },
+        "learnedGreedy": {
+          "isolatedColorsPerImage": 15.118056,
+          "latent": 0.487889,
+          "mixed": 0.281643,
+          "opaque": 0.237439,
+          "pixels": 0.22866,
+          "rgb8MAE": 0.183077,
+          "strongCells": 0.015673,
+          "unique": 16.0,
+          "world": 0.222968
+        },
+        "noNeighbors": {
+          "isolatedColorsPerImage": 14.583333,
+          "latent": 1.636044,
+          "mixed": 1.201956,
+          "opaque": 0.749065,
+          "pixels": 0.680715,
+          "rgb8MAE": 0.38096,
+          "strongCells": 0.0,
+          "unique": 16.0,
+          "world": 0.667291
+        },
+        "normal": {
+          "componentsPerPair": 69.591667,
+          "isolatedChangesPerPair": 28.046296,
+          "isolatedColorsPerImage": 15.645833,
+          "latent": 45.524119,
+          "meanLargestCluster": 8224.505556,
+          "meanLargestStrongBlock": 99.687037,
+          "pctChangesInClusters16plus": 98.079615,
+          "pctChangesIsolated": 0.312828,
+          "pixels": 38.144712,
+          "rgb8MAE": 20.199412,
+          "strongCells": 31.152826,
+          "unique": 16.0
+        },
+        "priorSample": {
+          "isolatedColorsPerImage": 14.527778,
+          "latent": 1.653043,
+          "mixed": 1.205749,
+          "opaque": 0.760568,
+          "pixels": 0.694912,
+          "rgb8MAE": 0.390804,
+          "strongCells": 0.0,
+          "unique": 16.0,
+          "world": 0.685608
+        },
+        "rollOnly": {
+          "isolatedColorsPerImage": 14.618056,
+          "latent": 1.956998,
+          "mixed": 1.421236,
+          "opaque": 0.958462,
+          "pixels": 0.84817,
+          "rgb8MAE": 0.50386,
+          "strongCells": 0.005064,
+          "unique": 16.0,
+          "world": 0.813254
+        },
+        "selector": {
+          "componentsPerPair": 28.853704,
+          "isolatedChangesPerPair": 8.780556,
+          "isolatedColorsPerImage": 15.298611,
+          "latent": 44.658881,
+          "meanLargestCluster": 8218.243519,
+          "meanLargestStrongBlock": 99.274074,
+          "pctChangesInClusters16plus": 99.118895,
+          "pctChangesIsolated": 0.09455,
+          "pixels": 37.753936,
+          "rgb8MAE": 20.000746,
+          "strongCells": 31.065779,
+          "unique": 11.555556
+        },
+        "timingOnly": {
+          "isolatedColorsPerImage": 14.486111,
+          "latent": 1.008482,
+          "mixed": 0.772734,
+          "opaque": 0.586863,
+          "pixels": 0.496886,
+          "rgb8MAE": 0.34956,
+          "strongCells": 0.004581,
+          "unique": 16.0,
+          "world": 0.460833
+        }
+      },
+      "variance": {
+        "labels": {
+          "header": 97.281821,
+          "interaction": 1.484031,
+          "residualAfterHeader": 2.718179,
+          "tape": 1.234148,
+          "total": 0.357951
+        },
+        "rgb8": {
+          "header": 99.75834,
+          "interaction": 0.134307,
+          "residualAfterHeader": 0.24166,
+          "tape": 0.107353,
+          "total": 668.526962
+        }
+      }
+    },
+    "handling": {
+      "branching": {
+        "bits": 0.056372,
+        "branches": 1.096198,
+        "deterministic": 0.935428,
+        "differentFromMasked": 0.038835,
+        "modeProbability": 0.984665,
+        "sameRollChanged": 0.009606
+      },
+      "classification": {
+        "accuracy": 100.0,
+        "classes": 10.0
+      },
+      "crossedSpread": {
+        "varySelector": 43.161797,
+        "varyTape": 1.055854
+      },
+      "paired": {
+        "histogramMode": {
+          "latent": 1.71814,
+          "mixed": 0.639605,
+          "newIsolatedColorsPerImage": 0.5,
+          "object": 2.960144,
+          "opaque": 0.8061,
+          "pixels": 0.719706,
+          "rgb8MAE": 0.515847,
+          "strongCells": 0.059679,
+          "world": 0.681731
+        },
+        "learnedGreedy": {
+          "latent": 1.582506,
+          "mixed": 0.635758,
+          "newIsolatedColorsPerImage": 0.708333,
+          "object": 2.747981,
+          "opaque": 0.752843,
+          "pixels": 0.650533,
+          "rgb8MAE": 0.440849,
+          "strongCells": 0.010851,
+          "world": 0.60452
+        },
+        "naturalMode": {
+          "latent": 1.714749,
+          "newIsolatedColorsPerImage": 0.75,
+          "pixels": 0.692664,
+          "rgb8MAE": 0.487877,
+          "strongCells": 0.027127
+        },
+        "noNeighborMode": {
+          "latent": 1.715088,
+          "mixed": 0.639605,
+          "newIsolatedColorsPerImage": 0.5,
+          "object": 2.949103,
+          "opaque": 0.802321,
+          "pixels": 0.719028,
+          "rgb8MAE": 0.517081,
+          "strongCells": 0.059679,
+          "world": 0.682419
+        },
+        "noNeighbors": {
+          "latent": 0.960626,
+          "mixed": 0.41758,
+          "newIsolatedColorsPerImage": 0.229167,
+          "object": 1.660797,
+          "opaque": 0.512179,
+          "pixels": 0.454966,
+          "rgb8MAE": 0.338105,
+          "strongCells": 0.010851,
+          "world": 0.430829
+        },
+        "priorSample": {
+          "latent": 1.014879,
+          "mixed": 0.481439,
+          "newIsolatedColorsPerImage": 0.291667,
+          "object": 1.838622,
+          "opaque": 0.54113,
+          "pixels": 0.488027,
+          "rgb8MAE": 0.361796,
+          "strongCells": 0.016276,
+          "world": 0.46408
+        },
+        "rollOnly": {
+          "latent": 1.136949,
+          "mixed": 0.446286,
+          "newIsolatedColorsPerImage": 0.458333,
+          "object": 1.803911,
+          "opaque": 0.58691,
+          "pixels": 0.548977,
+          "rgb8MAE": 0.382054,
+          "strongCells": 0.005425,
+          "world": 0.534858
+        },
+        "timingOnly": {
+          "latent": 2.18472,
+          "mixed": 0.972943,
+          "newIsolatedColorsPerImage": 0.4375,
+          "object": 3.680791,
+          "opaque": 1.107201,
+          "pixels": 0.885434,
+          "rgb8MAE": 0.52651,
+          "strongCells": 0.010851,
+          "world": 0.783828
+        }
+      },
+      "scope": {
+        "activeTapedSites": 7.4273,
+        "mixedSites": 194.666667,
+        "objectCells": 216.333333,
+        "opaqueSites": 1768.333333,
+        "worldSites": 4181.0
+      },
+      "spread": {
+        "fixed": {
+          "componentsPerPair": 132.494444,
+          "isolatedChangesPerPair": 71.797222,
+          "isolatedColorsPerImage": 8.895833,
+          "latent": 2.577266,
+          "meanLargestCluster": 13.022222,
+          "meanLargestStrongBlock": 0.072222,
+          "mixed": 1.084212,
+          "object": 4.199156,
+          "opaque": 1.272668,
+          "pctChangesInClusters16plus": 2.554799,
+          "pctChangesIsolated": 29.945594,
+          "pixels": 1.082752,
+          "rgb8MAE": 0.646421,
+          "strongCells": 0.019531,
+          "unique": 16.0,
+          "world": 0.998819
+        },
+        "learnedGreedy": {
+          "isolatedColorsPerImage": 9.416667,
+          "latent": 0.497414,
+          "mixed": 0.078907,
+          "object": 1.015654,
+          "opaque": 0.248107,
+          "pixels": 0.261954,
+          "rgb8MAE": 0.226222,
+          "strongCells": 0.04702,
+          "unique": 16.0,
+          "world": 0.271221
+        },
+        "noNeighbors": {
+          "isolatedColorsPerImage": 9.958333,
+          "latent": 1.980613,
+          "mixed": 0.810181,
+          "object": 3.149499,
+          "opaque": 0.858058,
+          "pixels": 0.774378,
+          "rgb8MAE": 0.427953,
+          "strongCells": 0.0,
+          "unique": 16.0,
+          "world": 0.73281
+        },
+        "normal": {
+          "componentsPerPair": 66.952778,
+          "isolatedChangesPerPair": 31.158333,
+          "isolatedColorsPerImage": 11.729167,
+          "latent": 51.75623,
+          "meanLargestCluster": 10127.569444,
+          "meanLargestStrongBlock": 125.888889,
+          "pctChangesInClusters16plus": 98.657497,
+          "pctChangesIsolated": 0.291928,
+          "pixels": 43.535281,
+          "rgb8MAE": 24.27372,
+          "strongCells": 37.545573,
+          "unique": 16.0
+        },
+        "priorSample": {
+          "isolatedColorsPerImage": 9.875,
+          "latent": 2.006655,
+          "mixed": 0.766143,
+          "object": 3.181739,
+          "opaque": 0.859948,
+          "pixels": 0.795175,
+          "rgb8MAE": 0.434654,
+          "strongCells": 0.0,
+          "unique": 16.0,
+          "world": 0.763424
+        },
+        "rollOnly": {
+          "isolatedColorsPerImage": 9.291667,
+          "latent": 2.282896,
+          "mixed": 0.85053,
+          "object": 3.44189,
+          "opaque": 1.052486,
+          "pixels": 0.943909,
+          "rgb8MAE": 0.561534,
+          "strongCells": 0.013744,
+          "unique": 16.0,
+          "world": 0.898617
+        },
+        "selector": {
+          "componentsPerPair": 23.494444,
+          "isolatedChangesPerPair": 7.716667,
+          "isolatedColorsPerImage": 11.8125,
+          "latent": 50.863308,
+          "meanLargestCluster": 10129.916667,
+          "meanLargestStrongBlock": 125.386111,
+          "pctChangesInClusters16plus": 99.445852,
+          "pctChangesIsolated": 0.073444,
+          "pixels": 43.162186,
+          "rgb8MAE": 24.052684,
+          "strongCells": 37.309751,
+          "unique": 10.0
+        },
+        "timingOnly": {
+          "isolatedColorsPerImage": 9.666667,
+          "latent": 1.162381,
+          "mixed": 0.606654,
+          "object": 1.870564,
+          "opaque": 0.685473,
+          "pixels": 0.565321,
+          "rgb8MAE": 0.395807,
+          "strongCells": 0.008681,
+          "unique": 16.0,
+          "world": 0.511372
+        }
+      },
+      "variance": {
+        "labels": {
+          "header": 97.562886,
+          "interaction": 1.466702,
+          "residualAfterHeader": 2.437114,
+          "tape": 0.970412,
+          "total": 0.408576
+        },
+        "rgb8": {
+          "header": 99.808664,
+          "interaction": 0.111488,
+          "residualAfterHeader": 0.191336,
+          "tape": 0.079848,
+          "total": 856.654918
+        }
+      }
+    },
+    "legacy": {
+      "branching": {
+        "bits": 0.043877,
+        "branches": 1.074137,
+        "deterministic": 0.954041,
+        "differentFromMasked": 0.029287,
+        "modeProbability": 0.987695,
+        "sameRollChanged": 0.007567
+      },
+      "classification": {
+        "accuracy": 100.0,
+        "classes": 12.333333
+      },
+      "crossedSpread": {
+        "varySelector": 35.054707,
+        "varyTape": 0.976659
+      },
+      "paired": {
+        "histogramMode": {
+          "latent": 1.389398,
+          "mixed": 1.315132,
+          "newIsolatedColorsPerImage": 1.177083,
+          "opaque": 0.663062,
+          "pixels": 0.59717,
+          "rgb8MAE": 0.399041,
+          "strongCells": 0.002713,
+          "world": 0.574088
+        },
+        "learnedGreedy": {
+          "latent": 1.261054,
+          "mixed": 1.20003,
+          "newIsolatedColorsPerImage": 0.9375,
+          "opaque": 0.600771,
+          "pixels": 0.541772,
+          "rgb8MAE": 0.352958,
+          "strongCells": 0.0,
+          "world": 0.525558
+        },
+        "naturalMode": {
+          "latent": 1.483832,
+          "newIsolatedColorsPerImage": 0.791667,
+          "pixels": 0.642225,
+          "rgb8MAE": 0.423041,
+          "strongCells": 0.002713
+        },
+        "noNeighborMode": {
+          "latent": 1.388889,
+          "mixed": 1.315132,
+          "newIsolatedColorsPerImage": 1.177083,
+          "opaque": 0.663062,
+          "pixels": 0.595813,
+          "rgb8MAE": 0.400097,
+          "strongCells": 0.002713,
+          "world": 0.572225
+        },
+        "noNeighbors": {
+          "latent": 0.756666,
+          "mixed": 0.847364,
+          "newIsolatedColorsPerImage": 0.78125,
+          "opaque": 0.402026,
+          "pixels": 0.37473,
+          "rgb8MAE": 0.275552,
+          "strongCells": 0.0,
+          "world": 0.35893
+        },
+        "priorSample": {
+          "latent": 0.789388,
+          "mixed": 0.89531,
+          "newIsolatedColorsPerImage": 0.802083,
+          "opaque": 0.431661,
+          "pixels": 0.392914,
+          "rgb8MAE": 0.292571,
+          "strongCells": 0.0,
+          "world": 0.373301
+        },
+        "rollOnly": {
+          "latent": 0.931295,
+          "mixed": 0.91544,
+          "newIsolatedColorsPerImage": 0.635417,
+          "opaque": 0.516657,
+          "pixels": 0.467131,
+          "rgb8MAE": 0.329668,
+          "strongCells": 0.0,
+          "world": 0.449562
+        },
+        "timingOnly": {
+          "latent": 1.664056,
+          "mixed": 1.568014,
+          "newIsolatedColorsPerImage": 1.802083,
+          "opaque": 0.839961,
+          "pixels": 0.74234,
+          "rgb8MAE": 0.439872,
+          "strongCells": 0.0,
+          "world": 0.72073
+        }
+      },
+      "scope": {
+        "activeTapedSites": 5.444336,
+        "mixedSites": 221.833333,
+        "objectCells": 0.0,
+        "opaqueSites": 1770.333333,
+        "worldSites": 4151.833333
+      },
+      "spread": {
+        "fixed": {
+          "componentsPerPair": 103.509722,
+          "isolatedChangesPerPair": 48.590278,
+          "isolatedColorsPerImage": 17.166667,
+          "latent": 2.008757,
+          "meanLargestCluster": 10.2875,
+          "meanLargestStrongBlock": 0.005556,
+          "mixed": 1.956551,
+          "opaque": 1.009782,
+          "pctChangesInClusters16plus": 0.718526,
+          "pctChangesIsolated": 23.014632,
+          "pixels": 0.900048,
+          "rgb8MAE": 0.541804,
+          "strongCells": 0.001447,
+          "unique": 16.0,
+          "world": 0.865547
+        },
+        "learnedGreedy": {
+          "isolatedColorsPerImage": 17.96875,
+          "latent": 0.483127,
+          "mixed": 0.383011,
+          "opaque": 0.232106,
+          "pixels": 0.212012,
+          "rgb8MAE": 0.161504,
+          "strongCells": 0.0,
+          "unique": 16.0,
+          "world": 0.198842
+        },
+        "noNeighbors": {
+          "isolatedColorsPerImage": 16.895833,
+          "latent": 1.463759,
+          "mixed": 1.397843,
+          "opaque": 0.694568,
+          "pixels": 0.633884,
+          "rgb8MAE": 0.357463,
+          "strongCells": 0.0,
+          "unique": 16.0,
+          "world": 0.634532
+        },
+        "normal": {
+          "componentsPerPair": 70.911111,
+          "isolatedChangesPerPair": 26.490278,
+          "isolatedColorsPerImage": 17.604167,
+          "latent": 42.408063,
+          "meanLargestCluster": 7272.973611,
+          "meanLargestStrongBlock": 86.586111,
+          "pctChangesInClusters16plus": 97.790675,
+          "pctChangesIsolated": 0.323278,
+          "pixels": 35.449428,
+          "rgb8MAE": 18.162258,
+          "strongCells": 27.956453,
+          "unique": 16.0
+        },
+        "priorSample": {
+          "isolatedColorsPerImage": 16.854167,
+          "latent": 1.476237,
+          "mixed": 1.425552,
+          "opaque": 0.710879,
+          "pixels": 0.64478,
+          "rgb8MAE": 0.36888,
+          "strongCells": 0.0,
+          "unique": 16.0,
+          "world": 0.646701
+        },
+        "rollOnly": {
+          "isolatedColorsPerImage": 17.28125,
+          "latent": 1.794049,
+          "mixed": 1.706588,
+          "opaque": 0.91145,
+          "pixels": 0.800301,
+          "rgb8MAE": 0.475023,
+          "strongCells": 0.000723,
+          "unique": 16.0,
+          "world": 0.770572
+        },
+        "selector": {
+          "componentsPerPair": 31.533333,
+          "isolatedChangesPerPair": 9.3125,
+          "isolatedColorsPerImage": 17.041667,
+          "latent": 41.556668,
+          "meanLargestCluster": 7262.406944,
+          "meanLargestStrongBlock": 86.218056,
+          "pctChangesInClusters16plus": 98.955417,
+          "pctChangesIsolated": 0.105103,
+          "pixels": 35.049811,
+          "rgb8MAE": 17.974777,
+          "strongCells": 27.943793,
+          "unique": 12.333333
+        },
+        "timingOnly": {
+          "isolatedColorsPerImage": 16.895833,
+          "latent": 0.931532,
+          "mixed": 0.855775,
+          "opaque": 0.537558,
+          "pixels": 0.462669,
+          "rgb8MAE": 0.326437,
+          "strongCells": 0.002532,
+          "unique": 16.0,
+          "world": 0.435563
+        }
+      },
+      "variance": {
+        "labels": {
+          "header": 97.141288,
+          "interaction": 1.492695,
+          "residualAfterHeader": 2.858712,
+          "tape": 1.366016,
+          "total": 0.332638
+        },
+        "rgb8": {
+          "header": 99.733178,
+          "interaction": 0.145717,
+          "residualAfterHeader": 0.266822,
+          "tape": 0.121105,
+          "total": 574.462984
+        }
+      }
+    }
+  }
+}

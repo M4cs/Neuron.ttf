@@ -1,0 +1,155 @@
+{
+  "size": 48,
+  "clear": 16,
+  "center": [
+    23.5,
+    23.5
+  ],
+  "palette": [
+    [
+      23,
+      20,
+      38
+    ],
+    [
+      56,
+      50,
+      81
+    ],
+    [
+      116,
+      73,
+      151
+    ],
+    [
+      187,
+      131,
+      217
+    ],
+    [
+      119,
+      56,
+      70
+    ],
+    [
+      222,
+      87,
+      72
+    ],
+    [
+      255,
+      150,
+      84
+    ],
+    [
+      255,
+      210,
+      119
+    ],
+    [
+      255,
+      241,
+      201
+    ],
+    [
+      23,
+      75,
+      99
+    ],
+    [
+      37,
+      138,
+      150
+    ],
+    [
+      99,
+      206,
+      191
+    ],
+    [
+      182,
+      231,
+      219
+    ],
+    [
+      82,
+      132,
+      78
+    ],
+    [
+      178,
+      207,
+      95
+    ],
+    [
+      250,
+      148,
+      171
+    ]
+  ],
+  "parts": [
+    "clear",
+    "outline",
+    "body",
+    "flesh",
+    "leaf",
+    "stem",
+    "spot",
+    "peel",
+    "pip",
+    "topping",
+    "crumb",
+    "crust",
+    "icing",
+    "lower",
+    "filling",
+    "stick",
+    "tail",
+    "cap"
+  ],
+  "groups": [
+    {"legacyId":929,"noun":"blackberry","sourceId":1549,"aliases":["blackberry"],"prompt":"blackberry","layouts":[{"name":"bramble","source":"snacks-v1/blackberry/bramble","split":"train"},{"name":"kettle","source":"snacks-v1/blackberry/kettle","split":"train"},{"name":"spindle","source":"snacks-v1/blackberry/spindle","split":"train"},{"name":"wild","source":"snacks-v1/blackberry/wild","split":"test_design"}]},
+    {"legacyId":624,"noun":"raspberry","sourceId":1201,"aliases":["raspberry"],"prompt":"raspberry","layouts":[{"name":"dimple","source":"snacks-v1/raspberry/dimple","split":"train"},{"name":"crown","source":"snacks-v1/raspberry/crown","split":"train"},{"name":"thimble","source":"snacks-v1/raspberry/thimble","split":"train"},{"name":"anemone","source":"snacks-v1/raspberry/anemone","split":"test_design"}]},
+    {"legacyId":297,"noun":"strawberry","sourceId":361,"aliases":["strawberry"],"prompt":"strawberry","layouts":[{"name":"heart","source":"snacks-v1/strawberry/heart","split":"train"},{"name":"conical","source":"snacks-v1/strawberry/conical","split":"train"},{"name":"field","source":"snacks-v1/strawberry/field","split":"train"},{"name":"alpine","source":"snacks-v1/strawberry/alpine","split":"test_design"}]},
+    {"legacyId":202,"noun":"blueberries","sourceId":253,"aliases":["blueberry","blueberries"],"prompt":"blueberry","layouts":[{"name":"bloom","source":"snacks-v1/blueberries/bloom","split":"train"},{"name":"bough","source":"snacks-v1/blueberries/bough","split":"train"},{"name":"twins","source":"snacks-v1/blueberries/twins","split":"train"},{"name":"lowbush","source":"snacks-v1/blueberries/lowbush","split":"test_design"}]},
+    {"legacyId":283,"noun":"red-apple","sourceId":345,"aliases":["apple"],"prompt":"apple","layouts":[{"name":"orchard","source":"snacks-v1/red-apple/orchard","split":"train"},{"name":"gala","source":"snacks-v1/red-apple/gala","split":"train"},{"name":"red-delicious","source":"snacks-v1/red-apple/red-delicious","split":"train"},{"name":"heirloom","source":"snacks-v1/red-apple/heirloom","split":"test_design"}]},
+    {"legacyId":302,"noun":"tangerine","sourceId":367,"aliases":["orange","tangerine"],"prompt":"orange","layouts":[{"name":"leafy","source":"snacks-v1/tangerine/leafy","split":"train"},{"name":"sunburst","source":"snacks-v1/tangerine/sunburst","split":"train"},{"name":"studded","source":"snacks-v1/tangerine/studded","split":"train"},{"name":"valencia","source":"snacks-v1/tangerine/valencia","split":"test_design"}]},
+    {"legacyId":196,"noun":"banana","sourceId":246,"aliases":["banana"],"prompt":"banana","layouts":[{"name":"wax","source":"snacks-v1/banana/wax","split":"train"},{"name":"golden","source":"snacks-v1/banana/golden","split":"train"},{"name":"hand","source":"snacks-v1/banana/hand","split":"train"},{"name":"curled","source":"snacks-v1/banana/curled","split":"test_design"}]},
+    {"legacyId":307,"noun":"watermelon","sourceId":374,"aliases":["watermelon"],"prompt":"watermelon","layouts":[{"name":"wedge","source":"snacks-v1/watermelon/wedge","split":"train"},{"name":"fan","source":"snacks-v1/watermelon/fan","split":"train"},{"name":"boat","source":"snacks-v1/watermelon/boat","split":"train"},{"name":"end-cut","source":"snacks-v1/watermelon/end-cut","split":"test_design"}]},
+    {"legacyId":274,"noun":"pear","sourceId":335,"aliases":["pear"],"prompt":"pear","layouts":[{"name":"bosc","source":"snacks-v1/pear/bosc","split":"train"},{"name":"anjou","source":"snacks-v1/pear/anjou","split":"train"},{"name":"comice","source":"snacks-v1/pear/comice","split":"train"},{"name":"bartlett","source":"snacks-v1/pear/bartlett","split":"test_design"}]},
+    {"legacyId":272,"noun":"peach","sourceId":333,"aliases":["peach"],"prompt":"peach","layouts":[{"name":"fuzz","source":"snacks-v1/peach/fuzz","split":"train"},{"name":"blush","source":"snacks-v1/peach/blush","split":"train"},{"name":"red-cheek","source":"snacks-v1/peach/red-cheek","split":"train"},{"name":"sunset","source":"snacks-v1/peach/sunset","split":"test_design"}]},
+    {"legacyId":214,"noun":"cherries","sourceId":266,"aliases":["cherries","cherry"],"prompt":"cherries","layouts":[{"name":"twins","source":"snacks-v1/cherries/twins","split":"train"},{"name":"oxheart","source":"snacks-v1/cherries/oxheart","split":"train"},{"name":"griottes","source":"snacks-v1/cherries/griottes","split":"train"},{"name":"sour","source":"snacks-v1/cherries/sour","split":"test_design"}]},
+    {"legacyId":244,"noun":"grapes","sourceId":303,"aliases":["grapes"],"prompt":"grapes","layouts":[{"name":"muscat","source":"snacks-v1/grapes/muscat","split":"train"},{"name":"table","source":"snacks-v1/grapes/table","split":"train"},{"name":"concord","source":"snacks-v1/grapes/concord","split":"train"},{"name":"wine","source":"snacks-v1/grapes/wine","split":"test_design"}]},
+    {"legacyId":276,"noun":"pineapple","sourceId":337,"aliases":["pineapple"],"prompt":"pineapple","layouts":[{"name":"honey","source":"snacks-v1/pineapple/honey","split":"train"},{"name":"gold","source":"snacks-v1/pineapple/gold","split":"train"},{"name":"sugar","source":"snacks-v1/pineapple/sugar","split":"train"},{"name":"baby","source":"snacks-v1/pineapple/baby","split":"test_design"}]},
+    {"legacyId":260,"noun":"mango","sourceId":321,"aliases":["mango"],"prompt":"mango","layouts":[{"name":"golden","source":"snacks-v1/mango/golden","split":"train"},{"name":"rouge","source":"snacks-v1/mango/rouge","split":"train"},{"name":"sunrise","source":"snacks-v1/mango/sunrise","split":"train"},{"name":"blush","source":"snacks-v1/mango/blush","split":"test_design"}]},
+    {"legacyId":916,"noun":"plum-fruit","sourceId":1536,"aliases":["plum","plum fruit"],"prompt":"plum","layouts":[{"name":"damson","source":"snacks-v1/plum-fruit/damson","split":"train"},{"name":"prune","source":"snacks-v1/plum-fruit/prune","split":"train"},{"name":"greengage","source":"snacks-v1/plum-fruit/greengage","split":"train"},{"name":"mirabelle","source":"snacks-v1/plum-fruit/mirabelle","split":"test_design"}]},
+    {"legacyId":254,"noun":"kiwi-fruit","sourceId":315,"aliases":["kiwi","kiwi fruit"],"prompt":"kiwi","layouts":[{"name":"round","source":"snacks-v1/kiwi-fruit/round","split":"train"},{"name":"oblong","source":"snacks-v1/kiwi-fruit/oblong","split":"train"},{"name":"half","source":"snacks-v1/kiwi-fruit/half","split":"train"},{"name":"quarter","source":"snacks-v1/kiwi-fruit/quarter","split":"test_design"}]},
+    {"legacyId":256,"noun":"lemon","sourceId":317,"aliases":["lemon"],"prompt":"lemon","layouts":[{"name":"waxed","source":"snacks-v1/lemon/waxed","split":"train"},{"name":"thick-skin","source":"snacks-v1/lemon/thick-skin","split":"train"},{"name":"twinned","source":"snacks-v1/lemon/twinned","split":"train"},{"name":"meyer","source":"snacks-v1/lemon/meyer","split":"test_design"}]},
+    {"legacyId":212,"noun":"carrot","sourceId":264,"aliases":["carrot"],"prompt":"carrot","layouts":[{"name":"harvest","source":"snacks-v1/carrot/harvest","split":"train"},{"name":"slim","source":"snacks-v1/carrot/slim","split":"train"},{"name":"chantenay","source":"snacks-v1/carrot/chantenay","split":"train"},{"name":"purple","source":"snacks-v1/carrot/purple","split":"test_design"}]},
+    {"legacyId":205,"noun":"broccoli","sourceId":257,"aliases":["broccoli"],"prompt":"broccoli","layouts":[{"name":"tree","source":"snacks-v1/broccoli/tree","split":"train"},{"name":"crown","source":"snacks-v1/broccoli/crown","split":"train"},{"name":"calabrese","source":"snacks-v1/broccoli/calabrese","split":"train"},{"name":"romanesco","source":"snacks-v1/broccoli/romanesco","split":"test_design"}]},
+    {"legacyId":305,"noun":"tomato","sourceId":370,"aliases":["tomato"],"prompt":"tomato","layouts":[{"name":"beefsteak","source":"snacks-v1/tomato/beefsteak","split":"train"},{"name":"plum","source":"snacks-v1/tomato/plum","split":"train"},{"name":"heirloom","source":"snacks-v1/tomato/heirloom","split":"train"},{"name":"garden","source":"snacks-v1/tomato/garden","split":"test_design"}]},
+    {"legacyId":232,"noun":"ear-of-corn","sourceId":288,"aliases":["corn","ear of corn"],"prompt":"corn","layouts":[{"name":"husked","source":"snacks-v1/ear-of-corn/husked","split":"train"},{"name":"bicolor","source":"snacks-v1/ear-of-corn/bicolor","split":"train"},{"name":"sweet","source":"snacks-v1/ear-of-corn/sweet","split":"train"},{"name":"ruby","source":"snacks-v1/ear-of-corn/ruby","split":"test_design"}]},
+    {"legacyId":277,"noun":"pizza","sourceId":338,"aliases":["pizza","pizza slice","slice of pizza"],"prompt":"pizza","layouts":[{"name":"pepperoni","source":"snacks-v1/pizza/pepperoni","split":"train"},{"name":"mushroom","source":"snacks-v1/pizza/mushroom","split":"train"},{"name":"margherita","source":"snacks-v1/pizza/margherita","split":"train"},{"name":"supreme","source":"snacks-v1/pizza/supreme","split":"test_design"}]},
+    {"legacyId":246,"noun":"hamburger","sourceId":306,"aliases":["hamburger","burger"],"prompt":"hamburger","layouts":[{"name":"stack","source":"snacks-v1/hamburger/stack","split":"train"},{"name":"double","source":"snacks-v1/hamburger/double","split":"train"},{"name":"garden","source":"snacks-v1/hamburger/garden","split":"train"},{"name":"diner","source":"snacks-v1/hamburger/diner","split":"test_design"}]},
+    {"legacyId":300,"noun":"taco","sourceId":364,"aliases":["taco"],"prompt":"taco","layouts":[{"name":"shell","source":"snacks-v1/taco/shell","split":"train"},{"name":"soft","source":"snacks-v1/taco/soft","split":"train"},{"name":"street","source":"snacks-v1/taco/street","split":"train"},{"name":"breakfast","source":"snacks-v1/taco/breakfast","split":"test_design"}]},
+    {"legacyId":288,"noun":"sandwich","sourceId":351,"aliases":["sandwich"],"prompt":"sandwich","layouts":[{"name":"club","source":"snacks-v1/sandwich/club","split":"train"},{"name":"triangle","source":"snacks-v1/sandwich/triangle","split":"train"},{"name":"farmhouse","source":"snacks-v1/sandwich/farmhouse","split":"train"},{"name":"deli","source":"snacks-v1/sandwich/deli","split":"test_design"}]},
+    {"legacyId":262,"noun":"meat-on-bone","sourceId":323,"aliases":["meat on bone"],"prompt":"meat on bone","layouts":[{"name":"roast","source":"snacks-v1/meat-on-bone/roast","split":"train"},{"name":"ham","source":"snacks-v1/meat-on-bone/ham","split":"train"},{"name":"steak","source":"snacks-v1/meat-on-bone/steak","split":"train"},{"name":"smoked","source":"snacks-v1/meat-on-bone/smoked","split":"test_design"}]},
+    {"legacyId":222,"noun":"croissant","sourceId":278,"aliases":["croissant"],"prompt":"croissant","layouts":[{"name":"classic","source":"snacks-v1/croissant/classic","split":"train"},{"name":"laminated","source":"snacks-v1/croissant/laminated","split":"train"},{"name":"butter","source":"snacks-v1/croissant/butter","split":"train"},{"name":"chocolate","source":"snacks-v1/croissant/chocolate","split":"test_design"}]},
+    {"legacyId":216,"noun":"chocolate-bar","sourceId":268,"aliases":["chocolate","chocolate bar"],"prompt":"chocolate","layouts":[{"name":"squares","source":"snacks-v1/chocolate-bar/squares","split":"train"},{"name":"wafer","source":"snacks-v1/chocolate-bar/wafer","split":"train"},{"name":"ribbons","source":"snacks-v1/chocolate-bar/ribbons","split":"train"},{"name":"cocoa","source":"snacks-v1/chocolate-bar/cocoa","split":"test_design"}]},
+    {"legacyId":220,"noun":"cookie","sourceId":275,"aliases":["cookie"],"prompt":"cookie","layouts":[{"name":"chips","source":"snacks-v1/cookie/chips","split":"train"},{"name":"confetti","source":"snacks-v1/cookie/confetti","split":"train"},{"name":"cocoa","source":"snacks-v1/cookie/cocoa","split":"train"},{"name":"jam","source":"snacks-v1/cookie/jam","split":"test_design"}]},
+    {"legacyId":230,"noun":"doughnut","sourceId":286,"aliases":["donut","doughnut"],"prompt":"donut","layouts":[{"name":"pink","source":"snacks-v1/doughnut/pink","split":"train"},{"name":"cocoa","source":"snacks-v1/doughnut/cocoa","split":"train"},{"name":"glazed","source":"snacks-v1/doughnut/glazed","split":"train"},{"name":"berry","source":"snacks-v1/doughnut/berry","split":"test_design"}]},
+    {"legacyId":626,"noun":"ice-pop","sourceId":1203,"aliases":["popsicle","ice pop"],"prompt":"popsicle","layouts":[{"name":"rocket","source":"snacks-v1/ice-pop/rocket","split":"train"},{"name":"swirl","source":"snacks-v1/ice-pop/swirl","split":"train"},{"name":"creamsicle","source":"snacks-v1/ice-pop/creamsicle","split":"train"},{"name":"striped","source":"snacks-v1/ice-pop/striped","split":"test_design"}]},
+    {"legacyId":252,"noun":"ice-cream","sourceId":312,"aliases":["ice cream","icecream"],"prompt":"ice cream","layouts":[{"name":"waffle","source":"snacks-v1/ice-cream/waffle","split":"train"},{"name":"scoop","source":"snacks-v1/ice-cream/scoop","split":"train"},{"name":"twin","source":"snacks-v1/ice-cream/twin","split":"train"},{"name":"sundae","source":"snacks-v1/ice-cream/sundae","split":"test_design"}]},
+    {"legacyId":201,"noun":"birthday-cake","sourceId":252,"aliases":["cake","birthday cake"],"prompt":"cake","layouts":[{"name":"party","source":"snacks-v1/birthday-cake/party","split":"train"},{"name":"layer","source":"snacks-v1/birthday-cake/layer","split":"train"},{"name":"berry","source":"snacks-v1/birthday-cake/berry","split":"train"},{"name":"confetti","source":"snacks-v1/birthday-cake/confetti","split":"test_design"}]},
+    {"legacyId":249,"noun":"hot-dog","sourceId":309,"aliases":["hot dog"],"prompt":"hot dog","layouts":[{"name":"pickle","source":"snacks-v1/hot-dog/pickle","split":"train"},{"name":"mustard","source":"snacks-v1/hot-dog/mustard","split":"train"},{"name":"chili","source":"snacks-v1/hot-dog/chili","split":"train"},{"name":"onion","source":"snacks-v1/hot-dog/onion","split":"test_design"}]},
+    {"legacyId":299,"noun":"sushi","sourceId":363,"aliases":["sushi"],"prompt":"sushi","layouts":[{"name":"salmon","source":"snacks-v1/sushi/salmon","split":"train"},{"name":"maki","source":"snacks-v1/sushi/maki","split":"train"},{"name":"shrimp","source":"snacks-v1/sushi/shrimp","split":"train"},{"name":"tuna","source":"snacks-v1/sushi/tuna","split":"test_design"}]},
+    {"legacyId":208,"noun":"burrito","sourceId":260,"aliases":["burrito"],"prompt":"burrito","layouts":[{"name":"fiesta","source":"snacks-v1/burrito/fiesta","split":"train"},{"name":"beans","source":"snacks-v1/burrito/beans","split":"train"},{"name":"roast","source":"snacks-v1/burrito/roast","split":"train"},{"name":"salsa","source":"snacks-v1/burrito/salsa","split":"test_design"}]},
+    {"legacyId":204,"noun":"bread","sourceId":256,"aliases":["bread"],"prompt":"bread","layouts":[{"name":"country","source":"snacks-v1/bread/country","split":"train"},{"name":"seeded","source":"snacks-v1/bread/seeded","split":"train"},{"name":"braided","source":"snacks-v1/bread/braided","split":"train"},{"name":"loaf","source":"snacks-v1/bread/loaf","split":"test_design"}]},
+    {"legacyId":213,"noun":"cheese-wedge","sourceId":265,"aliases":["cheese","cheese wedge"],"prompt":"cheese","layouts":[{"name":"cheddar","source":"snacks-v1/cheese-wedge/cheddar","split":"train"},{"name":"swiss","source":"snacks-v1/cheese-wedge/swiss","split":"train"},{"name":"aged","source":"snacks-v1/cheese-wedge/aged","split":"train"},{"name":"gouda","source":"snacks-v1/cheese-wedge/gouda","split":"test_design"}]},
+    {"legacyId":223,"noun":"cucumber","sourceId":279,"aliases":["cucumber"],"prompt":"cucumber","layouts":[{"name":"whole","source":"snacks-v1/cucumber/whole","split":"train"},{"name":"slice","source":"snacks-v1/cucumber/slice","split":"train"},{"name":"ridge","source":"snacks-v1/cucumber/ridge","split":"train"},{"name":"pickle","source":"snacks-v1/cucumber/pickle","split":"test_design"}]},
+    {"legacyId":250,"noun":"hot-pepper","sourceId":310,"aliases":["hot pepper"],"prompt":"hot pepper","layouts":[{"name":"inferno","source":"snacks-v1/hot-pepper/inferno","split":"train"},{"name":"cayenne","source":"snacks-v1/hot-pepper/cayenne","split":"train"},{"name":"chili","source":"snacks-v1/hot-pepper/chili","split":"train"},{"name":"lantern","source":"snacks-v1/hot-pepper/lantern","split":"test_design"}]},
+    {"legacyId":265,"noun":"mushroom","sourceId":326,"aliases":["mushroom"],"prompt":"mushroom","layouts":[{"name":"fly-agaric","source":"snacks-v1/mushroom/fly-agaric","split":"train"},{"name":"button","source":"snacks-v1/mushroom/button","split":"train"},{"name":"porcini","source":"snacks-v1/mushroom/porcini","split":"train"},{"name":"field","source":"snacks-v1/mushroom/field","split":"test_design"}]},
+    {"legacyId":192,"noun":"avocado","sourceId":241,"aliases":["avocado"],"prompt":"avocado","layouts":[{"name":"hass","source":"snacks-v1/avocado/hass","split":"train"},{"name":"pear","source":"snacks-v1/avocado/pear","split":"train"},{"name":"fuerte","source":"snacks-v1/avocado/fuerte","split":"train"},{"name":"gem","source":"snacks-v1/avocado/gem","split":"test_design"}]},
+    {"legacyId":100,"noun":"fish","sourceId":131,"aliases":["fish"],"prompt":"fish","layouts":[{"name":"perch","source":"snacks-v1/fish/perch","split":"train"},{"name":"trout","source":"snacks-v1/fish/trout","split":"train"},{"name":"snapper","source":"snacks-v1/fish/snapper","split":"train"},{"name":"mackerel","source":"snacks-v1/fish/mackerel","split":"test_design"}]}
+  ]
+}

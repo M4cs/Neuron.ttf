@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; font-src 'self' file:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Neuron.ttf · No JavaScript</title>
+<style>
+@font-face{font-family:Neuron;src:url("./Neuron.ttf") format("truetype");font-display:block}
+:root{--paper:#f7f5ee;--ink:#16191e;--muted:#535650;--rule:#ceccc1;--orange:#ff5729;--night:#101723;--button:#273347;--mono:Consolas,'Courier New',monospace}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:1328px;padding:26px 32px 34px;background:var(--paper);color:var(--ink);font:16px/1.42 system-ui,Arial,sans-serif}
+body,pre{font-synthesis:none}h1,h2,p,figure,pre,fieldset{margin:0;padding:0}
+h1{font-size:clamp(44px,5.3vw,72px);line-height:1;font-weight:760;letter-spacing:-.084em}
+em{font-style:normal;color:#f34d22}
+h2{font-size:clamp(27px,2.45vw,36px);line-height:1.1;letter-spacing:-.059em}
+header,footer,.cap,.source,.info,.tools,.stages,.sample,.inspect,.download{display:flex;align-items:center;gap:12px}
+header,footer,.cap,.source,.tools{justify-content:space-between}
+header{border-bottom:1px solid var(--ink);padding:0 0 17px}
+.info{gap:26px}.info>div{text-align:right}
+.info,.num,.cap,.source,legend,.inspect,.tools,footer{font:14px/1.36 var(--mono)}
+small{font:inherit;color:var(--muted)}
+.info i{width:.65em;height:.65em;display:inline-block;background:var(--orange);margin-right:7px}
+a{color:inherit;text-underline-offset:.26em;text-decoration-thickness:1px}
+a:hover{color:#d03a0e}
+.download{font:640 15px/1.2 system-ui,Arial,sans-serif;background:#fffef9;border:1px solid var(--ink);border-radius:7px;padding:12px 15px;text-decoration:none;letter-spacing:-.02em}
+.download:hover{background:#ffd5be;color:var(--ink)}
+main{display:grid;grid-template-columns:minmax(0,1fr) 768px;align-items:start;gap:clamp(32px,4vw,64px);margin:32px 0 34px}
+main>*{min-width:0}
+.intro p{max-width:40ch;margin:12px 0 24px;font-size:17px;color:#444640;letter-spacing:-.01em}
+fieldset{border:0;min-inline-size:0}
+legend{text-transform:uppercase;color:var(--muted);padding:0;margin:0 0 10px;letter-spacing:.04em;font-size:13px}
+.list{display:grid;gap:7px}
+label{cursor:pointer;position:relative;isolation:isolate}
+input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
+label:has(input:focus-visible),pre:focus-visible,a:focus-visible{outline:3px solid #f65c21;outline-offset:3px}
+ .sample{min-height:62px;padding:10px 12px;border:1px solid var(--rule);border-radius:8px;font-weight:560;line-height:1.25;background:#fffef9;letter-spacing:-.02em}
+.sample:hover{background:#ffddca;border-color:#ddaa8c}
+.sample:has(input:checked){background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.num{color:var(--muted);letter-spacing:0}
+.sample:has(input:checked) .num{color:#ff8254}
+.viewer{background:var(--night);color:#fffefa;box-shadow:0 4px 0 var(--ink);overflow:hidden;border-radius:14px;--play:@@COUNT@@}
+article{display:none}
+.cap,.source{padding:0 16px}
+.cap{height:56px}
+.cap strong{font-weight:550;font-size:15px;min-width:0;line-height:1.25}
+.cap strong:before{content:'> ';color:#ff8254;font-weight:700}
+.cap small,.source{font-size:13px;color:#d0d6df}
+.cap small{white-space:nowrap}
+.screen{position:relative;container-type:inline-size;aspect-ratio:3/2;overflow:hidden;background:#171626}
+pre{position:absolute;inset:0 auto auto 0;width:768px;height:512px;transform-origin:0 0;transform:scale(tan(atan2(100cqw,768px))) perspective(100000px) rotateX(.01deg);will-change:transform;font:512px/1 Neuron;font-kerning:normal;font-feature-settings:"rlig" 1,"kern" 1;font-variation-settings:"PLAY" var(--play);letter-spacing:0;word-spacing:0;white-space:pre;color:#fff;overflow:hidden;direction:ltr;user-select:all}
+ .viewer:has(#raw:checked) pre{width:100%;height:100%;transform:none;will-change:auto;padding:14px;white-space:pre-wrap;overflow-wrap:anywhere;overflow:auto;font:15px/1.44 var(--mono);color:#b9f6d6;cursor:text}
+pre::selection{background:transparent;color:inherit}
+.viewer:has(#raw:checked) pre::selection{background:#ff8058;color:#0d1117}
+.source{height:36px}.source a:hover,footer a:hover{color:var(--orange)}
+.tools{padding:12px 16px 14px;border-top:1px solid #303b4c;gap:10px}
+.stages{gap:4px;flex-wrap:wrap}.stages>span{color:#d0d6df;margin-right:5px}
+.stages label,.inspect{display:inline-flex;justify-content:center;align-items:center;border-radius:6px;background:var(--button);height:38px;min-width:35px;font-weight:650}
+.stages label:hover{background:#3f506b}
+.stages label:has(input:checked){background:#fff6de;color:var(--ink)}
+.inspect{background:var(--orange);color:#130b05;font:670 15px/1 system-ui,Arial,sans-serif;min-width:142px;padding:0 12px;letter-spacing:-.025em}
+.inspect:hover{background:#ff8058}
+.inspect .picture,.viewer:has(#raw:checked) .text{display:none}
+.viewer:has(#raw:checked) .picture{display:inline}
+.viewer:has(#raw:checked) .inspect{background:#b9f6d6}
+.viewer:has(#raw:checked) .stages{opacity:.63}
+footer{border-top:1px solid var(--rule);padding-top:18px;align-items:flex-start;color:var(--muted);line-height:1.55}
+footer p{max-width:90ch}footer b,footer a{color:var(--ink)}footer a{white-space:nowrap}
+@@RULES@@
+@media(max-width:1215px){
+ main{grid-template-columns:minmax(292px,34fr) minmax(0,66fr);gap:26px}
+ body{padding-inline:24px}
+ .sample{font-size:15px;min-height:48px}
+ .cap strong{font-size:14px}
+ .stages label{min-width:30px}
+ .inspect{min-width:124px}
+}
+@media(max-width:900px){
+ body{max-width:816px;padding:20px 20px 28px}
+ main{grid-template-columns:minmax(0,1fr);margin:20px 0 26px;gap:20px}
+ .intro{display:contents}
+ .intro .note{grid-row:1}
+ .intro p{font-size:16px;margin:7px 0 0;max-width:60ch}
+ .viewer{grid-row:2}
+ fieldset{grid-row:3}
+ .list{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .info{gap:12px}.info>div{font-size:12px}
+ .download{font-size:14px;padding:10px}
+ .stages label{min-width:36px}
+ footer{flex-wrap:wrap}
+}
+@media(max-width:645px){
+ body{padding:14px 12px 24px}
+ header{padding-bottom:12px}
+ h1{font-size:40px}
+ .info>div{display:none}
+ .download{font-size:13px;min-height:38px;padding:9px}
+ main{margin-top:16px;gap:14px}
+ h2{font-size:25px;line-height:28px}
+ .intro p{font-size:15px;line-height:22px}
+ .cap,.source{padding-inline:10px;gap:6px}
+ .cap{height:60px}.cap strong{font-size:13px}
+ .cap small,.source{font-size:12px}
+ .tools{padding:8px 10px 10px;flex-direction:column-reverse;align-items:stretch;gap:8px}
+ .stages{display:grid;grid-template-columns:repeat(@@COLUMNS@@,minmax(0,1fr));gap:3px}
+ .stages>span{display:none}
+ .stages label{min-width:0;height:35px}
+ .viewer{border-radius:10px}
+ .viewer:has(#raw:checked) pre{font-size:13px;padding:10px}
+ .sample{gap:9px;padding:10px;min-height:48px}
+ footer{font-size:13px}
+}
+@media(max-width:495px){.list{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+<h1>Neuron<em>.ttf</em></h1>
+<div class="info"><div><i></i>NO JAVASCRIPT<br><small>@@WIDTH@@ × @@HEIGHT@@ &nbsp;·&nbsp; @@MB@@ MB</small></div>
+<a class="download" href="./Neuron.ttf" download>Get the font ↓</a></div>
+</header>
+<main>
+<section class="intro">
+<div class="note">
+<h2>It’s literally a font.</h2>
+<p>Choose a scene, then switch to plain text. The picture and the letters are the same line in two different fonts.</p>
+</div>
+<fieldset><legend>Choose a scene</legend><div class="list">
+@@PROMPTS@@
+</div></fieldset>
+</section>
+<figure class="viewer" aria-label="Neuron font proof">
+@@SCREENS@@
+<div class="tools">
+<div class="stages" role="radiogroup" aria-label="Denoising step"><span>Step</span>@@STAGES@@</div>
+<label class="inspect"><input id="raw" type="checkbox"><span class="text">Show plain text</span><span class="picture">Show picture</span></label>
+</div>
+</figure>
+</main>
+<footer><p><b>How to try it.</b> Pick a step from 0 to @@COUNT@@ to watch the scene appear. The font reads the words before <b>|</b> and uses the next @@NOISE@@ characters to set the layout and noise. In plain text, click the line to select it, then copy. This page uses only HTML, CSS and the font.</p>
+<a href="./inputs.txt" download>All six inputs ↓</a></footer>
+</body>
+</html>

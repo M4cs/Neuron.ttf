@@ -1,0 +1,45 @@
+{
+  "baseline": "558480d4c70fbcffcbe2852e138faf8ac754d03712ae5f8792191fa78cf1eb8e",
+  "candidate": "f503cd1f21b111c5677e309a4c3f6aebd6a4780f62263c9ddb107598ba2d9e48",
+  "controls": "d06ef1efd2f41f37ccf93a92a80fc1cbf16d70e0dadce9b0793fef3bc924781f",
+  "fields": [
+    "32041eec855644a75f61afc44dd9595dcb18ea21a9550e23319c98344ba6e1b6",
+    "de32b48e44020e0760a56ac2252ebf7ff1e5daf6718d6cd08523e5bf5170434c"
+  ],
+  "firstGlyph": [
+    12608,
+    9121
+  ],
+  "identicalRawSelectors": 0,
+  "models": [
+    "varstudent",
+    "varfine"
+  ],
+  "nativeMedianMs": [
+    17.898,
+    61.853
+  ],
+  "nativeParity": [
+    464,
+    464
+  ],
+  "relativeHeaderMatches": 464,
+  "sameControls": 464,
+  "sharedPrefix": 3073,
+  "sourceReadout": {
+    "available": 432,
+    "count": 464,
+    "families": {
+      "cast": 32,
+      "feathers": 192,
+      "mammals": 240
+    },
+    "masks": "ff4b79891a4383665a54b448ca8967cd7e349be4272076469cddb09f7d1dbe39",
+    "targets": "a77b6fb1eb4d560b9420e39e04588dae9df9a9e80649adefd6409f4aeed53371",
+    "unique": 324
+  },
+  "tapeLengths": [
+    3073,
+    12289
+  ]
+}

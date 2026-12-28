@@ -1,0 +1,111 @@
+{
+  "block": 2,
+  "codeBits": 12,
+  "codes": 4096,
+  "codesDigest": "c1f9d617531272bab5630f32afa9cd471c7e7d53435492bb600f1230641e0ad0",
+  "coverage": 0.9907608112319709,
+  "credits": [
+    [
+      0,
+      "Neuron.ttf research by Max Bridgland. Includes derivatives of Microsoft Fluent UI Emoji, copyright Microsoft Corporation. WordNet 3.0, Princeton University."
+    ],
+    [
+      13,
+      "    MIT License\n\n    Copyright (c) Microsoft Corporation.\n\n    Permission is hereby granted, free of charge, to any person obtaining a copy\n    of this software and associated documentation files (the \"Software\"), to deal\n    in the Software without restriction, including without limitation the rights\n    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell\n    copies of the Software, and to permit persons to whom the Software is\n    furnished to do so, subject to the following conditions:\n\n    The above copyright notice and this permission notice shall be included in all\n    copies or substantial portions of the Software.\n\n    THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\n    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\n    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\n    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\n    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\n    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\n    SOFTWARE\n\n\nWordNet Release 3.0\n\nThis software and database is being provided to you, the LICENSEE, by  \nPrinceton University under the following license.  By obtaining, using  \nand/or copying this software and database, you agree that you have  \nread, understood, and will comply with these terms and conditions.:  \n  \nPermission to use, copy, modify and distribute this software and  \ndatabase and its documentation for any purpose and without fee or  \nroyalty is hereby granted, provided that you agree to comply with  \nthe following copyright notice and statements, including the disclaimer,  \nand that the same appear on ALL copies of the software, database and  \ndocumentation, including modifications that you make for internal  \nuse or for distribution.  \n  \nWordNet 3.0 Copyright 2006 by Princeton University.  All rights reserved.  \n  \nTHIS SOFTWARE AND DATABASE IS PROVIDED \"AS IS\" AND PRINCETON  \nUNIVERSITY MAKES NO REPRESENTATIONS OR WARRANTIES, EXPRESS OR  \nIMPLIED.  BY WAY OF EXAMPLE, BUT NOT LIMITATION, PRINCETON  \nUNIVERSITY MAKES NO REPRESENTATIONS OR WARRANTIES OF MERCHANT-  \nABILITY OR FITNESS FOR ANY PARTICULAR PURPOSE OR THAT THE USE  \nOF THE LICENSED SOFTWARE, DATABASE OR DOCUMENTATION WILL NOT  \nINFRINGE ANY THIRD PARTY PATENTS, COPYRIGHTS, TRADEMARKS OR  \nOTHER RIGHTS.  \n  \nThe name of Princeton University or Princeton may not be used in  \nadvertising or publicity pertaining to distribution of the software  \nand/or database.  Title to copyright in this software, database and  \nany associated documentation shall at all times remain with  \nPrinceton University and LICENSEE agrees to preserve same.  \n"
+    ]
+  ],
+  "edition": "Neuron Assembly",
+  "height": 128,
+  "inputRows": "fc60e1b2508136aaca81f3c12df0b64d49430db41f09d4541e122f6828e88ef4",
+  "inputScenes": "a6c876878df0b4ebcac08a19b590d8873a0002c55bcc7a60b7ed240ebebee6fe",
+  "latentsPerImage": 6144,
+  "method": "Empirical categorical VQ, top 4096 on training set with nearest prototype encoding",
+  "palette": [
+    [
+      23,
+      20,
+      38
+    ],
+    [
+      56,
+      50,
+      81
+    ],
+    [
+      116,
+      73,
+      151
+    ],
+    [
+      187,
+      131,
+      217
+    ],
+    [
+      119,
+      56,
+      70
+    ],
+    [
+      222,
+      87,
+      72
+    ],
+    [
+      255,
+      150,
+      84
+    ],
+    [
+      255,
+      210,
+      119
+    ],
+    [
+      255,
+      241,
+      201
+    ],
+    [
+      23,
+      75,
+      99
+    ],
+    [
+      37,
+      138,
+      150
+    ],
+    [
+      99,
+      206,
+      191
+    ],
+    [
+      182,
+      231,
+      219
+    ],
+    [
+      82,
+      132,
+      78
+    ],
+    [
+      178,
+      207,
+      95
+    ],
+    [
+      250,
+      148,
+      171
+    ]
+  ],
+  "projection": "7f062d7cc658a6f17c486166c87b8e62edf8e2d0035052f5c9402ef1251e48a3",
+  "seconds": 16.811598100000992,
+  "small": "5f39ec0b7d4066711cf011fe3c70c2719b01a7eacd19c2ac39d95d4dfbe3d438",
+  "trainPatches": 40250,
+  "trainingImages": 58424,
+  "width": 192
+}

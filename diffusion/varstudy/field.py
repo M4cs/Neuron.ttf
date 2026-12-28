@@ -23,6 +23,10 @@ WILD=[('a pelican riding a bicycle in a rainbow valley',0),('a fox running in a 
       ('a wizard holding a glowing crystal',0),('a cat skateboarding by the beach',1),('a purple whale in space',4),
       ('a cow jumping over the moon',0),('a spaceship approaching a planet',4),('a floating medieval castle',4)]
 TITLES=['Pelican','Fox','Surf','Motorbike','Noodles','Coffee','Crystal','Skate','Whale','Moon','Orbit','Castle']
+LINKED=[('a wizard eating a blackberry',107),('a wizard eating an apple',107),('a wizard eating a pizza',107),
+    ('a red panda eating a blackberry',107),('a pelican riding a bicycle in a rainbow valley',0),('a toad drinking a potion in a workshop',0),
+    ('a rabbit throwing a strawberry in a meadow',107),('a rabbit catching a strawberry in a meadow',107),('a cat lifting a violin in a forest',1),
+    ('a fox running in a meadow',1),('a tiger riding a motorcycle in tokyo',1),('a cow jumping over the moon',0)]
 def page(key,title,samples=None):
     samples=samples or TRIALS
     d=LAT/key
@@ -52,19 +56,23 @@ def page(key,title,samples=None):
         for attr in ['first','count','motion','groups','bodyTable','relations']:
             if attr in d:data['loose'][attr]=d[attr]
         data['titles']=TITLES
+        if d.get('binding'):
+            data['loose']['binding']=d['binding']
+            data['titles']=['Blackberry','Apple','Pizza','Red panda','Pelican','Potion','Throw','Catch','Violin','Fox','Tokyo','Moon']
         data['privateKeys']=[i for i,r in enumerate(g['subjects']) if r.get('template')]
         data['anatomy']=g['stencil']['custom']
         data['motions']=[k for k in g['stencil']['templates']]
         data['shapes']=[v[0] for v in g['stencil'].get('profiles',[])]
     data['steps']=run.steps
+    data['sites']=run.n
     data['size']=info['bytes']
     data['name']=key
     lib=json.dumps(data,separators=(',',':'),ensure_ascii=False)
     assert '<' not in lib and '@@' not in lib
     subs=dict(UI=(HERE/'field.js').read_text(encoding='utf8'),DATA=lib,FONT=b64encode(woff).decode('ascii'),CAPTION=escape(picks[0][0]),SEED=str(picks[0][1]),
-              TEXT=escape(run.text(*picks[0])),KB=f'{info["bytes"]/1000000:.2f}',COUNT=f'{len(labels):,}',
+              TEXT=escape(run.text(*picks[0])),KB=f'{info["bytes"]/1000000:.2f}',COUNT=f"{g.get('stencil',{}).get('count',len(labels)):,}",
               ACTIONS=str(len({r['action'].replace('painting wizard','painting') for r in g['subjects'] if (r['actor']!='scene' or (r.get('template') and not r['action'].startswith('show '))) and 'noun' not in r and not r.get('noVerb')})),
-              PLACES=str(len({r['setting'] for r in g['settings']})),KEY=key,STEPS=str(run.steps),RES=str(run.font.W)+' × '+str(run.font.H))
+              PLACES=str(len({r['setting'] for r in g['settings']})),KEY=key,GRID=f'{run.w} × {run.h}',STEPS=str(run.steps),RES=str(run.font.W)+' × '+str(run.font.H))
     out=(HERE/'field.html').read_text(encoding='utf8')
     for k,v in subs.items():out=out.replace('@@'+k+'@@',v)
     assert '@@' not in out and not re.search(r'<(img|svg|canvas|video|iframe|object)\b',out)
@@ -78,5 +86,5 @@ if __name__=='__main__':
     g=get(LAT/sys.argv[1]/'prior.json')['composition']
     if 'loose' in g:
         from varcheck import DEMO
-        page(sys.argv[1],sys.argv[2],WILD if 'stencil' in g else DEMO)
+        page(sys.argv[1],sys.argv[2],LINKED if 'binding' in g['loose'] else WILD if 'stencil' in g else DEMO)
     else:page(sys.argv[1],sys.argv[2])

@@ -1,0 +1,49 @@
+engine,seed,text,actor,verb,object,scene,view,vsWizardEatingBerry,bounds,rgb
+ultra,107,a wizard eating a blackberry,person-mage,eating,blackberry,kitchen,Offset right,0,,f46ab915028170b392266433d8cc4ce4047770df1511a6bc3adeabe9f99a83ee
+ultra,107,a wizard eating an apple,person-mage,eating,red-apple,kitchen,Offset right,293,42/34/61/53,d72ff93ad651399cb3c367cbc67eba6abe3df552b5cd9acf37865b163561510f
+ultra,107,a wizard eating blackberries,person-mage,eating,blackberry,kitchen,Offset right,0,,f46ab915028170b392266433d8cc4ce4047770df1511a6bc3adeabe9f99a83ee
+ultra,107,a wizard eating,person-mage,eating,pizza,kitchen,Offset right,257,43/34/60/53,f5bf2a0b60cd2bef4d9718ec125ce45e4adb1b17d2768e45c8658f15a2850df7
+ultra,107,a wizard a blackberry,person-mage,beside,blackberry,paper,Offset right,6031,0/0/96/64,e33e0b73ac3d9e03775275f4096cac431bf4146f02f161e3eea7917782ee952e
+ultra,107,a wizard holding a blackberry,person-mage,holding,blackberry,paper,Offset right,5665,0/0/96/64,38c1e9c8bad226eafc33ac69038229387ef22c11a7ee55904d60bc69ff49e77f
+ultra,107,a wizard,person-mage,solo,,paper,Offset right,5421,0/0/96/64,9e5526622a860b6d6631081407f72bb9d3ffec07b9cfcfb017636433d93b1ab0
+ultra,107,a blackberry,blackberry,solo,,paper,Offset right,6056,0/0/96/64,42479b54346188b252cab100b10271d82625026c9dd98e7aef12e0888e29128e
+ultra,0,a wizard eating a blackberry,person-mage,eating,blackberry,kitchen,Fixed,0,,8c84e5c1adaf633d7e8aaad5cb04da7c2c431dfe9fd587d2b13ec328fd66a6f9
+ultra,0,a wizard eating an apple,person-mage,eating,red-apple,kitchen,Fixed,293,38/34/57/53,9c92ea776e54e780627e86c81b85c1a241f9a2ee60e63e7b7452f84d574e18ce
+ultra,0,a wizard eating blackberries,person-mage,eating,blackberry,kitchen,Fixed,0,,8c84e5c1adaf633d7e8aaad5cb04da7c2c431dfe9fd587d2b13ec328fd66a6f9
+ultra,0,a wizard eating,person-mage,eating,pizza,kitchen,Fixed,257,39/34/56/53,b340169b41b7891c04020854e2d4d4190e745469c6a67bb617a4e8ef81e6821e
+ultra,0,a wizard a blackberry,person-mage,beside,blackberry,paper,Fixed,6031,0/0/96/64,c403c700ffa090debb65f885c3fd8e6968ca1dcc750affa47deecd7598cd6912
+ultra,0,a wizard holding a blackberry,person-mage,holding,blackberry,paper,Fixed,5665,0/0/96/64,2dd1eae15c44cece4d6c71269a3e22bf8907140fd8fb05a7b1ffeac0cd9872e1
+ultra,0,a wizard,person-mage,solo,,paper,Fixed,5421,0/0/96/64,8d10d996707ab12804fa1324e169799410651e84f40e54090bf77fcdf7e4ccd5
+ultra,0,a blackberry,blackberry,solo,,paper,Fixed,6056,0/0/96/64,e0b6468c816578a7c67fdb7fcf4252ed44c00b0f06a16ce85debf024c67301ba
+ultra,31,a wizard eating a blackberry,person-mage,eating,blackberry,kitchen,High left,0,,c366bddec7c1de15852b4037cf5d3e736d97b5a17325e9a69272fa1ec4f1cb0a
+ultra,31,a wizard eating an apple,person-mage,eating,red-apple,kitchen,High left,293,35/33/54/52,5f83697f2a9fc26c57577bb5a14b696b92ea5d2e0313d437ef8296d7c6eecca4
+ultra,31,a wizard eating blackberries,person-mage,eating,blackberry,kitchen,High left,0,,c366bddec7c1de15852b4037cf5d3e736d97b5a17325e9a69272fa1ec4f1cb0a
+ultra,31,a wizard eating,person-mage,eating,pizza,kitchen,High left,257,36/33/53/52,9b1fc67286aaff3cdfa7cc366edf1fced100ba3eecb203a98dfb2cd56b7e9852
+ultra,31,a wizard a blackberry,person-mage,beside,blackberry,paper,High left,6031,0/0/96/64,d06dd50a906189b44561b0f730e7365669e313748d3b515b88e87a0de6ba264b
+ultra,31,a wizard holding a blackberry,person-mage,holding,blackberry,paper,High left,5665,0/0/96/64,22d5cf8f310fc58bba2ccf8b2bfb7ec188151851d10a2acab668d2747f785318
+ultra,31,a wizard,person-mage,solo,,paper,High left,5421,0/0/96/64,dead9803a4382d2dc7f054a0afcd64891446b3e7c00cd61ee4fc4f18d4e97acc
+ultra,31,a blackberry,blackberry,solo,,paper,High left,6056,0/0/96/64,ac8eb529aa093b0f94df8d9703280499452734ee3214bd82bb613c860310a6e4
+candidate,107,a wizard eating a blackberry,person-mage,eating,blackberry,,8080,0,,61a9e24dc650192c8f1469a9c7828ff0d0f87ab948e364068e9a0b858954de7d
+candidate,107,a wizard eating an apple,person-mage,eating,red-apple,,8080,991,49/51/88/90,2b5fd84baf73eb2d014ce5f21025a2cf3d20f774a7dfefe4efb30e3397f2c6f1
+candidate,107,a wizard eating blackberries,person-mage,eating,blackberry,,8080,0,,61a9e24dc650192c8f1469a9c7828ff0d0f87ab948e364068e9a0b858954de7d
+candidate,107,a wizard eating,wizard,eating,noodles,,5199,21396,0/0/192/128,98bca75efca0d6425e05b747c284730cc3ea73ff3b49ab91dfd39e29d5f7528d
+candidate,107,a wizard a blackberry,person-mage,show ground,,,3909,21313,0/0/192/127,06c170a7d532dd54921b7e3336732e70dd99e46d6be734f34ab5be339ab3f3b3
+candidate,107,a wizard holding a blackberry,person-mage,holding,blackberry,,8135,19013,0/0/192/128,d2711500f03395bdd7b87093287c3ab8d1f28c5d72431d22580e6fffb5ecc59d
+candidate,107,a wizard,person-mage,show ground,,,3909,21313,0/0/192/127,06c170a7d532dd54921b7e3336732e70dd99e46d6be734f34ab5be339ab3f3b3
+candidate,107,a blackberry,blackberry,show table,,,4396,20233,0/0/192/127,4ad1d91f5695faf16200de7f10d5f6bfcfc6b3e92189775dad67500480c8c313
+candidate,0,a wizard eating a blackberry,person-mage,eating,blackberry,,8079,0,,bc2e044d29c7424c78a70f7c9f2c96b6dc5605b33bbf718827f733ab43749856
+candidate,0,a wizard eating an apple,person-mage,eating,red-apple,,8079,913,52/44/92/84,6f63865a79e752de9832c96d962dcd6e467bf7524ce18deafabf22796d80adbb
+candidate,0,a wizard eating blackberries,person-mage,eating,blackberry,,8079,0,,bc2e044d29c7424c78a70f7c9f2c96b6dc5605b33bbf718827f733ab43749856
+candidate,0,a wizard eating,wizard,eating,noodles,,5198,20232,0/0/192/128,093c27b23eda6be53f6adc89899e4ca8c6734c087809725ef8ea04cc4841ac02
+candidate,0,a wizard a blackberry,person-mage,show ground,,,3909,21346,0/0/192/127,07bce86f68bf77fd0e198201677a252231a336646adea1700045adcfed77151a
+candidate,0,a wizard holding a blackberry,person-mage,holding,blackberry,,8134,18270,0/0/192/128,2fb3a4d762fc349f9db1644e5bd0961ab9e33a900e5eb61d96a707fb8ca17a89
+candidate,0,a wizard,person-mage,show ground,,,3909,21346,0/0/192/127,07bce86f68bf77fd0e198201677a252231a336646adea1700045adcfed77151a
+candidate,0,a blackberry,blackberry,show table,,,4396,19439,0/0/192/127,7f72705e422d13fc1cb2c0c04f8c365d1eaa3c8d024ea9af83c50e988e74301c
+candidate,31,a wizard eating a blackberry,person-mage,eating,blackberry,,8080,0,,f8953fc1cc967d8a01caf9b2f01438e5984550e7da4029c902c01cbecbdf5f43
+candidate,31,a wizard eating an apple,person-mage,eating,red-apple,,8080,984,49/50/88/90,83d0d615b30b8b75dbf9bd95e6aa6080a5ba8e41cfaf5558961f6db9aa20e62a
+candidate,31,a wizard eating blackberries,person-mage,eating,blackberry,,8080,0,,f8953fc1cc967d8a01caf9b2f01438e5984550e7da4029c902c01cbecbdf5f43
+candidate,31,a wizard eating,wizard,eating,noodles,,5199,21043,0/0/192/128,4e6d2191446e19d9ef4d6c3588c4cb6f1e14a67cd60aad66e4ea6cb74f3f2fda
+candidate,31,a wizard a blackberry,person-mage,show ground,,,3909,21429,0/0/192/127,eafda904f273a64a616740381c99122d6511d7a8ca0680bc4e83c4dd8110c0e9
+candidate,31,a wizard holding a blackberry,person-mage,holding,blackberry,,8135,19228,0/0/192/128,1b62be8eac251cf8f019dd8cf6b27fc00b109057da554f3e4a2ca62a183c3aa5
+candidate,31,a wizard,person-mage,show ground,,,3909,21429,0/0/192/127,eafda904f273a64a616740381c99122d6511d7a8ca0680bc4e83c4dd8110c0e9
+candidate,31,a blackberry,blackberry,show table,,,4396,19335,0/0/192/127,c64731d101c227dfa8e481bba8cb3a1b79579b57e85b65c4e1a7428519078c9c

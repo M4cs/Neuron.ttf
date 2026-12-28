@@ -1,0 +1,27 @@
+{
+  "controls": {
+    "assignments": {
+      "prefix": "30fa3c57d5516070f25968fe2e0c799039fa06c6245252b397574f417103f0fc",
+      "suffix": "04849b9847de41ad961cf97d8aac8d06fad412c1c85c21630dd97d103910b50c"
+    },
+    "z": {
+      "prefix": "77d635635d6d6bf510c1afc1875155bbc44c5dc5595ae1c138c2fc9f9b77891f",
+      "suffix": "7e224782df309051f5691cb60a9d0ec379b48ea343b590fba6a1f5c80056aed1"
+    }
+  },
+  "earlierExactHeldPixels": 0,
+  "earlierExactNewTrainPixels": 0,
+  "extra": 8424,
+  "held": 936,
+  "heldAndNewTrain": 0,
+  "prior": 50000,
+  "semanticHits": {
+    "owl/driving": {
+      "caststudy": 64,
+      "joint50": 471,
+      "scenestudy": 0
+    }
+  },
+  "source": "4a144ee3c6bff4fe2969f2b9e8c7ae4792437d8876d373914f5f60720d772152",
+  "trainingRows": 58424
+}

@@ -1,0 +1,583 @@
+{
+  "left": "varfine · TTF",
+  "right": "varsage · TTF",
+  "panel": "1fd043cbca2bf7ad537254b6b60c57be4ef4240e0f53bcbd3f18d5f89baaeb8a",
+  "leftRun": "5ce9877b55a8ed2ef66dd66216eac9fc92b7c9f17b92da2dcb40d5298edaa969",
+  "rightRun": "3500c792e2ab0267c89415a6af8a998fdbb213478bab34962dfc41003c546041",
+  "results": {
+    "robot": {
+      "matchingControls": true,
+      "samePalette": true,
+      "sameSeedPixelChange": {
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "changeInCommonForeground": {
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "changeInCommonBackground": {
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "sameSeedFieldIoU": {
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "sameSeedEdgeF1": {
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "perSeedPixelChange": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "withinModelPairMeans": {
+        "actorIoU": [
+          0.74963,
+          0.74963
+        ],
+        "backgroundVisibleIoU": [
+          0.804293,
+          0.804293
+        ],
+        "centeredActorIoU": [
+          0.747651,
+          0.747651
+        ],
+        "visibleCounterfactualIoU": [
+          0.708067,
+          0.708067
+        ],
+        "actorEdgeF1": [
+          0.789272,
+          0.789272
+        ],
+        "worldEdgeF1": [
+          0.810842,
+          0.810842
+        ],
+        "fullEdgeF1": [
+          0.876991,
+          0.876991
+        ],
+        "natural": [
+          0.435986,
+          0.435986
+        ],
+        "fixedNoise": [
+          0.433563,
+          0.433563
+        ],
+        "noiseOnly": [
+          0.007682,
+          0.007682
+        ],
+        "actorOnly": [
+          0.346234,
+          0.346234
+        ],
+        "worldOnly": [
+          0.095683,
+          0.095683
+        ],
+        "emptyWorld": [
+          0.198934,
+          0.198934
+        ],
+        "lowerMaskIoU": [
+          0.763805,
+          0.763805
+        ],
+        "lowerEdgeF1": [
+          0.801543,
+          0.801543
+        ],
+        "upperMaskIoU": [
+          0.737322,
+          0.737322
+        ],
+        "upperEdgeF1": [
+          0.768103,
+          0.768103
+        ]
+      },
+      "sameSeedLowerBandIoU": {
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    "rabbit": {
+      "matchingControls": true,
+      "samePalette": true,
+      "sameSeedPixelChange": {
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "changeInCommonForeground": {
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "changeInCommonBackground": {
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "sameSeedFieldIoU": {
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "sameSeedEdgeF1": {
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "perSeedPixelChange": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "withinModelPairMeans": {
+        "actorIoU": [
+          0.75593,
+          0.75593
+        ],
+        "backgroundVisibleIoU": [
+          0.801766,
+          0.801766
+        ],
+        "centeredActorIoU": [
+          0.750121,
+          0.750121
+        ],
+        "visibleCounterfactualIoU": [
+          0.674902,
+          0.674902
+        ],
+        "actorEdgeF1": [
+          0.79215,
+          0.79215
+        ],
+        "worldEdgeF1": [
+          0.810842,
+          0.810842
+        ],
+        "fullEdgeF1": [
+          0.876885,
+          0.876885
+        ],
+        "natural": [
+          0.448732,
+          0.448732
+        ],
+        "fixedNoise": [
+          0.446469,
+          0.446469
+        ],
+        "noiseOnly": [
+          0.009146,
+          0.009146
+        ],
+        "actorOnly": [
+          0.362101,
+          0.362101
+        ],
+        "worldOnly": [
+          0.098409,
+          0.098409
+        ],
+        "emptyWorld": [
+          0.198934,
+          0.198934
+        ],
+        "lowerMaskIoU": [
+          0.769,
+          0.769
+        ],
+        "lowerEdgeF1": [
+          0.804527,
+          0.804527
+        ],
+        "upperMaskIoU": [
+          0.745917,
+          0.745917
+        ],
+        "upperEdgeF1": [
+          0.773413,
+          0.773413
+        ]
+      },
+      "sameSeedLowerBandIoU": {
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    "fox": {
+      "matchingControls": true,
+      "samePalette": true,
+      "sameSeedPixelChange": {
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "changeInCommonForeground": {
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "changeInCommonBackground": {
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "sameSeedFieldIoU": {
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "sameSeedEdgeF1": {
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "perSeedPixelChange": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "withinModelPairMeans": {
+        "actorIoU": [
+          0.620065,
+          0.620065
+        ],
+        "backgroundVisibleIoU": [
+          0.849502,
+          0.849502
+        ],
+        "centeredActorIoU": [
+          0.63083,
+          0.63083
+        ],
+        "visibleCounterfactualIoU": [
+          0.577395,
+          0.577395
+        ],
+        "actorEdgeF1": [
+          0.707144,
+          0.707144
+        ],
+        "worldEdgeF1": [
+          0.863109,
+          0.863109
+        ],
+        "fullEdgeF1": [
+          0.859295,
+          0.859295
+        ],
+        "natural": [
+          0.367689,
+          0.367689
+        ],
+        "fixedNoise": [
+          0.361518,
+          0.361518
+        ],
+        "noiseOnly": [
+          0.014599,
+          0.014599
+        ],
+        "actorOnly": [
+          0.228798,
+          0.228798
+        ],
+        "worldOnly": [
+          0.146891,
+          0.146891
+        ],
+        "emptyWorld": [
+          0.211833,
+          0.211833
+        ]
+      }
+    },
+    "toad": {
+      "matchingControls": true,
+      "samePalette": true,
+      "sameSeedPixelChange": {
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "changeInCommonForeground": {
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "changeInCommonBackground": {
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "sameSeedFieldIoU": {
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "sameSeedEdgeF1": {
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "perSeedPixelChange": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "withinModelPairMeans": {
+        "actorIoU": [
+          0.861479,
+          0.861479
+        ],
+        "backgroundVisibleIoU": [
+          0.865784,
+          0.865784
+        ],
+        "centeredActorIoU": [
+          0.84907,
+          0.84907
+        ],
+        "visibleCounterfactualIoU": [
+          0.786831,
+          0.786831
+        ],
+        "actorEdgeF1": [
+          0.832544,
+          0.832544
+        ],
+        "worldEdgeF1": [
+          0.838703,
+          0.838703
+        ],
+        "fullEdgeF1": [
+          0.876071,
+          0.876071
+        ],
+        "natural": [
+          0.486963,
+          0.486963
+        ],
+        "fixedNoise": [
+          0.483829,
+          0.483829
+        ],
+        "noiseOnly": [
+          0.008797,
+          0.008797
+        ],
+        "actorOnly": [
+          0.350184,
+          0.350184
+        ],
+        "worldOnly": [
+          0.156718,
+          0.156718
+        ],
+        "emptyWorld": [
+          0.311829,
+          0.311829
+        ]
+      }
+    },
+    "cat": {
+      "matchingControls": true,
+      "samePalette": true,
+      "sameSeedPixelChange": {
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "changeInCommonForeground": {
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "changeInCommonBackground": {
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "sameSeedFieldIoU": {
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "sameSeedEdgeF1": {
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "perSeedPixelChange": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "withinModelPairMeans": {
+        "actorIoU": [
+          0.727685,
+          0.727685
+        ],
+        "backgroundVisibleIoU": [
+          0.758316,
+          0.758316
+        ],
+        "centeredActorIoU": [
+          0.693383,
+          0.693383
+        ],
+        "visibleCounterfactualIoU": [
+          0.68721,
+          0.68721
+        ],
+        "actorEdgeF1": [
+          0.732248,
+          0.732248
+        ],
+        "worldEdgeF1": [
+          0.795674,
+          0.795674
+        ],
+        "fullEdgeF1": [
+          0.829899,
+          0.829899
+        ],
+        "natural": [
+          0.449581,
+          0.449581
+        ],
+        "fixedNoise": [
+          0.44657,
+          0.44657
+        ],
+        "noiseOnly": [
+          0.007661,
+          0.007661
+        ],
+        "actorOnly": [
+          0.374679,
+          0.374679
+        ],
+        "worldOnly": [
+          0.078878,
+          0.078878
+        ],
+        "emptyWorld": [
+          0.204468,
+          0.204468
+        ]
+      }
+    }
+  }
+}

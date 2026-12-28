@@ -25,7 +25,8 @@ class Model(Sampler):
         self.mask=p['K']
         self.w,self.h=p['w'],p['h']
         self.n=self.w*self.h
-        assert (self.w,self.h)==(48,32)
+        assert (self.w,self.h) in [(48,32),(96,64)]
+        self.side=192//self.w;self.area=self.side**2
         self.steps=c['steps']
         self.alphabet='ABCDEFGHIJKLMNOPQRSTUVWXYZ234567'
         assert c['shape']==[p['R'],81,32] and c['bins']==32
@@ -36,17 +37,17 @@ class Model(Sampler):
         self.spatial=None
         self.g=p['composition']
         self.parse=Parse(self.g)
-        self.actors=array(folder,'actors.u16',(p['A'],32,48))
-        self.worlds=array(folder,'worlds.u16',(p['W'],32,48))
+        self.actors=array(folder,'actors.u16',(p['A'],self.h,self.w))
+        self.worlds=array(folder,'worlds.u16',(p['W'],self.h,self.w))
         self.pool=None
         if 'boundaryRows' in p:
             self.pool=array(folder,'route.u16',(p['R'],))
             self.fusion=array(folder,'fusion.u16',(p['boundaryRows'],p['mix']))
             assert self.sources['route.u16']==p['route']
         else:self.fusion=array(folder,'fusion.u16',(p['R'],p['mix']+1))[:,1:]
-        self.book=array(folder,'decoder.u8',(self.mask,16),dtype='u1')
+        self.book=array(folder,'decoder.u8',(self.mask,self.area),dtype='u1')
         if 'decoder' in p:assert self.sources['decoder.u8']==p['decoder']
-        self.decoder=np.vstack([self.book,np.full((1,16),16,np.uint8)])
+        self.decoder=np.vstack([self.book,np.full((1,self.area),16,np.uint8)])
         self.palette=np.asarray(get((folder if (folder/'codec.json').exists() else BASE)/'codec.json')['palette'],np.uint8)
         assert len(self.palette)==16
         self.independent=False
@@ -59,7 +60,9 @@ class Model(Sampler):
             if candidate['grammar']['routing']==self.g['routing']:
                 self.plan=candidate
         self.boundary=None
-        if (folder/'factors.npz').exists():
+        if p.get('dense'):
+            with np.load(folder/'factors.npz') as f:self.boundary=np.repeat(f['masks'],16,0).astype(float)
+        elif (folder/'factors.npz').exists():
             with np.load(folder/'factors.npz') as f:
                 v=f['mixedCenters'].astype(np.float64).reshape(p['mix'],16,17)**2
             self.boundary=1.-v[:,:,16]/np.maximum(v.sum(-1),1e-12)
@@ -95,10 +98,10 @@ class Model(Sampler):
         # centroid's normalized background weight as in hdproject.factor.
         fg=self.actors[actor]
         n=self.prior['R']
-        a=np.repeat((fg<n)[...,None],16,-1).astype(float)
+        a=np.repeat((fg<n)[...,None],self.area,-1).astype(float)
         mixed=fg>n
         a[mixed]=self.boundary[fg[mixed]-n-1] if self.boundary is not None else .5
-        a=a.reshape(32,48,4,4).transpose(0,2,1,3).reshape(128,192)
+        a=a.reshape(self.h,self.w,self.side,self.side).transpose(0,2,1,3).reshape(128,192)
         return np.rint(np.clip(255*a,0,255)).astype('u1')
     def metadata(self,id_a,id_b):
         route=dict(actorRow=id_a,worldRow=id_b)
@@ -128,13 +131,20 @@ def run_model(folder,out,native=False):
     frozen=freeze();tapes=frozen['tapes']
     out.mkdir(exist_ok=True,parents=True)
     model=Model(folder,native)
+    if model.n!=1536:
+        full=[model.text('x',j)[2:-1] for j in SEEDS]
+        assert all(t.startswith(a) for a,t in zip(tapes,full))
+        tapes=full
     route=model.g['routing']
     record=dict(panel=digest((HERE/'panel.json').read_bytes()),directory=folder.name,sourceHashes=model.sources,
         render='numerical and native TTF verified' if native else 'numerical only',nativeFrames=0,
         steps=model.steps,codes=model.mask,conditions=model.prior['R'],slots=route['slots'],worlds=route['worlds'],
-        poseControls='Direct routing uses the first character. The remaining 3072 characters select update times and draws.',
+        poseControls=f'Direct routing uses the first character. The remaining {model.n*2} characters select update times and draws.',
         alpha='mixed centroids and foreground field' if model.boundary is not None else 'coarse binary tile support',
         prompts={})
+    if model.n!=1536:
+        record.update(extendedTapes=tapes,alpha='learned foreground mask occupancy',
+            tapeProtocol='Each larger grid uses its original seed, same header, extended uniform tape.')
     for q in frozen['prompts']:
         caption=q['prompt'];key=q['name']
         i,j=model.parse(caption)

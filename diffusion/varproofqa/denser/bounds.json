@@ -1,0 +1,2237 @@
+{
+  "T100": {
+    "cases": [
+      {
+        "prompt": "a wizard eating a blackberry",
+        "selectors": [
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 2.018229,
+            "guaranteedLockedColorsPct": 8.085124,
+            "guaranteedLockedObjectPct": 20.348837,
+            "maxMeanRgbBound": 173.885417,
+            "pairPixelDifferenceUpperPct": 91.914876,
+            "strongBlockUpperCount": 363,
+            "strongBlockUpperPct": 94.53125,
+            "witnessedStrongBlockPct": 4.6875,
+            "witnessedVariablePct": 62.780762
+          }
+        ]
+      },
+      {
+        "prompt": "a cat throwing a ball",
+        "selectors": [
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 9.863281,
+            "guaranteedLockedColorsPct": 17.667643,
+            "guaranteedLockedObjectPct": 6.839623,
+            "maxMeanRgbBound": 180.635417,
+            "pairPixelDifferenceUpperPct": 82.332357,
+            "strongBlockUpperCount": 346,
+            "strongBlockUpperPct": 90.104167,
+            "witnessedStrongBlockPct": 1.5625,
+            "witnessedVariablePct": 46.130371
+          }
+        ]
+      },
+      {
+        "prompt": "a red panda holding a guitar",
+        "selectors": [
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 7.991536,
+            "guaranteedLockedColorsPct": 16.719564,
+            "guaranteedLockedObjectPct": 12.715517,
+            "maxMeanRgbBound": 170.333333,
+            "pairPixelDifferenceUpperPct": 83.280436,
+            "strongBlockUpperCount": 353,
+            "strongBlockUpperPct": 91.927083,
+            "witnessedStrongBlockPct": 1.041667,
+            "witnessedVariablePct": 47.941081
+          }
+        ]
+      },
+      {
+        "prompt": "a pelican riding a bicycle in a rainbow valley",
+        "selectors": [
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 6.315104,
+            "guaranteedLockedColorsPct": 16.845703,
+            "maxMeanRgbBound": 170.0,
+            "pairPixelDifferenceUpperPct": 83.154297,
+            "strongBlockUpperCount": 370,
+            "strongBlockUpperPct": 96.354167,
+            "witnessedStrongBlockPct": 1.5625,
+            "witnessedVariablePct": 49.731445
+          }
+        ]
+      },
+      {
+        "prompt": "a robot riding a motorcycle in the mountains",
+        "selectors": [
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 6.754557,
+            "guaranteedLockedColorsPct": 18.436686,
+            "maxMeanRgbBound": 205.333333,
+            "pairPixelDifferenceUpperPct": 81.563314,
+            "strongBlockUpperCount": 338,
+            "strongBlockUpperPct": 88.020833,
+            "witnessedStrongBlockPct": 2.864583,
+            "witnessedVariablePct": 49.816895
+          }
+        ]
+      },
+      {
+        "prompt": "a fox fishing beside a city canal at dawn",
+        "selectors": [
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 1.855469,
+            "guaranteedLockedColorsPct": 6.030273,
+            "maxMeanRgbBound": 205.333333,
+            "pairPixelDifferenceUpperPct": 93.969727,
+            "strongBlockUpperCount": 381,
+            "strongBlockUpperPct": 99.21875,
+            "witnessedStrongBlockPct": 11.197917,
+            "witnessedVariablePct": 61.169434
+          }
+        ]
+      },
+      {
+        "prompt": "an owl driving a car in a city",
+        "selectors": [
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 4.817708,
+            "guaranteedLockedColorsPct": 14.758301,
+            "maxMeanRgbBound": 205.333333,
+            "pairPixelDifferenceUpperPct": 85.241699,
+            "strongBlockUpperCount": 340,
+            "strongBlockUpperPct": 88.541667,
+            "witnessedStrongBlockPct": 5.46875,
+            "witnessedVariablePct": 52.478027
+          }
+        ]
+      },
+      {
+        "prompt": "a raccoon running in a forest",
+        "selectors": [
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 19.010417,
+            "guaranteedLockedColorsPct": 34.562174,
+            "maxMeanRgbBound": 167.020833,
+            "pairPixelDifferenceUpperPct": 65.437826,
+            "strongBlockUpperCount": 280,
+            "strongBlockUpperPct": 72.916667,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 32.946777
+          }
+        ]
+      },
+      {
+        "prompt": "a spaceship approaching a planet",
+        "selectors": [
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 73.372396,
+            "guaranteedLockedColorsPct": 78.53597,
+            "maxMeanRgbBound": 188.5,
+            "pairPixelDifferenceUpperPct": 21.46403,
+            "strongBlockUpperCount": 104,
+            "strongBlockUpperPct": 27.083333,
+            "witnessedStrongBlockPct": 0.520833,
+            "witnessedVariablePct": 12.357585
+          }
+        ]
+      }
+    ],
+    "groups": {
+      "all": {
+        "allSelectors": {
+          "closureRounds": 8.0,
+          "guaranteedLockedCodesPct": 14.666522,
+          "guaranteedLockedColorsPct": 23.515715,
+          "maxMeanRgbBound": 185.152778,
+          "minimumLockedPct": 6.030273,
+          "pairPixelDifferenceUpperPct": 76.484285,
+          "strongBlockUpperCount": 319.444444,
+          "strongBlockUpperPct": 83.188657,
+          "witnessedStrongBlockPct": 3.211806,
+          "witnessedVariablePct": 46.150264
+        },
+        "zero": {
+          "closureRounds": 8.0,
+          "guaranteedLockedCodesPct": 14.666522,
+          "guaranteedLockedColorsPct": 23.515715,
+          "maxMeanRgbBound": 185.152778,
+          "minimumLockedPct": 6.030273,
+          "pairPixelDifferenceUpperPct": 76.484285,
+          "strongBlockUpperCount": 319.444444,
+          "strongBlockUpperPct": 83.188657,
+          "witnessedStrongBlockPct": 3.211806,
+          "witnessedVariablePct": 46.150264
+        }
+      },
+      "handling": {
+        "allSelectors": {
+          "closureRounds": 8.0,
+          "guaranteedLockedCodesPct": 6.624349,
+          "guaranteedLockedColorsPct": 14.157444,
+          "guaranteedLockedObjectPct": 13.301326,
+          "maxMeanRgbBound": 174.951389,
+          "minimumLockedPct": 8.085124,
+          "pairPixelDifferenceUpperPct": 85.842556,
+          "strongBlockUpperCount": 354.0,
+          "strongBlockUpperPct": 92.1875,
+          "witnessedStrongBlockPct": 2.430556,
+          "witnessedVariablePct": 52.284071
+        },
+        "zero": {
+          "closureRounds": 8.0,
+          "guaranteedLockedCodesPct": 6.624349,
+          "guaranteedLockedColorsPct": 14.157444,
+          "guaranteedLockedObjectPct": 13.301326,
+          "maxMeanRgbBound": 174.951389,
+          "minimumLockedPct": 8.085124,
+          "pairPixelDifferenceUpperPct": 85.842556,
+          "strongBlockUpperCount": 354.0,
+          "strongBlockUpperPct": 92.1875,
+          "witnessedStrongBlockPct": 2.430556,
+          "witnessedVariablePct": 52.284071
+        }
+      },
+      "legacy": {
+        "allSelectors": {
+          "closureRounds": 8.0,
+          "guaranteedLockedCodesPct": 18.687609,
+          "guaranteedLockedColorsPct": 28.194851,
+          "maxMeanRgbBound": 190.253472,
+          "minimumLockedPct": 6.030273,
+          "pairPixelDifferenceUpperPct": 71.805149,
+          "strongBlockUpperCount": 302.166667,
+          "strongBlockUpperPct": 78.689236,
+          "witnessedStrongBlockPct": 3.602431,
+          "witnessedVariablePct": 43.08336
+        },
+        "zero": {
+          "closureRounds": 8.0,
+          "guaranteedLockedCodesPct": 18.687609,
+          "guaranteedLockedColorsPct": 28.194851,
+          "maxMeanRgbBound": 190.253472,
+          "minimumLockedPct": 6.030273,
+          "pairPixelDifferenceUpperPct": 71.805149,
+          "strongBlockUpperCount": 302.166667,
+          "strongBlockUpperPct": 78.689236,
+          "witnessedStrongBlockPct": 3.602431,
+          "witnessedVariablePct": 43.08336
+        }
+      }
+    },
+    "headers": 1,
+    "tableSHA": "338940af2d378384d295d938944b1ccacb1c89dd138d583c9071e013ba79c092"
+  },
+  "base": {
+    "cases": [
+      {
+        "prompt": "a wizard eating a blackberry",
+        "selectors": [
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 78.434245,
+            "guaranteedLockedColorsPct": 82.963053,
+            "guaranteedLockedObjectPct": 89.418605,
+            "maxMeanRgbBound": 105.333333,
+            "pairPixelDifferenceUpperPct": 17.036947,
+            "strongBlockUpperCount": 90,
+            "strongBlockUpperPct": 23.4375,
+            "witnessedStrongBlockPct": 1.302083,
+            "witnessedVariablePct": 5.342611
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 78.678385,
+            "guaranteedLockedColorsPct": 83.357747,
+            "guaranteedLockedObjectPct": 88.755459,
+            "maxMeanRgbBound": 105.333333,
+            "pairPixelDifferenceUpperPct": 16.642253,
+            "strongBlockUpperCount": 87,
+            "strongBlockUpperPct": 22.65625,
+            "witnessedStrongBlockPct": 1.302083,
+            "witnessedVariablePct": 5.045573
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 78.629557,
+            "guaranteedLockedColorsPct": 83.276367,
+            "guaranteedLockedObjectPct": 91.304348,
+            "maxMeanRgbBound": 105.635417,
+            "pairPixelDifferenceUpperPct": 16.723633,
+            "strongBlockUpperCount": 87,
+            "strongBlockUpperPct": 22.65625,
+            "witnessedStrongBlockPct": 1.5625,
+            "witnessedVariablePct": 5.34668
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 78.027344,
+            "guaranteedLockedColorsPct": 82.446289,
+            "guaranteedLockedObjectPct": 88.995215,
+            "maxMeanRgbBound": 105.635417,
+            "pairPixelDifferenceUpperPct": 17.553711,
+            "strongBlockUpperCount": 90,
+            "strongBlockUpperPct": 23.4375,
+            "witnessedStrongBlockPct": 1.302083,
+            "witnessedVariablePct": 5.183919
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 78.238932,
+            "guaranteedLockedColorsPct": 82.995605,
+            "guaranteedLockedObjectPct": 89.449541,
+            "maxMeanRgbBound": 105.635417,
+            "pairPixelDifferenceUpperPct": 17.004395,
+            "strongBlockUpperCount": 89,
+            "strongBlockUpperPct": 23.177083,
+            "witnessedStrongBlockPct": 1.302083,
+            "witnessedVariablePct": 5.379232
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 78.434245,
+            "guaranteedLockedColorsPct": 82.963053,
+            "guaranteedLockedObjectPct": 89.418605,
+            "maxMeanRgbBound": 105.333333,
+            "pairPixelDifferenceUpperPct": 17.036947,
+            "strongBlockUpperCount": 90,
+            "strongBlockUpperPct": 23.4375,
+            "witnessedStrongBlockPct": 1.302083,
+            "witnessedVariablePct": 5.342611
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 78.678385,
+            "guaranteedLockedColorsPct": 83.357747,
+            "guaranteedLockedObjectPct": 88.755459,
+            "maxMeanRgbBound": 105.333333,
+            "pairPixelDifferenceUpperPct": 16.642253,
+            "strongBlockUpperCount": 87,
+            "strongBlockUpperPct": 22.65625,
+            "witnessedStrongBlockPct": 1.302083,
+            "witnessedVariablePct": 5.045573
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 78.629557,
+            "guaranteedLockedColorsPct": 83.276367,
+            "guaranteedLockedObjectPct": 91.304348,
+            "maxMeanRgbBound": 105.635417,
+            "pairPixelDifferenceUpperPct": 16.723633,
+            "strongBlockUpperCount": 87,
+            "strongBlockUpperPct": 22.65625,
+            "witnessedStrongBlockPct": 1.5625,
+            "witnessedVariablePct": 5.34668
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 78.027344,
+            "guaranteedLockedColorsPct": 82.446289,
+            "guaranteedLockedObjectPct": 88.995215,
+            "maxMeanRgbBound": 105.635417,
+            "pairPixelDifferenceUpperPct": 17.553711,
+            "strongBlockUpperCount": 90,
+            "strongBlockUpperPct": 23.4375,
+            "witnessedStrongBlockPct": 1.302083,
+            "witnessedVariablePct": 5.183919
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 78.238932,
+            "guaranteedLockedColorsPct": 82.995605,
+            "guaranteedLockedObjectPct": 89.449541,
+            "maxMeanRgbBound": 105.635417,
+            "pairPixelDifferenceUpperPct": 17.004395,
+            "strongBlockUpperCount": 89,
+            "strongBlockUpperPct": 23.177083,
+            "witnessedStrongBlockPct": 1.302083,
+            "witnessedVariablePct": 5.379232
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 79.492188,
+            "guaranteedLockedColorsPct": 84.346517,
+            "guaranteedLockedObjectPct": 91.627907,
+            "maxMeanRgbBound": 108.75,
+            "pairPixelDifferenceUpperPct": 15.653483,
+            "strongBlockUpperCount": 83,
+            "strongBlockUpperPct": 21.614583,
+            "witnessedStrongBlockPct": 0.78125,
+            "witnessedVariablePct": 4.882812
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 79.101562,
+            "guaranteedLockedColorsPct": 84.012858,
+            "guaranteedLockedObjectPct": 88.864629,
+            "maxMeanRgbBound": 108.75,
+            "pairPixelDifferenceUpperPct": 15.987142,
+            "strongBlockUpperCount": 85,
+            "strongBlockUpperPct": 22.135417,
+            "witnessedStrongBlockPct": 0.78125,
+            "witnessedVariablePct": 4.630534
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 79.475911,
+            "guaranteedLockedColorsPct": 84.41569,
+            "guaranteedLockedObjectPct": 91.78744,
+            "maxMeanRgbBound": 108.75,
+            "pairPixelDifferenceUpperPct": 15.58431,
+            "strongBlockUpperCount": 80,
+            "strongBlockUpperPct": 20.833333,
+            "witnessedStrongBlockPct": 0.78125,
+            "witnessedVariablePct": 4.829915
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 78.792318,
+            "guaranteedLockedColorsPct": 83.671061,
+            "guaranteedLockedObjectPct": 89.832536,
+            "maxMeanRgbBound": 108.75,
+            "pairPixelDifferenceUpperPct": 16.328939,
+            "strongBlockUpperCount": 86,
+            "strongBlockUpperPct": 22.395833,
+            "witnessedStrongBlockPct": 0.78125,
+            "witnessedVariablePct": 4.671224
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 79.345703,
+            "guaranteedLockedColorsPct": 84.444173,
+            "guaranteedLockedObjectPct": 89.793578,
+            "maxMeanRgbBound": 108.75,
+            "pairPixelDifferenceUpperPct": 15.555827,
+            "strongBlockUpperCount": 81,
+            "strongBlockUpperPct": 21.09375,
+            "witnessedStrongBlockPct": 0.78125,
+            "witnessedVariablePct": 4.801432
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 79.492188,
+            "guaranteedLockedColorsPct": 84.346517,
+            "guaranteedLockedObjectPct": 91.627907,
+            "maxMeanRgbBound": 108.75,
+            "pairPixelDifferenceUpperPct": 15.653483,
+            "strongBlockUpperCount": 83,
+            "strongBlockUpperPct": 21.614583,
+            "witnessedStrongBlockPct": 0.78125,
+            "witnessedVariablePct": 4.882812
+          }
+        ]
+      },
+      {
+        "prompt": "a cat throwing a ball",
+        "selectors": [
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 84.570312,
+            "guaranteedLockedColorsPct": 89.603678,
+            "guaranteedLockedObjectPct": 60.062893,
+            "maxMeanRgbBound": 96.822917,
+            "pairPixelDifferenceUpperPct": 10.396322,
+            "strongBlockUpperCount": 39,
+            "strongBlockUpperPct": 10.15625,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.263346
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 85.270182,
+            "guaranteedLockedColorsPct": 90.144857,
+            "guaranteedLockedObjectPct": 60.455975,
+            "maxMeanRgbBound": 95.9375,
+            "pairPixelDifferenceUpperPct": 9.855143,
+            "strongBlockUpperCount": 36,
+            "strongBlockUpperPct": 9.375,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.133138
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 84.733073,
+            "guaranteedLockedColorsPct": 89.697266,
+            "guaranteedLockedObjectPct": 62.421384,
+            "maxMeanRgbBound": 95.9375,
+            "pairPixelDifferenceUpperPct": 10.302734,
+            "strongBlockUpperCount": 38,
+            "strongBlockUpperPct": 9.895833,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.259277
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 85.091146,
+            "guaranteedLockedColorsPct": 89.96582,
+            "guaranteedLockedObjectPct": 61.63522,
+            "maxMeanRgbBound": 95.9375,
+            "pairPixelDifferenceUpperPct": 10.03418,
+            "strongBlockUpperCount": 35,
+            "strongBlockUpperPct": 9.114583,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.141276
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 85.432943,
+            "guaranteedLockedColorsPct": 90.421549,
+            "guaranteedLockedObjectPct": 62.421384,
+            "maxMeanRgbBound": 95.9375,
+            "pairPixelDifferenceUpperPct": 9.578451,
+            "strongBlockUpperCount": 38,
+            "strongBlockUpperPct": 9.895833,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.308105
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 84.570312,
+            "guaranteedLockedColorsPct": 89.603678,
+            "guaranteedLockedObjectPct": 60.062893,
+            "maxMeanRgbBound": 96.822917,
+            "pairPixelDifferenceUpperPct": 10.396322,
+            "strongBlockUpperCount": 39,
+            "strongBlockUpperPct": 10.15625,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.263346
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 85.270182,
+            "guaranteedLockedColorsPct": 90.144857,
+            "guaranteedLockedObjectPct": 60.455975,
+            "maxMeanRgbBound": 95.9375,
+            "pairPixelDifferenceUpperPct": 9.855143,
+            "strongBlockUpperCount": 36,
+            "strongBlockUpperPct": 9.375,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.133138
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 84.733073,
+            "guaranteedLockedColorsPct": 89.697266,
+            "guaranteedLockedObjectPct": 62.421384,
+            "maxMeanRgbBound": 95.9375,
+            "pairPixelDifferenceUpperPct": 10.302734,
+            "strongBlockUpperCount": 38,
+            "strongBlockUpperPct": 9.895833,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.259277
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 85.091146,
+            "guaranteedLockedColorsPct": 89.96582,
+            "guaranteedLockedObjectPct": 61.63522,
+            "maxMeanRgbBound": 95.9375,
+            "pairPixelDifferenceUpperPct": 10.03418,
+            "strongBlockUpperCount": 35,
+            "strongBlockUpperPct": 9.114583,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.141276
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 85.432943,
+            "guaranteedLockedColorsPct": 90.421549,
+            "guaranteedLockedObjectPct": 62.421384,
+            "maxMeanRgbBound": 95.9375,
+            "pairPixelDifferenceUpperPct": 9.578451,
+            "strongBlockUpperCount": 38,
+            "strongBlockUpperPct": 9.895833,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.308105
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 83.43099,
+            "guaranteedLockedColorsPct": 89.0625,
+            "guaranteedLockedObjectPct": 61.320755,
+            "maxMeanRgbBound": 96.822917,
+            "pairPixelDifferenceUpperPct": 10.9375,
+            "strongBlockUpperCount": 40,
+            "strongBlockUpperPct": 10.416667,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.61735
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 84.619141,
+            "guaranteedLockedColorsPct": 89.961751,
+            "guaranteedLockedObjectPct": 61.713836,
+            "maxMeanRgbBound": 87.942708,
+            "pairPixelDifferenceUpperPct": 10.038249,
+            "strongBlockUpperCount": 33,
+            "strongBlockUpperPct": 8.59375,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.234863
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 83.51237,
+            "guaranteedLockedColorsPct": 89.090983,
+            "guaranteedLockedObjectPct": 62.735849,
+            "maxMeanRgbBound": 87.942708,
+            "pairPixelDifferenceUpperPct": 10.909017,
+            "strongBlockUpperCount": 35,
+            "strongBlockUpperPct": 9.114583,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.515625
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 83.67513,
+            "guaranteedLockedColorsPct": 89.27002,
+            "guaranteedLockedObjectPct": 62.657233,
+            "maxMeanRgbBound": 87.942708,
+            "pairPixelDifferenceUpperPct": 10.72998,
+            "strongBlockUpperCount": 33,
+            "strongBlockUpperPct": 8.59375,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.426107
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 84.847005,
+            "guaranteedLockedColorsPct": 90.29541,
+            "guaranteedLockedObjectPct": 61.320755,
+            "maxMeanRgbBound": 64.291667,
+            "pairPixelDifferenceUpperPct": 9.70459,
+            "strongBlockUpperCount": 35,
+            "strongBlockUpperPct": 9.114583,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.401693
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 83.43099,
+            "guaranteedLockedColorsPct": 89.0625,
+            "guaranteedLockedObjectPct": 61.320755,
+            "maxMeanRgbBound": 96.822917,
+            "pairPixelDifferenceUpperPct": 10.9375,
+            "strongBlockUpperCount": 40,
+            "strongBlockUpperPct": 10.416667,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.61735
+          }
+        ]
+      },
+      {
+        "prompt": "a red panda holding a guitar",
+        "selectors": [
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 85.579427,
+            "guaranteedLockedColorsPct": 90.29541,
+            "guaranteedLockedObjectPct": 63.146552,
+            "maxMeanRgbBound": 95.9375,
+            "pairPixelDifferenceUpperPct": 9.70459,
+            "strongBlockUpperCount": 40,
+            "strongBlockUpperPct": 10.416667,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 2.994792
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 85.498047,
+            "guaranteedLockedColorsPct": 90.327962,
+            "guaranteedLockedObjectPct": 60.736196,
+            "maxMeanRgbBound": 95.9375,
+            "pairPixelDifferenceUpperPct": 9.672038,
+            "strongBlockUpperCount": 40,
+            "strongBlockUpperPct": 10.416667,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 2.986654
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 85.123698,
+            "guaranteedLockedColorsPct": 90.002441,
+            "guaranteedLockedObjectPct": 59.051724,
+            "maxMeanRgbBound": 95.9375,
+            "pairPixelDifferenceUpperPct": 9.997559,
+            "strongBlockUpperCount": 41,
+            "strongBlockUpperPct": 10.677083,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.080241
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 85.31901,
+            "guaranteedLockedColorsPct": 90.014648,
+            "guaranteedLockedObjectPct": 57.627119,
+            "maxMeanRgbBound": 95.9375,
+            "pairPixelDifferenceUpperPct": 9.985352,
+            "strongBlockUpperCount": 42,
+            "strongBlockUpperPct": 10.9375,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.059896
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 85.986328,
+            "guaranteedLockedColorsPct": 90.677897,
+            "guaranteedLockedObjectPct": 63.198758,
+            "maxMeanRgbBound": 95.9375,
+            "pairPixelDifferenceUpperPct": 9.322103,
+            "strongBlockUpperCount": 35,
+            "strongBlockUpperPct": 9.114583,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 2.872721
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 85.579427,
+            "guaranteedLockedColorsPct": 90.29541,
+            "guaranteedLockedObjectPct": 63.146552,
+            "maxMeanRgbBound": 95.9375,
+            "pairPixelDifferenceUpperPct": 9.70459,
+            "strongBlockUpperCount": 40,
+            "strongBlockUpperPct": 10.416667,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 2.994792
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 85.498047,
+            "guaranteedLockedColorsPct": 90.327962,
+            "guaranteedLockedObjectPct": 60.736196,
+            "maxMeanRgbBound": 95.9375,
+            "pairPixelDifferenceUpperPct": 9.672038,
+            "strongBlockUpperCount": 40,
+            "strongBlockUpperPct": 10.416667,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 2.986654
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 85.123698,
+            "guaranteedLockedColorsPct": 90.002441,
+            "guaranteedLockedObjectPct": 59.051724,
+            "maxMeanRgbBound": 95.9375,
+            "pairPixelDifferenceUpperPct": 9.997559,
+            "strongBlockUpperCount": 41,
+            "strongBlockUpperPct": 10.677083,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.080241
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 85.31901,
+            "guaranteedLockedColorsPct": 90.014648,
+            "guaranteedLockedObjectPct": 57.627119,
+            "maxMeanRgbBound": 95.9375,
+            "pairPixelDifferenceUpperPct": 9.985352,
+            "strongBlockUpperCount": 42,
+            "strongBlockUpperPct": 10.9375,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.059896
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 85.986328,
+            "guaranteedLockedColorsPct": 90.677897,
+            "guaranteedLockedObjectPct": 63.198758,
+            "maxMeanRgbBound": 95.9375,
+            "pairPixelDifferenceUpperPct": 9.322103,
+            "strongBlockUpperCount": 35,
+            "strongBlockUpperPct": 9.114583,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 2.872721
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 84.960938,
+            "guaranteedLockedColorsPct": 90.234375,
+            "guaranteedLockedObjectPct": 61.853448,
+            "maxMeanRgbBound": 87.942708,
+            "pairPixelDifferenceUpperPct": 9.765625,
+            "strongBlockUpperCount": 32,
+            "strongBlockUpperPct": 8.333333,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.120931
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 84.602865,
+            "guaranteedLockedColorsPct": 90.055339,
+            "guaranteedLockedObjectPct": 59.662577,
+            "maxMeanRgbBound": 87.942708,
+            "pairPixelDifferenceUpperPct": 9.944661,
+            "strongBlockUpperCount": 32,
+            "strongBlockUpperPct": 8.333333,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.161621
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 84.99349,
+            "guaranteedLockedColorsPct": 90.397135,
+            "guaranteedLockedObjectPct": 59.698276,
+            "maxMeanRgbBound": 87.942708,
+            "pairPixelDifferenceUpperPct": 9.602865,
+            "strongBlockUpperCount": 33,
+            "strongBlockUpperPct": 8.59375,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.063965
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 85.188802,
+            "guaranteedLockedColorsPct": 90.275065,
+            "guaranteedLockedObjectPct": 57.415254,
+            "maxMeanRgbBound": 87.942708,
+            "pairPixelDifferenceUpperPct": 9.724935,
+            "strongBlockUpperCount": 35,
+            "strongBlockUpperPct": 9.114583,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 2.880859
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 84.309896,
+            "guaranteedLockedColorsPct": 89.72168,
+            "guaranteedLockedObjectPct": 61.490683,
+            "maxMeanRgbBound": 87.942708,
+            "pairPixelDifferenceUpperPct": 10.27832,
+            "strongBlockUpperCount": 34,
+            "strongBlockUpperPct": 8.854167,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.259277
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 84.960938,
+            "guaranteedLockedColorsPct": 90.234375,
+            "guaranteedLockedObjectPct": 61.853448,
+            "maxMeanRgbBound": 87.942708,
+            "pairPixelDifferenceUpperPct": 9.765625,
+            "strongBlockUpperCount": 32,
+            "strongBlockUpperPct": 8.333333,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.120931
+          }
+        ]
+      },
+      {
+        "prompt": "a pelican riding a bicycle in a rainbow valley",
+        "selectors": [
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 81.022135,
+            "guaranteedLockedColorsPct": 87.524414,
+            "maxMeanRgbBound": 82.25,
+            "pairPixelDifferenceUpperPct": 12.475586,
+            "strongBlockUpperCount": 44,
+            "strongBlockUpperPct": 11.458333,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.621419
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 78.271484,
+            "guaranteedLockedColorsPct": 84.855143,
+            "maxMeanRgbBound": 82.25,
+            "pairPixelDifferenceUpperPct": 15.144857,
+            "strongBlockUpperCount": 68,
+            "strongBlockUpperPct": 17.708333,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 4.207357
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 80.501302,
+            "guaranteedLockedColorsPct": 86.828613,
+            "maxMeanRgbBound": 82.25,
+            "pairPixelDifferenceUpperPct": 13.171387,
+            "strongBlockUpperCount": 50,
+            "strongBlockUpperPct": 13.020833,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.763835
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 81.152344,
+            "guaranteedLockedColorsPct": 87.536621,
+            "maxMeanRgbBound": 82.25,
+            "pairPixelDifferenceUpperPct": 12.463379,
+            "strongBlockUpperCount": 47,
+            "strongBlockUpperPct": 12.239583,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.255208
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 78.841146,
+            "guaranteedLockedColorsPct": 85.188802,
+            "maxMeanRgbBound": 97.416667,
+            "pairPixelDifferenceUpperPct": 14.811198,
+            "strongBlockUpperCount": 63,
+            "strongBlockUpperPct": 16.40625,
+            "witnessedStrongBlockPct": 0.260417,
+            "witnessedVariablePct": 4.130046
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 80.159505,
+            "guaranteedLockedColorsPct": 86.547852,
+            "maxMeanRgbBound": 82.25,
+            "pairPixelDifferenceUpperPct": 13.452148,
+            "strongBlockUpperCount": 50,
+            "strongBlockUpperPct": 13.020833,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.881836
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 81.022135,
+            "guaranteedLockedColorsPct": 87.524414,
+            "maxMeanRgbBound": 82.25,
+            "pairPixelDifferenceUpperPct": 12.475586,
+            "strongBlockUpperCount": 44,
+            "strongBlockUpperPct": 11.458333,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.621419
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 78.271484,
+            "guaranteedLockedColorsPct": 84.855143,
+            "maxMeanRgbBound": 82.25,
+            "pairPixelDifferenceUpperPct": 15.144857,
+            "strongBlockUpperCount": 68,
+            "strongBlockUpperPct": 17.708333,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 4.207357
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 80.501302,
+            "guaranteedLockedColorsPct": 86.828613,
+            "maxMeanRgbBound": 82.25,
+            "pairPixelDifferenceUpperPct": 13.171387,
+            "strongBlockUpperCount": 50,
+            "strongBlockUpperPct": 13.020833,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.763835
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 81.152344,
+            "guaranteedLockedColorsPct": 87.536621,
+            "maxMeanRgbBound": 82.25,
+            "pairPixelDifferenceUpperPct": 12.463379,
+            "strongBlockUpperCount": 47,
+            "strongBlockUpperPct": 12.239583,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.255208
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 78.662109,
+            "guaranteedLockedColorsPct": 84.70459,
+            "maxMeanRgbBound": 74.661458,
+            "pairPixelDifferenceUpperPct": 15.29541,
+            "strongBlockUpperCount": 61,
+            "strongBlockUpperPct": 15.885417,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 4.622396
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 76.041667,
+            "guaranteedLockedColorsPct": 82.035319,
+            "maxMeanRgbBound": 79.458333,
+            "pairPixelDifferenceUpperPct": 17.964681,
+            "strongBlockUpperCount": 81,
+            "strongBlockUpperPct": 21.09375,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 5.200195
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 77.620443,
+            "guaranteedLockedColorsPct": 83.540853,
+            "maxMeanRgbBound": 79.947917,
+            "pairPixelDifferenceUpperPct": 16.459147,
+            "strongBlockUpperCount": 71,
+            "strongBlockUpperPct": 18.489583,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 5.208333
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 78.304036,
+            "guaranteedLockedColorsPct": 84.342448,
+            "maxMeanRgbBound": 74.661458,
+            "pairPixelDifferenceUpperPct": 15.657552,
+            "strongBlockUpperCount": 64,
+            "strongBlockUpperPct": 16.666667,
+            "witnessedStrongBlockPct": 0.260417,
+            "witnessedVariablePct": 4.64681
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 76.302083,
+            "guaranteedLockedColorsPct": 82.03125,
+            "maxMeanRgbBound": 97.416667,
+            "pairPixelDifferenceUpperPct": 17.96875,
+            "strongBlockUpperCount": 78,
+            "strongBlockUpperPct": 20.3125,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 5.293783
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 77.392578,
+            "guaranteedLockedColorsPct": 83.451335,
+            "maxMeanRgbBound": 74.661458,
+            "pairPixelDifferenceUpperPct": 16.548665,
+            "strongBlockUpperCount": 67,
+            "strongBlockUpperPct": 17.447917,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 5.094401
+          }
+        ]
+      },
+      {
+        "prompt": "a robot riding a motorcycle in the mountains",
+        "selectors": [
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 84.554036,
+            "guaranteedLockedColorsPct": 88.358561,
+            "maxMeanRgbBound": 101.125,
+            "pairPixelDifferenceUpperPct": 11.641439,
+            "strongBlockUpperCount": 50,
+            "strongBlockUpperPct": 13.020833,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 2.746582
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 80.338542,
+            "guaranteedLockedColorsPct": 84.883626,
+            "maxMeanRgbBound": 93.166667,
+            "pairPixelDifferenceUpperPct": 15.116374,
+            "strongBlockUpperCount": 74,
+            "strongBlockUpperPct": 19.270833,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 4.060872
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 83.658854,
+            "guaranteedLockedColorsPct": 87.455241,
+            "maxMeanRgbBound": 93.875,
+            "pairPixelDifferenceUpperPct": 12.544759,
+            "strongBlockUpperCount": 59,
+            "strongBlockUpperPct": 15.364583,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.177897
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 82.145182,
+            "guaranteedLockedColorsPct": 86.291504,
+            "maxMeanRgbBound": 93.458333,
+            "pairPixelDifferenceUpperPct": 13.708496,
+            "strongBlockUpperCount": 64,
+            "strongBlockUpperPct": 16.666667,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.173828
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 82.226562,
+            "guaranteedLockedColorsPct": 86.263021,
+            "maxMeanRgbBound": 105.333333,
+            "pairPixelDifferenceUpperPct": 13.736979,
+            "strongBlockUpperCount": 60,
+            "strongBlockUpperPct": 15.625,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.328451
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 81.901042,
+            "guaranteedLockedColorsPct": 85.782878,
+            "maxMeanRgbBound": 108.708333,
+            "pairPixelDifferenceUpperPct": 14.217122,
+            "strongBlockUpperCount": 70,
+            "strongBlockUpperPct": 18.229167,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.369141
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 83.284505,
+            "guaranteedLockedColorsPct": 86.42985,
+            "maxMeanRgbBound": 80.239583,
+            "pairPixelDifferenceUpperPct": 13.57015,
+            "strongBlockUpperCount": 70,
+            "strongBlockUpperPct": 18.229167,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.133138
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 81.770833,
+            "guaranteedLockedColorsPct": 86.10026,
+            "maxMeanRgbBound": 93.166667,
+            "pairPixelDifferenceUpperPct": 13.89974,
+            "strongBlockUpperCount": 69,
+            "strongBlockUpperPct": 17.96875,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.792318
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 81.982422,
+            "guaranteedLockedColorsPct": 85.880534,
+            "maxMeanRgbBound": 115.208333,
+            "pairPixelDifferenceUpperPct": 14.119466,
+            "strongBlockUpperCount": 59,
+            "strongBlockUpperPct": 15.364583,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.177897
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 82.340495,
+            "guaranteedLockedColorsPct": 86.165365,
+            "maxMeanRgbBound": 108.708333,
+            "pairPixelDifferenceUpperPct": 13.834635,
+            "strongBlockUpperCount": 61,
+            "strongBlockUpperPct": 15.885417,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.393555
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 87.33724,
+            "guaranteedLockedColorsPct": 90.816243,
+            "maxMeanRgbBound": 89.083333,
+            "pairPixelDifferenceUpperPct": 9.183757,
+            "strongBlockUpperCount": 36,
+            "strongBlockUpperPct": 9.375,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 2.59196
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 82.991536,
+            "guaranteedLockedColorsPct": 86.914062,
+            "maxMeanRgbBound": 120.958333,
+            "pairPixelDifferenceUpperPct": 13.085938,
+            "strongBlockUpperCount": 64,
+            "strongBlockUpperPct": 16.666667,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.922526
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 87.158203,
+            "guaranteedLockedColorsPct": 90.344238,
+            "maxMeanRgbBound": 87.375,
+            "pairPixelDifferenceUpperPct": 9.655762,
+            "strongBlockUpperCount": 39,
+            "strongBlockUpperPct": 10.15625,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 2.823893
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 85.677083,
+            "guaranteedLockedColorsPct": 89.335124,
+            "maxMeanRgbBound": 109.010417,
+            "pairPixelDifferenceUpperPct": 10.664876,
+            "strongBlockUpperCount": 46,
+            "strongBlockUpperPct": 11.979167,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 2.994792
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 85.335286,
+            "guaranteedLockedColorsPct": 88.883464,
+            "maxMeanRgbBound": 87.375,
+            "pairPixelDifferenceUpperPct": 11.116536,
+            "strongBlockUpperCount": 44,
+            "strongBlockUpperPct": 11.458333,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.055827
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 85.725911,
+            "guaranteedLockedColorsPct": 88.98112,
+            "maxMeanRgbBound": 117.770833,
+            "pairPixelDifferenceUpperPct": 11.01888,
+            "strongBlockUpperCount": 50,
+            "strongBlockUpperPct": 13.020833,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.035482
+          }
+        ]
+      },
+      {
+        "prompt": "a fox fishing beside a city canal at dawn",
+        "selectors": [
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 75.097656,
+            "guaranteedLockedColorsPct": 78.238932,
+            "maxMeanRgbBound": 111.114583,
+            "pairPixelDifferenceUpperPct": 21.761068,
+            "strongBlockUpperCount": 124,
+            "strongBlockUpperPct": 32.291667,
+            "witnessedStrongBlockPct": 0.260417,
+            "witnessedVariablePct": 4.903158
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 76.041667,
+            "guaranteedLockedColorsPct": 79.215495,
+            "maxMeanRgbBound": 117.171875,
+            "pairPixelDifferenceUpperPct": 20.784505,
+            "strongBlockUpperCount": 116,
+            "strongBlockUpperPct": 30.208333,
+            "witnessedStrongBlockPct": 0.260417,
+            "witnessedVariablePct": 5.037435
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 75.878906,
+            "guaranteedLockedColorsPct": 79.007975,
+            "maxMeanRgbBound": 102.333333,
+            "pairPixelDifferenceUpperPct": 20.992025,
+            "strongBlockUpperCount": 115,
+            "strongBlockUpperPct": 29.947917,
+            "witnessedStrongBlockPct": 0.260417,
+            "witnessedVariablePct": 4.748535
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 73.258464,
+            "guaranteedLockedColorsPct": 76.778158,
+            "maxMeanRgbBound": 102.333333,
+            "pairPixelDifferenceUpperPct": 23.221842,
+            "strongBlockUpperCount": 131,
+            "strongBlockUpperPct": 34.114583,
+            "witnessedStrongBlockPct": 0.520833,
+            "witnessedVariablePct": 5.122884
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 75.390625,
+            "guaranteedLockedColorsPct": 78.747559,
+            "maxMeanRgbBound": 103.864583,
+            "pairPixelDifferenceUpperPct": 21.252441,
+            "strongBlockUpperCount": 122,
+            "strongBlockUpperPct": 31.770833,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 4.984538
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 74.38151,
+            "guaranteedLockedColorsPct": 77.787272,
+            "maxMeanRgbBound": 117.171875,
+            "pairPixelDifferenceUpperPct": 22.212728,
+            "strongBlockUpperCount": 124,
+            "strongBlockUpperPct": 32.291667,
+            "witnessedStrongBlockPct": 0.260417,
+            "witnessedVariablePct": 5.297852
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 74.609375,
+            "guaranteedLockedColorsPct": 77.567546,
+            "maxMeanRgbBound": 114.239583,
+            "pairPixelDifferenceUpperPct": 22.432454,
+            "strongBlockUpperCount": 125,
+            "strongBlockUpperPct": 32.552083,
+            "witnessedStrongBlockPct": 0.260417,
+            "witnessedVariablePct": 4.878743
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 76.39974,
+            "guaranteedLockedColorsPct": 79.597982,
+            "maxMeanRgbBound": 103.557292,
+            "pairPixelDifferenceUpperPct": 20.402018,
+            "strongBlockUpperCount": 115,
+            "strongBlockUpperPct": 29.947917,
+            "witnessedStrongBlockPct": 0.260417,
+            "witnessedVariablePct": 4.931641
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 74.690755,
+            "guaranteedLockedColorsPct": 78.019206,
+            "maxMeanRgbBound": 102.333333,
+            "pairPixelDifferenceUpperPct": 21.980794,
+            "strongBlockUpperCount": 127,
+            "strongBlockUpperPct": 33.072917,
+            "witnessedStrongBlockPct": 0.520833,
+            "witnessedVariablePct": 5.008952
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 75.667318,
+            "guaranteedLockedColorsPct": 79.101562,
+            "maxMeanRgbBound": 117.171875,
+            "pairPixelDifferenceUpperPct": 20.898438,
+            "strongBlockUpperCount": 114,
+            "strongBlockUpperPct": 29.6875,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 4.915365
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 72.998047,
+            "guaranteedLockedColorsPct": 76.346842,
+            "maxMeanRgbBound": 115.5,
+            "pairPixelDifferenceUpperPct": 23.653158,
+            "strongBlockUpperCount": 129,
+            "strongBlockUpperPct": 33.59375,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 5.745443
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 73.27474,
+            "guaranteedLockedColorsPct": 76.550293,
+            "maxMeanRgbBound": 123.125,
+            "pairPixelDifferenceUpperPct": 23.449707,
+            "strongBlockUpperCount": 122,
+            "strongBlockUpperPct": 31.770833,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 5.790202
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 73.4375,
+            "guaranteedLockedColorsPct": 76.774089,
+            "maxMeanRgbBound": 115.5,
+            "pairPixelDifferenceUpperPct": 23.225911,
+            "strongBlockUpperCount": 119,
+            "strongBlockUpperPct": 30.989583,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 5.802409
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 71.370443,
+            "guaranteedLockedColorsPct": 74.947103,
+            "maxMeanRgbBound": 123.125,
+            "pairPixelDifferenceUpperPct": 25.052897,
+            "strongBlockUpperCount": 130,
+            "strongBlockUpperPct": 33.854167,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 5.932617
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 72.330729,
+            "guaranteedLockedColorsPct": 75.549316,
+            "maxMeanRgbBound": 123.125,
+            "pairPixelDifferenceUpperPct": 24.450684,
+            "strongBlockUpperCount": 127,
+            "strongBlockUpperPct": 33.072917,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 5.904134
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 71.695964,
+            "guaranteedLockedColorsPct": 74.995931,
+            "maxMeanRgbBound": 123.125,
+            "pairPixelDifferenceUpperPct": 25.004069,
+            "strongBlockUpperCount": 128,
+            "strongBlockUpperPct": 33.333333,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 6.083171
+          }
+        ]
+      },
+      {
+        "prompt": "an owl driving a car in a city",
+        "selectors": [
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 80.664062,
+            "guaranteedLockedColorsPct": 84.151204,
+            "maxMeanRgbBound": 120.5,
+            "pairPixelDifferenceUpperPct": 15.848796,
+            "strongBlockUpperCount": 85,
+            "strongBlockUpperPct": 22.135417,
+            "witnessedStrongBlockPct": 0.260417,
+            "witnessedVariablePct": 3.491211
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 79.833984,
+            "guaranteedLockedColorsPct": 83.353678,
+            "maxMeanRgbBound": 120.5,
+            "pairPixelDifferenceUpperPct": 16.646322,
+            "strongBlockUpperCount": 93,
+            "strongBlockUpperPct": 24.21875,
+            "witnessedStrongBlockPct": 0.260417,
+            "witnessedVariablePct": 3.450521
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 78.190104,
+            "guaranteedLockedColorsPct": 81.933594,
+            "maxMeanRgbBound": 120.5,
+            "pairPixelDifferenceUpperPct": 18.066406,
+            "strongBlockUpperCount": 99,
+            "strongBlockUpperPct": 25.78125,
+            "witnessedStrongBlockPct": 0.260417,
+            "witnessedVariablePct": 3.934733
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 82.389323,
+            "guaranteedLockedColorsPct": 85.725911,
+            "maxMeanRgbBound": 120.5,
+            "pairPixelDifferenceUpperPct": 14.274089,
+            "strongBlockUpperCount": 76,
+            "strongBlockUpperPct": 19.791667,
+            "witnessedStrongBlockPct": 0.260417,
+            "witnessedVariablePct": 3.316243
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 79.833984,
+            "guaranteedLockedColorsPct": 83.374023,
+            "maxMeanRgbBound": 120.5,
+            "pairPixelDifferenceUpperPct": 16.625977,
+            "strongBlockUpperCount": 89,
+            "strongBlockUpperPct": 23.177083,
+            "witnessedStrongBlockPct": 0.260417,
+            "witnessedVariablePct": 3.65804
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 81.038411,
+            "guaranteedLockedColorsPct": 84.680176,
+            "maxMeanRgbBound": 120.5,
+            "pairPixelDifferenceUpperPct": 15.319824,
+            "strongBlockUpperCount": 81,
+            "strongBlockUpperPct": 21.09375,
+            "witnessedStrongBlockPct": 0.260417,
+            "witnessedVariablePct": 3.393555
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 78.580729,
+            "guaranteedLockedColorsPct": 81.884766,
+            "maxMeanRgbBound": 120.5,
+            "pairPixelDifferenceUpperPct": 18.115234,
+            "strongBlockUpperCount": 104,
+            "strongBlockUpperPct": 27.083333,
+            "witnessedStrongBlockPct": 0.260417,
+            "witnessedVariablePct": 3.894043
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 81.136068,
+            "guaranteedLockedColorsPct": 84.741211,
+            "maxMeanRgbBound": 120.5,
+            "pairPixelDifferenceUpperPct": 15.258789,
+            "strongBlockUpperCount": 82,
+            "strongBlockUpperPct": 21.354167,
+            "witnessedStrongBlockPct": 0.260417,
+            "witnessedVariablePct": 3.417969
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 80.63151,
+            "guaranteedLockedColorsPct": 84.265137,
+            "maxMeanRgbBound": 120.5,
+            "pairPixelDifferenceUpperPct": 15.734863,
+            "strongBlockUpperCount": 85,
+            "strongBlockUpperPct": 22.135417,
+            "witnessedStrongBlockPct": 0.260417,
+            "witnessedVariablePct": 3.548177
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 81.510417,
+            "guaranteedLockedColorsPct": 84.883626,
+            "maxMeanRgbBound": 120.5,
+            "pairPixelDifferenceUpperPct": 15.116374,
+            "strongBlockUpperCount": 82,
+            "strongBlockUpperPct": 21.354167,
+            "witnessedStrongBlockPct": 0.260417,
+            "witnessedVariablePct": 3.255208
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 82.11263,
+            "guaranteedLockedColorsPct": 84.834798,
+            "maxMeanRgbBound": 112.333333,
+            "pairPixelDifferenceUpperPct": 15.165202,
+            "strongBlockUpperCount": 76,
+            "strongBlockUpperPct": 19.791667,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.153483
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 81.982422,
+            "guaranteedLockedColorsPct": 84.684245,
+            "maxMeanRgbBound": 112.333333,
+            "pairPixelDifferenceUpperPct": 15.315755,
+            "strongBlockUpperCount": 77,
+            "strongBlockUpperPct": 20.052083,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.141276
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 79.248047,
+            "guaranteedLockedColorsPct": 82.169596,
+            "maxMeanRgbBound": 112.333333,
+            "pairPixelDifferenceUpperPct": 17.830404,
+            "strongBlockUpperCount": 96,
+            "strongBlockUpperPct": 25.0,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.641764
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 83.561198,
+            "guaranteedLockedColorsPct": 86.2264,
+            "maxMeanRgbBound": 112.333333,
+            "pairPixelDifferenceUpperPct": 13.7736,
+            "strongBlockUpperCount": 66,
+            "strongBlockUpperPct": 17.1875,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.068034
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 82.421875,
+            "guaranteedLockedColorsPct": 85.111491,
+            "maxMeanRgbBound": 112.333333,
+            "pairPixelDifferenceUpperPct": 14.888509,
+            "strongBlockUpperCount": 78,
+            "strongBlockUpperPct": 20.3125,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.243001
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 81.901042,
+            "guaranteedLockedColorsPct": 84.749349,
+            "maxMeanRgbBound": 112.333333,
+            "pairPixelDifferenceUpperPct": 15.250651,
+            "strongBlockUpperCount": 77,
+            "strongBlockUpperPct": 20.052083,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 3.141276
+          }
+        ]
+      },
+      {
+        "prompt": "a raccoon running in a forest",
+        "selectors": [
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 89.729818,
+            "guaranteedLockedColorsPct": 93.570964,
+            "maxMeanRgbBound": 78.78125,
+            "pairPixelDifferenceUpperPct": 6.429036,
+            "strongBlockUpperCount": 24,
+            "strongBlockUpperPct": 6.25,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 2.604167
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 89.501953,
+            "guaranteedLockedColorsPct": 93.54248,
+            "maxMeanRgbBound": 78.78125,
+            "pairPixelDifferenceUpperPct": 6.45752,
+            "strongBlockUpperCount": 23,
+            "strongBlockUpperPct": 5.989583,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 2.555339
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 88.818359,
+            "guaranteedLockedColorsPct": 93.123372,
+            "maxMeanRgbBound": 88.140625,
+            "pairPixelDifferenceUpperPct": 6.876628,
+            "strongBlockUpperCount": 24,
+            "strongBlockUpperPct": 6.25,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 2.709961
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 89.013672,
+            "guaranteedLockedColorsPct": 93.159993,
+            "maxMeanRgbBound": 83.375,
+            "pairPixelDifferenceUpperPct": 6.840007,
+            "strongBlockUpperCount": 25,
+            "strongBlockUpperPct": 6.510417,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 2.693685
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 89.046224,
+            "guaranteedLockedColorsPct": 93.326823,
+            "maxMeanRgbBound": 88.140625,
+            "pairPixelDifferenceUpperPct": 6.673177,
+            "strongBlockUpperCount": 22,
+            "strongBlockUpperPct": 5.729167,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 2.701823
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 89.908854,
+            "guaranteedLockedColorsPct": 93.676758,
+            "maxMeanRgbBound": 88.140625,
+            "pairPixelDifferenceUpperPct": 6.323242,
+            "strongBlockUpperCount": 21,
+            "strongBlockUpperPct": 5.46875,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 2.555339
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 89.729818,
+            "guaranteedLockedColorsPct": 93.570964,
+            "maxMeanRgbBound": 78.78125,
+            "pairPixelDifferenceUpperPct": 6.429036,
+            "strongBlockUpperCount": 24,
+            "strongBlockUpperPct": 6.25,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 2.604167
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 89.501953,
+            "guaranteedLockedColorsPct": 93.54248,
+            "maxMeanRgbBound": 78.78125,
+            "pairPixelDifferenceUpperPct": 6.45752,
+            "strongBlockUpperCount": 23,
+            "strongBlockUpperPct": 5.989583,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 2.555339
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 88.818359,
+            "guaranteedLockedColorsPct": 93.123372,
+            "maxMeanRgbBound": 88.140625,
+            "pairPixelDifferenceUpperPct": 6.876628,
+            "strongBlockUpperCount": 24,
+            "strongBlockUpperPct": 6.25,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 2.709961
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 89.013672,
+            "guaranteedLockedColorsPct": 93.159993,
+            "maxMeanRgbBound": 83.375,
+            "pairPixelDifferenceUpperPct": 6.840007,
+            "strongBlockUpperCount": 25,
+            "strongBlockUpperPct": 6.510417,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 2.693685
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 89.729818,
+            "guaranteedLockedColorsPct": 93.676758,
+            "maxMeanRgbBound": 78.78125,
+            "pairPixelDifferenceUpperPct": 6.323242,
+            "strongBlockUpperCount": 24,
+            "strongBlockUpperPct": 6.25,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 2.652995
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 89.339193,
+            "guaranteedLockedColorsPct": 93.684896,
+            "maxMeanRgbBound": 78.78125,
+            "pairPixelDifferenceUpperPct": 6.315104,
+            "strongBlockUpperCount": 20,
+            "strongBlockUpperPct": 5.208333,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 2.63265
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 88.736979,
+            "guaranteedLockedColorsPct": 93.180339,
+            "maxMeanRgbBound": 86.869792,
+            "pairPixelDifferenceUpperPct": 6.819661,
+            "strongBlockUpperCount": 23,
+            "strongBlockUpperPct": 5.989583,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 2.868652
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 88.883464,
+            "guaranteedLockedColorsPct": 93.143717,
+            "maxMeanRgbBound": 78.84375,
+            "pairPixelDifferenceUpperPct": 6.856283,
+            "strongBlockUpperCount": 24,
+            "strongBlockUpperPct": 6.25,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 2.787272
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 89.14388,
+            "guaranteedLockedColorsPct": 93.489583,
+            "maxMeanRgbBound": 88.140625,
+            "pairPixelDifferenceUpperPct": 6.510417,
+            "strongBlockUpperCount": 20,
+            "strongBlockUpperPct": 5.208333,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 2.775065
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 89.729818,
+            "guaranteedLockedColorsPct": 93.680827,
+            "maxMeanRgbBound": 88.140625,
+            "pairPixelDifferenceUpperPct": 6.319173,
+            "strongBlockUpperCount": 20,
+            "strongBlockUpperPct": 5.208333,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 2.608236
+          }
+        ]
+      },
+      {
+        "prompt": "a spaceship approaching a planet",
+        "selectors": [
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 94.905599,
+            "guaranteedLockedColorsPct": 95.963542,
+            "maxMeanRgbBound": 104.546875,
+            "pairPixelDifferenceUpperPct": 4.036458,
+            "strongBlockUpperCount": 19,
+            "strongBlockUpperPct": 4.947917,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 1.334635
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 94.905599,
+            "guaranteedLockedColorsPct": 95.963542,
+            "maxMeanRgbBound": 104.546875,
+            "pairPixelDifferenceUpperPct": 4.036458,
+            "strongBlockUpperCount": 19,
+            "strongBlockUpperPct": 4.947917,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 1.334635
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 94.905599,
+            "guaranteedLockedColorsPct": 95.963542,
+            "maxMeanRgbBound": 104.546875,
+            "pairPixelDifferenceUpperPct": 4.036458,
+            "strongBlockUpperCount": 19,
+            "strongBlockUpperPct": 4.947917,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 1.334635
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 94.905599,
+            "guaranteedLockedColorsPct": 95.963542,
+            "maxMeanRgbBound": 104.546875,
+            "pairPixelDifferenceUpperPct": 4.036458,
+            "strongBlockUpperCount": 19,
+            "strongBlockUpperPct": 4.947917,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 1.334635
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 94.905599,
+            "guaranteedLockedColorsPct": 95.963542,
+            "maxMeanRgbBound": 104.546875,
+            "pairPixelDifferenceUpperPct": 4.036458,
+            "strongBlockUpperCount": 19,
+            "strongBlockUpperPct": 4.947917,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 1.334635
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 94.905599,
+            "guaranteedLockedColorsPct": 95.963542,
+            "maxMeanRgbBound": 104.546875,
+            "pairPixelDifferenceUpperPct": 4.036458,
+            "strongBlockUpperCount": 19,
+            "strongBlockUpperPct": 4.947917,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 1.334635
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 94.905599,
+            "guaranteedLockedColorsPct": 95.963542,
+            "maxMeanRgbBound": 104.546875,
+            "pairPixelDifferenceUpperPct": 4.036458,
+            "strongBlockUpperCount": 19,
+            "strongBlockUpperPct": 4.947917,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 1.334635
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 94.905599,
+            "guaranteedLockedColorsPct": 95.963542,
+            "maxMeanRgbBound": 104.546875,
+            "pairPixelDifferenceUpperPct": 4.036458,
+            "strongBlockUpperCount": 19,
+            "strongBlockUpperPct": 4.947917,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 1.334635
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 94.905599,
+            "guaranteedLockedColorsPct": 95.963542,
+            "maxMeanRgbBound": 104.546875,
+            "pairPixelDifferenceUpperPct": 4.036458,
+            "strongBlockUpperCount": 19,
+            "strongBlockUpperPct": 4.947917,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 1.334635
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 94.905599,
+            "guaranteedLockedColorsPct": 95.963542,
+            "maxMeanRgbBound": 104.546875,
+            "pairPixelDifferenceUpperPct": 4.036458,
+            "strongBlockUpperCount": 19,
+            "strongBlockUpperPct": 4.947917,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 1.334635
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 83.805339,
+            "guaranteedLockedColorsPct": 86.381022,
+            "maxMeanRgbBound": 109.291667,
+            "pairPixelDifferenceUpperPct": 13.618978,
+            "strongBlockUpperCount": 78,
+            "strongBlockUpperPct": 20.3125,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 2.872721
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 83.805339,
+            "guaranteedLockedColorsPct": 86.381022,
+            "maxMeanRgbBound": 109.291667,
+            "pairPixelDifferenceUpperPct": 13.618978,
+            "strongBlockUpperCount": 78,
+            "strongBlockUpperPct": 20.3125,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 2.872721
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 83.805339,
+            "guaranteedLockedColorsPct": 86.381022,
+            "maxMeanRgbBound": 109.291667,
+            "pairPixelDifferenceUpperPct": 13.618978,
+            "strongBlockUpperCount": 78,
+            "strongBlockUpperPct": 20.3125,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 2.872721
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 83.805339,
+            "guaranteedLockedColorsPct": 86.381022,
+            "maxMeanRgbBound": 109.291667,
+            "pairPixelDifferenceUpperPct": 13.618978,
+            "strongBlockUpperCount": 78,
+            "strongBlockUpperPct": 20.3125,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 2.872721
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 83.805339,
+            "guaranteedLockedColorsPct": 86.381022,
+            "maxMeanRgbBound": 109.291667,
+            "pairPixelDifferenceUpperPct": 13.618978,
+            "strongBlockUpperCount": 78,
+            "strongBlockUpperPct": 20.3125,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 2.872721
+          },
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 83.805339,
+            "guaranteedLockedColorsPct": 86.381022,
+            "maxMeanRgbBound": 109.291667,
+            "pairPixelDifferenceUpperPct": 13.618978,
+            "strongBlockUpperCount": 78,
+            "strongBlockUpperPct": 20.3125,
+            "witnessedStrongBlockPct": 0.0,
+            "witnessedVariablePct": 2.872721
+          }
+        ]
+      }
+    ],
+    "groups": {
+      "all": {
+        "allSelectors": {
+          "closureRounds": 8.0,
+          "guaranteedLockedCodesPct": 82.938865,
+          "guaranteedLockedColorsPct": 87.0699,
+          "maxMeanRgbBound": 99.511321,
+          "minimumLockedPct": 74.947103,
+          "pairPixelDifferenceUpperPct": 12.9301,
+          "strongBlockUpperCount": 60.916667,
+          "strongBlockUpperPct": 15.863715,
+          "witnessedStrongBlockPct": 0.166377,
+          "witnessedVariablePct": 3.580503
+        },
+        "zero": {
+          "closureRounds": 8.0,
+          "guaranteedLockedCodesPct": 83.839699,
+          "guaranteedLockedColorsPct": 87.852195,
+          "maxMeanRgbBound": 99.601273,
+          "minimumLockedPct": 78.238932,
+          "pairPixelDifferenceUpperPct": 12.147805,
+          "strongBlockUpperCount": 57.222222,
+          "strongBlockUpperPct": 14.90162,
+          "witnessedStrongBlockPct": 0.202546,
+          "witnessedVariablePct": 3.36688
+        }
+      },
+      "handling": {
+        "allSelectors": {
+          "closureRounds": 8.0,
+          "guaranteedLockedCodesPct": 82.863702,
+          "guaranteedLockedColorsPct": 87.818315,
+          "guaranteedLockedObjectPct": 70.707034,
+          "maxMeanRgbBound": 97.449761,
+          "minimumLockedPct": 82.446289,
+          "pairPixelDifferenceUpperPct": 12.181685,
+          "strongBlockUpperCount": 53.458333,
+          "strongBlockUpperPct": 13.921441,
+          "witnessedStrongBlockPct": 0.379774,
+          "witnessedVariablePct": 3.810713
+        },
+        "zero": {
+          "closureRounds": 8.0,
+          "guaranteedLockedCodesPct": 82.861328,
+          "guaranteedLockedColorsPct": 87.620714,
+          "guaranteedLockedObjectPct": 70.876016,
+          "maxMeanRgbBound": 99.364583,
+          "minimumLockedPct": 82.963053,
+          "pairPixelDifferenceUpperPct": 12.379286,
+          "strongBlockUpperCount": 56.333333,
+          "strongBlockUpperPct": 14.670139,
+          "witnessedStrongBlockPct": 0.434028,
+          "witnessedVariablePct": 3.866916
+        }
+      },
+      "legacy": {
+        "allSelectors": {
+          "closureRounds": 8.0,
+          "guaranteedLockedCodesPct": 82.976447,
+          "guaranteedLockedColorsPct": 86.695692,
+          "maxMeanRgbBound": 100.542101,
+          "minimumLockedPct": 74.947103,
+          "pairPixelDifferenceUpperPct": 13.304308,
+          "strongBlockUpperCount": 64.645833,
+          "strongBlockUpperPct": 16.834852,
+          "witnessedStrongBlockPct": 0.059679,
+          "witnessedVariablePct": 3.465398
+        },
+        "zero": {
+          "closureRounds": 8.0,
+          "guaranteedLockedCodesPct": 84.328885,
+          "guaranteedLockedColorsPct": 87.967936,
+          "maxMeanRgbBound": 99.719618,
+          "minimumLockedPct": 78.238932,
+          "pairPixelDifferenceUpperPct": 12.032064,
+          "strongBlockUpperCount": 57.666667,
+          "strongBlockUpperPct": 15.017361,
+          "witnessedStrongBlockPct": 0.086806,
+          "witnessedVariablePct": 3.116862
+        }
+      }
+    },
+    "headers": 16,
+    "tableSHA": "24403fd41332dfa1592ae9c55d936f8d2952ce77682828beac264780b61575cf"
+  },
+  "guided": {
+    "cases": [
+      {
+        "prompt": "a wizard eating a blackberry",
+        "selectors": [
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 36.751302,
+            "guaranteedLockedColorsPct": 42.63916,
+            "guaranteedLockedObjectPct": 65.697674,
+            "maxMeanRgbBound": 154.875,
+            "pairPixelDifferenceUpperPct": 57.36084,
+            "strongBlockUpperCount": 293,
+            "strongBlockUpperPct": 76.302083,
+            "witnessedStrongBlockPct": 7.03125,
+            "witnessedVariablePct": 13.69222
+          }
+        ]
+      },
+      {
+        "prompt": "a cat throwing a ball",
+        "selectors": [
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 45.719401,
+            "guaranteedLockedColorsPct": 56.111654,
+            "guaranteedLockedObjectPct": 22.327044,
+            "maxMeanRgbBound": 151.395833,
+            "pairPixelDifferenceUpperPct": 43.888346,
+            "strongBlockUpperCount": 226,
+            "strongBlockUpperPct": 58.854167,
+            "witnessedStrongBlockPct": 1.822917,
+            "witnessedVariablePct": 9.379069
+          }
+        ]
+      },
+      {
+        "prompt": "a red panda holding a guitar",
+        "selectors": [
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 53.336589,
+            "guaranteedLockedColorsPct": 62.776693,
+            "guaranteedLockedObjectPct": 30.387931,
+            "maxMeanRgbBound": 151.395833,
+            "pairPixelDifferenceUpperPct": 37.223307,
+            "strongBlockUpperCount": 186,
+            "strongBlockUpperPct": 48.4375,
+            "witnessedStrongBlockPct": 1.302083,
+            "witnessedVariablePct": 7.89388
+          }
+        ]
+      },
+      {
+        "prompt": "a pelican riding a bicycle in a rainbow valley",
+        "selectors": [
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 47.151693,
+            "guaranteedLockedColorsPct": 58.829753,
+            "maxMeanRgbBound": 145.333333,
+            "pairPixelDifferenceUpperPct": 41.170247,
+            "strongBlockUpperCount": 242,
+            "strongBlockUpperPct": 63.020833,
+            "witnessedStrongBlockPct": 1.5625,
+            "witnessedVariablePct": 10.738118
+          }
+        ]
+      },
+      {
+        "prompt": "a robot riding a motorcycle in the mountains",
+        "selectors": [
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 49.641927,
+            "guaranteedLockedColorsPct": 54.211426,
+            "maxMeanRgbBound": 160.458333,
+            "pairPixelDifferenceUpperPct": 45.788574,
+            "strongBlockUpperCount": 253,
+            "strongBlockUpperPct": 65.885417,
+            "witnessedStrongBlockPct": 3.125,
+            "witnessedVariablePct": 9.753418
+          }
+        ]
+      },
+      {
+        "prompt": "a fox fishing beside a city canal at dawn",
+        "selectors": [
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 37.532552,
+            "guaranteedLockedColorsPct": 40.836589,
+            "maxMeanRgbBound": 170.0,
+            "pairPixelDifferenceUpperPct": 59.163411,
+            "strongBlockUpperCount": 274,
+            "strongBlockUpperPct": 71.354167,
+            "witnessedStrongBlockPct": 11.71875,
+            "witnessedVariablePct": 17.464193
+          }
+        ]
+      },
+      {
+        "prompt": "an owl driving a car in a city",
+        "selectors": [
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 38.655599,
+            "guaranteedLockedColorsPct": 42.277018,
+            "maxMeanRgbBound": 162.666667,
+            "pairPixelDifferenceUpperPct": 57.722982,
+            "strongBlockUpperCount": 289,
+            "strongBlockUpperPct": 75.260417,
+            "witnessedStrongBlockPct": 8.854167,
+            "witnessedVariablePct": 11.653646
+          }
+        ]
+      },
+      {
+        "prompt": "a raccoon running in a forest",
+        "selectors": [
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 67.545573,
+            "guaranteedLockedColorsPct": 75.996908,
+            "maxMeanRgbBound": 142.5625,
+            "pairPixelDifferenceUpperPct": 24.003092,
+            "strongBlockUpperCount": 119,
+            "strongBlockUpperPct": 30.989583,
+            "witnessedStrongBlockPct": 0.78125,
+            "witnessedVariablePct": 6.734212
+          }
+        ]
+      },
+      {
+        "prompt": "a spaceship approaching a planet",
+        "selectors": [
+          {
+            "closureRounds": 8,
+            "guaranteedLockedCodesPct": 87.744141,
+            "guaranteedLockedColorsPct": 89.778646,
+            "maxMeanRgbBound": 167.125,
+            "pairPixelDifferenceUpperPct": 10.221354,
+            "strongBlockUpperCount": 55,
+            "strongBlockUpperPct": 14.322917,
+            "witnessedStrongBlockPct": 1.041667,
+            "witnessedVariablePct": 3.531901
+          }
+        ]
+      }
+    ],
+    "groups": {
+      "all": {
+        "allSelectors": {
+          "closureRounds": 8.0,
+          "guaranteedLockedCodesPct": 51.564308,
+          "guaranteedLockedColorsPct": 58.161983,
+          "maxMeanRgbBound": 156.201389,
+          "minimumLockedPct": 40.836589,
+          "pairPixelDifferenceUpperPct": 41.838017,
+          "strongBlockUpperCount": 215.222222,
+          "strongBlockUpperPct": 56.047454,
+          "witnessedStrongBlockPct": 4.137731,
+          "witnessedVariablePct": 10.093406
+        },
+        "zero": {
+          "closureRounds": 8.0,
+          "guaranteedLockedCodesPct": 51.564308,
+          "guaranteedLockedColorsPct": 58.161983,
+          "maxMeanRgbBound": 156.201389,
+          "minimumLockedPct": 40.836589,
+          "pairPixelDifferenceUpperPct": 41.838017,
+          "strongBlockUpperCount": 215.222222,
+          "strongBlockUpperPct": 56.047454,
+          "witnessedStrongBlockPct": 4.137731,
+          "witnessedVariablePct": 10.093406
+        }
+      },
+      "handling": {
+        "allSelectors": {
+          "closureRounds": 8.0,
+          "guaranteedLockedCodesPct": 45.269097,
+          "guaranteedLockedColorsPct": 53.842502,
+          "guaranteedLockedObjectPct": 39.470883,
+          "maxMeanRgbBound": 152.555556,
+          "minimumLockedPct": 42.63916,
+          "pairPixelDifferenceUpperPct": 46.157498,
+          "strongBlockUpperCount": 235.0,
+          "strongBlockUpperPct": 61.197917,
+          "witnessedStrongBlockPct": 3.385417,
+          "witnessedVariablePct": 10.321723
+        },
+        "zero": {
+          "closureRounds": 8.0,
+          "guaranteedLockedCodesPct": 45.269097,
+          "guaranteedLockedColorsPct": 53.842502,
+          "guaranteedLockedObjectPct": 39.470883,
+          "maxMeanRgbBound": 152.555556,
+          "minimumLockedPct": 42.63916,
+          "pairPixelDifferenceUpperPct": 46.157498,
+          "strongBlockUpperCount": 235.0,
+          "strongBlockUpperPct": 61.197917,
+          "witnessedStrongBlockPct": 3.385417,
+          "witnessedVariablePct": 10.321723
+        }
+      },
+      "legacy": {
+        "allSelectors": {
+          "closureRounds": 8.0,
+          "guaranteedLockedCodesPct": 54.711914,
+          "guaranteedLockedColorsPct": 60.321723,
+          "maxMeanRgbBound": 158.024306,
+          "minimumLockedPct": 40.836589,
+          "pairPixelDifferenceUpperPct": 39.678277,
+          "strongBlockUpperCount": 205.333333,
+          "strongBlockUpperPct": 53.472222,
+          "witnessedStrongBlockPct": 4.513889,
+          "witnessedVariablePct": 9.979248
+        },
+        "zero": {
+          "closureRounds": 8.0,
+          "guaranteedLockedCodesPct": 54.711914,
+          "guaranteedLockedColorsPct": 60.321723,
+          "maxMeanRgbBound": 158.024306,
+          "minimumLockedPct": 40.836589,
+          "pairPixelDifferenceUpperPct": 39.678277,
+          "strongBlockUpperCount": 205.333333,
+          "strongBlockUpperPct": 53.472222,
+          "witnessedStrongBlockPct": 4.513889,
+          "witnessedVariablePct": 9.979248
+        }
+      }
+    },
+    "headers": 1,
+    "tableSHA": "8070dcf4b31471851c47c229c24ee7484054475de220c3ef49c96398e2029b3d"
+  }
+}

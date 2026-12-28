@@ -21,13 +21,15 @@ export function compose(c,meta,u16,{glyph,codes,bar,pending,T,Q}) {
     const {actorIds,worldIds,climate}=routing
     invariant(actorIds.length===subjects.length&&worldIds.length===actions.length*settings.length&&climate.length===settings.length,'Wrong direct route shape')
     invariant(actorIds.every(row=>row.length===styles&&row.every(i=>i>=0&&i<A))&&worldIds.every(row=>row.length===worldCount&&row.every(i=>i>=0&&i<W)),'Control outside bank')
-    invariant(R>=A+W&&!c.outputGroup,'Unexpected direct route size')
+    invariant((R>=A+W||meta.dense&&meta.pages)&&!c.outputGroup,'Unexpected direct route size')
  } else invariant(A===styles*subjects.length&&W===settings.length*actions.length*worldCount&&(routing||settings.length===16)&&R>=A+W,'Unexpected dispatch width')
  const packed=!!routing?.packed
  const early=packed?alloc(A+W):null
  const junk=packed?f.allocate():null
  if(dictionary.dyes)c.tints=alloc(dictionary.dyes.length)
  if(dictionary.stencil)c.stamps=[alloc(dictionary.stencil.count),alloc(dictionary.stencil.count)]
+ if(dictionary.loose?.binding)c.toolTints=alloc(dictionary.dyes.length)
+ if(dictionary.loose?.binding?.amounts)c.amounts=alloc(dictionary.loose.binding.amounts.length)
  const scratch=f.glyphs.length
  const heads=alloc(subjects.length),solo=alloc(heads.length)
  const worlds=alloc(settings.length),activities=alloc(actions.length*worlds.length)

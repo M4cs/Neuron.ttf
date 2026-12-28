@@ -5,7 +5,7 @@ parameters and categorical spatial conditions. Evaluation images and
 encoder outputs are unnecessary to compile, execute or check the fonts.
 """
 from detail import *
-import sys,subprocess,shutil
+import sys,subprocess,shutil,zlib
 from audit_export import score
 from infer import Sampler
 
@@ -29,8 +29,21 @@ def freeze(names):
         put(d/'freeze.json',report)
         print(name,report['binary'],flush=True)
 
+def restore(d):
+    """Rehydrate lossless large training conditions. Compiled weights remain pinned by lock.json."""
+    for p in (d/'actors.u16',d/'prior.json',d.with_name(d.name+'-source')/'plan.json'):
+        src=p.with_suffix(p.suffix+'.z')
+        if not src.exists():continue
+        raw=zlib.decompress(src.read_bytes())
+        if p.parent==d:
+            assert sha256(raw).hexdigest()==get(d/'lock.json')[p.name],p
+        if p.exists():
+            assert raw==p.read_bytes(),('existing file differs',p)
+        else:p.write_bytes(raw)
+
 def compile_hd(name):
     d=OUT/name
+    restore(d)
     seal=get(d/'freeze.json')
     assert digest(d/'decoder.u8')==seal['projection']
     cmd=['node','--max-old-space-size=6000','build.mjs']
@@ -58,6 +71,7 @@ def run(a):
     if a.freeze:
         freeze(a.names)
         return
+    for name in a.names:restore(OUT/name)
     if any(not (OUT/name/'prior.json').exists() and not get(OUT/name/'codec.json').get('base') for name in a.names):
         score(SOURCE/'pose',MODEL)
         for f,v in get(MODEL/'lock.json').items():

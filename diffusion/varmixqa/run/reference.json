@@ -1,0 +1,25 @@
+{
+  "control": {
+    "available": 936,
+    "count": 936,
+    "families": {
+      "feathers": 432,
+      "mammals": 504
+    },
+    "masks": "a740298674c16764ac5c2c33a6cc8f76564db9835a8f0ff69855c1e1952e797a",
+    "targets": "b3f330e0354013cf441bf9c469372a6192f142405af07b5330b29a6d9d7797ee",
+    "unique": 936
+  },
+  "native": {
+    "available": 432,
+    "count": 464,
+    "families": {
+      "cast": 32,
+      "feathers": 192,
+      "mammals": 240
+    },
+    "masks": "ff4b79891a4383665a54b448ca8967cd7e349be4272076469cddb09f7d1dbe39",
+    "targets": "a77b6fb1eb4d560b9420e39e04588dae9df9a9e80649adefd6409f4aeed53371",
+    "unique": 324
+  }
+}

@@ -20,6 +20,24 @@ def source(name):
         x=np.stack([ds.back[ids],ds.front[ids]],1)
         keys=['action','gesture','design','color']
         assert np.array_equal(m.PALETTE,PALETTE)
+    elif name=='sages':
+        import varsages as m
+        rows,v=m.load('train')
+        x=np.full((len(rows),1,128,192),16,'u1')
+        x[:,0,12:84,56:136]=v
+        keys=['name','layout','design','color']
+    elif name=='mounts':
+        import varmounts as m
+        rows,v=m.load('train')
+        x=v[:,None]
+        keys=['name','layout','design','coat']
+        assert np.array_equal(m.PALETTE,PALETTE)
+    elif name in ('handling','seat'):
+        if name=='seat':import varseat as m
+        else:import varhandling as m
+        rows,x=m.load('train')
+        assert x.shape==(len(rows),2,128,192)
+        keys=['action','gesture','design','color']
     elif name in ('seasons','valleys'):
         if name=='seasons':import varweather as m
         else:import varvalley as m
@@ -72,11 +90,12 @@ class Artwork(nn.Module):
         self.register_buffer('side',torch.tensor([i//96%2*2+i%2 for i in range(6144)],dtype=torch.int32))
         self.register_buffer('offset',torch.tensor([0,128,256,384],dtype=torch.int32))
         self.register_buffer('coords',torch.tensor([[i%96/48.-1,i//96/32.-1] for i in range(6144)]))
+        depth=d.get('depth',16)
         self.structure=nn.Embedding(len(d['structures'])*6144,12)
-        self.variant=nn.Embedding(len(d['detail'])*1536,16)
+        self.variant=nn.Embedding(len(d['detail'])*1536,depth)
         self.tags=nn.Embedding(512,10)
         self.corner=nn.Embedding(4,10)
-        self.head=nn.Sequential(nn.Linear(80,192),nn.SiLU(),nn.Linear(192,192),nn.SiLU(),nn.Linear(192,144),nn.SiLU(),nn.Linear(144,self.n*4*self.channels))
+        self.head=nn.Sequential(nn.Linear(64+depth,192),nn.SiLU(),nn.Linear(192,192),nn.SiLU(),nn.Linear(192,144),nn.SiLU(),nn.Linear(144,self.n*4*self.channels))
         for e in [self.structure,self.variant,self.tags,self.corner]:nn.init.normal_(e.weight,std=.225)
     def forward(self,t,p):
         a=self.structure(6144*t[:,0]+p)
@@ -110,6 +129,7 @@ def train(name,steps=9000,batch=24576,seed=432109):
     d=indexed(rows,keys);size,channels=x.shape[:2];n=int(x.max())+1
     idx=encode(d,rows);assert len({tuple(r) for r in idx.tolist()})==size
     d.update(channels=channels,n=n,steps=steps,batch=batch,seed=seed,corpus=sha256(x.tobytes()).hexdigest(),rowCount=size,split='train',keysHash=hashrow([{k:r[k] for k in keys} for r in rows]))
+    if name=='handling':d.update(depth=12)
     net=Artwork(d).cuda()
     num=sum(p.numel() for p in net.parameters())
     y=torch.as_tensor(x,device='cuda',dtype=torch.uint8).view(size,channels,64,2,96,2).permute(0,2,4,1,3,5).reshape(-1,channels*4)
@@ -145,7 +165,7 @@ def train(name,steps=9000,batch=24576,seed=432109):
     put(directory/'fit.json',dict(d,trainingOnly=scores))
     print('Fitted retention',scores,flush=True)
     palette=np.vstack([PALETTE,np.array([[239,225,201]],'u1')])
-    pick=np.arange(0,size,max(1,size//16))[:16]
+    pick=np.linspace(0,size-1,16).astype(int) if size<48 else np.arange(0,size,max(1,size//16))[:16]
     p=pred[pick];v=x[pick]
     if channels>1 and name!='aviary':p=np.where(p[:,1]<16,p[:,1],p[:,0]);v=np.where(v[:,1]<16,v[:,1],v[:,0])
     else:p=p[:,0];v=v[:,0]

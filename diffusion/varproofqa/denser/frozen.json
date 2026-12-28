@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "handling": [
+    "a wizard eating a blackberry",
+    "a cat throwing a ball",
+    "a red panda holding a guitar"
+  ],
+  "control": [
+    "a pelican riding a bicycle in a rainbow valley",
+    "a robot riding a motorcycle in the mountains",
+    "a fox fishing beside a city canal at dawn",
+    "an owl driving a car in a city",
+    "a raccoon running in a forest",
+    "a spaceship approaching a planet"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "naturalComparisons": "All final ordinary and fixed-selector 0 outputs for the 9 tests. Varfine covered by checks of shared conditions and native samples.",
+  "nativeCheckpoints": [
+    0,
+    4,
+    8
+  ],
+  "denseComparison": [
+    "varfine",
+    "varpantry"
+  ],
+  "sensitivity": [
+    "base",
+    "Q32",
+    "T70",
+    "T100",
+    "guided",
+    "cluster2",
+    "cluster4",
+    "cluster8",
+    "order4",
+    "mixed4"
+  ],
+  "baseline": "varstudent",
+  "tile": [
+    2,
+    2
+  ],
+  "strongBlock": {
+    "width": 8,
+    "threshold": 24
+  },
+  "contactRegion": "Handling mask where the attached object has visible support, excluding nonobject overlays."
+}

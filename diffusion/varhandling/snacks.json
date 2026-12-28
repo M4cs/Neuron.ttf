@@ -1,0 +1,1717 @@
+{
+  "objects": "7f6f9a507f487b51bae2acdf084e60214ef86e44fd80a7ae573d610162190634",
+  "pilot": false,
+  "results": {
+    "all": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 0.0,
+        "mean": 0.97745,
+        "n": 8514,
+        "nonzero": 8322
+      },
+      "lipGap": {
+        "high": 12.08305,
+        "low": 0.0,
+        "mean": 0.58859,
+        "n": 8514,
+        "nonzero": 2083
+      },
+      "minContact": {
+        "high": 157.0,
+        "low": 0.0,
+        "mean": 69.12826,
+        "n": 8514,
+        "nonzero": 8322
+      },
+      "occludedFraction": {
+        "high": 0.38787,
+        "low": 0.02508,
+        "mean": 0.20052,
+        "n": 8514,
+        "nonzero": 8514
+      }
+    },
+    "avocado": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "lipGap": {
+        "high": 7.2111,
+        "low": 0.0,
+        "mean": 1.85526,
+        "n": 198,
+        "nonzero": 132
+      },
+      "minContact": {
+        "high": 136.0,
+        "low": 74.0,
+        "mean": 103.54545,
+        "n": 198,
+        "nonzero": 198
+      },
+      "occludedFraction": {
+        "high": 0.29136,
+        "low": 0.18934,
+        "mean": 0.24281,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "banana": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "lipGap": {
+        "high": 1.0,
+        "low": 0.0,
+        "mean": 0.0202,
+        "n": 198,
+        "nonzero": 4
+      },
+      "minContact": {
+        "high": 99.0,
+        "low": 34.0,
+        "mean": 63.75758,
+        "n": 198,
+        "nonzero": 198
+      },
+      "occludedFraction": {
+        "high": 0.38787,
+        "low": 0.21285,
+        "mean": 0.29728,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "bear actor": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 0.0,
+        "mean": 0.97674,
+        "n": 774,
+        "nonzero": 756
+      },
+      "lipGap": {
+        "high": 10.29563,
+        "low": 0.0,
+        "mean": 0.73514,
+        "n": 774,
+        "nonzero": 232
+      },
+      "minContact": {
+        "high": 152.0,
+        "low": 0.0,
+        "mean": 70.52713,
+        "n": 774,
+        "nonzero": 756
+      },
+      "occludedFraction": {
+        "high": 0.36949,
+        "low": 0.05799,
+        "mean": 0.20788,
+        "n": 774,
+        "nonzero": 774
+      }
+    },
+    "bird actor": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 0.0,
+        "mean": 0.97674,
+        "n": 774,
+        "nonzero": 756
+      },
+      "lipGap": {
+        "high": 10.44031,
+        "low": 0.0,
+        "mean": 0.51719,
+        "n": 774,
+        "nonzero": 176
+      },
+      "minContact": {
+        "high": 127.0,
+        "low": 0.0,
+        "mean": 58.81395,
+        "n": 774,
+        "nonzero": 756
+      },
+      "occludedFraction": {
+        "high": 0.31801,
+        "low": 0.04389,
+        "mean": 0.17249,
+        "n": 774,
+        "nonzero": 774
+      }
+    },
+    "birthday-cake": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "lipGap": {
+        "high": 5.38516,
+        "low": 0.0,
+        "mean": 0.8227,
+        "n": 198,
+        "nonzero": 80
+      },
+      "minContact": {
+        "high": 157.0,
+        "low": 107.0,
+        "mean": 133.21212,
+        "n": 198,
+        "nonzero": 198
+      },
+      "occludedFraction": {
+        "high": 0.32084,
+        "low": 0.22455,
+        "mean": 0.27864,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "blackberry": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "lipGap": {
+        "high": 3.16228,
+        "low": 0.0,
+        "mean": 0.3587,
+        "n": 198,
+        "nonzero": 43
+      },
+      "minContact": {
+        "high": 123.0,
+        "low": 58.0,
+        "mean": 83.36364,
+        "n": 198,
+        "nonzero": 198
+      },
+      "occludedFraction": {
+        "high": 0.24058,
+        "low": 0.14784,
+        "mean": 0.18869,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "blueberries": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "lipGap": {
+        "high": 3.60555,
+        "low": 0.0,
+        "mean": 0.31403,
+        "n": 198,
+        "nonzero": 42
+      },
+      "minContact": {
+        "high": 124.0,
+        "low": 8.0,
+        "mean": 50.30303,
+        "n": 198,
+        "nonzero": 198
+      },
+      "occludedFraction": {
+        "high": 0.251,
+        "low": 0.12368,
+        "mean": 0.17871,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "bread": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "lipGap": {
+        "high": 2.82843,
+        "low": 0.0,
+        "mean": 0.17305,
+        "n": 198,
+        "nonzero": 23
+      },
+      "minContact": {
+        "high": 120.0,
+        "low": 64.0,
+        "mean": 90.42424,
+        "n": 198,
+        "nonzero": 198
+      },
+      "occludedFraction": {
+        "high": 0.26614,
+        "low": 0.14541,
+        "mean": 0.20929,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "broccoli": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "lipGap": {
+        "high": 3.60555,
+        "low": 0.0,
+        "mean": 0.17084,
+        "n": 198,
+        "nonzero": 16
+      },
+      "minContact": {
+        "high": 74.0,
+        "low": 1.0,
+        "mean": 23.60606,
+        "n": 198,
+        "nonzero": 198
+      },
+      "occludedFraction": {
+        "high": 0.19598,
+        "low": 0.06341,
+        "mean": 0.11065,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "burrito": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "lipGap": {
+        "high": 0.0,
+        "low": 0.0,
+        "mean": 0.0,
+        "n": 198,
+        "nonzero": 0
+      },
+      "minContact": {
+        "high": 60.0,
+        "low": 9.0,
+        "mean": 23.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "occludedFraction": {
+        "high": 0.23349,
+        "low": 0.13,
+        "mean": 0.18244,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "carrot": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 0.0,
+        "mean": 0.66667,
+        "n": 198,
+        "nonzero": 132
+      },
+      "lipGap": {
+        "high": 5.38516,
+        "low": 0.0,
+        "mean": 0.86111,
+        "n": 198,
+        "nonzero": 58
+      },
+      "minContact": {
+        "high": 33.0,
+        "low": 0.0,
+        "mean": 5.72727,
+        "n": 198,
+        "nonzero": 132
+      },
+      "occludedFraction": {
+        "high": 0.24406,
+        "low": 0.14449,
+        "mean": 0.19338,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "cat actor": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 0.0,
+        "mean": 0.97674,
+        "n": 774,
+        "nonzero": 756
+      },
+      "lipGap": {
+        "high": 8.06226,
+        "low": 0.0,
+        "mean": 0.25399,
+        "n": 774,
+        "nonzero": 94
+      },
+      "minContact": {
+        "high": 152.0,
+        "low": 0.0,
+        "mean": 70.52713,
+        "n": 774,
+        "nonzero": 756
+      },
+      "occludedFraction": {
+        "high": 0.36949,
+        "low": 0.05799,
+        "mean": 0.20788,
+        "n": 774,
+        "nonzero": 774
+      }
+    },
+    "cheese-wedge": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "lipGap": {
+        "high": 3.60555,
+        "low": 0.0,
+        "mean": 0.27307,
+        "n": 198,
+        "nonzero": 30
+      },
+      "minContact": {
+        "high": 130.0,
+        "low": 65.0,
+        "mean": 95.51515,
+        "n": 198,
+        "nonzero": 198
+      },
+      "occludedFraction": {
+        "high": 0.31638,
+        "low": 0.17564,
+        "mean": 0.25041,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "cherries": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "lipGap": {
+        "high": 12.08305,
+        "low": 0.0,
+        "mean": 3.75263,
+        "n": 198,
+        "nonzero": 176
+      },
+      "minContact": {
+        "high": 129.0,
+        "low": 53.0,
+        "mean": 96.81818,
+        "n": 198,
+        "nonzero": 198
+      },
+      "occludedFraction": {
+        "high": 0.33333,
+        "low": 0.19643,
+        "mean": 0.28796,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "chocolate-bar": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "lipGap": {
+        "high": 5.0,
+        "low": 0.0,
+        "mean": 0.96883,
+        "n": 198,
+        "nonzero": 90
+      },
+      "minContact": {
+        "high": 148.0,
+        "low": 78.0,
+        "mean": 110.87879,
+        "n": 198,
+        "nonzero": 198
+      },
+      "occludedFraction": {
+        "high": 0.29248,
+        "low": 0.1959,
+        "mean": 0.24273,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "cookie": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "lipGap": {
+        "high": 2.0,
+        "low": 0.0,
+        "mean": 0.11775,
+        "n": 198,
+        "nonzero": 17
+      },
+      "minContact": {
+        "high": 118.0,
+        "low": 60.0,
+        "mean": 84.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "occludedFraction": {
+        "high": 0.24872,
+        "low": 0.14457,
+        "mean": 0.19206,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "croissant": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "lipGap": {
+        "high": 3.60555,
+        "low": 0.0,
+        "mean": 0.38944,
+        "n": 198,
+        "nonzero": 43
+      },
+      "minContact": {
+        "high": 76.0,
+        "low": 36.0,
+        "mean": 60.39394,
+        "n": 198,
+        "nonzero": 198
+      },
+      "occludedFraction": {
+        "high": 0.20366,
+        "low": 0.10867,
+        "mean": 0.17077,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "cucumber": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 0.0,
+        "mean": 0.69697,
+        "n": 198,
+        "nonzero": 138
+      },
+      "lipGap": {
+        "high": 0.0,
+        "low": 0.0,
+        "mean": 0.0,
+        "n": 198,
+        "nonzero": 0
+      },
+      "minContact": {
+        "high": 55.0,
+        "low": 0.0,
+        "mean": 11.93939,
+        "n": 198,
+        "nonzero": 138
+      },
+      "occludedFraction": {
+        "high": 0.21615,
+        "low": 0.13051,
+        "mean": 0.18611,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "dog actor": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 0.0,
+        "mean": 0.97674,
+        "n": 774,
+        "nonzero": 756
+      },
+      "lipGap": {
+        "high": 12.08305,
+        "low": 0.0,
+        "mean": 1.5487,
+        "n": 774,
+        "nonzero": 427
+      },
+      "minContact": {
+        "high": 152.0,
+        "low": 0.0,
+        "mean": 70.52713,
+        "n": 774,
+        "nonzero": 756
+      },
+      "occludedFraction": {
+        "high": 0.36949,
+        "low": 0.05799,
+        "mean": 0.20788,
+        "n": 774,
+        "nonzero": 774
+      }
+    },
+    "doughnut": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "lipGap": {
+        "high": 2.0,
+        "low": 0.0,
+        "mean": 0.09841,
+        "n": 198,
+        "nonzero": 14
+      },
+      "minContact": {
+        "high": 113.0,
+        "low": 50.0,
+        "mean": 78.0303,
+        "n": 198,
+        "nonzero": 198
+      },
+      "occludedFraction": {
+        "high": 0.25219,
+        "low": 0.13424,
+        "mean": 0.19259,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "ear-of-corn": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "lipGap": {
+        "high": 2.0,
+        "low": 0.0,
+        "mean": 0.07071,
+        "n": 198,
+        "nonzero": 12
+      },
+      "minContact": {
+        "high": 110.0,
+        "low": 47.0,
+        "mean": 71.0303,
+        "n": 198,
+        "nonzero": 198
+      },
+      "occludedFraction": {
+        "high": 0.24653,
+        "low": 0.1476,
+        "mean": 0.18371,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "fish": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "lipGap": {
+        "high": 5.38516,
+        "low": 0.0,
+        "mean": 0.70555,
+        "n": 198,
+        "nonzero": 77
+      },
+      "minContact": {
+        "high": 88.0,
+        "low": 17.0,
+        "mean": 57.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "occludedFraction": {
+        "high": 0.22151,
+        "low": 0.0779,
+        "mean": 0.16852,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "fox actor": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 0.0,
+        "mean": 0.97674,
+        "n": 774,
+        "nonzero": 756
+      },
+      "lipGap": {
+        "high": 7.28011,
+        "low": 0.0,
+        "mean": 0.40374,
+        "n": 774,
+        "nonzero": 138
+      },
+      "minContact": {
+        "high": 152.0,
+        "low": 0.0,
+        "mean": 70.52713,
+        "n": 774,
+        "nonzero": 756
+      },
+      "occludedFraction": {
+        "high": 0.36949,
+        "low": 0.05799,
+        "mean": 0.20788,
+        "n": 774,
+        "nonzero": 774
+      }
+    },
+    "grapes": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "lipGap": {
+        "high": 2.0,
+        "low": 0.0,
+        "mean": 0.0404,
+        "n": 198,
+        "nonzero": 6
+      },
+      "minContact": {
+        "high": 103.0,
+        "low": 20.0,
+        "mean": 55.9697,
+        "n": 198,
+        "nonzero": 198
+      },
+      "occludedFraction": {
+        "high": 0.21042,
+        "low": 0.09925,
+        "mean": 0.14367,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "hamburger": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "lipGap": {
+        "high": 2.0,
+        "low": 0.0,
+        "mean": 0.05051,
+        "n": 198,
+        "nonzero": 7
+      },
+      "minContact": {
+        "high": 155.0,
+        "low": 75.0,
+        "mean": 110.69697,
+        "n": 198,
+        "nonzero": 198
+      },
+      "occludedFraction": {
+        "high": 0.26347,
+        "low": 0.17492,
+        "mean": 0.22893,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "hot-dog": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "lipGap": {
+        "high": 0.0,
+        "low": 0.0,
+        "mean": 0.0,
+        "n": 198,
+        "nonzero": 0
+      },
+      "minContact": {
+        "high": 73.0,
+        "low": 15.0,
+        "mean": 36.36364,
+        "n": 198,
+        "nonzero": 198
+      },
+      "occludedFraction": {
+        "high": 0.2343,
+        "low": 0.13982,
+        "mean": 0.1969,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "hot-pepper": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "lipGap": {
+        "high": 2.0,
+        "low": 0.0,
+        "mean": 0.06566,
+        "n": 198,
+        "nonzero": 10
+      },
+      "minContact": {
+        "high": 107.0,
+        "low": 35.0,
+        "mean": 69.39394,
+        "n": 198,
+        "nonzero": 198
+      },
+      "occludedFraction": {
+        "high": 0.35818,
+        "low": 0.20777,
+        "mean": 0.28593,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "ice-cream": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "lipGap": {
+        "high": 4.0,
+        "low": 0.0,
+        "mean": 0.76065,
+        "n": 198,
+        "nonzero": 79
+      },
+      "minContact": {
+        "high": 61.0,
+        "low": 7.0,
+        "mean": 23.60606,
+        "n": 198,
+        "nonzero": 198
+      },
+      "occludedFraction": {
+        "high": 0.17086,
+        "low": 0.03737,
+        "mean": 0.08249,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "ice-pop": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "lipGap": {
+        "high": 5.0,
+        "low": 0.0,
+        "mean": 1.35859,
+        "n": 198,
+        "nonzero": 122
+      },
+      "minContact": {
+        "high": 61.0,
+        "low": 5.0,
+        "mean": 23.39394,
+        "n": 198,
+        "nonzero": 198
+      },
+      "occludedFraction": {
+        "high": 0.16451,
+        "low": 0.02508,
+        "mean": 0.08135,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "kiwi-fruit": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "lipGap": {
+        "high": 2.82843,
+        "low": 0.0,
+        "mean": 0.15432,
+        "n": 198,
+        "nonzero": 19
+      },
+      "minContact": {
+        "high": 119.0,
+        "low": 49.0,
+        "mean": 79.75758,
+        "n": 198,
+        "nonzero": 198
+      },
+      "occludedFraction": {
+        "high": 0.2539,
+        "low": 0.16269,
+        "mean": 0.20049,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "lemon": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "lipGap": {
+        "high": 1.0,
+        "low": 0.0,
+        "mean": 0.02525,
+        "n": 198,
+        "nonzero": 5
+      },
+      "minContact": {
+        "high": 97.0,
+        "low": 33.0,
+        "mean": 58.18182,
+        "n": 198,
+        "nonzero": 198
+      },
+      "occludedFraction": {
+        "high": 0.26642,
+        "low": 0.10278,
+        "mean": 0.1865,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "mango": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "lipGap": {
+        "high": 2.23607,
+        "low": 0.0,
+        "mean": 0.18366,
+        "n": 198,
+        "nonzero": 27
+      },
+      "minContact": {
+        "high": 95.0,
+        "low": 42.0,
+        "mean": 59.60606,
+        "n": 198,
+        "nonzero": 198
+      },
+      "occludedFraction": {
+        "high": 0.30462,
+        "low": 0.19069,
+        "mean": 0.24494,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "meat-on-bone": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "lipGap": {
+        "high": 1.0,
+        "low": 0.0,
+        "mean": 0.0303,
+        "n": 198,
+        "nonzero": 6
+      },
+      "minContact": {
+        "high": 80.0,
+        "low": 33.0,
+        "mean": 48.72727,
+        "n": 198,
+        "nonzero": 198
+      },
+      "occludedFraction": {
+        "high": 0.23536,
+        "low": 0.14134,
+        "mean": 0.20625,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "mushroom": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "lipGap": {
+        "high": 3.0,
+        "low": 0.0,
+        "mean": 0.23951,
+        "n": 198,
+        "nonzero": 30
+      },
+      "minContact": {
+        "high": 95.0,
+        "low": 17.0,
+        "mean": 45.66667,
+        "n": 198,
+        "nonzero": 198
+      },
+      "occludedFraction": {
+        "high": 0.23302,
+        "low": 0.11552,
+        "mean": 0.15873,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "peach": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "lipGap": {
+        "high": 2.82843,
+        "low": 0.0,
+        "mean": 0.23008,
+        "n": 198,
+        "nonzero": 30
+      },
+      "minContact": {
+        "high": 99.0,
+        "low": 41.0,
+        "mean": 65.15152,
+        "n": 198,
+        "nonzero": 198
+      },
+      "occludedFraction": {
+        "high": 0.22388,
+        "low": 0.11098,
+        "mean": 0.16514,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "pear": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "lipGap": {
+        "high": 7.81025,
+        "low": 0.0,
+        "mean": 3.54717,
+        "n": 198,
+        "nonzero": 173
+      },
+      "minContact": {
+        "high": 140.0,
+        "low": 71.0,
+        "mean": 103.09091,
+        "n": 198,
+        "nonzero": 198
+      },
+      "occludedFraction": {
+        "high": 0.32623,
+        "low": 0.21571,
+        "mean": 0.26468,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "pelican actor": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 0.0,
+        "mean": 0.97674,
+        "n": 774,
+        "nonzero": 756
+      },
+      "lipGap": {
+        "high": 10.77033,
+        "low": 0.0,
+        "mean": 0.76019,
+        "n": 774,
+        "nonzero": 252
+      },
+      "minContact": {
+        "high": 127.0,
+        "low": 0.0,
+        "mean": 58.81395,
+        "n": 774,
+        "nonzero": 756
+      },
+      "occludedFraction": {
+        "high": 0.31801,
+        "low": 0.04389,
+        "mean": 0.17249,
+        "n": 774,
+        "nonzero": 774
+      }
+    },
+    "pineapple": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "lipGap": {
+        "high": 5.0,
+        "low": 0.0,
+        "mean": 1.75883,
+        "n": 198,
+        "nonzero": 155
+      },
+      "minContact": {
+        "high": 116.0,
+        "low": 39.0,
+        "mean": 72.51515,
+        "n": 198,
+        "nonzero": 198
+      },
+      "occludedFraction": {
+        "high": 0.30157,
+        "low": 0.16133,
+        "mean": 0.2229,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "pizza": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 0.0,
+        "mean": 0.66667,
+        "n": 198,
+        "nonzero": 132
+      },
+      "lipGap": {
+        "high": 1.0,
+        "low": 0.0,
+        "mean": 0.0404,
+        "n": 198,
+        "nonzero": 8
+      },
+      "minContact": {
+        "high": 51.0,
+        "low": 0.0,
+        "mean": 9.51515,
+        "n": 198,
+        "nonzero": 132
+      },
+      "occludedFraction": {
+        "high": 0.1475,
+        "low": 0.03759,
+        "mean": 0.08771,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "plum-fruit": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "lipGap": {
+        "high": 5.83095,
+        "low": 0.0,
+        "mean": 1.22503,
+        "n": 198,
+        "nonzero": 103
+      },
+      "minContact": {
+        "high": 124.0,
+        "low": 76.0,
+        "mean": 93.75758,
+        "n": 198,
+        "nonzero": 198
+      },
+      "occludedFraction": {
+        "high": 0.29419,
+        "low": 0.19037,
+        "mean": 0.23171,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "rabbit actor": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 0.0,
+        "mean": 0.97674,
+        "n": 774,
+        "nonzero": 756
+      },
+      "lipGap": {
+        "high": 8.06226,
+        "low": 0.0,
+        "mean": 0.25399,
+        "n": 774,
+        "nonzero": 94
+      },
+      "minContact": {
+        "high": 152.0,
+        "low": 0.0,
+        "mean": 70.52713,
+        "n": 774,
+        "nonzero": 756
+      },
+      "occludedFraction": {
+        "high": 0.36949,
+        "low": 0.05799,
+        "mean": 0.20788,
+        "n": 774,
+        "nonzero": 774
+      }
+    },
+    "raspberry": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "lipGap": {
+        "high": 4.24264,
+        "low": 0.0,
+        "mean": 0.53206,
+        "n": 198,
+        "nonzero": 59
+      },
+      "minContact": {
+        "high": 123.0,
+        "low": 59.0,
+        "mean": 82.81818,
+        "n": 198,
+        "nonzero": 198
+      },
+      "occludedFraction": {
+        "high": 0.24565,
+        "low": 0.13542,
+        "mean": 0.18566,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "red panda actor": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 0.0,
+        "mean": 0.97674,
+        "n": 774,
+        "nonzero": 756
+      },
+      "lipGap": {
+        "high": 8.544,
+        "low": 0.0,
+        "mean": 0.43364,
+        "n": 774,
+        "nonzero": 148
+      },
+      "minContact": {
+        "high": 152.0,
+        "low": 0.0,
+        "mean": 70.52713,
+        "n": 774,
+        "nonzero": 756
+      },
+      "occludedFraction": {
+        "high": 0.36949,
+        "low": 0.05799,
+        "mean": 0.20788,
+        "n": 774,
+        "nonzero": 774
+      }
+    },
+    "red-apple": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "lipGap": {
+        "high": 4.12311,
+        "low": 0.0,
+        "mean": 0.41491,
+        "n": 198,
+        "nonzero": 45
+      },
+      "minContact": {
+        "high": 149.0,
+        "low": 88.0,
+        "mean": 117.60606,
+        "n": 198,
+        "nonzero": 198
+      },
+      "occludedFraction": {
+        "high": 0.29171,
+        "low": 0.20252,
+        "mean": 0.24933,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "robot actor": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 0.0,
+        "mean": 0.96124,
+        "n": 774,
+        "nonzero": 744
+      },
+      "lipGap": {
+        "high": 11.18034,
+        "low": 0.0,
+        "mean": 0.47733,
+        "n": 774,
+        "nonzero": 161
+      },
+      "minContact": {
+        "high": 123.0,
+        "low": 0.0,
+        "mean": 54.10078,
+        "n": 774,
+        "nonzero": 744
+      },
+      "occludedFraction": {
+        "high": 0.27574,
+        "low": 0.02508,
+        "mean": 0.16072,
+        "n": 774,
+        "nonzero": 774
+      }
+    },
+    "sandwich": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "lipGap": {
+        "high": 6.32456,
+        "low": 0.0,
+        "mean": 1.00004,
+        "n": 198,
+        "nonzero": 83
+      },
+      "minContact": {
+        "high": 143.0,
+        "low": 62.0,
+        "mean": 97.30303,
+        "n": 198,
+        "nonzero": 198
+      },
+      "occludedFraction": {
+        "high": 0.30654,
+        "low": 0.17575,
+        "mean": 0.25577,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "strawberry": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "lipGap": {
+        "high": 1.41421,
+        "low": 0.0,
+        "mean": 0.07193,
+        "n": 198,
+        "nonzero": 13
+      },
+      "minContact": {
+        "high": 98.0,
+        "low": 29.0,
+        "mean": 61.48485,
+        "n": 198,
+        "nonzero": 198
+      },
+      "occludedFraction": {
+        "high": 0.217,
+        "low": 0.12081,
+        "mean": 0.15926,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "sushi": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "lipGap": {
+        "high": 2.82843,
+        "low": 0.0,
+        "mean": 0.17724,
+        "n": 198,
+        "nonzero": 23
+      },
+      "minContact": {
+        "high": 125.0,
+        "low": 61.0,
+        "mean": 86.87879,
+        "n": 198,
+        "nonzero": 198
+      },
+      "occludedFraction": {
+        "high": 0.2561,
+        "low": 0.16463,
+        "mean": 0.20591,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "taco": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "lipGap": {
+        "high": 2.82843,
+        "low": 0.0,
+        "mean": 0.21468,
+        "n": 198,
+        "nonzero": 28
+      },
+      "minContact": {
+        "high": 103.0,
+        "low": 52.0,
+        "mean": 76.15152,
+        "n": 198,
+        "nonzero": 198
+      },
+      "occludedFraction": {
+        "high": 0.2382,
+        "low": 0.15753,
+        "mean": 0.20482,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "tangerine": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "lipGap": {
+        "high": 3.60555,
+        "low": 0.0,
+        "mean": 0.53966,
+        "n": 198,
+        "nonzero": 56
+      },
+      "minContact": {
+        "high": 134.0,
+        "low": 67.0,
+        "mean": 95.48485,
+        "n": 198,
+        "nonzero": 198
+      },
+      "occludedFraction": {
+        "high": 0.27431,
+        "low": 0.17708,
+        "mean": 0.223,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "test": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 0.0,
+        "mean": 0.97745,
+        "n": 1419,
+        "nonzero": 1387
+      },
+      "lipGap": {
+        "high": 12.08305,
+        "low": 0.0,
+        "mean": 0.46259,
+        "n": 1419,
+        "nonzero": 258
+      },
+      "minContact": {
+        "high": 157.0,
+        "low": 0.0,
+        "mean": 69.12826,
+        "n": 1419,
+        "nonzero": 1387
+      },
+      "occludedFraction": {
+        "high": 0.38787,
+        "low": 0.02508,
+        "mean": 0.20052,
+        "n": 1419,
+        "nonzero": 1419
+      }
+    },
+    "toad actor": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 774,
+        "nonzero": 774
+      },
+      "lipGap": {
+        "high": 9.48683,
+        "low": 0.0,
+        "mean": 0.50547,
+        "n": 774,
+        "nonzero": 169
+      },
+      "minContact": {
+        "high": 157.0,
+        "low": 7.0,
+        "mean": 94.99225,
+        "n": 774,
+        "nonzero": 774
+      },
+      "occludedFraction": {
+        "high": 0.38787,
+        "low": 0.13933,
+        "mean": 0.24484,
+        "n": 774,
+        "nonzero": 774
+      }
+    },
+    "tomato": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "lipGap": {
+        "high": 3.16228,
+        "low": 0.0,
+        "mean": 0.29528,
+        "n": 198,
+        "nonzero": 35
+      },
+      "minContact": {
+        "high": 129.0,
+        "low": 83.0,
+        "mean": 100.27273,
+        "n": 198,
+        "nonzero": 198
+      },
+      "occludedFraction": {
+        "high": 0.27442,
+        "low": 0.18661,
+        "mean": 0.22533,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "train": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 0.0,
+        "mean": 0.97745,
+        "n": 7095,
+        "nonzero": 6935
+      },
+      "lipGap": {
+        "high": 12.08305,
+        "low": 0.0,
+        "mean": 0.61379,
+        "n": 7095,
+        "nonzero": 1825
+      },
+      "minContact": {
+        "high": 157.0,
+        "low": 0.0,
+        "mean": 69.12826,
+        "n": 7095,
+        "nonzero": 6935
+      },
+      "occludedFraction": {
+        "high": 0.38787,
+        "low": 0.02508,
+        "mean": 0.20052,
+        "n": 7095,
+        "nonzero": 7095
+      }
+    },
+    "watermelon": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "lipGap": {
+        "high": 7.07107,
+        "low": 0.0,
+        "mean": 1.40092,
+        "n": 198,
+        "nonzero": 104
+      },
+      "minContact": {
+        "high": 113.0,
+        "low": 8.0,
+        "mean": 56.57576,
+        "n": 198,
+        "nonzero": 198
+      },
+      "occludedFraction": {
+        "high": 0.28995,
+        "low": 0.03351,
+        "mean": 0.16803,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "wizard actor": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 0.0,
+        "mean": 0.97674,
+        "n": 774,
+        "nonzero": 756
+      },
+      "lipGap": {
+        "high": 11.40175,
+        "low": 0.0,
+        "mean": 0.58511,
+        "n": 774,
+        "nonzero": 192
+      },
+      "minContact": {
+        "high": 152.0,
+        "low": 0.0,
+        "mean": 70.52713,
+        "n": 774,
+        "nonzero": 756
+      },
+      "occludedFraction": {
+        "high": 0.36949,
+        "low": 0.05799,
+        "mean": 0.20788,
+        "n": 774,
+        "nonzero": 774
+      }
+    }
+  },
+  "rows": "20c426aaef3e3d83d8a8daed5765cd18aeab71dd422affefec37b3e23d773e3d"
+}

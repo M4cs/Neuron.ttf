@@ -1,0 +1,302 @@
+{
+  "varbeasts": {
+    "average": {
+      "fixed": {
+        "bits": 0.45483954743001953,
+        "bitsPerFrame": 698.63354485251,
+        "branches": 1.809929741753472,
+        "deterministic": 0.6453586154513888,
+        "differentFromMasked": 0.19679090711805558,
+        "modeProbability": 0.8680199517144097,
+        "sameRollChanged": 0.06090630425347223
+      },
+      "natural": {
+        "bits": 0.48339020517078235,
+        "bitsPerFrame": 742.4873551423217,
+        "branches": 1.8627726236979167,
+        "deterministic": 0.6281399197048612,
+        "differentFromMasked": 0.2061225043402778,
+        "modeProbability": 0.8601260715060763,
+        "sameRollChanged": 0.06414794921874999
+      }
+    },
+    "perPrompt": [
+      {
+        "fixed": {
+          "bits": 0.32024521157297287,
+          "bitsPerFrame": 491.89664497608635,
+          "branches": 1.5107014973958333,
+          "deterministic": 0.6730143229166666,
+          "differentFromMasked": 0.18599446614583334,
+          "modeProbability": 0.9043070475260416,
+          "sameRollChanged": 0.050211588541666664
+        },
+        "natural": {
+          "bits": 0.3215658349313635,
+          "bitsPerFrame": 493.9251224545743,
+          "branches": 1.5098876953125,
+          "deterministic": 0.6736653645833334,
+          "differentFromMasked": 0.19364420572916666,
+          "modeProbability": 0.9035898844401041,
+          "sameRollChanged": 0.054768880208333336
+        },
+        "prompt": "a pelican riding a bicycle in a rainbow valley"
+      },
+      {
+        "fixed": {
+          "bits": 0.526718969460554,
+          "bitsPerFrame": 809.040337091411,
+          "branches": 1.9280598958333333,
+          "deterministic": 0.6087646484375,
+          "differentFromMasked": 0.207275390625,
+          "modeProbability": 0.8440297444661459,
+          "sameRollChanged": 0.06424967447916667
+        },
+        "natural": {
+          "bits": 0.534460767310093,
+          "bitsPerFrame": 820.9317385883028,
+          "branches": 1.9441324869791667,
+          "deterministic": 0.6050618489583334,
+          "differentFromMasked": 0.20987955729166666,
+          "modeProbability": 0.8426310221354166,
+          "sameRollChanged": 0.06380208333333333
+        },
+        "prompt": "a robot riding a motorcycle in the mountains"
+      },
+      {
+        "fixed": {
+          "bits": 0.8462658965648192,
+          "bitsPerFrame": 1299.8644171235624,
+          "branches": 2.5814208984375,
+          "deterministic": 0.4267171223958333,
+          "differentFromMasked": 0.3086751302083333,
+          "modeProbability": 0.7568155924479166,
+          "sameRollChanged": 0.10005696614583333
+        },
+        "natural": {
+          "bits": 0.8238172022226236,
+          "bitsPerFrame": 1265.3832226139498,
+          "branches": 2.5375162760416665,
+          "deterministic": 0.4371744791666667,
+          "differentFromMasked": 0.3013509114583333,
+          "modeProbability": 0.7638753255208334,
+          "sameRollChanged": 0.09757486979166667
+        },
+        "prompt": "a fox fishing beside a city canal at dawn"
+      },
+      {
+        "fixed": {
+          "bits": 0.5554867060786085,
+          "bitsPerFrame": 853.2275805367426,
+          "branches": 2.0288492838541665,
+          "deterministic": 0.6025390625,
+          "differentFromMasked": 0.225341796875,
+          "modeProbability": 0.8416290283203125,
+          "sameRollChanged": 0.0789794921875
+        },
+        "natural": {
+          "bits": 0.5633935497296688,
+          "bitsPerFrame": 865.3724923847712,
+          "branches": 2.0438639322916665,
+          "deterministic": 0.6009114583333334,
+          "differentFromMasked": 0.22465006510416666,
+          "modeProbability": 0.8395945231119791,
+          "sameRollChanged": 0.07539876302083333
+        },
+        "prompt": "an owl driving a car in a city"
+      },
+      {
+        "fixed": {
+          "bits": 0.23413901012119556,
+          "bitsPerFrame": 359.6375195461564,
+          "branches": 1.3801676432291667,
+          "deterministic": 0.7652994791666666,
+          "differentFromMasked": 0.1390380859375,
+          "modeProbability": 0.9308420817057291,
+          "sameRollChanged": 0.0423583984375
+        },
+        "natural": {
+          "bits": 0.2618988309304446,
+          "bitsPerFrame": 402.27660430916285,
+          "branches": 1.423583984375,
+          "deterministic": 0.7428385416666666,
+          "differentFromMasked": 0.14689127604166666,
+          "modeProbability": 0.9216410319010416,
+          "sameRollChanged": 0.0450439453125
+        },
+        "prompt": "a raccoon running in a forest"
+      },
+      {
+        "fixed": {
+          "bits": 0.24618149078196647,
+          "bitsPerFrame": 378.1347698411005,
+          "branches": 1.4303792317708333,
+          "deterministic": 0.7958170572916666,
+          "differentFromMasked": 0.11442057291666667,
+          "modeProbability": 0.9304962158203125,
+          "sameRollChanged": 0.029581705729166668
+        },
+        "natural": {
+          "bits": 0.3952050459005008,
+          "bitsPerFrame": 607.0349505031693,
+          "branches": 1.7176513671875,
+          "deterministic": 0.7091878255208334,
+          "differentFromMasked": 0.16031901041666666,
+          "modeProbability": 0.8894246419270834,
+          "sameRollChanged": 0.048299153645833336
+        },
+        "prompt": "a spaceship approaching a planet"
+      }
+    ]
+  },
+  "varstudent": {
+    "average": {
+      "fixed": {
+        "bits": 0.4583092452788136,
+        "bitsPerFrame": 703.9630007482577,
+        "branches": 1.8166368272569446,
+        "deterministic": 0.637356228298611,
+        "differentFromMasked": 0.20016140407986108,
+        "modeProbability": 0.867428249782986,
+        "sameRollChanged": 0.06091308593749999
+      },
+      "natural": {
+        "bits": 0.48542505715798895,
+        "bitsPerFrame": 745.6128877946711,
+        "branches": 1.8669297960069444,
+        "deterministic": 0.6215345594618056,
+        "differentFromMasked": 0.20794677734375,
+        "modeProbability": 0.8598030938042535,
+        "sameRollChanged": 0.06264919704861112
+      }
+    },
+    "perPrompt": [
+      {
+        "fixed": {
+          "bits": 0.33631411491050983,
+          "bitsPerFrame": 516.5784805025431,
+          "branches": 1.5349934895833333,
+          "deterministic": 0.6370849609375,
+          "differentFromMasked": 0.2034912109375,
+          "modeProbability": 0.9008941650390625,
+          "sameRollChanged": 0.054239908854166664
+        },
+        "natural": {
+          "bits": 0.33533077152593677,
+          "bitsPerFrame": 515.0680650638388,
+          "branches": 1.5323079427083333,
+          "deterministic": 0.6469319661458334,
+          "differentFromMasked": 0.2054443359375,
+          "modeProbability": 0.9003092447916666,
+          "sameRollChanged": 0.057942708333333336
+        },
+        "prompt": "a pelican riding a bicycle in a rainbow valley"
+      },
+      {
+        "fixed": {
+          "bits": 0.5229343959907458,
+          "bitsPerFrame": 803.2272322417855,
+          "branches": 1.9172770182291667,
+          "deterministic": 0.6051839192708334,
+          "differentFromMasked": 0.20939127604166666,
+          "modeProbability": 0.8456268310546875,
+          "sameRollChanged": 0.0626220703125
+        },
+        "natural": {
+          "bits": 0.531861849936517,
+          "bitsPerFrame": 816.9398015024901,
+          "branches": 1.939453125,
+          "deterministic": 0.603271484375,
+          "differentFromMasked": 0.211669921875,
+          "modeProbability": 0.844268798828125,
+          "sameRollChanged": 0.060994466145833336
+        },
+        "prompt": "a robot riding a motorcycle in the mountains"
+      },
+      {
+        "fixed": {
+          "bits": 0.8544292701350256,
+          "bitsPerFrame": 1312.4033589273993,
+          "branches": 2.6090901692708335,
+          "deterministic": 0.4277750651041667,
+          "differentFromMasked": 0.3157552083333333,
+          "modeProbability": 0.7562052408854166,
+          "sameRollChanged": 0.1024169921875
+        },
+        "natural": {
+          "bits": 0.8344215351202543,
+          "bitsPerFrame": 1281.6714779447107,
+          "branches": 2.56640625,
+          "deterministic": 0.4346923828125,
+          "differentFromMasked": 0.311767578125,
+          "modeProbability": 0.7619425455729166,
+          "sameRollChanged": 0.09765625
+        },
+        "prompt": "a fox fishing beside a city canal at dawn"
+      },
+      {
+        "fixed": {
+          "bits": 0.556967217633583,
+          "bitsPerFrame": 855.5016462851836,
+          "branches": 2.0316975911458335,
+          "deterministic": 0.600830078125,
+          "differentFromMasked": 0.23502604166666666,
+          "modeProbability": 0.8410135904947916,
+          "sameRollChanged": 0.0811767578125
+        },
+        "natural": {
+          "bits": 0.5621346337149551,
+          "bitsPerFrame": 863.438797386171,
+          "branches": 2.0400797526041665,
+          "deterministic": 0.6000569661458334,
+          "differentFromMasked": 0.2239990234375,
+          "modeProbability": 0.8393656412760416,
+          "sameRollChanged": 0.07389322916666667
+        },
+        "prompt": "an owl driving a car in a city"
+      },
+      {
+        "fixed": {
+          "bits": 0.24079735471035543,
+          "bitsPerFrame": 369.86473683510593,
+          "branches": 1.3822428385416667,
+          "deterministic": 0.7521158854166666,
+          "differentFromMasked": 0.13236490885416666,
+          "modeProbability": 0.92694091796875,
+          "sameRollChanged": 0.037312825520833336
+        },
+        "natural": {
+          "bits": 0.26350682055103053,
+          "bitsPerFrame": 404.7464763663829,
+          "branches": 1.4163818359375,
+          "deterministic": 0.7298990885416666,
+          "differentFromMasked": 0.14501953125,
+          "modeProbability": 0.9196523030598959,
+          "sameRollChanged": 0.04052734375
+        },
+        "prompt": "a raccoon running in a forest"
+      },
+      {
+        "fixed": {
+          "bits": 0.2384131182926624,
+          "bitsPerFrame": 366.20254969752943,
+          "branches": 1.4245198567708333,
+          "deterministic": 0.8011474609375,
+          "differentFromMasked": 0.10493977864583333,
+          "modeProbability": 0.9338887532552084,
+          "sameRollChanged": 0.0277099609375
+        },
+        "natural": {
+          "bits": 0.38529473209923987,
+          "bitsPerFrame": 591.8127085044324,
+          "branches": 1.7069498697916667,
+          "deterministic": 0.71435546875,
+          "differentFromMasked": 0.1497802734375,
+          "modeProbability": 0.893280029296875,
+          "sameRollChanged": 0.044881184895833336
+        },
+        "prompt": "a spaceship approaching a planet"
+      }
+    ]
+  }
+}

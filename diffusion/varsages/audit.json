@@ -1,0 +1,109 @@
+{
+  "portraits": [
+    {
+      "design": "Northwind",
+      "split": "train",
+      "area": 3197,
+      "colors": 13,
+      "box": [
+        4,
+        1,
+        76,
+        70
+      ],
+      "components": [
+        3197
+      ]
+    },
+    {
+      "design": "Starwell",
+      "split": "train",
+      "area": 3233,
+      "colors": 13,
+      "box": [
+        3,
+        1,
+        76,
+        71
+      ],
+      "components": [
+        3233
+      ]
+    },
+    {
+      "design": "Ember glass",
+      "split": "train",
+      "area": 3312,
+      "colors": 13,
+      "box": [
+        6,
+        1,
+        77,
+        70
+      ],
+      "components": [
+        3312
+      ]
+    },
+    {
+      "design": "Thistle crown",
+      "split": "test",
+      "area": 3165,
+      "colors": 13,
+      "box": [
+        4,
+        1,
+        75,
+        68
+      ],
+      "components": [
+        3165
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "one": 0,
+      "two": 1,
+      "changed": 1924,
+      "differentMask": 734,
+      "IoU": 0.79509
+    },
+    {
+      "one": 0,
+      "two": 2,
+      "changed": 2186,
+      "differentMask": 447,
+      "IoU": 0.87148
+    },
+    {
+      "one": 0,
+      "two": 3,
+      "changed": 1556,
+      "differentMask": 512,
+      "IoU": 0.85103
+    },
+    {
+      "one": 1,
+      "two": 2,
+      "changed": 2611,
+      "differentMask": 923,
+      "IoU": 0.75281
+    },
+    {
+      "one": 1,
+      "two": 3,
+      "changed": 1613,
+      "differentMask": 682,
+      "IoU": 0.80734
+    },
+    {
+      "one": 2,
+      "two": 3,
+      "changed": 2350,
+      "differentMask": 579,
+      "IoU": 0.83588
+    }
+  ],
+  "sha256": "971300c9821aa17f710be2dc2db91ea1b1cf6e9a1c4e4f3d354fe9b2102706ba"
+}

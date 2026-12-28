@@ -1,0 +1,2280 @@
+{
+  "candidate": {
+    "actors": {
+      "cat": {
+        "actorOK": 54,
+        "allThreeChanged": 12,
+        "aloneChanged": 42,
+        "n": 54,
+        "nPrompts": 18,
+        "omitObjectChanged": 12,
+        "omitVerbChanged": 42,
+        "propOK": 15,
+        "relaxed": 15,
+        "swapChanged": 24,
+        "swapSameMode": 0,
+        "triple": 12,
+        "tripleAndSwap": 9,
+        "unsupported": 0,
+        "verbOK": 39,
+        "wrongButSwapped": 15
+      },
+      "rabbit": {
+        "actorOK": 54,
+        "allThreeChanged": 6,
+        "aloneChanged": 42,
+        "n": 54,
+        "nPrompts": 18,
+        "omitObjectChanged": 6,
+        "omitVerbChanged": 42,
+        "propOK": 15,
+        "relaxed": 15,
+        "swapChanged": 12,
+        "swapSameMode": 0,
+        "triple": 12,
+        "tripleAndSwap": 3,
+        "unsupported": 0,
+        "verbOK": 39,
+        "wrongButSwapped": 9
+      },
+      "red panda": {
+        "actorOK": 54,
+        "allThreeChanged": 3,
+        "aloneChanged": 39,
+        "n": 54,
+        "nPrompts": 18,
+        "omitObjectChanged": 6,
+        "omitVerbChanged": 39,
+        "propOK": 12,
+        "relaxed": 12,
+        "swapChanged": 12,
+        "swapSameMode": 0,
+        "triple": 12,
+        "tripleAndSwap": 3,
+        "unsupported": 0,
+        "verbOK": 39,
+        "wrongButSwapped": 9
+      },
+      "robot": {
+        "actorOK": 54,
+        "allThreeChanged": 6,
+        "aloneChanged": 42,
+        "n": 54,
+        "nPrompts": 18,
+        "omitObjectChanged": 6,
+        "omitVerbChanged": 42,
+        "propOK": 15,
+        "relaxed": 15,
+        "swapChanged": 12,
+        "swapSameMode": 0,
+        "triple": 12,
+        "tripleAndSwap": 3,
+        "unsupported": 0,
+        "verbOK": 39,
+        "wrongButSwapped": 9
+      },
+      "toad": {
+        "actorOK": 54,
+        "allThreeChanged": 6,
+        "aloneChanged": 42,
+        "n": 54,
+        "nPrompts": 18,
+        "omitObjectChanged": 6,
+        "omitVerbChanged": 42,
+        "propOK": 15,
+        "relaxed": 15,
+        "swapChanged": 12,
+        "swapSameMode": 0,
+        "triple": 12,
+        "tripleAndSwap": 3,
+        "unsupported": 0,
+        "verbOK": 39,
+        "wrongButSwapped": 9
+      },
+      "wizard": {
+        "actorOK": 54,
+        "allThreeChanged": 3,
+        "aloneChanged": 39,
+        "n": 54,
+        "nPrompts": 18,
+        "omitObjectChanged": 6,
+        "omitVerbChanged": 39,
+        "propOK": 12,
+        "relaxed": 12,
+        "swapChanged": 12,
+        "swapSameMode": 0,
+        "triple": 12,
+        "tripleAndSwap": 3,
+        "unsupported": 0,
+        "verbOK": 39,
+        "wrongButSwapped": 9
+      }
+    },
+    "all": {
+      "actorOK": 324,
+      "allThreeChanged": 36,
+      "aloneChanged": 246,
+      "n": 324,
+      "nPrompts": 108,
+      "omitObjectChanged": 42,
+      "omitVerbChanged": 246,
+      "propOK": 84,
+      "relaxed": 84,
+      "swapChanged": 84,
+      "swapSameMode": 0,
+      "triple": 72,
+      "tripleAndSwap": 24,
+      "unsupported": 0,
+      "verbOK": 234,
+      "wrongButSwapped": 60
+    },
+    "color": {
+      "actorMatches": 12,
+      "allAndPixel": 3,
+      "colorAndPixel": 9,
+      "n": 18,
+      "placeAndPixel": 18,
+      "placeMatches": 18
+    },
+    "distinct": [
+      {
+        "actor": "wizard",
+        "outputs": 1,
+        "props": [
+          "noodles"
+        ],
+        "requested": 6,
+        "seed": 107,
+        "verb": "eating"
+      },
+      {
+        "actor": "wizard",
+        "outputs": 1,
+        "props": [
+          "noodles"
+        ],
+        "requested": 6,
+        "seed": 0,
+        "verb": "eating"
+      },
+      {
+        "actor": "wizard",
+        "outputs": 1,
+        "props": [
+          "noodles"
+        ],
+        "requested": 6,
+        "seed": 31,
+        "verb": "eating"
+      },
+      {
+        "actor": "red panda",
+        "outputs": 1,
+        "props": [
+          "noodles"
+        ],
+        "requested": 6,
+        "seed": 107,
+        "verb": "eating"
+      },
+      {
+        "actor": "red panda",
+        "outputs": 1,
+        "props": [
+          "noodles"
+        ],
+        "requested": 6,
+        "seed": 0,
+        "verb": "eating"
+      },
+      {
+        "actor": "red panda",
+        "outputs": 1,
+        "props": [
+          "noodles"
+        ],
+        "requested": 6,
+        "seed": 31,
+        "verb": "eating"
+      },
+      {
+        "actor": "robot",
+        "outputs": 1,
+        "props": [
+          "noodles"
+        ],
+        "requested": 6,
+        "seed": 107,
+        "verb": "eating"
+      },
+      {
+        "actor": "robot",
+        "outputs": 1,
+        "props": [
+          "noodles"
+        ],
+        "requested": 6,
+        "seed": 0,
+        "verb": "eating"
+      },
+      {
+        "actor": "robot",
+        "outputs": 1,
+        "props": [
+          "noodles"
+        ],
+        "requested": 6,
+        "seed": 31,
+        "verb": "eating"
+      },
+      {
+        "actor": "toad",
+        "outputs": 1,
+        "props": [
+          "noodles"
+        ],
+        "requested": 6,
+        "seed": 107,
+        "verb": "eating"
+      },
+      {
+        "actor": "toad",
+        "outputs": 1,
+        "props": [
+          "noodles"
+        ],
+        "requested": 6,
+        "seed": 0,
+        "verb": "eating"
+      },
+      {
+        "actor": "toad",
+        "outputs": 1,
+        "props": [
+          "noodles"
+        ],
+        "requested": 6,
+        "seed": 31,
+        "verb": "eating"
+      },
+      {
+        "actor": "rabbit",
+        "outputs": 1,
+        "props": [
+          "noodles"
+        ],
+        "requested": 6,
+        "seed": 107,
+        "verb": "eating"
+      },
+      {
+        "actor": "rabbit",
+        "outputs": 1,
+        "props": [
+          "noodles"
+        ],
+        "requested": 6,
+        "seed": 0,
+        "verb": "eating"
+      },
+      {
+        "actor": "rabbit",
+        "outputs": 1,
+        "props": [
+          "noodles"
+        ],
+        "requested": 6,
+        "seed": 31,
+        "verb": "eating"
+      },
+      {
+        "actor": "cat",
+        "outputs": 2,
+        "props": [
+          "noodles"
+        ],
+        "requested": 6,
+        "seed": 107,
+        "verb": "eating"
+      },
+      {
+        "actor": "cat",
+        "outputs": 2,
+        "props": [
+          "noodles"
+        ],
+        "requested": 6,
+        "seed": 0,
+        "verb": "eating"
+      },
+      {
+        "actor": "cat",
+        "outputs": 2,
+        "props": [
+          "noodles"
+        ],
+        "requested": 6,
+        "seed": 31,
+        "verb": "eating"
+      },
+      {
+        "actor": "wizard",
+        "outputs": 2,
+        "props": [
+          "crystal"
+        ],
+        "requested": 5,
+        "seed": 107,
+        "verb": "holding"
+      },
+      {
+        "actor": "wizard",
+        "outputs": 2,
+        "props": [
+          "crystal"
+        ],
+        "requested": 5,
+        "seed": 0,
+        "verb": "holding"
+      },
+      {
+        "actor": "wizard",
+        "outputs": 2,
+        "props": [
+          "crystal"
+        ],
+        "requested": 5,
+        "seed": 31,
+        "verb": "holding"
+      },
+      {
+        "actor": "red panda",
+        "outputs": 2,
+        "props": [
+          "crystal"
+        ],
+        "requested": 5,
+        "seed": 107,
+        "verb": "holding"
+      },
+      {
+        "actor": "red panda",
+        "outputs": 2,
+        "props": [
+          "crystal"
+        ],
+        "requested": 5,
+        "seed": 0,
+        "verb": "holding"
+      },
+      {
+        "actor": "red panda",
+        "outputs": 2,
+        "props": [
+          "crystal"
+        ],
+        "requested": 5,
+        "seed": 31,
+        "verb": "holding"
+      },
+      {
+        "actor": "robot",
+        "outputs": 2,
+        "props": [
+          "book",
+          "crystal"
+        ],
+        "requested": 5,
+        "seed": 107,
+        "verb": "holding"
+      },
+      {
+        "actor": "robot",
+        "outputs": 2,
+        "props": [
+          "book",
+          "crystal"
+        ],
+        "requested": 5,
+        "seed": 0,
+        "verb": "holding"
+      },
+      {
+        "actor": "robot",
+        "outputs": 2,
+        "props": [
+          "book",
+          "crystal"
+        ],
+        "requested": 5,
+        "seed": 31,
+        "verb": "holding"
+      },
+      {
+        "actor": "toad",
+        "outputs": 2,
+        "props": [
+          "book",
+          "crystal"
+        ],
+        "requested": 5,
+        "seed": 107,
+        "verb": "holding"
+      },
+      {
+        "actor": "toad",
+        "outputs": 2,
+        "props": [
+          "book",
+          "crystal"
+        ],
+        "requested": 5,
+        "seed": 0,
+        "verb": "holding"
+      },
+      {
+        "actor": "toad",
+        "outputs": 2,
+        "props": [
+          "book",
+          "crystal"
+        ],
+        "requested": 5,
+        "seed": 31,
+        "verb": "holding"
+      },
+      {
+        "actor": "rabbit",
+        "outputs": 2,
+        "props": [
+          "book",
+          "crystal"
+        ],
+        "requested": 5,
+        "seed": 107,
+        "verb": "holding"
+      },
+      {
+        "actor": "rabbit",
+        "outputs": 2,
+        "props": [
+          "book",
+          "crystal"
+        ],
+        "requested": 5,
+        "seed": 0,
+        "verb": "holding"
+      },
+      {
+        "actor": "rabbit",
+        "outputs": 2,
+        "props": [
+          "book",
+          "crystal"
+        ],
+        "requested": 5,
+        "seed": 31,
+        "verb": "holding"
+      },
+      {
+        "actor": "cat",
+        "outputs": 3,
+        "props": [
+          "book",
+          "crystal"
+        ],
+        "requested": 5,
+        "seed": 107,
+        "verb": "holding"
+      },
+      {
+        "actor": "cat",
+        "outputs": 3,
+        "props": [
+          "book",
+          "crystal"
+        ],
+        "requested": 5,
+        "seed": 0,
+        "verb": "holding"
+      },
+      {
+        "actor": "cat",
+        "outputs": 3,
+        "props": [
+          "book",
+          "crystal"
+        ],
+        "requested": 5,
+        "seed": 31,
+        "verb": "holding"
+      },
+      {
+        "actor": "wizard",
+        "outputs": 1,
+        "props": [],
+        "requested": 4,
+        "seed": 107,
+        "verb": "drinking"
+      },
+      {
+        "actor": "wizard",
+        "outputs": 1,
+        "props": [],
+        "requested": 4,
+        "seed": 0,
+        "verb": "drinking"
+      },
+      {
+        "actor": "wizard",
+        "outputs": 1,
+        "props": [],
+        "requested": 4,
+        "seed": 31,
+        "verb": "drinking"
+      },
+      {
+        "actor": "red panda",
+        "outputs": 1,
+        "props": [],
+        "requested": 4,
+        "seed": 107,
+        "verb": "drinking"
+      },
+      {
+        "actor": "red panda",
+        "outputs": 1,
+        "props": [],
+        "requested": 4,
+        "seed": 0,
+        "verb": "drinking"
+      },
+      {
+        "actor": "red panda",
+        "outputs": 1,
+        "props": [],
+        "requested": 4,
+        "seed": 31,
+        "verb": "drinking"
+      },
+      {
+        "actor": "robot",
+        "outputs": 1,
+        "props": [],
+        "requested": 4,
+        "seed": 107,
+        "verb": "drinking"
+      },
+      {
+        "actor": "robot",
+        "outputs": 1,
+        "props": [],
+        "requested": 4,
+        "seed": 0,
+        "verb": "drinking"
+      },
+      {
+        "actor": "robot",
+        "outputs": 1,
+        "props": [],
+        "requested": 4,
+        "seed": 31,
+        "verb": "drinking"
+      },
+      {
+        "actor": "toad",
+        "outputs": 1,
+        "props": [],
+        "requested": 4,
+        "seed": 107,
+        "verb": "drinking"
+      },
+      {
+        "actor": "toad",
+        "outputs": 1,
+        "props": [],
+        "requested": 4,
+        "seed": 0,
+        "verb": "drinking"
+      },
+      {
+        "actor": "toad",
+        "outputs": 1,
+        "props": [],
+        "requested": 4,
+        "seed": 31,
+        "verb": "drinking"
+      },
+      {
+        "actor": "rabbit",
+        "outputs": 1,
+        "props": [],
+        "requested": 4,
+        "seed": 107,
+        "verb": "drinking"
+      },
+      {
+        "actor": "rabbit",
+        "outputs": 1,
+        "props": [],
+        "requested": 4,
+        "seed": 0,
+        "verb": "drinking"
+      },
+      {
+        "actor": "rabbit",
+        "outputs": 1,
+        "props": [],
+        "requested": 4,
+        "seed": 31,
+        "verb": "drinking"
+      },
+      {
+        "actor": "cat",
+        "outputs": 1,
+        "props": [],
+        "requested": 4,
+        "seed": 107,
+        "verb": "drinking"
+      },
+      {
+        "actor": "cat",
+        "outputs": 1,
+        "props": [],
+        "requested": 4,
+        "seed": 0,
+        "verb": "drinking"
+      },
+      {
+        "actor": "cat",
+        "outputs": 1,
+        "props": [],
+        "requested": 4,
+        "seed": 31,
+        "verb": "drinking"
+      },
+      {
+        "actor": "wizard",
+        "outputs": 2,
+        "props": [
+          "bicycle",
+          "motorcycle"
+        ],
+        "requested": 3,
+        "seed": 107,
+        "verb": "riding"
+      },
+      {
+        "actor": "wizard",
+        "outputs": 2,
+        "props": [
+          "bicycle",
+          "motorcycle"
+        ],
+        "requested": 3,
+        "seed": 0,
+        "verb": "riding"
+      },
+      {
+        "actor": "wizard",
+        "outputs": 2,
+        "props": [
+          "bicycle",
+          "motorcycle"
+        ],
+        "requested": 3,
+        "seed": 31,
+        "verb": "riding"
+      },
+      {
+        "actor": "red panda",
+        "outputs": 2,
+        "props": [
+          "bicycle",
+          "motorcycle"
+        ],
+        "requested": 3,
+        "seed": 107,
+        "verb": "riding"
+      },
+      {
+        "actor": "red panda",
+        "outputs": 2,
+        "props": [
+          "bicycle",
+          "motorcycle"
+        ],
+        "requested": 3,
+        "seed": 0,
+        "verb": "riding"
+      },
+      {
+        "actor": "red panda",
+        "outputs": 2,
+        "props": [
+          "bicycle",
+          "motorcycle"
+        ],
+        "requested": 3,
+        "seed": 31,
+        "verb": "riding"
+      },
+      {
+        "actor": "robot",
+        "outputs": 2,
+        "props": [
+          "bicycle",
+          "motorcycle"
+        ],
+        "requested": 3,
+        "seed": 107,
+        "verb": "riding"
+      },
+      {
+        "actor": "robot",
+        "outputs": 2,
+        "props": [
+          "bicycle",
+          "motorcycle"
+        ],
+        "requested": 3,
+        "seed": 0,
+        "verb": "riding"
+      },
+      {
+        "actor": "robot",
+        "outputs": 2,
+        "props": [
+          "bicycle",
+          "motorcycle"
+        ],
+        "requested": 3,
+        "seed": 31,
+        "verb": "riding"
+      },
+      {
+        "actor": "toad",
+        "outputs": 2,
+        "props": [
+          "bicycle",
+          "motorcycle"
+        ],
+        "requested": 3,
+        "seed": 107,
+        "verb": "riding"
+      },
+      {
+        "actor": "toad",
+        "outputs": 2,
+        "props": [
+          "bicycle",
+          "motorcycle"
+        ],
+        "requested": 3,
+        "seed": 0,
+        "verb": "riding"
+      },
+      {
+        "actor": "toad",
+        "outputs": 2,
+        "props": [
+          "bicycle",
+          "motorcycle"
+        ],
+        "requested": 3,
+        "seed": 31,
+        "verb": "riding"
+      },
+      {
+        "actor": "rabbit",
+        "outputs": 2,
+        "props": [
+          "bicycle",
+          "motorcycle"
+        ],
+        "requested": 3,
+        "seed": 107,
+        "verb": "riding"
+      },
+      {
+        "actor": "rabbit",
+        "outputs": 2,
+        "props": [
+          "bicycle",
+          "motorcycle"
+        ],
+        "requested": 3,
+        "seed": 0,
+        "verb": "riding"
+      },
+      {
+        "actor": "rabbit",
+        "outputs": 2,
+        "props": [
+          "bicycle",
+          "motorcycle"
+        ],
+        "requested": 3,
+        "seed": 31,
+        "verb": "riding"
+      },
+      {
+        "actor": "cat",
+        "outputs": 2,
+        "props": [
+          "bicycle",
+          "motorcycle"
+        ],
+        "requested": 3,
+        "seed": 107,
+        "verb": "riding"
+      },
+      {
+        "actor": "cat",
+        "outputs": 2,
+        "props": [
+          "bicycle",
+          "motorcycle"
+        ],
+        "requested": 3,
+        "seed": 0,
+        "verb": "riding"
+      },
+      {
+        "actor": "cat",
+        "outputs": 2,
+        "props": [
+          "bicycle",
+          "motorcycle"
+        ],
+        "requested": 3,
+        "seed": 31,
+        "verb": "riding"
+      }
+    ],
+    "groups": {
+      "drinking": {
+        "actorOK": 72,
+        "allThreeChanged": 0,
+        "aloneChanged": 0,
+        "n": 72,
+        "nPrompts": 24,
+        "omitObjectChanged": 0,
+        "omitVerbChanged": 0,
+        "propOK": 0,
+        "relaxed": 0,
+        "swapChanged": 0,
+        "swapSameMode": 0,
+        "triple": 0,
+        "tripleAndSwap": 0,
+        "unsupported": 0,
+        "verbOK": 0,
+        "wrongButSwapped": 0
+      },
+      "eating": {
+        "actorOK": 108,
+        "allThreeChanged": 3,
+        "aloneChanged": 108,
+        "n": 108,
+        "nPrompts": 36,
+        "omitObjectChanged": 3,
+        "omitVerbChanged": 108,
+        "propOK": 18,
+        "relaxed": 18,
+        "swapChanged": 6,
+        "swapSameMode": 0,
+        "triple": 18,
+        "tripleAndSwap": 3,
+        "unsupported": 0,
+        "verbOK": 108,
+        "wrongButSwapped": 3
+      },
+      "holding": {
+        "actorOK": 90,
+        "allThreeChanged": 15,
+        "aloneChanged": 84,
+        "n": 90,
+        "nPrompts": 30,
+        "omitObjectChanged": 21,
+        "omitVerbChanged": 84,
+        "propOK": 30,
+        "relaxed": 30,
+        "swapChanged": 42,
+        "swapSameMode": 0,
+        "triple": 18,
+        "tripleAndSwap": 3,
+        "unsupported": 0,
+        "verbOK": 72,
+        "wrongButSwapped": 39
+      },
+      "riding": {
+        "actorOK": 54,
+        "allThreeChanged": 18,
+        "aloneChanged": 54,
+        "n": 54,
+        "nPrompts": 18,
+        "omitObjectChanged": 18,
+        "omitVerbChanged": 54,
+        "propOK": 36,
+        "relaxed": 36,
+        "swapChanged": 36,
+        "swapSameMode": 0,
+        "triple": 36,
+        "tripleAndSwap": 18,
+        "unsupported": 0,
+        "verbOK": 54,
+        "wrongButSwapped": 18
+      }
+    },
+    "objectColor": {
+      "divertedToActor": 6,
+      "matches": 0,
+      "movedAndVisible": 6,
+      "movedEquivalent": 9,
+      "n": 15
+    },
+    "quantity": {
+      "doubleAndVisible": 0,
+      "doubleChanges": 9,
+      "doubleTwo": 0,
+      "n": 72,
+      "pluralChanges": 9,
+      "pluralOne": 9,
+      "pluralTwo": 0
+    },
+    "sameSeedOutputsByAction": {
+      "drinking": {
+        "1": 18
+      },
+      "eating": {
+        "1": 15,
+        "2": 3
+      },
+      "holding": {
+        "2": 15,
+        "3": 3
+      },
+      "riding": {
+        "2": 18
+      }
+    },
+    "seeds": {
+      "0": {
+        "actorOK": 108,
+        "allThreeChanged": 12,
+        "aloneChanged": 82,
+        "n": 108,
+        "nPrompts": 108,
+        "omitObjectChanged": 14,
+        "omitVerbChanged": 82,
+        "propOK": 28,
+        "relaxed": 28,
+        "swapChanged": 28,
+        "swapSameMode": 0,
+        "triple": 24,
+        "tripleAndSwap": 8,
+        "unsupported": 0,
+        "verbOK": 78,
+        "wrongButSwapped": 20
+      },
+      "31": {
+        "actorOK": 108,
+        "allThreeChanged": 12,
+        "aloneChanged": 82,
+        "n": 108,
+        "nPrompts": 108,
+        "omitObjectChanged": 14,
+        "omitVerbChanged": 82,
+        "propOK": 28,
+        "relaxed": 28,
+        "swapChanged": 28,
+        "swapSameMode": 0,
+        "triple": 24,
+        "tripleAndSwap": 8,
+        "unsupported": 0,
+        "verbOK": 78,
+        "wrongButSwapped": 20
+      },
+      "107": {
+        "actorOK": 108,
+        "allThreeChanged": 12,
+        "aloneChanged": 82,
+        "n": 108,
+        "nPrompts": 108,
+        "omitObjectChanged": 14,
+        "omitVerbChanged": 82,
+        "propOK": 28,
+        "relaxed": 28,
+        "swapChanged": 28,
+        "swapSameMode": 0,
+        "triple": 24,
+        "tripleAndSwap": 8,
+        "unsupported": 0,
+        "verbOK": 78,
+        "wrongButSwapped": 20
+      }
+    },
+    "varyingSeed": {
+      "allDifferent": 108,
+      "n": 108
+    }
+  },
+  "ultra": {
+    "actors": {
+      "cat": {
+        "actorOK": 54,
+        "allThreeChanged": 48,
+        "aloneChanged": 54,
+        "n": 54,
+        "nPrompts": 18,
+        "omitObjectChanged": 48,
+        "omitVerbChanged": 54,
+        "propOK": 45,
+        "relaxed": 48,
+        "swapChanged": 51,
+        "swapSameMode": 24,
+        "triple": 39,
+        "tripleAndSwap": 39,
+        "unsupported": 0,
+        "verbOK": 42,
+        "wrongButSwapped": 12
+      },
+      "rabbit": {
+        "actorOK": 54,
+        "allThreeChanged": 48,
+        "aloneChanged": 54,
+        "n": 54,
+        "nPrompts": 18,
+        "omitObjectChanged": 48,
+        "omitVerbChanged": 54,
+        "propOK": 45,
+        "relaxed": 48,
+        "swapChanged": 51,
+        "swapSameMode": 24,
+        "triple": 39,
+        "tripleAndSwap": 39,
+        "unsupported": 0,
+        "verbOK": 42,
+        "wrongButSwapped": 12
+      },
+      "red panda": {
+        "actorOK": 54,
+        "allThreeChanged": 48,
+        "aloneChanged": 54,
+        "n": 54,
+        "nPrompts": 18,
+        "omitObjectChanged": 48,
+        "omitVerbChanged": 54,
+        "propOK": 45,
+        "relaxed": 48,
+        "swapChanged": 51,
+        "swapSameMode": 24,
+        "triple": 39,
+        "tripleAndSwap": 39,
+        "unsupported": 0,
+        "verbOK": 42,
+        "wrongButSwapped": 12
+      },
+      "robot": {
+        "actorOK": 54,
+        "allThreeChanged": 48,
+        "aloneChanged": 54,
+        "n": 54,
+        "nPrompts": 18,
+        "omitObjectChanged": 48,
+        "omitVerbChanged": 54,
+        "propOK": 45,
+        "relaxed": 48,
+        "swapChanged": 51,
+        "swapSameMode": 24,
+        "triple": 39,
+        "tripleAndSwap": 39,
+        "unsupported": 0,
+        "verbOK": 42,
+        "wrongButSwapped": 12
+      },
+      "toad": {
+        "actorOK": 54,
+        "allThreeChanged": 48,
+        "aloneChanged": 54,
+        "n": 54,
+        "nPrompts": 18,
+        "omitObjectChanged": 48,
+        "omitVerbChanged": 54,
+        "propOK": 45,
+        "relaxed": 48,
+        "swapChanged": 51,
+        "swapSameMode": 24,
+        "triple": 39,
+        "tripleAndSwap": 39,
+        "unsupported": 0,
+        "verbOK": 42,
+        "wrongButSwapped": 12
+      },
+      "wizard": {
+        "actorOK": 54,
+        "allThreeChanged": 48,
+        "aloneChanged": 54,
+        "n": 54,
+        "nPrompts": 18,
+        "omitObjectChanged": 48,
+        "omitVerbChanged": 54,
+        "propOK": 45,
+        "relaxed": 48,
+        "swapChanged": 51,
+        "swapSameMode": 24,
+        "triple": 39,
+        "tripleAndSwap": 39,
+        "unsupported": 0,
+        "verbOK": 42,
+        "wrongButSwapped": 12
+      }
+    },
+    "all": {
+      "actorOK": 324,
+      "allThreeChanged": 288,
+      "aloneChanged": 324,
+      "n": 324,
+      "nPrompts": 108,
+      "omitObjectChanged": 288,
+      "omitVerbChanged": 324,
+      "propOK": 270,
+      "relaxed": 288,
+      "swapChanged": 306,
+      "swapSameMode": 144,
+      "triple": 234,
+      "tripleAndSwap": 234,
+      "unsupported": 0,
+      "verbOK": 252,
+      "wrongButSwapped": 72
+    },
+    "color": {
+      "actorMatches": 18,
+      "allAndPixel": 12,
+      "colorAndPixel": 18,
+      "n": 18,
+      "placeAndPixel": 18,
+      "placeMatches": 18
+    },
+    "distinct": [
+      {
+        "actor": "wizard",
+        "outputs": 6,
+        "props": [
+          "apple",
+          "banana",
+          "blackberry",
+          "carrot",
+          "noodles",
+          "pizza"
+        ],
+        "requested": 6,
+        "seed": 107,
+        "verb": "eating"
+      },
+      {
+        "actor": "wizard",
+        "outputs": 6,
+        "props": [
+          "apple",
+          "banana",
+          "blackberry",
+          "carrot",
+          "noodles",
+          "pizza"
+        ],
+        "requested": 6,
+        "seed": 0,
+        "verb": "eating"
+      },
+      {
+        "actor": "wizard",
+        "outputs": 6,
+        "props": [
+          "apple",
+          "banana",
+          "blackberry",
+          "carrot",
+          "noodles",
+          "pizza"
+        ],
+        "requested": 6,
+        "seed": 31,
+        "verb": "eating"
+      },
+      {
+        "actor": "red panda",
+        "outputs": 6,
+        "props": [
+          "apple",
+          "banana",
+          "blackberry",
+          "carrot",
+          "noodles",
+          "pizza"
+        ],
+        "requested": 6,
+        "seed": 107,
+        "verb": "eating"
+      },
+      {
+        "actor": "red panda",
+        "outputs": 6,
+        "props": [
+          "apple",
+          "banana",
+          "blackberry",
+          "carrot",
+          "noodles",
+          "pizza"
+        ],
+        "requested": 6,
+        "seed": 0,
+        "verb": "eating"
+      },
+      {
+        "actor": "red panda",
+        "outputs": 6,
+        "props": [
+          "apple",
+          "banana",
+          "blackberry",
+          "carrot",
+          "noodles",
+          "pizza"
+        ],
+        "requested": 6,
+        "seed": 31,
+        "verb": "eating"
+      },
+      {
+        "actor": "robot",
+        "outputs": 6,
+        "props": [
+          "apple",
+          "banana",
+          "blackberry",
+          "carrot",
+          "noodles",
+          "pizza"
+        ],
+        "requested": 6,
+        "seed": 107,
+        "verb": "eating"
+      },
+      {
+        "actor": "robot",
+        "outputs": 6,
+        "props": [
+          "apple",
+          "banana",
+          "blackberry",
+          "carrot",
+          "noodles",
+          "pizza"
+        ],
+        "requested": 6,
+        "seed": 0,
+        "verb": "eating"
+      },
+      {
+        "actor": "robot",
+        "outputs": 6,
+        "props": [
+          "apple",
+          "banana",
+          "blackberry",
+          "carrot",
+          "noodles",
+          "pizza"
+        ],
+        "requested": 6,
+        "seed": 31,
+        "verb": "eating"
+      },
+      {
+        "actor": "toad",
+        "outputs": 6,
+        "props": [
+          "apple",
+          "banana",
+          "blackberry",
+          "carrot",
+          "noodles",
+          "pizza"
+        ],
+        "requested": 6,
+        "seed": 107,
+        "verb": "eating"
+      },
+      {
+        "actor": "toad",
+        "outputs": 6,
+        "props": [
+          "apple",
+          "banana",
+          "blackberry",
+          "carrot",
+          "noodles",
+          "pizza"
+        ],
+        "requested": 6,
+        "seed": 0,
+        "verb": "eating"
+      },
+      {
+        "actor": "toad",
+        "outputs": 6,
+        "props": [
+          "apple",
+          "banana",
+          "blackberry",
+          "carrot",
+          "noodles",
+          "pizza"
+        ],
+        "requested": 6,
+        "seed": 31,
+        "verb": "eating"
+      },
+      {
+        "actor": "rabbit",
+        "outputs": 6,
+        "props": [
+          "apple",
+          "banana",
+          "blackberry",
+          "carrot",
+          "noodles",
+          "pizza"
+        ],
+        "requested": 6,
+        "seed": 107,
+        "verb": "eating"
+      },
+      {
+        "actor": "rabbit",
+        "outputs": 6,
+        "props": [
+          "apple",
+          "banana",
+          "blackberry",
+          "carrot",
+          "noodles",
+          "pizza"
+        ],
+        "requested": 6,
+        "seed": 0,
+        "verb": "eating"
+      },
+      {
+        "actor": "rabbit",
+        "outputs": 6,
+        "props": [
+          "apple",
+          "banana",
+          "blackberry",
+          "carrot",
+          "noodles",
+          "pizza"
+        ],
+        "requested": 6,
+        "seed": 31,
+        "verb": "eating"
+      },
+      {
+        "actor": "cat",
+        "outputs": 6,
+        "props": [
+          "apple",
+          "banana",
+          "blackberry",
+          "carrot",
+          "noodles",
+          "pizza"
+        ],
+        "requested": 6,
+        "seed": 107,
+        "verb": "eating"
+      },
+      {
+        "actor": "cat",
+        "outputs": 6,
+        "props": [
+          "apple",
+          "banana",
+          "blackberry",
+          "carrot",
+          "noodles",
+          "pizza"
+        ],
+        "requested": 6,
+        "seed": 0,
+        "verb": "eating"
+      },
+      {
+        "actor": "cat",
+        "outputs": 6,
+        "props": [
+          "apple",
+          "banana",
+          "blackberry",
+          "carrot",
+          "noodles",
+          "pizza"
+        ],
+        "requested": 6,
+        "seed": 31,
+        "verb": "eating"
+      },
+      {
+        "actor": "wizard",
+        "outputs": 5,
+        "props": [
+          "apple",
+          "blackberry",
+          "book",
+          "crystal",
+          "umbrella"
+        ],
+        "requested": 5,
+        "seed": 107,
+        "verb": "holding"
+      },
+      {
+        "actor": "wizard",
+        "outputs": 5,
+        "props": [
+          "apple",
+          "blackberry",
+          "book",
+          "crystal",
+          "umbrella"
+        ],
+        "requested": 5,
+        "seed": 0,
+        "verb": "holding"
+      },
+      {
+        "actor": "wizard",
+        "outputs": 5,
+        "props": [
+          "apple",
+          "blackberry",
+          "book",
+          "crystal",
+          "umbrella"
+        ],
+        "requested": 5,
+        "seed": 31,
+        "verb": "holding"
+      },
+      {
+        "actor": "red panda",
+        "outputs": 5,
+        "props": [
+          "apple",
+          "blackberry",
+          "book",
+          "crystal",
+          "umbrella"
+        ],
+        "requested": 5,
+        "seed": 107,
+        "verb": "holding"
+      },
+      {
+        "actor": "red panda",
+        "outputs": 5,
+        "props": [
+          "apple",
+          "blackberry",
+          "book",
+          "crystal",
+          "umbrella"
+        ],
+        "requested": 5,
+        "seed": 0,
+        "verb": "holding"
+      },
+      {
+        "actor": "red panda",
+        "outputs": 5,
+        "props": [
+          "apple",
+          "blackberry",
+          "book",
+          "crystal",
+          "umbrella"
+        ],
+        "requested": 5,
+        "seed": 31,
+        "verb": "holding"
+      },
+      {
+        "actor": "robot",
+        "outputs": 5,
+        "props": [
+          "apple",
+          "blackberry",
+          "book",
+          "crystal",
+          "umbrella"
+        ],
+        "requested": 5,
+        "seed": 107,
+        "verb": "holding"
+      },
+      {
+        "actor": "robot",
+        "outputs": 5,
+        "props": [
+          "apple",
+          "blackberry",
+          "book",
+          "crystal",
+          "umbrella"
+        ],
+        "requested": 5,
+        "seed": 0,
+        "verb": "holding"
+      },
+      {
+        "actor": "robot",
+        "outputs": 5,
+        "props": [
+          "apple",
+          "blackberry",
+          "book",
+          "crystal",
+          "umbrella"
+        ],
+        "requested": 5,
+        "seed": 31,
+        "verb": "holding"
+      },
+      {
+        "actor": "toad",
+        "outputs": 5,
+        "props": [
+          "apple",
+          "blackberry",
+          "book",
+          "crystal",
+          "umbrella"
+        ],
+        "requested": 5,
+        "seed": 107,
+        "verb": "holding"
+      },
+      {
+        "actor": "toad",
+        "outputs": 5,
+        "props": [
+          "apple",
+          "blackberry",
+          "book",
+          "crystal",
+          "umbrella"
+        ],
+        "requested": 5,
+        "seed": 0,
+        "verb": "holding"
+      },
+      {
+        "actor": "toad",
+        "outputs": 5,
+        "props": [
+          "apple",
+          "blackberry",
+          "book",
+          "crystal",
+          "umbrella"
+        ],
+        "requested": 5,
+        "seed": 31,
+        "verb": "holding"
+      },
+      {
+        "actor": "rabbit",
+        "outputs": 5,
+        "props": [
+          "apple",
+          "blackberry",
+          "book",
+          "crystal",
+          "umbrella"
+        ],
+        "requested": 5,
+        "seed": 107,
+        "verb": "holding"
+      },
+      {
+        "actor": "rabbit",
+        "outputs": 5,
+        "props": [
+          "apple",
+          "blackberry",
+          "book",
+          "crystal",
+          "umbrella"
+        ],
+        "requested": 5,
+        "seed": 0,
+        "verb": "holding"
+      },
+      {
+        "actor": "rabbit",
+        "outputs": 5,
+        "props": [
+          "apple",
+          "blackberry",
+          "book",
+          "crystal",
+          "umbrella"
+        ],
+        "requested": 5,
+        "seed": 31,
+        "verb": "holding"
+      },
+      {
+        "actor": "cat",
+        "outputs": 5,
+        "props": [
+          "apple",
+          "blackberry",
+          "book",
+          "crystal",
+          "umbrella"
+        ],
+        "requested": 5,
+        "seed": 107,
+        "verb": "holding"
+      },
+      {
+        "actor": "cat",
+        "outputs": 5,
+        "props": [
+          "apple",
+          "blackberry",
+          "book",
+          "crystal",
+          "umbrella"
+        ],
+        "requested": 5,
+        "seed": 0,
+        "verb": "holding"
+      },
+      {
+        "actor": "cat",
+        "outputs": 5,
+        "props": [
+          "apple",
+          "blackberry",
+          "book",
+          "crystal",
+          "umbrella"
+        ],
+        "requested": 5,
+        "seed": 31,
+        "verb": "holding"
+      },
+      {
+        "actor": "wizard",
+        "outputs": 3,
+        "props": [
+          "generic beverage",
+          "hot beverage",
+          "milk"
+        ],
+        "requested": 4,
+        "seed": 107,
+        "verb": "drinking"
+      },
+      {
+        "actor": "wizard",
+        "outputs": 3,
+        "props": [
+          "generic beverage",
+          "hot beverage",
+          "milk"
+        ],
+        "requested": 4,
+        "seed": 0,
+        "verb": "drinking"
+      },
+      {
+        "actor": "wizard",
+        "outputs": 3,
+        "props": [
+          "generic beverage",
+          "hot beverage",
+          "milk"
+        ],
+        "requested": 4,
+        "seed": 31,
+        "verb": "drinking"
+      },
+      {
+        "actor": "red panda",
+        "outputs": 3,
+        "props": [
+          "generic beverage",
+          "hot beverage",
+          "milk"
+        ],
+        "requested": 4,
+        "seed": 107,
+        "verb": "drinking"
+      },
+      {
+        "actor": "red panda",
+        "outputs": 3,
+        "props": [
+          "generic beverage",
+          "hot beverage",
+          "milk"
+        ],
+        "requested": 4,
+        "seed": 0,
+        "verb": "drinking"
+      },
+      {
+        "actor": "red panda",
+        "outputs": 3,
+        "props": [
+          "generic beverage",
+          "hot beverage",
+          "milk"
+        ],
+        "requested": 4,
+        "seed": 31,
+        "verb": "drinking"
+      },
+      {
+        "actor": "robot",
+        "outputs": 3,
+        "props": [
+          "generic beverage",
+          "hot beverage",
+          "milk"
+        ],
+        "requested": 4,
+        "seed": 107,
+        "verb": "drinking"
+      },
+      {
+        "actor": "robot",
+        "outputs": 3,
+        "props": [
+          "generic beverage",
+          "hot beverage",
+          "milk"
+        ],
+        "requested": 4,
+        "seed": 0,
+        "verb": "drinking"
+      },
+      {
+        "actor": "robot",
+        "outputs": 3,
+        "props": [
+          "generic beverage",
+          "hot beverage",
+          "milk"
+        ],
+        "requested": 4,
+        "seed": 31,
+        "verb": "drinking"
+      },
+      {
+        "actor": "toad",
+        "outputs": 3,
+        "props": [
+          "generic beverage",
+          "hot beverage",
+          "milk"
+        ],
+        "requested": 4,
+        "seed": 107,
+        "verb": "drinking"
+      },
+      {
+        "actor": "toad",
+        "outputs": 3,
+        "props": [
+          "generic beverage",
+          "hot beverage",
+          "milk"
+        ],
+        "requested": 4,
+        "seed": 0,
+        "verb": "drinking"
+      },
+      {
+        "actor": "toad",
+        "outputs": 3,
+        "props": [
+          "generic beverage",
+          "hot beverage",
+          "milk"
+        ],
+        "requested": 4,
+        "seed": 31,
+        "verb": "drinking"
+      },
+      {
+        "actor": "rabbit",
+        "outputs": 3,
+        "props": [
+          "generic beverage",
+          "hot beverage",
+          "milk"
+        ],
+        "requested": 4,
+        "seed": 107,
+        "verb": "drinking"
+      },
+      {
+        "actor": "rabbit",
+        "outputs": 3,
+        "props": [
+          "generic beverage",
+          "hot beverage",
+          "milk"
+        ],
+        "requested": 4,
+        "seed": 0,
+        "verb": "drinking"
+      },
+      {
+        "actor": "rabbit",
+        "outputs": 3,
+        "props": [
+          "generic beverage",
+          "hot beverage",
+          "milk"
+        ],
+        "requested": 4,
+        "seed": 31,
+        "verb": "drinking"
+      },
+      {
+        "actor": "cat",
+        "outputs": 3,
+        "props": [
+          "generic beverage",
+          "hot beverage",
+          "milk"
+        ],
+        "requested": 4,
+        "seed": 107,
+        "verb": "drinking"
+      },
+      {
+        "actor": "cat",
+        "outputs": 3,
+        "props": [
+          "generic beverage",
+          "hot beverage",
+          "milk"
+        ],
+        "requested": 4,
+        "seed": 0,
+        "verb": "drinking"
+      },
+      {
+        "actor": "cat",
+        "outputs": 3,
+        "props": [
+          "generic beverage",
+          "hot beverage",
+          "milk"
+        ],
+        "requested": 4,
+        "seed": 31,
+        "verb": "drinking"
+      },
+      {
+        "actor": "wizard",
+        "outputs": 3,
+        "props": [
+          "bicycle",
+          "horse",
+          "motorcycle"
+        ],
+        "requested": 3,
+        "seed": 107,
+        "verb": "riding"
+      },
+      {
+        "actor": "wizard",
+        "outputs": 3,
+        "props": [
+          "bicycle",
+          "horse",
+          "motorcycle"
+        ],
+        "requested": 3,
+        "seed": 0,
+        "verb": "riding"
+      },
+      {
+        "actor": "wizard",
+        "outputs": 3,
+        "props": [
+          "bicycle",
+          "horse",
+          "motorcycle"
+        ],
+        "requested": 3,
+        "seed": 31,
+        "verb": "riding"
+      },
+      {
+        "actor": "red panda",
+        "outputs": 3,
+        "props": [
+          "bicycle",
+          "horse",
+          "motorcycle"
+        ],
+        "requested": 3,
+        "seed": 107,
+        "verb": "riding"
+      },
+      {
+        "actor": "red panda",
+        "outputs": 3,
+        "props": [
+          "bicycle",
+          "horse",
+          "motorcycle"
+        ],
+        "requested": 3,
+        "seed": 0,
+        "verb": "riding"
+      },
+      {
+        "actor": "red panda",
+        "outputs": 3,
+        "props": [
+          "bicycle",
+          "horse",
+          "motorcycle"
+        ],
+        "requested": 3,
+        "seed": 31,
+        "verb": "riding"
+      },
+      {
+        "actor": "robot",
+        "outputs": 3,
+        "props": [
+          "bicycle",
+          "horse",
+          "motorcycle"
+        ],
+        "requested": 3,
+        "seed": 107,
+        "verb": "riding"
+      },
+      {
+        "actor": "robot",
+        "outputs": 3,
+        "props": [
+          "bicycle",
+          "horse",
+          "motorcycle"
+        ],
+        "requested": 3,
+        "seed": 0,
+        "verb": "riding"
+      },
+      {
+        "actor": "robot",
+        "outputs": 3,
+        "props": [
+          "bicycle",
+          "horse",
+          "motorcycle"
+        ],
+        "requested": 3,
+        "seed": 31,
+        "verb": "riding"
+      },
+      {
+        "actor": "toad",
+        "outputs": 3,
+        "props": [
+          "bicycle",
+          "horse",
+          "motorcycle"
+        ],
+        "requested": 3,
+        "seed": 107,
+        "verb": "riding"
+      },
+      {
+        "actor": "toad",
+        "outputs": 3,
+        "props": [
+          "bicycle",
+          "horse",
+          "motorcycle"
+        ],
+        "requested": 3,
+        "seed": 0,
+        "verb": "riding"
+      },
+      {
+        "actor": "toad",
+        "outputs": 3,
+        "props": [
+          "bicycle",
+          "horse",
+          "motorcycle"
+        ],
+        "requested": 3,
+        "seed": 31,
+        "verb": "riding"
+      },
+      {
+        "actor": "rabbit",
+        "outputs": 3,
+        "props": [
+          "bicycle",
+          "horse",
+          "motorcycle"
+        ],
+        "requested": 3,
+        "seed": 107,
+        "verb": "riding"
+      },
+      {
+        "actor": "rabbit",
+        "outputs": 3,
+        "props": [
+          "bicycle",
+          "horse",
+          "motorcycle"
+        ],
+        "requested": 3,
+        "seed": 0,
+        "verb": "riding"
+      },
+      {
+        "actor": "rabbit",
+        "outputs": 3,
+        "props": [
+          "bicycle",
+          "horse",
+          "motorcycle"
+        ],
+        "requested": 3,
+        "seed": 31,
+        "verb": "riding"
+      },
+      {
+        "actor": "cat",
+        "outputs": 3,
+        "props": [
+          "bicycle",
+          "horse",
+          "motorcycle"
+        ],
+        "requested": 3,
+        "seed": 107,
+        "verb": "riding"
+      },
+      {
+        "actor": "cat",
+        "outputs": 3,
+        "props": [
+          "bicycle",
+          "horse",
+          "motorcycle"
+        ],
+        "requested": 3,
+        "seed": 0,
+        "verb": "riding"
+      },
+      {
+        "actor": "cat",
+        "outputs": 3,
+        "props": [
+          "bicycle",
+          "horse",
+          "motorcycle"
+        ],
+        "requested": 3,
+        "seed": 31,
+        "verb": "riding"
+      }
+    ],
+    "groups": {
+      "drinking": {
+        "actorOK": 72,
+        "allThreeChanged": 72,
+        "aloneChanged": 72,
+        "n": 72,
+        "nPrompts": 24,
+        "omitObjectChanged": 72,
+        "omitVerbChanged": 72,
+        "propOK": 18,
+        "relaxed": 36,
+        "swapChanged": 54,
+        "swapSameMode": 0,
+        "triple": 18,
+        "tripleAndSwap": 18,
+        "unsupported": 0,
+        "verbOK": 36,
+        "wrongButSwapped": 36
+      },
+      "eating": {
+        "actorOK": 108,
+        "allThreeChanged": 90,
+        "aloneChanged": 108,
+        "n": 108,
+        "nPrompts": 36,
+        "omitObjectChanged": 90,
+        "omitVerbChanged": 108,
+        "propOK": 108,
+        "relaxed": 108,
+        "swapChanged": 108,
+        "swapSameMode": 108,
+        "triple": 108,
+        "tripleAndSwap": 108,
+        "unsupported": 0,
+        "verbOK": 108,
+        "wrongButSwapped": 0
+      },
+      "holding": {
+        "actorOK": 90,
+        "allThreeChanged": 90,
+        "aloneChanged": 90,
+        "n": 90,
+        "nPrompts": 30,
+        "omitObjectChanged": 90,
+        "omitVerbChanged": 90,
+        "propOK": 90,
+        "relaxed": 90,
+        "swapChanged": 90,
+        "swapSameMode": 36,
+        "triple": 54,
+        "tripleAndSwap": 54,
+        "unsupported": 0,
+        "verbOK": 54,
+        "wrongButSwapped": 36
+      },
+      "riding": {
+        "actorOK": 54,
+        "allThreeChanged": 36,
+        "aloneChanged": 54,
+        "n": 54,
+        "nPrompts": 18,
+        "omitObjectChanged": 36,
+        "omitVerbChanged": 54,
+        "propOK": 54,
+        "relaxed": 54,
+        "swapChanged": 54,
+        "swapSameMode": 0,
+        "triple": 54,
+        "tripleAndSwap": 54,
+        "unsupported": 0,
+        "verbOK": 54,
+        "wrongButSwapped": 0
+      }
+    },
+    "objectColor": {
+      "divertedToActor": 0,
+      "matches": 15,
+      "movedAndVisible": 15,
+      "movedEquivalent": 0,
+      "n": 15
+    },
+    "quantity": {
+      "doubleAndVisible": 72,
+      "doubleChanges": 72,
+      "doubleTwo": 72,
+      "n": 72,
+      "pluralChanges": 9,
+      "pluralOne": 72,
+      "pluralTwo": 0
+    },
+    "sameSeedOutputsByAction": {
+      "drinking": {
+        "3": 18
+      },
+      "eating": {
+        "6": 18
+      },
+      "holding": {
+        "5": 18
+      },
+      "riding": {
+        "3": 18
+      }
+    },
+    "seeds": {
+      "0": {
+        "actorOK": 108,
+        "allThreeChanged": 96,
+        "aloneChanged": 108,
+        "n": 108,
+        "nPrompts": 108,
+        "omitObjectChanged": 96,
+        "omitVerbChanged": 108,
+        "propOK": 90,
+        "relaxed": 96,
+        "swapChanged": 102,
+        "swapSameMode": 48,
+        "triple": 78,
+        "tripleAndSwap": 78,
+        "unsupported": 0,
+        "verbOK": 84,
+        "wrongButSwapped": 24
+      },
+      "31": {
+        "actorOK": 108,
+        "allThreeChanged": 96,
+        "aloneChanged": 108,
+        "n": 108,
+        "nPrompts": 108,
+        "omitObjectChanged": 96,
+        "omitVerbChanged": 108,
+        "propOK": 90,
+        "relaxed": 96,
+        "swapChanged": 102,
+        "swapSameMode": 48,
+        "triple": 78,
+        "tripleAndSwap": 78,
+        "unsupported": 0,
+        "verbOK": 84,
+        "wrongButSwapped": 24
+      },
+      "107": {
+        "actorOK": 108,
+        "allThreeChanged": 96,
+        "aloneChanged": 108,
+        "n": 108,
+        "nPrompts": 108,
+        "omitObjectChanged": 96,
+        "omitVerbChanged": 108,
+        "propOK": 90,
+        "relaxed": 96,
+        "swapChanged": 102,
+        "swapSameMode": 48,
+        "triple": 78,
+        "tripleAndSwap": 78,
+        "unsupported": 0,
+        "verbOK": 84,
+        "wrongButSwapped": 24
+      }
+    },
+    "varyingSeed": {
+      "allDifferent": 108,
+      "n": 108
+    }
+  }
+}

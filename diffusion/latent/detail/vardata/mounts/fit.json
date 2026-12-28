@@ -1,0 +1,696 @@
+{
+  "batch": 24576,
+  "channels": 1,
+  "checkpoint": "7e157fd7ae86ae8e623385c317892ba9ae1c6cb52683a56be4626ef4b622c6c4",
+  "corpus": "d23336e627d3d421e4938513c0c1ac37c00109bc560c67fc5e4348f05c006e8c",
+  "detail": [
+    [
+      "horse",
+      0,
+      "Sorrel courser"
+    ],
+    [
+      "horse",
+      1,
+      "Dapple grey"
+    ],
+    [
+      "horse",
+      2,
+      "Night charger"
+    ],
+    [
+      "unicorn",
+      0,
+      "Orchard star"
+    ],
+    [
+      "unicorn",
+      1,
+      "Blue comet"
+    ],
+    [
+      "unicorn",
+      2,
+      "Nebula colt"
+    ],
+    [
+      "pegasus",
+      0,
+      "Cirrus racer"
+    ],
+    [
+      "pegasus",
+      1,
+      "Firebird runner"
+    ],
+    [
+      "pegasus",
+      2,
+      "Midnight roan"
+    ],
+    [
+      "camel",
+      0,
+      "Saffron caravan"
+    ],
+    [
+      "camel",
+      1,
+      "Sandstone pacer"
+    ],
+    [
+      "camel",
+      2,
+      "Snow steppe"
+    ],
+    [
+      "elephant",
+      0,
+      "River giant"
+    ],
+    [
+      "elephant",
+      1,
+      "Amber ear"
+    ],
+    [
+      "elephant",
+      2,
+      "Mist valley"
+    ],
+    [
+      "rhinoceros",
+      0,
+      "Slate sentinel"
+    ],
+    [
+      "rhinoceros",
+      1,
+      "Clay horn"
+    ],
+    [
+      "rhinoceros",
+      2,
+      "Granite ridge"
+    ],
+    [
+      "tiger",
+      0,
+      "Bengal flame"
+    ],
+    [
+      "tiger",
+      1,
+      "Snow Bengal"
+    ],
+    [
+      "tiger",
+      2,
+      "Marsh tiger"
+    ],
+    [
+      "dog",
+      0,
+      "Hill collie"
+    ],
+    [
+      "dog",
+      1,
+      "Cattle dog"
+    ],
+    [
+      "dog",
+      2,
+      "Arctic husky"
+    ],
+    [
+      "lion",
+      0,
+      "Dune king"
+    ],
+    [
+      "lion",
+      1,
+      "White mane"
+    ],
+    [
+      "lion",
+      2,
+      "Ember lord"
+    ],
+    [
+      "sauropod",
+      0,
+      "Fern giant"
+    ],
+    [
+      "sauropod",
+      1,
+      "Tide pools"
+    ],
+    [
+      "sauropod",
+      2,
+      "Orange cliff"
+    ],
+    [
+      "t-rex",
+      0,
+      "Cinder jaw"
+    ],
+    [
+      "t-rex",
+      1,
+      "Jade tyrant"
+    ],
+    [
+      "t-rex",
+      2,
+      "Night quarry"
+    ],
+    [
+      "dragon",
+      0,
+      "Tidal horn"
+    ],
+    [
+      "dragon",
+      1,
+      "Ember crest"
+    ],
+    [
+      "dragon",
+      2,
+      "Violet sky"
+    ],
+    [
+      "whale",
+      0,
+      "Indigo humpback"
+    ],
+    [
+      "whale",
+      1,
+      "Orca"
+    ],
+    [
+      "whale",
+      2,
+      "Glacier blue"
+    ],
+    [
+      "dolphin",
+      0,
+      "Streamline"
+    ],
+    [
+      "dolphin",
+      1,
+      "Rose river"
+    ],
+    [
+      "dolphin",
+      2,
+      "Dusky spinner"
+    ]
+  ],
+  "faces": [
+    [
+      46,
+      56
+    ],
+    [
+      48,
+      54
+    ],
+    [
+      46,
+      58
+    ],
+    [
+      46,
+      56
+    ],
+    [
+      48,
+      54
+    ],
+    [
+      46,
+      58
+    ],
+    [
+      46,
+      56
+    ],
+    [
+      48,
+      54
+    ],
+    [
+      46,
+      58
+    ],
+    [
+      46,
+      48
+    ],
+    [
+      48,
+      46
+    ],
+    [
+      46,
+      50
+    ],
+    [
+      46,
+      70
+    ],
+    [
+      48,
+      68
+    ],
+    [
+      46,
+      72
+    ],
+    [
+      52,
+      82
+    ],
+    [
+      54,
+      78
+    ],
+    [
+      52,
+      84
+    ],
+    [
+      48,
+      60
+    ],
+    [
+      48,
+      62
+    ],
+    [
+      48,
+      60
+    ],
+    [
+      48,
+      60
+    ],
+    [
+      48,
+      62
+    ],
+    [
+      48,
+      60
+    ],
+    [
+      48,
+      60
+    ],
+    [
+      48,
+      62
+    ],
+    [
+      48,
+      60
+    ],
+    [
+      44,
+      46
+    ],
+    [
+      46,
+      48
+    ],
+    [
+      44,
+      46
+    ],
+    [
+      56,
+      52
+    ],
+    [
+      58,
+      56
+    ],
+    [
+      56,
+      54
+    ],
+    [
+      48,
+      56
+    ],
+    [
+      50,
+      58
+    ],
+    [
+      48,
+      56
+    ],
+    [
+      48,
+      78
+    ],
+    [
+      48,
+      78
+    ],
+    [
+      48,
+      78
+    ],
+    [
+      58,
+      76
+    ],
+    [
+      58,
+      76
+    ],
+    [
+      58,
+      76
+    ]
+  ],
+  "history": [
+    {
+      "ce": 2.836289167404175,
+      "ink": 0.06068704277276993,
+      "step": 1
+    },
+    {
+      "ce": 0.00019404076738283038,
+      "ink": 1.0,
+      "step": 1000
+    },
+    {
+      "ce": 0.0004429804685059935,
+      "ink": 1.0,
+      "step": 2000
+    },
+    {
+      "ce": 0.00010538388596614823,
+      "ink": 0.9999999403953552,
+      "step": 3000
+    },
+    {
+      "ce": 6.894072430441156e-05,
+      "ink": 1.0,
+      "step": 4000
+    },
+    {
+      "ce": 5.105694799567573e-05,
+      "ink": 1.0,
+      "step": 5000
+    }
+  ],
+  "keys": [
+    "name",
+    "layout",
+    "design",
+    "coat"
+  ],
+  "keysHash": "c1e5cf32f96e22d486a7028eafa9f3cb293066a4e822efd58a7148f662a3056d",
+  "n": 17,
+  "params": 4224188,
+  "rowCount": 42,
+  "seconds": 19.843999999997322,
+  "seed": 432109,
+  "split": "train",
+  "steps": 5000,
+  "structures": [
+    [
+      "horse",
+      0
+    ],
+    [
+      "horse",
+      1
+    ],
+    [
+      "horse",
+      2
+    ],
+    [
+      "unicorn",
+      0
+    ],
+    [
+      "unicorn",
+      1
+    ],
+    [
+      "unicorn",
+      2
+    ],
+    [
+      "pegasus",
+      0
+    ],
+    [
+      "pegasus",
+      1
+    ],
+    [
+      "pegasus",
+      2
+    ],
+    [
+      "camel",
+      0
+    ],
+    [
+      "camel",
+      1
+    ],
+    [
+      "camel",
+      2
+    ],
+    [
+      "elephant",
+      0
+    ],
+    [
+      "elephant",
+      1
+    ],
+    [
+      "elephant",
+      2
+    ],
+    [
+      "rhinoceros",
+      0
+    ],
+    [
+      "rhinoceros",
+      1
+    ],
+    [
+      "rhinoceros",
+      2
+    ],
+    [
+      "tiger",
+      0
+    ],
+    [
+      "tiger",
+      1
+    ],
+    [
+      "tiger",
+      2
+    ],
+    [
+      "dog",
+      0
+    ],
+    [
+      "dog",
+      1
+    ],
+    [
+      "dog",
+      2
+    ],
+    [
+      "lion",
+      0
+    ],
+    [
+      "lion",
+      1
+    ],
+    [
+      "lion",
+      2
+    ],
+    [
+      "sauropod",
+      0
+    ],
+    [
+      "sauropod",
+      1
+    ],
+    [
+      "sauropod",
+      2
+    ],
+    [
+      "t-rex",
+      0
+    ],
+    [
+      "t-rex",
+      1
+    ],
+    [
+      "t-rex",
+      2
+    ],
+    [
+      "dragon",
+      0
+    ],
+    [
+      "dragon",
+      1
+    ],
+    [
+      "dragon",
+      2
+    ],
+    [
+      "whale",
+      0
+    ],
+    [
+      "whale",
+      1
+    ],
+    [
+      "whale",
+      2
+    ],
+    [
+      "dolphin",
+      0
+    ],
+    [
+      "dolphin",
+      1
+    ],
+    [
+      "dolphin",
+      2
+    ]
+  ],
+  "trainingOnly": {
+    "fitInk": 1.0,
+    "fitMask": 1.0,
+    "unique": 42
+  },
+  "vocab": {
+    "coat": [
+      "chestnut",
+      "frost",
+      "black",
+      "ivory",
+      "plum",
+      "cloud",
+      "slate",
+      "buckskin",
+      "brown",
+      "silver",
+      "teal",
+      "gold",
+      "amber",
+      "leaf",
+      "jade",
+      "coal",
+      "grey",
+      "candy"
+    ],
+    "design": [
+      "Sorrel courser",
+      "Dapple grey",
+      "Night charger",
+      "Orchard star",
+      "Blue comet",
+      "Nebula colt",
+      "Cirrus racer",
+      "Firebird runner",
+      "Midnight roan",
+      "Saffron caravan",
+      "Sandstone pacer",
+      "Snow steppe",
+      "River giant",
+      "Amber ear",
+      "Mist valley",
+      "Slate sentinel",
+      "Clay horn",
+      "Granite ridge",
+      "Bengal flame",
+      "Snow Bengal",
+      "Marsh tiger",
+      "Hill collie",
+      "Cattle dog",
+      "Arctic husky",
+      "Dune king",
+      "White mane",
+      "Ember lord",
+      "Fern giant",
+      "Tide pools",
+      "Orange cliff",
+      "Cinder jaw",
+      "Jade tyrant",
+      "Night quarry",
+      "Tidal horn",
+      "Ember crest",
+      "Violet sky",
+      "Indigo humpback",
+      "Orca",
+      "Glacier blue",
+      "Streamline",
+      "Rose river",
+      "Dusky spinner"
+    ],
+    "layout": [
+      0,
+      1,
+      2
+    ],
+    "name": [
+      "horse",
+      "unicorn",
+      "pegasus",
+      "camel",
+      "elephant",
+      "rhinoceros",
+      "tiger",
+      "dog",
+      "lion",
+      "sauropod",
+      "t-rex",
+      "dragon",
+      "whale",
+      "dolphin"
+    ]
+  }
+}

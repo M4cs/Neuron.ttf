@@ -22,7 +22,10 @@ const mapping=new Map((words?.combine||[]).map(([n,a,c,h])=>[[n,a,c].join(','),h
 const maxWords=words?Object.keys(words.lex).reduce((n,k)=>Math.max(n,k.split(' ').length),1):0
 const filler=new Set('a an the and then that this i me my its his her which want please see show make generate draw put give can you could would picture of on in it as with to is at through by from across under above along down up next during for there having do be over some like around near being looking look to between into by beside sitting using little with wearing'.split(' '))
 function describe(text){
- let relation=-1,other=-1
+ let relation=-1,other=-1,objectHue=-1,right=false,quantity=1,implied=false
+ const binding=words.binding
+ const eligible=i=>i>=words.first&&i<words.first+words.count
+ const terms=[]
  const t=text.split(' '), slots=[-1,-1,-1,-1,-1],used=[],ignored=[],approx=[]
  for(let j=0;j<t.length;){
     let term,v,k
@@ -31,22 +34,42 @@ function describe(text){
        if(Object.hasOwn(words.lex,term)){v=words.lex[term];break}
     }
     if(!v){if(!filler.has(t[j]))ignored.push(t[j]);j++;continue}
+    terms.push([term,v]);j+=k
+ }
+ let after=null
+ for(let j=terms.length-1;j>=0;--j){
+    let v=terms[j][1]
+    if(v[6]>=0&&!eligible(after?.[0]))v=terms[j][1]=[v[6],-1,-1,-1,-1]
+    if(binding?.adjacent&&eligible(v[0])&&eligible(after?.[0])){
+       terms.splice(j+1,0,['',[-1,-1,-1,-1,-1,0]])
+       after=null
+    }else after=v
+ }
+ for(const [term,v] of terms){
+    if(v[7]>=2){if(quantity===1)quantity=v[7];continue}
     const old=slots.slice()
     const rel=(v[5]??-1)
+    if(binding&&rel===words.relations.length)right=true
+    if(right&&v[2]>=0&&objectHue<0)objectHue=v[2]
     if(rel>=0){if(relation<0)relation=rel}
     else if(relation>=0&&other<0&&v[0]>=0)other=v[0]
-    for(let i=0;i<slots.length;i++)if(slots[i]<0&&v[i]>=0)slots[i]=v[i]
+    for(let i=0;i<slots.length;i++)if(slots[i]<0&&v[i]>=0&&!(right&&i===2))slots[i]=v[i]
     if(old.some((q,i)=>q!==slots[i])){
        used.push([term,v]);if(['approx','typo'].includes(words.tags[term]))approx.push(term)
-    }else if(!filler.has(term)&&rel<0&&!(v[0]>=0&&other===v[0]))ignored.push(term)
-    j+=k
+    }else if(!filler.has(term)&&rel<0&&!(v[0]>=0&&other===v[0])&&!(right&&v[2]>=0))ignored.push(term)
  }
  const [n,a,c,l,w]=slots, mix=mapping.get([n,a,c].join(','))
- const eligible=i=>i>=words.first&&i<words.first+words.count
+ if(binding?.implicit&&eligible(n)&&relation===words.relations.length&&other<0&&binding.implicit[a]>=0){
+    other=words.first+binding.implicit[a];implied=true
+ }
+ if(binding?.amounts&&eligible(n)&&quantity===2&&a<0&&relation<0){other=n;relation=0}
  const relationName=eligible(n)&&eligible(other)&&relation>=0?words.relations[relation]:null
  const noun=n-words.first
  const pose=eligible(n)&&a>=0?(words.groups?words.bodyTable[words.groups[noun]][a]:words.motion[a]):-1
- const subjectId=relationName?relationName.index:pose
+ const role=eligible(n)&&eligible(other)&&a>=0&&binding&&relation===words.relations.length&&!binding.keep[a].includes(other-words.first)?binding.poses[binding.group[noun]][a]:-1
+ const vehicle=binding?.vehicles&&a===binding.ride?binding.vehicles[other-words.first]:undefined
+ const driven=eligible(n)&&vehicle!==undefined?words.bodyTable[words.groups[noun]][vehicle]:pose
+ const subjectId=role>=0?role:relationName?relationName.index:driven
  const attached=subjectId>=0
  const id=attached?subjectId:(mix??(n>=0?n:words.empty))
  const [actor,act,ink,home]=spec.semantic[id]
@@ -56,12 +79,15 @@ function describe(text){
  const hue=words.colors[c]
  const matched=attached||actor!=='scene'||w>=0||a>=0||l>=0
  if(!matched)return {matched:false,summary:'No subject, action or setting recognized. Try one concrete noun or search below.'}
- if(a>=0&&(!relationName&&act!==words.actions[a]||actor==='scene'&&!attached))ignored.push(words.actions[a])
- if(c>=0&&mix!==undefined&&hue!==ink)ignored.push(hue)
+ if(vehicle!==undefined&&objectHue>=0)ignored.push('vehicle color')
+ if(a>=0&&(!relationName&&act!==words.actions[vehicle??a]||actor==='scene'&&!attached))ignored.push(words.actions[a])
+ if(!attached&&c>=0&&mix!==undefined&&hue!==ink)ignored.push(hue)
  const tint=c>=0&&(mix===undefined||attached)&&words.colorsEnabled&&(actor!=='scene'||attached)?hue+' ':''
  const label=i=>bare(cards[i][0])
- const action=({cycling:'riding a bicycle',riding:'riding a motorcycle',driving:'driving a car'})[act]||act
- const subject=attached?tint+label(n)+' '+(relationName?relationName.name+' '+label(other):action):actor==='scene'?'Background':tint+label(id)
+ const action=role>=0?act:({cycling:'riding a bicycle',riding:'riding a motorcycle',driving:'driving a car'})[act]||act
+ const obj=(quantity>1?quantity+' × ':'')+(objectHue>=0?words.colors[objectHue]+' ':'')+(other>=0?label(other):'')+(implied?' (default)':'')
+ if(quantity>1&&role<0&&!(quantity===2&&a<0&&other===n))ignored.push('count')
+ const subject=attached?tint+label(n)+' '+(role>=0?action+' '+obj:relationName?relationName.name+' '+label(other):action):actor==='scene'?'Background':tint+label(id)
  if(attached&&!relationName&&!spec.anatomy.includes(noun))approx.push('generic pose')
  if(relationName&&c>=0)approx.push('shared color')
  if(!attached&&relation>=0&&other>=0&&!eligible(n))ignored.push(label(other))
@@ -73,7 +99,7 @@ function describe(text){
 function tape(s){
  const digits='ABCDEFGHIJKLMNOPQRSTUVWXYZ234567'
  let x=s^0xa5366b4d,out=''
- for(let i=0;i<3077;++i){x^=x<<13;x^=x>>>17;x^=x<<5;if(i>=4)out+=digits[i===4?s&31:x>>>27]}
+ for(let i=0;i<(2*(spec.sites||1536)+5);++i){x^=x<<13;x^=x>>>17;x^=x<<5;if(i>=4)out+=digits[i===4?s&31:x>>>27]}
  return out
 }
 function tell(text,bad=false){$('hint').textContent=text;$('hint').classList.toggle('bad',bad)}
@@ -130,6 +156,25 @@ function chooseVerb(v){
  verb=v
  for(const el of $('verbs').children)el.classList.toggle('active',el.dataset.action===v)
  update()
+}
+if(words?.binding){
+ const set=$('compose')
+ set.hidden=false
+ const who=$('who'),doing=$('doing'),thing=$('thing')
+ const list=cards.slice(words.first,words.first+words.count).map((v,i)=>({name:bare(v[0]),id:i})).sort((a,b)=>a.name.localeCompare(b.name))
+ const art=s=>(/^[aeiou]/i.test(s)?'an ':'a ')+s
+ for(const s of list){
+    who.add(new Option(s.name,s.name));thing.add(new Option(s.name,s.name))
+ }
+ for(const a of words.binding.actions)doing.add(new Option(a,a))
+ who.value='wizard';doing.value='eating';thing.value='blackberry'
+ function phrase(){
+    const item=thing.value
+    const s=art(who.value)+' '+doing.value+' '+(item==='orange'?'an orange':art(item))
+    pick(s+(place.value?' '+place.value:''))
+ }
+ $('composeRun').onclick=phrase
+ for(const el of [who,thing,doing])el.onchange=phrase
 }
 if(spec.motions){
  for(const a of ['',...spec.motions]){

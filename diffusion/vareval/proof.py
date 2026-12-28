@@ -18,6 +18,7 @@ def build(folder):
         copyfile(src,target)
     assert digest(target.read_bytes())==raw['sourceHashes']['ttf']==digest(src.read_bytes())
     panel=freeze()
+    panel={**panel,'tapes':raw.get('extendedTapes',panel['tapes'])}
     css=[];links=[];targets=[];cases=[]
     for k,text in zip(NAMES,PROMPTS):
         label=escape(text)
@@ -35,7 +36,7 @@ def build(folder):
             caption='Pose '+str(i%raw['slots'])+' · Backdrop '+chr(65+(i//raw['slots'])%raw['worlds'])
             figs.append('<figure><div class="frame"><pre contenteditable="plaintext-only" dir="ltr" translate="no" spellcheck="false">'+ink+
                 '</pre></div><figcaption><strong>Seed '+str(i).zfill(2)+'</strong><span>'+caption+'</span></figcaption></figure>')
-        cases.append('<article class="'+k+'"><h1>'+label+'</h1><p>One caption, sixteen lines of type. The first character after | selects a pose and backdrop. The remaining 3,072 set the noise. No JavaScript runs here.</p><div class="grid">'+''.join(figs)+'</div></article>')
+        cases.append('<article class="'+k+'"><h1>'+label+'</h1><p>One caption, sixteen lines of type. The first character after | selects a pose and backdrop. The remaining '+format(len(panel['tapes'][0])-1,',')+' set the noise. No JavaScript runs here.</p><div class="grid">'+''.join(figs)+'</div></article>')
     s=(HERE/'proof.html').read_text(encoding='utf8')
     for key,value in dict(NAME=raw['directory'],FILE=target.name,URL=target.name,STEP=str(raw['steps']),
       LINKS=''.join(links),TARGETS=''.join(targets),CASES=''.join(cases),SELECTION='\n'.join(css)).items():
@@ -49,6 +50,7 @@ def build(folder):
 def test(folder,engine,targets):
     dest=build(folder)
     panel=freeze();raw=get(folder/'run.json')
+    panel={**panel,'tapes':raw.get('extendedTapes',panel['tapes'])}
     checks=[]
     def compare(k,img,bounds,actual):
         caption=PROMPTS[NAMES.index(k)]

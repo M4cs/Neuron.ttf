@@ -1,0 +1,366 @@
+{
+  "binary": "378ff0fd4b308fe8cfd296050440ae43102e997a4a9f5416e5c3b4a9dead3293",
+  "cases": [
+    {
+      "codes": "9155ae7603926d6c8471a893679ed8ca9795c3539063e899f9f99cf5fbca6246",
+      "inputHash": "115cb1a90c0daf3cdd8cb903cd524d38f67b6d8b2dfb9df43d8aede4d5b0dc83",
+      "pixels": "de53560b6a9811b0e5c0cb97075ff1f302cf2750e283c2ec45e43d0d9d8d4285",
+      "prompt": "a wizard eating a blackberry",
+      "stage": 8,
+      "tape": 0,
+      "variant": "cluster2"
+    },
+    {
+      "codes": "3ae565b0ad91485c34baba9575b644bfb09a8f8af114cd86d218f0c8b099eee0",
+      "inputHash": "8bed69b26ab9e3385f86a8bd2ec9b8c0dc2c927809445e3754a6e5e15fee38d6",
+      "pixels": "1c79d81c7f7033f7cf273e915bc90b4904b4e23afa16af6ff5bc65282bddc916",
+      "prompt": "a wizard eating a blackberry",
+      "stage": 8,
+      "tape": 15,
+      "variant": "cluster2"
+    },
+    {
+      "codes": "5be031f68aabe2f4a634febf271d6103db0c3fdbde25d3d2cbfcffa03aec818f",
+      "inputHash": "7d57849c805b8e7b6a4f56db060576c685886f4107fe26cd7e6013d78109d167",
+      "pixels": "0540e461b53810224b10633eaf20b878334f5b568df9ac2ddb0bfc2435654663",
+      "prompt": "a wizard eating a blackberry",
+      "stage": 8,
+      "tape": 0,
+      "variant": "cluster4"
+    },
+    {
+      "codes": "7e72d73d432d2daa8fda9614490e01c6b9dbcca107ead427344e9c65f6ab3364",
+      "inputHash": "8d2cb9f74aae20a32773bfb6ae117afc54a1542593d0f053c84ca87141849d66",
+      "pixels": "797f42c4088b869ddfd35062e45ac7692dbb97e83da333ba536d8ec234b8e011",
+      "prompt": "a wizard eating a blackberry",
+      "stage": 8,
+      "tape": 15,
+      "variant": "cluster4"
+    },
+    {
+      "codes": "d562cd88d66a533ab60d33ae3a0b3810a4e174908bf0b25db2182c48fd04061f",
+      "inputHash": "4f454c1b8f92e4ea2daf7117beded7108b40543b63c0a8fe16f6de614c8f9835",
+      "pixels": "1135ae64852f0125de5bfd9bba51d7b19d0a9c20599e248187c28006e90667fd",
+      "prompt": "a wizard eating a blackberry",
+      "stage": 8,
+      "tape": 0,
+      "variant": "cluster8"
+    },
+    {
+      "codes": "eb21de2f45874197fc1b183fdce2767e130f48c754708c677e11c1cf212024a0",
+      "inputHash": "09e2a376ebe71e42810debee3912beb2fb72c271a85dda40990604e768ba65d1",
+      "pixels": "39522e0353aee4d7ea070efefa99ea00fc297d13592bdd1f7ac10f9d8149d1cf",
+      "prompt": "a wizard eating a blackberry",
+      "stage": 8,
+      "tape": 15,
+      "variant": "cluster8"
+    },
+    {
+      "codes": "d2867cedab76f4385458a38db2286bd099f44bd87d8e2141aedcf7c3a2004ed4",
+      "inputHash": "530bf42d10959e68e67b4382fa31baf968b4117a35c4ecf72ad2d07df92240b2",
+      "pixels": "b36f6c134cb6345cfa9a4b97a66901a0ef5b7962b65e99e089bc5c62557c9154",
+      "prompt": "a wizard eating a blackberry",
+      "stage": 8,
+      "tape": 0,
+      "variant": "order4"
+    },
+    {
+      "codes": "b490fc9ad169233a06dc3e8e90a9fbf7bcc83c1fdede709d659919ff8ee512bd",
+      "inputHash": "7acc6dfb9f844210f492de03b460b4901891dc4ec29cb4ac0fc10aaaed5b1254",
+      "pixels": "18f11c348632fc01a88156fc7942074757e117fa20d7630f8b31eff883789ca3",
+      "prompt": "a wizard eating a blackberry",
+      "stage": 8,
+      "tape": 15,
+      "variant": "order4"
+    },
+    {
+      "codes": "968967a8e1054d7788abffd7528fbedef7ed9c8a0ea2132a2b01315542710824",
+      "inputHash": "bf86b73437075a7c79272236e8dcf2a906787992dbe0bb660879dde2d4864ac9",
+      "pixels": "813404b92d9b3dd120c4cc0989121d465670230e5ca1da538b5a2665f83f5df3",
+      "prompt": "a wizard eating a blackberry",
+      "stage": 8,
+      "tape": 0,
+      "variant": "mixed4"
+    },
+    {
+      "codes": "29c72af46047bd4202d15c56b3f116fadb9250e1054e589220ba8edfd3988bc0",
+      "inputHash": "dffad939cfa63cbadea4ed64aa775911aa885b0aea2106e04fd6fd725795dbf1",
+      "pixels": "92ac5e54d88ac95cfd6989e7f9ec366222d412a7e275b5b9da58e53aa8f88304",
+      "prompt": "a wizard eating a blackberry",
+      "stage": 8,
+      "tape": 15,
+      "variant": "mixed4"
+    },
+    {
+      "codes": "6fbcead2923d5759ffe40d88813a0223a38d9001941b0c100632604f58c64220",
+      "inputHash": "adb15d6b733e438b6843b8bcecca205ba77020e705676a09e19125ba97b2fccd",
+      "pixels": "27d092f7e7b2e2d656e9df9bc7bd721e837b5646d6780828f8464de96ae95b58",
+      "prompt": "a cat throwing a ball",
+      "stage": 8,
+      "tape": 0,
+      "variant": "cluster2"
+    },
+    {
+      "codes": "06fd3cd1b56cd752691bbde3f1739151b382c1ac909f3f39f021bff38b777c8d",
+      "inputHash": "4dce06887df5cba49962c9cb686c7a038789a0a1ad398e3210342bf2e90a91f1",
+      "pixels": "97a70a36224a780a908e424d018ffc6e892a25829e824f14931a8e22cb79f40f",
+      "prompt": "a cat throwing a ball",
+      "stage": 8,
+      "tape": 15,
+      "variant": "cluster2"
+    },
+    {
+      "codes": "5014bb976af9b2b3f474702e854e49feed08dbf04bcad82cf283eebceeef80c9",
+      "inputHash": "48e092eb0ba8dae7a0d82a2477edf43f8934ca9b5194fc0db3b4714839877787",
+      "pixels": "04345663300cf58c1a75b7200864fa44758e57a575cb5b5757fb38dbe4f2646e",
+      "prompt": "a cat throwing a ball",
+      "stage": 8,
+      "tape": 0,
+      "variant": "cluster4"
+    },
+    {
+      "codes": "31e995100f11e842fd0935de1174a02168aa994b3e129c44d324be4b20661361",
+      "inputHash": "7eec388c74df9a3c0730d4550639d356dc8b0d8eddfe79bc0c4815ad33d7b81b",
+      "pixels": "0f99a0785be5eade8fe31d706d6ac895102b7ce38bbb58cc3555b57868891039",
+      "prompt": "a cat throwing a ball",
+      "stage": 8,
+      "tape": 15,
+      "variant": "cluster4"
+    },
+    {
+      "codes": "ad15e78b2b49bf3cdcd8cf2b7b1ef937127b1116affac608920a820b0cf4d80d",
+      "inputHash": "e3716a5afd75f0983e164a8e1fe753d75f1980f9cf874d748fabcb7c43059b44",
+      "pixels": "6daf48c44aa3164bf40d4cd5afad86b4afe1af65c5f9ef23eed963076b98da73",
+      "prompt": "a cat throwing a ball",
+      "stage": 8,
+      "tape": 0,
+      "variant": "cluster8"
+    },
+    {
+      "codes": "a74ca1d86f010d49cf12c7226d3f37856ef305951f8b7ee1618c2296a7f0428c",
+      "inputHash": "3ab5ed0f9ec9fab874f40be89aab14f38bb02c57447887e1bbd9a9153b77b8cd",
+      "pixels": "7ad3716eda7081d23ab65702ea118958760bb610c9b9b27012638c08e6a1d057",
+      "prompt": "a cat throwing a ball",
+      "stage": 8,
+      "tape": 15,
+      "variant": "cluster8"
+    },
+    {
+      "codes": "919fe7c17c89265a7d84247083ec7036ccc3e1ae398635f854a0c81f26026a89",
+      "inputHash": "8ab9c72cf762bef485a7dff2d9c4cc8ac3b41b74b1ca3e1dc31800167a92c4f9",
+      "pixels": "932c16db514c0179ef1bab62e7a398d12884710ba3bf13f0b783b2ac45ccc848",
+      "prompt": "a cat throwing a ball",
+      "stage": 8,
+      "tape": 0,
+      "variant": "order4"
+    },
+    {
+      "codes": "0ccfc7f86d075e86dd7c13341f7f76e7f06be8f8f11dd856d4d960a40b05bf45",
+      "inputHash": "1ecc720ef8b6e5893b3cd90a50f3e4f4a926dba179f2f0ed22d627742f8a88ab",
+      "pixels": "6e174c007ef280d565b3a1e4d31101aad6be7e48bf4d79c8fe525c15159c1459",
+      "prompt": "a cat throwing a ball",
+      "stage": 8,
+      "tape": 15,
+      "variant": "order4"
+    },
+    {
+      "codes": "ade11f60e56ca2f1b2e87bd30723522ea3e7de7a7650fe2f021e99c062a83933",
+      "inputHash": "e1e5dbfef94655e3455f89299bc15721c73bfb767e8af7f6f2bf9e638ea1e6c6",
+      "pixels": "42b10aaa52fdce81332b0dec704383139bbaa9eed4215320bc1b0e79d6afd1b1",
+      "prompt": "a cat throwing a ball",
+      "stage": 8,
+      "tape": 0,
+      "variant": "mixed4"
+    },
+    {
+      "codes": "85f0dad4f693ac927a03acac0564d4f1c519b9b3309a1d47036625864740003f",
+      "inputHash": "426f5673a0775b554bc8c129a979a337e2845fe0ea54800f7411c95387af4d73",
+      "pixels": "5f5ff7b9ce36478f45553a589061bb3436608bfa10447e8827042779e8a515a5",
+      "prompt": "a cat throwing a ball",
+      "stage": 8,
+      "tape": 15,
+      "variant": "mixed4"
+    },
+    {
+      "codes": "9706309d176ce45b334c94180ddbbe523372cca8964db5ec0c507f33411c1b6f",
+      "inputHash": "621f98319f3baba53b295e9ee988acfa3ae38056e74fa0eba69b12eaab05f37b",
+      "pixels": "efbf4f34dc1746934a0e50961a5f68bb349ffbef5aac3853721e174ac41a7fa7",
+      "prompt": "a red panda holding a guitar",
+      "stage": 8,
+      "tape": 0,
+      "variant": "cluster2"
+    },
+    {
+      "codes": "f837226517a108adce71436962dda672eed33f6acb540ceb6aee4a2e0b8a0c56",
+      "inputHash": "de265fecb35addce939ec1e72d47d79c12f19934f28408db663de613326a149e",
+      "pixels": "d3f5c592284a21d9569b6b738aef23e98b7e4b4f3f7f39a69a8c026a349fee3e",
+      "prompt": "a red panda holding a guitar",
+      "stage": 8,
+      "tape": 15,
+      "variant": "cluster2"
+    },
+    {
+      "codes": "3fcf6afffe8fbae49e9062b79628560179049dee0090c7151cc280567a46c022",
+      "inputHash": "fe0e9a22a35971c3dbfdf7d6120507465db49877d11a31df658d6b812c60ea77",
+      "pixels": "b2bfa4916d12f06c30b755880c13d6bd7fc10ed7c378cbd4d270dd4d458b3952",
+      "prompt": "a red panda holding a guitar",
+      "stage": 8,
+      "tape": 0,
+      "variant": "cluster4"
+    },
+    {
+      "codes": "ec55aef8b1bdef95bcd01cc39a199dcedf2ea61880b4df1c46c4155213af6a89",
+      "inputHash": "fc93ad26092eee77fc5c8885d08a266a8d8dead3b440999bf1d5ca264c5a2e43",
+      "pixels": "3d1621d1e25dc7c93ffb0f988602e83b5b6d70dcc1e89faa865c9da5acc7063b",
+      "prompt": "a red panda holding a guitar",
+      "stage": 8,
+      "tape": 15,
+      "variant": "cluster4"
+    },
+    {
+      "codes": "073e11ac31408f661945f83d05fe5bc5b77095988d74e5c1d6781744dbf5add0",
+      "inputHash": "2f1cb973e7c4987b995308e070dd2941936b041a5a778660f87808f04361eec5",
+      "pixels": "26139035c534c01eb5928af6da3e74f12609fb119d4cbe652c22be3b720006d5",
+      "prompt": "a red panda holding a guitar",
+      "stage": 8,
+      "tape": 0,
+      "variant": "cluster8"
+    },
+    {
+      "codes": "341978f323d87540b2ad6f1ad7782458a8c89ec5f0f18d99a66a887d3b3aad34",
+      "inputHash": "6fe15af94dcd428399118df937bce0c05ee670c8e8ecdbac51fec1b475d90c05",
+      "pixels": "e5748603acc97f95a7e1fd611cd63f1d36d6c62eef3bb5da8ef803b900ca3fe0",
+      "prompt": "a red panda holding a guitar",
+      "stage": 8,
+      "tape": 15,
+      "variant": "cluster8"
+    },
+    {
+      "codes": "79da419c79442398b9ac8ed6454b3cb78c6c4ae29701c89edfc15e5598aebd76",
+      "inputHash": "929214737641f72fa9d357df660451fe35374a11c1a36677c0d2945cd037821b",
+      "pixels": "dad54c0bcfa0604a9fcc4a4650c71b2c5f910eb04ca1a1198d92de1afca10f06",
+      "prompt": "a red panda holding a guitar",
+      "stage": 8,
+      "tape": 0,
+      "variant": "order4"
+    },
+    {
+      "codes": "daa537656456d1f4b3fb23f9a57e91de94e4d57fb7f4e2520030e4adbab9da30",
+      "inputHash": "cc6dbc77d47594964a2fad084a82f7517aa5f753b505ed6f22a386fd7b5ad0b0",
+      "pixels": "89a59ab72dad1988f7524b1aaead2bc8168ae00f7dc2d091022b409fd54d3f67",
+      "prompt": "a red panda holding a guitar",
+      "stage": 8,
+      "tape": 15,
+      "variant": "order4"
+    },
+    {
+      "codes": "28f85a35b14ccfa84f2565cb0a3981180201b28fda75e67ca7b347ee513adaca",
+      "inputHash": "da9a54489a9d87543154f07f899154b1d3649db8f1d8e84bb95d400c6040a613",
+      "pixels": "27af6a03a675d65fd0c38cbb0a61dc418b482549608461e379a3fae2fa38371d",
+      "prompt": "a red panda holding a guitar",
+      "stage": 8,
+      "tape": 0,
+      "variant": "mixed4"
+    },
+    {
+      "codes": "b79287d85db5d1f063d78ec054bb364236e352d2badb5ffe75ff93a037f85a99",
+      "inputHash": "ba7da1245fe482f5bbdd8632f0d0094b7bcbbcf5c17c729d8008f16c176220b9",
+      "pixels": "452a2078ee97f49a654e4608d940f453dadf9cea693373509381f85a78042520",
+      "prompt": "a red panda holding a guitar",
+      "stage": 8,
+      "tape": 15,
+      "variant": "mixed4"
+    },
+    {
+      "codes": "b7b136c41093c60b648dd7dd91ac510f40651817a7a085c017bcb3a3fa484022",
+      "inputHash": "419ebe05370ff2926537f3012c5d3630c13d573ed704936bff2d5fdc9aa0f852",
+      "pixels": "d120deb30c75a6fbdebde9ca1bee14711308512fb847a9002c66afd3e4395f83",
+      "prompt": "a fox fishing beside a city canal at dawn",
+      "stage": 8,
+      "tape": 0,
+      "variant": "cluster2"
+    },
+    {
+      "codes": "2eb3d1fe6f2da0b4a02ede367f84864500bef8ee1106595d06d7ab6b622d3a21",
+      "inputHash": "237a9cfadc7232cb8614fbeb362562c74529cdda943f9e03326ed07686f44883",
+      "pixels": "06855ebb2f3bd01d44bc4a06b58fd4aaa09993db278b84b7cfbdb29895a14e73",
+      "prompt": "a fox fishing beside a city canal at dawn",
+      "stage": 8,
+      "tape": 15,
+      "variant": "cluster2"
+    },
+    {
+      "codes": "f0397b4e6b5069fa72457ecd2de12dc8b958a21061ae78f3202b41312b0e95d5",
+      "inputHash": "25cef6a51e5c40b14d4c810266a484e52d1aa616635d8fb858c91bccf63778fb",
+      "pixels": "26eceb48876130945cb6d8913cae43ea267b0ecb29438779c9919d162ec2c2dc",
+      "prompt": "a fox fishing beside a city canal at dawn",
+      "stage": 8,
+      "tape": 0,
+      "variant": "cluster4"
+    },
+    {
+      "codes": "433d8ed4d59764a8106328ae163b688557239299128fafe8bfb0948f25a399d6",
+      "inputHash": "26bccdbaee922675e71ba106c75082db705c4e6e9e88afcde129d512e0566642",
+      "pixels": "075582cc282e8be8b4936189c9ae7af42ca2fe407e750db7c9e6e6cb7dd41a8d",
+      "prompt": "a fox fishing beside a city canal at dawn",
+      "stage": 8,
+      "tape": 15,
+      "variant": "cluster4"
+    },
+    {
+      "codes": "2e00b3231989ba97e6dbc43c313fd83a79fb5176f357433e860de5b79313721f",
+      "inputHash": "1bb8a1978bb4459abec1444291ea815b8f2c48ba5959085e95dd30a1a10ac430",
+      "pixels": "4e850d2d1392dc9d45f715490c1d8e938b7786d7ead5c4fe61f11aac7f4e4613",
+      "prompt": "a fox fishing beside a city canal at dawn",
+      "stage": 8,
+      "tape": 0,
+      "variant": "cluster8"
+    },
+    {
+      "codes": "ac4675a03e53e76c4f78fc6db912be265b89a49e9a788a12d672e37ae5e2a2a8",
+      "inputHash": "ad14917e7156834d03fced8c2043c8f7757a77d8c7db25bfa58d42283d29bff2",
+      "pixels": "2e17e9d4cf10db259740941be9b9dd869bba83e8e1bc4d11e6ba7774acbcb25d",
+      "prompt": "a fox fishing beside a city canal at dawn",
+      "stage": 8,
+      "tape": 15,
+      "variant": "cluster8"
+    },
+    {
+      "codes": "92e49e06d0de62385ed4d599a8d9829c9ea58dc114452f437e824d1ec4986ca2",
+      "inputHash": "8498d2cbf34a1c83336e12376652a0df87c8e098a942dd327822500b4e9b7d37",
+      "pixels": "02711c43a2b9aca15828b6f7a045cc788853c89bbb64623c99f724fb0226c44d",
+      "prompt": "a fox fishing beside a city canal at dawn",
+      "stage": 8,
+      "tape": 0,
+      "variant": "order4"
+    },
+    {
+      "codes": "5aa6381541f333bf3306499b3be294baef61fce94d4d4bde71dbd19bee8e31bf",
+      "inputHash": "6c35261efe03ba35d9fad33e1242e4c356946c416d9fe00940267d4240350265",
+      "pixels": "cefcb5bc8adce5c30eafb42fdc2aba7d0b22f25d79d5f3d9113fe6dd2391ac29",
+      "prompt": "a fox fishing beside a city canal at dawn",
+      "stage": 8,
+      "tape": 15,
+      "variant": "order4"
+    },
+    {
+      "codes": "8d3a3df74849f79f52ef0aff2c08f359e854019463c09a56c00ca75c50357e6f",
+      "inputHash": "9997d21f9b0864b027725e556d929f6279d09615b336c3a1783b9b617b1ee0ce",
+      "pixels": "bbe0c726c0d66b8caf596a0964d6c4cc4407dcedd4a44e14698965fe10e652c1",
+      "prompt": "a fox fishing beside a city canal at dawn",
+      "stage": 8,
+      "tape": 0,
+      "variant": "mixed4"
+    },
+    {
+      "codes": "b76f7ce0689133988353731c4afe2704dc89cc226661b7e3839ac29c26a519fd",
+      "inputHash": "ffc50bee7d16375dc56f49f3a8ebdb349348920fe6357c79e3c4fdceef745ffb",
+      "pixels": "5238b9d20715febc4cd33aaed383b06fa505f8de89a2ab781d363228ddc0209c",
+      "prompt": "a fox fishing beside a city canal at dawn",
+      "stage": 8,
+      "tape": 15,
+      "variant": "mixed4"
+    }
+  ],
+  "frames": 40
+}

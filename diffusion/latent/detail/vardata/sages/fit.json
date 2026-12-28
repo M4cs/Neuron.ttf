@@ -1,0 +1,105 @@
+{
+  "batch": 24576,
+  "channels": 1,
+  "checkpoint": "dfc6b297b1da41922e89eade6b4005ab4b29dc70bcc42af533b72156097e1da7",
+  "corpus": "9769f903fc4177e969dd56219ad50222aa8c6b27c0387ea7a7509072f3bde66b",
+  "detail": [
+    [
+      "wizard",
+      0,
+      "Northwind"
+    ],
+    [
+      "wizard",
+      1,
+      "Starwell"
+    ],
+    [
+      "wizard",
+      2,
+      "Ember glass"
+    ]
+  ],
+  "faces": [
+    [
+      40,
+      36
+    ],
+    [
+      40,
+      36
+    ],
+    [
+      40,
+      36
+    ]
+  ],
+  "history": [
+    {
+      "ce": 2.8267085552215576,
+      "ink": 0.08283061534166336,
+      "step": 1
+    },
+    {
+      "ce": 8.170490036718547e-05,
+      "ink": 0.9999999403953552,
+      "step": 1000
+    },
+    {
+      "ce": 5.698470340576023e-05,
+      "ink": 1.0,
+      "step": 1650
+    }
+  ],
+  "keys": [
+    "name",
+    "layout",
+    "design",
+    "color"
+  ],
+  "keysHash": "ba05f7a558037d6da606755aca1894c7995e7cb1144f62d87b9a94c56792f0be",
+  "n": 17,
+  "params": 390332,
+  "rowCount": 3,
+  "seconds": 6.811999999998079,
+  "seed": 432109,
+  "split": "train",
+  "steps": 1650,
+  "structures": [
+    [
+      "wizard",
+      0
+    ],
+    [
+      "wizard",
+      1
+    ],
+    [
+      "wizard",
+      2
+    ]
+  ],
+  "trainingOnly": {
+    "fitInk": 1.0,
+    "fitMask": 1.0,
+    "unique": 3
+  },
+  "vocab": {
+    "color": [
+      "purple"
+    ],
+    "design": [
+      "Northwind",
+      "Starwell",
+      "Ember glass"
+    ],
+    "layout": [
+      0,
+      1,
+      2
+    ],
+    "name": [
+      "wizard"
+    ]
+  }
+}

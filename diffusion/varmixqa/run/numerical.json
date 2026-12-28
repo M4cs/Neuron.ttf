@@ -1,0 +1,139 @@
+{
+  "conditionFile": {
+    "conditionSource": "a0d80914943c2e34bcddf8e6ce059817ae420d0cdf81088244336cfad34aa915",
+    "controlFields": [
+      "action",
+      "color",
+      "design",
+      "family",
+      "gesture",
+      "layout",
+      "legacyId",
+      "light",
+      "setting",
+      "variant",
+      "worldLayout"
+    ],
+    "controlHash": "6372504037e869c9a011bb8ec84b1658cea9829ea93295bd2fb5cfc34bbd29ec",
+    "export": "750c9156143976a0a829512ed4f6fa6d329b95ad7d6a4e237fce84057c126106",
+    "labels": "no labels exported",
+    "n": 936,
+    "reservations": {
+      "cardinal": "sleeping",
+      "cow": "jumping",
+      "deer": "snowboarding",
+      "dog": "driving",
+      "duck": "running",
+      "eagle": "riding",
+      "elephant": "surfing",
+      "ewe": "dancing",
+      "giraffe": "cycling",
+      "goat": "running",
+      "horse": "sleeping",
+      "kingfisher": "skateboarding",
+      "monkey": "dancing",
+      "mouse": "cycling",
+      "owl": "driving",
+      "parrot": "dancing",
+      "pelican": "cycling",
+      "penguin": "running",
+      "pig": "skateboarding",
+      "puffin": "jumping",
+      "raven": "snowboarding",
+      "rhinoceros": "riding",
+      "seagull": "surfing",
+      "tiger": "riding",
+      "toucan": "skateboarding",
+      "zebra": "driving"
+    },
+    "sourceSplits": "b0ac6a0569f56e7c6bf12f809eca8d92bba1155cab2897b555ecec360759b21b",
+    "split": "test_transfer"
+  },
+  "samplers": {
+    "varbeasts": {
+      "control": {
+        "codesChangedVsMode": {
+          "full": 0.10372359664351852,
+          "independent": 0.08780924479166667,
+          "mode": 0.0
+        },
+        "count": 936,
+        "latent": {
+          "full": "b5b97038fcfa4935564e05c13d70ded6e4329711047f0ece33e7c247ced28dc3",
+          "independent": "9852b98e9e4e459947601e279be2a79d173129f70b28be3e18685c67f4bd0982",
+          "mode": "feb83c0e67914cf6ee107a52f529333dad483a4aa30145c22b73d43fa74b8443"
+        },
+        "pixels": {
+          "full": "c1af7fd3143c385e84f5fd28301b372f2ff2be934473ff4d38fa1c7b2dacfc81",
+          "independent": "33aeb09c709635765fdb6a02e7b709d8a1fd8719459a2c3e8197bc3743f08596",
+          "mode": "7bab8ecebdcf2f7372732d1f4d190caecab7865521b7d33d68d282ddc0a63df1"
+        },
+        "r": "7e67ec82ec9b01daf85104057883b4b385ce2345b2f800e23ffc18ba2c7b1c59",
+        "tape": "4bdaf3eec151bbef26ad09146550fa77e3164cf6382d441c3e2c4ebeafdc511a"
+      },
+      "native": {
+        "codesChangedVsMode": {
+          "full": 0.10817113415948276,
+          "independent": 0.09303020608836207,
+          "mode": 0.0
+        },
+        "count": 464,
+        "latent": {
+          "full": "db2aa902f6c6894a514f2860a949f230b631ec9d142aea79aefa6b23fdc2b9cd",
+          "independent": "f5de59e4c4449fb941d8894fdac5d6a05cfeca0d40a6ec7d1c19963f054b6a29",
+          "mode": "fd7ea8fd775799d6a2a538f167a9a7985368d4339835406e8fa9fe03da86e77f"
+        },
+        "pixels": {
+          "full": "13a0cb181f960063eaab9e144dda903a0e9906fbe7e6a38dda37e53acd7b7a6e",
+          "independent": "4b191fcb6909b59ce54b1674c906b7fb826e93c51ef47c6dc4a2f5f788657cb2",
+          "mode": "6de584d46f9700f3dbb90bd7cef373d30a70acbca3b647102ef9fb1a13d5b8cc"
+        },
+        "r": "32041eec855644a75f61afc44dd9595dcb18ea21a9550e23319c98344ba6e1b6",
+        "tape": "7f697282a13c6b1092408bef15b0260f3aec4098b3c54d7c87105dd461a35d96"
+      }
+    },
+    "varstudent": {
+      "control": {
+        "codesChangedVsMode": {
+          "full": 0.10346693598646724,
+          "independent": 0.08615312277421652,
+          "mode": 0.0
+        },
+        "count": 936,
+        "latent": {
+          "full": "ab30b71be7b7fa2d5c01a92e76e29c4504ee20d049ec8f581bba0287739b0fcf",
+          "independent": "e75173a22f4c7c2556663cbaa308520a7d343b5316d4d8a6502df5f3ca93f593",
+          "mode": "2791178f3b34a29cd102c16a5f44ab01709e994edd375d9e05e3697ec2575b59"
+        },
+        "pixels": {
+          "full": "625a290b82d74ef9c51f45e722279428a8b1fad6a30b1cc00d0d2278d11d35c8",
+          "independent": "412512233f9be670def8c27c5fb3639406ab87a4ee7e2a2fe2429c3a4c0f60de",
+          "mode": "7db1b366f504175e8c3db76fda8bc0d1c46ebcf34417cac3f0a6700f56a376b3"
+        },
+        "r": "7e67ec82ec9b01daf85104057883b4b385ce2345b2f800e23ffc18ba2c7b1c59",
+        "tape": "4bdaf3eec151bbef26ad09146550fa77e3164cf6382d441c3e2c4ebeafdc511a"
+      },
+      "native": {
+        "codesChangedVsMode": {
+          "full": 0.10774879894037356,
+          "independent": 0.09138716774425287,
+          "mode": 0.0
+        },
+        "count": 464,
+        "latent": {
+          "full": "f03f2ea41292e9dd831932149a68075033c13cca674bf3c8a43d08b47fa71acd",
+          "independent": "4dfc4e179aa7105c54a1d882ad3d509a2f3ccb64d0d981e9f6a3581d76e561f6",
+          "mode": "aaa294af5c5ca64548b3b66e4ca70b26c0d85cfb03f6f328a4f4472e916fd12f"
+        },
+        "pixels": {
+          "full": "b6eba2cc989ad3c9277ac5493983823c18ad1a58e09f47767beed4b932df01c2",
+          "independent": "e2fe357abd66ef2fbfa5f0d9bf692f7a5d897059c9fc02d69f3f9c9211e8ee12",
+          "mode": "46528eaafce5f12a954c64462fd445ae7316b6fad9870aac0f074fa14aa30aca"
+        },
+        "r": "32041eec855644a75f61afc44dd9595dcb18ea21a9550e23319c98344ba6e1b6",
+        "tape": "7f697282a13c6b1092408bef15b0260f3aec4098b3c54d7c87105dd461a35d96"
+      }
+    }
+  },
+  "seedStart": 6400
+}

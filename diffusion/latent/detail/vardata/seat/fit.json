@@ -1,0 +1,509 @@
+{
+  "batch": 24576,
+  "channels": 2,
+  "checkpoint": "34f86a68e6abb3059df970b3f6a59a7380cd50460ad0471cc601b6153ea4c510",
+  "corpus": "6b25d01714b6d2eeb751c8094eb9491b0be2b28210c53e847faf89286b7dfc2d",
+  "detail": [
+    [
+      "riding",
+      0,
+      "wizard"
+    ],
+    [
+      "riding",
+      1,
+      "wizard"
+    ],
+    [
+      "riding",
+      2,
+      "wizard"
+    ],
+    [
+      "riding",
+      3,
+      "wizard"
+    ],
+    [
+      "riding",
+      0,
+      "robot"
+    ],
+    [
+      "riding",
+      1,
+      "robot"
+    ],
+    [
+      "riding",
+      2,
+      "robot"
+    ],
+    [
+      "riding",
+      3,
+      "robot"
+    ],
+    [
+      "riding",
+      0,
+      "fox"
+    ],
+    [
+      "riding",
+      1,
+      "fox"
+    ],
+    [
+      "riding",
+      2,
+      "fox"
+    ],
+    [
+      "riding",
+      3,
+      "fox"
+    ],
+    [
+      "riding",
+      0,
+      "rabbit"
+    ],
+    [
+      "riding",
+      1,
+      "rabbit"
+    ],
+    [
+      "riding",
+      2,
+      "rabbit"
+    ],
+    [
+      "riding",
+      3,
+      "rabbit"
+    ],
+    [
+      "riding",
+      0,
+      "cat"
+    ],
+    [
+      "riding",
+      1,
+      "cat"
+    ],
+    [
+      "riding",
+      2,
+      "cat"
+    ],
+    [
+      "riding",
+      3,
+      "cat"
+    ],
+    [
+      "riding",
+      0,
+      "red panda"
+    ],
+    [
+      "riding",
+      1,
+      "red panda"
+    ],
+    [
+      "riding",
+      2,
+      "red panda"
+    ],
+    [
+      "riding",
+      3,
+      "red panda"
+    ],
+    [
+      "riding",
+      0,
+      "toad"
+    ],
+    [
+      "riding",
+      1,
+      "toad"
+    ],
+    [
+      "riding",
+      2,
+      "toad"
+    ],
+    [
+      "riding",
+      3,
+      "toad"
+    ],
+    [
+      "riding",
+      0,
+      "dog"
+    ],
+    [
+      "riding",
+      1,
+      "dog"
+    ],
+    [
+      "riding",
+      2,
+      "dog"
+    ],
+    [
+      "riding",
+      3,
+      "dog"
+    ],
+    [
+      "riding",
+      0,
+      "bear"
+    ],
+    [
+      "riding",
+      1,
+      "bear"
+    ],
+    [
+      "riding",
+      2,
+      "bear"
+    ],
+    [
+      "riding",
+      3,
+      "bear"
+    ],
+    [
+      "riding",
+      0,
+      "bird"
+    ],
+    [
+      "riding",
+      1,
+      "bird"
+    ],
+    [
+      "riding",
+      2,
+      "bird"
+    ],
+    [
+      "riding",
+      3,
+      "bird"
+    ],
+    [
+      "riding",
+      0,
+      "pelican"
+    ],
+    [
+      "riding",
+      1,
+      "pelican"
+    ],
+    [
+      "riding",
+      2,
+      "pelican"
+    ],
+    [
+      "riding",
+      3,
+      "pelican"
+    ]
+  ],
+  "faces": [
+    [
+      102,
+      34
+    ],
+    [
+      94,
+      36
+    ],
+    [
+      108,
+      34
+    ],
+    [
+      100,
+      38
+    ],
+    [
+      102,
+      36
+    ],
+    [
+      94,
+      40
+    ],
+    [
+      108,
+      36
+    ],
+    [
+      100,
+      42
+    ],
+    [
+      102,
+      34
+    ],
+    [
+      94,
+      38
+    ],
+    [
+      108,
+      34
+    ],
+    [
+      100,
+      40
+    ],
+    [
+      102,
+      34
+    ],
+    [
+      94,
+      38
+    ],
+    [
+      108,
+      34
+    ],
+    [
+      100,
+      40
+    ],
+    [
+      102,
+      34
+    ],
+    [
+      94,
+      38
+    ],
+    [
+      108,
+      34
+    ],
+    [
+      100,
+      40
+    ],
+    [
+      104,
+      34
+    ],
+    [
+      96,
+      38
+    ],
+    [
+      110,
+      34
+    ],
+    [
+      102,
+      40
+    ],
+    [
+      104,
+      36
+    ],
+    [
+      96,
+      40
+    ],
+    [
+      110,
+      36
+    ],
+    [
+      102,
+      42
+    ],
+    [
+      102,
+      34
+    ],
+    [
+      94,
+      38
+    ],
+    [
+      108,
+      34
+    ],
+    [
+      100,
+      40
+    ],
+    [
+      104,
+      34
+    ],
+    [
+      96,
+      38
+    ],
+    [
+      110,
+      34
+    ],
+    [
+      102,
+      40
+    ],
+    [
+      108,
+      34
+    ],
+    [
+      100,
+      38
+    ],
+    [
+      114,
+      34
+    ],
+    [
+      106,
+      40
+    ],
+    [
+      108,
+      32
+    ],
+    [
+      100,
+      36
+    ],
+    [
+      114,
+      32
+    ],
+    [
+      106,
+      38
+    ]
+  ],
+  "history": [
+    {
+      "ce": 2.8159372806549072,
+      "ink": 0.03444438800215721,
+      "step": 1
+    },
+    {
+      "ce": 0.014499902725219727,
+      "ink": 0.9908998012542725,
+      "step": 1000
+    },
+    {
+      "ce": 0.000314002187224105,
+      "ink": 1.0,
+      "step": 2000
+    },
+    {
+      "ce": 0.0001222429855260998,
+      "ink": 1.0,
+      "step": 3000
+    },
+    {
+      "ce": 7.925982936285436e-05,
+      "ink": 1.0,
+      "step": 4000
+    },
+    {
+      "ce": 7.733320671832189e-05,
+      "ink": 1.0,
+      "step": 4400
+    }
+  ],
+  "keys": [
+    "action",
+    "gesture",
+    "design",
+    "color"
+  ],
+  "keysHash": "c98ca4e2b889afff20af09d99328faadc1a87b3b761c271aeb1f05f00e111d88",
+  "n": 17,
+  "params": 1481536,
+  "rowCount": 44,
+  "seconds": 27.639999999999418,
+  "seed": 432109,
+  "split": "train",
+  "steps": 4400,
+  "structures": [
+    [
+      "riding",
+      0
+    ],
+    [
+      "riding",
+      1
+    ],
+    [
+      "riding",
+      2
+    ],
+    [
+      "riding",
+      3
+    ]
+  ],
+  "trainingOnly": {
+    "fitInk": 1.0,
+    "fitMask": 1.0,
+    "unique": 44
+  },
+  "vocab": {
+    "action": [
+      "riding"
+    ],
+    "color": [
+      "purple",
+      "silver",
+      "red",
+      "blue",
+      "golden",
+      "green",
+      "brown",
+      "white"
+    ],
+    "design": [
+      "wizard",
+      "robot",
+      "fox",
+      "rabbit",
+      "cat",
+      "red panda",
+      "toad",
+      "dog",
+      "bear",
+      "bird",
+      "pelican"
+    ],
+    "gesture": [
+      0,
+      1,
+      2,
+      3
+    ]
+  }
+}

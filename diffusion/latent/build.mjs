@@ -41,6 +41,9 @@ invariant(Q===32&&T<=32&&distribution.length===Q*C*R,'Bad posterior array')
 const decoder=Buffer.concat([codebook,Buffer.alloc(m.block*m.block,m.palette.length)])
 const c=make(independent?'Neuron Latent Prior':m.edition?m.edition+' '+m.width:'Neuron Latent',dir,{...m,codes:m.codes+1,palette:[...m.palette,[53,46,74]]},decoder)
 const {f,l,alloc,run,expand,drop,symbols}=c
+// Dense grids use a smaller output dictionary. Reserve the other selector
+// registers here because scatter() indexes one contiguous range of IDs.
+if(prior.dense)c.pagedScratch=[...symbols,...alloc(prior.A+prior.W-symbols.length)]
 c.layers=args.includes('--layers')
 c.pair=args.includes('--pair')
 c.compact=args.includes('--compact')
@@ -96,7 +99,7 @@ drop(latent)
 expand(start.map(g=>[g,[priors[0],wall]]))
 return {priors,wall}
 }
-const {priors,wall}=prior.composition?compose(c,prior,file=>u16(source+'/'+file),{glyph,codes,bar,pending,T,Q}):simple()
+const {priors,wall}=prior.ring?(await import('./photography.mjs')).film(c,prior,{glyph,codes,bar,pending,T,Q,clusters,read:file=>u16(source+'/'+file)}):prior.composition?compose(c,prior,file=>u16(source+'/'+file),{glyph,codes,bar,pending,T,Q}):simple()
 c.gdef=new Bytes().u32(0x10000).words([12,0,0,0,2,1,priors[0],priors.at(-1),1]).finish()
 // The run is now [distribution class, pending state] per site, with
 // one empty site between scanlines. A prior sees no fresh sample from
@@ -187,7 +190,7 @@ if(m.vocabulary){
     }else run(table(l,inputs[0],values(0)))
     Object.assign(spatialInfo,{vocabulary:m.vocabulary,inputs})
 }
-const extra={...spatialInfo,alphabet,prompts,...(prior.structural?{structural:true,aliases:prior.aliases}:{}),mask,T,Q,K,N,R,G,w,h,independent,sharedTransitions:prior.composition?tables.length:operators.size,...(prior.composition?{composition:prior.composition}:{})}
+const extra={...spatialInfo,...(prior.ring?{prefix:prior.ring.S+2,ring:prior.ring}:{}),alphabet,prompts,...(prior.structural?{structural:true,aliases:prior.aliases}:{}),mask,T,Q,K,N,R,G,w,h,independent,sharedTransitions:prior.composition?tables.length:operators.size,...(prior.composition?{composition:prior.composition}:{})}
 finish(c,name,extra,{prefix,stages,suffix})
 if(args.includes('--trace')){
     l.main=l.main.slice(0,beforeDecode)
