@@ -1,0 +1,37 @@
+{
+  "cast": {
+    "1": {
+      "cells": 4718592,
+      "font": "9468f6fab34a0f565b03228037772717ce0392d3472c0a3fe2227098f1d1d27a",
+      "median_ms": 6.769149999854562,
+      "mismatches": 0,
+      "sha256": "bb214f1418c44b801543a9054a820ebc64ffbcebd2a7be62624f4af3e65183d7"
+    },
+    "2": {
+      "cells": 18874368,
+      "font": "94774d1ed2c2c6ebfe0dca32b5da0b1925c3cb7f77dd521b73dc9b5e1bf704f4",
+      "median_ms": 6.588899999769637,
+      "mismatches": 0,
+      "sha256": "42b20ae957dd40e16b661ee8fd9a03324f0bba4f120ec99aec90b7202c6132e0"
+    }
+  },
+  "lines": "23ebb6c89d16caec30d4fc9053a40499f2e6e85742058d7f0f8a6e00dc4da8e3",
+  "panel": "ba9af4a6792de338225512bc12d562a802014cb0d26830644eba6f41b63d22db",
+  "review25-edge9": {
+    "1": {
+      "cells": 4718592,
+      "font": "2c64733c368daad7e92e498cdf0bbe39cfbd5d83f966acc71829bdb27cc04c6c",
+      "median_ms": 13.780799999040028,
+      "mismatches": 0,
+      "sha256": "13f6dcb06adaaeed2c70ba60598960199187f504af1e5986bba24470c1020a8b"
+    },
+    "2": {
+      "cells": 18874368,
+      "font": "4057893cb138c5896751e5e59e14915db34ad7857d117ce2730bcf6f0ae75fb0",
+      "median_ms": 13.6349499989592,
+      "mismatches": 0,
+      "sha256": "98bcef2263db2f0b46090c9ddf20649c040fe6ff920385fd608916cc7144188a"
+    }
+  },
+  "rows": 768
+}

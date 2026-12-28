@@ -1,0 +1,49 @@
+{
+  "start": 73,
+  "size": 48,
+  "clear": 16,
+  "center": [
+    23.5,
+    23.5
+  ],
+  "parts": [
+    "clear",
+    "outline",
+    "body",
+    "flesh",
+    "leaf",
+    "stem",
+    "spot",
+    "peel",
+    "pip",
+    "topping",
+    "crumb",
+    "crust",
+    "icing",
+    "lower",
+    "filling",
+    "stick",
+    "tail",
+    "cap",
+    "rim",
+    "inset",
+    "handle",
+    "glass",
+    "fluid",
+    "trim",
+    "metal",
+    "glow",
+    "strap",
+    "petal",
+    "page",
+    "mark",
+    "lens",
+    "frame"
+  ],
+  "groups": [
+    {"legacyId":1091,"noun":"bone","sourceId":null,"new":true,"objectOnly":true,"aliases":["bone","dog bone"],"prompt":"bone","layouts":[{"name":"biscuit","source":"snacks-v1/bone/biscuit","split":"train"},{"name":"fetch","source":"snacks-v1/bone/fetch","split":"train"},{"name":"ivory","source":"snacks-v1/bone/ivory","split":"train"},{"name":"knuckle","source":"snacks-v1/bone/knuckle","split":"test_design"}]},
+    {"legacyId":1092,"noun":"sword","sourceId":null,"new":true,"objectOnly":true,"aliases":["sword"],"prompt":"sword","layouts":[{"name":"crossguard","source":"snacks-v1/sword/crossguard","split":"train"},{"name":"broad","source":"snacks-v1/sword/broad","split":"train"},{"name":"rapier","source":"snacks-v1/sword/rapier","split":"train"},{"name":"royal","source":"snacks-v1/sword/royal","split":"test_design"}]},
+    {"legacyId":384,"noun":"microphone","sourceId":518,"new":false,"objectOnly":false,"aliases":["microphone","mic"],"prompt":"microphone","layouts":[{"name":"stage","source":"snacks-v1/microphone/stage","split":"train"},{"name":"chrome","source":"snacks-v1/microphone/chrome","split":"train"},{"name":"broadcast","source":"snacks-v1/microphone/broadcast","split":"train"},{"name":"studio","source":"snacks-v1/microphone/studio","split":"test_design"}]},
+    {"legacyId":645,"noun":"magic-staff","sourceId":1230,"new":false,"objectOnly":false,"aliases":["magic staff","staff","wizard staff"],"prompt":"magic staff","layouts":[{"name":"quartz","source":"snacks-v1/magic-staff/quartz","split":"train"},{"name":"oak","source":"snacks-v1/magic-staff/oak","split":"train"},{"name":"lunar","source":"snacks-v1/magic-staff/lunar","split":"train"},{"name":"flame","source":"snacks-v1/magic-staff/flame","split":"test_design"}]}
+  ]
+}

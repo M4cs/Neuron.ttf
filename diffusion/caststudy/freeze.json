@@ -1,0 +1,1110 @@
+{
+  "input": "e14824e93db714d3fd414c196b364627e40c84fc2527c1cd0797b48a98083aaf",
+  "groups": [
+    {
+      "actor": "robot",
+      "design": "riveter",
+      "action": "driving",
+      "family": "robot/riveter",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "riveter",
+      "action": "playing keys",
+      "family": "robot/riveter",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "riveter",
+      "action": "fishing",
+      "family": "robot/riveter",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "riveter",
+      "action": "flying",
+      "family": "robot/riveter",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "riveter",
+      "action": "reading",
+      "family": "robot/riveter",
+      "split": "test_action"
+    },
+    {
+      "actor": "robot",
+      "design": "riveter",
+      "action": "playing guitar",
+      "family": "robot/riveter",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "lantern",
+      "action": "driving",
+      "family": "robot/lantern",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "lantern",
+      "action": "playing keys",
+      "family": "robot/lantern",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "lantern",
+      "action": "fishing",
+      "family": "robot/lantern",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "lantern",
+      "action": "flying",
+      "family": "robot/lantern",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "lantern",
+      "action": "reading",
+      "family": "robot/lantern",
+      "split": "test_action"
+    },
+    {
+      "actor": "robot",
+      "design": "lantern",
+      "action": "playing guitar",
+      "family": "robot/lantern",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "courier",
+      "action": "driving",
+      "family": "robot/courier",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "courier",
+      "action": "playing keys",
+      "family": "robot/courier",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "courier",
+      "action": "fishing",
+      "family": "robot/courier",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "courier",
+      "action": "flying",
+      "family": "robot/courier",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "courier",
+      "action": "reading",
+      "family": "robot/courier",
+      "split": "test_action"
+    },
+    {
+      "actor": "robot",
+      "design": "courier",
+      "action": "playing guitar",
+      "family": "robot/courier",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "astrolabe",
+      "action": "driving",
+      "family": "robot/astrolabe",
+      "split": "test_design"
+    },
+    {
+      "actor": "robot",
+      "design": "astrolabe",
+      "action": "playing keys",
+      "family": "robot/astrolabe",
+      "split": "test_design"
+    },
+    {
+      "actor": "robot",
+      "design": "astrolabe",
+      "action": "fishing",
+      "family": "robot/astrolabe",
+      "split": "test_design"
+    },
+    {
+      "actor": "robot",
+      "design": "astrolabe",
+      "action": "flying",
+      "family": "robot/astrolabe",
+      "split": "test_design"
+    },
+    {
+      "actor": "robot",
+      "design": "astrolabe",
+      "action": "reading",
+      "family": "robot/astrolabe",
+      "split": "test_both"
+    },
+    {
+      "actor": "robot",
+      "design": "astrolabe",
+      "action": "playing guitar",
+      "family": "robot/astrolabe",
+      "split": "test_design"
+    },
+    {
+      "actor": "fox",
+      "design": "ember",
+      "action": "driving",
+      "family": "fox/ember",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "ember",
+      "action": "playing keys",
+      "family": "fox/ember",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "ember",
+      "action": "fishing",
+      "family": "fox/ember",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "ember",
+      "action": "flying",
+      "family": "fox/ember",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "ember",
+      "action": "reading",
+      "family": "fox/ember",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "ember",
+      "action": "playing guitar",
+      "family": "fox/ember",
+      "split": "test_action"
+    },
+    {
+      "actor": "fox",
+      "design": "fennec",
+      "action": "driving",
+      "family": "fox/fennec",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "fennec",
+      "action": "playing keys",
+      "family": "fox/fennec",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "fennec",
+      "action": "fishing",
+      "family": "fox/fennec",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "fennec",
+      "action": "flying",
+      "family": "fox/fennec",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "fennec",
+      "action": "reading",
+      "family": "fox/fennec",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "fennec",
+      "action": "playing guitar",
+      "family": "fox/fennec",
+      "split": "test_action"
+    },
+    {
+      "actor": "fox",
+      "design": "bristle",
+      "action": "driving",
+      "family": "fox/bristle",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "bristle",
+      "action": "playing keys",
+      "family": "fox/bristle",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "bristle",
+      "action": "fishing",
+      "family": "fox/bristle",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "bristle",
+      "action": "flying",
+      "family": "fox/bristle",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "bristle",
+      "action": "reading",
+      "family": "fox/bristle",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "bristle",
+      "action": "playing guitar",
+      "family": "fox/bristle",
+      "split": "test_action"
+    },
+    {
+      "actor": "fox",
+      "design": "arctic",
+      "action": "driving",
+      "family": "fox/arctic",
+      "split": "test_design"
+    },
+    {
+      "actor": "fox",
+      "design": "arctic",
+      "action": "playing keys",
+      "family": "fox/arctic",
+      "split": "test_design"
+    },
+    {
+      "actor": "fox",
+      "design": "arctic",
+      "action": "fishing",
+      "family": "fox/arctic",
+      "split": "test_design"
+    },
+    {
+      "actor": "fox",
+      "design": "arctic",
+      "action": "flying",
+      "family": "fox/arctic",
+      "split": "test_design"
+    },
+    {
+      "actor": "fox",
+      "design": "arctic",
+      "action": "reading",
+      "family": "fox/arctic",
+      "split": "test_design"
+    },
+    {
+      "actor": "fox",
+      "design": "arctic",
+      "action": "playing guitar",
+      "family": "fox/arctic",
+      "split": "test_both"
+    },
+    {
+      "actor": "toad",
+      "design": "reed",
+      "action": "driving",
+      "family": "toad/reed",
+      "split": "test_action"
+    },
+    {
+      "actor": "toad",
+      "design": "reed",
+      "action": "playing keys",
+      "family": "toad/reed",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "reed",
+      "action": "fishing",
+      "family": "toad/reed",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "reed",
+      "action": "flying",
+      "family": "toad/reed",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "reed",
+      "action": "reading",
+      "family": "toad/reed",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "reed",
+      "action": "playing guitar",
+      "family": "toad/reed",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "pebble",
+      "action": "driving",
+      "family": "toad/pebble",
+      "split": "test_action"
+    },
+    {
+      "actor": "toad",
+      "design": "pebble",
+      "action": "playing keys",
+      "family": "toad/pebble",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "pebble",
+      "action": "fishing",
+      "family": "toad/pebble",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "pebble",
+      "action": "flying",
+      "family": "toad/pebble",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "pebble",
+      "action": "reading",
+      "family": "toad/pebble",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "pebble",
+      "action": "playing guitar",
+      "family": "toad/pebble",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "bull",
+      "action": "driving",
+      "family": "toad/bull",
+      "split": "test_action"
+    },
+    {
+      "actor": "toad",
+      "design": "bull",
+      "action": "playing keys",
+      "family": "toad/bull",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "bull",
+      "action": "fishing",
+      "family": "toad/bull",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "bull",
+      "action": "flying",
+      "family": "toad/bull",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "bull",
+      "action": "reading",
+      "family": "toad/bull",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "bull",
+      "action": "playing guitar",
+      "family": "toad/bull",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "horned",
+      "action": "driving",
+      "family": "toad/horned",
+      "split": "test_both"
+    },
+    {
+      "actor": "toad",
+      "design": "horned",
+      "action": "playing keys",
+      "family": "toad/horned",
+      "split": "test_design"
+    },
+    {
+      "actor": "toad",
+      "design": "horned",
+      "action": "fishing",
+      "family": "toad/horned",
+      "split": "test_design"
+    },
+    {
+      "actor": "toad",
+      "design": "horned",
+      "action": "flying",
+      "family": "toad/horned",
+      "split": "test_design"
+    },
+    {
+      "actor": "toad",
+      "design": "horned",
+      "action": "reading",
+      "family": "toad/horned",
+      "split": "test_design"
+    },
+    {
+      "actor": "toad",
+      "design": "horned",
+      "action": "playing guitar",
+      "family": "toad/horned",
+      "split": "test_design"
+    },
+    {
+      "actor": "rabbit",
+      "design": "harespring",
+      "action": "driving",
+      "family": "rabbit/harespring",
+      "split": "train"
+    },
+    {
+      "actor": "rabbit",
+      "design": "harespring",
+      "action": "playing keys",
+      "family": "rabbit/harespring",
+      "split": "train"
+    },
+    {
+      "actor": "rabbit",
+      "design": "harespring",
+      "action": "fishing",
+      "family": "rabbit/harespring",
+      "split": "train"
+    },
+    {
+      "actor": "rabbit",
+      "design": "harespring",
+      "action": "flying",
+      "family": "rabbit/harespring",
+      "split": "test_action"
+    },
+    {
+      "actor": "rabbit",
+      "design": "harespring",
+      "action": "reading",
+      "family": "rabbit/harespring",
+      "split": "train"
+    },
+    {
+      "actor": "rabbit",
+      "design": "harespring",
+      "action": "playing guitar",
+      "family": "rabbit/harespring",
+      "split": "train"
+    },
+    {
+      "actor": "rabbit",
+      "design": "velvet",
+      "action": "driving",
+      "family": "rabbit/velvet",
+      "split": "train"
+    },
+    {
+      "actor": "rabbit",
+      "design": "velvet",
+      "action": "playing keys",
+      "family": "rabbit/velvet",
+      "split": "train"
+    },
+    {
+      "actor": "rabbit",
+      "design": "velvet",
+      "action": "fishing",
+      "family": "rabbit/velvet",
+      "split": "train"
+    },
+    {
+      "actor": "rabbit",
+      "design": "velvet",
+      "action": "flying",
+      "family": "rabbit/velvet",
+      "split": "test_action"
+    },
+    {
+      "actor": "rabbit",
+      "design": "velvet",
+      "action": "reading",
+      "family": "rabbit/velvet",
+      "split": "train"
+    },
+    {
+      "actor": "rabbit",
+      "design": "velvet",
+      "action": "playing guitar",
+      "family": "rabbit/velvet",
+      "split": "train"
+    },
+    {
+      "actor": "rabbit",
+      "design": "lop",
+      "action": "driving",
+      "family": "rabbit/lop",
+      "split": "train"
+    },
+    {
+      "actor": "rabbit",
+      "design": "lop",
+      "action": "playing keys",
+      "family": "rabbit/lop",
+      "split": "train"
+    },
+    {
+      "actor": "rabbit",
+      "design": "lop",
+      "action": "fishing",
+      "family": "rabbit/lop",
+      "split": "train"
+    },
+    {
+      "actor": "rabbit",
+      "design": "lop",
+      "action": "flying",
+      "family": "rabbit/lop",
+      "split": "test_action"
+    },
+    {
+      "actor": "rabbit",
+      "design": "lop",
+      "action": "reading",
+      "family": "rabbit/lop",
+      "split": "train"
+    },
+    {
+      "actor": "rabbit",
+      "design": "lop",
+      "action": "playing guitar",
+      "family": "rabbit/lop",
+      "split": "train"
+    },
+    {
+      "actor": "rabbit",
+      "design": "snowcap",
+      "action": "driving",
+      "family": "rabbit/snowcap",
+      "split": "test_design"
+    },
+    {
+      "actor": "rabbit",
+      "design": "snowcap",
+      "action": "playing keys",
+      "family": "rabbit/snowcap",
+      "split": "test_design"
+    },
+    {
+      "actor": "rabbit",
+      "design": "snowcap",
+      "action": "fishing",
+      "family": "rabbit/snowcap",
+      "split": "test_design"
+    },
+    {
+      "actor": "rabbit",
+      "design": "snowcap",
+      "action": "flying",
+      "family": "rabbit/snowcap",
+      "split": "test_both"
+    },
+    {
+      "actor": "rabbit",
+      "design": "snowcap",
+      "action": "reading",
+      "family": "rabbit/snowcap",
+      "split": "test_design"
+    },
+    {
+      "actor": "rabbit",
+      "design": "snowcap",
+      "action": "playing guitar",
+      "family": "rabbit/snowcap",
+      "split": "test_design"
+    },
+    {
+      "actor": "cat",
+      "design": "tabby",
+      "action": "driving",
+      "family": "cat/tabby",
+      "split": "train"
+    },
+    {
+      "actor": "cat",
+      "design": "tabby",
+      "action": "playing keys",
+      "family": "cat/tabby",
+      "split": "test_action"
+    },
+    {
+      "actor": "cat",
+      "design": "tabby",
+      "action": "fishing",
+      "family": "cat/tabby",
+      "split": "train"
+    },
+    {
+      "actor": "cat",
+      "design": "tabby",
+      "action": "flying",
+      "family": "cat/tabby",
+      "split": "train"
+    },
+    {
+      "actor": "cat",
+      "design": "tabby",
+      "action": "reading",
+      "family": "cat/tabby",
+      "split": "train"
+    },
+    {
+      "actor": "cat",
+      "design": "tabby",
+      "action": "playing guitar",
+      "family": "cat/tabby",
+      "split": "train"
+    },
+    {
+      "actor": "cat",
+      "design": "cloud",
+      "action": "driving",
+      "family": "cat/cloud",
+      "split": "train"
+    },
+    {
+      "actor": "cat",
+      "design": "cloud",
+      "action": "playing keys",
+      "family": "cat/cloud",
+      "split": "test_action"
+    },
+    {
+      "actor": "cat",
+      "design": "cloud",
+      "action": "fishing",
+      "family": "cat/cloud",
+      "split": "train"
+    },
+    {
+      "actor": "cat",
+      "design": "cloud",
+      "action": "flying",
+      "family": "cat/cloud",
+      "split": "train"
+    },
+    {
+      "actor": "cat",
+      "design": "cloud",
+      "action": "reading",
+      "family": "cat/cloud",
+      "split": "train"
+    },
+    {
+      "actor": "cat",
+      "design": "cloud",
+      "action": "playing guitar",
+      "family": "cat/cloud",
+      "split": "train"
+    },
+    {
+      "actor": "cat",
+      "design": "tuxedo",
+      "action": "driving",
+      "family": "cat/tuxedo",
+      "split": "train"
+    },
+    {
+      "actor": "cat",
+      "design": "tuxedo",
+      "action": "playing keys",
+      "family": "cat/tuxedo",
+      "split": "test_action"
+    },
+    {
+      "actor": "cat",
+      "design": "tuxedo",
+      "action": "fishing",
+      "family": "cat/tuxedo",
+      "split": "train"
+    },
+    {
+      "actor": "cat",
+      "design": "tuxedo",
+      "action": "flying",
+      "family": "cat/tuxedo",
+      "split": "train"
+    },
+    {
+      "actor": "cat",
+      "design": "tuxedo",
+      "action": "reading",
+      "family": "cat/tuxedo",
+      "split": "train"
+    },
+    {
+      "actor": "cat",
+      "design": "tuxedo",
+      "action": "playing guitar",
+      "family": "cat/tuxedo",
+      "split": "train"
+    },
+    {
+      "actor": "cat",
+      "design": "sphinx",
+      "action": "driving",
+      "family": "cat/sphinx",
+      "split": "test_design"
+    },
+    {
+      "actor": "cat",
+      "design": "sphinx",
+      "action": "playing keys",
+      "family": "cat/sphinx",
+      "split": "test_both"
+    },
+    {
+      "actor": "cat",
+      "design": "sphinx",
+      "action": "fishing",
+      "family": "cat/sphinx",
+      "split": "test_design"
+    },
+    {
+      "actor": "cat",
+      "design": "sphinx",
+      "action": "flying",
+      "family": "cat/sphinx",
+      "split": "test_design"
+    },
+    {
+      "actor": "cat",
+      "design": "sphinx",
+      "action": "reading",
+      "family": "cat/sphinx",
+      "split": "test_design"
+    },
+    {
+      "actor": "cat",
+      "design": "sphinx",
+      "action": "playing guitar",
+      "family": "cat/sphinx",
+      "split": "test_design"
+    },
+    {
+      "actor": "owl",
+      "design": "barn",
+      "action": "driving",
+      "family": "owl/barn",
+      "split": "train"
+    },
+    {
+      "actor": "owl",
+      "design": "barn",
+      "action": "playing keys",
+      "family": "owl/barn",
+      "split": "train"
+    },
+    {
+      "actor": "owl",
+      "design": "barn",
+      "action": "fishing",
+      "family": "owl/barn",
+      "split": "test_action"
+    },
+    {
+      "actor": "owl",
+      "design": "barn",
+      "action": "flying",
+      "family": "owl/barn",
+      "split": "train"
+    },
+    {
+      "actor": "owl",
+      "design": "barn",
+      "action": "reading",
+      "family": "owl/barn",
+      "split": "train"
+    },
+    {
+      "actor": "owl",
+      "design": "barn",
+      "action": "playing guitar",
+      "family": "owl/barn",
+      "split": "train"
+    },
+    {
+      "actor": "owl",
+      "design": "screech",
+      "action": "driving",
+      "family": "owl/screech",
+      "split": "train"
+    },
+    {
+      "actor": "owl",
+      "design": "screech",
+      "action": "playing keys",
+      "family": "owl/screech",
+      "split": "train"
+    },
+    {
+      "actor": "owl",
+      "design": "screech",
+      "action": "fishing",
+      "family": "owl/screech",
+      "split": "test_action"
+    },
+    {
+      "actor": "owl",
+      "design": "screech",
+      "action": "flying",
+      "family": "owl/screech",
+      "split": "train"
+    },
+    {
+      "actor": "owl",
+      "design": "screech",
+      "action": "reading",
+      "family": "owl/screech",
+      "split": "train"
+    },
+    {
+      "actor": "owl",
+      "design": "screech",
+      "action": "playing guitar",
+      "family": "owl/screech",
+      "split": "train"
+    },
+    {
+      "actor": "owl",
+      "design": "burrow",
+      "action": "driving",
+      "family": "owl/burrow",
+      "split": "train"
+    },
+    {
+      "actor": "owl",
+      "design": "burrow",
+      "action": "playing keys",
+      "family": "owl/burrow",
+      "split": "train"
+    },
+    {
+      "actor": "owl",
+      "design": "burrow",
+      "action": "fishing",
+      "family": "owl/burrow",
+      "split": "test_action"
+    },
+    {
+      "actor": "owl",
+      "design": "burrow",
+      "action": "flying",
+      "family": "owl/burrow",
+      "split": "train"
+    },
+    {
+      "actor": "owl",
+      "design": "burrow",
+      "action": "reading",
+      "family": "owl/burrow",
+      "split": "train"
+    },
+    {
+      "actor": "owl",
+      "design": "burrow",
+      "action": "playing guitar",
+      "family": "owl/burrow",
+      "split": "train"
+    },
+    {
+      "actor": "owl",
+      "design": "eagle",
+      "action": "driving",
+      "family": "owl/eagle",
+      "split": "test_design"
+    },
+    {
+      "actor": "owl",
+      "design": "eagle",
+      "action": "playing keys",
+      "family": "owl/eagle",
+      "split": "test_design"
+    },
+    {
+      "actor": "owl",
+      "design": "eagle",
+      "action": "fishing",
+      "family": "owl/eagle",
+      "split": "test_both"
+    },
+    {
+      "actor": "owl",
+      "design": "eagle",
+      "action": "flying",
+      "family": "owl/eagle",
+      "split": "test_design"
+    },
+    {
+      "actor": "owl",
+      "design": "eagle",
+      "action": "reading",
+      "family": "owl/eagle",
+      "split": "test_design"
+    },
+    {
+      "actor": "owl",
+      "design": "eagle",
+      "action": "playing guitar",
+      "family": "owl/eagle",
+      "split": "test_design"
+    }
+  ],
+  "counts": {
+    "train": 15840,
+    "calibration": 1440,
+    "test_action": 3456,
+    "test_design": 5760,
+    "test_both": 1152
+  },
+  "rows": 27648,
+  "selection": "2113ba0e15657f55280692bdd3f6a38f9b4a1168f7e7ac626f41ae53e81c24dd",
+  "palette": [
+    [
+      23,
+      20,
+      38
+    ],
+    [
+      56,
+      50,
+      81
+    ],
+    [
+      116,
+      73,
+      151
+    ],
+    [
+      187,
+      131,
+      217
+    ],
+    [
+      119,
+      56,
+      70
+    ],
+    [
+      222,
+      87,
+      72
+    ],
+    [
+      255,
+      150,
+      84
+    ],
+    [
+      255,
+      210,
+      119
+    ],
+    [
+      255,
+      241,
+      201
+    ],
+    [
+      23,
+      75,
+      99
+    ],
+    [
+      37,
+      138,
+      150
+    ],
+    [
+      99,
+      206,
+      191
+    ],
+    [
+      182,
+      231,
+      219
+    ],
+    [
+      82,
+      132,
+      78
+    ],
+    [
+      178,
+      207,
+      95
+    ],
+    [
+      250,
+      148,
+      171
+    ]
+  ],
+  "masks": [
+    "environment",
+    "actor",
+    "interactive prop",
+    "foreground"
+  ]
+}

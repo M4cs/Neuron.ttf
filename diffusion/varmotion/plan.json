@@ -1,0 +1,197 @@
+{
+  "name": "Varmotion",
+  "version": 1,
+  "width": 192,
+  "height": 128,
+  "transparent": 16,
+  "anchorSpace": [
+    96,
+    64
+  ],
+  "radius": 11,
+  "facing": "left",
+  "poses": {
+    "train": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "test": [
+      6,
+      7
+    ]
+  },
+  "designs": {
+    "train": [
+      "ridge",
+      "relay",
+      "starling"
+    ],
+    "test": [
+      "orbit"
+    ]
+  },
+  "colors": [
+    "blue",
+    "red",
+    "golden",
+    "purple",
+    "green",
+    "silver"
+  ],
+  "actions": {
+    "snowboarding": [
+      "carve",
+      "deep turn",
+      "air grab",
+      "peak",
+      "sweep",
+      "coast",
+      "tail lift",
+      "front edge"
+    ],
+    "skateboarding": [
+      "cruise",
+      "ollie",
+      "nose manual",
+      "drop",
+      "tail manual",
+      "pump",
+      "hangtime",
+      "low sweep"
+    ],
+    "surfing": [
+      "bottom turn",
+      "cutback",
+      "lean out",
+      "wave crest",
+      "barrel",
+      "trim",
+      "snap",
+      "high line"
+    ],
+    "dancing": [
+      "disco",
+      "arabesque",
+      "hand wave",
+      "kick",
+      "tango",
+      "moon step",
+      "pirouette",
+      "jive"
+    ],
+    "running": [
+      "dash",
+      "stride",
+      "launch",
+      "recover",
+      "sprint",
+      "float",
+      "stretch",
+      "charge"
+    ],
+    "jumping": [
+      "star",
+      "split leap",
+      "tuck",
+      "pike",
+      "reach",
+      "bound",
+      "heel kick",
+      "leap"
+    ],
+    "sleeping": [
+      "curled",
+      "pillow hug",
+      "tucked",
+      "side nap",
+      "sprawl",
+      "dreamer",
+      "blanket wrap",
+      "sunrise"
+    ],
+    "cycling": [
+      "right drive",
+      "downstroke",
+      "bottom",
+      "return",
+      "left drive",
+      "pull",
+      "top",
+      "catch"
+    ]
+  },
+  "objects": {
+    "snowboarding": "snowboard",
+    "skateboarding": "skateboard",
+    "surfing": "surfboard",
+    "dancing": null,
+    "running": null,
+    "jumping": null,
+    "sleeping": "quilt",
+    "cycling": "bicycle"
+  },
+  "parts": [
+    "clear",
+    "torso",
+    "collar",
+    "hood",
+    "cape",
+    "scarf",
+    "farArm",
+    "nearArm",
+    "farHand",
+    "nearHand",
+    "farLeg",
+    "nearLeg",
+    "farFoot",
+    "nearFoot",
+    "belt",
+    "trim",
+    "gear",
+    "board",
+    "rail",
+    "binding",
+    "leash",
+    "frontWheel",
+    "rearWheel",
+    "truck",
+    "hub",
+    "frame",
+    "chain",
+    "crank",
+    "nearPedal",
+    "farPedal",
+    "saddle",
+    "handlebar",
+    "lamp",
+    "bottle",
+    "mat",
+    "pillow",
+    "blanket",
+    "patch",
+    "snow",
+    "foam",
+    "wave",
+    "streak",
+    "dust",
+    "spark",
+    "dream",
+    "shadow"
+  ],
+  "roles": [
+    "transparent",
+    "body",
+    "equipment",
+    "accent"
+  ],
+  "counts": {
+    "train": 864,
+    "test_pose": 288,
+    "test_design": 288,
+    "test_both": 96
+  }
+}

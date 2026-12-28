@@ -1,0 +1,652 @@
+{
+  "selection": "76b6a82255333c0864ccb61d457e8afe842bffe856bb139389fad370ce9af1db",
+  "counts": {
+    "fox/driving/convertible": {
+      "train": 0,
+      "calibration": 0,
+      "test_action": 324,
+      "test_design": 0,
+      "test_both": 108
+    },
+    "fox/riding/motorbike": {
+      "train": 288,
+      "calibration": 36,
+      "test_action": 0,
+      "test_design": 108,
+      "test_both": 0
+    },
+    "fox/fishing/fishing rod": {
+      "train": 288,
+      "calibration": 36,
+      "test_action": 0,
+      "test_design": 108,
+      "test_both": 0
+    },
+    "toad/driving/convertible": {
+      "train": 288,
+      "calibration": 36,
+      "test_action": 0,
+      "test_design": 108,
+      "test_both": 0
+    },
+    "toad/riding/motorbike": {
+      "train": 288,
+      "calibration": 36,
+      "test_action": 0,
+      "test_design": 108,
+      "test_both": 0
+    },
+    "toad/fishing/fishing rod": {
+      "train": 0,
+      "calibration": 0,
+      "test_action": 324,
+      "test_design": 0,
+      "test_both": 108
+    },
+    "robot/driving/convertible": {
+      "train": 288,
+      "calibration": 36,
+      "test_action": 0,
+      "test_design": 108,
+      "test_both": 0
+    },
+    "robot/riding/motorbike": {
+      "train": 0,
+      "calibration": 0,
+      "test_action": 324,
+      "test_design": 0,
+      "test_both": 108
+    },
+    "robot/fishing/fishing rod": {
+      "train": 288,
+      "calibration": 36,
+      "test_action": 0,
+      "test_design": 108,
+      "test_both": 0
+    }
+  },
+  "geometry": {
+    "driving": {
+      "groups": 144,
+      "states": {
+        "n": 144,
+        "min": 9,
+        "max": 9,
+        "mean": 9
+      },
+      "wristStates": {
+        "n": 144,
+        "min": 5,
+        "max": 9,
+        "mean": 8.493055555555555
+      },
+      "bodyMovement": {
+        "n": 5184,
+        "min": 0.125,
+        "max": 3.667802476537563,
+        "mean": 1.7801142810309722
+      },
+      "wristMovement": {
+        "n": 5184,
+        "min": 0,
+        "max": 5.841619252963779,
+        "mean": 2.912420448179002
+      },
+      "angles": 3,
+      "orientations": 2,
+      "held": {
+        "groups": 36,
+        "states": {
+          "n": 36,
+          "min": 9,
+          "max": 9,
+          "mean": 9
+        },
+        "wristStates": {
+          "n": 36,
+          "min": 7,
+          "max": 9,
+          "mean": 8.36111111111111
+        },
+        "bodyMovement": {
+          "n": 1296,
+          "min": 0.125,
+          "max": 3.667802476537563,
+          "mean": 1.8089779356910691
+        },
+        "wristMovement": {
+          "n": 1296,
+          "min": 0,
+          "max": 5.841619252963779,
+          "mean": 2.908832761472448
+        },
+        "angles": 3,
+        "orientations": 2
+      }
+    },
+    "riding": {
+      "groups": 144,
+      "states": {
+        "n": 144,
+        "min": 8,
+        "max": 9,
+        "mean": 8.993055555555555
+      },
+      "wristStates": {
+        "n": 144,
+        "min": 5,
+        "max": 9,
+        "mean": 7.715277777777778
+      },
+      "bodyMovement": {
+        "n": 5184,
+        "min": 0,
+        "max": 4.353868986855662,
+        "mean": 1.8946943800922122
+      },
+      "wristMovement": {
+        "n": 5184,
+        "min": 0,
+        "max": 5.656854249492381,
+        "mean": 2.369891918322253
+      },
+      "angles": 3,
+      "orientations": 2,
+      "held": {
+        "groups": 36,
+        "states": {
+          "n": 36,
+          "min": 9,
+          "max": 9,
+          "mean": 9
+        },
+        "wristStates": {
+          "n": 36,
+          "min": 6,
+          "max": 9,
+          "mean": 7.666666666666667
+        },
+        "bodyMovement": {
+          "n": 1296,
+          "min": 0.125,
+          "max": 4.101229586821916,
+          "mean": 1.8760381070964742
+        },
+        "wristMovement": {
+          "n": 1296,
+          "min": 0,
+          "max": 5.656854249492381,
+          "mean": 2.336712699935658
+        },
+        "angles": 3,
+        "orientations": 2
+      }
+    },
+    "fishing": {
+      "groups": 144,
+      "states": {
+        "n": 144,
+        "min": 8,
+        "max": 9,
+        "mean": 8.972222222222221
+      },
+      "wristStates": {
+        "n": 144,
+        "min": 5,
+        "max": 9,
+        "mean": 7.722222222222222
+      },
+      "bodyMovement": {
+        "n": 5184,
+        "min": 0,
+        "max": 4.490622241526479,
+        "mean": 2.1185846621438236
+      },
+      "wristMovement": {
+        "n": 5184,
+        "min": 0,
+        "max": 5.656854249492381,
+        "mean": 2.557443298607429
+      },
+      "angles": 3,
+      "orientations": 2,
+      "held": {
+        "groups": 36,
+        "states": {
+          "n": 36,
+          "min": 8,
+          "max": 9,
+          "mean": 8.944444444444445
+        },
+        "wristStates": {
+          "n": 36,
+          "min": 5,
+          "max": 9,
+          "mean": 7.777777777777778
+        },
+        "bodyMovement": {
+          "n": 1296,
+          "min": 0,
+          "max": 4.1496319838567475,
+          "mean": 2.1117430196591584
+        },
+        "wristMovement": {
+          "n": 1296,
+          "min": 0,
+          "max": 5.656854249492381,
+          "mean": 2.476219134053988
+        },
+        "angles": 3,
+        "orientations": 2
+      }
+    }
+  },
+  "illumination": {
+    "1": {
+      "daylight": {
+        "frames": 432,
+        "identicalSites": 2615762,
+        "actorChangedScenes": 432,
+        "groups": {
+          "world": {
+            "n": 1648397,
+            "changed": 1194531,
+            "absoluteDelta": 230150796,
+            "rate": 0.7246622021272788,
+            "mae": 46.540324933859985
+          },
+          "actor": {
+            "n": 446268,
+            "changed": 10296,
+            "absoluteDelta": 1463880,
+            "rate": 0.02307133829895937,
+            "mae": 1.0934236826301684
+          },
+          "gear": {
+            "n": 467203,
+            "changed": 33899,
+            "absoluteDelta": 5968699,
+            "rate": 0.07255732518840846,
+            "mae": 4.258462238755602
+          },
+          "foreground": {
+            "n": 53894,
+            "changed": 1396,
+            "absoluteDelta": 445324,
+            "rate": 0.025902697888447693,
+            "mae": 2.754320208804938
+          }
+        }
+      },
+      "moonlight": {
+        "frames": 432,
+        "identicalSites": 2502389,
+        "actorChangedScenes": 432,
+        "groups": {
+          "world": {
+            "n": 1535600,
+            "changed": 1276337,
+            "absoluteDelta": 296217686,
+            "rate": 0.8311650169314926,
+            "mae": 64.30009681340627
+          },
+          "actor": {
+            "n": 446268,
+            "changed": 10296,
+            "absoluteDelta": 2210799,
+            "rate": 0.02307133829895937,
+            "mae": 1.651323868168903
+          },
+          "gear": {
+            "n": 466627,
+            "changed": 29435,
+            "absoluteDelta": 6013798,
+            "rate": 0.06308036183075562,
+            "mae": 4.295935154488132
+          },
+          "foreground": {
+            "n": 53894,
+            "changed": 1396,
+            "absoluteDelta": 307120,
+            "rate": 0.025902697888447693,
+            "mae": 1.8995311784861642
+          }
+        }
+      }
+    },
+    "2": {
+      "daylight": {
+        "frames": 432,
+        "identicalSites": 10459880,
+        "actorChangedScenes": 432,
+        "groups": {
+          "world": {
+            "n": 6587203,
+            "changed": 4773354,
+            "absoluteDelta": 919078292,
+            "rate": 0.7246404885351188,
+            "mae": 46.50827227681714
+          },
+          "actor": {
+            "n": 1780524,
+            "changed": 40923,
+            "absoluteDelta": 5780619,
+            "rate": 0.022983683454982914,
+            "mae": 1.0821943427889766
+          },
+          "gear": {
+            "n": 1876234,
+            "changed": 135110,
+            "absoluteDelta": 23931334,
+            "rate": 0.07201127364710372,
+            "mae": 4.251661217808298
+          },
+          "foreground": {
+            "n": 215919,
+            "changed": 5654,
+            "absoluteDelta": 1803626,
+            "rate": 0.02618574558051862,
+            "mae": 2.7844176133951466
+          }
+        }
+      },
+      "moonlight": {
+        "frames": 432,
+        "identicalSites": 10004756,
+        "actorChangedScenes": 432,
+        "groups": {
+          "world": {
+            "n": 6134527,
+            "changed": 5100541,
+            "absoluteDelta": 1183342260,
+            "rate": 0.8314481295786945,
+            "mae": 64.29956539436537
+          },
+          "actor": {
+            "n": 1780524,
+            "changed": 40923,
+            "absoluteDelta": 8760312,
+            "rate": 0.022983683454982914,
+            "mae": 1.640025071271154
+          },
+          "gear": {
+            "n": 1873786,
+            "changed": 116966,
+            "absoluteDelta": 23905036,
+            "rate": 0.06242228301417558,
+            "mae": 4.252537554092801
+          },
+          "foreground": {
+            "n": 215919,
+            "changed": 5654,
+            "absoluteDelta": 1243880,
+            "rate": 0.02618574558051862,
+            "mae": 1.9202880092380321
+          }
+        }
+      }
+    }
+  },
+  "intervention": {
+    "seeds": 432,
+    "selection": "sunset and variant modulo 4 equals 0"
+  },
+  "contact": {
+    "1": {
+      "driving actor": {
+        "n": 1296,
+        "min": 642,
+        "max": 968,
+        "total": 1004041,
+        "mean": 774.7229938271605
+      },
+      "driving gear": {
+        "n": 1296,
+        "min": 1695,
+        "max": 1863,
+        "total": 2309579,
+        "mean": 1782.0825617283951
+      },
+      "driving grip": {
+        "n": 2592,
+        "min": 8,
+        "max": 9,
+        "total": 22992,
+        "mean": 8.87037037037037
+      },
+      "driving occluded hip": {
+        "n": 1296,
+        "min": 1,
+        "max": 1,
+        "total": 1296,
+        "mean": 1
+      },
+      "driving occluded nearFoot": {
+        "n": 1296,
+        "min": 1,
+        "max": 1,
+        "total": 1296,
+        "mean": 1
+      },
+      "driving occluded farFoot": {
+        "n": 1296,
+        "min": 1,
+        "max": 1,
+        "total": 1296,
+        "mean": 1
+      },
+      "wheelHub visible": {
+        "n": 1296,
+        "min": 1,
+        "max": 1,
+        "total": 1296,
+        "mean": 1
+      },
+      "frontAxle visible": {
+        "n": 2592,
+        "min": 1,
+        "max": 1,
+        "total": 2592,
+        "mean": 1
+      },
+      "riding actor": {
+        "n": 1296,
+        "min": 960,
+        "max": 1403,
+        "total": 1463875,
+        "mean": 1129.5331790123457
+      },
+      "riding gear": {
+        "n": 1296,
+        "min": 1113,
+        "max": 1383,
+        "total": 1651777,
+        "mean": 1274.5192901234568
+      },
+      "riding grip": {
+        "n": 2592,
+        "min": 9,
+        "max": 9,
+        "total": 23328,
+        "mean": 9
+      },
+      "riding occluded farFoot": {
+        "n": 1296,
+        "min": 1,
+        "max": 1,
+        "total": 1296,
+        "mean": 1
+      },
+      "handlebar visible": {
+        "n": 1296,
+        "min": 1,
+        "max": 1,
+        "total": 1296,
+        "mean": 1
+      },
+      "fishing actor": {
+        "n": 1296,
+        "min": 980,
+        "max": 1500,
+        "total": 1539052,
+        "mean": 1187.54012345679
+      },
+      "fishing gear": {
+        "n": 1296,
+        "min": 167,
+        "max": 218,
+        "total": 251934,
+        "mean": 194.3935185185185
+      },
+      "fishing grip": {
+        "n": 2592,
+        "min": 9,
+        "max": 9,
+        "total": 23328,
+        "mean": 9
+      },
+      "rodTip visible": {
+        "n": 1296,
+        "min": 1,
+        "max": 1,
+        "total": 1296,
+        "mean": 1
+      },
+      "float visible": {
+        "n": 1296,
+        "min": 1,
+        "max": 1,
+        "total": 1296,
+        "mean": 1
+      }
+    },
+    "2": {
+      "driving actor": {
+        "n": 1296,
+        "min": 2559,
+        "max": 3871,
+        "total": 4012632,
+        "mean": 3096.1666666666665
+      },
+      "driving gear": {
+        "n": 1296,
+        "min": 6806,
+        "max": 7475,
+        "total": 9272720,
+        "mean": 7154.876543209876
+      },
+      "driving grip": {
+        "n": 2592,
+        "min": 33,
+        "max": 36,
+        "total": 91994,
+        "mean": 35.49151234567901
+      },
+      "driving occluded hip": {
+        "n": 1296,
+        "min": 4,
+        "max": 4,
+        "total": 5184,
+        "mean": 4
+      },
+      "driving occluded nearFoot": {
+        "n": 1296,
+        "min": 4,
+        "max": 4,
+        "total": 5184,
+        "mean": 4
+      },
+      "driving occluded farFoot": {
+        "n": 1296,
+        "min": 4,
+        "max": 4,
+        "total": 5184,
+        "mean": 4
+      },
+      "wheelHub visible": {
+        "n": 1296,
+        "min": 4,
+        "max": 4,
+        "total": 5184,
+        "mean": 4
+      },
+      "frontAxle visible": {
+        "n": 2592,
+        "min": 4,
+        "max": 4,
+        "total": 10368,
+        "mean": 4
+      },
+      "riding actor": {
+        "n": 1296,
+        "min": 3828,
+        "max": 5599,
+        "total": 5849449,
+        "mean": 4513.463734567901
+      },
+      "riding gear": {
+        "n": 1296,
+        "min": 4439,
+        "max": 5536,
+        "total": 6614998,
+        "mean": 5104.16512345679
+      },
+      "riding grip": {
+        "n": 2592,
+        "min": 36,
+        "max": 36,
+        "total": 93312,
+        "mean": 36
+      },
+      "riding occluded farFoot": {
+        "n": 1296,
+        "min": 4,
+        "max": 4,
+        "total": 5184,
+        "mean": 4
+      },
+      "handlebar visible": {
+        "n": 1296,
+        "min": 4,
+        "max": 4,
+        "total": 5184,
+        "mean": 4
+      },
+      "fishing actor": {
+        "n": 1296,
+        "min": 3900,
+        "max": 5986,
+        "total": 6124759,
+        "mean": 4725.894290123457
+      },
+      "fishing gear": {
+        "n": 1296,
+        "min": 679,
+        "max": 893,
+        "total": 1032465,
+        "mean": 796.6550925925926
+      },
+      "fishing grip": {
+        "n": 2592,
+        "min": 36,
+        "max": 36,
+        "total": 93312,
+        "mean": 36
+      },
+      "rodTip visible": {
+        "n": 1296,
+        "min": 4,
+        "max": 4,
+        "total": 5184,
+        "mean": 4
+      },
+      "float visible": {
+        "n": 1296,
+        "min": 4,
+        "max": 4,
+        "total": 5184,
+        "mean": 4
+      }
+    }
+  }
+}

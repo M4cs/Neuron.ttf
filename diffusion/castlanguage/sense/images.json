@@ -1,0 +1,12 @@
+{
+  "bytes": 6888834,
+  "compressed": 1006428,
+  "counts": {
+    "accepted": 249,
+    "blank": 543,
+    "pixels": 55074816,
+    "states": 3442176
+  },
+  "format": "Each accepted examples.json row, steps 0..8, 1536 u16 LE symbol IDs then one end ID per step",
+  "sha256": "006bb699d4c358d816a73a22d7d739487dd45a7fc5f23c25bab821c5b527272d"
+}

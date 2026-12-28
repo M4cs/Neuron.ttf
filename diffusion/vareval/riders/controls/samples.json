@@ -1,0 +1,1298 @@
+[
+  {
+    "robot": "relay",
+    "bike": "dart",
+    "split": "train",
+    "color": "silver",
+    "paint": 0,
+    "light": "sunset",
+    "cx": 52,
+    "cy": 38,
+    "floor": 60,
+    "facing": "left",
+    "view": "profile",
+    "lean": -6,
+    "bend": 2,
+    "reach": 0,
+    "pitch": -2,
+    "gesture": "upright",
+    "anchors": {
+      "hip": [
+        55,
+        34
+      ],
+      "seat": [
+        55,
+        35
+      ],
+      "neck": [
+        46,
+        23
+      ],
+      "face": [
+        46,
+        14
+      ],
+      "eye": [
+        40,
+        14
+      ],
+      "nearShoulder": [
+        52,
+        25
+      ],
+      "farShoulder": [
+        42,
+        25
+      ],
+      "nearElbow": [
+        51,
+        35
+      ],
+      "farElbow": [
+        33,
+        29
+      ],
+      "nearGrip": [
+        35,
+        31
+      ],
+      "farGrip": [
+        25,
+        27
+      ],
+      "nearKnee": [
+        47,
+        34
+      ],
+      "farKnee": [
+        41,
+        36
+      ],
+      "nearFoot": [
+        54,
+        48
+      ],
+      "farFoot": [
+        44,
+        46
+      ],
+      "nearPeg": [
+        54,
+        50
+      ],
+      "farPeg": [
+        44,
+        48
+      ],
+      "handlebar": [
+        30,
+        29
+      ],
+      "frontAxle": [
+        18,
+        49.5
+      ],
+      "rearAxle": [
+        75,
+        49
+      ],
+      "frontContact": [
+        18,
+        60
+      ],
+      "rearContact": [
+        75,
+        60
+      ]
+    }
+  },
+  {
+    "robot": "relay",
+    "bike": "cruiser",
+    "split": "train",
+    "color": "silver",
+    "paint": 0,
+    "light": "sunset",
+    "cx": 52,
+    "cy": 38,
+    "floor": 60,
+    "facing": "left",
+    "view": "profile",
+    "lean": -6,
+    "bend": 2,
+    "reach": 0,
+    "pitch": -2,
+    "gesture": "upright",
+    "anchors": {
+      "hip": [
+        54,
+        38
+      ],
+      "seat": [
+        54,
+        39
+      ],
+      "neck": [
+        50,
+        27
+      ],
+      "face": [
+        50,
+        18
+      ],
+      "eye": [
+        44,
+        18
+      ],
+      "nearShoulder": [
+        56,
+        29
+      ],
+      "farShoulder": [
+        46,
+        29
+      ],
+      "nearElbow": [
+        53,
+        35
+      ],
+      "farElbow": [
+        34,
+        31
+      ],
+      "nearGrip": [
+        33,
+        25
+      ],
+      "farGrip": [
+        23,
+        21
+      ],
+      "nearKnee": [
+        41,
+        38
+      ],
+      "farKnee": [
+        40,
+        40
+      ],
+      "nearFoot": [
+        39,
+        49
+      ],
+      "farFoot": [
+        29,
+        47
+      ],
+      "nearPeg": [
+        39,
+        51
+      ],
+      "farPeg": [
+        29,
+        49
+      ],
+      "handlebar": [
+        28,
+        23
+      ],
+      "frontAxle": [
+        14,
+        51
+      ],
+      "rearAxle": [
+        73,
+        48
+      ],
+      "frontContact": [
+        14,
+        60
+      ],
+      "rearContact": [
+        73,
+        60
+      ]
+    }
+  },
+  {
+    "robot": "relay",
+    "bike": "scooter",
+    "split": "train",
+    "color": "silver",
+    "paint": 0,
+    "light": "sunset",
+    "cx": 52,
+    "cy": 38,
+    "floor": 60,
+    "facing": "left",
+    "view": "profile",
+    "lean": -6,
+    "bend": 2,
+    "reach": 0,
+    "pitch": -2,
+    "gesture": "upright",
+    "anchors": {
+      "hip": [
+        54,
+        35
+      ],
+      "seat": [
+        54,
+        36
+      ],
+      "neck": [
+        49,
+        24
+      ],
+      "face": [
+        49,
+        15
+      ],
+      "eye": [
+        43,
+        15
+      ],
+      "nearShoulder": [
+        55,
+        26
+      ],
+      "farShoulder": [
+        45,
+        26
+      ],
+      "nearElbow": [
+        52,
+        33
+      ],
+      "farElbow": [
+        33,
+        28
+      ],
+      "nearGrip": [
+        33,
+        27
+      ],
+      "farGrip": [
+        23,
+        23
+      ],
+      "nearKnee": [
+        41,
+        35
+      ],
+      "farKnee": [
+        40,
+        37
+      ],
+      "nearFoot": [
+        39,
+        49
+      ],
+      "farFoot": [
+        34,
+        47
+      ],
+      "nearPeg": [
+        39,
+        51
+      ],
+      "farPeg": [
+        34,
+        49
+      ],
+      "handlebar": [
+        28,
+        25
+      ],
+      "frontAxle": [
+        21,
+        52
+      ],
+      "rearAxle": [
+        73,
+        52
+      ],
+      "frontContact": [
+        21,
+        60
+      ],
+      "rearContact": [
+        73,
+        60
+      ]
+    }
+  },
+  {
+    "robot": "lens",
+    "bike": "dart",
+    "split": "train",
+    "color": "silver",
+    "paint": 0,
+    "light": "sunset",
+    "cx": 52,
+    "cy": 38,
+    "floor": 60,
+    "facing": "left",
+    "view": "profile",
+    "lean": -6,
+    "bend": 2,
+    "reach": 0,
+    "pitch": -2,
+    "gesture": "upright",
+    "anchors": {
+      "hip": [
+        55,
+        34
+      ],
+      "seat": [
+        55,
+        35
+      ],
+      "neck": [
+        46,
+        22
+      ],
+      "face": [
+        46,
+        14
+      ],
+      "eye": [
+        40,
+        14
+      ],
+      "nearShoulder": [
+        52,
+        24
+      ],
+      "farShoulder": [
+        42,
+        24
+      ],
+      "nearElbow": [
+        51,
+        35
+      ],
+      "farElbow": [
+        33,
+        29
+      ],
+      "nearGrip": [
+        35,
+        31
+      ],
+      "farGrip": [
+        25,
+        27
+      ],
+      "nearKnee": [
+        47,
+        34
+      ],
+      "farKnee": [
+        41,
+        36
+      ],
+      "nearFoot": [
+        54,
+        48
+      ],
+      "farFoot": [
+        44,
+        46
+      ],
+      "nearPeg": [
+        54,
+        50
+      ],
+      "farPeg": [
+        44,
+        48
+      ],
+      "handlebar": [
+        30,
+        29
+      ],
+      "frontAxle": [
+        18,
+        49.5
+      ],
+      "rearAxle": [
+        75,
+        49
+      ],
+      "frontContact": [
+        18,
+        60
+      ],
+      "rearContact": [
+        75,
+        60
+      ]
+    }
+  },
+  {
+    "robot": "lens",
+    "bike": "scrambler",
+    "split": "train",
+    "color": "silver",
+    "paint": 0,
+    "light": "sunset",
+    "cx": 52,
+    "cy": 38,
+    "floor": 60,
+    "facing": "left",
+    "view": "profile",
+    "lean": -6,
+    "bend": 2,
+    "reach": 0,
+    "pitch": -2,
+    "gesture": "upright",
+    "anchors": {
+      "hip": [
+        51,
+        33
+      ],
+      "seat": [
+        51,
+        34
+      ],
+      "neck": [
+        45,
+        21
+      ],
+      "face": [
+        45,
+        14
+      ],
+      "eye": [
+        39,
+        14
+      ],
+      "nearShoulder": [
+        51,
+        23
+      ],
+      "farShoulder": [
+        41,
+        23
+      ],
+      "nearElbow": [
+        49,
+        32
+      ],
+      "farElbow": [
+        31,
+        25
+      ],
+      "nearGrip": [
+        32,
+        26
+      ],
+      "farGrip": [
+        22,
+        22
+      ],
+      "nearKnee": [
+        43,
+        33
+      ],
+      "farKnee": [
+        37,
+        35
+      ],
+      "nearFoot": [
+        49,
+        46
+      ],
+      "farFoot": [
+        39,
+        44
+      ],
+      "nearPeg": [
+        49,
+        48
+      ],
+      "farPeg": [
+        39,
+        46
+      ],
+      "handlebar": [
+        27,
+        24
+      ],
+      "frontAxle": [
+        18,
+        48
+      ],
+      "rearAxle": [
+        74,
+        49
+      ],
+      "frontContact": [
+        18,
+        60
+      ],
+      "rearContact": [
+        74,
+        60
+      ]
+    }
+  },
+  {
+    "robot": "lens",
+    "bike": "scooter",
+    "split": "train",
+    "color": "silver",
+    "paint": 0,
+    "light": "sunset",
+    "cx": 52,
+    "cy": 38,
+    "floor": 60,
+    "facing": "left",
+    "view": "profile",
+    "lean": -6,
+    "bend": 2,
+    "reach": 0,
+    "pitch": -2,
+    "gesture": "upright",
+    "anchors": {
+      "hip": [
+        54,
+        35
+      ],
+      "seat": [
+        54,
+        36
+      ],
+      "neck": [
+        49,
+        23
+      ],
+      "face": [
+        49,
+        14
+      ],
+      "eye": [
+        43,
+        14
+      ],
+      "nearShoulder": [
+        55,
+        25
+      ],
+      "farShoulder": [
+        45,
+        25
+      ],
+      "nearElbow": [
+        52,
+        33
+      ],
+      "farElbow": [
+        33,
+        27
+      ],
+      "nearGrip": [
+        33,
+        27
+      ],
+      "farGrip": [
+        23,
+        23
+      ],
+      "nearKnee": [
+        41,
+        35
+      ],
+      "farKnee": [
+        40,
+        37
+      ],
+      "nearFoot": [
+        39,
+        49
+      ],
+      "farFoot": [
+        34,
+        47
+      ],
+      "nearPeg": [
+        39,
+        51
+      ],
+      "farPeg": [
+        34,
+        49
+      ],
+      "handlebar": [
+        28,
+        25
+      ],
+      "frontAxle": [
+        21,
+        52
+      ],
+      "rearAxle": [
+        73,
+        52
+      ],
+      "frontContact": [
+        21,
+        60
+      ],
+      "rearContact": [
+        73,
+        60
+      ]
+    }
+  },
+  {
+    "robot": "foundry",
+    "bike": "dart",
+    "split": "train",
+    "color": "silver",
+    "paint": 0,
+    "light": "sunset",
+    "cx": 52,
+    "cy": 38,
+    "floor": 60,
+    "facing": "left",
+    "view": "profile",
+    "lean": -6,
+    "bend": 2,
+    "reach": 0,
+    "pitch": -2,
+    "gesture": "upright",
+    "anchors": {
+      "hip": [
+        55,
+        34
+      ],
+      "seat": [
+        55,
+        35
+      ],
+      "neck": [
+        46,
+        24
+      ],
+      "face": [
+        46,
+        15
+      ],
+      "eye": [
+        40,
+        14
+      ],
+      "nearShoulder": [
+        54,
+        26
+      ],
+      "farShoulder": [
+        40,
+        26
+      ],
+      "nearElbow": [
+        52,
+        35
+      ],
+      "farElbow": [
+        32,
+        29
+      ],
+      "nearGrip": [
+        35,
+        31
+      ],
+      "farGrip": [
+        25,
+        27
+      ],
+      "nearKnee": [
+        47,
+        34
+      ],
+      "farKnee": [
+        41,
+        36
+      ],
+      "nearFoot": [
+        54,
+        48
+      ],
+      "farFoot": [
+        44,
+        46
+      ],
+      "nearPeg": [
+        54,
+        50
+      ],
+      "farPeg": [
+        44,
+        48
+      ],
+      "handlebar": [
+        30,
+        29
+      ],
+      "frontAxle": [
+        18,
+        49.5
+      ],
+      "rearAxle": [
+        75,
+        49
+      ],
+      "frontContact": [
+        18,
+        60
+      ],
+      "rearContact": [
+        75,
+        60
+      ]
+    }
+  },
+  {
+    "robot": "foundry",
+    "bike": "scrambler",
+    "split": "train",
+    "color": "silver",
+    "paint": 0,
+    "light": "sunset",
+    "cx": 52,
+    "cy": 38,
+    "floor": 60,
+    "facing": "left",
+    "view": "profile",
+    "lean": -6,
+    "bend": 2,
+    "reach": 0,
+    "pitch": -2,
+    "gesture": "upright",
+    "anchors": {
+      "hip": [
+        51,
+        33
+      ],
+      "seat": [
+        51,
+        34
+      ],
+      "neck": [
+        45,
+        23
+      ],
+      "face": [
+        45,
+        14
+      ],
+      "eye": [
+        39,
+        13
+      ],
+      "nearShoulder": [
+        53,
+        25
+      ],
+      "farShoulder": [
+        39,
+        25
+      ],
+      "nearElbow": [
+        51,
+        32
+      ],
+      "farElbow": [
+        30,
+        27
+      ],
+      "nearGrip": [
+        32,
+        26
+      ],
+      "farGrip": [
+        22,
+        22
+      ],
+      "nearKnee": [
+        43,
+        33
+      ],
+      "farKnee": [
+        37,
+        35
+      ],
+      "nearFoot": [
+        49,
+        46
+      ],
+      "farFoot": [
+        39,
+        44
+      ],
+      "nearPeg": [
+        49,
+        48
+      ],
+      "farPeg": [
+        39,
+        46
+      ],
+      "handlebar": [
+        27,
+        24
+      ],
+      "frontAxle": [
+        18,
+        48
+      ],
+      "rearAxle": [
+        74,
+        49
+      ],
+      "frontContact": [
+        18,
+        60
+      ],
+      "rearContact": [
+        74,
+        60
+      ]
+    }
+  },
+  {
+    "robot": "foundry",
+    "bike": "cruiser",
+    "split": "train",
+    "color": "silver",
+    "paint": 0,
+    "light": "sunset",
+    "cx": 52,
+    "cy": 38,
+    "floor": 60,
+    "facing": "left",
+    "view": "profile",
+    "lean": -6,
+    "bend": 2,
+    "reach": 0,
+    "pitch": -2,
+    "gesture": "upright",
+    "anchors": {
+      "hip": [
+        54,
+        38
+      ],
+      "seat": [
+        54,
+        39
+      ],
+      "neck": [
+        50,
+        28
+      ],
+      "face": [
+        50,
+        19
+      ],
+      "eye": [
+        44,
+        18
+      ],
+      "nearShoulder": [
+        58,
+        30
+      ],
+      "farShoulder": [
+        44,
+        30
+      ],
+      "nearElbow": [
+        55,
+        36
+      ],
+      "farElbow": [
+        33,
+        32
+      ],
+      "nearGrip": [
+        33,
+        25
+      ],
+      "farGrip": [
+        23,
+        21
+      ],
+      "nearKnee": [
+        41,
+        38
+      ],
+      "farKnee": [
+        40,
+        40
+      ],
+      "nearFoot": [
+        39,
+        49
+      ],
+      "farFoot": [
+        29,
+        47
+      ],
+      "nearPeg": [
+        39,
+        51
+      ],
+      "farPeg": [
+        29,
+        49
+      ],
+      "handlebar": [
+        28,
+        23
+      ],
+      "frontAxle": [
+        14,
+        51
+      ],
+      "rearAxle": [
+        73,
+        48
+      ],
+      "frontContact": [
+        14,
+        60
+      ],
+      "rearContact": [
+        73,
+        60
+      ]
+    }
+  },
+  {
+    "robot": "kestrel",
+    "bike": "scrambler",
+    "split": "train",
+    "color": "silver",
+    "paint": 0,
+    "light": "sunset",
+    "cx": 52,
+    "cy": 38,
+    "floor": 60,
+    "facing": "left",
+    "view": "profile",
+    "lean": -6,
+    "bend": 2,
+    "reach": 0,
+    "pitch": -2,
+    "gesture": "upright",
+    "anchors": {
+      "hip": [
+        51,
+        33
+      ],
+      "seat": [
+        51,
+        34
+      ],
+      "neck": [
+        45,
+        22
+      ],
+      "face": [
+        45,
+        14
+      ],
+      "eye": [
+        38,
+        13
+      ],
+      "nearShoulder": [
+        50,
+        24
+      ],
+      "farShoulder": [
+        42,
+        24
+      ],
+      "nearElbow": [
+        48,
+        32
+      ],
+      "farElbow": [
+        31,
+        26
+      ],
+      "nearGrip": [
+        32,
+        26
+      ],
+      "farGrip": [
+        22,
+        22
+      ],
+      "nearKnee": [
+        43,
+        33
+      ],
+      "farKnee": [
+        37,
+        35
+      ],
+      "nearFoot": [
+        49,
+        46
+      ],
+      "farFoot": [
+        39,
+        44
+      ],
+      "nearPeg": [
+        49,
+        48
+      ],
+      "farPeg": [
+        39,
+        46
+      ],
+      "handlebar": [
+        27,
+        24
+      ],
+      "frontAxle": [
+        18,
+        48
+      ],
+      "rearAxle": [
+        74,
+        49
+      ],
+      "frontContact": [
+        18,
+        60
+      ],
+      "rearContact": [
+        74,
+        60
+      ]
+    }
+  },
+  {
+    "robot": "kestrel",
+    "bike": "cruiser",
+    "split": "train",
+    "color": "silver",
+    "paint": 0,
+    "light": "sunset",
+    "cx": 52,
+    "cy": 38,
+    "floor": 60,
+    "facing": "left",
+    "view": "profile",
+    "lean": -6,
+    "bend": 2,
+    "reach": 0,
+    "pitch": -2,
+    "gesture": "upright",
+    "anchors": {
+      "hip": [
+        54,
+        38
+      ],
+      "seat": [
+        54,
+        39
+      ],
+      "neck": [
+        50,
+        27
+      ],
+      "face": [
+        50,
+        18
+      ],
+      "eye": [
+        43,
+        17
+      ],
+      "nearShoulder": [
+        55,
+        29
+      ],
+      "farShoulder": [
+        47,
+        29
+      ],
+      "nearElbow": [
+        52,
+        35
+      ],
+      "farElbow": [
+        34,
+        31
+      ],
+      "nearGrip": [
+        33,
+        25
+      ],
+      "farGrip": [
+        23,
+        21
+      ],
+      "nearKnee": [
+        41,
+        38
+      ],
+      "farKnee": [
+        40,
+        40
+      ],
+      "nearFoot": [
+        39,
+        49
+      ],
+      "farFoot": [
+        29,
+        47
+      ],
+      "nearPeg": [
+        39,
+        51
+      ],
+      "farPeg": [
+        29,
+        49
+      ],
+      "handlebar": [
+        28,
+        23
+      ],
+      "frontAxle": [
+        14,
+        51
+      ],
+      "rearAxle": [
+        73,
+        48
+      ],
+      "frontContact": [
+        14,
+        60
+      ],
+      "rearContact": [
+        73,
+        60
+      ]
+    }
+  },
+  {
+    "robot": "kestrel",
+    "bike": "scooter",
+    "split": "train",
+    "color": "silver",
+    "paint": 0,
+    "light": "sunset",
+    "cx": 52,
+    "cy": 38,
+    "floor": 60,
+    "facing": "left",
+    "view": "profile",
+    "lean": -6,
+    "bend": 2,
+    "reach": 0,
+    "pitch": -2,
+    "gesture": "upright",
+    "anchors": {
+      "hip": [
+        54,
+        35
+      ],
+      "seat": [
+        54,
+        36
+      ],
+      "neck": [
+        49,
+        24
+      ],
+      "face": [
+        49,
+        15
+      ],
+      "eye": [
+        42,
+        14
+      ],
+      "nearShoulder": [
+        54,
+        26
+      ],
+      "farShoulder": [
+        46,
+        26
+      ],
+      "nearElbow": [
+        52,
+        33
+      ],
+      "farElbow": [
+        34,
+        28
+      ],
+      "nearGrip": [
+        33,
+        27
+      ],
+      "farGrip": [
+        23,
+        23
+      ],
+      "nearKnee": [
+        41,
+        35
+      ],
+      "farKnee": [
+        40,
+        37
+      ],
+      "nearFoot": [
+        39,
+        49
+      ],
+      "farFoot": [
+        34,
+        47
+      ],
+      "nearPeg": [
+        39,
+        51
+      ],
+      "farPeg": [
+        34,
+        49
+      ],
+      "handlebar": [
+        28,
+        25
+      ],
+      "frontAxle": [
+        21,
+        52
+      ],
+      "rearAxle": [
+        73,
+        52
+      ],
+      "frontContact": [
+        21,
+        60
+      ],
+      "rearContact": [
+        73,
+        60
+      ]
+    }
+  }
+]

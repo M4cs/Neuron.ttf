@@ -1,0 +1,55 @@
+<noscript><p class="nojs">Try both resolutions and all eight steps without JavaScript in the <a href="@@PROOFPATH@@">script-free proof</a>.</p><style>.workspace{display:none!important}</style></noscript>
+<div class="workspace" id="work" tabindex="-1">
+  <section class="viewer" id="viewer" aria-label="Font output">
+    <div class="stage" id="stage" aria-busy="true">
+      <pre id="art" dir="ltr" translate="no" spellcheck="false" aria-label="@@OPENING@@" role="img">@@LINE@@</pre>
+      <div id="loader" role="status">
+        <span><i></i>Opening Neuron Overland…</span>
+        <small>@@SIZE@@ MB font</small>
+      </div>
+    </div>
+    <div class="transport" aria-label="Playback">
+      <button id="play" class="btn accent" aria-label="Replay all eight steps" disabled><span class="replay">[icon:restart]</span><span class="run">[icon:play]</span><span class="pause">[icon:stop]</span><b>Replay</b></button>
+      <div class="steps" role="group" aria-label="Reverse step">
+        <button id="prev" class="arrow" title="Previous step (Left arrow)" aria-label="Previous step">[icon:left]</button>
+        @@STEPS@@
+        <button id="next" class="arrow" title="Next step (Right arrow)" aria-label="Next step">[icon:right]</button>
+      </div>
+      <button class="reveal" id="reveal" aria-label="Show the exact source text" title="Show the exact text (T)" aria-pressed="false"><span class="toText">[icon:text] Text</span><span class="toArt">[icon:art] Image</span></button>
+      <button class="expand" id="expand" title="Fullscreen (F)" aria-label="Fullscreen" aria-pressed="false"><span class="enter">[icon:resize]</span><span class="exit">[icon:shrink]</span></button>
+    </div>
+    <div class="routes">
+      <div class="route" role="group" aria-label="Pose with the same camera"><span>Pose</span><div>@@POSES@@</div></div>
+      <div class="route route-world" role="group" aria-label="Backdrop"><span>Backdrop</span><div>@@LANDSCAPES@@</div></div>
+      <button id="initial" type="button" aria-label="Return to seed zero" title="Return to seed zero">[icon:restart]</button>
+    </div>
+    <span role="status" class="sr" id="narrate"></span>
+  </section>
+  <aside class="panel" aria-label="Scene editor">
+    <form id="editor" autocomplete="off" novalidate>
+      <div class="subhead">
+        <h2><label for="prompt">Prompt</label></h2>
+        <button class="link" type="button" id="browse" aria-haspopup="dialog">[icon:book] @@BROWSE@@</button>
+      </div>
+      <textarea rows="2" id="prompt" maxlength="@@LIMIT@@" autocomplete="off" autocapitalize="off" spellcheck="false" autocorrect="off" enterkeyhint="go" aria-describedby="readout">@@OPENING@@</textarea>
+      <div id="readout" role="status">@@READOUT@@</div>
+      <button type="button" id="clean" hidden>Use lowercase and single spaces [icon:arrow]</button>
+      @@MIX@@
+      <div class="seedrow">
+        <div class="seedbox"><label for="seed">Seed</label>
+          <input id="seed" type="text" maxlength="9" inputmode="numeric" pattern="[0-9]{1,9}" value="@@SEED@@" enterkeyhint="go" aria-describedby="readout">
+          <button type="button" class="shuffle" id="shuffle" title="Shuffle seed and generate" aria-label="Shuffle seed and generate">[icon:shuffle]</button>
+        </div>
+        <button id="generate" type="submit" class="btn accent">Generate [icon:enter]</button>
+      </div>
+    </form>
+    <section class="samples" aria-labelledby="sampleTitle">
+      <div class="subhead"><h3 id="sampleTitle">Try a trip</h3><small>Same seed</small></div>
+      <div class="choices">@@CHOICES@@</div>
+    </section>
+    <div class="share">
+      <button id="copy" class="btn outline" title="Copy the complete font input">[icon:copy] Copy text</button>
+      <button id="share" class="btn outline" title="Copy a link to this prompt, seed and step">[icon:link] Copy link</button>
+    </div>
+  </aside>
+</div>

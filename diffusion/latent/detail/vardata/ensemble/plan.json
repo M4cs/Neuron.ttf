@@ -1,0 +1,251 @@
+{
+  "vardrive": {
+    "data": "83afff683bdbe90196cb86a1515f87d36b4480457c826c2ab095e75aaf0945a5",
+    "heldPairs": [
+      [
+        "brook",
+        "fin"
+      ],
+      [
+        "dune",
+        "buggy"
+      ],
+      [
+        "willow",
+        "tourer"
+      ],
+      [
+        "spade",
+        "roadster"
+      ]
+    ],
+    "images": 2400,
+    "labels": "2bc00381f97f00395eba4eee956094aae6f734681b43370c73357ef261b0adb2",
+    "poses": [
+      0,
+      199
+    ],
+    "testPoses": [
+      200,
+      215
+    ],
+    "trainPairs": [
+      [
+        "brook",
+        "roadster"
+      ],
+      [
+        "brook",
+        "buggy"
+      ],
+      [
+        "brook",
+        "tourer"
+      ],
+      [
+        "dune",
+        "roadster"
+      ],
+      [
+        "dune",
+        "fin"
+      ],
+      [
+        "dune",
+        "tourer"
+      ],
+      [
+        "willow",
+        "roadster"
+      ],
+      [
+        "willow",
+        "fin"
+      ],
+      [
+        "willow",
+        "buggy"
+      ],
+      [
+        "spade",
+        "fin"
+      ],
+      [
+        "spade",
+        "buggy"
+      ],
+      [
+        "spade",
+        "tourer"
+      ]
+    ],
+    "unique": 2400,
+    "unseenSetting": "city"
+  },
+  "varfish": {
+    "data": "c11af4d63e81558cfbc93f13d10129c14a652840ab01ea84a8fa48a6fcc210a1",
+    "heldPairs": [
+      [
+        "fern",
+        "skiff"
+      ],
+      [
+        "dune",
+        "creel"
+      ],
+      [
+        "spur",
+        "stool"
+      ],
+      [
+        "brook",
+        "jetty"
+      ]
+    ],
+    "images": 2400,
+    "labels": "5cdebc5f9e01d89628178141da79588536fea94dc09d68a4374772c24bff8c2f",
+    "poses": [
+      0,
+      199
+    ],
+    "testPoses": [
+      200,
+      215
+    ],
+    "trainPairs": [
+      [
+        "fern",
+        "jetty"
+      ],
+      [
+        "fern",
+        "creel"
+      ],
+      [
+        "fern",
+        "stool"
+      ],
+      [
+        "dune",
+        "jetty"
+      ],
+      [
+        "dune",
+        "skiff"
+      ],
+      [
+        "dune",
+        "stool"
+      ],
+      [
+        "spur",
+        "jetty"
+      ],
+      [
+        "spur",
+        "skiff"
+      ],
+      [
+        "spur",
+        "creel"
+      ],
+      [
+        "brook",
+        "skiff"
+      ],
+      [
+        "brook",
+        "creel"
+      ],
+      [
+        "brook",
+        "stool"
+      ]
+    ],
+    "unique": 2400,
+    "unseenSetting": "canal"
+  },
+  "varkeys": {
+    "data": "1eb3e37b7e0e67a7eaf2d04d2adeeac357b02861a16465716b57e0f7d4c84b12",
+    "heldPairs": [
+      [
+        "marmalade",
+        "synth"
+      ],
+      [
+        "lynx",
+        "grand"
+      ],
+      [
+        "cloudcoat",
+        "organ"
+      ],
+      [
+        "domino",
+        "upright"
+      ]
+    ],
+    "images": 2400,
+    "labels": "22dcd0b0a40c707f3c01cbc9c1507560f75399c5e831fa53dbb9be81f39764df",
+    "poses": [
+      0,
+      199
+    ],
+    "testPoses": [
+      200,
+      215
+    ],
+    "trainPairs": [
+      [
+        "marmalade",
+        "upright"
+      ],
+      [
+        "marmalade",
+        "grand"
+      ],
+      [
+        "marmalade",
+        "organ"
+      ],
+      [
+        "lynx",
+        "upright"
+      ],
+      [
+        "lynx",
+        "synth"
+      ],
+      [
+        "lynx",
+        "organ"
+      ],
+      [
+        "cloudcoat",
+        "upright"
+      ],
+      [
+        "cloudcoat",
+        "synth"
+      ],
+      [
+        "cloudcoat",
+        "grand"
+      ],
+      [
+        "domino",
+        "synth"
+      ],
+      [
+        "domino",
+        "grand"
+      ],
+      [
+        "domino",
+        "organ"
+      ]
+    ],
+    "unique": 2400,
+    "unseenSetting": "pine lake"
+  }
+}

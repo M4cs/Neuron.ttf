@@ -1,0 +1,187 @@
+{
+  "counts": {
+    "cycling/farBar": 490,
+    "cycling/farFoot": 490,
+    "cycling/farHand": 490,
+    "cycling/farPedal": 490,
+    "cycling/frontHub": 490,
+    "cycling/nearBar": 490,
+    "cycling/nearFoot": 490,
+    "cycling/nearHand": 490,
+    "cycling/nearPedal": 490,
+    "cycling/rearHub": 490,
+    "cycling/saddle": 490,
+    "dancing/farFoot": 490,
+    "dancing/farHand": 490,
+    "dancing/nearFoot": 490,
+    "dancing/nearHand": 490,
+    "driving/bodyBehindDoor": 490,
+    "driving/door": 490,
+    "driving/farGrip": 490,
+    "driving/farHand": 490,
+    "driving/frontWheel": 490,
+    "driving/nearGrip": 490,
+    "driving/nearHand": 490,
+    "driving/rearWheel": 490,
+    "driving/wheelHub": 490,
+    "driving/windshield": 490,
+    "jumping/farFoot": 490,
+    "jumping/farHand": 490,
+    "jumping/nearFoot": 490,
+    "jumping/nearHand": 490,
+    "riding/farGrip": 490,
+    "riding/farHand": 490,
+    "riding/footpeg": 490,
+    "riding/frontWheel": 490,
+    "riding/nearFoot": 490,
+    "riding/nearGrip": 490,
+    "riding/nearHand": 490,
+    "riding/rearWheel": 490,
+    "riding/saddle": 490,
+    "running/farFoot": 490,
+    "running/farHand": 490,
+    "running/nearFoot": 490,
+    "running/nearHand": 490,
+    "skateboarding/farBoard": 490,
+    "skateboarding/farFoot": 490,
+    "skateboarding/farHand": 490,
+    "skateboarding/frontTruck": 490,
+    "skateboarding/nearBoard": 490,
+    "skateboarding/nearFoot": 490,
+    "skateboarding/nearHand": 490,
+    "skateboarding/rearTruck": 490,
+    "sleeping/farHand": 490,
+    "sleeping/nearHand": 490,
+    "sleeping/pillow": 490,
+    "snowboarding/farBoard": 490,
+    "snowboarding/farFoot": 490,
+    "snowboarding/farHand": 490,
+    "snowboarding/nearBoard": 490,
+    "snowboarding/nearFoot": 490,
+    "snowboarding/nearHand": 490,
+    "surfing/farBoard": 490,
+    "surfing/farFoot": 490,
+    "surfing/farHand": 490,
+    "surfing/nearBoard": 490,
+    "surfing/nearFoot": 490,
+    "surfing/nearHand": 490
+  },
+  "geometryGroups": 490,
+  "problems": {},
+  "projected": {
+    "actors": [
+      "bear",
+      "hamster",
+      "koala",
+      "lion",
+      "panda",
+      "polar bear",
+      "raccoon",
+      "wolf",
+      "axolotl",
+      "guinea pig",
+      "squirrel",
+      "lemur",
+      "corgi",
+      "husky",
+      "pug",
+      "golden retriever",
+      "calico cat",
+      "panther",
+      "chinchilla",
+      "flying squirrel",
+      "meerkat",
+      "wombat",
+      "hyena",
+      "warthog",
+      "chimpanzee",
+      "fennec fox",
+      "dalmatian",
+      "border collie",
+      "french bulldog",
+      "tuxedo cat",
+      "snow leopard",
+      "cheetah"
+    ],
+    "passed": {
+      "cycling/farBar": 1568,
+      "cycling/farPedal": 1568,
+      "cycling/nearBar": 1568,
+      "cycling/nearPedal": 1568,
+      "driving/door": 1568,
+      "driving/farGrip": 1568,
+      "driving/nearGrip": 1568,
+      "riding/farGrip": 1568,
+      "riding/footpeg": 1568,
+      "riding/nearGrip": 1568
+    },
+    "problems": {},
+    "representativeColor": "white",
+    "tests": 15680,
+    "total": {
+      "cycling/farBar": 1568,
+      "cycling/farPedal": 1568,
+      "cycling/nearBar": 1568,
+      "cycling/nearPedal": 1568,
+      "driving/door": 1568,
+      "driving/farGrip": 1568,
+      "driving/nearGrip": 1568,
+      "riding/farGrip": 1568,
+      "riding/footpeg": 1568,
+      "riding/nearGrip": 1568
+    },
+    "visible": {
+      "cycling": {
+        "mean": 0.944783,
+        "min": 0.841512
+      },
+      "dancing": {
+        "mean": 0.890496,
+        "min": 0.649752
+      },
+      "driving": {
+        "mean": 0.918995,
+        "min": 0.710378
+      },
+      "jumping": {
+        "mean": 0.941971,
+        "min": 0.671762
+      },
+      "riding": {
+        "mean": 0.948852,
+        "min": 0.866452
+      },
+      "running": {
+        "mean": 0.960962,
+        "min": 0.852776
+      },
+      "skateboarding": {
+        "mean": 0.940285,
+        "min": 0.870475
+      },
+      "sleeping": {
+        "mean": 0.948252,
+        "min": 0.86243
+      },
+      "snowboarding": {
+        "mean": 0.935014,
+        "min": 0.817377
+      },
+      "surfing": {
+        "mean": 0.918815,
+        "min": 0.791633
+      }
+    }
+  },
+  "selection": "887b69bdeaac534079b589e6b9690a5bf4c5c8afdee6b52fbf27c1f7b100e9a0",
+  "silhouettePerDesignAction": {
+    "7": 70
+  },
+  "splits": {
+    "test_both": 100,
+    "test_design": 600,
+    "test_pose": 600,
+    "train": 3600
+  },
+  "unique": 4900
+}

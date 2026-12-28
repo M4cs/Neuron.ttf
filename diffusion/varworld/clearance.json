@@ -1,0 +1,132 @@
+{
+  "contrast": {
+    "all": {
+      "n": 1728,
+      "new": 0.780694312101928,
+      "newP05": 0.5845294157794158,
+      "original": 0.8847887793093868
+    },
+    "cherry grove": {
+      "n": 432,
+      "new": 0.8078142395661979,
+      "newP05": 0.6442127015275151,
+      "original": 0.8604438649076501
+    },
+    "city": {
+      "n": 432,
+      "new": 0.7259686508908958,
+      "newP05": 0.5404422892599505,
+      "original": 0.8959270733340715
+    },
+    "driving": {
+      "n": 576,
+      "new": 0.7614425218410197,
+      "newP05": 0.5756603347631181,
+      "original": 0.8561456111490083
+    },
+    "fishing": {
+      "n": 576,
+      "new": 0.8017600744313227,
+      "newP05": 0.5909089721140528,
+      "original": 0.9052512499524679
+    },
+    "mountains": {
+      "n": 432,
+      "new": 0.7969493841119102,
+      "newP05": 0.5850084435688151,
+      "original": 0.8880426489434569
+    },
+    "riding": {
+      "n": 576,
+      "new": 0.7788803400334414,
+      "newP05": 0.5890128932408344,
+      "original": 0.8929694768266844
+    },
+    "sea cliffs": {
+      "n": 432,
+      "new": 0.7920449738387076,
+      "newP05": 0.5945933881991909,
+      "original": 0.8947415300523688
+    }
+  },
+  "inputs": {
+    "overland": "af2f0be0fdffa26d7699ca05ea9f4c86eb354da1a1329a6e9db1791117518917",
+    "scene": "e79a03196dac4ade08709dca1d6e37483ad43de4da6f52bfd79481bd04c4ecf2",
+    "unibank": "c3c70275b451eb6fd2877b6ff930461f2f4955f6e2642a68a7417deb5c846050"
+  },
+  "labels": [
+    {
+      "design": "ice-teeth",
+      "id": 114,
+      "seed": 7387,
+      "setting": "mountains"
+    },
+    {
+      "design": "tidal-arch",
+      "id": 2603,
+      "seed": 22,
+      "setting": "sea cliffs"
+    },
+    {
+      "design": "tower-express",
+      "id": 1426,
+      "seed": 22,
+      "setting": "city"
+    },
+    {
+      "design": "vermilion-gate",
+      "id": 227,
+      "seed": 8,
+      "setting": "cherry grove"
+    },
+    {
+      "design": "curved-crossing",
+      "id": 1326,
+      "seed": 133,
+      "setting": "cherry pond"
+    },
+    {
+      "design": "glacier-shelf",
+      "id": 146,
+      "seed": 31,
+      "setting": "pine lake"
+    },
+    {
+      "design": "schooner",
+      "id": 2841,
+      "seed": 52,
+      "setting": "harbor"
+    },
+    {
+      "design": "neon-market",
+      "id": 2614,
+      "seed": 60,
+      "setting": "canal"
+    },
+    {
+      "design": "tram-pass",
+      "id": 2819,
+      "seed": 4,
+      "setting": "mountains"
+    },
+    {
+      "design": "cliff-viaduct",
+      "id": 1404,
+      "seed": 27,
+      "setting": "sea cliffs"
+    },
+    {
+      "design": "red-mesas",
+      "id": 133,
+      "seed": 339,
+      "setting": "mountains"
+    },
+    {
+      "design": "bay-suspension",
+      "id": 1326,
+      "seed": 149,
+      "setting": "city"
+    }
+  ],
+  "shots": "d38c6cc1d8824863db75b41ff1f46a08fc96ce3a75cf668306e3996c1b6f3237"
+}

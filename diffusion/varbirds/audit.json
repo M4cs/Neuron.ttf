@@ -1,0 +1,609 @@
+{
+  "bodies": {
+    "closestMask": [
+      "eagle",
+      0,
+      3
+    ],
+    "medianMaskJaccardDistance": 0.232941,
+    "minLabelChangeInUnion": 0.477818,
+    "minMaskJaccardDistance": 0.098906,
+    "unique": 48,
+    "uniqueMasks": 48,
+    "withinSpeciesPairs": 72
+  },
+  "counts": {
+    "test_design": 12,
+    "train": 36
+  },
+  "cycling": {
+    "all": {
+      "beak": {
+        "mean": 0.998378,
+        "min": 0.907895,
+        "worstExample": [
+          1,
+          1356
+        ]
+      },
+      "beakPhaseMin": {
+        "mean": 48.367188,
+        "min": 14,
+        "worstExample": [
+          28,
+          1344
+        ]
+      },
+      "eye": {
+        "mean": 1.0,
+        "min": 1.0,
+        "worstExample": [
+          0,
+          1344
+        ]
+      },
+      "eyePhaseMin": {
+        "mean": 31.4375,
+        "min": 18,
+        "worstExample": [
+          12,
+          1344
+        ]
+      },
+      "farHand": {
+        "mean": 0.999872,
+        "min": 0.968182,
+        "worstExample": [
+          1,
+          1500
+        ]
+      }
+    },
+    "clippedAllActions": 0,
+    "colorVariantsPerGroup": 6,
+    "coveredCyclingCombinations": 18432,
+    "cyclingPoseCostumeGroups": 32,
+    "mirroredGeometryPairs": 3072,
+    "motionHashes": {
+      "back.u8": "9b2825504f019fb08b6637fd22959d1c67e5226022221fc6b212a24d6174acd8",
+      "backParts.u8": "88a1da7abf43d34976518981d9503a3f1ab4447d41025b53c6c6c78630dc4768",
+      "front.u8": "95bac40269426cc26ac600cf819490dc58355dbf026260bc09c8d8e4e6f4776b",
+      "frontParts.u8": "c3ffa1b8f69f354c423f98ec9d96bc637b61b5773905d90597cfcf55c4a0253a",
+      "rows.jsonl": "f3a3b0c9bc1fa642b6e4872f5e7492ff2008e8a788d616052faa9dacb928ced5"
+    },
+    "motionSelection": "00946e72ab1ecd317b12894e78ec68574431b71c44e1ca8d840dbad51b1de949",
+    "perSpecies": {
+      "cardinal": {
+        "beak": {
+          "mean": 1.0,
+          "min": 1.0,
+          "worstExample": [
+            32,
+            1344
+          ]
+        },
+        "beakPhaseMin": {
+          "mean": 27.0,
+          "min": 23,
+          "worstExample": [
+            33,
+            1344
+          ]
+        },
+        "eye": {
+          "mean": 1.0,
+          "min": 1.0,
+          "worstExample": [
+            32,
+            1344
+          ]
+        },
+        "eyePhaseMin": {
+          "mean": 28.0,
+          "min": 28,
+          "worstExample": [
+            32,
+            1344
+          ]
+        },
+        "farHand": {
+          "mean": 1.0,
+          "min": 1.0,
+          "worstExample": [
+            32,
+            1344
+          ]
+        }
+      },
+      "duck": {
+        "beak": {
+          "mean": 1.0,
+          "min": 1.0,
+          "worstExample": [
+            4,
+            1344
+          ]
+        },
+        "beakPhaseMin": {
+          "mean": 41.0,
+          "min": 38,
+          "worstExample": [
+            5,
+            1344
+          ]
+        },
+        "eye": {
+          "mean": 1.0,
+          "min": 1.0,
+          "worstExample": [
+            4,
+            1344
+          ]
+        },
+        "eyePhaseMin": {
+          "mean": 31.25,
+          "min": 29,
+          "worstExample": [
+            4,
+            1344
+          ]
+        },
+        "farHand": {
+          "mean": 1.0,
+          "min": 1.0,
+          "worstExample": [
+            4,
+            1344
+          ]
+        }
+      },
+      "eagle": {
+        "beak": {
+          "mean": 1.0,
+          "min": 1.0,
+          "worstExample": [
+            12,
+            1344
+          ]
+        },
+        "beakPhaseMin": {
+          "mean": 44.5,
+          "min": 41,
+          "worstExample": [
+            13,
+            1344
+          ]
+        },
+        "eye": {
+          "mean": 1.0,
+          "min": 1.0,
+          "worstExample": [
+            12,
+            1344
+          ]
+        },
+        "eyePhaseMin": {
+          "mean": 18.0,
+          "min": 18,
+          "worstExample": [
+            12,
+            1344
+          ]
+        },
+        "farHand": {
+          "mean": 0.999465,
+          "min": 0.986364,
+          "worstExample": [
+            12,
+            1500
+          ]
+        }
+      },
+      "kingfisher": {
+        "beak": {
+          "mean": 1.0,
+          "min": 1.0,
+          "worstExample": [
+            40,
+            1344
+          ]
+        },
+        "beakPhaseMin": {
+          "mean": 36.0,
+          "min": 32,
+          "worstExample": [
+            41,
+            1344
+          ]
+        },
+        "eye": {
+          "mean": 1.0,
+          "min": 1.0,
+          "worstExample": [
+            40,
+            1344
+          ]
+        },
+        "eyePhaseMin": {
+          "mean": 27.0,
+          "min": 27,
+          "worstExample": [
+            40,
+            1344
+          ]
+        },
+        "farHand": {
+          "mean": 1.0,
+          "min": 1.0,
+          "worstExample": [
+            40,
+            1344
+          ]
+        }
+      },
+      "owl": {
+        "beak": {
+          "mean": 1.0,
+          "min": 1.0,
+          "worstExample": [
+            28,
+            1344
+          ]
+        },
+        "beakPhaseMin": {
+          "mean": 14.0,
+          "min": 14,
+          "worstExample": [
+            28,
+            1344
+          ]
+        },
+        "eye": {
+          "mean": 1.0,
+          "min": 1.0,
+          "worstExample": [
+            28,
+            1344
+          ]
+        },
+        "eyePhaseMin": {
+          "mean": 76.0,
+          "min": 68,
+          "worstExample": [
+            28,
+            1344
+          ]
+        },
+        "farHand": {
+          "mean": 1.0,
+          "min": 1.0,
+          "worstExample": [
+            28,
+            1344
+          ]
+        }
+      },
+      "parrot": {
+        "beak": {
+          "mean": 1.0,
+          "min": 1.0,
+          "worstExample": [
+            16,
+            1344
+          ]
+        },
+        "beakPhaseMin": {
+          "mean": 51.5,
+          "min": 44,
+          "worstExample": [
+            17,
+            1344
+          ]
+        },
+        "eye": {
+          "mean": 1.0,
+          "min": 1.0,
+          "worstExample": [
+            16,
+            1344
+          ]
+        },
+        "eyePhaseMin": {
+          "mean": 29.0,
+          "min": 29,
+          "worstExample": [
+            16,
+            1344
+          ]
+        },
+        "farHand": {
+          "mean": 0.999751,
+          "min": 0.977273,
+          "worstExample": [
+            18,
+            1500
+          ]
+        }
+      },
+      "pelican": {
+        "beak": {
+          "mean": 0.980537,
+          "min": 0.907895,
+          "worstExample": [
+            1,
+            1356
+          ]
+        },
+        "beakPhaseMin": {
+          "mean": 88.65625,
+          "min": 83,
+          "worstExample": [
+            3,
+            1344
+          ]
+        },
+        "eye": {
+          "mean": 1.0,
+          "min": 1.0,
+          "worstExample": [
+            0,
+            1344
+          ]
+        },
+        "eyePhaseMin": {
+          "mean": 27.75,
+          "min": 23,
+          "worstExample": [
+            3,
+            1344
+          ]
+        },
+        "farHand": {
+          "mean": 0.999716,
+          "min": 0.968182,
+          "worstExample": [
+            1,
+            1500
+          ]
+        }
+      },
+      "penguin": {
+        "beak": {
+          "mean": 1.0,
+          "min": 1.0,
+          "worstExample": [
+            44,
+            1344
+          ]
+        },
+        "beakPhaseMin": {
+          "mean": 25.25,
+          "min": 21,
+          "worstExample": [
+            45,
+            1344
+          ]
+        },
+        "eye": {
+          "mean": 1.0,
+          "min": 1.0,
+          "worstExample": [
+            44,
+            1344
+          ]
+        },
+        "eyePhaseMin": {
+          "mean": 30.25,
+          "min": 27,
+          "worstExample": [
+            44,
+            1344
+          ]
+        },
+        "farHand": {
+          "mean": 1.0,
+          "min": 1.0,
+          "worstExample": [
+            44,
+            1344
+          ]
+        }
+      },
+      "puffin": {
+        "beak": {
+          "mean": 1.0,
+          "min": 1.0,
+          "worstExample": [
+            24,
+            1344
+          ]
+        },
+        "beakPhaseMin": {
+          "mean": 59.75,
+          "min": 47,
+          "worstExample": [
+            25,
+            1344
+          ]
+        },
+        "eye": {
+          "mean": 1.0,
+          "min": 1.0,
+          "worstExample": [
+            24,
+            1344
+          ]
+        },
+        "eyePhaseMin": {
+          "mean": 28.5,
+          "min": 26,
+          "worstExample": [
+            24,
+            1344
+          ]
+        },
+        "farHand": {
+          "mean": 0.999536,
+          "min": 0.986364,
+          "worstExample": [
+            24,
+            1500
+          ]
+        }
+      },
+      "raven": {
+        "beak": {
+          "mean": 1.0,
+          "min": 1.0,
+          "worstExample": [
+            36,
+            1344
+          ]
+        },
+        "beakPhaseMin": {
+          "mean": 47.0,
+          "min": 41,
+          "worstExample": [
+            37,
+            1344
+          ]
+        },
+        "eye": {
+          "mean": 1.0,
+          "min": 1.0,
+          "worstExample": [
+            36,
+            1344
+          ]
+        },
+        "eyePhaseMin": {
+          "mean": 24.25,
+          "min": 24,
+          "worstExample": [
+            36,
+            1344
+          ]
+        },
+        "farHand": {
+          "mean": 1.0,
+          "min": 1.0,
+          "worstExample": [
+            36,
+            1344
+          ]
+        }
+      },
+      "seagull": {
+        "beak": {
+          "mean": 1.0,
+          "min": 1.0,
+          "worstExample": [
+            8,
+            1344
+          ]
+        },
+        "beakPhaseMin": {
+          "mean": 34.0,
+          "min": 29,
+          "worstExample": [
+            9,
+            1344
+          ]
+        },
+        "eye": {
+          "mean": 1.0,
+          "min": 1.0,
+          "worstExample": [
+            8,
+            1344
+          ]
+        },
+        "eyePhaseMin": {
+          "mean": 29.25,
+          "min": 29,
+          "worstExample": [
+            8,
+            1344
+          ]
+        },
+        "farHand": {
+          "mean": 1.0,
+          "min": 1.0,
+          "worstExample": [
+            8,
+            1344
+          ]
+        }
+      },
+      "toucan": {
+        "beak": {
+          "mean": 1.0,
+          "min": 1.0,
+          "worstExample": [
+            20,
+            1344
+          ]
+        },
+        "beakPhaseMin": {
+          "mean": 111.75,
+          "min": 95,
+          "worstExample": [
+            23,
+            1344
+          ]
+        },
+        "eye": {
+          "mean": 1.0,
+          "min": 1.0,
+          "worstExample": [
+            20,
+            1344
+          ]
+        },
+        "eyePhaseMin": {
+          "mean": 28.0,
+          "min": 28,
+          "worstExample": [
+            20,
+            1344
+          ]
+        },
+        "farHand": {
+          "mean": 1.0,
+          "min": 1.0,
+          "worstExample": [
+            20,
+            1344
+          ]
+        }
+      }
+    },
+    "positionsAllActions": 51,
+    "testedGeometryPairs": 1536
+  },
+  "heads": {
+    "closestMask": [
+      "raven",
+      0,
+      3
+    ],
+    "medianMaskJaccardDistance": 0.11713,
+    "minLabelChangeInUnion": 0.266141,
+    "minMaskJaccardDistance": 0.038462,
+    "unique": 48,
+    "uniqueMasks": 48,
+    "withinSpeciesPairs": 72
+  },
+  "metadata": {
+    "historicalMetadata": {
+      "latent/detail/vardata/nouns/lexicon.json": "4372226520209c5a2c75720a7a462367867898cfd6b12fe9b0f079e0813e640b",
+      "legacyteacher/approved.jsonl": "51a3d16f5a9ac4080a4863f76fbd30c1565eadca357732bf1ad7c46c584a5427",
+      "legacyteacher/provenance.jsonl": "d8017a1512105e50f91e93717a7d088e5b59d8eef49c321cdc9a6a8d2465dc06"
+    },
+    "pelican": {
+      "legacyId": 771,
+      "origin": "Studio",
+      "sourceId": 1375
+    }
+  }
+}

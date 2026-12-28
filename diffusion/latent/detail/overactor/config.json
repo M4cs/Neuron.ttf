@@ -1,0 +1,300 @@
+{
+  "batch": 5120,
+  "lr": 0.004,
+  "order": {
+    "driving": [
+      "back",
+      "farFoot",
+      "jacket",
+      "controls",
+      "tail",
+      "feet",
+      "arm",
+      "face",
+      "hub",
+      "hands",
+      "door"
+    ],
+    "fishing": [
+      "back",
+      "farFoot",
+      "tail",
+      "jacket",
+      "controls",
+      "hub",
+      "feet",
+      "arm",
+      "face",
+      "hands",
+      "door"
+    ],
+    "riding": [
+      "farFoot",
+      "back",
+      "tail",
+      "jacket",
+      "controls",
+      "feet",
+      "arm",
+      "face",
+      "hub",
+      "hands",
+      "door"
+    ]
+  },
+  "seed": 27603,
+  "selection": "76b6a82255333c0864ccb61d457e8afe842bffe856bb139389fad370ce9af1db",
+  "source": "cc16daddfd52af58675e33fb75d0935feff1cbd34372be7f9f3fa30f1c9c9c08",
+  "specs": {
+    "arm": [
+      "hip nearGrip nearElbow",
+      "actor color cloth light"
+    ],
+    "back": [
+      "hip hip hip",
+      "action paint pitch light view"
+    ],
+    "controls": [
+      "hip hub farGrip nearGrip rodTip float",
+      "action paint steering light view bounce"
+    ],
+    "door": [
+      "hip hip hip",
+      "paint pitch light view"
+    ],
+    "face": [
+      "face face face",
+      "design color eyeColor light"
+    ],
+    "farFoot": [
+      "hip farFoot farFoot",
+      "actor color action light"
+    ],
+    "feet": [
+      "hip nearFoot nearFoot",
+      "actor color action light"
+    ],
+    "hands": [
+      "nearGrip farGrip farGrip",
+      "actor color grasp"
+    ],
+    "hub": [
+      "hub nearGrip nearGrip",
+      "action light"
+    ],
+    "jacket": [
+      "hip neck farGrip farElbow",
+      "actor color action lean pitch light cloth scarf outfit eyeColor"
+    ],
+    "tail": [
+      "hip hip hip",
+      "tailLift color"
+    ]
+  },
+  "steps": 12000,
+  "supports": [
+    [
+      "action",
+      [
+        "riding",
+        "fishing",
+        "driving"
+      ]
+    ],
+    [
+      "action",
+      [
+        "riding",
+        "driving"
+      ]
+    ],
+    [
+      "actor",
+      [
+        "fox"
+      ]
+    ],
+    [
+      "action",
+      [
+        "riding",
+        "fishing",
+        "driving"
+      ]
+    ],
+    [
+      "action",
+      [
+        "riding",
+        "fishing",
+        "driving"
+      ]
+    ],
+    [
+      "action",
+      [
+        "riding",
+        "fishing",
+        "driving"
+      ]
+    ],
+    [
+      "action",
+      [
+        "riding",
+        "fishing",
+        "driving"
+      ]
+    ],
+    [
+      "action",
+      [
+        "riding",
+        "fishing",
+        "driving"
+      ]
+    ],
+    [
+      "action",
+      [
+        "riding",
+        "driving"
+      ]
+    ],
+    [
+      "action",
+      [
+        "riding",
+        "fishing",
+        "driving"
+      ]
+    ],
+    [
+      "action",
+      [
+        "driving"
+      ]
+    ]
+  ],
+  "torch": "2.4.0+cu124",
+  "version": 1,
+  "vocab": {
+    "action": [
+      "driving",
+      "fishing",
+      "riding"
+    ],
+    "actor": [
+      "fox",
+      "robot",
+      "toad"
+    ],
+    "bounce": [
+      -1,
+      0,
+      1
+    ],
+    "cloth": [
+      2,
+      5,
+      9,
+      13
+    ],
+    "color": [
+      "blue",
+      "bronze",
+      "golden",
+      "green",
+      "purple",
+      "red",
+      "rose",
+      "silver"
+    ],
+    "design": [
+      "arc",
+      "bark",
+      "brush",
+      "dune",
+      "gauge",
+      "glass",
+      "harbor",
+      "pond",
+      "russet"
+    ],
+    "eyeColor": [
+      6,
+      7,
+      11,
+      14
+    ],
+    "grasp": [
+      0,
+      1
+    ],
+    "lean": [
+      -9,
+      -8,
+      -7,
+      -6,
+      -5,
+      -4,
+      -3,
+      -2,
+      -1,
+      0
+    ],
+    "light": [
+      "daylight",
+      "moonlight",
+      "sunset"
+    ],
+    "outfit": [
+      "aviator jacket",
+      "hoodie",
+      "padded vest"
+    ],
+    "paint": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "pitch": [
+      -2,
+      -1,
+      0,
+      1,
+      2
+    ],
+    "scarf": [
+      5,
+      7,
+      11,
+      15
+    ],
+    "steering": [
+      -2,
+      -1,
+      0,
+      1,
+      2
+    ],
+    "tailLift": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "view": [
+      "high side",
+      "low side",
+      "profile"
+    ]
+  },
+  "width": 128
+}

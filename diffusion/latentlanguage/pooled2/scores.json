@@ -1,0 +1,48 @@
+{
+  "panel": {
+    "form": {
+      "abstained": 0,
+      "baseline": 0,
+      "correct": 24,
+      "total": 24,
+      "wrongAction": 0
+    },
+    "negative": {
+      "abstained": 40,
+      "baseline": 40,
+      "correct": 40,
+      "total": 40,
+      "wrongAction": 0
+    },
+    "nonce": {
+      "abstained": 10,
+      "baseline": 10,
+      "correct": 10,
+      "total": 10,
+      "wrongAction": 0
+    },
+    "root": {
+      "abstained": 23,
+      "baseline": 0,
+      "correct": 17,
+      "total": 40,
+      "wrongAction": 0
+    },
+    "rootWithObject": {
+      "abstained": 22,
+      "baseline": 0,
+      "correct": 15,
+      "total": 37,
+      "wrongAction": 0
+    },
+    "rootWithoutObject": {
+      "abstained": 1,
+      "baseline": 0,
+      "correct": 2,
+      "total": 3,
+      "wrongAction": 0
+    }
+  },
+  "selectorAgreement": 342,
+  "syntheticMatches": 0
+}

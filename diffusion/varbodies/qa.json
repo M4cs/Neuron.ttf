@@ -1,0 +1,1149 @@
+{
+ "checkpoint": "cfbc14ee1a3c88997debaa40ead96ee705bc5462bb51a358eae5ade38a9dd7bd",
+ "wondercastRowsSHA256": "6b5dfb76757fe7877500051d2d85b7df40474e7ea36206996c5407e93b883a2a",
+ "uniquePositions": 46,
+ "sourceRows": 2240,
+ "faces": {
+  "bear": {
+   "1": {
+    "width": 23,
+    "height": 19,
+    "leftEye": [
+     49.827586206896555,
+     22
+    ],
+    "rightEye": [
+     56.172413793103445,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   },
+   "2": {
+    "width": 46,
+    "height": 39,
+    "leftEye": [
+     49.827586206896555,
+     22
+    ],
+    "rightEye": [
+     56.172413793103445,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   }
+  },
+  "hamster": {
+   "1": {
+    "width": 23,
+    "height": 23,
+    "leftEye": [
+     49.827586206896555,
+     22
+    ],
+    "rightEye": [
+     56.172413793103445,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   },
+   "2": {
+    "width": 46,
+    "height": 46,
+    "leftEye": [
+     49.827586206896555,
+     22
+    ],
+    "rightEye": [
+     56.172413793103445,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   }
+  },
+  "koala": {
+   "1": {
+    "width": 23,
+    "height": 21,
+    "leftEye": [
+     48.241379310344826,
+     22
+    ],
+    "rightEye": [
+     57.758620689655174,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   },
+   "2": {
+    "width": 46,
+    "height": 44,
+    "leftEye": [
+     48.241379310344826,
+     22
+    ],
+    "rightEye": [
+     57.758620689655174,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   }
+  },
+  "lion": {
+   "1": {
+    "width": 23,
+    "height": 20,
+    "leftEye": [
+     49.827586206896555,
+     22
+    ],
+    "rightEye": [
+     56.172413793103445,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   },
+   "2": {
+    "width": 46,
+    "height": 41,
+    "leftEye": [
+     49.827586206896555,
+     22
+    ],
+    "rightEye": [
+     56.172413793103445,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   }
+  },
+  "panda": {
+   "1": {
+    "width": 23,
+    "height": 19,
+    "leftEye": [
+     49.98620689655172,
+     22
+    ],
+    "rightEye": [
+     56.01379310344828,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   },
+   "2": {
+    "width": 46,
+    "height": 39,
+    "leftEye": [
+     49.98620689655172,
+     22
+    ],
+    "rightEye": [
+     56.01379310344828,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   }
+  },
+  "polar bear": {
+   "1": {
+    "width": 23,
+    "height": 20,
+    "leftEye": [
+     49.86724137931034,
+     22
+    ],
+    "rightEye": [
+     56.13275862068966,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   },
+   "2": {
+    "width": 46,
+    "height": 41,
+    "leftEye": [
+     49.86724137931034,
+     22
+    ],
+    "rightEye": [
+     56.13275862068966,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   }
+  },
+  "raccoon": {
+   "1": {
+    "width": 23,
+    "height": 20,
+    "leftEye": [
+     49.827586206896555,
+     22
+    ],
+    "rightEye": [
+     56.172413793103445,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   },
+   "2": {
+    "width": 46,
+    "height": 41,
+    "leftEye": [
+     49.827586206896555,
+     22
+    ],
+    "rightEye": [
+     56.172413793103445,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   }
+  },
+  "wolf": {
+   "1": {
+    "width": 23,
+    "height": 20,
+    "leftEye": [
+     49.827586206896555,
+     22
+    ],
+    "rightEye": [
+     56.172413793103445,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   },
+   "2": {
+    "width": 46,
+    "height": 42,
+    "leftEye": [
+     49.827586206896555,
+     22
+    ],
+    "rightEye": [
+     56.172413793103445,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   }
+  },
+  "axolotl": {
+   "1": {
+    "width": 23,
+    "height": 18,
+    "leftEye": [
+     48.83620689655172,
+     22
+    ],
+    "rightEye": [
+     57.16379310344828,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   },
+   "2": {
+    "width": 46,
+    "height": 37,
+    "leftEye": [
+     48.83620689655172,
+     22
+    ],
+    "rightEye": [
+     57.16379310344828,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   }
+  },
+  "guinea pig": {
+   "1": {
+    "width": 23,
+    "height": 20,
+    "leftEye": [
+     47.72586206896552,
+     22
+    ],
+    "rightEye": [
+     58.27413793103448,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   },
+   "2": {
+    "width": 46,
+    "height": 40,
+    "leftEye": [
+     47.72586206896552,
+     22
+    ],
+    "rightEye": [
+     58.27413793103448,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   }
+  },
+  "squirrel": {
+   "1": {
+    "width": 23,
+    "height": 21,
+    "leftEye": [
+     48.56428571428572,
+     22
+    ],
+    "rightEye": [
+     57.43571428571428,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   },
+   "2": {
+    "width": 46,
+    "height": 44,
+    "leftEye": [
+     48.56428571428572,
+     22
+    ],
+    "rightEye": [
+     57.43571428571428,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   }
+  },
+  "lemur": {
+   "1": {
+    "width": 23,
+    "height": 19,
+    "leftEye": [
+     48.64642857142857,
+     22
+    ],
+    "rightEye": [
+     57.35357142857143,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   },
+   "2": {
+    "width": 46,
+    "height": 39,
+    "leftEye": [
+     48.64642857142857,
+     22
+    ],
+    "rightEye": [
+     57.35357142857143,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   }
+  },
+  "corgi": {
+   "1": {
+    "width": 23,
+    "height": 22,
+    "leftEye": [
+     48.28103448275862,
+     22
+    ],
+    "rightEye": [
+     57.71896551724138,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   },
+   "2": {
+    "width": 46,
+    "height": 45,
+    "leftEye": [
+     48.28103448275862,
+     22
+    ],
+    "rightEye": [
+     57.71896551724138,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   }
+  },
+  "husky": {
+   "1": {
+    "width": 23,
+    "height": 20,
+    "leftEye": [
+     48.87586206896552,
+     22
+    ],
+    "rightEye": [
+     57.12413793103448,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   },
+   "2": {
+    "width": 46,
+    "height": 42,
+    "leftEye": [
+     48.87586206896552,
+     22
+    ],
+    "rightEye": [
+     57.12413793103448,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   }
+  },
+  "pug": {
+   "1": {
+    "width": 23,
+    "height": 18,
+    "leftEye": [
+     48.043103448275865,
+     22
+    ],
+    "rightEye": [
+     57.956896551724135,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   },
+   "2": {
+    "width": 46,
+    "height": 38,
+    "leftEye": [
+     48.043103448275865,
+     22
+    ],
+    "rightEye": [
+     57.956896551724135,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   }
+  },
+  "golden retriever": {
+   "1": {
+    "width": 23,
+    "height": 17,
+    "leftEye": [
+     49.31206896551724,
+     22
+    ],
+    "rightEye": [
+     56.68793103448276,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   },
+   "2": {
+    "width": 46,
+    "height": 35,
+    "leftEye": [
+     49.31206896551724,
+     22
+    ],
+    "rightEye": [
+     56.68793103448276,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   }
+  },
+  "calico cat": {
+   "1": {
+    "width": 23,
+    "height": 20,
+    "leftEye": [
+     49.15344827586207,
+     22
+    ],
+    "rightEye": [
+     56.84655172413793,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   },
+   "2": {
+    "width": 46,
+    "height": 41,
+    "leftEye": [
+     49.15344827586207,
+     22
+    ],
+    "rightEye": [
+     56.84655172413793,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   }
+  },
+  "panther": {
+   "1": {
+    "width": 23,
+    "height": 19,
+    "leftEye": [
+     49.11379310344827,
+     22
+    ],
+    "rightEye": [
+     56.88620689655173,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   },
+   "2": {
+    "width": 46,
+    "height": 39,
+    "leftEye": [
+     49.11379310344827,
+     22
+    ],
+    "rightEye": [
+     56.88620689655173,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   }
+  },
+  "chinchilla": {
+   "1": {
+    "width": 23,
+    "height": 20,
+    "leftEye": [
+     48.518965517241384,
+     22
+    ],
+    "rightEye": [
+     57.481034482758616,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   },
+   "2": {
+    "width": 46,
+    "height": 42,
+    "leftEye": [
+     48.518965517241384,
+     22
+    ],
+    "rightEye": [
+     57.481034482758616,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   }
+  },
+  "flying squirrel": {
+   "1": {
+    "width": 23,
+    "height": 20,
+    "leftEye": [
+     47.8448275862069,
+     22
+    ],
+    "rightEye": [
+     58.1551724137931,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   },
+   "2": {
+    "width": 46,
+    "height": 42,
+    "leftEye": [
+     47.8448275862069,
+     22
+    ],
+    "rightEye": [
+     58.1551724137931,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   }
+  },
+  "meerkat": {
+   "1": {
+    "width": 23,
+    "height": 19,
+    "leftEye": [
+     48.67758620689655,
+     22
+    ],
+    "rightEye": [
+     57.32241379310345,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   },
+   "2": {
+    "width": 46,
+    "height": 39,
+    "leftEye": [
+     48.67758620689655,
+     22
+    ],
+    "rightEye": [
+     57.32241379310345,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   }
+  },
+  "wombat": {
+   "1": {
+    "width": 23,
+    "height": 19,
+    "leftEye": [
+     47.289655172413795,
+     22
+    ],
+    "rightEye": [
+     58.710344827586205,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   },
+   "2": {
+    "width": 46,
+    "height": 40,
+    "leftEye": [
+     47.289655172413795,
+     22
+    ],
+    "rightEye": [
+     58.710344827586205,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   }
+  },
+  "hyena": {
+   "1": {
+    "width": 23,
+    "height": 19,
+    "leftEye": [
+     48.769642857142856,
+     22
+    ],
+    "rightEye": [
+     57.230357142857144,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   },
+   "2": {
+    "width": 46,
+    "height": 40,
+    "leftEye": [
+     48.769642857142856,
+     22
+    ],
+    "rightEye": [
+     57.230357142857144,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   }
+  },
+  "warthog": {
+   "1": {
+    "width": 23,
+    "height": 17,
+    "leftEye": [
+     49.43103448275862,
+     22
+    ],
+    "rightEye": [
+     56.56896551724138,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   },
+   "2": {
+    "width": 46,
+    "height": 35,
+    "leftEye": [
+     49.43103448275862,
+     22
+    ],
+    "rightEye": [
+     56.56896551724138,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   }
+  },
+  "chimpanzee": {
+   "1": {
+    "width": 23,
+    "height": 20,
+    "leftEye": [
+     49.23275862068965,
+     22
+    ],
+    "rightEye": [
+     56.76724137931035,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   },
+   "2": {
+    "width": 46,
+    "height": 40,
+    "leftEye": [
+     49.23275862068965,
+     22
+    ],
+    "rightEye": [
+     56.76724137931035,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   }
+  },
+  "fennec fox": {
+   "1": {
+    "width": 23,
+    "height": 21,
+    "leftEye": [
+     48.9551724137931,
+     22
+    ],
+    "rightEye": [
+     57.0448275862069,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   },
+   "2": {
+    "width": 46,
+    "height": 45,
+    "leftEye": [
+     48.9551724137931,
+     22
+    ],
+    "rightEye": [
+     57.0448275862069,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   }
+  },
+  "dalmatian": {
+   "1": {
+    "width": 23,
+    "height": 16,
+    "leftEye": [
+     49.351724137931036,
+     22
+    ],
+    "rightEye": [
+     56.648275862068964,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   },
+   "2": {
+    "width": 46,
+    "height": 34,
+    "leftEye": [
+     49.351724137931036,
+     22
+    ],
+    "rightEye": [
+     56.648275862068964,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   }
+  },
+  "border collie": {
+   "1": {
+    "width": 23,
+    "height": 20,
+    "leftEye": [
+     48.87586206896552,
+     22
+    ],
+    "rightEye": [
+     57.12413793103448,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   },
+   "2": {
+    "width": 46,
+    "height": 42,
+    "leftEye": [
+     48.87586206896552,
+     22
+    ],
+    "rightEye": [
+     57.12413793103448,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   }
+  },
+  "french bulldog": {
+   "1": {
+    "width": 23,
+    "height": 24,
+    "leftEye": [
+     48.00192307692308,
+     22
+    ],
+    "rightEye": [
+     57.99807692307692,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   },
+   "2": {
+    "width": 46,
+    "height": 49,
+    "leftEye": [
+     48.00192307692308,
+     22
+    ],
+    "rightEye": [
+     57.99807692307692,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   }
+  },
+  "tuxedo cat": {
+   "1": {
+    "width": 23,
+    "height": 20,
+    "leftEye": [
+     49.11379310344827,
+     22
+    ],
+    "rightEye": [
+     56.88620689655173,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   },
+   "2": {
+    "width": 46,
+    "height": 41,
+    "leftEye": [
+     49.11379310344827,
+     22
+    ],
+    "rightEye": [
+     56.88620689655173,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   }
+  },
+  "snow leopard": {
+   "1": {
+    "width": 23,
+    "height": 19,
+    "leftEye": [
+     49.15344827586207,
+     22
+    ],
+    "rightEye": [
+     56.84655172413793,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   },
+   "2": {
+    "width": 46,
+    "height": 40,
+    "leftEye": [
+     49.15344827586207,
+     22
+    ],
+    "rightEye": [
+     56.84655172413793,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   }
+  },
+  "cheetah": {
+   "1": {
+    "width": 23,
+    "height": 19,
+    "leftEye": [
+     49.15344827586207,
+     22
+    ],
+    "rightEye": [
+     56.84655172413793,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   },
+   "2": {
+    "width": 46,
+    "height": 39,
+    "leftEye": [
+     49.15344827586207,
+     22
+    ],
+    "rightEye": [
+     56.84655172413793,
+     22
+    ],
+    "intact": 46,
+    "eyes": 46,
+    "neck": 46,
+    "noBorder": 46
+   }
+  }
+ },
+ "torch": {
+  "maxAbs": 6.139278411865234e-06,
+  "modeMismatches": 0,
+  "cells": 196608
+ },
+ "diversity": {
+  "1": {
+   "mode": {
+    "unique": 32,
+    "closest": [
+     "border collie",
+     "tuxedo cat"
+    ],
+    "differentCells": 113,
+    "collisions": []
+   },
+   "mask": {
+    "unique": 30,
+    "closest": [
+     "panther",
+     "cheetah"
+    ],
+    "differentCells": 0,
+    "collisions": [
+     [
+      "panther",
+      "snow leopard",
+      "cheetah"
+     ]
+    ]
+   }
+  },
+  "2": {
+   "mode": {
+    "unique": 32,
+    "closest": [
+     "border collie",
+     "tuxedo cat"
+    ],
+    "differentCells": 521,
+    "collisions": []
+   },
+   "mask": {
+    "unique": 32,
+    "closest": [
+     "snow leopard",
+     "cheetah"
+    ],
+    "differentCells": 9,
+    "collisions": []
+   }
+  }
+ }
+}

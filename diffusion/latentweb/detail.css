@@ -1,0 +1,13 @@
+/* Keep every edge of the new high-resolution model visible. */
+.viewer{border-start-start-radius:0;border-start-end-radius:0}
+/* Below two device pixels per model pixel, a fractional title height can
+   round the compositor layer away from the model's pixel centers. Use an
+   integer text line on low-DPI handsets. */
+@media (max-width:620px) and (max-resolution:1.49dppx){
+ .intro h1{line-height:round(nearest,.98em,1px)}
+}
+/* Firefox pays a large paint cost for a 1024px font. Keep its raster at
+   512px while the layer needs less than 1.25× magnification. */
+@supports (-moz-appearance:none){
+ @container (width <= 960px){#art{--cell:4px}}
+}

@@ -1,0 +1,35 @@
+{
+  "authentic_pairs": 384,
+  "distinct_plans_per_prompt": 16,
+  "files": {
+    "design/fit/b2k2048/codec.json": "6ebf0940b46a1471b24ac58735bcf542d100e533d0b40b27395ca1b294082b46",
+    "design/fit/b2k2048/decoder.u8": "13ac09a0d131e2c4ccaa4f8623863cdba93081c1c7da65e7f31f716742274ba8",
+    "design/fit/inputs.json": "a046bda8a076347960cbe53fd964285ee67d7884dfb9723587bed23b0a9c7734",
+    "design/fit/pose/Latent.json": "af7015b8f9e435bce3e2c3f7b0304ad89bcd71c334936e38604b5d2844db7f5e",
+    "design/fit/pose/Latent.ttf": "b7b0046a9f7f6f99ceced3ae87f32eb7df8a72757703102a36ceb48761ff9328",
+    "design/fit/pose/plans.json": "5fab0a36b09cccb29df5c9d3b66f26fb9076225e71fa6056456133fbe0967fdf",
+    "design/fit/pose/prior.json": "3c13769ccf00e9c540fb77861e08e7fce5de419cd20c62a5316aa012e905d46a",
+    "design/transfer/b2k2048/codec.json": "1a0259e68c160be4b3b6d6439c24eb34b2e8d09bc9a7a926f1caac92ddca7d15",
+    "design/transfer/b2k2048/decoder.u8": "fe7a84e24850af06d17764858771adef206af1647952f12972afafc09e50440d",
+    "design/transfer/inputs.json": "47be4fa571c769b09623d381dd974c3ec8c84d9817420b6f507e88f475d7641e",
+    "design/transfer/pose/Latent.json": "dea09c1df50d56074f84f5270887075f171a40a2ba93d859d4df1fba084868fa",
+    "design/transfer/pose/Latent.ttf": "f2987ff7aa7070b7b189c12505a10b1abb607aacccd338edc5b4988013ec6914",
+    "design/transfer/pose/plans.json": "d2169cba9dad4e25a2c33654a8ea09ce51eb09e7de859e737e33bc80ed3474e4",
+    "design/transfer/pose/prior.json": "5262b5a19bddea1c41ce54d500d2754d9c22e06be474f1e45a42017900736ee3"
+  },
+  "harfbuzz": "15.0.0",
+  "hashes": {
+    "shaped.jsonl": "7991c249a2d0c72f5a7ebf75d65a0b1d84390333a577fdad95b2eece7e6a94fe",
+    "shaped.u8": "9e7840738d6b5abc277b4d3f34fceed1f7b4ffc5375b245da2c9a000c39df97d"
+  },
+  "numpy": "1.26.4",
+  "reference_pixel_mismatch": 0,
+  "seed_max": 31,
+  "seed_min": 0,
+  "shape": [
+    768,
+    64,
+    96
+  ],
+  "uharfbuzz": "0.57.0"
+}

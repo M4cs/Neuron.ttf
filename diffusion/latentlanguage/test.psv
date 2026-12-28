@@ -1,0 +1,115 @@
+# track | intended nearest visual class | held-out verb family | predicate
+root|fish|cast|casts a line
+root|fish|wait|waits for a bite
+root|fish|haul|hauls in a trout
+root|fish|land|lands a salmon
+root|fish|troll|trolls for trout
+root|fish|snag|snags a fish
+root|fish|trawl|trawls for cod
+root|fish|go|goes fishing
+root|fish|spear|spears a fish
+root|fish|dangle|dangles the bait
+root|fly|hover|hovers
+root|fly|float|floats through the air
+root|fly|sail|sails through the clouds
+root|fly|swoop|swoops
+root|fly|drift|drifts across the sky
+root|fly|take|takes flight
+root|fly|ascend|ascends into the sky
+root|fly|flutter|flutters
+root|fly|hang|hangs in midair
+root|fly|zoom|zooms through the air
+root|read|peruse|peruses a book
+root|read|study|studies a chapter
+root|read|browse|browses a magazine
+root|read|leaf|leafs through a novel
+root|read|flip|flips through a book
+root|read|look|looks through a newspaper
+root|read|decipher|deciphers a letter
+root|read|pore|pores over a manual
+root|read|scan|scans a page
+root|read|consult|consults the manual
+root|guitar|pick|picks the strings
+root|guitar|finger|fingers a chord
+root|guitar|shred|shreds on the guitar
+root|guitar|jam|jams on a guitar
+root|guitar|practice|practices a song
+root|guitar|tune|tunes the guitar
+root|guitar|strike|strikes a chord
+root|guitar|fret|frets a chord
+root|guitar|rock|rocks on guitar
+root|guitar|render|renders a melody
+form|fish|fish|fishes
+form|fish|fish|is fishing
+form|fish|fish|quietly fished
+form|fish|angle|was angling
+form|fish|catch|caught a salmon
+form|fish|reel|reels in a fish
+form|fly|fly|flies
+form|fly|fly|flew
+form|fly|soar|soars
+form|fly|glide|is gliding
+form|fly|flap|flaps its wings
+form|fly|fly|is flying through the sky
+form|read|read|reads
+form|read|read|is reading a book
+form|read|reread|rereads a novel
+form|read|skim|skims the newspaper
+form|read|read|quietly reads a chapter
+form|read|read|was reading a story
+form|guitar|strum|strums the guitar
+form|guitar|strum|is strumming a guitar
+form|guitar|play|plays an acoustic guitar
+form|guitar|play|played a chord
+form|guitar|pluck|plucks the strings
+form|guitar|improvise|improvises a solo
+negative|none|eat|eats a fish
+negative|none|burn|burns the book
+negative|none|break|breaks a guitar
+negative|none|lose|loses a wing
+negative|none|play|plays the violin
+negative|none|play|plays a piano
+negative|none|play|plays tennis
+negative|none|play|plays
+negative|none|throw|throws a book
+negative|none|bite|bites a salmon
+negative|none|write|writes a novel
+negative|none|kill|kills a fish
+negative|none|pick|picks a flower
+negative|none|store|stores a guitar
+negative|none|pour|pours water
+negative|none|hire|hires a pilot
+negative|none|watch|watches a bird
+negative|none|admire|admires a guitar
+negative|none|hug|hugs a book
+negative|none|send|sends a letter
+negative|none|release|releases a trout
+negative|none|breathe|breathes the air
+negative|none|drop|drops a book
+negative|none|pull|pulls a string
+negative|none|lift|lifts a guitar
+negative|none|carry|carries a fishing rod
+negative|none|follow|follows the clouds
+negative|none|see|sees a fish
+negative|none|destroy|destroys the guitar
+negative|none|cook|cooks salmon
+negative|none|draw|draws a fish
+negative|none|paint|paints the sky
+negative|none|deny|does not read
+negative|none|deny|never flies
+negative|none|deny|is not fishing
+negative|none|deny|does not play guitar
+negative|none|mixed|reads and flies
+negative|none|mixed|strums a fish
+negative|none|mixed|reads a guitar
+negative|none|mixed|catches a book
+nonce|none|unknown|zorped
+nonce|none|unknown|flibbers a book
+nonce|none|unknown|qwerty the guitar
+nonce|none|unknown|gluups a fish
+nonce|none|unknown|zzzzing in the sky
+nonce|none|unknown|book book book
+nonce|none|unknown|is flies the book
+nonce|none|unknown|readdd
+nonce|none|unknown|fishesxyz
+nonce|none|unknown|unrelated nonsense

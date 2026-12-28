@@ -1,0 +1,35 @@
+{
+  "plan": "1f6ea59dc4c659fada4895aba2fbf3c4f30ac48e901062ab9ce1a3cc70f30760",
+  "sources": {
+    "varbirds": {
+      "__init__.py": "d9e891bf8b261e9678b8a7f9f59a8a780a51b44b3c9d0db9b5af454a9f4be9f9",
+      "out2x/manifest.json": "da1d6c59aa11584b3fbfc816f7369eabebbfff7cf2d69a6c54659c7b266759fa",
+      "plan.json": "7eb6a747818a6bee2b79dc5856cd49a094fe6224837d86542ef92ff3f52fdb77"
+    },
+    "varfur": {
+      "__init__.py": "81ed6c636478ee0d6cb624bbf9eace6ebbf336907cb61763bd9ef0b438ef1a53",
+      "out2x/manifest.json": "9fa491e5619aa7709a359b6a38595fb5b29019157bb2a864c48d0abd875d3a9a",
+      "plan.json": "2b8cb7f4e19d2c20429fd6255f9e7b9272a619530ac1539609fa5527e6b2d098"
+    },
+    "varmuzzles": {
+      "__init__.py": "5021460b0b33729ca6a192f80982da7812fd4282c6eab4989178a8d329e25a93",
+      "out2x/manifest.json": "274aae401b2e1b41201babbb3dd51cda775b48210ff6c8366432fca1750678eb",
+      "plan.json": "c89a32dd82023495fc74455e3c9612388ba30a2c388942d400b82ef22494eb29"
+    },
+    "varplume": {
+      "__init__.py": "9f92f13d058b8215b5474f2c835f6c97fb81944b44f1e5a6241f6e6ae9c4ad75",
+      "out2x/manifest.json": "6c9fd4322a93ef9c92de4fb19e69cbe5753f9dc1452f803d14a558043389cd31",
+      "plan.json": "dd1ecbed13c4a504a9ba332ed9db8e7a0c72edd464e54135370a00005f2d358a"
+    },
+    "varvalley": {
+      "__init__.py": "c6da6dfe6f1b688fa3a356d25287329a03d3dfbbdad1ff18ca52f5e7ae96d4a3",
+      "out2x/manifest.json": "b898ea088783077f645303a24ebab9e3b6e51679e2fac0db555b4575324841c4",
+      "plan.json": "8f2000bd3432b4ba2255683e8d39daa1cc637b2752f83362ec25dc64a6c19525"
+    },
+    "varweather": {
+      "__init__.py": "6cf2b62bae55d8efaf9bff21be268ee0ff1452eb42856f021b580766842230dd",
+      "out2x/manifest.json": "88f9d75bffa09f04e397b77e4ab58d78554407f19fae9d68d33c05996e47d854",
+      "plan.json": "06340529baae5713885e9dbc66507b221d1ea7d1cd882faa9bf8091a45a60e6c"
+    }
+  }
+}

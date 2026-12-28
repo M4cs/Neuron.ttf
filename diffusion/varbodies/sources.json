@@ -1,0 +1,51 @@
+{
+  "inputs": {
+    "latent/detail/vardata/nouns/lexicon.json": "4372226520209c5a2c75720a7a462367867898cfd6b12fe9b0f079e0813e640b",
+    "latent/detail/vardata/nouns/noun.json": "b1eba3e77bf3f22aa3cb262bb0137d4fa0d58932c911b4fd8d65c7ae1727c549",
+    "latent/detail/vardata/nouns/noun.npz": "cfbc14ee1a3c88997debaa40ead96ee705bc5462bb51a358eae5ade38a9dd7bd",
+    "latent/varsemantic.py": "25e30bba29bee61c2125df5674161cbe4cde2ebc8671c4505447c31d38209263",
+    "wondercast/out2x/rows.jsonl": "6b5dfb76757fe7877500051d2d85b7df40474e7ea36206996c5407e93b883a2a"
+  },
+  "notices": {
+    "Fluent-LICENSE.txt": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "WordNet-LICENSE.txt": "7731175a77952e259390b496fab905e57118b8d19ad3a8383c67eee724ff443f"
+  },
+  "portraits": {
+    "Fluent": 8,
+    "Studio": 24
+  },
+  "stable": {
+    "atlas/data/iconify-json-fluent-emoji-flat-1.2.6.tgz": "7d064769dee690815f823bc5bcc511d957198caf9f5edd8dd9c1aa48a6aeb175",
+    "atlas/data/wordnet.zip": "cbda5ea6eef7f36a97a43d4a75f85e07fccbb4f23657d27b4ccbc93e2646ab59",
+    "atlas/out/vocab.json": "0fbebfc0894b6821ef398e649cc141a000d8c72f5205471e2de5dd79fd7329a1",
+    "expand/SOURCES.md": "f0640b3746cf40e881c238034d1766e684e98a5f30ff256dadeda8a99f58afba",
+    "expand/out/extra84.json": "e1e69ae128ac9995166c43a00f5e14240318e4048ba6de185a827e3879a09267",
+    "expand/out/inventory.json": "ffc4da142fbe45d62987e8d9b9d5931f49ff922e03e5040a7f20e83eac03eab8",
+    "hd/out/Neuron.ttf": "694caef4bce2302db2f5ba7f345369701769e0cee9dbbd4455a2456893208ddb",
+    "hd/out/Parser.ttf": "d43fef8f6e10f6abcc8bc02a4c46d85e2c05f07726d81a5e8c4462c3a73cff07",
+    "hd/out/scenes.json": "bc3e7fc2f43cf57e6e6b595db3026257d32fdc652d7926631321283d3e88dc8c",
+    "hd/out/subjects.json": "8365fab17bc325d0241fa83cc41e5fb446ee85a5573f1cfc0df0e0751595b6af",
+    "hd/out/vocab.json": "bba691f9e03b2dcbb6e9c0dbed0b5c9ab479007085261dbaa8ab6777a8fecd3b",
+    "ultra/corpus/shapes.json": "d628ed64f9d6cc129178d98db3e3328021c1f333ce0a521a0c6c1314c58eece5"
+  },
+  "teacher": {
+    "README.md": "c15065d11bf9780732f0c61587f19ee85d1a1d1419960878fe908b6cbc33becd",
+    "approved.jsonl": "51a3d16f5a9ac4080a4863f76fbd30c1565eadca357732bf1ad7c46c584a5427",
+    "audit.json": "a601edab6e5183af884abeb441fce6a87301596dd03852f53d2e0a5b749fc238",
+    "audit.py": "5ff1edaa0646da1fd53f0420a34b8cd02055b3cda31b0910d9b1b2a19dd41317",
+    "distill.py": "3b7375e194032a1ff8a9cac0ba06e7c4a8e5989224fe3362a879ab2e914d4448",
+    "native.json": "b9f32814d7d13d7f2a14358d416fe154c74be99b3c46f7c8aa12cd8fc8ffd0e4",
+    "notices/Fluent-LICENSE.txt": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "notices/WordNet-LICENSE.txt": "7731175a77952e259390b496fab905e57118b8d19ad3a8383c67eee724ff443f",
+    "out/foreground.u8": "905d67a07f2d55c3cb1c18d75dcf85685f7c74c64856d49b292aba1e21042ed8",
+    "out/manifest.json": "6b7b14f2216fd902d281c6109451dbde114f442cb8d5c57fbb9baac8e5201902",
+    "out/rows.jsonl": "11b1320b396d0bb0eff4f3765cf34bb288e0540154ef5b5f54be6fdb07fa14e9",
+    "provenance.jsonl": "d8017a1512105e50f91e93717a7d088e5b59d8eef49c321cdc9a6a8d2465dc06",
+    "teacher.py": "218ed37583b0b89018111086c38bd8d973f1e3e7b2d8ae1fbcf416e660adfc5f"
+  },
+  "teacherLedger": "6fba8c365f8e5955167b8ba4cb84817061523dc49171062173469ce37e142534",
+  "verifiedShapes": {
+    "Fluent": 550,
+    "Studio": 541
+  }
+}

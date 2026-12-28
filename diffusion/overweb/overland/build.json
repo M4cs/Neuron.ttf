@@ -1,0 +1,282 @@
+{
+  "edition": {
+    "name": "Overland",
+    "dateUTC": "2026-12-28",
+    "conditions": 9216,
+    "contextClasses": 81,
+    "drawChars": 32,
+    "quantiles": 8,
+    "boundaryRows": 831
+  },
+  "pair": "overland",
+  "first": "a fox driving a convertible through the mountains at sunset",
+  "seed": 0,
+  "lineDigest": "a34812157ea919a3b5f7cb053cf96288bc1736b35ed7efb70a86f9b84d5c76a0",
+  "cases": [
+    {
+      "prompt": "a fox driving a convertible through the mountains at sunset",
+      "actor": "fox",
+      "action": "driving",
+      "color": "red",
+      "setting": "mountains",
+      "view": "profile",
+      "light": "sunset",
+      "heldAction": true
+    },
+    {
+      "prompt": "a blue toad driving a car",
+      "actor": "toad",
+      "action": "driving",
+      "color": "blue",
+      "setting": "mountains",
+      "view": "profile",
+      "light": "sunset",
+      "heldAction": false
+    },
+    {
+      "prompt": "a robot riding a motorcycle in the city at night",
+      "actor": "robot",
+      "action": "riding",
+      "color": "silver",
+      "setting": "city",
+      "view": "profile",
+      "light": "moonlight",
+      "heldAction": true
+    },
+    {
+      "prompt": "a toad fishing by the sea cliffs in daylight",
+      "actor": "toad",
+      "action": "fishing",
+      "color": "blue",
+      "setting": "sea cliffs",
+      "view": "profile",
+      "light": "daylight",
+      "heldAction": true
+    },
+    {
+      "prompt": "a lonely robot fishing beneath a cherry blossom tree at sunset",
+      "actor": "robot",
+      "action": "fishing",
+      "color": "silver",
+      "setting": "cherry grove",
+      "view": "profile",
+      "light": "sunset",
+      "heldAction": false
+    },
+    {
+      "prompt": "a purple fox riding a motorbike along the coast at sunset",
+      "actor": "fox",
+      "action": "riding",
+      "color": "purple",
+      "setting": "sea cliffs",
+      "view": "profile",
+      "light": "sunset",
+      "heldAction": false
+    },
+    {
+      "prompt": "a red robot driving a sports car through the city at night from below",
+      "actor": "robot",
+      "action": "driving",
+      "color": "red",
+      "setting": "city",
+      "view": "low side",
+      "light": "moonlight",
+      "heldAction": false
+    },
+    {
+      "prompt": "a green frog on a motorcycle through the mountains in daylight",
+      "actor": "toad",
+      "action": "riding",
+      "color": "green",
+      "setting": "mountains",
+      "view": "profile",
+      "light": "daylight",
+      "heldAction": false
+    },
+    {
+      "prompt": "a golden fox fishing under cherry blossoms in the moonlight from above",
+      "actor": "fox",
+      "action": "fishing",
+      "color": "golden",
+      "setting": "cherry grove",
+      "view": "high side",
+      "light": "moonlight",
+      "heldAction": false
+    },
+    {
+      "prompt": "a bronze robot fishing in the mountains at sunset",
+      "actor": "robot",
+      "action": "fishing",
+      "color": "bronze",
+      "setting": "mountains",
+      "view": "profile",
+      "light": "sunset",
+      "heldAction": false
+    },
+    {
+      "prompt": "a rose toad driving a convertible in the city at night",
+      "actor": "toad",
+      "action": "driving",
+      "color": "rose",
+      "setting": "city",
+      "view": "profile",
+      "light": "moonlight",
+      "heldAction": false
+    },
+    {
+      "prompt": "a blue fox driving a car under cherry blossoms in daylight",
+      "actor": "fox",
+      "action": "driving",
+      "color": "blue",
+      "setting": "cherry grove",
+      "view": "profile",
+      "light": "daylight",
+      "heldAction": true
+    }
+  ],
+  "held": {
+    "fox": "driving",
+    "toad": "fishing",
+    "robot": "riding"
+  },
+  "colors": {
+    "fox": [
+      "red",
+      "golden",
+      "blue",
+      "purple"
+    ],
+    "toad": [
+      "blue",
+      "green",
+      "rose",
+      "golden"
+    ],
+    "robot": [
+      "silver",
+      "blue",
+      "red",
+      "bronze"
+    ]
+  },
+  "combinations": 1296,
+  "spellings": 3675600,
+  "models": {
+    "96": {
+      "source": "20977a6d33b59f22510161f4edf5608f496196d28e57e73c222539e266a04b3f",
+      "bytes": 29444128,
+      "woff2": "7157c81000344837da96ef89ece64c59819413e3eaaff50fdbd153ca7d0e4118",
+      "webBytes": 2517460,
+      "tables": {
+        "COLR": "0de5bd36d478eafc9fb04426251a60d53d6babf9d7dcf7cc76ee63b4203068a8",
+        "CPAL": "68176a0078f6fbf57c412fd1184873c0ecfe29b032a5e5ead39c4cb9844b545a",
+        "GDEF": "6c9e4d16d7d1b6811c5c27ca5a771d60ade22ecdfafac3c2bedc765b84ef0221",
+        "GPOS": "3b900bc5ee6c670d98cc25b2ba2271dfe30a7c15b58d48c77499bc9a662c8833",
+        "GSUB": "ea054818f10243f3d6942278a1d866910201a1685585389331fd07106e803e65",
+        "OS/2": "5c8d1e68dc1f1350079363e1a4f84ba856bc573657d680a7893c1524bbf41763",
+        "STAT": "f46ef6af21e78b5538e4f892d1b160dab81c893ceb9a20e924a50a3ac9f3a0b5",
+        "cmap": "2a8c3d603a6ca623ee1352a3610ae52fcbe3908ace22e7e69671c036ac346831",
+        "fvar": "bd13ecd0ac167c6f6d57b7cbdc473816f0414691cbf8a18d70d5038b8e8c54bb",
+        "glyf": "430625cd9aaa0007746e0e4b922d69c651cd6272432d35778b52da703092bcf4",
+        "gvar": "3e815358f8a733842d2159a920a00d0f88dd76a9b544ac675dbac28b38778ae0",
+        "hhea": "ecd81100c881b35bbc8da13b59ed90ffcbad8942c94edc70e81f1f5334cc8bcb",
+        "hmtx": "f52392c5bc2b004b4560a845c7f0aeea23af7f7ced873485f8d3d62608ed9e42",
+        "loca": "39bf2350f874f907989715f1ffd04d9eb730bccd11d6343973574d089dff96ea",
+        "maxp": "d96ddf0dd17c1708d80e016c5cf78d06f1752d0c6b5866b0f3eaf9574aa73ecd",
+        "name": "4605cffb73d7825050abe8e0b32faaf647a61eac32bead1290913499934527b5",
+        "post": "33bd603d6750d7680829e674d48c9609703681c38fe662ef65cdbb1fa4d29732"
+      },
+      "axes": {
+        "PLAY": [
+          0,
+          8,
+          8
+        ]
+      },
+      "raw": "Neuron-Overland-96.ttf",
+      "web": "Neuron-Overland-96.woff2",
+      "size": "2.5"
+    },
+    "192": {
+      "source": "f31c438e470404d0ef3e79aad03724f32fcc17b4665ca7369878da738cffecc5",
+      "bytes": 29615832,
+      "woff2": "4b0878ec5cde605d5723a0847677004a343651770f0313330e061b78a63408b0",
+      "webBytes": 2555092,
+      "tables": {
+        "COLR": "fb7788461d5b3255e139aea466303c1da2193bbc2c3c9d6448e191e31496d787",
+        "CPAL": "68176a0078f6fbf57c412fd1184873c0ecfe29b032a5e5ead39c4cb9844b545a",
+        "GDEF": "6c9e4d16d7d1b6811c5c27ca5a771d60ade22ecdfafac3c2bedc765b84ef0221",
+        "GPOS": "3b900bc5ee6c670d98cc25b2ba2271dfe30a7c15b58d48c77499bc9a662c8833",
+        "GSUB": "ea054818f10243f3d6942278a1d866910201a1685585389331fd07106e803e65",
+        "OS/2": "5c8d1e68dc1f1350079363e1a4f84ba856bc573657d680a7893c1524bbf41763",
+        "STAT": "f46ef6af21e78b5538e4f892d1b160dab81c893ceb9a20e924a50a3ac9f3a0b5",
+        "cmap": "2a8c3d603a6ca623ee1352a3610ae52fcbe3908ace22e7e69671c036ac346831",
+        "fvar": "bd13ecd0ac167c6f6d57b7cbdc473816f0414691cbf8a18d70d5038b8e8c54bb",
+        "glyf": "756c347efe028ef3e6dbca42d76f8901c16915550b4e734092514e51eabd6c08",
+        "gvar": "f4310fbf125e581fecd1f38dbd3734ce81ec37910d73ac5e9ffdf9c980cb7e1e",
+        "hhea": "aa34dadc09c8558e0863f367a1d030e3fa36b520e1173dd84df15413ea97f9b3",
+        "hmtx": "e90be53e1306b6cfaf160791ca2cf6a1718fedb4357c909ffbded1147236121b",
+        "loca": "2c8595c3a6af29c4230dbeb396797fb2df07971065da18b6639aaeabc0e05d77",
+        "maxp": "0b4143fa9696a163d11e89a4b79a91f8bc80ab925ece0c7660f3c8f6fe3ed53d",
+        "name": "4605cffb73d7825050abe8e0b32faaf647a61eac32bead1290913499934527b5",
+        "post": "33bd603d6750d7680829e674d48c9609703681c38fe662ef65cdbb1fa4d29732"
+      },
+      "axes": {
+        "PLAY": [
+          0,
+          8,
+          8
+        ]
+      },
+      "raw": "Neuron-Overland-192.ttf",
+      "web": "Neuron-Overland-192.woff2",
+      "size": "2.6"
+    }
+  },
+  "seeds": [
+    {
+      "value": 0,
+      "digest": "e64857802c611c4669fb39dab46b3df3aed8e1086ae30216b3660893122232bf"
+    },
+    {
+      "value": 1,
+      "digest": "562943e360bf18663c7c993373d832f2ffc884610860c227352c56f1aa83cbbc"
+    },
+    {
+      "value": 9,
+      "digest": "2a3906c719fb4b22da207879ec18c7d302399d0b3ae99cd765ac3999f798a225"
+    },
+    {
+      "value": 10,
+      "digest": "f58c4bb5e35e657ae29c19d22a5cde2a10c21b7170523ddf3497018fcc6b2ce0"
+    },
+    {
+      "value": 20,
+      "digest": "d901351bb3d61bb9a3ce539e29f0ad96db81cd4cb5735e9ef49a144d13c94db8"
+    },
+    {
+      "value": 29,
+      "digest": "289b3d72992cbf4c6722ca9479af06c6090f91187f88685e7da241277ed19c10"
+    },
+    {
+      "value": 30,
+      "digest": "7c1dfc7b60729359f3ddf33d5e0b6cf50cd0c46213775641eb6732083aaa3943"
+    },
+    {
+      "value": 31,
+      "digest": "f4597f900498d23d29ed3340ee751374956a9fb3ac146fdb12750a30badf372f"
+    },
+    {
+      "value": 32,
+      "digest": "7996e66d6b513c7d97856ec36cbae77e7e2942b63e6cb8ceac4f334f21f00933"
+    },
+    {
+      "value": 5218,
+      "digest": "6654e1da8c827f3aa1023cb47d88b2041107123ebc0c6f2b9957e4a12fa74642"
+    },
+    {
+      "value": 999999999,
+      "digest": "c481c50f0b97a1d2c2058d2a3a20ea83838a25e12dd4cef97140ca6f45240d1b"
+    }
+  ]
+}

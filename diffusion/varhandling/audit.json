@@ -1,0 +1,673 @@
+{
+  "checked": {
+    "examples": 528,
+    "primaryLandmarks": 528,
+    "released": 66,
+    "validFrontContacts": 902
+  },
+  "measured": {
+    "carrying/test": {
+      "bodyJoinedToFace": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 24,
+        "nonzero": 24
+      },
+      "contactOverlap": {
+        "high": 160.0,
+        "low": 123.0,
+        "mean": 151.09091,
+        "n": 22,
+        "nonzero": 22
+      },
+      "gripDistance": {
+        "high": 0.0,
+        "low": 0.0,
+        "mean": 0.0,
+        "n": 22,
+        "nonzero": 0
+      },
+      "lipDistance": null,
+      "maxFingertipRadius": {
+        "high": 12.08305,
+        "low": 9.43398,
+        "mean": 11.47753,
+        "n": 11,
+        "nonzero": 11
+      },
+      "occludedFraction": {
+        "high": 0.24068,
+        "low": 0.16678,
+        "mean": 0.22145,
+        "n": 11,
+        "nonzero": 11
+      }
+    },
+    "carrying/train": {
+      "bodyJoinedToFace": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 120,
+        "nonzero": 120
+      },
+      "contactOverlap": {
+        "high": 160.0,
+        "low": 123.0,
+        "mean": 151.09091,
+        "n": 110,
+        "nonzero": 110
+      },
+      "gripDistance": {
+        "high": 0.0,
+        "low": 0.0,
+        "mean": 0.0,
+        "n": 110,
+        "nonzero": 0
+      },
+      "lipDistance": null,
+      "maxFingertipRadius": {
+        "high": 12.08305,
+        "low": 9.43398,
+        "mean": 11.47753,
+        "n": 55,
+        "nonzero": 55
+      },
+      "occludedFraction": {
+        "high": 0.24068,
+        "low": 0.16678,
+        "mean": 0.22145,
+        "n": 55,
+        "nonzero": 55
+      }
+    },
+    "catching/test": {
+      "bodyJoinedToFace": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 24,
+        "nonzero": 24
+      },
+      "contactOverlap": {
+        "high": 80.0,
+        "low": 78.0,
+        "mean": 79.0,
+        "n": 22,
+        "nonzero": 22
+      },
+      "gripDistance": {
+        "high": 0.0,
+        "low": 0.0,
+        "mean": 0.0,
+        "n": 22,
+        "nonzero": 0
+      },
+      "lipDistance": null,
+      "maxFingertipRadius": {
+        "high": 11.18034,
+        "low": 11.18034,
+        "mean": 11.18034,
+        "n": 11,
+        "nonzero": 11
+      },
+      "occludedFraction": {
+        "high": 0.13244,
+        "low": 0.13244,
+        "mean": 0.13244,
+        "n": 11,
+        "nonzero": 11
+      }
+    },
+    "catching/train": {
+      "bodyJoinedToFace": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 120,
+        "nonzero": 120
+      },
+      "contactOverlap": {
+        "high": 80.0,
+        "low": 78.0,
+        "mean": 79.0,
+        "n": 110,
+        "nonzero": 110
+      },
+      "gripDistance": {
+        "high": 0.0,
+        "low": 0.0,
+        "mean": 0.0,
+        "n": 110,
+        "nonzero": 0
+      },
+      "lipDistance": null,
+      "maxFingertipRadius": {
+        "high": 11.18034,
+        "low": 11.18034,
+        "mean": 11.18034,
+        "n": 55,
+        "nonzero": 55
+      },
+      "occludedFraction": {
+        "high": 0.13244,
+        "low": 0.13244,
+        "mean": 0.13244,
+        "n": 55,
+        "nonzero": 55
+      }
+    },
+    "drinking/test": {
+      "bodyJoinedToFace": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 24,
+        "nonzero": 24
+      },
+      "contactOverlap": {
+        "high": 160.0,
+        "low": 123.0,
+        "mean": 148.13636,
+        "n": 22,
+        "nonzero": 22
+      },
+      "gripDistance": {
+        "high": 0.0,
+        "low": 0.0,
+        "mean": 0.0,
+        "n": 22,
+        "nonzero": 0
+      },
+      "lipDistance": {
+        "high": 0.0,
+        "low": 0.0,
+        "mean": 0.0,
+        "n": 11,
+        "nonzero": 0
+      },
+      "maxFingertipRadius": {
+        "high": 12.08305,
+        "low": 9.43398,
+        "mean": 11.47753,
+        "n": 11,
+        "nonzero": 11
+      },
+      "occludedFraction": {
+        "high": 0.24108,
+        "low": 0.17546,
+        "mean": 0.22397,
+        "n": 11,
+        "nonzero": 11
+      }
+    },
+    "drinking/train": {
+      "bodyJoinedToFace": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 120,
+        "nonzero": 120
+      },
+      "contactOverlap": {
+        "high": 160.0,
+        "low": 123.0,
+        "mean": 148.13636,
+        "n": 110,
+        "nonzero": 110
+      },
+      "gripDistance": {
+        "high": 0.0,
+        "low": 0.0,
+        "mean": 0.0,
+        "n": 110,
+        "nonzero": 0
+      },
+      "lipDistance": {
+        "high": 0.0,
+        "low": 0.0,
+        "mean": 0.0,
+        "n": 55,
+        "nonzero": 0
+      },
+      "maxFingertipRadius": {
+        "high": 12.08305,
+        "low": 9.43398,
+        "mean": 11.47753,
+        "n": 55,
+        "nonzero": 55
+      },
+      "occludedFraction": {
+        "high": 0.2418,
+        "low": 0.17546,
+        "mean": 0.22403,
+        "n": 55,
+        "nonzero": 55
+      }
+    },
+    "eating/test": {
+      "bodyJoinedToFace": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 24,
+        "nonzero": 24
+      },
+      "contactOverlap": {
+        "high": 128.0,
+        "low": 83.0,
+        "mean": 101.0,
+        "n": 22,
+        "nonzero": 22
+      },
+      "gripDistance": {
+        "high": 0.0,
+        "low": 0.0,
+        "mean": 0.0,
+        "n": 22,
+        "nonzero": 0
+      },
+      "lipDistance": {
+        "high": 0.0,
+        "low": 0.0,
+        "mean": 0.0,
+        "n": 11,
+        "nonzero": 0
+      },
+      "maxFingertipRadius": {
+        "high": 12.08305,
+        "low": 9.43398,
+        "mean": 11.47753,
+        "n": 11,
+        "nonzero": 11
+      },
+      "occludedFraction": {
+        "high": 0.22434,
+        "low": 0.15259,
+        "mean": 0.18281,
+        "n": 11,
+        "nonzero": 11
+      }
+    },
+    "eating/train": {
+      "bodyJoinedToFace": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 120,
+        "nonzero": 120
+      },
+      "contactOverlap": {
+        "high": 128.0,
+        "low": 83.0,
+        "mean": 101.0,
+        "n": 110,
+        "nonzero": 110
+      },
+      "gripDistance": {
+        "high": 0.0,
+        "low": 0.0,
+        "mean": 0.0,
+        "n": 110,
+        "nonzero": 0
+      },
+      "lipDistance": {
+        "high": 0.0,
+        "low": 0.0,
+        "mean": 0.0,
+        "n": 55,
+        "nonzero": 0
+      },
+      "maxFingertipRadius": {
+        "high": 12.08305,
+        "low": 9.43398,
+        "mean": 11.47753,
+        "n": 55,
+        "nonzero": 55
+      },
+      "occludedFraction": {
+        "high": 0.22434,
+        "low": 0.15259,
+        "mean": 0.18281,
+        "n": 55,
+        "nonzero": 55
+      }
+    },
+    "holding/test": {
+      "bodyJoinedToFace": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 24,
+        "nonzero": 24
+      },
+      "contactOverlap": {
+        "high": 146.0,
+        "low": 107.0,
+        "mean": 129.59091,
+        "n": 22,
+        "nonzero": 22
+      },
+      "gripDistance": {
+        "high": 0.0,
+        "low": 0.0,
+        "mean": 0.0,
+        "n": 22,
+        "nonzero": 0
+      },
+      "lipDistance": null,
+      "maxFingertipRadius": {
+        "high": 12.08305,
+        "low": 9.43398,
+        "mean": 11.47753,
+        "n": 11,
+        "nonzero": 11
+      },
+      "occludedFraction": {
+        "high": 0.23889,
+        "low": 0.18692,
+        "mean": 0.21725,
+        "n": 11,
+        "nonzero": 11
+      }
+    },
+    "holding/train": {
+      "bodyJoinedToFace": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 120,
+        "nonzero": 120
+      },
+      "contactOverlap": {
+        "high": 156.0,
+        "low": 107.0,
+        "mean": 136.57955,
+        "n": 88,
+        "nonzero": 88
+      },
+      "gripDistance": {
+        "high": 0.0,
+        "low": 0.0,
+        "mean": 0.0,
+        "n": 88,
+        "nonzero": 0
+      },
+      "lipDistance": null,
+      "maxFingertipRadius": {
+        "high": 12.08305,
+        "low": 9.43398,
+        "mean": 11.47753,
+        "n": 55,
+        "nonzero": 55
+      },
+      "occludedFraction": {
+        "high": 0.24728,
+        "low": 0.09723,
+        "mean": 0.18328,
+        "n": 55,
+        "nonzero": 55
+      }
+    },
+    "lifting/test": {
+      "bodyJoinedToFace": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 24,
+        "nonzero": 24
+      },
+      "contactOverlap": {
+        "high": 145.0,
+        "low": 109.0,
+        "mean": 126.90909,
+        "n": 22,
+        "nonzero": 22
+      },
+      "gripDistance": {
+        "high": 0.0,
+        "low": 0.0,
+        "mean": 0.0,
+        "n": 22,
+        "nonzero": 0
+      },
+      "lipDistance": null,
+      "maxFingertipRadius": {
+        "high": 12.08305,
+        "low": 9.43398,
+        "mean": 11.47753,
+        "n": 11,
+        "nonzero": 11
+      },
+      "occludedFraction": {
+        "high": 0.23638,
+        "low": 0.18273,
+        "mean": 0.21215,
+        "n": 11,
+        "nonzero": 11
+      }
+    },
+    "lifting/train": {
+      "bodyJoinedToFace": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 120,
+        "nonzero": 120
+      },
+      "contactOverlap": {
+        "high": 145.0,
+        "low": 109.0,
+        "mean": 126.90909,
+        "n": 110,
+        "nonzero": 110
+      },
+      "gripDistance": {
+        "high": 0.0,
+        "low": 0.0,
+        "mean": 0.0,
+        "n": 110,
+        "nonzero": 0
+      },
+      "lipDistance": null,
+      "maxFingertipRadius": {
+        "high": 12.08305,
+        "low": 9.43398,
+        "mean": 11.47753,
+        "n": 55,
+        "nonzero": 55
+      },
+      "occludedFraction": {
+        "high": 0.23638,
+        "low": 0.18273,
+        "mean": 0.21215,
+        "n": 55,
+        "nonzero": 55
+      }
+    },
+    "reading/test": {
+      "bodyJoinedToFace": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 24,
+        "nonzero": 24
+      },
+      "contactOverlap": {
+        "high": 160.0,
+        "low": 123.0,
+        "mean": 148.95455,
+        "n": 22,
+        "nonzero": 22
+      },
+      "gripDistance": {
+        "high": 0.0,
+        "low": 0.0,
+        "mean": 0.0,
+        "n": 22,
+        "nonzero": 0
+      },
+      "lipDistance": null,
+      "maxFingertipRadius": {
+        "high": 12.08305,
+        "low": 9.43398,
+        "mean": 11.47753,
+        "n": 11,
+        "nonzero": 11
+      },
+      "occludedFraction": {
+        "high": 0.24596,
+        "low": 0.17287,
+        "mean": 0.22692,
+        "n": 11,
+        "nonzero": 11
+      }
+    },
+    "reading/train": {
+      "bodyJoinedToFace": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 120,
+        "nonzero": 120
+      },
+      "contactOverlap": {
+        "high": 160.0,
+        "low": 120.0,
+        "mean": 149.44545,
+        "n": 110,
+        "nonzero": 110
+      },
+      "gripDistance": {
+        "high": 0.0,
+        "low": 0.0,
+        "mean": 0.0,
+        "n": 110,
+        "nonzero": 0
+      },
+      "lipDistance": null,
+      "maxFingertipRadius": {
+        "high": 12.08305,
+        "low": 9.43398,
+        "mean": 11.47753,
+        "n": 55,
+        "nonzero": 55
+      },
+      "occludedFraction": {
+        "high": 0.25299,
+        "low": 0.17077,
+        "mean": 0.22853,
+        "n": 55,
+        "nonzero": 55
+      }
+    },
+    "throwing/test": {
+      "bodyJoinedToFace": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 24,
+        "nonzero": 24
+      },
+      "contactOverlap": null,
+      "gripDistance": null,
+      "lipDistance": null,
+      "maxFingertipRadius": null,
+      "occludedFraction": {
+        "high": 0.0,
+        "low": 0.0,
+        "mean": 0.0,
+        "n": 11,
+        "nonzero": 0
+      }
+    },
+    "throwing/train": {
+      "bodyJoinedToFace": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 120,
+        "nonzero": 120
+      },
+      "contactOverlap": null,
+      "gripDistance": null,
+      "lipDistance": null,
+      "maxFingertipRadius": null,
+      "occludedFraction": {
+        "high": 0.0,
+        "low": 0.0,
+        "mean": 0.0,
+        "n": 55,
+        "nonzero": 0
+      }
+    }
+  },
+  "objects": {
+    "carrying": "parcel",
+    "catching": "ball",
+    "drinking": "cup",
+    "eating": "berry",
+    "holding": "orb",
+    "lifting": "orb",
+    "reading": "book",
+    "throwing": "ball"
+  },
+  "portraits": {
+    "bear": "fb9d2800bf60e58a4c858b353a8bc6d991ed1f0c1b6bf8a2687db106d75c6bdc",
+    "bird": "349ec2a7890ebe0e660c1de94a8867e0edb7b7ce8766a1bf4dc2128912b610e0",
+    "cat": "d52829fa1f2a4da4bab4f32207b7b5a605d8ac0873924e512f7f939c4592b082",
+    "dog": "bda8a371abd9b0b9f837b0c53ea415dff0837f18be2c74d043233c3f4fc9a518",
+    "fox": "03fa26b499de4529966dad2fb92b06a07d0f20119fae499ce1e8b50ab207e9c9",
+    "pelican": "74962474e2be35c37a4f4f7b26c1403a2bef39e3990a2d85f9029a87f33660df",
+    "rabbit": "1d4443eb13eb2a9e0ece377eb17c895d925ba76021cedb72789e40de8334b49f",
+    "red panda": "72a52fe406797ecb7e21166f666d032142cf2c96847a7811d4e6abc900e147f7",
+    "robot": "257157021873f5472f89ed6b2f093ee556ab74ee993501b44e42fad1acdd047a",
+    "toad": "bf20b5c981c4a55d5a4bd49d40059f497699434f8bd186ec99dc5afd3e4a341a",
+    "wizard": "018040b0b70c74958a3bb132b4b67c66419e2639d33465bf0c1e2fc10df61e12"
+  },
+  "total": {
+    "bodyJoinedToFace": {
+      "high": 1.0,
+      "low": 1.0,
+      "mean": 1.0,
+      "n": 1152,
+      "nonzero": 1152
+    },
+    "contactOverlap": {
+      "high": 160.0,
+      "low": 78.0,
+      "mean": 127.04656,
+      "n": 902,
+      "nonzero": 902
+    },
+    "gripDistance": {
+      "high": 0.0,
+      "low": 0.0,
+      "mean": 0.0,
+      "n": 902,
+      "nonzero": 0
+    },
+    "lipDistance": {
+      "high": 0.0,
+      "low": 0.0,
+      "mean": 0.0,
+      "n": 132,
+      "nonzero": 0
+    },
+    "maxFingertipRadius": {
+      "high": 12.08305,
+      "low": 9.43398,
+      "mean": 11.43507,
+      "n": 462,
+      "nonzero": 462
+    },
+    "occludedFraction": {
+      "high": 0.25299,
+      "low": 0.0,
+      "mean": 0.17376,
+      "n": 528,
+      "nonzero": 462
+    }
+  }
+}

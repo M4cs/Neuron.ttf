@@ -1,0 +1,237 @@
+{
+  "controls": [
+    {
+      "high": [
+        5170,
+        5170,
+        -315
+      ],
+      "noun": null,
+      "prompt": "a blue bird",
+      "small": [
+        5170,
+        5170,
+        -315
+      ],
+      "validHigh": false,
+      "validSmall": false
+    },
+    {
+      "high": [
+        5170,
+        5170,
+        -315
+      ],
+      "noun": null,
+      "prompt": "a blue gem",
+      "small": [
+        5170,
+        5170,
+        -315
+      ],
+      "validHigh": false,
+      "validSmall": false
+    },
+    {
+      "high": [
+        5170,
+        5170,
+        5170,
+        -315
+      ],
+      "noun": null,
+      "prompt": "a blue gem stone",
+      "small": [
+        5170,
+        5170,
+        5170,
+        -315
+      ],
+      "validHigh": false,
+      "validSmall": false
+    },
+    {
+      "high": [
+        3909,
+        4558
+      ],
+      "noun": "person-mage",
+      "prompt": "a person mage",
+      "small": [
+        3909,
+        4558
+      ],
+      "validHigh": true,
+      "validSmall": true
+    },
+    {
+      "high": [
+        3948,
+        5044
+      ],
+      "noun": "glowing-star",
+      "prompt": "a star",
+      "small": [
+        3948,
+        5044
+      ],
+      "validHigh": true,
+      "validSmall": true
+    },
+    {
+      "high": [
+        4241,
+        4558
+      ],
+      "noun": "crane-bird",
+      "prompt": "a crane bird",
+      "small": [
+        4241,
+        4558
+      ],
+      "validHigh": true,
+      "validSmall": true
+    },
+    {
+      "high": [
+        4386,
+        4747
+      ],
+      "noun": "star-fruit",
+      "prompt": "a star fruit",
+      "small": [
+        4386,
+        4747
+      ],
+      "validHigh": true,
+      "validSmall": true
+    },
+    {
+      "high": [
+        1370,
+        4558
+      ],
+      "noun": null,
+      "prompt": "a blue toad driving a car",
+      "small": [
+        1370,
+        4558
+      ],
+      "validHigh": true,
+      "validSmall": true
+    },
+    {
+      "high": [
+        3750,
+        4747
+      ],
+      "noun": "red-apple",
+      "prompt": "a red apple",
+      "small": [
+        3750,
+        4747
+      ],
+      "validHigh": true,
+      "validSmall": true
+    },
+    {
+      "high": [
+        5170,
+        -277,
+        -271,
+        -262,
+        -265,
+        -281,
+        -283,
+        -315
+      ],
+      "noun": null,
+      "prompt": "a flurb",
+      "small": [
+        5170,
+        -277,
+        -271,
+        -262,
+        -265,
+        -281,
+        -283,
+        -315
+      ],
+      "validHigh": false,
+      "validSmall": false
+    },
+    {
+      "high": [
+        5170,
+        5170,
+        5170,
+        5170,
+        5170,
+        -315
+      ],
+      "noun": null,
+      "prompt": "a fox not driving a car",
+      "small": [
+        5170,
+        5170,
+        5170,
+        5170,
+        5170,
+        -315
+      ],
+      "validHigh": false,
+      "validSmall": false
+    },
+    {
+      "high": [
+        5170,
+        -273,
+        -262,
+        -270,
+        5170,
+        5170,
+        5170,
+        5170,
+        -315
+      ],
+      "noun": null,
+      "prompt": "a cow jumping over the moon",
+      "small": [
+        5170,
+        -273,
+        -262,
+        -270,
+        5170,
+        5170,
+        5170,
+        5170,
+        -315
+      ],
+      "validHigh": false,
+      "validSmall": false
+    }
+  ],
+  "counts": {
+    "article": 4668,
+    "bothExact": 65352,
+    "explicit": 60684
+  },
+  "failures": 0,
+  "firstFailures": [],
+  "gsub": [
+    "14aa7f1aaa0b257a2bfbd5a8243a3a897844583b3211619c22d8ffcb181b5120",
+    "14aa7f1aaa0b257a2bfbd5a8243a3a897844583b3211619c22d8ffcb181b5120"
+  ],
+  "nativeShapes": 130704,
+  "observations": 65352,
+  "programs": [
+    "a75cb9863dfa5c189fc83918e09b227758ee9c6fdee3ec846eb8a05979aa81cc",
+    "84af6db8d8141a4b8d9019c10e1b7616a2ea2f78909707e7b14b8a804becfc35"
+  ],
+  "run": "fd038026324b3de67151f2265200f11dda7d8265309501fe99a06a467a86d5d3",
+  "selectors": [
+    "f49e022e9eb6242e5e16b361d82856211fd000a9e63014010e5292d8fe2eeefa",
+    "418c695698c56dbddef7f4f60616480c4410778456367986582a6c545bbd9b58"
+  ],
+  "source": "11b1320b396d0bb0eff4f3765cf34bb288e0540154ef5b5f54be6fdb07fa14e9"
+}

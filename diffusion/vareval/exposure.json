@@ -1,0 +1,168 @@
+{
+  "split": "c3c70275b451eb6fd2877b6ff930461f2f4955f6e2642a68a7417deb5c846050",
+  "sourceRows": 31536,
+  "domainTrain": 17568,
+  "jointTrain": 3456,
+  "counts": {
+    "robot": {
+      "explicitlyReserved": false,
+      "triple": [
+        "robot",
+        "riding",
+        "mountains"
+      ],
+      "actorAction": {
+        "domainTrain": {
+          "cast": 0,
+          "overland": 0,
+          "total": 0
+        },
+        "jointTrain": {
+          "cast": 0,
+          "overland": 0,
+          "total": 0
+        }
+      },
+      "actorActionSetting": {
+        "domainTrain": {
+          "cast": 0,
+          "overland": 0,
+          "total": 0
+        },
+        "jointTrain": {
+          "cast": 0,
+          "overland": 0,
+          "total": 0
+        }
+      }
+    },
+    "rabbit": {
+      "explicitlyReserved": true,
+      "triple": [
+        "rabbit",
+        "riding",
+        "mountains"
+      ],
+      "actorAction": {
+        "domainTrain": {
+          "cast": 0,
+          "overland": 0,
+          "total": 0
+        },
+        "jointTrain": {
+          "cast": 0,
+          "overland": 0,
+          "total": 0
+        }
+      },
+      "actorActionSetting": {
+        "domainTrain": {
+          "cast": 0,
+          "overland": 0,
+          "total": 0
+        },
+        "jointTrain": {
+          "cast": 0,
+          "overland": 0,
+          "total": 0
+        }
+      }
+    },
+    "fox": {
+      "explicitlyReserved": true,
+      "triple": [
+        "fox",
+        "fishing",
+        "canal"
+      ],
+      "actorAction": {
+        "domainTrain": {
+          "cast": 528,
+          "overland": 288,
+          "total": 816
+        },
+        "jointTrain": {
+          "cast": 42,
+          "overland": 288,
+          "total": 330
+        }
+      },
+      "actorActionSetting": {
+        "domainTrain": {
+          "cast": 132,
+          "overland": 0,
+          "total": 132
+        },
+        "jointTrain": {
+          "cast": 0,
+          "overland": 0,
+          "total": 0
+        }
+      }
+    },
+    "toad": {
+      "explicitlyReserved": false,
+      "triple": [
+        "toad",
+        "driving",
+        "cherry grove"
+      ],
+      "actorAction": {
+        "domainTrain": {
+          "cast": 0,
+          "overland": 288,
+          "total": 288
+        },
+        "jointTrain": {
+          "cast": 0,
+          "overland": 288,
+          "total": 288
+        }
+      },
+      "actorActionSetting": {
+        "domainTrain": {
+          "cast": 0,
+          "overland": 72,
+          "total": 72
+        },
+        "jointTrain": {
+          "cast": 0,
+          "overland": 72,
+          "total": 72
+        }
+      }
+    },
+    "cat": {
+      "explicitlyReserved": false,
+      "triple": [
+        "cat",
+        "playing keys",
+        "pine lake"
+      ],
+      "actorAction": {
+        "domainTrain": {
+          "cast": 0,
+          "overland": 0,
+          "total": 0
+        },
+        "jointTrain": {
+          "cast": 0,
+          "overland": 0,
+          "total": 0
+        }
+      },
+      "actorActionSetting": {
+        "domainTrain": {
+          "cast": 0,
+          "overland": 0,
+          "total": 0
+        },
+        "jointTrain": {
+          "cast": 0,
+          "overland": 0,
+          "total": 0
+        }
+      }
+    }
+  }
+}

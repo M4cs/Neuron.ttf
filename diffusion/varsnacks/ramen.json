@@ -1,0 +1,80 @@
+{
+  "start": 77,
+  "size": 48,
+  "clear": 16,
+  "center": [
+    23.5,
+    23.5
+  ],
+  "parts": [
+    "clear",
+    "outline",
+    "body",
+    "flesh",
+    "leaf",
+    "stem",
+    "spot",
+    "peel",
+    "pip",
+    "topping",
+    "crumb",
+    "crust",
+    "icing",
+    "lower",
+    "filling",
+    "stick",
+    "tail",
+    "cap",
+    "rim",
+    "inset",
+    "handle",
+    "glass",
+    "fluid",
+    "trim",
+    "metal",
+    "glow",
+    "strap",
+    "petal",
+    "page",
+    "mark",
+    "lens",
+    "frame"
+  ],
+  "groups": [
+    {
+      "legacyId": 296,
+      "noun": "steaming-bowl",
+      "sourceId": 360,
+      "prompt": "ramen",
+      "aliases": [
+        "steaming bowl",
+        "ramen",
+        "noodles",
+        "bowl of noodles",
+        "bowl of ramen"
+      ],
+      "layouts": [
+        {
+          "name": "shoyu",
+          "source": "snacks-v1/steaming-bowl/shoyu",
+          "split": "train"
+        },
+        {
+          "name": "miso",
+          "source": "snacks-v1/steaming-bowl/miso",
+          "split": "train"
+        },
+        {
+          "name": "tonkotsu",
+          "source": "snacks-v1/steaming-bowl/tonkotsu",
+          "split": "train"
+        },
+        {
+          "name": "chili",
+          "source": "snacks-v1/steaming-bowl/chili",
+          "split": "test_design"
+        }
+      ]
+    }
+  ]
+}

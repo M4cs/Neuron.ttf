@@ -1,0 +1,33 @@
+{
+  "panel": {
+    "negative": {
+      "abstained": 22,
+      "baseline": 24,
+      "correct": 22,
+      "total": 24,
+      "wrongAction": 2
+    },
+    "root": {
+      "abstained": 9,
+      "baseline": 0,
+      "correct": 15,
+      "total": 24,
+      "wrongAction": 0
+    },
+    "rootWithObject": {
+      "abstained": 9,
+      "baseline": 0,
+      "correct": 14,
+      "total": 23,
+      "wrongAction": 0
+    },
+    "rootWithoutObject": {
+      "abstained": 0,
+      "baseline": 0,
+      "correct": 1,
+      "total": 1,
+      "wrongAction": 0
+    }
+  },
+  "selectorAgreement": 144
+}

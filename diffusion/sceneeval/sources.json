@@ -1,0 +1,202 @@
+{
+  "additive": {
+    "failed": [],
+    "n": 1296,
+    "sources": {
+      "1": {
+        "scenes": "303825391bb3817fcad8320dba6e4ea7117a7eb166ac18aa847833aa375cf69e",
+        "shape": [
+          1296,
+          64,
+          96
+        ],
+        "sidecar": "12abdbf47cd100a76c17471a0db0ac421852ad550199be2684eb69db50a8dcd8"
+      },
+      "2": {
+        "scenes": "39a649b747d6e2287d133ad6026e86b10dd9635ad8392505c7a7f363764f1569",
+        "shape": [
+          1296,
+          128,
+          192
+        ],
+        "sidecar": "12abdbf47cd100a76c17471a0db0ac421852ad550199be2684eb69db50a8dcd8"
+      }
+    },
+    "valid": 1296
+  },
+  "balanced": {
+    "failed": [],
+    "n": 1296,
+    "sources": {
+      "1": {
+        "scenes": "f0833c531e9ad176345d2a3522d135638a32b306ba6a587885a526c4d59cfdf4",
+        "shape": [
+          1296,
+          64,
+          96
+        ],
+        "sidecar": "12abdbf47cd100a76c17471a0db0ac421852ad550199be2684eb69db50a8dcd8"
+      },
+      "2": {
+        "scenes": "a4fe59fe3e6333ea3ecf49dbcda2d443de35d29a75ec9e8e6c4a95de9a9895a4",
+        "shape": [
+          1296,
+          128,
+          192
+        ],
+        "sidecar": "12abdbf47cd100a76c17471a0db0ac421852ad550199be2684eb69db50a8dcd8"
+      }
+    },
+    "valid": 1296
+  },
+  "focus": {
+    "failed": [],
+    "n": 1296,
+    "sources": {
+      "1": {
+        "scenes": "01589db0cab31415744b9289e806dc15dfbff390665c0735b4d374eba3cb9da7",
+        "shape": [
+          1296,
+          64,
+          96
+        ],
+        "sidecar": "12abdbf47cd100a76c17471a0db0ac421852ad550199be2684eb69db50a8dcd8"
+      },
+      "2": {
+        "scenes": "03b143e676bb190c483d28afbc72cb8139b5d125aa25ed338c5afe4e15e3d9eb",
+        "shape": [
+          1296,
+          128,
+          192
+        ],
+        "sidecar": "12abdbf47cd100a76c17471a0db0ac421852ad550199be2684eb69db50a8dcd8"
+      }
+    },
+    "valid": 1296
+  },
+  "focus-field": {
+    "failed": [],
+    "n": 1296,
+    "sources": {
+      "1": {
+        "scenes": "f3297a41afd59b0357c1fce900c1fbe64fee78da1deec993678bac1c299f76b3",
+        "shape": [
+          1296,
+          64,
+          96
+        ],
+        "sidecar": "12abdbf47cd100a76c17471a0db0ac421852ad550199be2684eb69db50a8dcd8"
+      },
+      "2": {
+        "scenes": "fa46712bfd139c349690a641243bcb5b729e1154b520fbd059c47822ed266dcf",
+        "shape": [
+          1296,
+          128,
+          192
+        ],
+        "sidecar": "12abdbf47cd100a76c17471a0db0ac421852ad550199be2684eb69db50a8dcd8"
+      }
+    },
+    "valid": 1296
+  },
+  "focus-vq": {
+    "failed": [],
+    "n": 1296,
+    "sources": {
+      "1": {
+        "scenes": "b370439b3212dacf5da97bfb5d4532d70beb76e03fa79a9bb7ab85ef3e5e8519",
+        "shape": [
+          1296,
+          64,
+          96
+        ],
+        "sidecar": "12abdbf47cd100a76c17471a0db0ac421852ad550199be2684eb69db50a8dcd8"
+      },
+      "2": {
+        "scenes": "dbf367e553cf94c216060ffeb0d1aa731c6d636ce8e85cb859a15d350a769e7f",
+        "shape": [
+          1296,
+          128,
+          192
+        ],
+        "sidecar": "12abdbf47cd100a76c17471a0db0ac421852ad550199be2684eb69db50a8dcd8"
+      }
+    },
+    "valid": 1296
+  },
+  "quantized": {
+    "failed": [],
+    "n": 1296,
+    "sources": {
+      "1": {
+        "scenes": "1abda5287a23da1cfc5e5dc2c37abd7a6a174f5a0ca4e24a75ef606d763bf423",
+        "shape": [
+          1296,
+          64,
+          96
+        ],
+        "sidecar": "12abdbf47cd100a76c17471a0db0ac421852ad550199be2684eb69db50a8dcd8"
+      },
+      "2": {
+        "scenes": "6c527f243c1fc0685b171555b42873615717d08893a07b88594a265b9f707555",
+        "shape": [
+          1296,
+          128,
+          192
+        ],
+        "sidecar": "12abdbf47cd100a76c17471a0db0ac421852ad550199be2684eb69db50a8dcd8"
+      }
+    },
+    "valid": 1296
+  },
+  "style": {
+    "failed": [],
+    "n": 360,
+    "sources": {
+      "1": {
+        "scenes": "1eb167b032f68b0ca4b4fd4dc723a16f219b07a5ef6cbc7d574da311d05d4b9d",
+        "shape": [
+          360,
+          64,
+          96
+        ],
+        "sidecar": "afafb82409e99ea3e39d0dba75411f3ef460091bbf7fde5afa440b8941d90113"
+      },
+      "2": {
+        "scenes": "5b2c05edda99c17781772135c3122d248a0dae258152b8e85afabbb1008837e8",
+        "shape": [
+          360,
+          128,
+          192
+        ],
+        "sidecar": "afafb82409e99ea3e39d0dba75411f3ef460091bbf7fde5afa440b8941d90113"
+      }
+    },
+    "valid": 360
+  },
+  "teacher": {
+    "failed": [],
+    "n": 1296,
+    "sources": {
+      "1": {
+        "scenes": "fe0f4480e54ad33442121bf4c682cf0eb7db557f89ec77f421cd4eea7761edd0",
+        "shape": [
+          1296,
+          64,
+          96
+        ],
+        "sidecar": "12abdbf47cd100a76c17471a0db0ac421852ad550199be2684eb69db50a8dcd8"
+      },
+      "2": {
+        "scenes": "ad332ba100e63463c579cb5870a934979e13183a76a68c66ba69c2ce429c42c4",
+        "shape": [
+          1296,
+          128,
+          192
+        ],
+        "sidecar": "12abdbf47cd100a76c17471a0db0ac421852ad550199be2684eb69db50a8dcd8"
+      }
+    },
+    "valid": 1296
+  }
+}

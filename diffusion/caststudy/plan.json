@@ -1,0 +1,176 @@
+{
+  "version": 1,
+  "name": "Shoreline Cast",
+  "seed": 9040213,
+  "width": 96,
+  "height": 64,
+  "variants": 12,
+  "calibration": 11,
+  "actors": {
+    "robot": {
+      "train": [
+        "riveter",
+        "lantern",
+        "courier"
+      ],
+      "test": [
+        "astrolabe"
+      ],
+      "colors": [
+        "blue",
+        "bronze",
+        "silver",
+        "red"
+      ]
+    },
+    "fox": {
+      "train": [
+        "ember",
+        "fennec",
+        "bristle"
+      ],
+      "test": [
+        "arctic"
+      ],
+      "colors": [
+        "blue",
+        "red",
+        "golden",
+        "purple"
+      ]
+    },
+    "toad": {
+      "train": [
+        "reed",
+        "pebble",
+        "bull"
+      ],
+      "test": [
+        "horned"
+      ],
+      "colors": [
+        "blue",
+        "green",
+        "purple",
+        "rose"
+      ]
+    },
+    "rabbit": {
+      "train": [
+        "harespring",
+        "velvet",
+        "lop"
+      ],
+      "test": [
+        "snowcap"
+      ],
+      "colors": [
+        "blue",
+        "rose",
+        "silver",
+        "golden"
+      ]
+    },
+    "cat": {
+      "train": [
+        "tabby",
+        "cloud",
+        "tuxedo"
+      ],
+      "test": [
+        "sphinx"
+      ],
+      "colors": [
+        "blue",
+        "golden",
+        "silver",
+        "purple"
+      ]
+    },
+    "owl": {
+      "train": [
+        "barn",
+        "screech",
+        "burrow"
+      ],
+      "test": [
+        "eagle"
+      ],
+      "colors": [
+        "blue",
+        "bronze",
+        "golden",
+        "purple"
+      ]
+    }
+  },
+  "settings": [
+    "cherry pond",
+    "pine lake",
+    "harbor",
+    "canal"
+  ],
+  "lights": [
+    "sunset",
+    "moonlight",
+    "daylight",
+    "dawn"
+  ],
+  "actions": [
+    "driving",
+    "playing keys",
+    "fishing",
+    "flying",
+    "reading",
+    "playing guitar"
+  ],
+  "endpoints": {
+    "driving": [
+      "wheelHub",
+      "frontAxle"
+    ],
+    "playing keys": [
+      "lowKey",
+      "highKey"
+    ],
+    "fishing": [
+      "rodTip",
+      "float"
+    ],
+    "flying": [
+      "wingRoot",
+      "farWingRoot"
+    ],
+    "reading": [
+      "bookSpine",
+      "pageCorner"
+    ],
+    "playing guitar": [
+      "peg",
+      "soundhole"
+    ]
+  },
+  "poses": {
+    "driving": "seated",
+    "playing keys": "standing",
+    "fishing": "seated",
+    "flying": "airborne",
+    "reading": "seated",
+    "playing guitar": "standing"
+  },
+  "held": {
+    "toad": "driving",
+    "cat": "playing keys",
+    "robot": "reading",
+    "fox": "playing guitar",
+    "owl": "fishing",
+    "rabbit": "flying"
+  },
+  "expected": {
+    "train": 15840,
+    "calibration": 1440,
+    "test_action": 3456,
+    "test_design": 5760,
+    "test_both": 1152
+  }
+}

@@ -1,0 +1,637 @@
+{
+  "captions": [
+    "a blue robot fishing beneath a cherry blossom tree at sunset",
+    "a purple fox flying beside a pine forest lake in the moonlight",
+    "a blue robot reading beside a pine forest lake at dawn",
+    "a blue fox playing guitar in a quiet harbor at sunset",
+    "a blue toad flying beside a city canal in the moonlight",
+    "a blue toad fishing beside a pine forest lake on a sunny day",
+    "a blue fox reading beneath a cherry blossom tree on a sunny day",
+    "a blue robot flying in a quiet harbor at dawn",
+    "a blue toad playing guitar beneath a cherry blossom tree on a sunny day",
+    "a blue fox fishing beside a city canal at dawn",
+    "a blue robot playing guitar beside a pine forest lake in the moonlight",
+    "a blue toad reading in a quiet harbor on a sunny day"
+  ],
+  "firstDigits": [
+    "L3BBUO",
+    "RLE3IE",
+    "3YYRR3",
+    "OBIYBI",
+    "EU6U6R",
+    "66LLYU",
+    "BEUO3L",
+    "IRREO6",
+    "YIOILY",
+    "UO36EB"
+  ],
+  "modes": {
+    "A": {
+      "byPrompt": [
+        {
+          "distinctFields": 324,
+          "expectedIidUnique": 9.675979693353826,
+          "meanSelectorCount": 9.828125,
+          "mode8": 0.43703703703703706,
+          "pixel": 0.519798900462963,
+          "silhouette": 0.5756671324704632,
+          "unique": 10
+        },
+        {
+          "distinctFields": 333,
+          "expectedIidUnique": 9.77968852282997,
+          "meanSelectorCount": 9.953125,
+          "mode8": 0.2949074074074074,
+          "pixel": 0.39897641782407406,
+          "silhouette": 0.4700692513509668,
+          "unique": 9
+        },
+        {
+          "distinctFields": 327,
+          "expectedIidUnique": 9.681590364427116,
+          "meanSelectorCount": 9.875,
+          "mode8": 0.39444444444444443,
+          "pixel": 0.4446903935185185,
+          "silhouette": 0.5078982295904316,
+          "unique": 9
+        },
+        {
+          "distinctFields": 327,
+          "expectedIidUnique": 9.80533360313192,
+          "meanSelectorCount": 9.921875,
+          "mode8": 0.3736111111111111,
+          "pixel": 0.512547019675926,
+          "silhouette": 0.5928318604506898,
+          "unique": 9
+        },
+        {
+          "distinctFields": 330,
+          "expectedIidUnique": 9.65959513057961,
+          "meanSelectorCount": 9.890625,
+          "mode8": 0.3247685185185185,
+          "pixel": 0.3959346064814815,
+          "silhouette": 0.4536021295338214,
+          "unique": 10
+        },
+        {
+          "distinctFields": 327,
+          "expectedIidUnique": 9.709670260509181,
+          "meanSelectorCount": 9.90625,
+          "mode8": 0.33194444444444443,
+          "pixel": 0.4294849537037037,
+          "silhouette": 0.5806730739960347,
+          "unique": 10
+        },
+        {
+          "distinctFields": 318,
+          "expectedIidUnique": 9.771604568373071,
+          "meanSelectorCount": 9.859375,
+          "mode8": 0.4511574074074074,
+          "pixel": 0.5242042824074075,
+          "silhouette": 0.5139849521121151,
+          "unique": 10
+        },
+        {
+          "distinctFields": 321,
+          "expectedIidUnique": 9.587945876224229,
+          "meanSelectorCount": 9.90625,
+          "mode8": 0.3472222222222222,
+          "pixel": 0.44692925347222223,
+          "silhouette": 0.5091613733287832,
+          "unique": 10
+        },
+        {
+          "distinctFields": 321,
+          "expectedIidUnique": 9.67559664686809,
+          "meanSelectorCount": 9.828125,
+          "mode8": 0.5115740740740741,
+          "pixel": 0.54541015625,
+          "silhouette": 0.6027711207942502,
+          "unique": 10
+        },
+        {
+          "distinctFields": 327,
+          "expectedIidUnique": 9.77992764771069,
+          "meanSelectorCount": 9.921875,
+          "mode8": 0.36550925925925926,
+          "pixel": 0.47852647569444445,
+          "silhouette": 0.5731500197972146,
+          "unique": 9
+        },
+        {
+          "distinctFields": 364,
+          "expectedIidUnique": 9.704583504449548,
+          "meanSelectorCount": 9.90625,
+          "mode8": 0.2986111111111111,
+          "pixel": 0.38252314814814814,
+          "silhouette": 0.5662598225065243,
+          "unique": 10
+        },
+        {
+          "distinctFields": 327,
+          "expectedIidUnique": 9.742732315784867,
+          "meanSelectorCount": 9.96875,
+          "mode8": 0.4099537037037037,
+          "pixel": 0.4672779224537037,
+          "silhouette": 0.5182664326057103,
+          "unique": 10
+        }
+      ],
+      "mean": {
+        "distinctFields": 328.8333333333333,
+        "expectedIidUnique": 9.714520677853509,
+        "meanSelectorCount": 9.897135416666666,
+        "mode8": 0.37839506172839504,
+        "pixel": 0.4621919608410494,
+        "silhouette": 0.5386946165447504,
+        "unique": 9.666666666666666
+      }
+    },
+    "F": {
+      "byPrompt": [
+        {
+          "distinctFields": 10,
+          "expectedIidUnique": 5.441183062793982,
+          "meanSelectorCount": 6.171875,
+          "mode8": 0.06412037037037037,
+          "pixel": 0.11898509837962963,
+          "silhouette": 0.2101072553871819,
+          "unique": 6
+        },
+        {
+          "distinctFields": 10,
+          "expectedIidUnique": 6.376007553526505,
+          "meanSelectorCount": 7.4375,
+          "mode8": 0.08148148148148149,
+          "pixel": 0.1400390625,
+          "silhouette": 0.15785010182811088,
+          "unique": 9
+        },
+        {
+          "distinctFields": 10,
+          "expectedIidUnique": 5.278352474385806,
+          "meanSelectorCount": 5.671875,
+          "mode8": 0.044444444444444446,
+          "pixel": 0.07507595486111111,
+          "silhouette": 0.10903260333654996,
+          "unique": 5
+        },
+        {
+          "distinctFields": 10,
+          "expectedIidUnique": 6.3543852775967276,
+          "meanSelectorCount": 7.3125,
+          "mode8": 0.047685185185185185,
+          "pixel": 0.0913990162037037,
+          "silhouette": 0.16594994323896828,
+          "unique": 8
+        },
+        {
+          "distinctFields": 10,
+          "expectedIidUnique": 5.661544513654778,
+          "meanSelectorCount": 6.625,
+          "mode8": 0.08611111111111111,
+          "pixel": 0.11990379050925926,
+          "silhouette": 0.15809051892106807,
+          "unique": 7
+        },
+        {
+          "distinctFields": 10,
+          "expectedIidUnique": 5.871437675535691,
+          "meanSelectorCount": 6.640625,
+          "mode8": 0.052314814814814814,
+          "pixel": 0.11664134837962963,
+          "silhouette": 0.18412678962944606,
+          "unique": 7
+        },
+        {
+          "distinctFields": 10,
+          "expectedIidUnique": 6.40223620033246,
+          "meanSelectorCount": 7.4375,
+          "mode8": 0.04953703703703704,
+          "pixel": 0.0935546875,
+          "silhouette": 0.1378765569383701,
+          "unique": 8
+        },
+        {
+          "distinctFields": 10,
+          "expectedIidUnique": 4.861124502114812,
+          "meanSelectorCount": 5.453125,
+          "mode8": 0.07361111111111111,
+          "pixel": 0.12075014467592593,
+          "silhouette": 0.13008286693608762,
+          "unique": 6
+        },
+        {
+          "distinctFields": 10,
+          "expectedIidUnique": 5.592676021476982,
+          "meanSelectorCount": 6.484375,
+          "mode8": 0.0412037037037037,
+          "pixel": 0.07762225115740741,
+          "silhouette": 0.13332004784274498,
+          "unique": 7
+        },
+        {
+          "distinctFields": 10,
+          "expectedIidUnique": 6.382079424527669,
+          "meanSelectorCount": 7.40625,
+          "mode8": 0.07291666666666667,
+          "pixel": 0.13213614004629629,
+          "silhouette": 0.18236451859552605,
+          "unique": 8
+        },
+        {
+          "distinctFields": 10,
+          "expectedIidUnique": 5.402471742724661,
+          "meanSelectorCount": 6.140625,
+          "mode8": 0.041435185185185186,
+          "pixel": 0.0705837673611111,
+          "silhouette": 0.11426849493240343,
+          "unique": 7
+        },
+        {
+          "distinctFields": 10,
+          "expectedIidUnique": 5.9118962215934445,
+          "meanSelectorCount": 6.484375,
+          "mode8": 0.06666666666666667,
+          "pixel": 0.07781756365740741,
+          "silhouette": 0.11402178410353436,
+          "unique": 7
+        }
+      ],
+      "mean": {
+        "distinctFields": 10.0,
+        "expectedIidUnique": 5.7946162225219595,
+        "meanSelectorCount": 6.60546875,
+        "mode8": 0.060127314814814814,
+        "pixel": 0.1028757354359568,
+        "silhouette": 0.14975762347416596,
+        "unique": 7.083333333333333
+      }
+    },
+    "H": {
+      "byPrompt": [
+        {
+          "distinctFields": 90,
+          "expectedIidUnique": 9.09197374138404,
+          "meanSelectorCount": 9.828125,
+          "mode8": 0.06898148148148148,
+          "pixel": 0.12297092013888888,
+          "silhouette": 0.20388102160518384,
+          "unique": 10
+        },
+        {
+          "distinctFields": 85,
+          "expectedIidUnique": 9.368189650220698,
+          "meanSelectorCount": 9.8125,
+          "mode8": 0.09537037037037037,
+          "pixel": 0.1492947048611111,
+          "silhouette": 0.1523622509805841,
+          "unique": 10
+        },
+        {
+          "distinctFields": 89,
+          "expectedIidUnique": 9.045886692690784,
+          "meanSelectorCount": 9.5625,
+          "mode8": 0.04652777777777778,
+          "pixel": 0.09015118634259259,
+          "silhouette": 0.12871143796800733,
+          "unique": 9
+        },
+        {
+          "distinctFields": 90,
+          "expectedIidUnique": 9.403107012153818,
+          "meanSelectorCount": 9.734375,
+          "mode8": 0.05023148148148148,
+          "pixel": 0.10499855324074074,
+          "silhouette": 0.17610879449170258,
+          "unique": 9
+        },
+        {
+          "distinctFields": 88,
+          "expectedIidUnique": 9.152893246880708,
+          "meanSelectorCount": 9.796875,
+          "mode8": 0.09814814814814815,
+          "pixel": 0.12792607060185185,
+          "silhouette": 0.15308880899391097,
+          "unique": 10
+        },
+        {
+          "distinctFields": 90,
+          "expectedIidUnique": 9.287625237498709,
+          "meanSelectorCount": 9.859375,
+          "mode8": 0.05115740740740741,
+          "pixel": 0.11879340277777778,
+          "silhouette": 0.1727424603264479,
+          "unique": 10
+        },
+        {
+          "distinctFields": 90,
+          "expectedIidUnique": 9.42313587631595,
+          "meanSelectorCount": 9.9375,
+          "mode8": 0.059722222222222225,
+          "pixel": 0.1080150462962963,
+          "silhouette": 0.1676612189350125,
+          "unique": 10
+        },
+        {
+          "distinctFields": 90,
+          "expectedIidUnique": 8.84401491976513,
+          "meanSelectorCount": 9.734375,
+          "mode8": 0.07430555555555556,
+          "pixel": 0.13322120949074073,
+          "silhouette": 0.13682254124436477,
+          "unique": 10
+        },
+        {
+          "distinctFields": 90,
+          "expectedIidUnique": 9.178076882265316,
+          "meanSelectorCount": 9.75,
+          "mode8": 0.055324074074074074,
+          "pixel": 0.08777488425925926,
+          "silhouette": 0.13671623994623916,
+          "unique": 10
+        },
+        {
+          "distinctFields": 90,
+          "expectedIidUnique": 9.41257317173228,
+          "meanSelectorCount": 9.71875,
+          "mode8": 0.0724537037037037,
+          "pixel": 0.13343460648148148,
+          "silhouette": 0.17866255178961643,
+          "unique": 9
+        },
+        {
+          "distinctFields": 90,
+          "expectedIidUnique": 9.054719329283976,
+          "meanSelectorCount": 9.828125,
+          "mode8": 0.03981481481481482,
+          "pixel": 0.07930049189814815,
+          "silhouette": 0.125879965024827,
+          "unique": 10
+        },
+        {
+          "distinctFields": 89,
+          "expectedIidUnique": 9.277632689398422,
+          "meanSelectorCount": 9.8125,
+          "mode8": 0.06736111111111111,
+          "pixel": 0.08714192708333333,
+          "silhouette": 0.11231175336847243,
+          "unique": 10
+        }
+      ],
+      "mean": {
+        "distinctFields": 89.25,
+        "expectedIidUnique": 9.211652370799152,
+        "meanSelectorCount": 9.78125,
+        "mode8": 0.06494984567901235,
+        "pixel": 0.11191858362268518,
+        "silhouette": 0.15374575372286411,
+        "unique": 9.75
+      }
+    },
+    "M": {
+      "byPrompt": [
+        {
+          "distinctFields": 2898,
+          "expectedIidUnique": 9.955657236147252,
+          "meanSelectorCount": 9.984375,
+          "mode8": 0.44004629629629627,
+          "pixel": 0.520265480324074,
+          "silhouette": 0.5759868607536449,
+          "unique": 10
+        },
+        {
+          "distinctFields": 2871,
+          "expectedIidUnique": 9.969002577104407,
+          "meanSelectorCount": 9.984375,
+          "mode8": 0.2914351851851852,
+          "pixel": 0.3982494212962963,
+          "silhouette": 0.47041071185089756,
+          "unique": 9
+        },
+        {
+          "distinctFields": 2925,
+          "expectedIidUnique": 9.960959687348758,
+          "meanSelectorCount": 9.96875,
+          "mode8": 0.4,
+          "pixel": 0.4460250289351852,
+          "silhouette": 0.5153952404545682,
+          "unique": 10
+        },
+        {
+          "distinctFields": 2943,
+          "expectedIidUnique": 9.974640794763287,
+          "meanSelectorCount": 9.984375,
+          "mode8": 0.37777777777777777,
+          "pixel": 0.5137008101851852,
+          "silhouette": 0.5919192558450144,
+          "unique": 9
+        },
+        {
+          "distinctFields": 2907,
+          "expectedIidUnique": 9.951753227476908,
+          "meanSelectorCount": 9.984375,
+          "mode8": 0.32939814814814816,
+          "pixel": 0.39574291087962965,
+          "silhouette": 0.4577448453229547,
+          "unique": 10
+        },
+        {
+          "distinctFields": 2943,
+          "expectedIidUnique": 9.964086681872175,
+          "meanSelectorCount": 10.0,
+          "mode8": 0.3298611111111111,
+          "pixel": 0.4310257523148148,
+          "silhouette": 0.5838936623842922,
+          "unique": 10
+        },
+        {
+          "distinctFields": 2862,
+          "expectedIidUnique": 9.970241030703885,
+          "meanSelectorCount": 9.984375,
+          "mode8": 0.4446759259259259,
+          "pixel": 0.5254376446759259,
+          "silhouette": 0.518553602319767,
+          "unique": 10
+        },
+        {
+          "distinctFields": 2889,
+          "expectedIidUnique": 9.946100868352346,
+          "meanSelectorCount": 9.984375,
+          "mode8": 0.3449074074074074,
+          "pixel": 0.4484592013888889,
+          "silhouette": 0.5132089654064667,
+          "unique": 10
+        },
+        {
+          "distinctFields": 2889,
+          "expectedIidUnique": 9.95778709004912,
+          "meanSelectorCount": 10.0,
+          "mode8": 0.5120370370370371,
+          "pixel": 0.5459743923611111,
+          "silhouette": 0.6046532636486752,
+          "unique": 10
+        },
+        {
+          "distinctFields": 2943,
+          "expectedIidUnique": 9.971918368178091,
+          "meanSelectorCount": 9.96875,
+          "mode8": 0.37175925925925923,
+          "pixel": 0.48028428819444446,
+          "silhouette": 0.5703138195771223,
+          "unique": 10
+        },
+        {
+          "distinctFields": 3256,
+          "expectedIidUnique": 9.961446506154559,
+          "meanSelectorCount": 9.96875,
+          "mode8": 0.3020833333333333,
+          "pixel": 0.38348524305555554,
+          "silhouette": 0.5757946663398783,
+          "unique": 10
+        },
+        {
+          "distinctFields": 2922,
+          "expectedIidUnique": 9.966399747590643,
+          "meanSelectorCount": 10.0,
+          "mode8": 0.40300925925925923,
+          "pixel": 0.46858362268518516,
+          "silhouette": 0.5150839453769196,
+          "unique": 10
+        }
+      ],
+      "mean": {
+        "distinctFields": 2937.3333333333335,
+        "expectedIidUnique": 9.96249948464512,
+        "meanSelectorCount": 9.984375,
+        "mode8": 0.37891589506172835,
+        "pixel": 0.46310281635802464,
+        "silhouette": 0.5410799032733501,
+        "unique": 9.833333333333334
+      }
+    },
+    "legacyFixed": {
+      "byPrompt": [
+        {
+          "distinctFields": 10,
+          "expectedIidUnique": 6.513215598999999,
+          "meanSelectorCount": 10.0,
+          "mode8": 0.07106481481481482,
+          "pixel": 0.1281937210648148,
+          "silhouette": 0.21798323321334578,
+          "unique": 10
+        },
+        {
+          "distinctFields": 10,
+          "expectedIidUnique": 6.513215598999999,
+          "meanSelectorCount": 10.0,
+          "mode8": 0.08055555555555556,
+          "pixel": 0.13853804976851852,
+          "silhouette": 0.16178737036181667,
+          "unique": 10
+        },
+        {
+          "distinctFields": 10,
+          "expectedIidUnique": 6.513215598999999,
+          "meanSelectorCount": 10.0,
+          "mode8": 0.05555555555555555,
+          "pixel": 0.09200303819444444,
+          "silhouette": 0.14178219788480673,
+          "unique": 10
+        },
+        {
+          "distinctFields": 10,
+          "expectedIidUnique": 6.513215598999999,
+          "meanSelectorCount": 10.0,
+          "mode8": 0.049074074074074076,
+          "pixel": 0.09381510416666666,
+          "silhouette": 0.17997094506898625,
+          "unique": 10
+        },
+        {
+          "distinctFields": 10,
+          "expectedIidUnique": 6.513215598999999,
+          "meanSelectorCount": 10.0,
+          "mode8": 0.09027777777777778,
+          "pixel": 0.12582103587962962,
+          "silhouette": 0.1675042480612663,
+          "unique": 10
+        },
+        {
+          "distinctFields": 10,
+          "expectedIidUnique": 6.513215598999999,
+          "meanSelectorCount": 10.0,
+          "mode8": 0.05023148148148148,
+          "pixel": 0.12047164351851852,
+          "silhouette": 0.19762629495729966,
+          "unique": 10
+        },
+        {
+          "distinctFields": 10,
+          "expectedIidUnique": 6.513215598999999,
+          "meanSelectorCount": 10.0,
+          "mode8": 0.050694444444444445,
+          "pixel": 0.09639756944444444,
+          "silhouette": 0.1459184436953913,
+          "unique": 10
+        },
+        {
+          "distinctFields": 10,
+          "expectedIidUnique": 6.513215598999999,
+          "meanSelectorCount": 10.0,
+          "mode8": 0.10231481481481482,
+          "pixel": 0.14506293402777778,
+          "silhouette": 0.17124423784764908,
+          "unique": 10
+        },
+        {
+          "distinctFields": 10,
+          "expectedIidUnique": 6.513215598999999,
+          "meanSelectorCount": 10.0,
+          "mode8": 0.04236111111111111,
+          "pixel": 0.08003472222222222,
+          "silhouette": 0.13891015775993942,
+          "unique": 10
+        },
+        {
+          "distinctFields": 10,
+          "expectedIidUnique": 6.513215598999999,
+          "meanSelectorCount": 10.0,
+          "mode8": 0.07314814814814814,
+          "pixel": 0.13619068287037037,
+          "silhouette": 0.19287677436197193,
+          "unique": 10
+        },
+        {
+          "distinctFields": 10,
+          "expectedIidUnique": 6.513215598999999,
+          "meanSelectorCount": 10.0,
+          "mode8": 0.050694444444444445,
+          "pixel": 0.0804832175925926,
+          "silhouette": 0.13861800817932168,
+          "unique": 10
+        },
+        {
+          "distinctFields": 10,
+          "expectedIidUnique": 6.513215598999999,
+          "meanSelectorCount": 10.0,
+          "mode8": 0.06550925925925925,
+          "pixel": 0.08138744212962963,
+          "silhouette": 0.11122837583882961,
+          "unique": 10
+        }
+      ],
+      "mean": {
+        "distinctFields": 10.0,
+        "expectedIidUnique": 6.513215598999999,
+        "meanSelectorCount": 10.0,
+        "mode8": 0.06512345679012345,
+        "pixel": 0.10986659673996914,
+        "silhouette": 0.16378752393588536,
+        "unique": 10.0
+      }
+    }
+  },
+  "panels": 64,
+  "seed": 12031
+}

@@ -1,0 +1,29 @@
+{
+  "sourceIdx": "5b8e3f7af419a022d8752b2bac8c1e6b9f40b79727ff9e7f1226d9f1b0edc926",
+  "examples": 560,
+  "folds": 20,
+  "selector": 571,
+  "meanMs": 20.84763875000135,
+  "coverageThresholds": [
+    0.5,
+    0.8,
+    0.9,
+    0.95,
+    0.975,
+    0.99,
+    1.0
+  ],
+  "hashes": {
+    "parts.py": "4e23e2f0b7125713700c6582bee11e69ffd7d431966a203771459079562b1b56",
+    "forecast.py": "ccecf9e64e9c9e3d96f5e027c78818f167098389edd33736d1f59c9f658cd0ac",
+    "extract.py": "a467439a5325f21449b5b7000a9c3215db6040294235f1f7213db11dd874bf4b",
+    "selector.npz": "1f23c7a0ae17801f1c85ac487e83d48ca6c09ec3289c5fa33a94cb146960e4e2",
+    "trainonly/train.json": "40f9647f6047187f5479f62699a627fe2f3de3fb669478168717014bacd550cf",
+    "trainonly/idx.npy": "74194267a07967574136e50eb8bea703f8fee07372955db69c40c39a607d451e",
+    "trainonly/parts.npy": "00deb70535e309643fbb40a011d8c17cbca5fe4c95a8a31dbbd4facb18a3f0ee",
+    "predictions/inputs.json": "360eb851120bd844e4d49e1635e421bf1ab83f91b9ef4ea50cb5bab97b9d25d7",
+    "predictions/pred.npy": "be27ae48c8fdf557296f03d8be41d963be414b4ba51c7c1c36b6d3bf945476c0",
+    "predictions/fixed.npy": "74fd1a1d00adf82abd55d4de693b72761fcaf87196eca24c6e7c8a4abe1ede8e",
+    "predictions/confidence.npy": "a4d376d9a1f2b66e1a24eb5d8b24efc3a37dd140f1ee55709e261f4699275eb5"
+  }
+}

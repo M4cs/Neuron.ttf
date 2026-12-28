@@ -1,0 +1,11 @@
+__pycache__/
+*.ttf
+*.woff2
+*.html
+release/
+*/decoder.u8
+*/codec.json
+*/tree.json
+*/Latent.json
+*/Selector.json
+*/WordNet-LICENSE.txt

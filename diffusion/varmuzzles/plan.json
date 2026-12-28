@@ -1,0 +1,569 @@
+{
+  "name": "Varmuzzles",
+  "version": 1,
+  "size": [
+    192,
+    128
+  ],
+  "scale": 2,
+  "face": [
+    48,
+    24
+  ],
+  "neck": [
+    48,
+    33
+  ],
+  "radius": 11,
+  "facing": "left",
+  "clear": 16,
+  "palette": [
+    [
+      23,
+      20,
+      38
+    ],
+    [
+      56,
+      50,
+      81
+    ],
+    [
+      116,
+      73,
+      151
+    ],
+    [
+      187,
+      131,
+      217
+    ],
+    [
+      119,
+      56,
+      70
+    ],
+    [
+      222,
+      87,
+      72
+    ],
+    [
+      255,
+      150,
+      84
+    ],
+    [
+      255,
+      210,
+      119
+    ],
+    [
+      255,
+      241,
+      201
+    ],
+    [
+      23,
+      75,
+      99
+    ],
+    [
+      37,
+      138,
+      150
+    ],
+    [
+      99,
+      206,
+      191
+    ],
+    [
+      182,
+      231,
+      219
+    ],
+    [
+      82,
+      132,
+      78
+    ],
+    [
+      178,
+      207,
+      95
+    ],
+    [
+      250,
+      148,
+      171
+    ]
+  ],
+  "groups": [
+    {
+      "noun": "cow",
+      "legacyId": 81,
+      "sourceId": 109,
+      "furDesign": "bear",
+      "layouts": [
+        {
+          "name": "Holstein calf",
+          "furColor": "white",
+          "source": "varmuzzles/cow/0",
+          "split": "train"
+        },
+        {
+          "name": "Chestnut longhorn",
+          "furColor": "brown",
+          "source": "varmuzzles/cow/1",
+          "split": "train"
+        },
+        {
+          "name": "Highland fringe",
+          "furColor": "golden",
+          "source": "varmuzzles/cow/2",
+          "split": "train"
+        },
+        {
+          "name": "Night dairy",
+          "furColor": "black",
+          "source": "varmuzzles/cow/3",
+          "split": "test_design"
+        }
+      ]
+    },
+    {
+      "noun": "tiger",
+      "legacyId": 178,
+      "sourceId": 219,
+      "furDesign": "cat",
+      "layouts": [
+        {
+          "name": "River stripes",
+          "furColor": "golden",
+          "source": "varmuzzles/tiger/0",
+          "split": "train"
+        },
+        {
+          "name": "Snow tiger",
+          "furColor": "white",
+          "source": "varmuzzles/tiger/1",
+          "split": "train"
+        },
+        {
+          "name": "Copper cheek",
+          "furColor": "red",
+          "source": "varmuzzles/tiger/2",
+          "split": "train"
+        },
+        {
+          "name": "Crowned amber",
+          "furColor": "golden",
+          "source": "varmuzzles/tiger/3",
+          "split": "test_design"
+        }
+      ]
+    },
+    {
+      "noun": "dog",
+      "legacyId": 87,
+      "sourceId": 116,
+      "furDesign": "dog",
+      "layouts": [
+        {
+          "name": "Floppy hound",
+          "furColor": "brown",
+          "source": "varmuzzles/dog/0",
+          "split": "train"
+        },
+        {
+          "name": "Sunny retriever",
+          "furColor": "golden",
+          "source": "varmuzzles/dog/1",
+          "split": "train"
+        },
+        {
+          "name": "Prick ear shepherd",
+          "furColor": "black",
+          "source": "varmuzzles/dog/2",
+          "split": "train"
+        },
+        {
+          "name": "Cloud terrier",
+          "furColor": "white",
+          "source": "varmuzzles/dog/3",
+          "split": "test_design"
+        }
+      ]
+    },
+    {
+      "noun": "elephant",
+      "legacyId": 94,
+      "sourceId": 125,
+      "furDesign": "bear",
+      "layouts": [
+        {
+          "name": "Acacia calf",
+          "furColor": "silver",
+          "source": "varmuzzles/elephant/0",
+          "split": "train"
+        },
+        {
+          "name": "Spring tusk",
+          "furColor": "blue",
+          "source": "varmuzzles/elephant/1",
+          "split": "train"
+        },
+        {
+          "name": "Violet lotus",
+          "furColor": "purple",
+          "source": "varmuzzles/elephant/2",
+          "split": "train"
+        },
+        {
+          "name": "Old trail",
+          "furColor": "silver",
+          "source": "varmuzzles/elephant/3",
+          "split": "test_design"
+        }
+      ]
+    },
+    {
+      "noun": "giraffe",
+      "legacyId": 106,
+      "sourceId": 138,
+      "furDesign": "dog",
+      "layouts": [
+        {
+          "name": "Saffron mosaic",
+          "furColor": "golden",
+          "source": "varmuzzles/giraffe/0",
+          "split": "train"
+        },
+        {
+          "name": "Russet crown",
+          "furColor": "brown",
+          "source": "varmuzzles/giraffe/1",
+          "split": "train"
+        },
+        {
+          "name": "Honey spots",
+          "furColor": "golden",
+          "source": "varmuzzles/giraffe/2",
+          "split": "train"
+        },
+        {
+          "name": "Ivory thorn",
+          "furColor": "white",
+          "source": "varmuzzles/giraffe/3",
+          "split": "test_design"
+        }
+      ]
+    },
+    {
+      "noun": "horse",
+      "legacyId": 118,
+      "sourceId": 150,
+      "furDesign": "dog",
+      "layouts": [
+        {
+          "name": "Chestnut blaze",
+          "furColor": "brown",
+          "source": "varmuzzles/horse/0",
+          "split": "train"
+        },
+        {
+          "name": "Moon mane",
+          "furColor": "white",
+          "source": "varmuzzles/horse/1",
+          "split": "train"
+        },
+        {
+          "name": "Midnight runner",
+          "furColor": "black",
+          "source": "varmuzzles/horse/2",
+          "split": "train"
+        },
+        {
+          "name": "Sun flax",
+          "furColor": "golden",
+          "source": "varmuzzles/horse/3",
+          "split": "test_design"
+        }
+      ]
+    },
+    {
+      "noun": "deer",
+      "legacyId": 85,
+      "sourceId": 114,
+      "furDesign": "dog",
+      "layouts": [
+        {
+          "name": "Forked antlers",
+          "furColor": "brown",
+          "source": "varmuzzles/deer/0",
+          "split": "train"
+        },
+        {
+          "name": "Spotted fawn",
+          "furColor": "golden",
+          "source": "varmuzzles/deer/1",
+          "split": "train"
+        },
+        {
+          "name": "Winter stag",
+          "furColor": "silver",
+          "source": "varmuzzles/deer/2",
+          "split": "train"
+        },
+        {
+          "name": "Red hind",
+          "furColor": "brown",
+          "source": "varmuzzles/deer/3",
+          "split": "test_design"
+        }
+      ]
+    },
+    {
+      "noun": "ewe",
+      "legacyId": 97,
+      "sourceId": 128,
+      "furDesign": "bear",
+      "layouts": [
+        {
+          "name": "Daisy fleece",
+          "furColor": "white",
+          "source": "varmuzzles/ewe/0",
+          "split": "train"
+        },
+        {
+          "name": "Charcoal wool",
+          "furColor": "black",
+          "source": "varmuzzles/ewe/1",
+          "split": "train"
+        },
+        {
+          "name": "Butter curls",
+          "furColor": "golden",
+          "source": "varmuzzles/ewe/2",
+          "split": "train"
+        },
+        {
+          "name": "Spiral locks",
+          "furColor": "white",
+          "source": "varmuzzles/ewe/3",
+          "split": "test_design"
+        }
+      ]
+    },
+    {
+      "noun": "pig",
+      "legacyId": 149,
+      "sourceId": 185,
+      "furDesign": "bear",
+      "layouts": [
+        {
+          "name": "Rose snout",
+          "furColor": "pink",
+          "source": "varmuzzles/pig/0",
+          "split": "train"
+        },
+        {
+          "name": "Forest boar",
+          "furColor": "brown",
+          "source": "varmuzzles/pig/1",
+          "split": "train"
+        },
+        {
+          "name": "Patch piglet",
+          "furColor": "white",
+          "source": "varmuzzles/pig/2",
+          "split": "train"
+        },
+        {
+          "name": "Truffle",
+          "furColor": "black",
+          "source": "varmuzzles/pig/3",
+          "split": "test_design"
+        }
+      ]
+    },
+    {
+      "noun": "goat",
+      "legacyId": 107,
+      "sourceId": 139,
+      "furDesign": "dog",
+      "layouts": [
+        {
+          "name": "Hill beard",
+          "furColor": "white",
+          "source": "varmuzzles/goat/0",
+          "split": "train"
+        },
+        {
+          "name": "Chestnut kid",
+          "furColor": "brown",
+          "source": "varmuzzles/goat/1",
+          "split": "train"
+        },
+        {
+          "name": "Alpine blaze",
+          "furColor": "black",
+          "source": "varmuzzles/goat/2",
+          "split": "train"
+        },
+        {
+          "name": "Prairie horns",
+          "furColor": "golden",
+          "source": "varmuzzles/goat/3",
+          "split": "test_design"
+        }
+      ]
+    },
+    {
+      "noun": "mouse",
+      "legacyId": 136,
+      "sourceId": 170,
+      "furDesign": "cat",
+      "layouts": [
+        {
+          "name": "Thimble",
+          "furColor": "silver",
+          "source": "varmuzzles/mouse/0",
+          "split": "train"
+        },
+        {
+          "name": "Acorn",
+          "furColor": "brown",
+          "source": "varmuzzles/mouse/1",
+          "split": "train"
+        },
+        {
+          "name": "Snow drop",
+          "furColor": "white",
+          "source": "varmuzzles/mouse/2",
+          "split": "train"
+        },
+        {
+          "name": "Meadow seed",
+          "furColor": "golden",
+          "source": "varmuzzles/mouse/3",
+          "split": "test_design"
+        }
+      ]
+    },
+    {
+      "noun": "monkey",
+      "legacyId": 133,
+      "sourceId": 166,
+      "furDesign": "cat",
+      "layouts": [
+        {
+          "name": "Little capuchin",
+          "furColor": "brown",
+          "source": "varmuzzles/monkey/0",
+          "split": "train"
+        },
+        {
+          "name": "Squirrel monkey",
+          "furColor": "golden",
+          "source": "varmuzzles/monkey/1",
+          "split": "train"
+        },
+        {
+          "name": "White brow",
+          "furColor": "black",
+          "source": "varmuzzles/monkey/2",
+          "split": "train"
+        },
+        {
+          "name": "Red macaque",
+          "furColor": "red",
+          "source": "varmuzzles/monkey/3",
+          "split": "test_design"
+        }
+      ]
+    },
+    {
+      "noun": "zebra",
+      "legacyId": 190,
+      "sourceId": 234,
+      "furDesign": "dog",
+      "layouts": [
+        {
+          "name": "Savanna bands",
+          "furColor": "white",
+          "source": "varmuzzles/zebra/0",
+          "split": "train"
+        },
+        {
+          "name": "Slate mane",
+          "furColor": "silver",
+          "source": "varmuzzles/zebra/1",
+          "split": "train"
+        },
+        {
+          "name": "Pinstripe foal",
+          "furColor": "white",
+          "source": "varmuzzles/zebra/2",
+          "split": "train"
+        },
+        {
+          "name": "Dusk stripes",
+          "furColor": "black",
+          "source": "varmuzzles/zebra/3",
+          "split": "test_design"
+        }
+      ]
+    },
+    {
+      "noun": "rhinoceros",
+      "legacyId": 156,
+      "sourceId": 196,
+      "furDesign": "bear",
+      "layouts": [
+        {
+          "name": "Granite horn",
+          "furColor": "silver",
+          "source": "varmuzzles/rhinoceros/0",
+          "split": "train"
+        },
+        {
+          "name": "River calf",
+          "furColor": "blue",
+          "source": "varmuzzles/rhinoceros/1",
+          "split": "train"
+        },
+        {
+          "name": "Clay ridge",
+          "furColor": "brown",
+          "source": "varmuzzles/rhinoceros/2",
+          "split": "train"
+        },
+        {
+          "name": "Stone shield",
+          "furColor": "silver",
+          "source": "varmuzzles/rhinoceros/3",
+          "split": "test_design"
+        }
+      ]
+    }
+  ],
+  "parts": [
+    "clear",
+    "outline",
+    "neck",
+    "ear",
+    "horn",
+    "head",
+    "coat",
+    "mane",
+    "muzzle",
+    "nose",
+    "eye",
+    "brow",
+    "whisker",
+    "tooth",
+    "mouth"
+  ]
+}

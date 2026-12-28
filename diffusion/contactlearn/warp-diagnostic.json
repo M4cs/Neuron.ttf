@@ -1,0 +1,931 @@
+{
+  "frozen_warp": "6ed577a63c999876e64dfe66ed2f849d86e3bb86cfb9064b33f82ed416fb8085",
+  "summary": {
+    "working": {
+      "iou": 0.6613535934254616,
+      "fixed_mount": {
+        "rmse": 4.838598664596707,
+        "outer_grip_distance": 7.827854489599642,
+        "seat_height_mae": 2.25
+      },
+      "own_pose": {
+        "rmse": 3.66582869212406,
+        "outer_grip_distance": 5.575307468587617,
+        "seat_height_mae": 2.5
+      },
+      "mapped_contacts": {
+        "rmse": 4.838598664596707,
+        "outer_grip_distance": 7.827854489599642,
+        "seat_height_mae": 2.25
+      }
+    },
+    "affine": {
+      "iou": 0.7407335175132268,
+      "fixed_mount": {
+        "rmse": 4.772121975405506,
+        "outer_grip_distance": 5.311989625364033,
+        "seat_height_mae": 4.25
+      },
+      "own_pose": {
+        "rmse": 3.9011707644415328,
+        "outer_grip_distance": 2.8556973557235317,
+        "seat_height_mae": 4.0
+      },
+      "mapped_contacts": {
+        "rmse": 4.772121975405506,
+        "outer_grip_distance": 5.311989625364033,
+        "seat_height_mae": 4.25
+      }
+    },
+    "learned": {
+      "iou": 0.8360750247261772,
+      "fixed_mount": {
+        "rmse": 2.5595861934073407,
+        "outer_grip_distance": 3.6695386252333044,
+        "seat_height_mae": 1.75
+      },
+      "own_pose": {
+        "rmse": 1.874824436225074,
+        "outer_grip_distance": 2.1440169943749474,
+        "seat_height_mae": 2.0
+      },
+      "mapped_contacts": {
+        "rmse": 2.5595861934073407,
+        "outer_grip_distance": 3.6695386252333044,
+        "seat_height_mae": 1.75
+      }
+    },
+    "working-transform": {
+      "iou": 0.7177374319069729,
+      "fixed_mount": {
+        "rmse": 1.8963637231212713,
+        "outer_grip_distance": 2.141307718895093,
+        "seat_height_mae": 2.0
+      },
+      "own_pose": {
+        "rmse": 2.4391682325470434,
+        "outer_grip_distance": 2.518603075376949,
+        "seat_height_mae": 2.25
+      },
+      "mapped_contacts": {
+        "rmse": 1.452481687257578,
+        "outer_grip_distance": 1.9993297593567765,
+        "seat_height_mae": 1.2244237042476485
+      }
+    },
+    "working-quantized": {
+      "iou": 0.7071388923651609,
+      "fixed_mount": {
+        "rmse": 2.683971628706925,
+        "outer_grip_distance": 3.4505984259583564,
+        "seat_height_mae": 1.75
+      },
+      "own_pose": {
+        "rmse": 2.4686298493968946,
+        "outer_grip_distance": 2.7509120080374174,
+        "seat_height_mae": 2.0
+      },
+      "mapped_contacts": {
+        "rmse": 2.5509782344895364,
+        "outer_grip_distance": 3.3985548794671736,
+        "seat_height_mae": 1.7051357130584144
+      }
+    },
+    "standing-transform": {
+      "iou": 0.8029182316806804,
+      "fixed_mount": {
+        "rmse": 1.8206632897971042,
+        "outer_grip_distance": 2.2764491453103997,
+        "seat_height_mae": 1.75
+      },
+      "own_pose": {
+        "rmse": 1.4773173886022823,
+        "outer_grip_distance": 1.7707777031838137,
+        "seat_height_mae": 1.5
+      },
+      "mapped_contacts": {
+        "rmse": 1.755470160783589,
+        "outer_grip_distance": 2.197782074404097,
+        "seat_height_mae": 1.546002018177429
+      }
+    },
+    "standing-quantized": {
+      "iou": 0.801040915445312,
+      "fixed_mount": {
+        "rmse": 2.2689530951846817,
+        "outer_grip_distance": 3.4437131395087057,
+        "seat_height_mae": 1.75
+      },
+      "own_pose": {
+        "rmse": 2.3568976784465354,
+        "outer_grip_distance": 2.9459423252425636,
+        "seat_height_mae": 1.5
+      },
+      "mapped_contacts": {
+        "rmse": 2.2454864957540877,
+        "outer_grip_distance": 3.4083606901101824,
+        "seat_height_mae": 1.7033805584192407
+      }
+    }
+  },
+  "measurements": {
+    "working": {
+      "bear": {
+        "probes": [
+          18.5,
+          38.5,
+          70.5
+        ],
+        "target": [
+          13.5,
+          39.5,
+          71.5
+        ],
+        "iou": 0.6758195572989633,
+        "fixed_mount": {
+          "rmse": 5.277923974583328,
+          "outer_grip_distance": 8.920170651083108,
+          "seat_height_mae": 2.0
+        },
+        "own_pose": {
+          "rmse": 3.0,
+          "outer_grip_distance": 5.0990195135927845,
+          "seat_height_mae": 1.0
+        },
+        "mapped_contacts": {
+          "rmse": 5.277923974583328,
+          "outer_grip_distance": 8.920170651083108,
+          "seat_height_mae": 2.0
+        }
+      },
+      "panda": {
+        "probes": [
+          17.5,
+          38.5,
+          70.5
+        ],
+        "target": [
+          13.14,
+          37.5,
+          71.5
+        ],
+        "iou": 0.6789709172259508,
+        "fixed_mount": {
+          "rmse": 4.71649980073893,
+          "outer_grip_distance": 7.920613051469633,
+          "seat_height_mae": 2.0
+        },
+        "own_pose": {
+          "rmse": 2.6463559851236944,
+          "outer_grip_distance": 4.473209138862165,
+          "seat_height_mae": 1.0
+        },
+        "mapped_contacts": {
+          "rmse": 4.71649980073893,
+          "outer_grip_distance": 7.920613051469633,
+          "seat_height_mae": 2.0
+        }
+      },
+      "pig": {
+        "probes": [
+          17.5,
+          39.0,
+          73.5
+        ],
+        "target": [
+          11.5,
+          38.5,
+          69.5
+        ],
+        "iou": 0.6245410036719706,
+        "fixed_mount": {
+          "rmse": 5.407898886847864,
+          "outer_grip_distance": 7.920613051469633,
+          "seat_height_mae": 5.0
+        },
+        "own_pose": {
+          "rmse": 4.173328008516305,
+          "outer_grip_distance": 6.020797289396148,
+          "seat_height_mae": 4.0
+        },
+        "mapped_contacts": {
+          "rmse": 5.407898886847864,
+          "outer_grip_distance": 7.920613051469633,
+          "seat_height_mae": 5.0
+        }
+      },
+      "toad": {
+        "probes": [
+          13.5,
+          33.5,
+          68.5
+        ],
+        "target": [
+          7.5,
+          36.5,
+          64.5
+        ],
+        "iou": 0.666082895504962,
+        "fixed_mount": {
+          "rmse": 3.7816565055443525,
+          "outer_grip_distance": 6.550021204376194,
+          "seat_height_mae": 0.0
+        },
+        "own_pose": {
+          "rmse": 4.509249752822894,
+          "outer_grip_distance": 6.708203932499369,
+          "seat_height_mae": 4.0
+        },
+        "mapped_contacts": {
+          "rmse": 3.7816565055443525,
+          "outer_grip_distance": 6.550021204376194,
+          "seat_height_mae": 0.0
+        }
+      }
+    },
+    "affine": {
+      "bear": {
+        "probes": [
+          14.5,
+          37.5,
+          70.5
+        ],
+        "target": [
+          13.5,
+          39.5,
+          71.5
+        ],
+        "iou": 0.7514154758695066,
+        "fixed_mount": {
+          "rmse": 3.148338774185052,
+          "outer_grip_distance": 5.073077085074807,
+          "seat_height_mae": 2.0
+        },
+        "own_pose": {
+          "rmse": 1.4142135623730951,
+          "outer_grip_distance": 2.23606797749979,
+          "seat_height_mae": 1.0
+        },
+        "mapped_contacts": {
+          "rmse": 3.148338774185052,
+          "outer_grip_distance": 5.073077085074807,
+          "seat_height_mae": 2.0
+        }
+      },
+      "panda": {
+        "probes": [
+          13.5,
+          37.0,
+          71.5
+        ],
+        "target": [
+          13.14,
+          37.5,
+          71.5
+        ],
+        "iou": 0.7759562841530054,
+        "fixed_mount": {
+          "rmse": 3.022293708304879,
+          "outer_grip_distance": 4.289845892077916,
+          "seat_height_mae": 3.0
+        },
+        "own_pose": {
+          "rmse": 0.3557152419187758,
+          "outer_grip_distance": 0.6161168720299742,
+          "seat_height_mae": 0.0
+        },
+        "mapped_contacts": {
+          "rmse": 3.022293708304879,
+          "outer_grip_distance": 4.289845892077916,
+          "seat_height_mae": 3.0
+        }
+      },
+      "pig": {
+        "probes": [
+          14.5,
+          37.5,
+          80.5
+        ],
+        "target": [
+          11.5,
+          38.5,
+          69.5
+        ],
+        "iou": 0.7440729483282674,
+        "fixed_mount": {
+          "rmse": 7.521881659777938,
+          "outer_grip_distance": 5.073077085074807,
+          "seat_height_mae": 12.0
+        },
+        "own_pose": {
+          "rmse": 6.60807586719967,
+          "outer_grip_distance": 3.1622776601683795,
+          "seat_height_mae": 11.0
+        },
+        "mapped_contacts": {
+          "rmse": 7.521881659777938,
+          "outer_grip_distance": 5.073077085074807,
+          "seat_height_mae": 12.0
+        }
+      },
+      "toad": {
+        "probes": [
+          10.5,
+          32.0,
+          68.5
+        ],
+        "target": [
+          7.5,
+          36.5,
+          64.5
+        ],
+        "iou": 0.6914893617021277,
+        "fixed_mount": {
+          "rmse": 3.932886038597177,
+          "outer_grip_distance": 6.811958439228603,
+          "seat_height_mae": 0.0
+        },
+        "own_pose": {
+          "rmse": 3.8837267325770144,
+          "outer_grip_distance": 5.408326913195984,
+          "seat_height_mae": 4.0
+        },
+        "mapped_contacts": {
+          "rmse": 3.932886038597177,
+          "outer_grip_distance": 6.811958439228603,
+          "seat_height_mae": 0.0
+        }
+      }
+    },
+    "learned": {
+      "bear": {
+        "probes": [
+          12.5,
+          37.5,
+          70.5
+        ],
+        "target": [
+          13.5,
+          39.5,
+          71.5
+        ],
+        "iou": 0.8505096262740657,
+        "fixed_mount": {
+          "rmse": 2.165598027061997,
+          "outer_grip_distance": 3.1732387941099613,
+          "seat_height_mae": 2.0
+        },
+        "own_pose": {
+          "rmse": 1.4142135623730951,
+          "outer_grip_distance": 2.23606797749979,
+          "seat_height_mae": 1.0
+        },
+        "mapped_contacts": {
+          "rmse": 2.165598027061997,
+          "outer_grip_distance": 3.1732387941099613,
+          "seat_height_mae": 2.0
+        }
+      },
+      "panda": {
+        "probes": [
+          11.5,
+          37.5,
+          69.5
+        ],
+        "target": [
+          13.14,
+          37.5,
+          71.5
+        ],
+        "iou": 0.8861671469740634,
+        "fixed_mount": {
+          "rmse": 1.4417710302623308,
+          "outer_grip_distance": 2.2882550362909964,
+          "seat_height_mae": 1.0
+        },
+        "own_pose": {
+          "rmse": 1.4932738083374621,
+          "outer_grip_distance": 1.6400000000000006,
+          "seat_height_mae": 2.0
+        },
+        "mapped_contacts": {
+          "rmse": 1.4417710302623308,
+          "outer_grip_distance": 2.2882550362909964,
+          "seat_height_mae": 1.0
+        }
+      },
+      "pig": {
+        "probes": [
+          12.2,
+          38.5,
+          66.5
+        ],
+        "target": [
+          11.5,
+          38.5,
+          69.5
+        ],
+        "iou": 0.8663916217073945,
+        "fixed_mount": {
+          "rmse": 1.9069560774914243,
+          "outer_grip_distance": 2.6285822118481357,
+          "seat_height_mae": 2.0
+        },
+        "own_pose": {
+          "rmse": 1.7785762095938797,
+          "outer_grip_distance": 0.6999999999999993,
+          "seat_height_mae": 3.0
+        },
+        "mapped_contacts": {
+          "rmse": 1.9069560774914243,
+          "outer_grip_distance": 2.6285822118481357,
+          "seat_height_mae": 2.0
+        }
+      },
+      "toad": {
+        "probes": [
+          7.5,
+          32.5,
+          66.5
+        ],
+        "target": [
+          7.5,
+          36.5,
+          64.5
+        ],
+        "iou": 0.7412317039491854,
+        "fixed_mount": {
+          "rmse": 3.9750378521375023,
+          "outer_grip_distance": 6.588078458684124,
+          "seat_height_mae": 2.0
+        },
+        "own_pose": {
+          "rmse": 2.581988897471611,
+          "outer_grip_distance": 4.0,
+          "seat_height_mae": 2.0
+        },
+        "mapped_contacts": {
+          "rmse": 3.9750378521375023,
+          "outer_grip_distance": 6.588078458684124,
+          "seat_height_mae": 2.0
+        }
+      }
+    },
+    "working-transform": {
+      "bear": {
+        "probes": [
+          10.43,
+          41.5,
+          72.5
+        ],
+        "target": [
+          13.5,
+          39.5,
+          71.5
+        ],
+        "iou": 0.6471762692527097,
+        "fixed_mount": {
+          "rmse": 2.8448400332557915,
+          "outer_grip_distance": 2.8773850010807456,
+          "seat_height_mae": 4.0
+        },
+        "own_pose": {
+          "rmse": 2.192783619055925,
+          "outer_grip_distance": 3.6640005458514877,
+          "seat_height_mae": 1.0
+        },
+        "mapped_contacts": {
+          "rmse": 1.8341874146156392,
+          "outer_grip_distance": 2.6029122865887255,
+          "seat_height_mae": 1.8214219840906338
+        }
+      },
+      "panda": {
+        "probes": [
+          10.5,
+          40.5,
+          70.5
+        ],
+        "target": [
+          13.14,
+          37.5,
+          71.5
+        ],
+        "iou": 0.7245404143565801,
+        "fixed_mount": {
+          "rmse": 1.6230401286657268,
+          "outer_grip_distance": 1.9755449318549494,
+          "seat_height_mae": 2.0
+        },
+        "own_pose": {
+          "rmse": 2.3783467647366594,
+          "outer_grip_distance": 3.9961981932832114,
+          "seat_height_mae": 1.0
+        },
+        "mapped_contacts": {
+          "rmse": 1.2164301967271658,
+          "outer_grip_distance": 1.9278223180574523,
+          "seat_height_mae": 0.8500637508614659
+        }
+      },
+      "pig": {
+        "probes": [
+          11.5,
+          39.5,
+          68.5
+        ],
+        "target": [
+          11.5,
+          38.5,
+          69.5
+        ],
+        "iou": 0.7806431072906718,
+        "fixed_mount": {
+          "rmse": 1.1882916464559685,
+          "outer_grip_distance": 2.058181505871411,
+          "seat_height_mae": 0.0
+        },
+        "own_pose": {
+          "rmse": 0.816496580927726,
+          "outer_grip_distance": 1.0,
+          "seat_height_mae": 1.0
+        },
+        "mapped_contacts": {
+          "rmse": 1.7194424048044243,
+          "outer_grip_distance": 2.086385933016388,
+          "seat_height_mae": 2.125191824007942
+        }
+      },
+      "toad": {
+        "probes": [
+          8.5,
+          37.5,
+          70.5
+        ],
+        "target": [
+          7.5,
+          36.5,
+          64.5
+        ],
+        "iou": 0.7185899367279301,
+        "fixed_mount": {
+          "rmse": 1.4984559954734642,
+          "outer_grip_distance": 1.6541194367732677,
+          "seat_height_mae": 2.0
+        },
+        "own_pose": {
+          "rmse": 3.559026084010437,
+          "outer_grip_distance": 1.4142135623730951,
+          "seat_height_mae": 6.0
+        },
+        "mapped_contacts": {
+          "rmse": 0.7989894419770306,
+          "outer_grip_distance": 1.3801984997645407,
+          "seat_height_mae": 0.10101725803055217
+        }
+      }
+    },
+    "working-quantized": {
+      "bear": {
+        "probes": [
+          14.5,
+          42.5,
+          71.5
+        ],
+        "target": [
+          13.5,
+          39.5,
+          71.5
+        ],
+        "iou": 0.6740166865315852,
+        "fixed_mount": {
+          "rmse": 3.968043645219942,
+          "outer_grip_distance": 6.1835354863630485,
+          "seat_height_mae": 3.0
+        },
+        "own_pose": {
+          "rmse": 1.8257418583505538,
+          "outer_grip_distance": 3.1622776601683795,
+          "seat_height_mae": 0.0
+        },
+        "mapped_contacts": {
+          "rmse": 3.605638809560043,
+          "outer_grip_distance": 5.842046078494982,
+          "seat_height_mae": 2.2073493814432936
+        }
+      },
+      "panda": {
+        "probes": [
+          13.5,
+          42.5,
+          70.5
+        ],
+        "target": [
+          13.14,
+          37.5,
+          71.5
+        ],
+        "iou": 0.6696217494089834,
+        "fixed_mount": {
+          "rmse": 3.3368037489878333,
+          "outer_grip_distance": 5.42243282833248,
+          "seat_height_mae": 2.0
+        },
+        "own_pose": {
+          "rmse": 2.9512483234500393,
+          "outer_grip_distance": 5.012943247235101,
+          "seat_height_mae": 1.0
+        },
+        "mapped_contacts": {
+          "rmse": 3.1141053163930508,
+          "outer_grip_distance": 5.221167409390413,
+          "seat_height_mae": 1.3536493814432902
+        }
+      },
+      "pig": {
+        "probes": [
+          11.5,
+          38.5,
+          67.5
+        ],
+        "target": [
+          11.5,
+          38.5,
+          69.5
+        ],
+        "iou": 0.8225396825396826,
+        "fixed_mount": {
+          "rmse": 1.2564647642109599,
+          "outer_grip_distance": 1.9329022507905331,
+          "seat_height_mae": 1.0
+        },
+        "own_pose": {
+          "rmse": 1.1547005383792515,
+          "outer_grip_distance": 0.0,
+          "seat_height_mae": 2.0
+        },
+        "mapped_contacts": {
+          "rmse": 1.6603879934173107,
+          "outer_grip_distance": 2.014839262371213,
+          "seat_height_mae": 2.052093470790382
+        }
+      },
+      "toad": {
+        "probes": [
+          9.5,
+          38.5,
+          69.5
+        ],
+        "target": [
+          7.5,
+          36.5,
+          64.5
+        ],
+        "iou": 0.6623774509803921,
+        "fixed_mount": {
+          "rmse": 0.5970607016723523,
+          "outer_grip_distance": 0.2635231383473651,
+          "seat_height_mae": 1.0
+        },
+        "own_pose": {
+          "rmse": 3.3166247903554,
+          "outer_grip_distance": 2.8284271247461903,
+          "seat_height_mae": 5.0
+        },
+        "mapped_contacts": {
+          "rmse": 0.7581479908830571,
+          "outer_grip_distance": 0.5161667676120869,
+          "seat_height_mae": 1.2074506185566918
+        }
+      }
+    },
+    "standing-transform": {
+      "bear": {
+        "probes": [
+          10.5,
+          38.5,
+          70.5
+        ],
+        "target": [
+          13.5,
+          39.5,
+          71.5
+        ],
+        "iou": 0.7900916380297823,
+        "fixed_mount": {
+          "rmse": 1.2783814998893166,
+          "outer_grip_distance": 0.9501461875826144,
+          "seat_height_mae": 2.0
+        },
+        "own_pose": {
+          "rmse": 1.9148542155126762,
+          "outer_grip_distance": 3.1622776601683795,
+          "seat_height_mae": 1.0
+        },
+        "mapped_contacts": {
+          "rmse": 1.1223923365868997,
+          "outer_grip_distance": 0.855498337075275,
+          "seat_height_mae": 1.745685042311024
+        }
+      },
+      "panda": {
+        "probes": [
+          11.5,
+          38.5,
+          70.5
+        ],
+        "target": [
+          13.14,
+          37.5,
+          71.5
+        ],
+        "iou": 0.8167508167508167,
+        "fixed_mount": {
+          "rmse": 1.6058342703105146,
+          "outer_grip_distance": 1.9329022507905331,
+          "seat_height_mae": 2.0
+        },
+        "own_pose": {
+          "rmse": 1.250279968647023,
+          "outer_grip_distance": 1.9208331525668756,
+          "seat_height_mae": 1.0
+        },
+        "mapped_contacts": {
+          "rmse": 0.8410546392834067,
+          "outer_grip_distance": 1.3914478890880322,
+          "seat_height_mae": 0.43126730774878297
+        }
+      },
+      "pig": {
+        "probes": [
+          11.5,
+          39.0,
+          67.5
+        ],
+        "target": [
+          11.5,
+          38.5,
+          69.5
+        ],
+        "iou": 0.8166023166023166,
+        "fixed_mount": {
+          "rmse": 1.2564647642109599,
+          "outer_grip_distance": 1.9329022507905331,
+          "seat_height_mae": 1.0
+        },
+        "own_pose": {
+          "rmse": 1.1902380714238083,
+          "outer_grip_distance": 0.5,
+          "seat_height_mae": 2.0
+        },
+        "mapped_contacts": {
+          "rmse": 1.9400446556340936,
+          "outer_grip_distance": 2.42625460516163,
+          "seat_height_mae": 2.3247813635899632
+        }
+      },
+      "toad": {
+        "probes": [
+          7.5,
+          35.0,
+          66.5
+        ],
+        "target": [
+          7.5,
+          36.5,
+          64.5
+        ],
+        "iou": 0.7882281553398058,
+        "fixed_mount": {
+          "rmse": 2.7326896260996403,
+          "outer_grip_distance": 4.289845892077917,
+          "seat_height_mae": 2.0
+        },
+        "own_pose": {
+          "rmse": 1.4433756729740645,
+          "outer_grip_distance": 1.5,
+          "seat_height_mae": 2.0
+        },
+        "mapped_contacts": {
+          "rmse": 2.568227250899478,
+          "outer_grip_distance": 4.11792746629145,
+          "seat_height_mae": 1.6822743590599458
+        }
+      }
+    },
+    "standing-quantized": {
+      "bear": {
+        "probes": [
+          7.5,
+          36.0,
+          70.5
+        ],
+        "target": [
+          13.5,
+          39.5,
+          71.5
+        ],
+        "iou": 0.7635749545336451,
+        "fixed_mount": {
+          "rmse": 2.302373976122456,
+          "outer_grip_distance": 3.4500402574140754,
+          "seat_height_mae": 2.0
+        },
+        "own_pose": {
+          "rmse": 4.051748593714406,
+          "outer_grip_distance": 6.946221994724902,
+          "seat_height_mae": 1.0
+        },
+        "mapped_contacts": {
+          "rmse": 2.159451507039777,
+          "outer_grip_distance": 3.0776817225009996,
+          "seat_height_mae": 2.1254570446735386
+        }
+      },
+      "panda": {
+        "probes": [
+          12.5,
+          38.5,
+          70.5
+        ],
+        "target": [
+          13.14,
+          37.5,
+          71.5
+        ],
+        "iou": 0.8531259347891116,
+        "fixed_mount": {
+          "rmse": 2.0469037141045043,
+          "outer_grip_distance": 2.9273613450417155,
+          "seat_height_mae": 2.0
+        },
+        "own_pose": {
+          "rmse": 0.8962142600963233,
+          "outer_grip_distance": 1.1872657663724666,
+          "seat_height_mae": 1.0
+        },
+        "mapped_contacts": {
+          "rmse": 1.618360376098117,
+          "outer_grip_distance": 2.6270336046839646,
+          "seat_height_mae": 0.9777348109965658
+        }
+      },
+      "pig": {
+        "probes": [
+          12.5,
+          39.5,
+          67.5
+        ],
+        "target": [
+          11.5,
+          38.5,
+          69.5
+        ],
+        "iou": 0.8070917371502928,
+        "fixed_mount": {
+          "rmse": 1.8320702719823496,
+          "outer_grip_distance": 3.0115518332654414,
+          "seat_height_mae": 1.0
+        },
+        "own_pose": {
+          "rmse": 1.4142135623730951,
+          "outer_grip_distance": 1.4142135623730951,
+          "seat_height_mae": 2.0
+        },
+        "mapped_contacts": {
+          "rmse": 2.312423112632857,
+          "outer_grip_distance": 3.5496850673018536,
+          "seat_height_mae": 1.8551651890034293
+        }
+      },
+      "toad": {
+        "probes": [
+          8.5,
+          34.5,
+          66.5
+        ],
+        "target": [
+          7.5,
+          36.5,
+          64.5
+        ],
+        "iou": 0.7803710353081987,
+        "fixed_mount": {
+          "rmse": 2.7830505511704904,
+          "outer_grip_distance": 4.38589912231359,
+          "seat_height_mae": 2.0
+        },
+        "own_pose": {
+          "rmse": 1.7320508075688772,
+          "outer_grip_distance": 2.23606797749979,
+          "seat_height_mae": 2.0
+        },
+        "mapped_contacts": {
+          "rmse": 2.7457633984807317,
+          "outer_grip_distance": 4.379042365953913,
+          "seat_height_mae": 1.8551651890034293
+        }
+      }
+    }
+  }
+}

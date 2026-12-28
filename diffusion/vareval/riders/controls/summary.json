@@ -1,0 +1,114 @@
+{
+  "assay": "bfb949b8cea6402ebb4111838dccc8baed824ebf7d83ad32b466a1ee14a26f47",
+  "controls": {
+    "train": {
+      "count": 192,
+      "bothGrips": 190,
+      "nearLocated": 192,
+      "farLocated": 190,
+      "bothLocated": 190,
+      "alteredLocated": 192,
+      "bothWheels": 186,
+      "robot": 189,
+      "bike": 192,
+      "pair": 189
+    },
+    "test_pair": {
+      "count": 64,
+      "bothGrips": 64,
+      "nearLocated": 64,
+      "farLocated": 64,
+      "bothLocated": 64,
+      "alteredLocated": 64,
+      "bothWheels": 59,
+      "robot": 45,
+      "bike": 64,
+      "pair": 45
+    },
+    "corrupt": {
+      "count": 48,
+      "bothGrips": 44,
+      "nearLocated": 46,
+      "farLocated": 46,
+      "bothLocated": 44,
+      "alteredLocated": 47,
+      "bothWheels": 48,
+      "robot": 46,
+      "bike": 48,
+      "pair": 46
+    },
+    "hand": {
+      "count": 48,
+      "bothGrips": 0,
+      "nearLocated": 24,
+      "farLocated": 24,
+      "bothLocated": 0,
+      "alteredLocated": 0,
+      "bothWheels": 46,
+      "robot": 47,
+      "bike": 48,
+      "pair": 47
+    },
+    "grip": {
+      "count": 48,
+      "bothGrips": 0,
+      "nearLocated": 24,
+      "farLocated": 24,
+      "bothLocated": 0,
+      "alteredLocated": 0,
+      "bothWheels": 46,
+      "robot": 47,
+      "bike": 48,
+      "pair": 47
+    },
+    "move": {
+      "count": 48,
+      "bothGrips": 1,
+      "nearLocated": 24,
+      "farLocated": 24,
+      "bothLocated": 0,
+      "alteredLocated": 0,
+      "bothWheels": 46,
+      "robot": 47,
+      "bike": 48,
+      "pair": 47
+    },
+    "gap": {
+      "count": 48,
+      "bothGrips": 30,
+      "nearLocated": 34,
+      "farLocated": 44,
+      "bothLocated": 30,
+      "alteredLocated": 30,
+      "bothWheels": 46,
+      "robot": 47,
+      "bike": 48,
+      "pair": 47
+    },
+    "tire": {
+      "count": 48,
+      "bothGrips": 48,
+      "nearLocated": 48,
+      "farLocated": 48,
+      "bothLocated": 48,
+      "alteredLocated": 48,
+      "bothWheels": 1,
+      "robot": 47,
+      "bike": 48,
+      "pair": 47
+    },
+    "empty": {
+      "count": 48,
+      "bothGrips": 0,
+      "nearLocated": 0,
+      "farLocated": 0,
+      "bothLocated": 0,
+      "alteredLocated": 0,
+      "bothWheels": 0,
+      "robot": 7,
+      "bike": 9,
+      "pair": 2
+    }
+  },
+  "seed": 78691
+}

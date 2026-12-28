@@ -1,0 +1,115 @@
+{
+  "block": 4,
+  "codeBits": 14,
+  "codes": 12288,
+  "codesDigest": "e57be21c813dcfdbbd6dd2b8ec92a6f311709ec691171303ccc0542dd2b25405",
+  "height": 128,
+  "importance": "43c0d38164de1bb09af9700dedb5b3a155418a7e9e1661608e867567bbf0fe89",
+  "inputRows": "c3c70275b451eb6fd2877b6ff930461f2f4955f6e2642a68a7417deb5c846050",
+  "inputScenes": "d1870c409a049283c3a862d850630f55afd10d4527a571e73e5d9fc928443a67",
+  "latentsPerImage": 1536,
+  "method": "Joint Cast and Overland VQ with grip, eye and support weighting, shared by both families",
+  "objective": [
+    311607142,
+    293271150,
+    288683099,
+    287319444,
+    286894192,
+    286720138,
+    286642509,
+    286622331,
+    286610990,
+    286606640,
+    286606640
+  ],
+  "palette": [
+    [
+      23,
+      20,
+      38
+    ],
+    [
+      56,
+      50,
+      81
+    ],
+    [
+      116,
+      73,
+      151
+    ],
+    [
+      187,
+      131,
+      217
+    ],
+    [
+      119,
+      56,
+      70
+    ],
+    [
+      222,
+      87,
+      72
+    ],
+    [
+      255,
+      150,
+      84
+    ],
+    [
+      255,
+      210,
+      119
+    ],
+    [
+      255,
+      241,
+      201
+    ],
+    [
+      23,
+      75,
+      99
+    ],
+    [
+      37,
+      138,
+      150
+    ],
+    [
+      99,
+      206,
+      191
+    ],
+    [
+      182,
+      231,
+      219
+    ],
+    [
+      82,
+      132,
+      78
+    ],
+    [
+      178,
+      207,
+      95
+    ],
+    [
+      250,
+      148,
+      171
+    ]
+  ],
+  "projection": "f7c5c62b5a7c3f24740b7291914582c15fd52d47d50d4aa402a7bad14d1ab73f",
+  "seed": 6011,
+  "small": "76a4678a846063bd5f4da288d159be66d54a9f0fc2e2da7097ee9b81ebe27fa6",
+  "steps": 12,
+  "torch": "2.4.0+cu124",
+  "trainPatches": 318025,
+  "trainingImages": 3456,
+  "width": 192
+}

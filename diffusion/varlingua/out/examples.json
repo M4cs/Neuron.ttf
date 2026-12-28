@@ -1,0 +1,758 @@
+[
+ {
+  "term": "bagles",
+  "batch": "ambiguous",
+  "true": null,
+  "predictions": {
+   "clean_raw": "n364",
+   "aug_raw": "n702",
+   "confidence": null,
+   "unique_edit": null,
+   "guarded": null
+  },
+  "gate": "confidence",
+  "margin": 0.2686
+ },
+ {
+  "term": "wans",
+  "batch": "ambiguous",
+  "true": null,
+  "predictions": {
+   "clean_raw": "n30",
+   "aug_raw": "n176",
+   "confidence": null,
+   "unique_edit": null,
+   "guarded": null
+  },
+  "gate": "confidence",
+  "margin": 0.0831
+ },
+ {
+  "term": "berts",
+  "batch": "ambiguous",
+  "true": null,
+  "predictions": {
+   "clean_raw": "n660",
+   "aug_raw": "n660",
+   "confidence": "n660",
+   "unique_edit": null,
+   "guarded": null
+  },
+  "gate": "ambiguous",
+  "margin": 0.6685
+ },
+ {
+  "term": "oals",
+  "batch": "ambiguous",
+  "true": null,
+  "predictions": {
+   "clean_raw": "n118",
+   "aug_raw": "n118",
+   "confidence": null,
+   "unique_edit": null,
+   "guarded": null
+  },
+  "gate": "confidence",
+  "margin": 0.0338
+ },
+ {
+  "term": "orse",
+  "batch": "ambiguous",
+  "true": null,
+  "predictions": {
+   "clean_raw": "n118",
+   "aug_raw": "n118",
+   "confidence": null,
+   "unique_edit": null,
+   "guarded": null
+  },
+  "gate": "confidence",
+  "margin": 0.2486
+ },
+ {
+  "term": "orses",
+  "batch": "ambiguous",
+  "true": null,
+  "predictions": {
+   "clean_raw": "n118",
+   "aug_raw": "n118",
+   "confidence": "n118",
+   "unique_edit": null,
+   "guarded": null
+  },
+  "gate": "ambiguous",
+  "margin": 0.7872
+ },
+ {
+  "term": "acorns",
+  "batch": "inflection",
+  "true": "n898",
+  "predictions": {
+   "clean_raw": "n898",
+   "aug_raw": "n898",
+   "confidence": "n898",
+   "unique_edit": null,
+   "guarded": null
+  },
+  "gate": "distant",
+  "margin": 0.7326
+ },
+ {
+  "term": "airliners",
+  "batch": "inflection",
+  "true": "n445",
+  "predictions": {
+   "clean_raw": "n445",
+   "aug_raw": "n445",
+   "confidence": "n445",
+   "unique_edit": null,
+   "guarded": null
+  },
+  "gate": "distant",
+  "margin": 0.8431
+ },
+ {
+  "term": "alembics",
+  "batch": "inflection",
+  "true": "n310",
+  "predictions": {
+   "clean_raw": "n310",
+   "aug_raw": "n310",
+   "confidence": "n310",
+   "unique_edit": null,
+   "guarded": null
+  },
+  "gate": "distant",
+  "margin": 0.7696
+ },
+ {
+  "term": "amulets",
+  "batch": "inflection",
+  "true": "n1073",
+  "predictions": {
+   "clean_raw": "n1073",
+   "aug_raw": "n1073",
+   "confidence": "n1073",
+   "unique_edit": null,
+   "guarded": null
+  },
+  "gate": "distant",
+  "margin": 1.1244
+ },
+ {
+  "term": "apatosaurs",
+  "batch": "inflection",
+  "true": "n159",
+  "predictions": {
+   "clean_raw": "n159",
+   "aug_raw": "n159",
+   "confidence": "n159",
+   "unique_edit": "n159",
+   "guarded": "n159"
+  },
+  "gate": "accepted",
+  "margin": 1.3702
+ },
+ {
+  "term": "apples",
+  "batch": "inflection",
+  "true": "n283",
+  "predictions": {
+   "clean_raw": "n283",
+   "aug_raw": "n283",
+   "confidence": "n283",
+   "unique_edit": null,
+   "guarded": null
+  },
+  "gate": "distant",
+  "margin": 0.5471
+ },
+ {
+  "term": "ostrichhes",
+  "batch": "one_edit",
+  "true": "n776",
+  "predictions": {
+   "clean_raw": "n776",
+   "aug_raw": "n776",
+   "confidence": "n776",
+   "unique_edit": "n776",
+   "guarded": "n776"
+  },
+  "gate": "accepted",
+  "margin": 1.3076
+ },
+ {
+  "term": "mulberriies",
+  "batch": "one_edit",
+  "true": "n930",
+  "predictions": {
+   "clean_raw": "n930",
+   "aug_raw": "n930",
+   "confidence": "n930",
+   "unique_edit": "n930",
+   "guarded": "n930"
+  },
+  "gate": "accepted",
+  "margin": 1.3942
+ },
+ {
+  "term": "quincces",
+  "batch": "one_edit",
+  "true": "n925",
+  "predictions": {
+   "clean_raw": "n925",
+   "aug_raw": "n925",
+   "confidence": "n925",
+   "unique_edit": "n925",
+   "guarded": "n925"
+  },
+  "gate": "accepted",
+  "margin": 1.2465
+ },
+ {
+  "term": "wakruses",
+  "batch": "one_edit",
+  "true": "n592",
+  "predictions": {
+   "clean_raw": "n592",
+   "aug_raw": "n592",
+   "confidence": "n592",
+   "unique_edit": "n592",
+   "guarded": "n592"
+  },
+  "gate": "accepted",
+  "margin": 0.6218
+ },
+ {
+  "term": "soapps",
+  "batch": "one_edit",
+  "true": "n420",
+  "predictions": {
+   "clean_raw": "n420",
+   "aug_raw": "n420",
+   "confidence": "n420",
+   "unique_edit": "n420",
+   "guarded": "n420"
+  },
+  "gate": "accepted",
+  "margin": 0.9176
+ },
+ {
+  "term": "ribin",
+  "batch": "one_edit",
+  "true": "n596",
+  "predictions": {
+   "clean_raw": "n439",
+   "aug_raw": "n596",
+   "confidence": "n596",
+   "unique_edit": "n596",
+   "guarded": "n596"
+  },
+  "gate": "accepted",
+  "margin": 0.7284
+ },
+ {
+  "term": "badaz",
+  "batch": "pronounceable",
+  "true": null,
+  "predictions": {
+   "clean_raw": "n59",
+   "aug_raw": "n732",
+   "confidence": null,
+   "unique_edit": null,
+   "guarded": null
+  },
+  "gate": "confidence",
+  "margin": 0.005
+ },
+ {
+  "term": "bafi",
+  "batch": "pronounceable",
+  "true": null,
+  "predictions": {
+   "clean_raw": "n60",
+   "aug_raw": "n194",
+   "confidence": null,
+   "unique_edit": null,
+   "guarded": null
+  },
+  "gate": "confidence",
+  "margin": 0.1587
+ },
+ {
+  "term": "bagisava",
+  "batch": "pronounceable",
+  "true": null,
+  "predictions": {
+   "clean_raw": "n364",
+   "aug_raw": "n918",
+   "confidence": null,
+   "unique_edit": null,
+   "guarded": null
+  },
+  "gate": "confidence",
+  "margin": 0.0316
+ },
+ {
+  "term": "bago",
+  "batch": "pronounceable",
+  "true": null,
+  "predictions": {
+   "clean_raw": "n364",
+   "aug_raw": "n364",
+   "confidence": null,
+   "unique_edit": null,
+   "guarded": null
+  },
+  "gate": "confidence",
+  "margin": 0.1497
+ },
+ {
+  "term": "banul",
+  "batch": "pronounceable",
+  "true": null,
+  "predictions": {
+   "clean_raw": "n451",
+   "aug_raw": "n451",
+   "confidence": null,
+   "unique_edit": null,
+   "guarded": null
+  },
+  "gate": "confidence",
+  "margin": 0.2001
+ },
+ {
+  "term": "basaranowa",
+  "batch": "pronounceable",
+  "true": null,
+  "predictions": {
+   "clean_raw": "n732",
+   "aug_raw": "n732",
+   "confidence": null,
+   "unique_edit": null,
+   "guarded": null
+  },
+  "gate": "confidence",
+  "margin": 0.1158
+ },
+ {
+  "term": "aarpihjxglwk",
+  "batch": "random",
+  "true": null,
+  "predictions": {
+   "clean_raw": "n808",
+   "aug_raw": "n808",
+   "confidence": null,
+   "unique_edit": null,
+   "guarded": null
+  },
+  "gate": "confidence",
+  "margin": 0.2744
+ },
+ {
+  "term": "aasomxf",
+  "batch": "random",
+  "true": null,
+  "predictions": {
+   "clean_raw": "n543",
+   "aug_raw": "n67",
+   "confidence": null,
+   "unique_edit": null,
+   "guarded": null
+  },
+  "gate": "confidence",
+  "margin": 0.0182
+ },
+ {
+  "term": "aaxmdaed",
+  "batch": "random",
+  "true": null,
+  "predictions": {
+   "clean_raw": "n311",
+   "aug_raw": "n965",
+   "confidence": null,
+   "unique_edit": null,
+   "guarded": null
+  },
+  "gate": "confidence",
+  "margin": 0.068
+ },
+ {
+  "term": "abgpg",
+  "batch": "random",
+  "true": null,
+  "predictions": {
+   "clean_raw": "n308",
+   "aug_raw": "vfishing",
+   "confidence": null,
+   "unique_edit": null,
+   "guarded": null
+  },
+  "gate": "confidence",
+  "margin": 0.2306
+ },
+ {
+  "term": "acdkmgwgupx",
+  "batch": "random",
+  "true": null,
+  "predictions": {
+   "clean_raw": "n898",
+   "aug_raw": "n898",
+   "confidence": null,
+   "unique_edit": null,
+   "guarded": null
+  },
+  "gate": "confidence",
+  "margin": 0.1452
+ },
+ {
+  "term": "acleaxowrb",
+  "batch": "random",
+  "true": null,
+  "predictions": {
+   "clean_raw": "n898",
+   "aug_raw": "n898",
+   "confidence": null,
+   "unique_edit": null,
+   "guarded": null
+  },
+  "gate": "confidence",
+  "margin": 0.1349
+ },
+ {
+  "term": "mycobacteria",
+  "batch": "real_far",
+  "true": null,
+  "predictions": {
+   "clean_raw": "n132",
+   "aug_raw": "n132",
+   "confidence": "n132",
+   "unique_edit": null,
+   "guarded": null
+  },
+  "gate": "ordinary_word",
+  "margin": 1.5136
+ },
+ {
+  "term": "diametrical",
+  "batch": "real_far",
+  "true": null,
+  "predictions": {
+   "clean_raw": "n356",
+   "aug_raw": "n356",
+   "confidence": "n356",
+   "unique_edit": null,
+   "guarded": null
+  },
+  "gate": "ordinary_word",
+  "margin": 0.3589
+ },
+ {
+  "term": "articled",
+  "batch": "real_far",
+  "true": null,
+  "predictions": {
+   "clean_raw": "n953",
+   "aug_raw": "n953",
+   "confidence": "n953",
+   "unique_edit": null,
+   "guarded": null
+  },
+  "gate": "ordinary_word",
+  "margin": 0.3183
+ },
+ {
+  "term": "catabases",
+  "batch": "real_far",
+  "true": null,
+  "predictions": {
+   "clean_raw": "n75",
+   "aug_raw": "n1000",
+   "confidence": null,
+   "unique_edit": null,
+   "guarded": null
+  },
+  "gate": "confidence",
+  "margin": 0.0085
+ },
+ {
+  "term": "myrobalan",
+  "batch": "real_far",
+  "true": null,
+  "predictions": {
+   "clean_raw": "n227",
+   "aug_raw": "n31",
+   "confidence": null,
+   "unique_edit": null,
+   "guarded": null
+  },
+  "gate": "confidence",
+  "margin": 0.0124
+ },
+ {
+  "term": "roux",
+  "batch": "real_far",
+  "true": null,
+  "predictions": {
+   "clean_raw": "n787",
+   "aug_raw": "n787",
+   "confidence": "n787",
+   "unique_edit": null,
+   "guarded": null
+  },
+  "gate": "ordinary_word",
+  "margin": 0.3552
+ },
+ {
+  "term": "husk",
+  "batch": "real_neighbor",
+  "true": null,
+  "predictions": {
+   "clean_raw": "n578",
+   "aug_raw": "n488",
+   "confidence": null,
+   "unique_edit": "n578",
+   "guarded": null
+  },
+  "gate": "confidence",
+  "margin": 0.04
+ },
+ {
+  "term": "inch",
+  "batch": "real_neighbor",
+  "true": null,
+  "predictions": {
+   "clean_raw": "n757",
+   "aug_raw": "n757",
+   "confidence": "n757",
+   "unique_edit": "n757",
+   "guarded": null
+  },
+  "gate": "ordinary_word",
+  "margin": 0.8527
+ },
+ {
+  "term": "crustal",
+  "batch": "real_neighbor",
+  "true": null,
+  "predictions": {
+   "clean_raw": "n356",
+   "aug_raw": "n356",
+   "confidence": "n356",
+   "unique_edit": "n356",
+   "guarded": null
+  },
+  "gate": "ordinary_word",
+  "margin": 0.652
+ },
+ {
+  "term": "tulipa",
+  "batch": "real_neighbor",
+  "true": null,
+  "predictions": {
+   "clean_raw": "n180",
+   "aug_raw": "n180",
+   "confidence": "n180",
+   "unique_edit": "n180",
+   "guarded": null
+  },
+  "gate": "ordinary_word",
+  "margin": 1.0211
+ },
+ {
+  "term": "nobel",
+  "batch": "real_neighbor",
+  "true": null,
+  "predictions": {
+   "clean_raw": "n319",
+   "aug_raw": "n394",
+   "confidence": "n394",
+   "unique_edit": "n394",
+   "guarded": null
+  },
+  "gate": "ordinary_word",
+  "margin": 0.8818
+ },
+ {
+  "term": "each",
+  "batch": "real_neighbor",
+  "true": null,
+  "predictions": {
+   "clean_raw": "n272",
+   "aug_raw": "n272",
+   "confidence": "n272",
+   "unique_edit": "n272",
+   "guarded": null
+  },
+  "gate": "ordinary_word",
+  "margin": 0.6968
+ },
+ {
+  "term": "accordion",
+  "batch": "root",
+  "true": "n309",
+  "predictions": {
+   "clean_raw": "n154",
+   "aug_raw": "n898",
+   "confidence": null,
+   "unique_edit": null,
+   "guarded": null
+  },
+  "gate": "confidence",
+  "margin": 0.2207
+ },
+ {
+  "term": "accordions",
+  "batch": "root",
+  "true": "n309",
+  "predictions": {
+   "clean_raw": "n154",
+   "aug_raw": "n898",
+   "confidence": null,
+   "unique_edit": null,
+   "guarded": null
+  },
+  "gate": "confidence",
+  "margin": 0.0493
+ },
+ {
+  "term": "aeroplane",
+  "batch": "root",
+  "true": "n445",
+  "predictions": {
+   "clean_raw": "n515",
+   "aug_raw": "n565",
+   "confidence": null,
+   "unique_edit": null,
+   "guarded": null
+  },
+  "gate": "confidence",
+  "margin": 0.0491
+ },
+ {
+  "term": "aeroplanes",
+  "batch": "root",
+  "true": "n445",
+  "predictions": {
+   "clean_raw": "n515",
+   "aug_raw": "n1039",
+   "confidence": null,
+   "unique_edit": null,
+   "guarded": null
+  },
+  "gate": "confidence",
+  "margin": 0.1235
+ },
+ {
+  "term": "airplane",
+  "batch": "root",
+  "true": "n445",
+  "predictions": {
+   "clean_raw": "n565",
+   "aug_raw": "n565",
+   "confidence": null,
+   "unique_edit": null,
+   "guarded": null
+  },
+  "gate": "confidence",
+  "margin": 0.2001
+ },
+ {
+  "term": "airplanes",
+  "batch": "root",
+  "true": "n445",
+  "predictions": {
+   "clean_raw": "n445",
+   "aug_raw": "n565",
+   "confidence": null,
+   "unique_edit": null,
+   "guarded": null
+  },
+  "gate": "confidence",
+  "margin": 0.0006
+ },
+ {
+  "term": "cmapfrie",
+  "batch": "two_edit",
+  "true": "n474",
+  "predictions": {
+   "clean_raw": "n619",
+   "aug_raw": "n474",
+   "confidence": "n474",
+   "unique_edit": null,
+   "guarded": null
+  },
+  "gate": "distant",
+  "margin": 0.5264
+ },
+ {
+  "term": "hsmmeeheads",
+  "batch": "two_edit",
+  "true": "n743",
+  "predictions": {
+   "clean_raw": "n743",
+   "aug_raw": "n743",
+   "confidence": "n743",
+   "unique_edit": null,
+   "guarded": null
+  },
+  "gate": "distant",
+  "margin": 0.3318
+ },
+ {
+  "term": "buklorn",
+  "batch": "two_edit",
+  "true": "n383",
+  "predictions": {
+   "clean_raw": "n232",
+   "aug_raw": "n142",
+   "confidence": null,
+   "unique_edit": null,
+   "guarded": null
+  },
+  "gate": "confidence",
+  "margin": 0.2567
+ },
+ {
+  "term": "aellia",
+  "batch": "two_edit",
+  "true": "n853",
+  "predictions": {
+   "clean_raw": "n990",
+   "aug_raw": "n853",
+   "confidence": "n853",
+   "unique_edit": null,
+   "guarded": null
+  },
+  "gate": "distant",
+  "margin": 0.2854
+ },
+ {
+  "term": "saophines",
+  "batch": "two_edit",
+  "true": "n412",
+  "predictions": {
+   "clean_raw": "n1076",
+   "aug_raw": "n412",
+   "confidence": null,
+   "unique_edit": null,
+   "guarded": null
+  },
+  "gate": "confidence",
+  "margin": 0.1382
+ },
+ {
+  "term": "ocrnfloower",
+  "batch": "two_edit",
+  "true": "n844",
+  "predictions": {
+   "clean_raw": "n844",
+   "aug_raw": "n844",
+   "confidence": "n844",
+   "unique_edit": null,
+   "guarded": null
+  },
+  "gate": "distant",
+  "margin": 0.4005
+ }
+]

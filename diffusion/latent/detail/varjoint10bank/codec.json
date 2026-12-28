@@ -1,0 +1,117 @@
+{
+  "block": 4,
+  "codeBits": 14,
+  "codes": 12288,
+  "codesDigest": "1af0a17ba63c22e5803235dba8c9712d561971d3c9444c718e3079e18d4e854c",
+  "height": 128,
+  "importance": "2b4e8999e8b24d9d965daea7e13c50a22fde063487476687b063a08d8313e17e",
+  "inputRows": "8e2c9b5d97adfff79ef13edf157b7c9a9bc03031c4b093eb42bffa11225296be",
+  "inputScenes": "0ffef0861ac801427bd486dcfbfec7962e33f0384707052900e25aa8d21fca68",
+  "latentsPerImage": 1536,
+  "method": "Unified joint visual vocabulary with contact and eye weighting. See split.json for source and design counts.",
+  "objective": [
+    1320166703,
+    1246721786,
+    1225403523,
+    1218480076,
+    1215650607,
+    1214555046,
+    1214181667,
+    1213974606,
+    1213920690,
+    1213898084,
+    1213868170,
+    1213810077,
+    1213810077
+  ],
+  "palette": [
+    [
+      23,
+      20,
+      38
+    ],
+    [
+      56,
+      50,
+      81
+    ],
+    [
+      116,
+      73,
+      151
+    ],
+    [
+      187,
+      131,
+      217
+    ],
+    [
+      119,
+      56,
+      70
+    ],
+    [
+      222,
+      87,
+      72
+    ],
+    [
+      255,
+      150,
+      84
+    ],
+    [
+      255,
+      210,
+      119
+    ],
+    [
+      255,
+      241,
+      201
+    ],
+    [
+      23,
+      75,
+      99
+    ],
+    [
+      37,
+      138,
+      150
+    ],
+    [
+      99,
+      206,
+      191
+    ],
+    [
+      182,
+      231,
+      219
+    ],
+    [
+      82,
+      132,
+      78
+    ],
+    [
+      178,
+      207,
+      95
+    ],
+    [
+      250,
+      148,
+      171
+    ]
+  ],
+  "projection": "02a18497f311144597d88075d0dbe4410a3e8adc488e81c8fdc0b050e902ae26",
+  "seed": 6011,
+  "small": "1359d6ebf492d922be1632a7aaecf7b4d8a6e2f17b373679519a6513ab48bd64",
+  "steps": 12,
+  "torch": "2.4.0+cu124",
+  "trainPatches": 1277840,
+  "trainingImages": 10000,
+  "width": 192
+}

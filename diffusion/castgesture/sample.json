@@ -1,0 +1,19 @@
+{
+  "controls": "a0a5fb61ca782f7dd9a9cda229b4c8c82ba425c866b9fc2102f1aa2922031d39",
+  "field": "b3d20c5d58649fa00175cef74bdd3b6824caa29e586df8f9d287cba1d53aa513",
+  "peak": 1698693120,
+  "sample": "897a1307e0a21205b0c25cda7f0f2b8f7ef373edb5a445962585595bfe68b8ce",
+  "states": [
+    2160,
+    2,
+    32,
+    48
+  ],
+  "verification": {
+    "all_final_equal": true,
+    "evidence_mismatch": 0,
+    "samples": 120,
+    "sites": 184320
+  },
+  "wide": "4b33c826119dfc58026de14afa1dca4bd18bc61e2e42567ce0179605cc4be913"
+}

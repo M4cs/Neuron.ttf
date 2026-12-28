@@ -1,0 +1,13 @@
+# Varmotor
+
+Two headless vehicle actions for the offline motion teacher. [Pilot portraits](pilot.png) use the earlier sporty costumes. Animal artwork can replace every costume via the [Varskeleton](../varskeleton/README.md) API. Both share the same vehicle construction, anchor points and stage conventions. The drawings and pilot are training and placement diagnostics.
+
+From this directory run `node generate.mjs`, or run `node generate.mjs --check` against an existing build. With NumPy run `python -B audit.py --check`. For face projection QA add `--heads`, or run `python -B pilot.py` with Pillow. The head examples require the local learned noun field in latent/detail/vardata/nouns, the [Varbodies sources](../varbodies/SOURCES.md), and the bundled [Microsoft](notices/Fluent-LICENSE.txt) and [Princeton](notices/WordNet-LICENSE.txt) notices. No faces are part of the body bank.
+
+From diffusion run `import varmotor as m` then `ds=m.load(verify=True)`. Rows match Varmotion and use global IDs in ds.rows, ds.back, ds.front, ds.backParts and ds.frontParts. The planes have shape [384,128,192]. Place any 96-stage face at row["face"], radius 11. The neck anchor is nine logical units below. Color 16 and part 0 are clear. Combine front over placed head over back. Direction mirrors are an optional augmentation via m.render(row), independent of the source split.
+
+Three training designs pair Ridge with Dart and Roadster, Relay with Scrambler and Fin, and Starling with Cruiser and Buggy. Keep Orbit and its Orbit bike and Racer car outside training. Pose 0 through 5 train and 6 through 7 remain held. Each has six costume shades. The design split and counts are in plan.json. Frame and wheel paths are adapted from original Varcast and Vardrive sources. Driver and motorcycle poses use fresh head, torso and limb positions plus hard points supplied by those chassis. These are authored teacher labels.
+
+The 384 rows have 64 label geometries. All hand contacts, wheel, windshield and door tests pass in [audit.json](audit.json). Eight of the 64 poses hide the center of the collar behind the driver's arm or wheel, although part of every collar remains visible. This yields 48 misses among 4,032 source probes. Removing the relevant equipment invalidates all 384 selected negative controls. The [head projection test](projections.json) checks 2,048 combinations across 32 portraits. All eyes remain clear and the neck always overlaps. The same collar-center limitation affects 256 of these combinations. No standalone new model is trained here.
+
+[Portable sources](include.txt) and [sibling dependencies](dependencies.txt) are pinned with `node verify.mjs`.

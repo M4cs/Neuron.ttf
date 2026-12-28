@@ -1,0 +1,213 @@
+{
+  "name": "Wondercast",
+  "version": 1,
+  "width": 96,
+  "height": 64,
+  "seed": 59300712,
+  "actors": {
+    "red panda": {
+      "train": [
+        "bracken",
+        "maple"
+      ],
+      "test": [
+        "summit"
+      ],
+      "colors": [
+        "red",
+        "golden",
+        "blue",
+        "rose"
+      ],
+      "held": [
+        "eating"
+      ]
+    },
+    "robot": {
+      "train": [
+        "harbor",
+        "gauge"
+      ],
+      "test": [
+        "beacon"
+      ],
+      "colors": [
+        "silver",
+        "blue",
+        "golden",
+        "purple"
+      ],
+      "held": [
+        "pouring",
+        "painting"
+      ]
+    },
+    "fox": {
+      "train": [
+        "russet",
+        "brush"
+      ],
+      "test": [
+        "fjord"
+      ],
+      "colors": [
+        "red",
+        "golden",
+        "blue",
+        "purple"
+      ],
+      "held": [
+        "pouring"
+      ]
+    },
+    "toad": {
+      "train": [
+        "pond",
+        "bark"
+      ],
+      "test": [
+        "crest"
+      ],
+      "colors": [
+        "blue",
+        "green",
+        "golden",
+        "rose"
+      ],
+      "held": [
+        "painting"
+      ]
+    },
+    "wizard": {
+      "train": [
+        "midnight",
+        "wayfarer"
+      ],
+      "test": [
+        "astral"
+      ],
+      "colors": [
+        "purple",
+        "blue",
+        "red",
+        "green"
+      ],
+      "held": [
+        "holding"
+      ]
+    },
+    "cat": {
+      "train": [
+        "tabby",
+        "cloud"
+      ],
+      "test": [
+        "sphinx"
+      ],
+      "colors": [
+        "golden",
+        "silver",
+        "blue",
+        "rose"
+      ],
+      "held": [
+        "eating"
+      ]
+    },
+    "rabbit": {
+      "train": [
+        "harespring",
+        "lop"
+      ],
+      "test": [
+        "snowcap"
+      ],
+      "colors": [
+        "silver",
+        "blue",
+        "rose",
+        "golden"
+      ],
+      "held": [
+        "holding"
+      ]
+    }
+  },
+  "actions": [
+    "eating",
+    "pouring",
+    "holding",
+    "painting"
+  ],
+  "objects": {
+    "eating": "noodles",
+    "pouring": "coffee",
+    "holding": "crystal",
+    "painting": "easel"
+  },
+  "poses": {
+    "eating": "eating noodles with chopsticks",
+    "pouring": "pouring coffee into a cup",
+    "holding": "holding a glowing crystal",
+    "painting": "painting at an easel"
+  },
+  "variants": 16,
+  "calibration": [
+    7,
+    15
+  ],
+  "masks": [
+    "transparent",
+    "actor",
+    "prop",
+    "effects"
+  ],
+  "parts": [
+    "transparent",
+    "farArm",
+    "nearArm",
+    "farHand",
+    "nearHand",
+    "farFoot",
+    "nearFoot",
+    "tail",
+    "fur",
+    "eye",
+    "head",
+    "torso",
+    "coat",
+    "arm",
+    "hand",
+    "leg",
+    "foot",
+    "metal",
+    "scarf",
+    "bowl",
+    "noodles",
+    "chopsticks",
+    "pot",
+    "cup",
+    "coffee",
+    "crystal",
+    "easel",
+    "canvas",
+    "palette",
+    "brush",
+    "steam",
+    "aura",
+    "paint",
+    "beard",
+    "hat",
+    "mouth",
+    "apron",
+    "strap",
+    "boot"
+  ],
+  "expected": {
+    "train": 2240,
+    "calibration": 320,
+    "test_action": 1024,
+    "test_design": 1280,
+    "test_both": 512
+  }
+}

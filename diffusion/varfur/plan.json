@@ -1,0 +1,403 @@
+{
+  "name": "Varfur",
+  "version": 1,
+  "width": 192,
+  "height": 128,
+  "anchorSpace": [
+    96,
+    64
+  ],
+  "radius": 11,
+  "transparent": 16,
+  "facing": "left",
+  "poses": {
+    "train": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "test": [
+      6
+    ]
+  },
+  "designs": {
+    "train": [
+      "fox",
+      "raccoon",
+      "bear",
+      "cat",
+      "hare",
+      "dog"
+    ],
+    "test": [
+      "skunk"
+    ]
+  },
+  "colors": [
+    "white",
+    "black",
+    "brown",
+    "golden",
+    "red",
+    "blue",
+    "green",
+    "purple",
+    "pink",
+    "silver"
+  ],
+  "actions": {
+    "snowboarding": [
+      "carve",
+      "deep turn",
+      "air grab",
+      "peak",
+      "sweep",
+      "coast",
+      "tail lift"
+    ],
+    "skateboarding": [
+      "cruise",
+      "ollie",
+      "nose manual",
+      "drop",
+      "tail manual",
+      "pump",
+      "hangtime"
+    ],
+    "surfing": [
+      "bottom turn",
+      "cutback",
+      "lean out",
+      "wave crest",
+      "barrel",
+      "trim",
+      "snap"
+    ],
+    "dancing": [
+      "disco",
+      "arabesque",
+      "hand wave",
+      "kick",
+      "tango",
+      "moon step",
+      "pirouette"
+    ],
+    "running": [
+      "extension",
+      "collection",
+      "strike",
+      "push off",
+      "reach",
+      "landing",
+      "recoil"
+    ],
+    "jumping": [
+      "flying leap",
+      "tuck",
+      "bound",
+      "drop",
+      "rise",
+      "launch",
+      "landing"
+    ],
+    "sleeping": [
+      "crescent",
+      "deep curl",
+      "recline",
+      "paws together",
+      "sprawl",
+      "nose tuck",
+      "snug"
+    ],
+    "cycling": [
+      "right drive",
+      "downstroke",
+      "bottom",
+      "return",
+      "left drive",
+      "pull",
+      "top"
+    ],
+    "driving": [
+      "cruise",
+      "tight turn",
+      "upright",
+      "quick left",
+      "quick right",
+      "overtake",
+      "braking"
+    ],
+    "riding": [
+      "cruise",
+      "tuck",
+      "upright",
+      "throttle",
+      "easing off",
+      "bank",
+      "charging"
+    ]
+  },
+  "objects": {
+    "snowboarding": "snowboard",
+    "skateboarding": "skateboard",
+    "surfing": "surfboard",
+    "dancing": null,
+    "running": null,
+    "jumping": null,
+    "sleeping": "pillow",
+    "cycling": "bicycle",
+    "riding": "motorcycle",
+    "driving": "car"
+  },
+  "parts": [
+    "clear",
+    "torso",
+    "collar",
+    "hood",
+    "cape",
+    "scarf",
+    "farArm",
+    "nearArm",
+    "farHand",
+    "nearHand",
+    "farLeg",
+    "nearLeg",
+    "farFoot",
+    "nearFoot",
+    "belt",
+    "trim",
+    "gear",
+    "board",
+    "rail",
+    "binding",
+    "leash",
+    "frontWheel",
+    "rearWheel",
+    "truck",
+    "hub",
+    "frame",
+    "chain",
+    "crank",
+    "nearPedal",
+    "farPedal",
+    "saddle",
+    "handlebar",
+    "lamp",
+    "bottle",
+    "mat",
+    "pillow",
+    "blanket",
+    "patch",
+    "snow",
+    "foam",
+    "wave",
+    "streak",
+    "dust",
+    "spark",
+    "dream",
+    "shadow",
+    "seam",
+    "frontTire",
+    "rearTire",
+    "frontHub",
+    "rearHub",
+    "motor",
+    "bodywork",
+    "seat",
+    "controls",
+    "windshield",
+    "exhaust",
+    "cargo",
+    "footpeg",
+    "fork",
+    "farGrip",
+    "nearGrip",
+    "rearFender",
+    "frontFender",
+    "windshieldFrame",
+    "dash",
+    "door",
+    "accent",
+    "tail",
+    "fur",
+    "feather",
+    "nearWing",
+    "farWing",
+    "paw",
+    "chest",
+    "belly",
+    "nearPaw",
+    "farPaw"
+  ],
+  "roles": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "palette": [
+    [
+      23,
+      20,
+      38
+    ],
+    [
+      56,
+      50,
+      81
+    ],
+    [
+      116,
+      73,
+      151
+    ],
+    [
+      187,
+      131,
+      217
+    ],
+    [
+      119,
+      56,
+      70
+    ],
+    [
+      222,
+      87,
+      72
+    ],
+    [
+      255,
+      150,
+      84
+    ],
+    [
+      255,
+      210,
+      119
+    ],
+    [
+      255,
+      241,
+      201
+    ],
+    [
+      23,
+      75,
+      99
+    ],
+    [
+      37,
+      138,
+      150
+    ],
+    [
+      99,
+      206,
+      191
+    ],
+    [
+      182,
+      231,
+      219
+    ],
+    [
+      82,
+      132,
+      78
+    ],
+    [
+      178,
+      207,
+      95
+    ],
+    [
+      250,
+      148,
+      171
+    ]
+  ],
+  "counts": {
+    "train": 3600,
+    "test_pose": 600,
+    "test_design": 600,
+    "test_both": 100
+  }
+}

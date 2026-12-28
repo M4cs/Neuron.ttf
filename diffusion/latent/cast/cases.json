@@ -1,0 +1,134 @@
+[
+  {
+    "action": "driving",
+    "actor": "toad",
+    "color": "blue",
+    "heldAction": true,
+    "light": "sunset",
+    "prompt": "a blue toad driving a car",
+    "setting": "cherry pond",
+    "subject": 61,
+    "world": 0
+  },
+  {
+    "action": "playing keys",
+    "actor": "cat",
+    "color": null,
+    "heldAction": true,
+    "light": "dawn",
+    "prompt": "a cat playing the piano",
+    "setting": "harbor",
+    "subject": 125,
+    "world": 27
+  },
+  {
+    "action": "reading",
+    "actor": "robot",
+    "color": null,
+    "heldAction": true,
+    "light": "dawn",
+    "prompt": "a robot reading a book beside a pine forest lake at dawn",
+    "setting": "pine lake",
+    "subject": 20,
+    "world": 71
+  },
+  {
+    "action": "playing guitar",
+    "actor": "fox",
+    "color": null,
+    "heldAction": true,
+    "light": "sunset",
+    "prompt": "a fox playing guitar in a quiet harbor at sunset",
+    "setting": "harbor",
+    "subject": 55,
+    "world": 88
+  },
+  {
+    "action": "fishing",
+    "actor": "owl",
+    "color": null,
+    "heldAction": true,
+    "light": "dawn",
+    "prompt": "an owl fishing beside a city canal at dawn",
+    "setting": "canal",
+    "subject": 160,
+    "world": 47
+  },
+  {
+    "action": "flying",
+    "actor": "rabbit",
+    "color": null,
+    "heldAction": true,
+    "light": "moonlight",
+    "prompt": "a flying rabbit in the moonlight",
+    "setting": "cherry pond",
+    "subject": 105,
+    "world": 49
+  },
+  {
+    "action": "flying",
+    "actor": "fox",
+    "color": "purple",
+    "heldAction": false,
+    "light": "moonlight",
+    "prompt": "a purple winged fox",
+    "setting": "pine lake",
+    "subject": 49,
+    "world": 53
+  },
+  {
+    "action": "fishing",
+    "actor": "robot",
+    "color": null,
+    "heldAction": false,
+    "light": "sunset",
+    "prompt": "a lonely robot fishing beneath a cherry blossom tree at sunset",
+    "setting": "cherry pond",
+    "subject": 10,
+    "world": 32
+  },
+  {
+    "action": "driving",
+    "actor": "rabbit",
+    "color": "rose",
+    "heldAction": false,
+    "light": "sunset",
+    "prompt": "a rose rabbit driving a car by a lake at sunset",
+    "setting": "pine lake",
+    "subject": 92,
+    "world": 4
+  },
+  {
+    "action": "playing keys",
+    "actor": "owl",
+    "color": "golden",
+    "heldAction": false,
+    "light": "dawn",
+    "prompt": "a golden owl playing the keyboard at sunrise",
+    "setting": "cherry pond",
+    "subject": 158,
+    "world": 19
+  },
+  {
+    "action": "reading",
+    "actor": "cat",
+    "color": "blue",
+    "heldAction": false,
+    "light": "daylight",
+    "prompt": "a blue cat reading by the water",
+    "setting": "pine lake",
+    "subject": 141,
+    "world": 70
+  },
+  {
+    "action": "playing guitar",
+    "actor": "toad",
+    "color": "green",
+    "heldAction": false,
+    "light": "dawn",
+    "prompt": "a green toad playing a guitar by the canal",
+    "setting": "canal",
+    "subject": 87,
+    "world": 95
+  }
+]

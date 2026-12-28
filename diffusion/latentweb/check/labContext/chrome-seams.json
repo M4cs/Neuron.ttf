@@ -1,0 +1,368 @@
+{
+  "source": "1367c17d39a9042f0043a764d4cae8dc1fedd64a39094d2c94b9709f83ffb59c",
+  "transport": "9cd9d1a0df80daaaaaf8a9fde4303b3007de800e57a74848e4dd6fdcad9428f5",
+  "width": 192,
+  "height": 128,
+  "step": 8,
+  "prompt": "a lonely robot fishing beneath a cherry blossom tree at sunset",
+  "seed": 0,
+  "browser": "chrome",
+  "cases": {
+    "default": "",
+    "flat": "--raster:translateZ(0)"
+  },
+  "results": [
+    {
+      "browser": "159.0.8154.113",
+      "viewport": [
+        1440,
+        920
+      ],
+      "dpr": 1,
+      "case": "default",
+      "bounds": {
+        "x": 69.84375,
+        "y": 195.34375,
+        "width": 849.59375,
+        "height": 566.390625
+      },
+      "centers": 24576,
+      "different": 0,
+      "centerErrors": 0,
+      "centerPeak": 0,
+      "flat": 241378,
+      "gaps": 0,
+      "flatPeak": 0
+    },
+    {
+      "browser": "159.0.8154.113",
+      "viewport": [
+        1440,
+        920
+      ],
+      "dpr": 1,
+      "case": "flat",
+      "bounds": {
+        "x": 69.84375,
+        "y": 195.34375,
+        "width": 849.59375,
+        "height": 566.390625
+      },
+      "centers": 24576,
+      "different": 0,
+      "centerErrors": 0,
+      "centerPeak": 0,
+      "flat": 241378,
+      "gaps": 0,
+      "flatPeak": 0
+    },
+    {
+      "browser": "159.0.8154.113",
+      "viewport": [
+        1440,
+        920
+      ],
+      "dpr": 2,
+      "case": "default",
+      "bounds": {
+        "x": 69.84375,
+        "y": 195.34375,
+        "width": 849.59375,
+        "height": 566.390625
+      },
+      "centers": 24576,
+      "different": 0,
+      "centerErrors": 0,
+      "centerPeak": 0,
+      "flat": 963272,
+      "gaps": 0,
+      "flatPeak": 0
+    },
+    {
+      "browser": "159.0.8154.113",
+      "viewport": [
+        1440,
+        920
+      ],
+      "dpr": 2,
+      "case": "flat",
+      "bounds": {
+        "x": 69.84375,
+        "y": 195.34375,
+        "width": 849.59375,
+        "height": 566.390625
+      },
+      "centers": 24576,
+      "different": 0,
+      "centerErrors": 0,
+      "centerPeak": 0,
+      "flat": 963272,
+      "gaps": 33256,
+      "flatPeak": 74
+    },
+    {
+      "browser": "159.0.8154.113",
+      "viewport": [
+        1280,
+        820
+      ],
+      "dpr": 1.25,
+      "case": "default",
+      "bounds": {
+        "x": 62.078125,
+        "y": 181.75,
+        "width": 755.203125,
+        "height": 503.46875
+      },
+      "centers": 24576,
+      "different": 0,
+      "centerErrors": 0,
+      "centerPeak": 0,
+      "flat": 298296,
+      "gaps": 0,
+      "flatPeak": 0
+    },
+    {
+      "browser": "159.0.8154.113",
+      "viewport": [
+        1280,
+        820
+      ],
+      "dpr": 1.25,
+      "case": "flat",
+      "bounds": {
+        "x": 62.078125,
+        "y": 181.75,
+        "width": 755.203125,
+        "height": 503.46875
+      },
+      "centers": 24576,
+      "different": 0,
+      "centerErrors": 0,
+      "centerPeak": 0,
+      "flat": 298296,
+      "gaps": 22197,
+      "flatPeak": 74
+    },
+    {
+      "browser": "159.0.8154.113",
+      "viewport": [
+        390,
+        844
+      ],
+      "dpr": 1,
+      "case": "default",
+      "bounds": {
+        "x": 17,
+        "y": 146,
+        "width": 356,
+        "height": 237.328125
+      },
+      "centers": 24576,
+      "different": 0,
+      "centerErrors": 0,
+      "centerPeak": 0,
+      "flat": 42350,
+      "gaps": 0,
+      "flatPeak": 0
+    },
+    {
+      "browser": "159.0.8154.113",
+      "viewport": [
+        390,
+        844
+      ],
+      "dpr": 1,
+      "case": "flat",
+      "bounds": {
+        "x": 17,
+        "y": 146,
+        "width": 356,
+        "height": 237.328125
+      },
+      "centers": 24576,
+      "different": 0,
+      "centerErrors": 0,
+      "centerPeak": 0,
+      "flat": 42350,
+      "gaps": 0,
+      "flatPeak": 0
+    },
+    {
+      "browser": "159.0.8154.113",
+      "viewport": [
+        390,
+        844
+      ],
+      "dpr": 1.5,
+      "case": "default",
+      "bounds": {
+        "x": 17,
+        "y": 146.203125,
+        "width": 356,
+        "height": 237.328125
+      },
+      "centers": 24576,
+      "different": 0,
+      "centerErrors": 0,
+      "centerPeak": 0,
+      "flat": 95809,
+      "gaps": 0,
+      "flatPeak": 0
+    },
+    {
+      "browser": "159.0.8154.113",
+      "viewport": [
+        390,
+        844
+      ],
+      "dpr": 1.5,
+      "case": "flat",
+      "bounds": {
+        "x": 17,
+        "y": 146.203125,
+        "width": 356,
+        "height": 237.328125
+      },
+      "centers": 24576,
+      "different": 0,
+      "centerErrors": 0,
+      "centerPeak": 0,
+      "flat": 95809,
+      "gaps": 0,
+      "flatPeak": 0
+    },
+    {
+      "browser": "159.0.8154.113",
+      "viewport": [
+        390,
+        844
+      ],
+      "dpr": 2,
+      "case": "default",
+      "bounds": {
+        "x": 17,
+        "y": 146.203125,
+        "width": 356,
+        "height": 237.328125
+      },
+      "centers": 24576,
+      "different": 0,
+      "centerErrors": 0,
+      "centerPeak": 0,
+      "flat": 169963,
+      "gaps": 0,
+      "flatPeak": 0
+    },
+    {
+      "browser": "159.0.8154.113",
+      "viewport": [
+        390,
+        844
+      ],
+      "dpr": 2,
+      "case": "flat",
+      "bounds": {
+        "x": 17,
+        "y": 146.203125,
+        "width": 356,
+        "height": 237.328125
+      },
+      "centers": 24576,
+      "different": 0,
+      "centerErrors": 0,
+      "centerPeak": 0,
+      "flat": 169963,
+      "gaps": 0,
+      "flatPeak": 0
+    },
+    {
+      "browser": "159.0.8154.113",
+      "viewport": [
+        390,
+        844
+      ],
+      "dpr": 3,
+      "case": "default",
+      "bounds": {
+        "x": 17,
+        "y": 146.203125,
+        "width": 356,
+        "height": 237.328125
+      },
+      "centers": 24576,
+      "different": 0,
+      "centerErrors": 0,
+      "centerPeak": 0,
+      "flat": 381535,
+      "gaps": 0,
+      "flatPeak": 0
+    },
+    {
+      "browser": "159.0.8154.113",
+      "viewport": [
+        390,
+        844
+      ],
+      "dpr": 3,
+      "case": "flat",
+      "bounds": {
+        "x": 17,
+        "y": 146.203125,
+        "width": 356,
+        "height": 237.328125
+      },
+      "centers": 24576,
+      "different": 0,
+      "centerErrors": 0,
+      "centerPeak": 0,
+      "flat": 381535,
+      "gaps": 20016,
+      "flatPeak": 74
+    },
+    {
+      "browser": "159.0.8154.113",
+      "viewport": [
+        320,
+        568
+      ],
+      "dpr": 1,
+      "case": "default",
+      "bounds": {
+        "x": 12,
+        "y": 138,
+        "width": 296,
+        "height": 197.328125
+      },
+      "centers": 24576,
+      "different": 0,
+      "centerErrors": 0,
+      "centerPeak": 0,
+      "flat": 28692,
+      "gaps": 0,
+      "flatPeak": 0
+    },
+    {
+      "browser": "159.0.8154.113",
+      "viewport": [
+        320,
+        568
+      ],
+      "dpr": 1,
+      "case": "flat",
+      "bounds": {
+        "x": 12,
+        "y": 138,
+        "width": 296,
+        "height": 197.328125
+      },
+      "centers": 24576,
+      "different": 0,
+      "centerErrors": 0,
+      "centerPeak": 0,
+      "flat": 28692,
+      "gaps": 0,
+      "flatPeak": 0
+    }
+  ]
+}

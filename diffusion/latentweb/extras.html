@@ -1,0 +1,17 @@
+<dialog id="dictionary" aria-labelledby="dictionaryTitle">
+  <div class="subhead"><h2 id="dictionaryTitle">@@BROWSE@@</h2>
+    <button id="close" class="close" aria-label="Close prompt list">[icon:close]</button>
+  </div>
+  <p id="guideHelp">@@HELP@@</p>
+  @@GUIDETABS@@
+  <label class="filter">[icon:search]<input id="search" type="search" aria-label="Filter the prompt list" placeholder="Search by subject or setting" autocomplete="off" autocapitalize="off"></label>
+  <div class="results" id="results">@@RESULTS@@</div>
+  <small id="total" role="status"></small>
+</dialog>
+<div id="toast" role="status" hidden></div>
+<script>
+(() => {
+'use strict'
+@@SCRIPT@@
+})()
+</script>

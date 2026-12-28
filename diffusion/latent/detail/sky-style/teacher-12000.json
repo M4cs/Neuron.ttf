@@ -1,0 +1,335 @@
+{
+  "batch": 48,
+  "beta": 0.00065,
+  "curve": [
+    {
+      "priorEntropy": 0.8481018543243408,
+      "reconstAccuracy": 0.11716270446777344,
+      "step": 1,
+      "styleSensitivity": 0.049239158630371094,
+      "targetEntropy": 0.1288968324661255,
+      "trainCE": 2.8423032760620117,
+      "trainKL": 48.938072204589844,
+      "unconditionalStyle": 0.1163848266005516
+    },
+    {
+      "priorEntropy": 0.10607689619064331,
+      "reconstAccuracy": 0.7699750661849976,
+      "step": 400,
+      "styleSensitivity": 0.3384501338005066,
+      "targetEntropy": 0.1288968324661255,
+      "trainCE": 0.7648985385894775,
+      "trainKL": 246.3632049560547,
+      "unconditionalStyle": 0.5138747096061707
+    },
+    {
+      "priorEntropy": 0.10084003210067749,
+      "reconstAccuracy": 0.7980518341064453,
+      "step": 800,
+      "styleSensitivity": 0.2888832092285156,
+      "targetEntropy": 0.1288968324661255,
+      "trainCE": 0.6324298977851868,
+      "trainKL": 228.169921875,
+      "unconditionalStyle": 0.5592686533927917
+    },
+    {
+      "priorEntropy": 0.10056452453136444,
+      "reconstAccuracy": 0.8103036880493164,
+      "step": 1200,
+      "styleSensitivity": 0.2701711654663086,
+      "targetEntropy": 0.1288968324661255,
+      "trainCE": 0.5932555198669434,
+      "trainKL": 206.7066650390625,
+      "unconditionalStyle": 0.5837243795394897
+    },
+    {
+      "priorEntropy": 0.09810684621334076,
+      "reconstAccuracy": 0.8142341375350952,
+      "step": 1600,
+      "styleSensitivity": 0.2404937744140625,
+      "targetEntropy": 0.1288968324661255,
+      "trainCE": 0.5362445116043091,
+      "trainKL": 181.08663940429688,
+      "unconditionalStyle": 0.6063470840454102
+    },
+    {
+      "priorEntropy": 0.09663616120815277,
+      "reconstAccuracy": 0.8220376968383789,
+      "step": 2000,
+      "styleSensitivity": 0.2247832715511322,
+      "targetEntropy": 0.1288968324661255,
+      "trainCE": 0.5484120845794678,
+      "trainKL": 171.31622314453125,
+      "unconditionalStyle": 0.6230704188346863
+    },
+    {
+      "priorEntropy": 0.09631901979446411,
+      "reconstAccuracy": 0.8250106573104858,
+      "step": 2400,
+      "styleSensitivity": 0.21346569061279297,
+      "targetEntropy": 0.1288968324661255,
+      "trainCE": 0.5459741950035095,
+      "trainKL": 166.08676147460938,
+      "unconditionalStyle": 0.6296800374984741
+    },
+    {
+      "priorEntropy": 0.09738120436668396,
+      "reconstAccuracy": 0.826869010925293,
+      "step": 2800,
+      "styleSensitivity": 0.21119022369384766,
+      "targetEntropy": 0.1288968324661255,
+      "trainCE": 0.5467098355293274,
+      "trainKL": 153.25970458984375,
+      "unconditionalStyle": 0.6333106756210327
+    },
+    {
+      "priorEntropy": 0.0976916030049324,
+      "reconstAccuracy": 0.8292669057846069,
+      "step": 3200,
+      "styleSensitivity": 0.21149668097496033,
+      "targetEntropy": 0.1288968324661255,
+      "trainCE": 0.5441162586212158,
+      "trainKL": 146.47494506835938,
+      "unconditionalStyle": 0.6360794901847839
+    },
+    {
+      "priorEntropy": 0.09712768346071243,
+      "reconstAccuracy": 0.8300323486328125,
+      "step": 3600,
+      "styleSensitivity": 0.20555083453655243,
+      "targetEntropy": 0.1288968324661255,
+      "trainCE": 0.530325174331665,
+      "trainKL": 144.73452758789062,
+      "unconditionalStyle": 0.6424226760864258
+    },
+    {
+      "priorEntropy": 0.09727905690670013,
+      "reconstAccuracy": 0.8319193720817566,
+      "step": 4000,
+      "styleSensitivity": 0.20176982879638672,
+      "targetEntropy": 0.1288968324661255,
+      "trainCE": 0.5233029127120972,
+      "trainKL": 136.87045288085938,
+      "unconditionalStyle": 0.6455256342887878
+    },
+    {
+      "priorEntropy": 0.09764079749584198,
+      "reconstAccuracy": 0.8322505950927734,
+      "step": 4400,
+      "styleSensitivity": 0.19705645740032196,
+      "targetEntropy": 0.1288968324661255,
+      "trainCE": 0.5352957248687744,
+      "trainKL": 131.5159912109375,
+      "unconditionalStyle": 0.651211142539978
+    },
+    {
+      "priorEntropy": 0.09715697169303894,
+      "reconstAccuracy": 0.8325662612915039,
+      "step": 4800,
+      "styleSensitivity": 0.1937805861234665,
+      "targetEntropy": 0.1288968324661255,
+      "trainCE": 0.5095860958099365,
+      "trainKL": 122.0902099609375,
+      "unconditionalStyle": 0.6536986231803894
+    },
+    {
+      "priorEntropy": 0.09675825387239456,
+      "reconstAccuracy": 0.8344100713729858,
+      "step": 5200,
+      "styleSensitivity": 0.18631808459758759,
+      "targetEntropy": 0.1288968324661255,
+      "trainCE": 0.5059428215026855,
+      "trainKL": 117.52069091796875,
+      "unconditionalStyle": 0.6625859141349792
+    },
+    {
+      "priorEntropy": 0.09830716252326965,
+      "reconstAccuracy": 0.8349615931510925,
+      "step": 5600,
+      "styleSensitivity": 0.18579229712486267,
+      "targetEntropy": 0.1288968324661255,
+      "trainCE": 0.5230571031570435,
+      "trainKL": 118.84516906738281,
+      "unconditionalStyle": 0.6650714874267578
+    },
+    {
+      "priorEntropy": 0.09825162589550018,
+      "reconstAccuracy": 0.8361803889274597,
+      "step": 6000,
+      "styleSensitivity": 0.1831776350736618,
+      "targetEntropy": 0.1288968324661255,
+      "trainCE": 0.5360572338104248,
+      "trainKL": 117.23405456542969,
+      "unconditionalStyle": 0.6698802709579468
+    },
+    {
+      "priorEntropy": 0.09710783511400223,
+      "reconstAccuracy": 0.8337545394897461,
+      "step": 6400,
+      "styleSensitivity": 0.17933368682861328,
+      "targetEntropy": 0.1288968324661255,
+      "trainCE": 0.5855057835578918,
+      "trainKL": 121.08837890625,
+      "unconditionalStyle": 0.6728150248527527
+    },
+    {
+      "priorEntropy": 0.09802799671888351,
+      "reconstAccuracy": 0.837602972984314,
+      "step": 6800,
+      "styleSensitivity": 0.18207423388957977,
+      "targetEntropy": 0.1288968324661255,
+      "trainCE": 0.5211317539215088,
+      "trainKL": 123.007568359375,
+      "unconditionalStyle": 0.67449951171875
+    },
+    {
+      "priorEntropy": 0.09536901116371155,
+      "reconstAccuracy": 0.8387088775634766,
+      "step": 7200,
+      "styleSensitivity": 0.16811594367027283,
+      "targetEntropy": 0.1288968324661255,
+      "trainCE": 0.5038951635360718,
+      "trainKL": 111.06698608398438,
+      "unconditionalStyle": 0.6878328323364258
+    },
+    {
+      "priorEntropy": 0.09766476601362228,
+      "reconstAccuracy": 0.8399677276611328,
+      "step": 7600,
+      "styleSensitivity": 0.17479515075683594,
+      "targetEntropy": 0.1288968324661255,
+      "trainCE": 0.5186136960983276,
+      "trainKL": 117.2373275756836,
+      "unconditionalStyle": 0.6850935816764832
+    },
+    {
+      "priorEntropy": 0.09791158139705658,
+      "reconstAccuracy": 0.8404092788696289,
+      "step": 8000,
+      "styleSensitivity": 0.17186102271080017,
+      "targetEntropy": 0.1288968324661255,
+      "trainCE": 0.5318217277526855,
+      "trainKL": 111.81193542480469,
+      "unconditionalStyle": 0.6889909505844116
+    },
+    {
+      "priorEntropy": 0.09758955240249634,
+      "reconstAccuracy": 0.8412215113639832,
+      "step": 8400,
+      "styleSensitivity": 0.17102527618408203,
+      "targetEntropy": 0.1288968324661255,
+      "trainCE": 0.5034358501434326,
+      "trainKL": 114.53826904296875,
+      "unconditionalStyle": 0.6896483302116394
+    },
+    {
+      "priorEntropy": 0.09664800763130188,
+      "reconstAccuracy": 0.8419812917709351,
+      "step": 8800,
+      "styleSensitivity": 0.1694447249174118,
+      "targetEntropy": 0.1288968324661255,
+      "trainCE": 0.498226523399353,
+      "trainKL": 112.91471862792969,
+      "unconditionalStyle": 0.6902627944946289
+    },
+    {
+      "priorEntropy": 0.09662255644798279,
+      "reconstAccuracy": 0.8422565460205078,
+      "step": 9200,
+      "styleSensitivity": 0.1690998077392578,
+      "targetEntropy": 0.1288968324661255,
+      "trainCE": 0.47483718395233154,
+      "trainKL": 112.9932861328125,
+      "unconditionalStyle": 0.6912425756454468
+    },
+    {
+      "priorEntropy": 0.09725429117679596,
+      "reconstAccuracy": 0.8425995707511902,
+      "step": 9600,
+      "styleSensitivity": 0.16731548309326172,
+      "targetEntropy": 0.1288968324661255,
+      "trainCE": 0.5138483047485352,
+      "trainKL": 116.3739013671875,
+      "unconditionalStyle": 0.6933196783065796
+    },
+    {
+      "priorEntropy": 0.09784257411956787,
+      "reconstAccuracy": 0.8433367609977722,
+      "step": 10000,
+      "styleSensitivity": 0.16991233825683594,
+      "targetEntropy": 0.1288968324661255,
+      "trainCE": 0.5258510112762451,
+      "trainKL": 117.0079345703125,
+      "unconditionalStyle": 0.693328857421875
+    },
+    {
+      "priorEntropy": 0.09816275537014008,
+      "reconstAccuracy": 0.8433851003646851,
+      "step": 10400,
+      "styleSensitivity": 0.16942374408245087,
+      "targetEntropy": 0.1288968324661255,
+      "trainCE": 0.48680368065834045,
+      "trainKL": 111.89439392089844,
+      "unconditionalStyle": 0.69438236951828
+    },
+    {
+      "priorEntropy": 0.09795299172401428,
+      "reconstAccuracy": 0.8436985015869141,
+      "step": 10800,
+      "styleSensitivity": 0.1664266586303711,
+      "targetEntropy": 0.1288968324661255,
+      "trainCE": 0.5025354027748108,
+      "trainKL": 111.1816635131836,
+      "unconditionalStyle": 0.6955856084823608
+    },
+    {
+      "priorEntropy": 0.09732003509998322,
+      "reconstAccuracy": 0.8437032699584961,
+      "step": 11200,
+      "styleSensitivity": 0.16435465216636658,
+      "targetEntropy": 0.1288968324661255,
+      "trainCE": 0.49019134044647217,
+      "trainKL": 111.03728485107422,
+      "unconditionalStyle": 0.6973133087158203
+    },
+    {
+      "priorEntropy": 0.09728299081325531,
+      "reconstAccuracy": 0.8444852828979492,
+      "step": 11600,
+      "styleSensitivity": 0.16547934710979462,
+      "targetEntropy": 0.1288968324661255,
+      "trainCE": 0.5012649297714233,
+      "trainKL": 118.51390075683594,
+      "unconditionalStyle": 0.6969646215438843
+    },
+    {
+      "priorEntropy": 0.09711506217718124,
+      "reconstAccuracy": 0.8446515798568726,
+      "step": 12000,
+      "styleSensitivity": 0.16506735980510712,
+      "targetEntropy": 0.1288968324661255,
+      "trainCE": 0.4849095344543457,
+      "trainKL": 111.50859069824219,
+      "unconditionalStyle": 0.6974376440048218
+    }
+  ],
+  "lr": 0.002,
+  "params": 2459468,
+  "schedule": 12000,
+  "seed": 81022,
+  "selection": {
+    "calibration": [
+      "8f8dced4c2c7b4e04c250690bc94ef3d522068bf40ba50503bfc81c54ad23688",
+      "0de08ba6a1269f2f1533ced089adde6d1e5f2713817f52fbc9213aa4a0e3fb72",
+      1440
+    ],
+    "train": [
+      "816e6bd09a2cad2345543a8d67d4ff1427131faa069adeaf62b3ba84abe6f987",
+      "0f7ccbfab823f0ba7cbbeef4657505596cb12bcd57899ec440c581b5a408a80c",
+      15840
+    ]
+  },
+  "steps": 12000,
+  "teacher": "6f46651c9458951a02c77ce0d695adf3ebafc0fd4d4cfd9282d9a9e2856fe2e1",
+  "torch": "2.4.0+cu124"
+}

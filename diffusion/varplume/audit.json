@@ -1,0 +1,389 @@
+{
+  "allBeaks": {
+    "average": 0.99967,
+    "maximum": 1.0,
+    "minimum": 0.897368,
+    "n": 20160
+  },
+  "allEyes": {
+    "average": 1.0,
+    "maximum": 1.0,
+    "minimum": 1.0,
+    "n": 20160
+  },
+  "allPairs": 20160,
+  "allTopMargin": {
+    "average": 19.6625,
+    "maximum": 59.0,
+    "minimum": 6.0,
+    "n": 20160
+  },
+  "checkedDirections": {
+    "left": 420,
+    "right": 420
+  },
+  "chestOverlap": {
+    "average": 259.667063,
+    "maximum": 495.0,
+    "minimum": 102.0,
+    "n": 20160
+  },
+  "clippedHeads": 0,
+  "counts": {
+    "test_both": 100,
+    "test_design": 600,
+    "test_pose": 500,
+    "train": 3000
+  },
+  "distinctActionDesignPoses": {
+    "cycling": 42,
+    "dancing": 42,
+    "driving": 42,
+    "jumping": 42,
+    "riding": 42,
+    "running": 42,
+    "skateboarding": 42,
+    "sleeping": 42,
+    "snowboarding": 42,
+    "surfing": 42
+  },
+  "geometryGroups": 420,
+  "heads": "ff76834edefce7613857e5032b62dfdce14f93b0ccbc403c255e4a08efcf3ed9",
+  "matchedPairs": 3360,
+  "outsideOnePixel": [],
+  "pelicanTopMargin": {
+    "average": 19.85,
+    "maximum": 59.0,
+    "minimum": 9.0,
+    "n": 1680
+  },
+  "perAction": {
+    "cycling": {
+      "contactPixels": {
+        "farGrip": {
+          "average": 0.0,
+          "maximum": 0.0,
+          "minimum": 0.0,
+          "n": 336
+        },
+        "farPedal": {
+          "average": 0.0,
+          "maximum": 0.0,
+          "minimum": 0.0,
+          "n": 336
+        },
+        "nearGrip": {
+          "average": 0.0,
+          "maximum": 0.0,
+          "minimum": 0.0,
+          "n": 336
+        },
+        "nearPedal": {
+          "average": 0.0,
+          "maximum": 0.0,
+          "minimum": 0.0,
+          "n": 336
+        }
+      },
+      "metrics": {
+        "beak": {
+          "average": 1.0,
+          "maximum": 1.0,
+          "minimum": 1.0,
+          "n": 336
+        },
+        "bodyOverlap": {
+          "average": 339.479167,
+          "maximum": 483.0,
+          "minimum": 247.0,
+          "n": 336
+        },
+        "eye": {
+          "average": 1.0,
+          "maximum": 1.0,
+          "minimum": 1.0,
+          "n": 336
+        }
+      }
+    },
+    "dancing": {
+      "contactPixels": {},
+      "metrics": {
+        "beak": {
+          "average": 1.0,
+          "maximum": 1.0,
+          "minimum": 1.0,
+          "n": 336
+        },
+        "bodyOverlap": {
+          "average": 242.857143,
+          "maximum": 399.0,
+          "minimum": 103.0,
+          "n": 336
+        },
+        "eye": {
+          "average": 1.0,
+          "maximum": 1.0,
+          "minimum": 1.0,
+          "n": 336
+        }
+      }
+    },
+    "driving": {
+      "contactPixels": {
+        "farGrip": {
+          "average": 0.0,
+          "maximum": 0.0,
+          "minimum": 0.0,
+          "n": 336
+        },
+        "nearGrip": {
+          "average": 0.0,
+          "maximum": 0.0,
+          "minimum": 0.0,
+          "n": 336
+        }
+      },
+      "metrics": {
+        "beak": {
+          "average": 0.996771,
+          "maximum": 1.0,
+          "minimum": 0.897368,
+          "n": 336
+        },
+        "bodyOverlap": {
+          "average": 229.0625,
+          "maximum": 254.0,
+          "minimum": 206.0,
+          "n": 336
+        },
+        "eye": {
+          "average": 1.0,
+          "maximum": 1.0,
+          "minimum": 1.0,
+          "n": 336
+        }
+      }
+    },
+    "jumping": {
+      "contactPixels": {},
+      "metrics": {
+        "beak": {
+          "average": 1.0,
+          "maximum": 1.0,
+          "minimum": 1.0,
+          "n": 336
+        },
+        "bodyOverlap": {
+          "average": 256.556548,
+          "maximum": 347.0,
+          "minimum": 143.0,
+          "n": 336
+        },
+        "eye": {
+          "average": 1.0,
+          "maximum": 1.0,
+          "minimum": 1.0,
+          "n": 336
+        }
+      }
+    },
+    "riding": {
+      "contactPixels": {
+        "farGrip": {
+          "average": 1.0,
+          "maximum": 1.0,
+          "minimum": 1.0,
+          "n": 336
+        },
+        "nearGrip": {
+          "average": 0.0,
+          "maximum": 0.0,
+          "minimum": 0.0,
+          "n": 336
+        },
+        "nearPeg": {
+          "average": 1.0,
+          "maximum": 1.0,
+          "minimum": 1.0,
+          "n": 336
+        }
+      },
+      "metrics": {
+        "beak": {
+          "average": 1.0,
+          "maximum": 1.0,
+          "minimum": 1.0,
+          "n": 336
+        },
+        "bodyOverlap": {
+          "average": 283.803571,
+          "maximum": 395.0,
+          "minimum": 221.0,
+          "n": 336
+        },
+        "eye": {
+          "average": 1.0,
+          "maximum": 1.0,
+          "minimum": 1.0,
+          "n": 336
+        }
+      }
+    },
+    "running": {
+      "contactPixels": {},
+      "metrics": {
+        "beak": {
+          "average": 1.0,
+          "maximum": 1.0,
+          "minimum": 1.0,
+          "n": 336
+        },
+        "bodyOverlap": {
+          "average": 259.797619,
+          "maximum": 312.0,
+          "minimum": 227.0,
+          "n": 336
+        },
+        "eye": {
+          "average": 1.0,
+          "maximum": 1.0,
+          "minimum": 1.0,
+          "n": 336
+        }
+      }
+    },
+    "skateboarding": {
+      "contactPixels": {
+        "farContact": {
+          "average": 0.0,
+          "maximum": 0.0,
+          "minimum": 0.0,
+          "n": 336
+        },
+        "nearContact": {
+          "average": 0.0,
+          "maximum": 0.0,
+          "minimum": 0.0,
+          "n": 336
+        }
+      },
+      "metrics": {
+        "beak": {
+          "average": 1.0,
+          "maximum": 1.0,
+          "minimum": 1.0,
+          "n": 336
+        },
+        "bodyOverlap": {
+          "average": 284.580357,
+          "maximum": 439.0,
+          "minimum": 230.0,
+          "n": 336
+        },
+        "eye": {
+          "average": 1.0,
+          "maximum": 1.0,
+          "minimum": 1.0,
+          "n": 336
+        }
+      }
+    },
+    "sleeping": {
+      "contactPixels": {},
+      "metrics": {
+        "beak": {
+          "average": 1.0,
+          "maximum": 1.0,
+          "minimum": 1.0,
+          "n": 336
+        },
+        "bodyOverlap": {
+          "average": 185.800595,
+          "maximum": 258.0,
+          "minimum": 131.0,
+          "n": 336
+        },
+        "eye": {
+          "average": 1.0,
+          "maximum": 1.0,
+          "minimum": 1.0,
+          "n": 336
+        }
+      }
+    },
+    "snowboarding": {
+      "contactPixels": {
+        "farContact": {
+          "average": 0.0,
+          "maximum": 0.0,
+          "minimum": 0.0,
+          "n": 336
+        },
+        "nearContact": {
+          "average": 0.0,
+          "maximum": 0.0,
+          "minimum": 0.0,
+          "n": 336
+        }
+      },
+      "metrics": {
+        "beak": {
+          "average": 1.0,
+          "maximum": 1.0,
+          "minimum": 1.0,
+          "n": 336
+        },
+        "bodyOverlap": {
+          "average": 279.732143,
+          "maximum": 389.0,
+          "minimum": 227.0,
+          "n": 336
+        },
+        "eye": {
+          "average": 1.0,
+          "maximum": 1.0,
+          "minimum": 1.0,
+          "n": 336
+        }
+      }
+    },
+    "surfing": {
+      "contactPixels": {
+        "farContact": {
+          "average": 0.0,
+          "maximum": 0.0,
+          "minimum": 0.0,
+          "n": 336
+        },
+        "nearContact": {
+          "average": 0.0,
+          "maximum": 0.0,
+          "minimum": 0.0,
+          "n": 336
+        }
+      },
+      "metrics": {
+        "beak": {
+          "average": 1.0,
+          "maximum": 1.0,
+          "minimum": 1.0,
+          "n": 336
+        },
+        "bodyOverlap": {
+          "average": 250.169643,
+          "maximum": 349.0,
+          "minimum": 170.0,
+          "n": 336
+        },
+        "eye": {
+          "average": 1.0,
+          "maximum": 1.0,
+          "minimum": 1.0,
+          "n": 336
+        }
+      }
+    }
+  },
+  "sourcePairs": 4200
+}

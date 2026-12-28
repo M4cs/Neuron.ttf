@@ -1,0 +1,66 @@
+[
+  {
+    "scene": 64,
+    "design": "Glasswater Pass",
+    "split": "train",
+    "body": 1351,
+    "bodySplit": "train",
+    "pelican": 0
+  },
+  {
+    "scene": 74,
+    "design": "Glasswater Pass",
+    "split": "train",
+    "body": 1344,
+    "bodySplit": "train",
+    "pelican": 2
+  },
+  {
+    "scene": 85,
+    "design": "Copper Falls",
+    "split": "train",
+    "body": 1409,
+    "bodySplit": "train",
+    "pelican": 1
+  },
+  {
+    "scene": 91,
+    "design": "Copper Falls",
+    "split": "train",
+    "body": 1424,
+    "bodySplit": "train",
+    "pelican": 0
+  },
+  {
+    "scene": 103,
+    "design": "Bellflower Reach",
+    "split": "train",
+    "body": 1461,
+    "bodySplit": "train",
+    "pelican": 2
+  },
+  {
+    "scene": 105,
+    "design": "Bellflower Reach",
+    "split": "train",
+    "body": 1468,
+    "bodySplit": "train",
+    "pelican": 1
+  },
+  {
+    "scene": 118,
+    "design": "Lantern Sound",
+    "split": "test_design",
+    "body": 1524,
+    "bodySplit": "test_both",
+    "pelican": 3
+  },
+  {
+    "scene": 124,
+    "design": "Lantern Sound",
+    "split": "test_design",
+    "body": 1531,
+    "bodySplit": "test_both",
+    "pelican": 0
+  }
+]

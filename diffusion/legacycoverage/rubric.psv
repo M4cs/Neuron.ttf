@@ -1,0 +1,65 @@
+id|route|basis
+legacy-01|full|Toad and blue color are explicit.
+legacy-02|full|Jumping over links the cow to a crescent moon.
+legacy-03|full|Apple receives explicit red.
+legacy-04|partial|Yellow submarine binds as one submarine noun without the yellow control. Reef supplies an underwater scene.
+legacy-05|full|Whale on the space background.
+legacy-06|partial|Dragon flying binds to dragon alone. The relation is over rather than flying over.
+legacy-07|full|Penguin on mountains.
+legacy-08|full|Under links a bicycle and deciduous tree.
+cast-01|full|Driving binds blue toad and convertible. Wheel contact is a separate visual requirement.
+cast-02|full|Playing piano selects action keyboard and cat. Paw placement is a separate requirement.
+cast-03|partial|Pine forest wins over lake. Reading and sunrise remain.
+cast-04|full|Playing music binds guitar and fox with harbor and sunset. Quiet is absent and outside the listed criteria.
+cast-05|partial|Fishing and sunrise remain. City displaces the canal fallback.
+cast-06|full|Flying with wings binds rabbit to wings at night.
+cast-07|partial|Winged has no token. Only the purple fox remains.
+cast-08|partial|Robot, rod and cherry tree become three across. No fishing composition or cherry grove.
+overland-01|full|Fox drives convertible at sunset in the mountains.
+overland-02|equivalent|Motorcycle becomes open motorcycle under the generic driving layout in the city at night. Motorcycle-specific hand contact is unverified.
+overland-03|equivalent|Sea cliffs select the fjord approximation. Fishing and daylight remain.
+overland-04|partial|Below is a relation and drops out. No low viewpoint is selected.
+overland-05|partial|Coast maps to beach without the required cliffs.
+overland-06|partial|Cherry blossoms select garden. Above does not establish the high camera.
+overland-07|partial|Rose becomes an extra object and triggers passenger and driver.
+overland-08|partial|Literal frog follows the words but conflicts with the frozen green toad criterion. The vehicle uses generic driving.
+landscape-01|partial|Wings attach to cherries in front of a lake. No flying viewpoint.
+landscape-02|partial|Harbor and sunset remain. Fishing framing disappears.
+landscape-03|partial|Wings attach to the tree. The intended flying viewpoint is absent.
+landscape-04|partial|Canal maps to lake at sunrise. Driving framing disappears.
+landscape-05|equivalent|Mountain lake is a single alias for the mountains scene with water. Lake is not independently controlled.
+landscape-06|partial|City overrides canal. Dusk selects twilight.
+landscape-07|partial|Cherry blossoms map to garden, water loses priority and reflected is ignored.
+landscape-08|partial|Rainy maps to street, overriding harbor. No rain layer.
+challenge-01|partial|Tokyo maps to a generic neon district. Motorcycle uses driving.
+challenge-02|partial|The castle scene wins and the floating relation is lost.
+challenge-03|equivalent|Noodles map to a broad steaming bowl object in an eating composition.
+challenge-04|partial|Approaching becomes chasing in a park.
+challenge-05|partial|Autumn village maps to autumn park without village architecture.
+challenge-06|full|Painting on canvas binds robot, easel and mage.
+challenge-07|full|Purple whale with space background.
+challenge-08|full|Inside binds the house to the mushroom. Visible containment requires review.
+interaction-01|partial|Holding a gem is selected. Glowing has no local light control.
+interaction-02|partial|The entire coffee pouring phrase maps to pouring tea.
+interaction-03|full|Behind binds dog and window with front-layer window. Visibility is measured separately.
+interaction-04|full|Two frogs with hugging layout. Overlapping arms remain unverified.
+interaction-05|partial|Reflection is absent. Only a solitary rabbit remains.
+interaction-06|full|A nested driving layout binds bird, thought bubble, toad and convertible.
+interaction-07|partial|Reaching is selected. No handlebar target exists.
+interaction-08|full|Leaping over selects the same jumping relation with cow and moon.
+transfer-01|partial|Silver collapses to white and cherry blossoms to garden.
+transfer-02|full|Reading open book, green toad, mountains and sunset.
+transfer-03|partial|The requested canal becomes a lake.
+transfer-04|full|Gold cat and convertible are bound by driving in a city at night.
+transfer-05|equivalent|Motorcycle maps to an open motorcycle under generic driving. Mountains and sunset remain.
+transfer-06|equivalent|Sea cliffs map to fjord. Playing piano selects an action keyboard.
+transfer-07|partial|Silver becomes white. Forest suppresses lake.
+transfer-08|full|Flying free binds owl with cloud over a city at night.
+negative-01|violation|Not has no token. The forbidden driving action is selected.
+negative-02|avoid|No driving. Locks becomes a lock object in a three-across composition.
+negative-03|avoid|No reading. Orders is missing and the default is beside.
+negative-04|avoid|Actual repairing layout, robot, motorcycle and workshop.
+negative-05|violation|Not has no token. The forbidden space scene is selected.
+negative-06|violation|Flurbs has no token. Beside is substituted instead of abstention.
+negative-07|empty|No semantic controls. Paper is still emitted. There is no explicit rejection signal.
+negative-08|avoid|No guitar-playing or motorbike. The model instead rides the guitar.

@@ -1,0 +1,153 @@
+{
+  "name": "Overland",
+  "v": 1,
+  "seed": 1880042,
+  "width": 96,
+  "height": 64,
+  "variants": 9,
+  "calibration": 8,
+  "actors": {
+    "fox": {
+      "train": [
+        "russet",
+        "dune",
+        "brush"
+      ],
+      "test": [
+        "fjord"
+      ],
+      "colors": [
+        "red",
+        "golden",
+        "blue",
+        "purple"
+      ]
+    },
+    "toad": {
+      "train": [
+        "pond",
+        "bark",
+        "glass"
+      ],
+      "test": [
+        "crest"
+      ],
+      "colors": [
+        "blue",
+        "green",
+        "rose",
+        "golden"
+      ]
+    },
+    "robot": {
+      "train": [
+        "harbor",
+        "gauge",
+        "arc"
+      ],
+      "test": [
+        "beacon"
+      ],
+      "colors": [
+        "silver",
+        "blue",
+        "red",
+        "bronze"
+      ]
+    }
+  },
+  "actions": [
+    "driving",
+    "riding",
+    "fishing"
+  ],
+  "objects": {
+    "driving": "convertible",
+    "riding": "motorbike",
+    "fishing": "fishing rod"
+  },
+  "poses": {
+    "driving": "seated",
+    "riding": "riding",
+    "fishing": "seated"
+  },
+  "endpoints": {
+    "driving": [
+      "wheelHub",
+      "frontAxle"
+    ],
+    "riding": [
+      "handlebar",
+      "frontAxle"
+    ],
+    "fishing": [
+      "rodTip",
+      "float"
+    ]
+  },
+  "held": {
+    "fox": "driving",
+    "toad": "fishing",
+    "robot": "riding"
+  },
+  "settings": [
+    "mountains",
+    "cherry grove",
+    "sea cliffs",
+    "city"
+  ],
+  "lights": [
+    "sunset",
+    "daylight",
+    "moonlight"
+  ],
+  "views": [
+    "profile",
+    "high side",
+    "low side"
+  ],
+  "parts": [
+    "sky",
+    "sun",
+    "landscape",
+    "foliage",
+    "architecture",
+    "water",
+    "road",
+    "foreground",
+    "fur",
+    "eye",
+    "head",
+    "torso",
+    "coat",
+    "arm",
+    "hand",
+    "leg",
+    "foot",
+    "metal",
+    "scarf",
+    "wheels",
+    "chrome",
+    "paint",
+    "glass",
+    "door",
+    "seat",
+    "controls",
+    "rod",
+    "line",
+    "lamp"
+  ],
+  "masks": [
+    "environment",
+    "actor",
+    "gear",
+    "foreground"
+  ],
+  "expected": {
+    "train": 1728,
+    "calibration": 216,
+    "test_action": 972,
+    "test_design": 648,
+    "test_both": 324
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "asphalt": {
+    "maximum": 1.0,
+    "mean": 0.9960234719409031,
+    "median": 1.0,
+    "minimum": 0.8899082568807339
+  },
+  "controls": "4d0bb651ac7301070acecadacb4b0c37f96f2ddd29683ea45c9c15c3e4a27377",
+  "exactDuplicates": 0,
+  "frameCount": 4284,
+  "numpy": "1.26.4",
+  "palette": "5d4d2564cdfa93a2c254d6f79c9e4ccfc10e2dddecb3d4ca4e41b2e2a0c5ebb0",
+  "pillow": "12.2.0",
+  "python": "3.11.6",
+  "screen": {
+    "checkedCandidates": 0,
+    "crossSplitNear": 0,
+    "examples": [],
+    "near": 0,
+    "pairs": 9174186,
+    "threshold": 245
+  },
+  "sequence": "fa51aa31447c117b533f273c41881f8c325e54b1da7398434986bcaa1ce63bc8",
+  "settings": {
+    "canal": 504,
+    "cherry grove": 567,
+    "cherry pond": 504,
+    "city": 567,
+    "harbor": 504,
+    "mountains": 567,
+    "pine lake": 504,
+    "sea cliffs": 567
+  },
+  "split": "abfcfe18dabccc3cca76eca6077378838db35972f25c79312fa7d95b9a4072e9",
+  "structural": {
+    "canal": {
+      "matchedSeedVariation": {
+        "maximum": 0.5018310546875,
+        "mean": 0.3632437569754464,
+        "median": 0.36216227213541663,
+        "minimum": 0.24906412760416666
+      },
+      "trainPairs": {
+        "maximum": 0.6339518229166666,
+        "mean": 0.4307281494140625,
+        "median": 0.42950439453125,
+        "minimum": 0.2571207682291667
+      },
+      "trainVsHeld": {
+        "maximum": 0.5973307291666666,
+        "mean": 0.4415163958514178,
+        "median": 0.44110107421875,
+        "minimum": 0.2969156901041667
+      }
+    },
+    "cherry grove": {
+      "matchedSeedVariation": {
+        "maximum": 0.544189453125,
+        "mean": 0.4116565522693452,
+        "median": 0.4114583333333333,
+        "minimum": 0.2790120442708333
+      },
+      "trainPairs": {
+        "maximum": 0.746826171875,
+        "mean": 0.5573334619341563,
+        "median": 0.5605875651041667,
+        "minimum": 0.3220621744791667
+      },
+      "trainVsHeld": {
+        "maximum": 0.6979166666666666,
+        "mean": 0.5185722696437758,
+        "median": 0.5158894856770833,
+        "minimum": 0.3168131510416667
+      }
+    },
+    "cherry pond": {
+      "matchedSeedVariation": {
+        "maximum": 0.4488525390625,
+        "mean": 0.37173665364583336,
+        "median": 0.3755086263020833,
+        "minimum": 0.2696940104166667
+      },
+      "trainPairs": {
+        "maximum": 0.5198160807291666,
+        "mean": 0.38345495153356474,
+        "median": 0.38433837890625,
+        "minimum": 0.2607014973958333
+      },
+      "trainVsHeld": {
+        "maximum": 0.5332438151041666,
+        "mean": 0.3894924587673611,
+        "median": 0.38743082682291663,
+        "minimum": 0.2731119791666667
+      }
+    },
+    "city": {
+      "matchedSeedVariation": {
+        "maximum": 0.6151123046875,
+        "mean": 0.4844900948660714,
+        "median": 0.48490397135416663,
+        "minimum": 0.3404134114583333
+      },
+      "trainPairs": {
+        "maximum": 0.6796061197916666,
+        "mean": 0.5351195786715535,
+        "median": 0.5337117513020833,
+        "minimum": 0.4012451171875
+      },
+      "trainVsHeld": {
+        "maximum": 0.6786295572916666,
+        "mean": 0.5160052264178241,
+        "median": 0.51800537109375,
+        "minimum": 0.3627115885416667
+      }
+    },
+    "harbor": {
+      "matchedSeedVariation": {
+        "maximum": 0.4712727864583333,
+        "mean": 0.3741495768229166,
+        "median": 0.37461344401041663,
+        "minimum": 0.24564615885416666
+      },
+      "trainPairs": {
+        "maximum": 0.5556640625,
+        "mean": 0.38519066704644095,
+        "median": 0.3822835286458333,
+        "minimum": 0.2579345703125
+      },
+      "trainVsHeld": {
+        "maximum": 0.5836181640625,
+        "mean": 0.38514602095992484,
+        "median": 0.38407389322916663,
+        "minimum": 0.22513834635416666
+      }
+    },
+    "mountains": {
+      "matchedSeedVariation": {
+        "maximum": 0.5463053385416666,
+        "mean": 0.4426990327380952,
+        "median": 0.4473470052083333,
+        "minimum": 0.326171875
+      },
+      "trainPairs": {
+        "maximum": 0.6659749348958334,
+        "mean": 0.47424808706275723,
+        "median": 0.46897379557291663,
+        "minimum": 0.3053792317708333
+      },
+      "trainVsHeld": {
+        "maximum": 0.6763102213541666,
+        "mean": 0.5047226642875514,
+        "median": 0.5067342122395833,
+        "minimum": 0.2639973958333333
+      }
+    },
+    "pine lake": {
+      "matchedSeedVariation": {
+        "maximum": 0.5493977864583334,
+        "mean": 0.43668387276785714,
+        "median": 0.43353271484375,
+        "minimum": 0.3258056640625
+      },
+      "trainPairs": {
+        "maximum": 0.6004231770833334,
+        "mean": 0.4352880407262732,
+        "median": 0.4380289713541667,
+        "minimum": 0.24971516927083334
+      },
+      "trainVsHeld": {
+        "maximum": 0.596923828125,
+        "mean": 0.4246413619429977,
+        "median": 0.42104085286458337,
+        "minimum": 0.2509358723958333
+      }
+    },
+    "sea cliffs": {
+      "matchedSeedVariation": {
+        "maximum": 0.5279134114583334,
+        "mean": 0.42405221121651787,
+        "median": 0.42997233072916663,
+        "minimum": 0.3048095703125
+      },
+      "trainPairs": {
+        "maximum": 0.6159261067708334,
+        "mean": 0.4473607192804784,
+        "median": 0.44923909505208337,
+        "minimum": 0.24955240885416666
+      },
+      "trainVsHeld": {
+        "maximum": 0.5760904947916666,
+        "mean": 0.4272432806069959,
+        "median": 0.4309285481770833,
+        "minimum": 0.24641927083333334
+      }
+    }
+  },
+  "supportSamples": {
+    "driving": 1092,
+    "fishing": 1092,
+    "playing guitar": 336,
+    "playing keys": 336,
+    "reading": 336,
+    "riding": 756
+  },
+  "trainTest": {
+    "test": 1224,
+    "train": 3060
+  },
+  "unique": 4284,
+  "verifiedRepeatSamples": 38
+}

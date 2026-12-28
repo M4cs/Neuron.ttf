@@ -1,0 +1,49 @@
+# Fresh families. Each class has six approximate supported interpretations and six controls.
+root|fish|seine|seines for fish
+root|fish|harpoon|harpoons a fish
+root|fish|spin|spins for bass
+root|fish|dip|dips a line
+root|fish|snatch|snatches a trout
+root|fish|nab|nabs a salmon
+root|fly|levitate|levitates
+root|fly|flit|flits through the sky
+root|fly|circle|circles in the air
+root|fly|wheel|wheels above the clouds
+root|fly|coast|coasts through the air
+root|fly|leap|leaps into flight
+root|read|proofread|proofreads a book
+root|read|inspect|inspects a page
+root|read|devour|devours a novel
+root|read|absorb|absorbs a story
+root|read|translate|translates a letter
+root|read|check|checks a manual
+root|guitar|thrum|thrums a guitar
+root|guitar|twang|twangs the strings
+root|guitar|invent|invents a melody
+root|guitar|hammer|hammers a chord
+root|guitar|bend|bends a string
+root|guitar|fiddle|fiddles with a guitar
+negative|none|grill|grills a salmon
+negative|none|weigh|weighs a trout
+negative|none|freeze|freezes a fish
+negative|none|chop|chops a fish
+negative|none|exhibit|exhibits a salmon
+negative|none|unhook|unhooks a fish
+negative|none|inhale|inhales air
+negative|none|predict|predicts the wind
+negative|none|test|tests a wing
+negative|none|photograph|photographs the sky
+negative|none|notice|notices a cloud
+negative|none|measure|measures the altitude
+negative|none|publish|publishes a book
+negative|none|sign|signs a letter
+negative|none|mail|mails a letter
+negative|none|recycle|recycles a newspaper
+negative|none|bind|binds a book
+negative|none|print|prints a page
+negative|none|polish|polishes a guitar
+negative|none|repair|repairs a guitar
+negative|none|borrow|borrows a guitar
+negative|none|assemble|assembles a guitar
+negative|none|tie|ties a string
+negative|none|recognize|recognizes a song

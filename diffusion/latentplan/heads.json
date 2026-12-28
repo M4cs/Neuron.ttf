@@ -1,0 +1,17 @@
+{
+  "active": 1536,
+  "alternatives": 13824,
+  "averageChanged": 99.73148148148148,
+  "joints": "82134faea53b89c34dd3a33eb665ef47e05de01125f22af5244db2ed275d52d6",
+  "maxReserved": 872415232,
+  "nonidentical": 12352,
+  "originalChecks": 884736,
+  "originalDifferences": 0,
+  "positions": 42,
+  "project": "051fd83440e700ae3bc5bc69dff7c9862b0c24e9b428eb22608478785b1f8f4e",
+  "sha256": "3094d7eef5962e0fde405d57ebc7b1aec8357274e83b5e89cd4f0214fb7527b7",
+  "side": 24,
+  "torch": "2.4.0+cu124",
+  "training": "ec6cc789c6a2775bd9d16d98d663689aee0a924132a4d87c6b2677286c7a0212",
+  "weights": "930a64d70493d249783297294d801a19d423072a9efb5f317d59143ca51a3a26"
+}

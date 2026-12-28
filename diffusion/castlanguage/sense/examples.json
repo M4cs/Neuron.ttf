@@ -1,0 +1,5546 @@
+[
+  {
+    "actual": "a blue toad driving a car beneath a cherry blossom tree at sunset",
+    "seed": 0,
+    "text": "a blue toad pilots a car",
+    "track": "devIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": "a silver robot driving a car beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot pilots a car by the canal at dusk",
+    "track": "devIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": "a owl driving a car in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl pilots a car at the harbor at night",
+    "track": "devIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": "a blue toad driving a car beneath a cherry blossom tree at sunset",
+    "seed": 0,
+    "text": "a blue toad accelerates the sedan",
+    "track": "devIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": "a silver robot driving a car beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot accelerates the sedan by the canal at dusk",
+    "track": "devIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": "a owl driving a car in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl accelerates the sedan at the harbor at night",
+    "track": "devIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad zooms in a convertible",
+    "track": "devIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot zooms in a convertible by the canal at dusk",
+    "track": "devIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl zooms in a convertible at the harbor at night",
+    "track": "devIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": "a blue toad driving a car beneath a cherry blossom tree at sunset",
+    "seed": 0,
+    "text": "a blue toad rolls down the highway",
+    "track": "devIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": "a silver robot driving a car beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot rolls down the highway by the canal at dusk",
+    "track": "devIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": "a owl driving a car in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl rolls down the highway at the harbor at night",
+    "track": "devIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad shifts the car",
+    "track": "devIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot shifts the car by the canal at dusk",
+    "track": "devIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl shifts the car at the harbor at night",
+    "track": "devIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": "a blue toad playing the piano in a quiet harbor at dawn",
+    "seed": 0,
+    "text": "a blue toad practices the piano",
+    "track": "devIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": "a silver robot playing the piano beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot practices the piano by the canal at dusk",
+    "track": "devIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": "a owl playing the piano in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl practices the piano at the harbor at night",
+    "track": "devIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad tickles the ivories",
+    "track": "devIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot tickles the ivories by the canal at dusk",
+    "track": "devIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl tickles the ivories at the harbor at night",
+    "track": "devIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad pounds the piano",
+    "track": "devIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot pounds the piano by the canal at dusk",
+    "track": "devIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl pounds the piano at the harbor at night",
+    "track": "devIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad strikes the keys",
+    "track": "devIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot strikes the keys by the canal at dusk",
+    "track": "devIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl strikes the keys at the harbor at night",
+    "track": "devIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": "a blue toad playing the piano in a quiet harbor at dawn",
+    "seed": 0,
+    "text": "a blue toad rehearses at the keyboard",
+    "track": "devIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": "a silver robot playing the piano beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot rehearses at the keyboard by the canal at dusk",
+    "track": "devIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": "a owl playing the piano in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl rehearses at the keyboard at the harbor at night",
+    "track": "devIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad casts a line",
+    "track": "devIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot casts a line by the canal at dusk",
+    "track": "devIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl casts a line at the harbor at night",
+    "track": "devIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad waits for a bite",
+    "track": "devIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot waits for a bite by the canal at dusk",
+    "track": "devIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl waits for a bite at the harbor at night",
+    "track": "devIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad hauls in a trout",
+    "track": "devIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot hauls in a trout by the canal at dusk",
+    "track": "devIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl hauls in a trout at the harbor at night",
+    "track": "devIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad lands a salmon",
+    "track": "devIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot lands a salmon by the canal at dusk",
+    "track": "devIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl lands a salmon at the harbor at night",
+    "track": "devIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad trawls for cod",
+    "track": "devIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot trawls for cod by the canal at dusk",
+    "track": "devIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl trawls for cod at the harbor at night",
+    "track": "devIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": "a blue toad flying beside a city canal in the moonlight",
+    "seed": 0,
+    "text": "a blue toad hovers",
+    "track": "devIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": "a silver robot flying beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot hovers by the canal at dusk",
+    "track": "devIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": "a owl flying in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl hovers at the harbor at night",
+    "track": "devIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad floats through the air",
+    "track": "devIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot floats through the air by the canal at dusk",
+    "track": "devIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl floats through the air at the harbor at night",
+    "track": "devIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": "a blue toad flying beside a city canal in the moonlight",
+    "seed": 0,
+    "text": "a blue toad sails through the clouds",
+    "track": "devIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": "a silver robot flying beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot sails through the clouds by the canal at dusk",
+    "track": "devIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": "a owl flying in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl sails through the clouds at the harbor at night",
+    "track": "devIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad swoops",
+    "track": "devIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot swoops by the canal at dusk",
+    "track": "devIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl swoops at the harbor at night",
+    "track": "devIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad drifts across the sky",
+    "track": "devIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot drifts across the sky by the canal at dusk",
+    "track": "devIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl drifts across the sky at the harbor at night",
+    "track": "devIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": "a blue toad reading a book in a quiet harbor on a sunny day",
+    "seed": 0,
+    "text": "a blue toad peruses a book",
+    "track": "devIntended",
+    "truth": "read"
+  },
+  {
+    "actual": "a silver robot reading a book beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot peruses a book by the canal at dusk",
+    "track": "devIntended",
+    "truth": "read"
+  },
+  {
+    "actual": "a owl reading a book in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl peruses a book at the harbor at night",
+    "track": "devIntended",
+    "truth": "read"
+  },
+  {
+    "actual": "a blue toad reading a book in a quiet harbor on a sunny day",
+    "seed": 0,
+    "text": "a blue toad studies a chapter",
+    "track": "devIntended",
+    "truth": "read"
+  },
+  {
+    "actual": "a silver robot reading a book beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot studies a chapter by the canal at dusk",
+    "track": "devIntended",
+    "truth": "read"
+  },
+  {
+    "actual": "a owl reading a book in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl studies a chapter at the harbor at night",
+    "track": "devIntended",
+    "truth": "read"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad browses a magazine",
+    "track": "devIntended",
+    "truth": "read"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot browses a magazine by the canal at dusk",
+    "track": "devIntended",
+    "truth": "read"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl browses a magazine at the harbor at night",
+    "track": "devIntended",
+    "truth": "read"
+  },
+  {
+    "actual": "a blue toad reading a book in a quiet harbor on a sunny day",
+    "seed": 0,
+    "text": "a blue toad leafs through a novel",
+    "track": "devIntended",
+    "truth": "read"
+  },
+  {
+    "actual": "a silver robot reading a book beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot leafs through a novel by the canal at dusk",
+    "track": "devIntended",
+    "truth": "read"
+  },
+  {
+    "actual": "a owl reading a book in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl leafs through a novel at the harbor at night",
+    "track": "devIntended",
+    "truth": "read"
+  },
+  {
+    "actual": "a blue toad reading a book in a quiet harbor on a sunny day",
+    "seed": 0,
+    "text": "a blue toad flips through a book",
+    "track": "devIntended",
+    "truth": "read"
+  },
+  {
+    "actual": "a silver robot reading a book beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot flips through a book by the canal at dusk",
+    "track": "devIntended",
+    "truth": "read"
+  },
+  {
+    "actual": "a owl reading a book in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl flips through a book at the harbor at night",
+    "track": "devIntended",
+    "truth": "read"
+  },
+  {
+    "actual": "a blue toad playing guitar beneath a cherry blossom tree at sunset",
+    "seed": 0,
+    "text": "a blue toad picks the strings",
+    "track": "devIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": "a silver robot playing guitar beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot picks the strings by the canal at dusk",
+    "track": "devIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": "a owl playing guitar in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl picks the strings at the harbor at night",
+    "track": "devIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad fingers the guitar",
+    "track": "devIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot fingers the guitar by the canal at dusk",
+    "track": "devIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl fingers the guitar at the harbor at night",
+    "track": "devIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad shreds on the guitar",
+    "track": "devIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot shreds on the guitar by the canal at dusk",
+    "track": "devIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl shreds on the guitar at the harbor at night",
+    "track": "devIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad jams on a guitar",
+    "track": "devIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot jams on a guitar by the canal at dusk",
+    "track": "devIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl jams on a guitar at the harbor at night",
+    "track": "devIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad tunes the guitar",
+    "track": "devIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot tunes the guitar by the canal at dusk",
+    "track": "devIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl tunes the guitar at the harbor at night",
+    "track": "devIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad washes a car",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot washes a car by the canal at dusk",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl washes a car at the harbor at night",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad rents a car",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot rents a car by the canal at dusk",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl rents a car at the harbor at night",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad fixes a sedan",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot fixes a sedan by the canal at dusk",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl fixes a sedan at the harbor at night",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad exits a cab",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot exits a cab by the canal at dusk",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl exits a cab at the harbor at night",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad opens the car",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot opens the car by the canal at dusk",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl opens the car at the harbor at night",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad transports a piano",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot transports a piano by the canal at dusk",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl transports a piano at the harbor at night",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad moves a piano",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot moves a piano by the canal at dusk",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl moves a piano at the harbor at night",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad decorates a keyboard",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot decorates a keyboard by the canal at dusk",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl decorates a keyboard at the harbor at night",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad lifts a piano",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot lifts a piano by the canal at dusk",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl lifts a piano at the harbor at night",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad purchases a keyboard",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot purchases a keyboard by the canal at dusk",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl purchases a keyboard at the harbor at night",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad sees a fish",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot sees a fish by the canal at dusk",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl sees a fish at the harbor at night",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad weighs a trout",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot weighs a trout by the canal at dusk",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl weighs a trout at the harbor at night",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad freezes a fish",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot freezes a fish by the canal at dusk",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl freezes a fish at the harbor at night",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad chops a fish",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot chops a fish by the canal at dusk",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl chops a fish at the harbor at night",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad exhibits a salmon",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot exhibits a salmon by the canal at dusk",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl exhibits a salmon at the harbor at night",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad inhales air",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot inhales air by the canal at dusk",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl inhales air at the harbor at night",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad predicts the wind",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot predicts the wind by the canal at dusk",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl predicts the wind at the harbor at night",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad tests a wing",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot tests a wing by the canal at dusk",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl tests a wing at the harbor at night",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad photographs the sky",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot photographs the sky by the canal at dusk",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl photographs the sky at the harbor at night",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad notices a cloud",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot notices a cloud by the canal at dusk",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl notices a cloud at the harbor at night",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad publishes a book",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot publishes a book by the canal at dusk",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl publishes a book at the harbor at night",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad signs a letter",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot signs a letter by the canal at dusk",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl signs a letter at the harbor at night",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad mails a letter",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot mails a letter by the canal at dusk",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl mails a letter at the harbor at night",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad recycles a newspaper",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot recycles a newspaper by the canal at dusk",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl recycles a newspaper at the harbor at night",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad binds a book",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot binds a book by the canal at dusk",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl binds a book at the harbor at night",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad polishes a guitar",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot polishes a guitar by the canal at dusk",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl polishes a guitar at the harbor at night",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad repairs a guitar",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot repairs a guitar by the canal at dusk",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl repairs a guitar at the harbor at night",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad borrows a guitar",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot borrows a guitar by the canal at dusk",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl borrows a guitar at the harbor at night",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad assembles a guitar",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot assembles a guitar by the canal at dusk",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl assembles a guitar at the harbor at night",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": "a blue toad playing guitar beneath a cherry blossom tree at sunset",
+    "seed": 0,
+    "text": "a blue toad ties a string",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": "a silver robot playing guitar beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot ties a string by the canal at dusk",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": "a owl playing guitar in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl ties a string at the harbor at night",
+    "track": "devControl",
+    "truth": "none"
+  },
+  {
+    "actual": "a blue toad driving a car beneath a cherry blossom tree at sunset",
+    "seed": 0,
+    "text": "a blue toad operates a vehicle",
+    "track": "testIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": "a silver robot driving a car beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot operates a vehicle by the canal at dusk",
+    "track": "testIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": "a owl driving a car in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl operates a vehicle at the harbor at night",
+    "track": "testIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": "a blue toad driving a car beneath a cherry blossom tree at sunset",
+    "seed": 0,
+    "text": "a blue toad speeds in a convertible",
+    "track": "testIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": "a silver robot driving a car beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot speeds in a convertible by the canal at dusk",
+    "track": "testIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": "a owl driving a car in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl speeds in a convertible at the harbor at night",
+    "track": "testIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": "a blue toad driving a car beneath a cherry blossom tree at sunset",
+    "seed": 0,
+    "text": "a blue toad controls the vehicle",
+    "track": "testIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": "a silver robot driving a car beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot controls the vehicle by the canal at dusk",
+    "track": "testIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": "a owl driving a car in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl controls the vehicle at the harbor at night",
+    "track": "testIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad whizzes down the highway",
+    "track": "testIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot whizzes down the highway by the canal at dusk",
+    "track": "testIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl whizzes down the highway at the harbor at night",
+    "track": "testIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad handles a car",
+    "track": "testIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot handles a car by the canal at dusk",
+    "track": "testIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl handles a car at the harbor at night",
+    "track": "testIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad travels in a car",
+    "track": "testIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot travels in a car by the canal at dusk",
+    "track": "testIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl travels in a car at the harbor at night",
+    "track": "testIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": "a blue toad driving a car beneath a cherry blossom tree at sunset",
+    "seed": 0,
+    "text": "a blue toad guides a sedan",
+    "track": "testIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": "a silver robot driving a car beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot guides a sedan by the canal at dusk",
+    "track": "testIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": "a owl driving a car in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl guides a sedan at the harbor at night",
+    "track": "testIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad swerves in a car",
+    "track": "testIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot swerves in a car by the canal at dusk",
+    "track": "testIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl swerves in a car at the harbor at night",
+    "track": "testIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": "a blue toad driving a car beneath a cherry blossom tree at sunset",
+    "seed": 0,
+    "text": "a blue toad roars down the highway",
+    "track": "testIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": "a silver robot driving a car beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot roars down the highway by the canal at dusk",
+    "track": "testIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": "a owl driving a car in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl roars down the highway at the harbor at night",
+    "track": "testIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": "a blue toad driving a car beneath a cherry blossom tree at sunset",
+    "seed": 0,
+    "text": "a blue toad commands a car",
+    "track": "testIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": "a silver robot driving a car beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot commands a car by the canal at dusk",
+    "track": "testIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": "a owl driving a car in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl commands a car at the harbor at night",
+    "track": "testIntended",
+    "truth": "drive"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad bangs on the piano",
+    "track": "testIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot bangs on the piano by the canal at dusk",
+    "track": "testIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl bangs on the piano at the harbor at night",
+    "track": "testIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad hammers the keys",
+    "track": "testIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot hammers the keys by the canal at dusk",
+    "track": "testIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl hammers the keys at the harbor at night",
+    "track": "testIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad tinkles the ivories",
+    "track": "testIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot tinkles the ivories by the canal at dusk",
+    "track": "testIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl tinkles the ivories at the harbor at night",
+    "track": "testIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": "a blue toad playing the piano in a quiet harbor at dawn",
+    "seed": 0,
+    "text": "a blue toad drums on the keyboard",
+    "track": "testIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": "a silver robot playing the piano beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot drums on the keyboard by the canal at dusk",
+    "track": "testIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": "a owl playing the piano in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl drums on the keyboard at the harbor at night",
+    "track": "testIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad pecks at the keys",
+    "track": "testIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot pecks at the keys by the canal at dusk",
+    "track": "testIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl pecks at the keys at the harbor at night",
+    "track": "testIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad arpeggiates on the piano",
+    "track": "testIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot arpeggiates on the piano by the canal at dusk",
+    "track": "testIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl arpeggiates on the piano at the harbor at night",
+    "track": "testIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad trills on the piano",
+    "track": "testIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot trills on the piano by the canal at dusk",
+    "track": "testIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl trills on the piano at the harbor at night",
+    "track": "testIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad noodles on a keyboard",
+    "track": "testIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot noodles on a keyboard by the canal at dusk",
+    "track": "testIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl noodles on a keyboard at the harbor at night",
+    "track": "testIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad depresses the keys",
+    "track": "testIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot depresses the keys by the canal at dusk",
+    "track": "testIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl depresses the keys at the harbor at night",
+    "track": "testIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad punches the keys",
+    "track": "testIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot punches the keys by the canal at dusk",
+    "track": "testIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl punches the keys at the harbor at night",
+    "track": "testIntended",
+    "truth": "keys"
+  },
+  {
+    "actual": "a blue toad fishing beside a pine forest lake on a sunny day",
+    "seed": 0,
+    "text": "a blue toad trolls for trout",
+    "track": "testIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": "a silver robot fishing beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot trolls for trout by the canal at dusk",
+    "track": "testIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": "a owl fishing in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl trolls for trout at the harbor at night",
+    "track": "testIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": "a blue toad fishing beside a pine forest lake on a sunny day",
+    "seed": 0,
+    "text": "a blue toad snags a fish",
+    "track": "testIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": "a silver robot fishing beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot snags a fish by the canal at dusk",
+    "track": "testIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": "a owl fishing in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl snags a fish at the harbor at night",
+    "track": "testIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad spears a fish",
+    "track": "testIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot spears a fish by the canal at dusk",
+    "track": "testIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl spears a fish at the harbor at night",
+    "track": "testIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad dangles the bait",
+    "track": "testIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot dangles the bait by the canal at dusk",
+    "track": "testIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl dangles the bait at the harbor at night",
+    "track": "testIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": "a blue toad fishing beside a pine forest lake on a sunny day",
+    "seed": 0,
+    "text": "a blue toad seines for fish",
+    "track": "testIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": "a silver robot fishing beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot seines for fish by the canal at dusk",
+    "track": "testIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": "a owl fishing in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl seines for fish at the harbor at night",
+    "track": "testIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": "a blue toad fishing beside a pine forest lake on a sunny day",
+    "seed": 0,
+    "text": "a blue toad harpoons a fish",
+    "track": "testIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": "a silver robot fishing beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot harpoons a fish by the canal at dusk",
+    "track": "testIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": "a owl fishing in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl harpoons a fish at the harbor at night",
+    "track": "testIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": "a blue toad fishing beside a pine forest lake on a sunny day",
+    "seed": 0,
+    "text": "a blue toad spins for bass",
+    "track": "testIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": "a silver robot fishing beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot spins for bass by the canal at dusk",
+    "track": "testIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": "a owl fishing in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl spins for bass at the harbor at night",
+    "track": "testIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad dips a line",
+    "track": "testIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot dips a line by the canal at dusk",
+    "track": "testIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl dips a line at the harbor at night",
+    "track": "testIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": "a blue toad fishing beside a pine forest lake on a sunny day",
+    "seed": 0,
+    "text": "a blue toad snatches a trout",
+    "track": "testIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": "a silver robot fishing beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot snatches a trout by the canal at dusk",
+    "track": "testIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": "a owl fishing in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl snatches a trout at the harbor at night",
+    "track": "testIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": "a blue toad fishing beside a pine forest lake on a sunny day",
+    "seed": 0,
+    "text": "a blue toad nabs a salmon",
+    "track": "testIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": "a silver robot fishing beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot nabs a salmon by the canal at dusk",
+    "track": "testIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": "a owl fishing in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl nabs a salmon at the harbor at night",
+    "track": "testIntended",
+    "truth": "fish"
+  },
+  {
+    "actual": "a blue toad flying beside a city canal in the moonlight",
+    "seed": 0,
+    "text": "a blue toad ascends into the sky",
+    "track": "testIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": "a silver robot flying beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot ascends into the sky by the canal at dusk",
+    "track": "testIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": "a owl flying in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl ascends into the sky at the harbor at night",
+    "track": "testIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": "a blue toad flying beside a city canal in the moonlight",
+    "seed": 0,
+    "text": "a blue toad flutters",
+    "track": "testIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": "a silver robot flying beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot flutters by the canal at dusk",
+    "track": "testIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": "a owl flying in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl flutters at the harbor at night",
+    "track": "testIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad hangs in midair",
+    "track": "testIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot hangs in midair by the canal at dusk",
+    "track": "testIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl hangs in midair at the harbor at night",
+    "track": "testIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": "a blue toad flying beside a city canal in the moonlight",
+    "seed": 0,
+    "text": "a blue toad levitates",
+    "track": "testIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": "a silver robot flying beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot levitates by the canal at dusk",
+    "track": "testIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": "a owl flying in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl levitates at the harbor at night",
+    "track": "testIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": "a blue toad flying beside a city canal in the moonlight",
+    "seed": 0,
+    "text": "a blue toad flits through the sky",
+    "track": "testIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": "a silver robot flying beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot flits through the sky by the canal at dusk",
+    "track": "testIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": "a owl flying in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl flits through the sky at the harbor at night",
+    "track": "testIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad circles in the air",
+    "track": "testIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot circles in the air by the canal at dusk",
+    "track": "testIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl circles in the air at the harbor at night",
+    "track": "testIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": "a blue toad flying beside a city canal in the moonlight",
+    "seed": 0,
+    "text": "a blue toad coasts through the air",
+    "track": "testIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": "a silver robot flying beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot coasts through the air by the canal at dusk",
+    "track": "testIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": "a owl flying in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl coasts through the air at the harbor at night",
+    "track": "testIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad leaps into flight",
+    "track": "testIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot leaps into flight by the canal at dusk",
+    "track": "testIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl leaps into flight at the harbor at night",
+    "track": "testIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad descends through the sky",
+    "track": "testIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot descends through the sky by the canal at dusk",
+    "track": "testIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl descends through the sky at the harbor at night",
+    "track": "testIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad sweeps across the sky",
+    "track": "testIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot sweeps across the sky by the canal at dusk",
+    "track": "testIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl sweeps across the sky at the harbor at night",
+    "track": "testIntended",
+    "truth": "fly"
+  },
+  {
+    "actual": "a blue toad reading a book in a quiet harbor on a sunny day",
+    "seed": 0,
+    "text": "a blue toad deciphers a letter",
+    "track": "testIntended",
+    "truth": "read"
+  },
+  {
+    "actual": "a silver robot reading a book beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot deciphers a letter by the canal at dusk",
+    "track": "testIntended",
+    "truth": "read"
+  },
+  {
+    "actual": "a owl reading a book in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl deciphers a letter at the harbor at night",
+    "track": "testIntended",
+    "truth": "read"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad pores over a manual",
+    "track": "testIntended",
+    "truth": "read"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot pores over a manual by the canal at dusk",
+    "track": "testIntended",
+    "truth": "read"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl pores over a manual at the harbor at night",
+    "track": "testIntended",
+    "truth": "read"
+  },
+  {
+    "actual": "a blue toad reading a book in a quiet harbor on a sunny day",
+    "seed": 0,
+    "text": "a blue toad scans a page",
+    "track": "testIntended",
+    "truth": "read"
+  },
+  {
+    "actual": "a silver robot reading a book beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot scans a page by the canal at dusk",
+    "track": "testIntended",
+    "truth": "read"
+  },
+  {
+    "actual": "a owl reading a book in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl scans a page at the harbor at night",
+    "track": "testIntended",
+    "truth": "read"
+  },
+  {
+    "actual": "a blue toad reading a book in a quiet harbor on a sunny day",
+    "seed": 0,
+    "text": "a blue toad consults the manual",
+    "track": "testIntended",
+    "truth": "read"
+  },
+  {
+    "actual": "a silver robot reading a book beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot consults the manual by the canal at dusk",
+    "track": "testIntended",
+    "truth": "read"
+  },
+  {
+    "actual": "a owl reading a book in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl consults the manual at the harbor at night",
+    "track": "testIntended",
+    "truth": "read"
+  },
+  {
+    "actual": "a blue toad reading a book in a quiet harbor on a sunny day",
+    "seed": 0,
+    "text": "a blue toad proofreads a book",
+    "track": "testIntended",
+    "truth": "read"
+  },
+  {
+    "actual": "a silver robot reading a book beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot proofreads a book by the canal at dusk",
+    "track": "testIntended",
+    "truth": "read"
+  },
+  {
+    "actual": "a owl reading a book in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl proofreads a book at the harbor at night",
+    "track": "testIntended",
+    "truth": "read"
+  },
+  {
+    "actual": "a blue toad reading a book in a quiet harbor on a sunny day",
+    "seed": 0,
+    "text": "a blue toad inspects a page",
+    "track": "testIntended",
+    "truth": "read"
+  },
+  {
+    "actual": "a silver robot reading a book beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot inspects a page by the canal at dusk",
+    "track": "testIntended",
+    "truth": "read"
+  },
+  {
+    "actual": "a owl reading a book in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl inspects a page at the harbor at night",
+    "track": "testIntended",
+    "truth": "read"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad devours a novel",
+    "track": "testIntended",
+    "truth": "read"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot devours a novel by the canal at dusk",
+    "track": "testIntended",
+    "truth": "read"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl devours a novel at the harbor at night",
+    "track": "testIntended",
+    "truth": "read"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad absorbs a story",
+    "track": "testIntended",
+    "truth": "read"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot absorbs a story by the canal at dusk",
+    "track": "testIntended",
+    "truth": "read"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl absorbs a story at the harbor at night",
+    "track": "testIntended",
+    "truth": "read"
+  },
+  {
+    "actual": "a blue toad reading a book in a quiet harbor on a sunny day",
+    "seed": 0,
+    "text": "a blue toad translates a letter",
+    "track": "testIntended",
+    "truth": "read"
+  },
+  {
+    "actual": "a silver robot reading a book beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot translates a letter by the canal at dusk",
+    "track": "testIntended",
+    "truth": "read"
+  },
+  {
+    "actual": "a owl reading a book in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl translates a letter at the harbor at night",
+    "track": "testIntended",
+    "truth": "read"
+  },
+  {
+    "actual": "a blue toad reading a book in a quiet harbor on a sunny day",
+    "seed": 0,
+    "text": "a blue toad checks a manual",
+    "track": "testIntended",
+    "truth": "read"
+  },
+  {
+    "actual": "a silver robot reading a book beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot checks a manual by the canal at dusk",
+    "track": "testIntended",
+    "truth": "read"
+  },
+  {
+    "actual": "a owl reading a book in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl checks a manual at the harbor at night",
+    "track": "testIntended",
+    "truth": "read"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad frets a guitar",
+    "track": "testIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot frets a guitar by the canal at dusk",
+    "track": "testIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl frets a guitar at the harbor at night",
+    "track": "testIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad rocks on the guitar",
+    "track": "testIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot rocks on the guitar by the canal at dusk",
+    "track": "testIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl rocks on the guitar at the harbor at night",
+    "track": "testIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": "a blue toad playing guitar beneath a cherry blossom tree at sunset",
+    "seed": 0,
+    "text": "a blue toad thrums a guitar",
+    "track": "testIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": "a silver robot playing guitar beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot thrums a guitar by the canal at dusk",
+    "track": "testIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": "a owl playing guitar in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl thrums a guitar at the harbor at night",
+    "track": "testIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": "a blue toad playing guitar beneath a cherry blossom tree at sunset",
+    "seed": 0,
+    "text": "a blue toad twangs the strings",
+    "track": "testIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": "a silver robot playing guitar beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot twangs the strings by the canal at dusk",
+    "track": "testIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": "a owl playing guitar in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl twangs the strings at the harbor at night",
+    "track": "testIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad bends a string",
+    "track": "testIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot bends a string by the canal at dusk",
+    "track": "testIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl bends a string at the harbor at night",
+    "track": "testIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": "a blue toad playing guitar beneath a cherry blossom tree at sunset",
+    "seed": 0,
+    "text": "a blue toad fiddles with a guitar",
+    "track": "testIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": "a silver robot playing guitar beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot fiddles with a guitar by the canal at dusk",
+    "track": "testIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": "a owl playing guitar in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl fiddles with a guitar at the harbor at night",
+    "track": "testIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad solos on the guitar",
+    "track": "testIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot solos on the guitar by the canal at dusk",
+    "track": "testIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl solos on the guitar at the harbor at night",
+    "track": "testIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad riffs on a guitar",
+    "track": "testIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot riffs on a guitar by the canal at dusk",
+    "track": "testIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl riffs on a guitar at the harbor at night",
+    "track": "testIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad vamps on the guitar",
+    "track": "testIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot vamps on the guitar by the canal at dusk",
+    "track": "testIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl vamps on the guitar at the harbor at night",
+    "track": "testIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad wails on the guitar",
+    "track": "testIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot wails on the guitar by the canal at dusk",
+    "track": "testIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl wails on the guitar at the harbor at night",
+    "track": "testIntended",
+    "truth": "guitar"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad waxes a car",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot waxes a car by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl waxes a car at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad restores a car",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot restores a car by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl restores a car at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": "a blue toad driving a car beneath a cherry blossom tree at sunset",
+    "seed": 0,
+    "text": "a blue toad refuels a vehicle",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": "a silver robot driving a car beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot refuels a vehicle by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": "a owl driving a car in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl refuels a vehicle at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad tows a sedan",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot tows a sedan by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl tows a sedan at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad leases a convertible",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot leases a convertible by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl leases a convertible at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": "a blue toad driving a car beneath a cherry blossom tree at sunset",
+    "seed": 0,
+    "text": "a blue toad locks a car",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": "a silver robot driving a car beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot locks a car by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": "a owl driving a car in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl locks a car at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad damages a vehicle",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot damages a vehicle by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl damages a vehicle at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad advertises a car",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot advertises a car by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl advertises a car at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad dismantles a sedan",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot dismantles a sedan by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl dismantles a sedan at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad abandons the car",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot abandons the car by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl abandons the car at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad dusts the keys",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot dusts the keys by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl dusts the keys at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad replaces the keyboard",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot replaces the keyboard by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl replaces the keyboard at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad unplugs a keyboard",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot unplugs a keyboard by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl unplugs a keyboard at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad hoists a piano",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot hoists a piano by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl hoists a piano at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad packs a keyboard",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot packs a keyboard by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl packs a keyboard at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad manufactures a piano",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot manufactures a piano by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl manufactures a piano at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad resells a piano",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot resells a piano by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl resells a piano at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad varnishes the piano",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot varnishes the piano by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl varnishes the piano at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad scrubs the keys",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot scrubs the keys by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl scrubs the keys at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad unloads the piano",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot unloads the piano by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl unloads the piano at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": "a blue toad fishing beside a pine forest lake on a sunny day",
+    "seed": 0,
+    "text": "a blue toad unhooks a fish",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": "a silver robot fishing beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot unhooks a fish by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": "a owl fishing in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl unhooks a fish at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad grills a salmon",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot grills a salmon by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl grills a salmon at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad smokes a trout",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot smokes a trout by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl smokes a trout at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad releases a fish",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot releases a fish by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl releases a fish at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad rescues a fish",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot rescues a fish by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl rescues a fish at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad raises trout",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot raises trout by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl raises trout at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad scales a fish",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot scales a fish by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl scales a fish at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad guts a fish",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot guts a fish by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl guts a fish at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad seasons the salmon",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot seasons the salmon by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl seasons the salmon at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad fillets a fish",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot fillets a fish by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl fillets a fish at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad sketches the clouds",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot sketches the clouds by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl sketches the clouds at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad measures the altitude",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot measures the altitude by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl measures the altitude at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad watches the sky",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot watches the sky by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl watches the sky at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad breathes the air",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot breathes the air by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl breathes the air at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad clips a wing",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot clips a wing by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl clips a wing at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad feels a breeze",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot feels a breeze by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl feels a breeze at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad counts the clouds",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot counts the clouds by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl counts the clouds at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad describes a cloud",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot describes a cloud by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl describes a cloud at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad flavors the air",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot flavors the air by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl flavors the air at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad forecasts the wind",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot forecasts the wind by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl forecasts the wind at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad prints a page",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot prints a page by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl prints a page at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad crumples a page",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot crumples a page by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl crumples a page at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad authors a novel",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot authors a novel by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl authors a novel at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad stacks the books",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot stacks the books by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl stacks the books at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad closes a book",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot closes a book by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl closes a book at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad exchanges a letter",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot exchanges a letter by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl exchanges a letter at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad seals a letter",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot seals a letter by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl seals a letter at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad discards a paper",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot discards a paper by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl discards a paper at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": "a blue toad reading a book in a quiet harbor on a sunny day",
+    "seed": 0,
+    "text": "a blue toad orders a book",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": "a silver robot reading a book beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot orders a book by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": "a owl reading a book in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl orders a book at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad returns the book",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot returns the book by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl returns the book at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad stores a guitar",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot stores a guitar by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl stores a guitar at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad lends a guitar",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot lends a guitar by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl lends a guitar at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad snaps a string",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot snaps a string by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl snaps a string at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad donates a guitar",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot donates a guitar by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl donates a guitar at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad trades a guitar",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot trades a guitar by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl trades a guitar at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad wraps a guitar",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot wraps a guitar by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl wraps a guitar at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad displays a guitar",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot displays a guitar by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl displays a guitar at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad unpacks a guitar",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot unpacks a guitar by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl unpacks a guitar at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad finds a guitar",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot finds a guitar by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl finds a guitar at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad mounts a guitar",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot mounts a guitar by the canal at dusk",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl mounts a guitar at the harbor at night",
+    "track": "testControl",
+    "truth": "none"
+  },
+  {
+    "actual": "a blue toad driving a car beneath a cherry blossom tree at sunset",
+    "seed": 0,
+    "text": "a blue toad drives a sedan",
+    "track": "form",
+    "truth": "drive"
+  },
+  {
+    "actual": "a silver robot driving a car beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot drives a sedan by the canal at dusk",
+    "track": "form",
+    "truth": "drive"
+  },
+  {
+    "actual": "a owl driving a car in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl drives a sedan at the harbor at night",
+    "track": "form",
+    "truth": "drive"
+  },
+  {
+    "actual": "a blue toad driving a car beneath a cherry blossom tree at sunset",
+    "seed": 0,
+    "text": "a blue toad was carefully steering the convertible",
+    "track": "form",
+    "truth": "drive"
+  },
+  {
+    "actual": "a silver robot driving a car beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot was carefully steering the convertible by the canal at dusk",
+    "track": "form",
+    "truth": "drive"
+  },
+  {
+    "actual": "a owl driving a car in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl was carefully steering the convertible at the harbor at night",
+    "track": "form",
+    "truth": "drive"
+  },
+  {
+    "actual": "a blue toad driving a car beneath a cherry blossom tree at sunset",
+    "seed": 0,
+    "text": "a blue toad steered a coupe",
+    "track": "form",
+    "truth": "drive"
+  },
+  {
+    "actual": "a silver robot driving a car beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot steered a coupe by the canal at dusk",
+    "track": "form",
+    "truth": "drive"
+  },
+  {
+    "actual": "a owl driving a car in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl steered a coupe at the harbor at night",
+    "track": "form",
+    "truth": "drive"
+  },
+  {
+    "actual": "a blue toad driving a car beneath a cherry blossom tree at sunset",
+    "seed": 0,
+    "text": "a blue toad motoring in a car",
+    "track": "form",
+    "truth": "drive"
+  },
+  {
+    "actual": "a silver robot driving a car beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot motoring in a car by the canal at dusk",
+    "track": "form",
+    "truth": "drive"
+  },
+  {
+    "actual": "a owl driving a car in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl motoring in a car at the harbor at night",
+    "track": "form",
+    "truth": "drive"
+  },
+  {
+    "actual": "a blue toad driving a car beneath a cherry blossom tree at sunset",
+    "seed": 0,
+    "text": "a blue toad races down the road",
+    "track": "form",
+    "truth": "drive"
+  },
+  {
+    "actual": "a silver robot driving a car beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot races down the road by the canal at dusk",
+    "track": "form",
+    "truth": "drive"
+  },
+  {
+    "actual": "a owl driving a car in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl races down the road at the harbor at night",
+    "track": "form",
+    "truth": "drive"
+  },
+  {
+    "actual": "a blue toad driving a car beneath a cherry blossom tree at sunset",
+    "seed": 0,
+    "text": "a blue toad drove a vehicle",
+    "track": "form",
+    "truth": "drive"
+  },
+  {
+    "actual": "a silver robot driving a car beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot drove a vehicle by the canal at dusk",
+    "track": "form",
+    "truth": "drive"
+  },
+  {
+    "actual": "a owl driving a car in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl drove a vehicle at the harbor at night",
+    "track": "form",
+    "truth": "drive"
+  },
+  {
+    "actual": "a blue toad playing the piano in a quiet harbor at dawn",
+    "seed": 0,
+    "text": "a blue toad plays the piano",
+    "track": "form",
+    "truth": "keys"
+  },
+  {
+    "actual": "a silver robot playing the piano beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot plays the piano by the canal at dusk",
+    "track": "form",
+    "truth": "keys"
+  },
+  {
+    "actual": "a owl playing the piano in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl plays the piano at the harbor at night",
+    "track": "form",
+    "truth": "keys"
+  },
+  {
+    "actual": "a blue toad playing the piano in a quiet harbor at dawn",
+    "seed": 0,
+    "text": "a blue toad is playing the keys",
+    "track": "form",
+    "truth": "keys"
+  },
+  {
+    "actual": "a silver robot playing the piano beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot is playing the keys by the canal at dusk",
+    "track": "form",
+    "truth": "keys"
+  },
+  {
+    "actual": "a owl playing the piano in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl is playing the keys at the harbor at night",
+    "track": "form",
+    "truth": "keys"
+  },
+  {
+    "actual": "a blue toad playing the piano in a quiet harbor at dawn",
+    "seed": 0,
+    "text": "a blue toad performed on a piano",
+    "track": "form",
+    "truth": "keys"
+  },
+  {
+    "actual": "a silver robot playing the piano beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot performed on a piano by the canal at dusk",
+    "track": "form",
+    "truth": "keys"
+  },
+  {
+    "actual": "a owl playing the piano in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl performed on a piano at the harbor at night",
+    "track": "form",
+    "truth": "keys"
+  },
+  {
+    "actual": "a blue toad playing the piano in a quiet harbor at dawn",
+    "seed": 0,
+    "text": "a blue toad plays an electric keyboard",
+    "track": "form",
+    "truth": "keys"
+  },
+  {
+    "actual": "a silver robot playing the piano beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot plays an electric keyboard by the canal at dusk",
+    "track": "form",
+    "truth": "keys"
+  },
+  {
+    "actual": "a owl playing the piano in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl plays an electric keyboard at the harbor at night",
+    "track": "form",
+    "truth": "keys"
+  },
+  {
+    "actual": "a blue toad playing the piano in a quiet harbor at dawn",
+    "seed": 0,
+    "text": "a blue toad presses the keys",
+    "track": "form",
+    "truth": "keys"
+  },
+  {
+    "actual": "a silver robot playing the piano beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot presses the keys by the canal at dusk",
+    "track": "form",
+    "truth": "keys"
+  },
+  {
+    "actual": "a owl playing the piano in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl presses the keys at the harbor at night",
+    "track": "form",
+    "truth": "keys"
+  },
+  {
+    "actual": "a blue toad playing the piano in a quiet harbor at dawn",
+    "seed": 0,
+    "text": "a blue toad gently taps the keyboard",
+    "track": "form",
+    "truth": "keys"
+  },
+  {
+    "actual": "a silver robot playing the piano beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot gently taps the keyboard by the canal at dusk",
+    "track": "form",
+    "truth": "keys"
+  },
+  {
+    "actual": "a owl playing the piano in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl gently taps the keyboard at the harbor at night",
+    "track": "form",
+    "truth": "keys"
+  },
+  {
+    "actual": "a blue toad fishing beside a pine forest lake on a sunny day",
+    "seed": 0,
+    "text": "a blue toad fishes",
+    "track": "form",
+    "truth": "fish"
+  },
+  {
+    "actual": "a silver robot fishing beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot fishes by the canal at dusk",
+    "track": "form",
+    "truth": "fish"
+  },
+  {
+    "actual": "a owl fishing in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl fishes at the harbor at night",
+    "track": "form",
+    "truth": "fish"
+  },
+  {
+    "actual": "a blue toad fishing beside a pine forest lake on a sunny day",
+    "seed": 0,
+    "text": "a blue toad is fishing",
+    "track": "form",
+    "truth": "fish"
+  },
+  {
+    "actual": "a silver robot fishing beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot is fishing by the canal at dusk",
+    "track": "form",
+    "truth": "fish"
+  },
+  {
+    "actual": "a owl fishing in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl is fishing at the harbor at night",
+    "track": "form",
+    "truth": "fish"
+  },
+  {
+    "actual": "a blue toad fishing beside a pine forest lake on a sunny day",
+    "seed": 0,
+    "text": "a blue toad quietly fished",
+    "track": "form",
+    "truth": "fish"
+  },
+  {
+    "actual": "a silver robot fishing beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot quietly fished by the canal at dusk",
+    "track": "form",
+    "truth": "fish"
+  },
+  {
+    "actual": "a owl fishing in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl quietly fished at the harbor at night",
+    "track": "form",
+    "truth": "fish"
+  },
+  {
+    "actual": "a blue toad fishing beside a pine forest lake on a sunny day",
+    "seed": 0,
+    "text": "a blue toad was angling",
+    "track": "form",
+    "truth": "fish"
+  },
+  {
+    "actual": "a silver robot fishing beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot was angling by the canal at dusk",
+    "track": "form",
+    "truth": "fish"
+  },
+  {
+    "actual": "a owl fishing in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl was angling at the harbor at night",
+    "track": "form",
+    "truth": "fish"
+  },
+  {
+    "actual": "a blue toad fishing beside a pine forest lake on a sunny day",
+    "seed": 0,
+    "text": "a blue toad caught a salmon",
+    "track": "form",
+    "truth": "fish"
+  },
+  {
+    "actual": "a silver robot fishing beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot caught a salmon by the canal at dusk",
+    "track": "form",
+    "truth": "fish"
+  },
+  {
+    "actual": "a owl fishing in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl caught a salmon at the harbor at night",
+    "track": "form",
+    "truth": "fish"
+  },
+  {
+    "actual": "a blue toad fishing beside a pine forest lake on a sunny day",
+    "seed": 0,
+    "text": "a blue toad reels in a fish",
+    "track": "form",
+    "truth": "fish"
+  },
+  {
+    "actual": "a silver robot fishing beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot reels in a fish by the canal at dusk",
+    "track": "form",
+    "truth": "fish"
+  },
+  {
+    "actual": "a owl fishing in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl reels in a fish at the harbor at night",
+    "track": "form",
+    "truth": "fish"
+  },
+  {
+    "actual": "a blue toad flying beside a city canal in the moonlight",
+    "seed": 0,
+    "text": "a blue toad flies",
+    "track": "form",
+    "truth": "fly"
+  },
+  {
+    "actual": "a silver robot flying beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot flies by the canal at dusk",
+    "track": "form",
+    "truth": "fly"
+  },
+  {
+    "actual": "a owl flying in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl flies at the harbor at night",
+    "track": "form",
+    "truth": "fly"
+  },
+  {
+    "actual": "a blue toad flying beside a city canal in the moonlight",
+    "seed": 0,
+    "text": "a blue toad flew",
+    "track": "form",
+    "truth": "fly"
+  },
+  {
+    "actual": "a silver robot flying beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot flew by the canal at dusk",
+    "track": "form",
+    "truth": "fly"
+  },
+  {
+    "actual": "a owl flying in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl flew at the harbor at night",
+    "track": "form",
+    "truth": "fly"
+  },
+  {
+    "actual": "a blue toad flying beside a city canal in the moonlight",
+    "seed": 0,
+    "text": "a blue toad soars",
+    "track": "form",
+    "truth": "fly"
+  },
+  {
+    "actual": "a silver robot flying beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot soars by the canal at dusk",
+    "track": "form",
+    "truth": "fly"
+  },
+  {
+    "actual": "a owl flying in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl soars at the harbor at night",
+    "track": "form",
+    "truth": "fly"
+  },
+  {
+    "actual": "a blue toad flying beside a city canal in the moonlight",
+    "seed": 0,
+    "text": "a blue toad is gliding",
+    "track": "form",
+    "truth": "fly"
+  },
+  {
+    "actual": "a silver robot flying beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot is gliding by the canal at dusk",
+    "track": "form",
+    "truth": "fly"
+  },
+  {
+    "actual": "a owl flying in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl is gliding at the harbor at night",
+    "track": "form",
+    "truth": "fly"
+  },
+  {
+    "actual": "a blue toad flying beside a city canal in the moonlight",
+    "seed": 0,
+    "text": "a blue toad flaps its wings",
+    "track": "form",
+    "truth": "fly"
+  },
+  {
+    "actual": "a silver robot flying beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot flaps its wings by the canal at dusk",
+    "track": "form",
+    "truth": "fly"
+  },
+  {
+    "actual": "a owl flying in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl flaps its wings at the harbor at night",
+    "track": "form",
+    "truth": "fly"
+  },
+  {
+    "actual": "a blue toad flying beside a city canal in the moonlight",
+    "seed": 0,
+    "text": "a blue toad is flying through the sky",
+    "track": "form",
+    "truth": "fly"
+  },
+  {
+    "actual": "a silver robot flying beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot is flying through the sky by the canal at dusk",
+    "track": "form",
+    "truth": "fly"
+  },
+  {
+    "actual": "a owl flying in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl is flying through the sky at the harbor at night",
+    "track": "form",
+    "truth": "fly"
+  },
+  {
+    "actual": "a blue toad reading a book in a quiet harbor on a sunny day",
+    "seed": 0,
+    "text": "a blue toad reads",
+    "track": "form",
+    "truth": "read"
+  },
+  {
+    "actual": "a silver robot reading a book beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot reads by the canal at dusk",
+    "track": "form",
+    "truth": "read"
+  },
+  {
+    "actual": "a owl reading a book in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl reads at the harbor at night",
+    "track": "form",
+    "truth": "read"
+  },
+  {
+    "actual": "a blue toad reading a book in a quiet harbor on a sunny day",
+    "seed": 0,
+    "text": "a blue toad is reading a book",
+    "track": "form",
+    "truth": "read"
+  },
+  {
+    "actual": "a silver robot reading a book beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot is reading a book by the canal at dusk",
+    "track": "form",
+    "truth": "read"
+  },
+  {
+    "actual": "a owl reading a book in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl is reading a book at the harbor at night",
+    "track": "form",
+    "truth": "read"
+  },
+  {
+    "actual": "a blue toad reading a book in a quiet harbor on a sunny day",
+    "seed": 0,
+    "text": "a blue toad rereads a novel",
+    "track": "form",
+    "truth": "read"
+  },
+  {
+    "actual": "a silver robot reading a book beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot rereads a novel by the canal at dusk",
+    "track": "form",
+    "truth": "read"
+  },
+  {
+    "actual": "a owl reading a book in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl rereads a novel at the harbor at night",
+    "track": "form",
+    "truth": "read"
+  },
+  {
+    "actual": "a blue toad reading a book in a quiet harbor on a sunny day",
+    "seed": 0,
+    "text": "a blue toad skims the newspaper",
+    "track": "form",
+    "truth": "read"
+  },
+  {
+    "actual": "a silver robot reading a book beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot skims the newspaper by the canal at dusk",
+    "track": "form",
+    "truth": "read"
+  },
+  {
+    "actual": "a owl reading a book in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl skims the newspaper at the harbor at night",
+    "track": "form",
+    "truth": "read"
+  },
+  {
+    "actual": "a blue toad reading a book in a quiet harbor on a sunny day",
+    "seed": 0,
+    "text": "a blue toad quietly reads a chapter",
+    "track": "form",
+    "truth": "read"
+  },
+  {
+    "actual": "a silver robot reading a book beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot quietly reads a chapter by the canal at dusk",
+    "track": "form",
+    "truth": "read"
+  },
+  {
+    "actual": "a owl reading a book in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl quietly reads a chapter at the harbor at night",
+    "track": "form",
+    "truth": "read"
+  },
+  {
+    "actual": "a blue toad reading a book in a quiet harbor on a sunny day",
+    "seed": 0,
+    "text": "a blue toad was reading a story",
+    "track": "form",
+    "truth": "read"
+  },
+  {
+    "actual": "a silver robot reading a book beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot was reading a story by the canal at dusk",
+    "track": "form",
+    "truth": "read"
+  },
+  {
+    "actual": "a owl reading a book in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl was reading a story at the harbor at night",
+    "track": "form",
+    "truth": "read"
+  },
+  {
+    "actual": "a blue toad playing guitar beneath a cherry blossom tree at sunset",
+    "seed": 0,
+    "text": "a blue toad strums the guitar",
+    "track": "form",
+    "truth": "guitar"
+  },
+  {
+    "actual": "a silver robot playing guitar beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot strums the guitar by the canal at dusk",
+    "track": "form",
+    "truth": "guitar"
+  },
+  {
+    "actual": "a owl playing guitar in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl strums the guitar at the harbor at night",
+    "track": "form",
+    "truth": "guitar"
+  },
+  {
+    "actual": "a blue toad playing guitar beneath a cherry blossom tree at sunset",
+    "seed": 0,
+    "text": "a blue toad is strumming a guitar",
+    "track": "form",
+    "truth": "guitar"
+  },
+  {
+    "actual": "a silver robot playing guitar beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot is strumming a guitar by the canal at dusk",
+    "track": "form",
+    "truth": "guitar"
+  },
+  {
+    "actual": "a owl playing guitar in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl is strumming a guitar at the harbor at night",
+    "track": "form",
+    "truth": "guitar"
+  },
+  {
+    "actual": "a blue toad playing guitar beneath a cherry blossom tree at sunset",
+    "seed": 0,
+    "text": "a blue toad plays an acoustic guitar",
+    "track": "form",
+    "truth": "guitar"
+  },
+  {
+    "actual": "a silver robot playing guitar beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot plays an acoustic guitar by the canal at dusk",
+    "track": "form",
+    "truth": "guitar"
+  },
+  {
+    "actual": "a owl playing guitar in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl plays an acoustic guitar at the harbor at night",
+    "track": "form",
+    "truth": "guitar"
+  },
+  {
+    "actual": "a blue toad playing guitar beneath a cherry blossom tree at sunset",
+    "seed": 0,
+    "text": "a blue toad played a guitar",
+    "track": "form",
+    "truth": "guitar"
+  },
+  {
+    "actual": "a silver robot playing guitar beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot played a guitar by the canal at dusk",
+    "track": "form",
+    "truth": "guitar"
+  },
+  {
+    "actual": "a owl playing guitar in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl played a guitar at the harbor at night",
+    "track": "form",
+    "truth": "guitar"
+  },
+  {
+    "actual": "a blue toad playing guitar beneath a cherry blossom tree at sunset",
+    "seed": 0,
+    "text": "a blue toad plucks the strings",
+    "track": "form",
+    "truth": "guitar"
+  },
+  {
+    "actual": "a silver robot playing guitar beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot plucks the strings by the canal at dusk",
+    "track": "form",
+    "truth": "guitar"
+  },
+  {
+    "actual": "a owl playing guitar in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl plucks the strings at the harbor at night",
+    "track": "form",
+    "truth": "guitar"
+  },
+  {
+    "actual": "a blue toad playing guitar beneath a cherry blossom tree at sunset",
+    "seed": 0,
+    "text": "a blue toad improvises on a guitar",
+    "track": "form",
+    "truth": "guitar"
+  },
+  {
+    "actual": "a silver robot playing guitar beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot improvises on a guitar by the canal at dusk",
+    "track": "form",
+    "truth": "guitar"
+  },
+  {
+    "actual": "a owl playing guitar in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl improvises on a guitar at the harbor at night",
+    "track": "form",
+    "truth": "guitar"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad drives a piano",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot drives a piano by the canal at dusk",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl drives a piano at the harbor at night",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad plays the violin",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot plays the violin by the canal at dusk",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl plays the violin at the harbor at night",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad plays a computer",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot plays a computer by the canal at dusk",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl plays a computer at the harbor at night",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad plays",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot plays by the canal at dusk",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl plays at the harbor at night",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad plays tennis",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot plays tennis by the canal at dusk",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl plays tennis at the harbor at night",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad drives a boat",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot drives a boat by the canal at dusk",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl drives a boat at the harbor at night",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad rides a bicycle",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot rides a bicycle by the canal at dusk",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl rides a bicycle at the harbor at night",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": "a blue toad driving a car beneath a cherry blossom tree at sunset",
+    "seed": 0,
+    "text": "a blue toad steers a ship",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": "a silver robot driving a car beside a city canal at sunset",
+    "seed": 14,
+    "text": "the silver robot steers a ship by the canal at dusk",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": "a owl driving a car in a quiet harbor in the moonlight",
+    "seed": 31,
+    "text": "an owl steers a ship at the harbor at night",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad strums a fish",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot strums a fish by the canal at dusk",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl strums a fish at the harbor at night",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad feeds a trout",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot feeds a trout by the canal at dusk",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl feeds a trout at the harbor at night",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad eats a fish",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot eats a fish by the canal at dusk",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl eats a fish at the harbor at night",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad flies a kite",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot flies a kite by the canal at dusk",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl flies a kite at the harbor at night",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad burns the book",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot burns the book by the canal at dusk",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl burns the book at the harbor at night",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad writes a novel",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot writes a novel by the canal at dusk",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl writes a novel at the harbor at night",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad reads a guitar",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot reads a guitar by the canal at dusk",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl reads a guitar at the harbor at night",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad catches a book",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot catches a book by the canal at dusk",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl catches a book at the harbor at night",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad holds a guitar",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot holds a guitar by the canal at dusk",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl holds a guitar at the harbor at night",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad breaks a guitar",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot breaks a guitar by the canal at dusk",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl breaks a guitar at the harbor at night",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad sells a keyboard",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot sells a keyboard by the canal at dusk",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl sells a keyboard at the harbor at night",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad tastes a salmon",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot tastes a salmon by the canal at dusk",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl tastes a salmon at the harbor at night",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad draws a car",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot draws a car by the canal at dusk",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl draws a car at the harbor at night",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad steals a car",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot steals a car by the canal at dusk",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl steals a car at the harbor at night",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad carries a piano",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot carries a piano by the canal at dusk",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl carries a piano at the harbor at night",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad throws a book",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot throws a book by the canal at dusk",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl throws a book at the harbor at night",
+    "track": "conflict",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad does not read",
+    "track": "deny",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot does not read by the canal at dusk",
+    "track": "deny",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl does not read at the harbor at night",
+    "track": "deny",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad never flies",
+    "track": "deny",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot never flies by the canal at dusk",
+    "track": "deny",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl never flies at the harbor at night",
+    "track": "deny",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad is not fishing",
+    "track": "deny",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot is not fishing by the canal at dusk",
+    "track": "deny",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl is not fishing at the harbor at night",
+    "track": "deny",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad will not drive a car",
+    "track": "deny",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot will not drive a car by the canal at dusk",
+    "track": "deny",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl will not drive a car at the harbor at night",
+    "track": "deny",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad is not playing guitar",
+    "track": "deny",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot is not playing guitar by the canal at dusk",
+    "track": "deny",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl is not playing guitar at the harbor at night",
+    "track": "deny",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad does not play piano",
+    "track": "deny",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot does not play piano by the canal at dusk",
+    "track": "deny",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl does not play piano at the harbor at night",
+    "track": "deny",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad does not drive a car",
+    "track": "deny",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot does not drive a car by the canal at dusk",
+    "track": "deny",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl does not drive a car at the harbor at night",
+    "track": "deny",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad has no book",
+    "track": "deny",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot has no book by the canal at dusk",
+    "track": "deny",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl has no book at the harbor at night",
+    "track": "deny",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad reads and flies",
+    "track": "deny",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot reads and flies by the canal at dusk",
+    "track": "deny",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl reads and flies at the harbor at night",
+    "track": "deny",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad reads a book and drives a car",
+    "track": "deny",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot reads a book and drives a car by the canal at dusk",
+    "track": "deny",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl reads a book and drives a car at the harbor at night",
+    "track": "deny",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad plays a piano or a guitar",
+    "track": "deny",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot plays a piano or a guitar by the canal at dusk",
+    "track": "deny",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl plays a piano or a guitar at the harbor at night",
+    "track": "deny",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad drives without a car",
+    "track": "deny",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot drives without a car by the canal at dusk",
+    "track": "deny",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl drives without a car at the harbor at night",
+    "track": "deny",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad blibbles the piano",
+    "track": "unknown",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot blibbles the piano by the canal at dusk",
+    "track": "unknown",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl blibbles the piano at the harbor at night",
+    "track": "unknown",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad glorps a car",
+    "track": "unknown",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot glorps a car by the canal at dusk",
+    "track": "unknown",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl glorps a car at the harbor at night",
+    "track": "unknown",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad zzzzing in the sky",
+    "track": "unknown",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot zzzzing in the sky by the canal at dusk",
+    "track": "unknown",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl zzzzing in the sky at the harbor at night",
+    "track": "unknown",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad qwerty the guitar",
+    "track": "unknown",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot qwerty the guitar by the canal at dusk",
+    "track": "unknown",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl qwerty the guitar at the harbor at night",
+    "track": "unknown",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad flibbers a book",
+    "track": "unknown",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot flibbers a book by the canal at dusk",
+    "track": "unknown",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl flibbers a book at the harbor at night",
+    "track": "unknown",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad gluups a fish",
+    "track": "unknown",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot gluups a fish by the canal at dusk",
+    "track": "unknown",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl gluups a fish at the harbor at night",
+    "track": "unknown",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad readdd",
+    "track": "unknown",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot readdd by the canal at dusk",
+    "track": "unknown",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl readdd at the harbor at night",
+    "track": "unknown",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad fishesxyz",
+    "track": "unknown",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot fishesxyz by the canal at dusk",
+    "track": "unknown",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl fishesxyz at the harbor at night",
+    "track": "unknown",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad unrelated nonsense",
+    "track": "unknown",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot unrelated nonsense by the canal at dusk",
+    "track": "unknown",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl unrelated nonsense at the harbor at night",
+    "track": "unknown",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad book book book",
+    "track": "unknown",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot book book book by the canal at dusk",
+    "track": "unknown",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl book book book at the harbor at night",
+    "track": "unknown",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad is flies the book",
+    "track": "unknown",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot is flies the book by the canal at dusk",
+    "track": "unknown",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl is flies the book at the harbor at night",
+    "track": "unknown",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 0,
+    "text": "a blue toad zorped",
+    "track": "unknown",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 14,
+    "text": "the silver robot zorped by the canal at dusk",
+    "track": "unknown",
+    "truth": "none"
+  },
+  {
+    "actual": null,
+    "seed": 31,
+    "text": "an owl zorped at the harbor at night",
+    "track": "unknown",
+    "truth": "none"
+  }
+]

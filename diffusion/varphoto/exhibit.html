@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; font-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Neuron.ttf · @@TITLE@@</title>
+<style>
+@font-face{font-family:Neuron;src:url(data:font/ttf;base64,@@FONT@@) format("truetype");font-display:block}
+*{box-sizing:border-box}
+:root{--paper:#f7f6ef;--ink:#181a18;--hair:#cecec3;--focus:#b62e14;--mark:#ff5527;--jade:#235745;--soft:#51574f;--mono:Consolas,"Courier New",monospace;letter-spacing:-.022em;color:var(--ink);background:var(--paper);font:16px/1.48 "Segoe UI",Arial,sans-serif}
+body{margin:auto;padding:0 clamp(20px,4vw,62px);max-width:1464px}
+p,h1,h2,h3,figure,pre,fieldset{margin:0;padding:0}
+header,footer,nav,.row,.controls,.caption,.example-cap,.between{display:flex;gap:12px;align-items:center}
+header,footer,.between,.caption,.example-cap{justify-content:space-between}
+header{padding:23px 0 20px;border-bottom:1px solid var(--ink)}
+.mono,small,output,footer,label,.example-cap,summary,nav,.caption{font:13px/1.4 var(--mono);letter-spacing:0}
+.logo{font-weight:800;letter-spacing:-.08em;line-height:1;font-size:31px}
+em{color:#f0441b;font-style:normal}
+.brand{display:flex;gap:18px;align-items:center}
+.brand span{padding-left:17px;line-height:1;border-left:1px solid #97998d}
+button,input,a{font:inherit;color:inherit;letter-spacing:inherit}
+button,a{cursor:pointer;touch-action:manipulation}
+a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+a:hover{color:var(--focus)}
+button,.chip{background:none;border:1px solid #9b9e93;border-radius:6px;font-size:15px;font-weight:600;padding:10px 15px;line-height:1.16}
+button:hover{background:#edebe0;border-color:var(--ink)}
+button:active{transform:translateY(1px)}
+:focus-visible{outline:3px solid #cd421b;outline-offset:3px}
+button:disabled{opacity:.58;cursor:wait}
+.chip{border-color:var(--ink);text-decoration:none;white-space:nowrap}
+.status{font-size:12px;color:var(--jade);display:flex;gap:7px;align-items:center}
+.status:before{content:"";background:#328361;height:8px;width:8px;border-radius:100%}
+main{display:grid;grid-template-columns:minmax(308px,.83fr) minmax(0,1.32fr);gap:clamp(25px,5vw,90px);align-items:center;margin:clamp(31px,3.3vw,56px) 0 42px}
+main>*{min-width:0}
+.eyebrow{display:flex;gap:9px;align-items:center;text-transform:uppercase;letter-spacing:.075em;font:12px/1.25 var(--mono)}
+.eyebrow:before{content:"";width:10px;height:10px;background:var(--mark)}
+h1{font-weight:730;font-size:clamp(51px,4.9vw,75px);line-height:1.01;letter-spacing:-.075em;margin:15px 0 19px}
+.lead{font:18px/1.44 "Segoe UI",Arial,sans-serif;letter-spacing:-.018em;max-width:39ch;color:#42483f}
+form{margin:26px 0 0}
+label{display:block;margin-bottom:6px;font-weight:700}
+#prompt,.seed{display:flex;width:100%;min-width:0;height:49px;color:var(--ink);border:1px solid #999c92;border-radius:7px;background:#fffef8}
+#prompt{padding:11px 12px;font-size:19px}
+.seed{overflow:hidden;align-items:center}
+.seed button{height:100%;width:44px;background:none;border:none;border-radius:0;font-size:21px;font-weight:500;padding:0}
+.seed button:hover{background:#efeee4}
+.seed :focus-visible{outline-offset:-4px}
+#seed{width:88px;flex:1;min-width:42px;font:16px var(--mono);background:none;border:0;text-align:center;appearance:textfield;-moz-appearance:textfield}
+input::-webkit-outer-spin-button,input::-webkit-inner-spin-button{appearance:none;margin:0}
+.generate{display:grid;grid-template-columns:minmax(148px,.86fr) minmax(130px,1fr);gap:12px;align-items:end;margin:13px 0}
+.primary{height:49px;background:var(--mark);border-color:var(--mark);font-size:17px;font-weight:680;color:#170f0a}
+.primary:hover{background:#ff6639;border-color:#ef4e21}
+#hint{min-height:2.8em;color:var(--soft);overflow-wrap:anywhere}
+#hint.error{color:#9f280a}
+figure{border:1px solid #c5c7bc;padding:10px;border-radius:9px;background:#fffef7}
+.paper{background:#242923;position:relative;aspect-ratio:3/2;overflow:hidden;display:block;container-type:inline-size}
+.print{position:absolute;top:0;left:0;margin:0;padding:0;width:768px;height:512px;transform-origin:0 0;transform:scale(tan(atan2(100cqw,768px))) perspective(100000px) rotateX(.01deg);will-change:transform;white-space:pre;overflow:hidden;font:512px/1 Neuron;font-synthesis:none;letter-spacing:0;word-spacing:0;font-kerning:normal;font-feature-settings:"rlig" 1,"kern" 1;font-variation-settings:"PLAY" var(--play,16);color:#f7f6ef;direction:ltr;user-select:text;text-align:left}
+.print.text{width:100%;height:100%;transform:none;will-change:auto;white-space:pre-wrap;overflow-wrap:anywhere;overflow:auto;font:14px/1.55 var(--mono);padding:14px;color:#d2efcf;tab-size:2;cursor:text}
+.controls{padding:12px 2px 2px}
+.controls button{font-size:14px;padding:9px 13px;min-width:83px;border-color:var(--hair)}
+#stage{flex:1;accent-color:var(--mark);min-width:28px;cursor:pointer}
+#step{white-space:nowrap}
+#toggle[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.caption{flex-wrap:wrap;margin-top:11px;color:#56594e}
+.small{font:inherit;border:0;border-radius:0;padding:2px 0;text-decoration:underline;text-underline-offset:4px}
+.small:hover{background:none;color:var(--focus)}
+section{padding:26px 0 33px;border-top:1px solid #a5a69c}
+h2{font-size:clamp(24px,2.2vw,32px);font-weight:690;letter-spacing:-.05em}
+small{color:var(--soft)}
+#examples{margin-top:17px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px 14px}
+.example{padding:0;border:none;width:100%;min-width:0;text-align:left;border-radius:0}
+.example:hover{background:none}
+.example .print{user-select:none}
+.example .paper{outline:2px solid transparent;outline-offset:2px}
+.example[aria-pressed=true] .paper{outline-color:var(--mark)}
+.example:hover .paper{outline-color:var(--ink)}
+.example-cap{margin-top:8px;align-items:start;gap:6px;letter-spacing:-.018em}
+.example-cap b{font-weight:500}
+.example-cap span{color:var(--soft)}
+.explain{display:grid;grid-template-columns:1.04fr 1fr 1fr;gap:40px}
+.explain p{margin-top:9px;color:#474d46;line-height:1.55;max-width:70ch}
+h3{font-size:21px;letter-spacing:-.04em}
+summary{cursor:pointer;text-decoration:underline;text-underline-offset:4px;font-weight:600}
+details p{margin-top:12px;max-width:92ch}
+footer{border-top:1px solid var(--ink);padding:22px 0 36px;flex-wrap:wrap}
+[hidden]{display:none!important}
+@media(max-width:990px){main{gap:24px;grid-template-columns:minmax(305px,.89fr) minmax(0,1.18fr);margin:28px 0 32px}h1{font-size:49px}.lead{font-size:16px}#examples{gap:16px 11px}.controls{gap:7px}.controls button{padding:9px 10px}.explain{gap:22px}.status{display:none}}
+@media(max-width:790px){main{grid-template-columns:1fr;margin:22px 0 27px;gap:16px}.eyebrow{display:none}h1{font-size:clamp(38px,7vw,54px);margin:0 0 9px}h1 br{display:none}.lead{max-width:62ch}form{margin-top:16px}.generate{margin:10px 0}.brand span{padding-left:11px}.brand{gap:10px}.logo{font-size:26px}#hint{min-height:0}#examples{grid-template-columns:repeat(3,minmax(0,1fr))}.explain{grid-template-columns:1fr;gap:19px}.between{align-items:start;flex-direction:column;gap:5px}header{padding:15px 0}.chip{font-size:13px;padding:8px}figure{padding:6px}}
+@media(max-width:505px){body{padding-inline:15px}h1{font-size:38px}#examples{grid-template-columns:repeat(2,minmax(0,1fr))}.brand span{display:none}.controls{gap:5px}.controls button{padding:8px;min-width:60px;font-size:13px}.caption{gap:5px}#step,.caption,small,#hint{font-size:12px}.generate{grid-template-columns:minmax(121px,1fr) minmax(113px,1fr);gap:10px}#prompt,.seed,.primary{height:44px}.seed button{width:36px}.primary{padding:9px 8px;font-size:16px}.lead{font-size:15px}#seed{width:62px;font-size:14px}}
+
+.live-line{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+label.live-toggle{display:inline-flex;align-items:center;gap:7px;cursor:pointer;font:600 13px/20px system-ui,sans-serif;letter-spacing:0;text-transform:none;white-space:nowrap;margin:0;min-height:28px;color:inherit}
+label.live-toggle input[type=checkbox]{appearance:auto;display:block;position:static;width:16px;height:16px;flex:none;opacity:1;margin:0;padding:0;accent-color:var(--live-accent,#02664e);cursor:pointer}
+label.live-toggle:has(:focus-visible){outline:2px solid currentColor;outline-offset:3px;border-radius:4px}
+#editor .live-toggle{margin-top:4px;--live-accent:#096664}</style>
+<noscript><style>.controls,form,#copy,nav,.caption .small{display:none}</style></noscript>
+</head>
+<body>
+<header>
+<div class="brand"><div class="logo">Neuron<em>.ttf</em></div><span class="mono">@@TITLE@@</span></div>
+<nav><span class="status" id="status">Opening font</span><a class="chip" id="ttf" download="Neuron-@@TITLE@@.ttf">Download font ↓</a></nav>
+</header>
+<main>
+<div>
+<div class="eyebrow">Photographic study &nbsp; / &nbsp; @@TITLE@@</div>
+<h1>A garden in<br> a typeface<em>.</em></h1>
+<p class="lead">Type a flower. The font turns your words and a string of noise into a new image, one step at a time.</p>
+<form id="editor">
+<label for="prompt">Prompt</label>
+<input id="prompt" required maxlength="128" value="@@PROMPT@@" autocomplete="off" spellcheck="false" autocapitalize="off">
+<label class="live-toggle"><input type="checkbox" id="livePreview" checked>Live preview</label>
+<div class="generate">
+<div><label for="seed">Seed</label><div class="seed"><button type="button" id="prev" aria-label="Previous seed">−</button><input id="seed" type="number" value="@@SEED@@" min="0" max="4294967295" required><button type="button" id="next" aria-label="Next seed">+</button></div></div>
+<button class="primary" type="submit" id="go">Generate ↗</button>
+</div>
+<div id="hint" class="mono" aria-live="polite">Try rose, daisy, dandelion, sunflower or tulip.</div>
+</form>
+<noscript><p>The ten specimens on this page render without JavaScript. Enable it to edit the prompt or use the <a href="plain/index.html">script-free step controls</a>.</p></noscript>
+</div>
+<div>
+<figure>
+<div class="paper" id="screen"><pre class="print" id="art" tabindex="0" dir="ltr" translate="no" spellcheck="false">@@CASE@@</pre></div>
+<div class="controls">
+<button id="replay">▶ Replay</button>
+<input id="stage" type="range" min="0" max="16" value="16" aria-label="Diffusion step">
+<output id="step" for="stage">16 / 16</output>
+<button id="toggle" aria-pressed="false">Show text</button>
+</div>
+</figure>
+<div class="caption"><span id="info">@@W@@ × @@H@@ &nbsp; · &nbsp; 16 steps &nbsp; · &nbsp; @@MB@@ MB</span><button class="small" id="copy">Copy full text</button></div>
+</div>
+</main>
+<section>
+<div class="between"><h2>Ten lines of text</h2><small>Select a specimen to load its prompt and seed.</small></div>
+<div id="examples">@@CONTACT@@</div>
+</section>
+<section class="explain">
+<div><h3>It’s literally a font.</h3><p>Select <strong>Show text</strong> to inspect the very same line in a regular typeface. Copy the full line with its noise to reproduce the result. The editor prepares the text and moves a font axis. The browser shapes every pixel.</p></div>
+<div><h3>What the font knows</h3><p>It reads the first flower and the first recognized modifier. Try <b>field</b>, <b>closeup</b>, <b>sky</b>, <b>green</b>, <b>dark</b>, <b>bright</b>, <b>red</b>, <b>yellow</b>, <b>pink</b>, <b>white</b> or <b>wide</b>. These bias the composition. They can miss.</p></div>
+<div><h3>Where it learned</h3><p>3,125 training photos from TF Flowers taught the model about patches of color and texture. A separate diffusion network produced @@RESPONSES@@ training examples for the scene layout. Only the smaller model runs in the font.</p></div>
+</section>
+<section>
+<details><summary>Inside the file &nbsp; + &nbsp; reproduction notes</summary>
+<p>Each flower has @@MODES@@ learned scene modes. Six overlapping regions of the scene each have @@VARIANTS@@ possible states. Their combinations establish the broad forms. The font draws from learned local probabilities as each of the 6,144 masked sites is revealed. Each site is assigned once over 16 rounds. A learned patch dictionary and color glyphs draw the final pixels.</p>
+<p>The text consists of a lowercase English prompt, a vertical bar, 12,296 noise symbols and a period. In a browser, place it in one left-to-right text run with the downloaded font at 512 px, line height 1 and <code>font-variation-settings: "PLAY" 16</code>. Keep the spaces. A matching browser and color font support are required.</p>
+<p>The layout vocabulary is finite. Two seeds can share a composition and vary mostly in texture. The font contains spatial probability tables distilled from training examples. It cannot compose arbitrary scenes or run the original GPU network.</p>
+<p>Derived from the TF Flowers collection. Photos were cropped, resized and used for training. All individual photographer credits and source links are included in the <a id="credits" download="TF-FLOWERS-CREDITS.txt" href="data:text/plain;charset=utf-8;base64,@@PHOTOGRAPHERS@@">attribution file</a> under <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Keep these credits with the model.</p>
+</details>
+</section>
+<footer><span>Max Bridgland &nbsp; / &nbsp; Neuron.ttf &nbsp; / &nbsp; @@TITLE@@</span><span>TTF &nbsp; @@SHORT@@</span><a href="plain/index.html">Open script-free proof ↗</a></footer>
+<script>const SPEC=@@CONFIG@@;
+@@SCRIPT@@
+</script>
+</body>
+</html>

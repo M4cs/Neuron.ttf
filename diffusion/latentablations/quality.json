@@ -1,0 +1,2075 @@
+{
+  "inputs": {
+    "captions": 847,
+    "captionsAndNoise": "b65fecf097298223c1daff6ba22e82706ad80bea9b6b43331cf871234d1596ea",
+    "clusters": 48,
+    "fields": "678e1681bb0818fed36087981f981051e57a53dfc0488f5e7d56f6bcb19d908a",
+    "rows": 3319,
+    "selection": "ec6cc789c6a2775bd9d16d98d663689aee0a924132a4d87c6b2677286c7a0212",
+    "split": {
+      "test_both": 144,
+      "test_color": 439,
+      "test_combo": 576,
+      "test_design": 2160
+    },
+    "stepsTable": "e94c969e6176bf6a885fb2b6ffcfb368e03e5cf3b49a85f2ca84f691b7273224"
+  },
+  "methods": {
+    "cpu32": {
+      "all": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.9882494727327509,
+        "agreement": 0.39522583829215624,
+        "allTop1": 0.9671587827658933,
+        "colorTop1": 0.9852365170231998,
+        "edgeF1": 0.34505033955310316,
+        "gridEdges": 0.30776152820460173,
+        "gridExcess": 0.14465563183458563,
+        "insideEdges": 0.16310589637001607,
+        "isolated": 14.107562518830973,
+        "lightTop1": 1.0,
+        "mae": 53.384332414538775,
+        "probeContourF1": 0.11236170904121293,
+        "probeGearIoU": 0.2189452196158999,
+        "probePersonIoU": 0.4732232291301328,
+        "settingTop1": 0.9936727930099427,
+        "ssim8": 0.11503443203023442
+      },
+      "test_both": {
+        "actionTop1": 1.0,
+        "actorTop1": 1.0,
+        "agreement": 0.4299361617476852,
+        "allTop1": 0.9930555555555556,
+        "colorTop1": 1.0,
+        "edgeF1": 0.35443369607194264,
+        "gridEdges": 0.2980521799494459,
+        "gridExcess": 0.13402471865025603,
+        "insideEdges": 0.16402746129918983,
+        "isolated": 11.01388888888889,
+        "lightTop1": 1.0,
+        "mae": 50.16885639708719,
+        "probeContourF1": 0.11459515349909759,
+        "probeGearIoU": 0.29373685263100363,
+        "probePersonIoU": 0.5035587036852361,
+        "settingTop1": 0.9930555555555556,
+        "ssim8": 0.13633259669669828
+      },
+      "test_color": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.9362186788154897,
+        "agreement": 0.4024019581672361,
+        "allTop1": 0.9362186788154897,
+        "colorTop1": 1.0,
+        "edgeF1": 0.3332789346668355,
+        "gridEdges": 0.29971093975148905,
+        "gridExcess": 0.13604329133178517,
+        "insideEdges": 0.16366764841970385,
+        "isolated": 17.517084282460136,
+        "lightTop1": 1.0,
+        "mae": 53.45797271458176,
+        "probeContourF1": 0.1018155520258491,
+        "probeGearIoU": 0.2474969896321321,
+        "probePersonIoU": 0.5028664089612879,
+        "settingTop1": 1.0,
+        "ssim8": 0.10952074202021916
+      },
+      "test_combo": {
+        "actionTop1": 1.0,
+        "actorTop1": 1.0,
+        "agreement": 0.4111345079210069,
+        "allTop1": 0.9513888888888888,
+        "colorTop1": 0.9861111111111112,
+        "edgeF1": 0.34898803469095974,
+        "gridEdges": 0.2995831680036033,
+        "gridExcess": 0.13650033877544937,
+        "insideEdges": 0.16308282922815395,
+        "isolated": 10.914930555555555,
+        "lightTop1": 1.0,
+        "mae": 51.617367591386966,
+        "probeContourF1": 0.10669709499430106,
+        "probeGearIoU": 0.24844145049533267,
+        "probePersonIoU": 0.47656807733058343,
+        "settingTop1": 0.9652777777777778,
+        "ssim8": 0.11847507953150051
+      },
+      "test_design": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.9949074074074075,
+        "agreement": 0.38721102490837195,
+        "allTop1": 0.975925925925926,
+        "colorTop1": 0.9810185185185185,
+        "edgeF1": 0.3457671594637296,
+        "gridEdges": 0.31222592170248775,
+        "gridExcess": 0.1492894826592779,
+        "insideEdges": 0.1629364390432099,
+        "isolated": 14.472222222222221,
+        "lightTop1": 1.0,
+        "mae": 54.05492139274692,
+        "probeContourF1": 0.11586678525363447,
+        "probeGearIoU": 0.20029056629281924,
+        "probePersonIoU": 0.46428420281287747,
+        "settingTop1": 1.0,
+        "ssim8": 0.1138176548273162
+      }
+    },
+    "cpu32at8": {
+      "all": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.9882494727327509,
+        "agreement": 0.3951272699168927,
+        "allTop1": 0.9671587827658933,
+        "colorTop1": 0.9852365170231998,
+        "edgeF1": 0.3450525217594993,
+        "gridEdges": 0.3087662490490165,
+        "gridExcess": 0.14594620096726493,
+        "insideEdges": 0.16282004808175154,
+        "isolated": 14.021090689966858,
+        "lightTop1": 1.0,
+        "mae": 53.405310004242196,
+        "probeContourF1": 0.11222684992448873,
+        "probeGearIoU": 0.218752740226793,
+        "probePersonIoU": 0.4730921124300524,
+        "settingTop1": 0.9936727930099427,
+        "ssim8": 0.11495701980141432
+      },
+      "test_both": {
+        "actionTop1": 1.0,
+        "actorTop1": 1.0,
+        "agreement": 0.42962194372106477,
+        "allTop1": 0.9930555555555556,
+        "colorTop1": 1.0,
+        "edgeF1": 0.35456137415567,
+        "gridEdges": 0.2991901747669297,
+        "gridExcess": 0.13524409367607326,
+        "insideEdges": 0.16394608109085645,
+        "isolated": 10.791666666666666,
+        "lightTop1": 1.0,
+        "mae": 50.17642475646219,
+        "probeContourF1": 0.11398141108293548,
+        "probeGearIoU": 0.2937094108596765,
+        "probePersonIoU": 0.503056530342339,
+        "settingTop1": 0.9930555555555556,
+        "ssim8": 0.13604859505817954
+      },
+      "test_color": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.9362186788154897,
+        "agreement": 0.40205975346431283,
+        "allTop1": 0.9362186788154897,
+        "colorTop1": 1.0,
+        "edgeF1": 0.3327260137392722,
+        "gridEdges": 0.30059729764642606,
+        "gridExcess": 0.1375209997155225,
+        "insideEdges": 0.16307629793090356,
+        "isolated": 17.57858769931663,
+        "lightTop1": 1.0,
+        "mae": 53.5201721577607,
+        "probeContourF1": 0.1020403678976425,
+        "probeGearIoU": 0.24723188315295963,
+        "probePersonIoU": 0.5025913611806411,
+        "settingTop1": 1.0,
+        "ssim8": 0.10974444494177238
+      },
+      "test_combo": {
+        "actionTop1": 1.0,
+        "actorTop1": 1.0,
+        "agreement": 0.41097739890769674,
+        "allTop1": 0.9583333333333334,
+        "colorTop1": 0.9930555555555556,
+        "edgeF1": 0.3489877010254276,
+        "gridEdges": 0.30024116046973104,
+        "gridExcess": 0.13737958368298336,
+        "insideEdges": 0.16286157678674767,
+        "isolated": 10.619791666666666,
+        "lightTop1": 1.0,
+        "mae": 51.64395461847752,
+        "probeContourF1": 0.10698019949608824,
+        "probeGearIoU": 0.24819105930829233,
+        "probePersonIoU": 0.4764419196729702,
+        "settingTop1": 0.9652777777777778,
+        "ssim8": 0.11834125423362692
+      },
+      "test_design": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.9949074074074075,
+        "agreement": 0.38719196084104934,
+        "allTop1": 0.9740740740740741,
+        "colorTop1": 0.9791666666666666,
+        "edgeF1": 0.345874465749618,
+        "gridEdges": 0.31333827468976927,
+        "gridExcess": 0.15065645020578008,
+        "insideEdges": 0.16268182448398918,
+        "isolated": 14.420370370370371,
+        "lightTop1": 1.0,
+        "mae": 54.06691912113394,
+        "probeContourF1": 0.11557929411417754,
+        "probeGearIoU": 0.20011728832555875,
+        "probePersonIoU": 0.4642057534704235,
+        "settingTop1": 1.0,
+        "ssim8": 0.11370785984468013
+      }
+    },
+    "cpu8": {
+      "all": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.9882494727327509,
+        "agreement": 0.39497176727114086,
+        "allTop1": 0.9758963543235915,
+        "colorTop1": 0.9876468815908406,
+        "edgeF1": 0.34505344492679113,
+        "gridEdges": 0.3092040734837219,
+        "gridExcess": 0.14653153469191718,
+        "insideEdges": 0.16267253879180477,
+        "isolated": 13.73516119313046,
+        "lightTop1": 1.0,
+        "mae": 53.409317111103775,
+        "probeContourF1": 0.11237607638261382,
+        "probeGearIoU": 0.21955171392119477,
+        "probePersonIoU": 0.4732704707176059,
+        "settingTop1": 1.0,
+        "ssim8": 0.11504352938806195
+      },
+      "test_both": {
+        "actionTop1": 1.0,
+        "actorTop1": 1.0,
+        "agreement": 0.42949987340856477,
+        "allTop1": 1.0,
+        "colorTop1": 1.0,
+        "edgeF1": 0.35457601257238813,
+        "gridEdges": 0.29971915543020283,
+        "gridExcess": 0.1361019860146936,
+        "insideEdges": 0.16361716941550927,
+        "isolated": 11.118055555555555,
+        "lightTop1": 1.0,
+        "mae": 50.158743399160876,
+        "probeContourF1": 0.11530579701859238,
+        "probeGearIoU": 0.2918451932161064,
+        "probePersonIoU": 0.5033728462150118,
+        "settingTop1": 1.0,
+        "ssim8": 0.13574379293171954
+      },
+      "test_color": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.9362186788154897,
+        "agreement": 0.40178131821848906,
+        "allTop1": 0.9362186788154897,
+        "colorTop1": 1.0,
+        "edgeF1": 0.332233750079771,
+        "gridEdges": 0.300081898015185,
+        "gridExcess": 0.1370586177143118,
+        "insideEdges": 0.1630232803008732,
+        "isolated": 15.963553530751708,
+        "lightTop1": 1.0,
+        "mae": 53.533506647842316,
+        "probeContourF1": 0.10177872565392053,
+        "probeGearIoU": 0.24818729482742038,
+        "probePersonIoU": 0.503097531948249,
+        "settingTop1": 1.0,
+        "ssim8": 0.10947136126563924
+      },
+      "test_combo": {
+        "actionTop1": 1.0,
+        "actorTop1": 1.0,
+        "agreement": 0.4108112476490162,
+        "allTop1": 0.9930555555555556,
+        "colorTop1": 0.9930555555555556,
+        "edgeF1": 0.3493248455736057,
+        "gridEdges": 0.3013466634027699,
+        "gridExcess": 0.13868429858433812,
+        "insideEdges": 0.16266236481843172,
+        "isolated": 10.713541666666666,
+        "lightTop1": 1.0,
+        "mae": 51.63588855884693,
+        "probeContourF1": 0.10643888379153106,
+        "probeGearIoU": 0.2479275793765915,
+        "probePersonIoU": 0.47652932999760367,
+        "settingTop1": 1.0,
+        "ssim8": 0.11855671381880109
+      },
+      "test_design": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.9949074074074075,
+        "agreement": 0.3870620539158951,
+        "allTop1": 0.9777777777777777,
+        "colorTop1": 0.9828703703703704,
+        "edgeF1": 0.34588505118804613,
+        "gridEdges": 0.3137857084082696,
+        "gridExcess": 0.1512447168959239,
+        "insideEdges": 0.16254099151234566,
+        "isolated": 14.2625,
+        "lightTop1": 1.0,
+        "mae": 54.07369593239615,
+        "probeContourF1": 0.11591782644315973,
+        "probeGearIoU": 0.2013453345051721,
+        "probePersonIoU": 0.4643325425244775,
+        "settingTop1": 1.0,
+        "ssim8": 0.11385915421368746
+      }
+    },
+    "cpu8at32": {
+      "all": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.9882494727327509,
+        "agreement": 0.3949898136204429,
+        "allTop1": 0.9686652606206688,
+        "colorTop1": 0.9867429948779753,
+        "edgeF1": 0.3450022956821758,
+        "gridEdges": 0.30833024588951435,
+        "gridExcess": 0.14552549797347536,
+        "insideEdges": 0.16280474791603897,
+        "isolated": 13.71798734558602,
+        "lightTop1": 1.0,
+        "mae": 53.39471102694712,
+        "probeContourF1": 0.11217148124219202,
+        "probeGearIoU": 0.21938556673978368,
+        "probePersonIoU": 0.4732080954591204,
+        "settingTop1": 0.9936727930099427,
+        "ssim8": 0.11498431288640366
+      },
+      "test_both": {
+        "actionTop1": 1.0,
+        "actorTop1": 1.0,
+        "agreement": 0.4296965422453704,
+        "allTop1": 0.9930555555555556,
+        "colorTop1": 1.0,
+        "edgeF1": 0.3544276515747727,
+        "gridEdges": 0.2985870936165446,
+        "gridExcess": 0.13472578357603537,
+        "insideEdges": 0.16386131004050927,
+        "isolated": 11.118055555555555,
+        "lightTop1": 1.0,
+        "mae": 50.15308295355903,
+        "probeContourF1": 0.11416153950378415,
+        "probeGearIoU": 0.29254951443115945,
+        "probePersonIoU": 0.5034581971382729,
+        "settingTop1": 0.9930555555555556,
+        "ssim8": 0.13574847514585353
+      },
+      "test_color": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.9362186788154897,
+        "agreement": 0.4016467350037965,
+        "allTop1": 0.9362186788154897,
+        "colorTop1": 1.0,
+        "edgeF1": 0.33285854246707025,
+        "gridEdges": 0.30011039787630106,
+        "gridExcess": 0.13672118470242106,
+        "insideEdges": 0.16338921317388003,
+        "isolated": 15.835990888382687,
+        "lightTop1": 1.0,
+        "mae": 53.49704633716148,
+        "probeContourF1": 0.10117940649228341,
+        "probeGearIoU": 0.24823075837261932,
+        "probePersonIoU": 0.5024938110727032,
+        "settingTop1": 1.0,
+        "ssim8": 0.10934132379288394
+      },
+      "test_combo": {
+        "actionTop1": 1.0,
+        "actorTop1": 1.0,
+        "agreement": 0.4108140733506944,
+        "allTop1": 0.9583333333333334,
+        "colorTop1": 0.9930555555555556,
+        "edgeF1": 0.34894078820301,
+        "gridEdges": 0.3003376338426085,
+        "gridExcess": 0.13758908512299042,
+        "insideEdges": 0.16274854871961805,
+        "isolated": 10.784722222222221,
+        "lightTop1": 1.0,
+        "mae": 51.632838684835555,
+        "probeContourF1": 0.10585960128892134,
+        "probeGearIoU": 0.24665725098780367,
+        "probePersonIoU": 0.47675980669444434,
+        "settingTop1": 0.9652777777777778,
+        "ssim8": 0.11818701210127314
+      },
+      "test_design": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.9949074074074075,
+        "agreement": 0.387103271484375,
+        "allTop1": 0.9763888888888889,
+        "colorTop1": 0.9814814814814815,
+        "edgeF1": 0.34579177934925764,
+        "gridEdges": 0.312781760585869,
+        "gridExcess": 0.15015125084435665,
+        "insideEdges": 0.16263050974151233,
+        "isolated": 14.243055555555555,
+        "lightTop1": 1.0,
+        "mae": 54.05985348548418,
+        "probeContourF1": 0.11595601609340707,
+        "probeGearIoU": 0.2013730029799538,
+        "probePersonIoU": 0.4642922484833299,
+        "settingTop1": 1.0,
+        "ssim8": 0.11389286756183402
+      }
+    },
+    "full": {
+      "all": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.9882494727327509,
+        "agreement": 0.3951855772791754,
+        "allTop1": 0.9665561916239831,
+        "colorTop1": 0.9846339258812895,
+        "edgeF1": 0.34491932109640466,
+        "gridEdges": 0.30855184047581674,
+        "gridExcess": 0.145906518324943,
+        "insideEdges": 0.16264532215087377,
+        "isolated": 13.603193733052125,
+        "lightTop1": 1.0,
+        "mae": 53.39686684645015,
+        "probeContourF1": 0.11230515159590973,
+        "probeGearIoU": 0.21961666844357772,
+        "probePersonIoU": 0.4728494998225611,
+        "settingTop1": 0.9936727930099427,
+        "ssim8": 0.11516059379495862
+      },
+      "test_both": {
+        "actionTop1": 1.0,
+        "actorTop1": 1.0,
+        "agreement": 0.42934954607928244,
+        "allTop1": 0.9930555555555556,
+        "colorTop1": 1.0,
+        "edgeF1": 0.3538350612716436,
+        "gridEdges": 0.2994791170180991,
+        "gridExcess": 0.1360789614914787,
+        "insideEdges": 0.16340015552662035,
+        "isolated": 10.70138888888889,
+        "lightTop1": 1.0,
+        "mae": 50.158807825159144,
+        "probeContourF1": 0.11477106599786839,
+        "probeGearIoU": 0.29299757346755595,
+        "probePersonIoU": 0.5025746710423966,
+        "settingTop1": 0.9930555555555556,
+        "ssim8": 0.13619992562250127
+      },
+      "test_color": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.9362186788154897,
+        "agreement": 0.4023315151623007,
+        "allTop1": 0.9362186788154897,
+        "colorTop1": 1.0,
+        "edgeF1": 0.3333427467020095,
+        "gridEdges": 0.30050041847567505,
+        "gridExcess": 0.1367660345776112,
+        "insideEdges": 0.16373438389806377,
+        "isolated": 15.742596810933941,
+        "lightTop1": 1.0,
+        "mae": 53.476944869574154,
+        "probeContourF1": 0.10173026578188998,
+        "probeGearIoU": 0.24799918215987582,
+        "probePersonIoU": 0.5021725289122793,
+        "settingTop1": 1.0,
+        "ssim8": 0.11031881188010251
+      },
+      "test_combo": {
+        "actionTop1": 1.0,
+        "actorTop1": 1.0,
+        "agreement": 0.4110700819227431,
+        "allTop1": 0.9583333333333334,
+        "colorTop1": 0.9930555555555556,
+        "edgeF1": 0.34900232053451036,
+        "gridEdges": 0.30083147883521283,
+        "gridExcess": 0.13836013145023018,
+        "insideEdges": 0.16247134738498265,
+        "isolated": 10.15451388888889,
+        "lightTop1": 1.0,
+        "mae": 51.635717132945125,
+        "probeContourF1": 0.10565403715451326,
+        "probeGearIoU": 0.24874998754614314,
+        "probePersonIoU": 0.47598981516549205,
+        "settingTop1": 0.9652777777777778,
+        "ssim8": 0.11869298553548761
+      },
+      "test_design": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.9949074074074075,
+        "agreement": 0.38721976574556327,
+        "allTop1": 0.9731481481481481,
+        "colorTop1": 0.9782407407407407,
+        "edgeF1": 0.34558897012305106,
+        "gridEdges": 0.3128518287818174,
+        "gridExcess": 0.15043177730130047,
+        "insideEdges": 0.16242005148051697,
+        "isolated": 14.281481481481482,
+        "lightTop1": 1.0,
+        "mae": 54.06610225473411,
+        "probeContourF1": 0.11606363544624167,
+        "probeGearIoU": 0.20118723990284368,
+        "probePersonIoU": 0.4640707701635005,
+        "settingTop1": 1.0,
+        "ssim8": 0.11380004788519518
+      }
+    },
+    "independent": {
+      "all": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.9894546550165713,
+        "agreement": 0.39482921091945367,
+        "allTop1": 0.9665561916239831,
+        "colorTop1": 0.986140403736065,
+        "edgeF1": 0.34673218662258926,
+        "gridEdges": 0.31907016359432727,
+        "gridExcess": 0.15734211580131732,
+        "insideEdges": 0.16172804779300995,
+        "isolated": 13.826152455558903,
+        "lightTop1": 1.0,
+        "mae": 53.52686411595904,
+        "probeContourF1": 0.11212073890253493,
+        "probeGearIoU": 0.21789751315802708,
+        "probePersonIoU": 0.472721338900365,
+        "settingTop1": 0.9909611328713468,
+        "ssim8": 0.11405769984306129
+      },
+      "test_both": {
+        "actionTop1": 1.0,
+        "actorTop1": 1.0,
+        "agreement": 0.42964907045717593,
+        "allTop1": 0.9791666666666666,
+        "colorTop1": 1.0,
+        "edgeF1": 0.3557868333099562,
+        "gridEdges": 0.30827966074935176,
+        "gridExcess": 0.1454638603297916,
+        "insideEdges": 0.1628158004195602,
+        "isolated": 10.597222222222221,
+        "lightTop1": 1.0,
+        "mae": 50.21791020146122,
+        "probeContourF1": 0.11541949055948475,
+        "probeGearIoU": 0.2911499696777493,
+        "probePersonIoU": 0.5039409711734569,
+        "settingTop1": 0.9791666666666666,
+        "ssim8": 0.13480067494435463
+      },
+      "test_color": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.9407744874715261,
+        "agreement": 0.4014750765233485,
+        "allTop1": 0.9407744874715261,
+        "colorTop1": 1.0,
+        "edgeF1": 0.3337939223985405,
+        "gridEdges": 0.30832352042401023,
+        "gridExcess": 0.1465589453955364,
+        "insideEdges": 0.1617645750284738,
+        "isolated": 16.189066059225514,
+        "lightTop1": 1.0,
+        "mae": 53.70466560087637,
+        "probeContourF1": 0.10308845635486065,
+        "probeGearIoU": 0.2450665495127189,
+        "probePersonIoU": 0.502880892492025,
+        "settingTop1": 1.0,
+        "ssim8": 0.10885325360903254
+      },
+      "test_combo": {
+        "actionTop1": 1.0,
+        "actorTop1": 1.0,
+        "agreement": 0.4109344482421875,
+        "allTop1": 0.9461805555555556,
+        "colorTop1": 0.9930555555555556,
+        "edgeF1": 0.3505503909186036,
+        "gridEdges": 0.30951015705430684,
+        "gridExcess": 0.1475378285857015,
+        "insideEdges": 0.16197232846860532,
+        "isolated": 10.552083333333334,
+        "lightTop1": 1.0,
+        "mae": 51.71671803792318,
+        "probeContourF1": 0.1061703775274853,
+        "probeGearIoU": 0.2477964068810548,
+        "probePersonIoU": 0.4762270973928199,
+        "settingTop1": 0.953125,
+        "ssim8": 0.11757489036118478
+      },
+      "test_design": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.9958333333333333,
+        "agreement": 0.3868624463493441,
+        "allTop1": 0.9763888888888889,
+        "colorTop1": 0.9805555555555555,
+        "edgeF1": 0.34773993810262266,
+        "gridEdges": 0.32452302124640936,
+        "gridExcess": 0.1629400556310545,
+        "insideEdges": 0.16158296561535493,
+        "isolated": 14.434259259259258,
+        "lightTop1": 1.0,
+        "mae": 54.194030158902386,
+        "probeContourF1": 0.11532331295432051,
+        "probeGearIoU": 0.19951912265663185,
+        "probePersonIoU": 0.46357551113845863,
+        "settingTop1": 1.0,
+        "ssim8": 0.11279467287255814
+      }
+    },
+    "masked": {
+      "all": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.9882494727327509,
+        "agreement": 0.39502924097054837,
+        "allTop1": 0.9650497137692076,
+        "colorTop1": 0.98583910816511,
+        "edgeF1": 0.34643774298837554,
+        "gridEdges": 0.3181389895261016,
+        "gridExcess": 0.15669247459000132,
+        "insideEdges": 0.1614465149361002,
+        "isolated": 13.615546851461284,
+        "lightTop1": 1.0,
+        "mae": 53.50784475131084,
+        "probeContourF1": 0.1118830136083019,
+        "probeGearIoU": 0.2182156159969258,
+        "probePersonIoU": 0.47248399678915404,
+        "settingTop1": 0.9909611328713468,
+        "ssim8": 0.11421524954894424
+      },
+      "test_both": {
+        "actionTop1": 1.0,
+        "actorTop1": 1.0,
+        "agreement": 0.42989660192418977,
+        "allTop1": 0.9791666666666666,
+        "colorTop1": 1.0,
+        "edgeF1": 0.3555608978949868,
+        "gridEdges": 0.3081193082882127,
+        "gridExcess": 0.14561207449191638,
+        "insideEdges": 0.16250723379629628,
+        "isolated": 10.083333333333334,
+        "lightTop1": 1.0,
+        "mae": 50.18027373890818,
+        "probeContourF1": 0.11538611221607296,
+        "probeGearIoU": 0.2915918608011391,
+        "probePersonIoU": 0.5040452069986494,
+        "settingTop1": 0.9791666666666666,
+        "ssim8": 0.1348138711943509
+      },
+      "test_color": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.9362186788154897,
+        "agreement": 0.4019088571326879,
+        "allTop1": 0.9362186788154897,
+        "colorTop1": 1.0,
+        "edgeF1": 0.3338742475574203,
+        "gridEdges": 0.307242964475428,
+        "gridExcess": 0.1453045064505609,
+        "insideEdges": 0.1619384580248671,
+        "isolated": 16.06605922551253,
+        "lightTop1": 1.0,
+        "mae": 53.66236494716527,
+        "probeContourF1": 0.10175760340721118,
+        "probeGearIoU": 0.24544011270275626,
+        "probePersonIoU": 0.5015949216907285,
+        "settingTop1": 1.0,
+        "ssim8": 0.10861646819832287
+      },
+      "test_combo": {
+        "actionTop1": 1.0,
+        "actorTop1": 1.0,
+        "agreement": 0.4109923751265915,
+        "allTop1": 0.9461805555555556,
+        "colorTop1": 0.9930555555555556,
+        "edgeF1": 0.3502203459610954,
+        "gridEdges": 0.30924639593600656,
+        "gridExcess": 0.14755692020539316,
+        "insideEdges": 0.16168947573061343,
+        "isolated": 10.022569444444445,
+        "lightTop1": 1.0,
+        "mae": 51.696491571120276,
+        "probeContourF1": 0.10552965236715811,
+        "probeGearIoU": 0.24879434063960973,
+        "probePersonIoU": 0.4759570334708946,
+        "settingTop1": 0.953125,
+        "ssim8": 0.11746352055872084
+      },
+      "test_design": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.9949074074074075,
+        "agreement": 0.38704969618055557,
+        "allTop1": 0.975,
+        "colorTop1": 0.9800925925925926,
+        "edgeF1": 0.34737425265288974,
+        "gridEdges": 0.32339284276841473,
+        "gridExcess": 0.162181814845961,
+        "insideEdges": 0.1612110279224537,
+        "isolated": 14.311111111111112,
+        "lightTop1": 1.0,
+        "mae": 54.18130553445699,
+        "probeContourF1": 0.11540159923499571,
+        "probeGearIoU": 0.19963641289514233,
+        "probePersonIoU": 0.4635372470527462,
+        "settingTop1": 1.0,
+        "ssim8": 0.11311370297225579
+      }
+    },
+    "mode": {
+      "all": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.9885507683037059,
+        "agreement": 0.3995728997972532,
+        "allTop1": 0.9536004820729135,
+        "colorTop1": 0.977402832178367,
+        "edgeF1": 0.31318307064340817,
+        "gridEdges": 0.2564493912921306,
+        "gridExcess": 0.12201816318313695,
+        "insideEdges": 0.13443122810899366,
+        "isolated": 9.527568544742392,
+        "lightTop1": 1.0,
+        "mae": 52.717294391926956,
+        "probeContourF1": 0.11269468593422635,
+        "probeGearIoU": 0.2214752045933225,
+        "probePersonIoU": 0.4735235740909257,
+        "settingTop1": 0.9876468815908406,
+        "ssim8": 0.11947937467697055
+      },
+      "test_both": {
+        "actionTop1": 1.0,
+        "actorTop1": 1.0,
+        "agreement": 0.4340571650752315,
+        "allTop1": 0.9097222222222222,
+        "colorTop1": 0.9583333333333334,
+        "edgeF1": 0.3246799980283157,
+        "gridEdges": 0.25496402514441774,
+        "gridExcess": 0.11728453657381592,
+        "insideEdges": 0.13767948857060183,
+        "isolated": 7.791666666666667,
+        "lightTop1": 1.0,
+        "mae": 49.3511043595679,
+        "probeContourF1": 0.11355454123001703,
+        "probeGearIoU": 0.2957075149055494,
+        "probePersonIoU": 0.5049889272332041,
+        "settingTop1": 0.9513888888888888,
+        "ssim8": 0.14090902443335812
+      },
+      "test_color": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.9339407744874715,
+        "agreement": 0.4064665195520122,
+        "allTop1": 0.9339407744874715,
+        "colorTop1": 1.0,
+        "edgeF1": 0.30092962968514714,
+        "gridEdges": 0.25020835841321115,
+        "gridExcess": 0.1161382653987844,
+        "insideEdges": 0.1340700930144267,
+        "isolated": 11.61503416856492,
+        "lightTop1": 1.0,
+        "mae": 52.92682800833651,
+        "probeContourF1": 0.10073507556762865,
+        "probeGearIoU": 0.24749385305781468,
+        "probePersonIoU": 0.5019087486191567,
+        "settingTop1": 1.0,
+        "ssim8": 0.11305292772884142
+      },
+      "test_combo": {
+        "actionTop1": 1.0,
+        "actorTop1": 1.0,
+        "agreement": 0.4153982091833044,
+        "allTop1": 0.8975694444444444,
+        "colorTop1": 0.9565972222222222,
+        "edgeF1": 0.3205488604663904,
+        "gridEdges": 0.2563947510193844,
+        "gridExcess": 0.11914815994588901,
+        "insideEdges": 0.13724659107349538,
+        "isolated": 7.883680555555555,
+        "lightTop1": 1.0,
+        "mae": 50.807234210732545,
+        "probeContourF1": 0.10616486354687152,
+        "probeGearIoU": 0.25082111893893205,
+        "probePersonIoU": 0.478095844980585,
+        "settingTop1": 0.9409722222222222,
+        "ssim8": 0.1229316631794666
+      },
+      "test_design": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.9958333333333333,
+        "agreement": 0.39165280189043206,
+        "allTop1": 0.975462962962963,
+        "colorTop1": 0.9796296296296296,
+        "edgeF1": 0.31294279661526575,
+        "gridEdges": 0.2578314185866761,
+        "gridExcess": 0.12429410726819615,
+        "insideEdges": 0.13353731131847993,
+        "isolated": 9.657407407407407,
+        "lightTop1": 1.0,
+        "mae": 53.408470674993566,
+        "probeContourF1": 0.11680932828767956,
+        "probeGearIoU": 0.20341275736001516,
+        "probePersonIoU": 0.4644375877470251,
+        "settingTop1": 1.0,
+        "ssim8": 0.1184362369306146
+      }
+    },
+    "original": {
+      "all": {
+        "actionTop1": 0.9984935221452245,
+        "actorTop1": 0.9740885808978608,
+        "agreement": 1.0,
+        "allTop1": 0.8800843627598675,
+        "colorTop1": 0.9078035552877373,
+        "edgeF1": 1.0,
+        "gridEdges": 0.3014260430825439,
+        "gridExcess": 0.0019547716936968475,
+        "insideEdges": 0.299471271388847,
+        "isolated": 36.301295570955105,
+        "lightTop1": 1.0,
+        "mae": 0.0,
+        "probeContourF1": 0.467515594749005,
+        "probeGearIoU": 0.609741533166352,
+        "probePersonIoU": 0.8402342251852646,
+        "settingTop1": 0.9987948177161796,
+        "ssim8": 1.0
+      },
+      "test_both": {
+        "actionTop1": 1.0,
+        "actorTop1": 1.0,
+        "agreement": 1.0,
+        "allTop1": 0.75,
+        "colorTop1": 0.7569444444444444,
+        "edgeF1": 1.0,
+        "gridEdges": 0.2897740260341201,
+        "gridExcess": 0.0016383561845830492,
+        "insideEdges": 0.28813566984953703,
+        "isolated": 31.01388888888889,
+        "lightTop1": 1.0,
+        "mae": 0.0,
+        "probeContourF1": 0.459463515435548,
+        "probeGearIoU": 0.6758101822573122,
+        "probePersonIoU": 0.8428492593819672,
+        "settingTop1": 0.9930555555555556,
+        "ssim8": 1.0
+      },
+      "test_color": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.8997722095671982,
+        "agreement": 1.0,
+        "allTop1": 0.89749430523918,
+        "colorTop1": 0.9977220956719818,
+        "edgeF1": 1.0,
+        "gridEdges": 0.3058689698853856,
+        "gridExcess": 0.0019989794952944965,
+        "insideEdges": 0.3038699903900911,
+        "isolated": 35.75170842824601,
+        "lightTop1": 1.0,
+        "mae": 0.0,
+        "probeContourF1": 0.37530126684179127,
+        "probeGearIoU": 0.6807101792067378,
+        "probePersonIoU": 0.8144426926504557,
+        "settingTop1": 1.0,
+        "ssim8": 1.0
+      },
+      "test_combo": {
+        "actionTop1": 0.9947916666666666,
+        "actorTop1": 0.9965277777777778,
+        "agreement": 1.0,
+        "allTop1": 0.9809027777777778,
+        "colorTop1": 0.9930555555555556,
+        "edgeF1": 1.0,
+        "gridEdges": 0.29088921974694326,
+        "gridExcess": 0.0018897328943680057,
+        "insideEdges": 0.28899948685257526,
+        "isolated": 29.93402777777778,
+        "lightTop1": 1.0,
+        "mae": 0.0,
+        "probeContourF1": 0.5239085573421342,
+        "probeGearIoU": 0.6791799254190738,
+        "probePersonIoU": 0.8680740212420057,
+        "settingTop1": 0.9965277777777778,
+        "ssim8": 1.0
+      },
+      "test_design": {
+        "actionTop1": 0.9990740740740741,
+        "actorTop1": 0.9814814814814815,
+        "agreement": 1.0,
+        "allTop1": 0.8583333333333333,
+        "colorTop1": 0.8768518518518519,
+        "edgeF1": 1.0,
+        "gridEdges": 0.3041096800407992,
+        "gridExcess": 0.0019842249144488996,
+        "insideEdges": 0.3021254551263503,
+        "isolated": 38.463425925925925,
+        "lightTop1": 1.0,
+        "mae": 0.0,
+        "probeContourF1": 0.4717559849891728,
+        "probeGearIoU": 0.5723963317689467,
+        "probePersonIoU": 0.8378778341342336,
+        "settingTop1": 0.999537037037037,
+        "ssim8": 1.0
+      }
+    },
+    "weakFull": {
+      "all": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.8996685748719494,
+        "agreement": 0.3852321329372552,
+        "allTop1": 0.7990358541729436,
+        "colorTop1": 0.8882193431756553,
+        "edgeF1": 0.3332713647753099,
+        "gridEdges": 0.3539974544754868,
+        "gridExcess": 0.2402922623838679,
+        "insideEdges": 0.11370519209161897,
+        "isolated": 6.9846339258812895,
+        "lightTop1": 1.0,
+        "mae": 54.17636643229952,
+        "probeContourF1": 0.10813433467058159,
+        "probeGearIoU": 0.1901325118863964,
+        "probePersonIoU": 0.4640406586454074,
+        "settingTop1": 0.9933714974389877,
+        "ssim8": 0.11250838473561671
+      },
+      "test_both": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.8958333333333334,
+        "agreement": 0.41966304072627314,
+        "allTop1": 0.75,
+        "colorTop1": 0.8611111111111112,
+        "edgeF1": 0.3423225184137949,
+        "gridEdges": 0.34617410372419866,
+        "gridExcess": 0.23304205077280976,
+        "insideEdges": 0.1131320529513889,
+        "isolated": 4.916666666666667,
+        "lightTop1": 1.0,
+        "mae": 50.86146375868056,
+        "probeContourF1": 0.11143164454738787,
+        "probeGearIoU": 0.24700122311800174,
+        "probePersonIoU": 0.49811523293657384,
+        "settingTop1": 0.9930555555555556,
+        "ssim8": 0.1333543684065523
+      },
+      "test_color": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.8656036446469249,
+        "agreement": 0.3889625450835232,
+        "allTop1": 0.8656036446469249,
+        "colorTop1": 1.0,
+        "edgeF1": 0.32695454232434074,
+        "gridEdges": 0.35765465474063113,
+        "gridExcess": 0.24175552022563482,
+        "insideEdges": 0.11589913451499617,
+        "isolated": 7.170842824601367,
+        "lightTop1": 1.0,
+        "mae": 54.402991702061186,
+        "probeContourF1": 0.10267559898405362,
+        "probeGearIoU": 0.2437060219752145,
+        "probePersonIoU": 0.49582126142211663,
+        "settingTop1": 1.0,
+        "ssim8": 0.10691797984387642
+      },
+      "test_combo": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.8940972222222222,
+        "agreement": 0.40139713993778936,
+        "allTop1": 0.7326388888888888,
+        "colorTop1": 0.8732638888888888,
+        "edgeF1": 0.33650558624704024,
+        "gridEdges": 0.3475477120252008,
+        "gridExcess": 0.2359096075510978,
+        "insideEdges": 0.11163810447410302,
+        "isolated": 5.260416666666667,
+        "lightTop1": 1.0,
+        "mae": 52.46911018277392,
+        "probeContourF1": 0.10273641566625212,
+        "probeGearIoU": 0.21135746168536826,
+        "probePersonIoU": 0.4708676379305662,
+        "settingTop1": 0.9652777777777778,
+        "ssim8": 0.11656638013936768
+      },
+      "test_design": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.9083333333333333,
+        "agreement": 0.37786789882330246,
+        "allTop1": 0.8064814814814815,
+        "colorTop1": 0.8712962962962963,
+        "edgeF1": 0.33308933114767875,
+        "gridEdges": 0.3554956504213906,
+        "gridExcess": 0.24164692417235503,
+        "insideEdges": 0.11384872624903548,
+        "isolated": 7.544444444444444,
+        "lightTop1": 1.0,
+        "mae": 54.806568789384,
+        "probeContourF1": 0.11046339656438689,
+        "probeGearIoU": 0.169792957983364,
+        "probePersonIoU": 0.4534893793004284,
+        "settingTop1": 0.999537037037037,
+        "ssim8": 0.11117271841445868
+      }
+    },
+    "weakIndependent": {
+      "all": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.9611328713467912,
+        "agreement": 0.3846273840796675,
+        "allTop1": 0.9026815305815005,
+        "colorTop1": 0.946369388369991,
+        "edgeF1": 0.33459921194799525,
+        "gridEdges": 0.36607483548079667,
+        "gridExcess": 0.2566445194970666,
+        "insideEdges": 0.10943031598373004,
+        "isolated": 7.240433865622175,
+        "lightTop1": 1.0,
+        "mae": 54.53259932422961,
+        "probeContourF1": 0.10673748525631097,
+        "probeGearIoU": 0.19521403575830737,
+        "probePersonIoU": 0.46208856606406334,
+        "settingTop1": 0.9918650195842121,
+        "ssim8": 0.11002985068211477
+      },
+      "test_both": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.9722222222222222,
+        "agreement": 0.41876446759259256,
+        "allTop1": 0.9027777777777778,
+        "colorTop1": 0.9375,
+        "edgeF1": 0.34393852954116066,
+        "gridEdges": 0.35836290153775513,
+        "gridExcess": 0.25004923508810234,
+        "insideEdges": 0.10831366644965278,
+        "isolated": 4.402777777777778,
+        "lightTop1": 1.0,
+        "mae": 51.176047619478204,
+        "probeContourF1": 0.10973155301391006,
+        "probeGearIoU": 0.2626948843193923,
+        "probePersonIoU": 0.4992200658224994,
+        "settingTop1": 0.9930555555555556,
+        "ssim8": 0.13017552714066863
+      },
+      "test_color": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.9339407744874715,
+        "agreement": 0.38812353181947606,
+        "allTop1": 0.9339407744874715,
+        "colorTop1": 1.0,
+        "edgeF1": 0.3281313956650025,
+        "gridEdges": 0.36588420949397793,
+        "gridExcess": 0.2531449998793235,
+        "insideEdges": 0.11273920961465453,
+        "isolated": 8.075170842824601,
+        "lightTop1": 1.0,
+        "mae": 54.82380758530277,
+        "probeContourF1": 0.10081017290534369,
+        "probeGearIoU": 0.24296542952423872,
+        "probePersonIoU": 0.4957460608972574,
+        "settingTop1": 1.0,
+        "ssim8": 0.10416789492100552
+      },
+      "test_combo": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.9618055555555556,
+        "agreement": 0.4006466335720486,
+        "allTop1": 0.8732638888888888,
+        "colorTop1": 0.9461805555555556,
+        "edgeF1": 0.3375964208417048,
+        "gridEdges": 0.35933330140930436,
+        "gridExcess": 0.25206740514194326,
+        "insideEdges": 0.1072658962673611,
+        "isolated": 4.135416666666667,
+        "lightTop1": 1.0,
+        "mae": 52.797452385042924,
+        "probeContourF1": 0.1006465712767169,
+        "probeGearIoU": 0.22231917724327768,
+        "probePersonIoU": 0.46850155886729855,
+        "settingTop1": 0.9652777777777778,
+        "ssim8": 0.11390449726628
+      },
+      "test_design": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.9657407407407408,
+        "agreement": 0.3773692189911266,
+        "allTop1": 0.9041666666666667,
+        "colorTop1": 0.9361111111111111,
+        "edgeF1": 0.33449185884245886,
+        "gridEdges": 0.36842544979616276,
+        "gridExcess": 0.2590160139117107,
+        "insideEdges": 0.10940943588445215,
+        "isolated": 8.087962962962964,
+        "lightTop1": 1.0,
+        "mae": 55.15988990563915,
+        "probeContourF1": 0.10936679581984178,
+        "probeGearIoU": 0.17378224615118565,
+        "probePersonIoU": 0.45106242715126227,
+        "settingTop1": 0.9972222222222222,
+        "ssim8": 0.1088449547268444
+      }
+    },
+    "weakMasked": {
+      "all": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.9599276890629708,
+        "agreement": 0.3845788845159185,
+        "allTop1": 0.8996685748719494,
+        "colorTop1": 0.9415486592347092,
+        "edgeF1": 0.3350076265888162,
+        "gridEdges": 0.3670508952049061,
+        "gridExcess": 0.2573331126461535,
+        "insideEdges": 0.10971778255875264,
+        "isolated": 6.885808978608014,
+        "lightTop1": 1.0,
+        "mae": 54.5587219706195,
+        "probeContourF1": 0.10673468050884075,
+        "probeGearIoU": 0.19507646659853445,
+        "probePersonIoU": 0.46254492765850697,
+        "settingTop1": 0.9918650195842121,
+        "ssim8": 0.11023361702685512
+      },
+      "test_both": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.9722222222222222,
+        "agreement": 0.4189351399739583,
+        "allTop1": 0.9027777777777778,
+        "colorTop1": 0.9375,
+        "edgeF1": 0.3442470731370373,
+        "gridEdges": 0.35901884600047024,
+        "gridExcess": 0.2502768031763962,
+        "insideEdges": 0.10874204282407407,
+        "isolated": 5.0,
+        "lightTop1": 1.0,
+        "mae": 51.209887846016585,
+        "probeContourF1": 0.11004834255914475,
+        "probeGearIoU": 0.2640389877954447,
+        "probePersonIoU": 0.49917590660133054,
+        "settingTop1": 0.9930555555555556,
+        "ssim8": 0.13005162797723713
+      },
+      "test_color": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.9339407744874715,
+        "agreement": 0.3880723679527335,
+        "allTop1": 0.9339407744874715,
+        "colorTop1": 1.0,
+        "edgeF1": 0.3285333079942385,
+        "gridEdges": 0.3665964373089044,
+        "gridExcess": 0.25362439502530526,
+        "insideEdges": 0.11297204228359908,
+        "isolated": 7.856492027334852,
+        "lightTop1": 1.0,
+        "mae": 54.841728656511016,
+        "probeContourF1": 0.10098830209504515,
+        "probeGearIoU": 0.24357012277678675,
+        "probePersonIoU": 0.4965396450190211,
+        "settingTop1": 1.0,
+        "ssim8": 0.10465373969609293
+      },
+      "test_combo": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.96875,
+        "agreement": 0.40064380787037035,
+        "allTop1": 0.8732638888888888,
+        "colorTop1": 0.9392361111111112,
+        "edgeF1": 0.33785856556639554,
+        "gridEdges": 0.3599612006374082,
+        "gridExcess": 0.2522867079073734,
+        "insideEdges": 0.10767449273003472,
+        "isolated": 4.701388888888889,
+        "lightTop1": 1.0,
+        "mae": 52.834142802674094,
+        "probeContourF1": 0.10110522035962931,
+        "probeGearIoU": 0.22250215443201757,
+        "probePersonIoU": 0.46916308704497806,
+        "settingTop1": 0.9652777777777778,
+        "ssim8": 0.1140739690938669
+      },
+      "test_design": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.962037037037037,
+        "agreement": 0.37729446976273145,
+        "allTop1": 0.899537037037037,
+        "colorTop1": 0.9305555555555556,
+        "edgeF1": 0.33494725839853384,
+        "gridEdges": 0.3695693147292869,
+        "gridExcess": 0.25990300372427144,
+        "insideEdges": 0.10966631100501543,
+        "isolated": 7.39675925925926,
+        "lightTop1": 1.0,
+        "mae": 55.18434686856997,
+        "probeContourF1": 0.10918285728400663,
+        "probeGearIoU": 0.1733095618269168,
+        "probePersonIoU": 0.45142890835497007,
+        "settingTop1": 0.9972222222222222,
+        "ssim8": 0.10902238081423975
+      }
+    },
+    "weakMode": {
+      "all": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.9050918951491413,
+        "agreement": 0.38711356292997395,
+        "allTop1": 0.7933112383247967,
+        "colorTop1": 0.8779752937631817,
+        "edgeF1": 0.29650420426536434,
+        "gridEdges": 0.28840008519130544,
+        "gridExcess": 0.20390972586495212,
+        "insideEdges": 0.08449035932635332,
+        "isolated": 1.676408556794215,
+        "lightTop1": 1.0,
+        "mae": 53.834472214899066,
+        "probeContourF1": 0.10808014837140278,
+        "probeGearIoU": 0.1975740461376376,
+        "probePersonIoU": 0.4629947177630854,
+        "settingTop1": 0.9936727930099427,
+        "ssim8": 0.1188123979582636
+      },
+      "test_both": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.9236111111111112,
+        "agreement": 0.4200077763310185,
+        "allTop1": 0.7222222222222222,
+        "colorTop1": 0.7986111111111112,
+        "edgeF1": 0.30746600106490074,
+        "gridEdges": 0.2867945161965543,
+        "gridExcess": 0.20200312079724872,
+        "insideEdges": 0.08479139539930555,
+        "isolated": 1.5486111111111112,
+        "lightTop1": 1.0,
+        "mae": 50.48479320384838,
+        "probeContourF1": 0.11180089506814012,
+        "probeGearIoU": 0.2688162724305737,
+        "probePersonIoU": 0.49694623273256255,
+        "settingTop1": 0.9583333333333334,
+        "ssim8": 0.13973213157175063
+      },
+      "test_color": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.7995444191343963,
+        "agreement": 0.3896484375,
+        "allTop1": 0.744874715261959,
+        "colorTop1": 0.9453302961275627,
+        "edgeF1": 0.29297558683710767,
+        "gridEdges": 0.2948943858661013,
+        "gridExcess": 0.20480742212274522,
+        "insideEdges": 0.0900869637433561,
+        "isolated": 2.173120728929385,
+        "lightTop1": 1.0,
+        "mae": 54.1202028313639,
+        "probeContourF1": 0.10240147005256592,
+        "probeGearIoU": 0.2365985623803142,
+        "probePersonIoU": 0.49585486452210203,
+        "settingTop1": 1.0,
+        "ssim8": 0.1125699511152296
+      },
+      "test_combo": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.9270833333333334,
+        "agreement": 0.40247514512803817,
+        "allTop1": 0.765625,
+        "colorTop1": 0.8402777777777778,
+        "edgeF1": 0.3020422226736622,
+        "gridEdges": 0.28853743226445927,
+        "gridExcess": 0.2051560620025958,
+        "insideEdges": 0.08338137026186343,
+        "isolated": 1.6666666666666667,
+        "lightTop1": 1.0,
+        "mae": 52.11463137026186,
+        "probeContourF1": 0.10311193626488681,
+        "probeGearIoU": 0.22891095450558335,
+        "probePersonIoU": 0.471233614327379,
+        "settingTop1": 0.9895833333333334,
+        "ssim8": 0.12195149863984052
+      },
+      "test_design": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.9194444444444444,
+        "agreement": 0.38030900366512344,
+        "allTop1": 0.8152777777777778,
+        "colorTop1": 0.8796296296296297,
+        "edgeF1": 0.29501377172309207,
+        "gridEdges": 0.28715059075837596,
+        "gridExcess": 0.2035220281137,
+        "insideEdges": 0.08362856264467593,
+        "isolated": 1.5865740740740741,
+        "lightTop1": 1.0,
+        "mae": 54.45833627206308,
+        "probeContourF1": 0.11031109394130667,
+        "probeGearIoU": 0.17653668389844565,
+        "probePersonIoU": 0.4518557237798233,
+        "settingTop1": 0.9958333333333333,
+        "ssim8": 0.11784937505602351
+      }
+    }
+  },
+  "paired": {
+    "cpu32-cpu32at8": {
+      "allTop1": {
+        "clusterBootstrap95": [
+          -0.003172127594020019,
+          0.0037314303830985134
+        ],
+        "groups": 48,
+        "groupsBetter": 1,
+        "groupsWorse": 1,
+        "mean": 0.0
+      },
+      "edgeF1": {
+        "clusterBootstrap95": [
+          -0.0001456767186773623,
+          0.00015175632940744228
+        ],
+        "groups": 48,
+        "groupsBetter": 19,
+        "groupsWorse": 29,
+        "mean": -2.1822063961518505e-06
+      },
+      "gridExcess": {
+        "clusterBootstrap95": [
+          -0.00158465893664334,
+          -0.0010000465254697362
+        ],
+        "groups": 48,
+        "groupsHigher": 3,
+        "groupsLower": 45,
+        "mean": -0.0012905691326793233
+      },
+      "isolated": {
+        "clusterBootstrap95": [
+          -0.032432536654272676,
+          0.2064338009105451
+        ],
+        "groups": 48,
+        "groupsHigher": 26,
+        "groupsLower": 21,
+        "mean": 0.0864718288641157
+      },
+      "mae": {
+        "clusterBootstrap95": [
+          -0.038032184836426786,
+          -0.003523201542278534
+        ],
+        "groups": 48,
+        "groupsBetter": 27,
+        "groupsWorse": 21,
+        "mean": -0.020977589703433108
+      },
+      "probePersonIoU": {
+        "clusterBootstrap95": [
+          -0.00017555957754713988,
+          0.00043418151646588396
+        ],
+        "groups": 48,
+        "groupsBetter": 23,
+        "groupsWorse": 25,
+        "mean": 0.000131116700080472
+      },
+      "ssim8": {
+        "clusterBootstrap95": [
+          -0.00014092478752229966,
+          0.0003024231224884812
+        ],
+        "groups": 48,
+        "groupsBetter": 23,
+        "groupsWorse": 25,
+        "mean": 7.741222882011036e-05
+      }
+    },
+    "cpu32-cpu8": {
+      "allTop1": {
+        "clusterBootstrap95": [
+          -0.021358338588524428,
+          -0.00033725960555083334
+        ],
+        "groups": 48,
+        "groupsBetter": 0,
+        "groupsWorse": 4,
+        "mean": -0.008737571557698103
+      },
+      "edgeF1": {
+        "clusterBootstrap95": [
+          -0.00033102166630070843,
+          0.00027976494145635596
+        ],
+        "groups": 48,
+        "groupsBetter": 21,
+        "groupsWorse": 27,
+        "mean": -3.1053736880185117e-06
+      },
+      "gridExcess": {
+        "clusterBootstrap95": [
+          -0.0023263942354044788,
+          -0.0013845084316606944
+        ],
+        "groups": 48,
+        "groupsHigher": 5,
+        "groupsLower": 43,
+        "mean": -0.0018759028573315656
+      },
+      "isolated": {
+        "clusterBootstrap95": [
+          0.06086651071092279,
+          0.7498017476571385
+        ],
+        "groups": 48,
+        "groupsHigher": 29,
+        "groupsLower": 18,
+        "mean": 0.3724013257005122
+      },
+      "mae": {
+        "clusterBootstrap95": [
+          -0.04996959280853474,
+          -0.0006703437777928587
+        ],
+        "groups": 48,
+        "groupsBetter": 30,
+        "groupsWorse": 18,
+        "mean": -0.02498469656502144
+      },
+      "probePersonIoU": {
+        "clusterBootstrap95": [
+          -0.000418396794405638,
+          0.0003392392806090629
+        ],
+        "groups": 48,
+        "groupsBetter": 21,
+        "groupsWorse": 27,
+        "mean": -4.724158747305626e-05
+      },
+      "ssim8": {
+        "clusterBootstrap95": [
+          -0.00029949630864695886,
+          0.00028758417681403863
+        ],
+        "groups": 48,
+        "groupsBetter": 24,
+        "groupsWorse": 24,
+        "mean": -9.097357827518151e-06
+      }
+    },
+    "cpu32-cpu8at32": {
+      "allTop1": {
+        "clusterBootstrap95": [
+          -0.004731982055228339,
+          0.001415453227717532
+        ],
+        "groups": 48,
+        "groupsBetter": 2,
+        "groupsWorse": 3,
+        "mean": -0.0015064778547755348
+      },
+      "edgeF1": {
+        "clusterBootstrap95": [
+          -0.00020918912551984138,
+          0.0002893251953188019
+        ],
+        "groups": 48,
+        "groupsBetter": 25,
+        "groupsWorse": 23,
+        "mean": 4.8043870927380975e-05
+      },
+      "gridExcess": {
+        "clusterBootstrap95": [
+          -0.001305538209498349,
+          -0.0004277349385814895
+        ],
+        "groups": 48,
+        "groupsHigher": 13,
+        "groupsLower": 35,
+        "mean": -0.0008698661388897601
+      },
+      "isolated": {
+        "clusterBootstrap95": [
+          0.06070742760902175,
+          0.8143784945393612
+        ],
+        "groups": 48,
+        "groupsHigher": 28,
+        "groupsLower": 20,
+        "mean": 0.3895751732449533
+      },
+      "mae": {
+        "clusterBootstrap95": [
+          -0.03496132351931563,
+          0.012826707647945558
+        ],
+        "groups": 48,
+        "groupsBetter": 26,
+        "groupsWorse": 22,
+        "mean": -0.010378612408355994
+      },
+      "probePersonIoU": {
+        "clusterBootstrap95": [
+          -0.00040850051245259415,
+          0.0004299625110410255
+        ],
+        "groups": 48,
+        "groupsBetter": 27,
+        "groupsWorse": 21,
+        "mean": 1.5133671012450466e-05
+      },
+      "ssim8": {
+        "clusterBootstrap95": [
+          -0.00022267805700969246,
+          0.0003131902113261852
+        ],
+        "groups": 48,
+        "groupsBetter": 22,
+        "groupsWorse": 26,
+        "mean": 5.011914383076003e-05
+      }
+    },
+    "cpu8-full": {
+      "allTop1": {
+        "clusterBootstrap95": [
+          0.0008429070490723723,
+          0.02209141978187137
+        ],
+        "groups": 48,
+        "groupsBetter": 5,
+        "groupsWorse": 0,
+        "mean": 0.009340162699608317
+      },
+      "edgeF1": {
+        "clusterBootstrap95": [
+          -0.00015538864571152097,
+          0.00041797840128360167
+        ],
+        "groups": 48,
+        "groupsBetter": 31,
+        "groupsWorse": 17,
+        "mean": 0.0001341238303864928
+      },
+      "gridExcess": {
+        "clusterBootstrap95": [
+          0.00019406946025190148,
+          0.00108619964339983
+        ],
+        "groups": 48,
+        "groupsHigher": 34,
+        "groupsLower": 14,
+        "mean": 0.0006250163669741641
+      },
+      "isolated": {
+        "clusterBootstrap95": [
+          -0.08681059366968025,
+          0.34815156663693386
+        ],
+        "groups": 48,
+        "groupsHigher": 23,
+        "groupsLower": 25,
+        "mean": 0.13196746007833685
+      },
+      "mae": {
+        "clusterBootstrap95": [
+          -0.008330259117789953,
+          0.03291137652685244
+        ],
+        "groups": 48,
+        "groupsBetter": 19,
+        "groupsWorse": 29,
+        "mean": 0.012450264653635754
+      },
+      "probePersonIoU": {
+        "clusterBootstrap95": [
+          1.539289868824193e-05,
+          0.0007940587774875141
+        ],
+        "groups": 48,
+        "groupsBetter": 29,
+        "groupsWorse": 19,
+        "mean": 0.00042097089504481523
+      },
+      "ssim8": {
+        "clusterBootstrap95": [
+          -0.00041545811211717975,
+          0.00017161634588948554
+        ],
+        "groups": 48,
+        "groupsBetter": 20,
+        "groupsWorse": 28,
+        "mean": -0.0001170644068966726
+      }
+    },
+    "cpu8at32-cpu8": {
+      "allTop1": {
+        "clusterBootstrap95": [
+          -0.020073974244296803,
+          0.0
+        ],
+        "groups": 48,
+        "groupsBetter": 0,
+        "groupsWorse": 3,
+        "mean": -0.0072310937029225674
+      },
+      "edgeF1": {
+        "clusterBootstrap95": [
+          -0.00020642634928535577,
+          0.00011032382118210863
+        ],
+        "groups": 48,
+        "groupsBetter": 21,
+        "groupsWorse": 27,
+        "mean": -5.1149244615399484e-05
+      },
+      "gridExcess": {
+        "clusterBootstrap95": [
+          -0.001236110241954763,
+          -0.0007797918965842379
+        ],
+        "groups": 48,
+        "groupsHigher": 6,
+        "groupsLower": 42,
+        "mean": -0.0010060367184418057
+      },
+      "isolated": {
+        "clusterBootstrap95": [
+          -0.11017928071801629,
+          0.06513676800510924
+        ],
+        "groups": 48,
+        "groupsHigher": 26,
+        "groupsLower": 19,
+        "mean": -0.017173847544441095
+      },
+      "mae": {
+        "clusterBootstrap95": [
+          -0.03261133707869018,
+          0.0017534656594966514
+        ],
+        "groups": 48,
+        "groupsBetter": 31,
+        "groupsWorse": 17,
+        "mean": -0.014606084156665445
+      },
+      "probePersonIoU": {
+        "clusterBootstrap95": [
+          -0.0003390335194232355,
+          0.00021695259320278013
+        ],
+        "groups": 48,
+        "groupsBetter": 21,
+        "groupsWorse": 27,
+        "mean": -6.237525848550669e-05
+      },
+      "ssim8": {
+        "clusterBootstrap95": [
+          -0.00025569876579709344,
+          0.0001749467026071
+        ],
+        "groups": 48,
+        "groupsBetter": 20,
+        "groupsWorse": 28,
+        "mean": -5.92165016582782e-05
+      }
+    },
+    "full-independent": {
+      "allTop1": {
+        "clusterBootstrap95": [
+          -0.032923403601065444,
+          0.030650026492654213
+        ],
+        "groups": 48,
+        "groupsBetter": 5,
+        "groupsWorse": 6,
+        "mean": 0.0
+      },
+      "edgeF1": {
+        "clusterBootstrap95": [
+          -0.0022985231319942873,
+          -0.00133186103879
+        ],
+        "groups": 48,
+        "groupsBetter": 5,
+        "groupsWorse": 43,
+        "mean": -0.0018128655261845578
+      },
+      "gridExcess": {
+        "clusterBootstrap95": [
+          -0.01297509662507903,
+          -0.010062745028899416
+        ],
+        "groups": 48,
+        "groupsHigher": 0,
+        "groupsLower": 48,
+        "mean": -0.011435597476374303
+      },
+      "isolated": {
+        "clusterBootstrap95": [
+          -0.6625667361469947,
+          0.14362247712317963
+        ],
+        "groups": 48,
+        "groupsHigher": 23,
+        "groupsLower": 25,
+        "mean": -0.22295872250677914
+      },
+      "mae": {
+        "clusterBootstrap95": [
+          -0.17015438497229665,
+          -0.09033999887663796
+        ],
+        "groups": 48,
+        "groupsBetter": 41,
+        "groupsWorse": 7,
+        "mean": -0.12999726950888818
+      },
+      "probePersonIoU": {
+        "clusterBootstrap95": [
+          -0.00055246688211871,
+          0.0008748475390368459
+        ],
+        "groups": 48,
+        "groupsBetter": 23,
+        "groupsWorse": 25,
+        "mean": 0.00012816092219603424
+      },
+      "ssim8": {
+        "clusterBootstrap95": [
+          0.0006624125737294101,
+          0.0015194627387446606
+        ],
+        "groups": 48,
+        "groupsBetter": 39,
+        "groupsWorse": 9,
+        "mean": 0.0011028939518973465
+      }
+    },
+    "full-masked": {
+      "allTop1": {
+        "clusterBootstrap95": [
+          -0.003867352795764394,
+          0.0077958737722170265
+        ],
+        "groups": 48,
+        "groupsBetter": 4,
+        "groupsWorse": 5,
+        "mean": 0.0015064778547755348
+      },
+      "edgeF1": {
+        "clusterBootstrap95": [
+          -0.0019202302905060233,
+          -0.0011168103301741057
+        ],
+        "groups": 48,
+        "groupsBetter": 3,
+        "groupsWorse": 45,
+        "mean": -0.0015184218919708744
+      },
+      "gridExcess": {
+        "clusterBootstrap95": [
+          -0.011998290760888585,
+          -0.00965112738223085
+        ],
+        "groups": 48,
+        "groupsHigher": 0,
+        "groupsLower": 48,
+        "mean": -0.01078595626505832
+      },
+      "isolated": {
+        "clusterBootstrap95": [
+          -0.4031362847509805,
+          0.31307483847587314
+        ],
+        "groups": 48,
+        "groupsHigher": 30,
+        "groupsLower": 18,
+        "mean": -0.012353118409159385
+      },
+      "mae": {
+        "clusterBootstrap95": [
+          -0.15376303661186927,
+          -0.06736306339087701
+        ],
+        "groups": 48,
+        "groupsBetter": 41,
+        "groupsWorse": 7,
+        "mean": -0.11097790486069266
+      },
+      "probePersonIoU": {
+        "clusterBootstrap95": [
+          -0.00023236298479573905,
+          0.00101073738166907
+        ],
+        "groups": 48,
+        "groupsBetter": 28,
+        "groupsWorse": 20,
+        "mean": 0.00036550303340704307
+      },
+      "ssim8": {
+        "clusterBootstrap95": [
+          0.0004947652670859938,
+          0.001379031482478434
+        ],
+        "groups": 48,
+        "groupsBetter": 36,
+        "groupsWorse": 12,
+        "mean": 0.0009453442460143667
+      }
+    },
+    "full-mode": {
+      "allTop1": {
+        "clusterBootstrap95": [
+          -0.026036130536130533,
+          0.04747682056892352
+        ],
+        "groups": 48,
+        "groupsBetter": 8,
+        "groupsWorse": 5,
+        "mean": 0.012955709551069599
+      },
+      "edgeF1": {
+        "clusterBootstrap95": [
+          0.02929547049133714,
+          0.03434886603807461
+        ],
+        "groups": 48,
+        "groupsBetter": 48,
+        "groupsWorse": 0,
+        "mean": 0.03173625045299646
+      },
+      "gridExcess": {
+        "clusterBootstrap95": [
+          0.02114818165095096,
+          0.027260379721236756
+        ],
+        "groups": 48,
+        "groupsHigher": 48,
+        "groupsLower": 0,
+        "mean": 0.023888355141806056
+      },
+      "isolated": {
+        "clusterBootstrap95": [
+          3.113333208756893,
+          5.271988870940256
+        ],
+        "groups": 48,
+        "groupsHigher": 48,
+        "groupsLower": 0,
+        "mean": 4.075625188309732
+      },
+      "mae": {
+        "clusterBootstrap95": [
+          0.6175484965342055,
+          0.7413399217660408
+        ],
+        "groups": 48,
+        "groupsBetter": 0,
+        "groupsWorse": 48,
+        "mean": 0.6795724545231998
+      },
+      "probePersonIoU": {
+        "clusterBootstrap95": [
+          -0.0015942689435313074,
+          0.0002670636271713862
+        ],
+        "groups": 48,
+        "groupsBetter": 19,
+        "groupsWorse": 29,
+        "mean": -0.0006740742683645867
+      },
+      "ssim8": {
+        "clusterBootstrap95": [
+          -0.005147639316084673,
+          -0.003535378091640472
+        ],
+        "groups": 48,
+        "groupsBetter": 1,
+        "groupsWorse": 47,
+        "mean": -0.00431878088201193
+      }
+    },
+    "weakFull-full": {
+      "allTop1": {
+        "clusterBootstrap95": [
+          -0.22374051146054943,
+          -0.10688896143702545
+        ],
+        "groups": 48,
+        "groupsBetter": 2,
+        "groupsWorse": 39,
+        "mean": -0.16752033745103947
+      },
+      "edgeF1": {
+        "clusterBootstrap95": [
+          -0.013332191583093799,
+          -0.01003014606179528
+        ],
+        "groups": 48,
+        "groupsBetter": 0,
+        "groupsWorse": 48,
+        "mean": -0.011647956321094822
+      },
+      "gridExcess": {
+        "clusterBootstrap95": [
+          0.08650055224533405,
+          0.10183939723345832
+        ],
+        "groups": 48,
+        "groupsHigher": 48,
+        "groupsLower": 0,
+        "mean": 0.0943857440589249
+      },
+      "isolated": {
+        "clusterBootstrap95": [
+          -7.352008353486441,
+          -5.887276806018799
+        ],
+        "groups": 48,
+        "groupsHigher": 0,
+        "groupsLower": 48,
+        "mean": -6.6185598071708345
+      },
+      "mae": {
+        "clusterBootstrap95": [
+          0.6760260386199678,
+          0.8919197350993795
+        ],
+        "groups": 48,
+        "groupsBetter": 0,
+        "groupsWorse": 48,
+        "mean": 0.7794995858493606
+      },
+      "probePersonIoU": {
+        "clusterBootstrap95": [
+          -0.011369261578779974,
+          -0.006420592372266648
+        ],
+        "groups": 48,
+        "groupsBetter": 5,
+        "groupsWorse": 43,
+        "mean": -0.00880884117715365
+      },
+      "ssim8": {
+        "clusterBootstrap95": [
+          -0.0035991598268421553,
+          -0.0016223051621287652
+        ],
+        "groups": 48,
+        "groupsBetter": 12,
+        "groupsWorse": 36,
+        "mean": -0.0026522090593419233
+      }
+    },
+    "weakFull-weakIndependent": {
+      "allTop1": {
+        "clusterBootstrap95": [
+          -0.15685324480229246,
+          -0.04825668666494946
+        ],
+        "groups": 48,
+        "groupsBetter": 5,
+        "groupsWorse": 37,
+        "mean": -0.10364567640855679
+      },
+      "edgeF1": {
+        "clusterBootstrap95": [
+          -0.0017193266228228373,
+          -0.0009374518989317513
+        ],
+        "groups": 48,
+        "groupsBetter": 7,
+        "groupsWorse": 41,
+        "mean": -0.0013278471726854435
+      },
+      "gridExcess": {
+        "clusterBootstrap95": [
+          -0.017724880499512145,
+          -0.01511604144576917
+        ],
+        "groups": 48,
+        "groupsHigher": 0,
+        "groupsLower": 48,
+        "mean": -0.01635225711319872
+      },
+      "isolated": {
+        "clusterBootstrap95": [
+          -1.159457185579629,
+          0.442911133509245
+        ],
+        "groups": 48,
+        "groupsHigher": 34,
+        "groupsLower": 14,
+        "mean": -0.25579993974088583
+      },
+      "mae": {
+        "clusterBootstrap95": [
+          -0.40490401571744844,
+          -0.3097029274919663
+        ],
+        "groups": 48,
+        "groupsBetter": 46,
+        "groupsWorse": 2,
+        "mean": -0.3562328919300911
+      },
+      "probePersonIoU": {
+        "clusterBootstrap95": [
+          0.0007115884054943597,
+          0.003385040064385163
+        ],
+        "groups": 48,
+        "groupsBetter": 31,
+        "groupsWorse": 17,
+        "mean": 0.0019520925813440921
+      },
+      "ssim8": {
+        "clusterBootstrap95": [
+          0.0018981954138314978,
+          0.0030071968446747917
+        ],
+        "groups": 48,
+        "groupsBetter": 42,
+        "groupsWorse": 6,
+        "mean": 0.0024785340535019382
+      }
+    },
+    "weakFull-weakMode": {
+      "allTop1": {
+        "clusterBootstrap95": [
+          -0.03783969728242174,
+          0.047111467944086265
+        ],
+        "groups": 48,
+        "groupsBetter": 18,
+        "groupsWorse": 23,
+        "mean": 0.005724615848147032
+      },
+      "edgeF1": {
+        "clusterBootstrap95": [
+          0.034195701334674214,
+          0.039732670374075296
+        ],
+        "groups": 48,
+        "groupsBetter": 48,
+        "groupsWorse": 0,
+        "mean": 0.03676716050994553
+      },
+      "gridExcess": {
+        "clusterBootstrap95": [
+          0.032954421005960695,
+          0.04036109760549806
+        ],
+        "groups": 48,
+        "groupsHigher": 48,
+        "groupsLower": 0,
+        "mean": 0.03638253651891577
+      },
+      "isolated": {
+        "clusterBootstrap95": [
+          4.300849168928829,
+          6.590004573001507
+        ],
+        "groups": 48,
+        "groupsHigher": 48,
+        "groupsLower": 0,
+        "mean": 5.308225369087074
+      },
+      "mae": {
+        "clusterBootstrap95": [
+          0.2825875948757666,
+          0.40650228771112434
+        ],
+        "groups": 48,
+        "groupsBetter": 4,
+        "groupsWorse": 44,
+        "mean": 0.34189421740044695
+      },
+      "probePersonIoU": {
+        "clusterBootstrap95": [
+          -1.0106907097030743e-05,
+          0.0021552495928094336
+        ],
+        "groups": 48,
+        "groupsBetter": 33,
+        "groupsWorse": 15,
+        "mean": 0.001045940882322043
+      },
+      "ssim8": {
+        "clusterBootstrap95": [
+          -0.007328018175294316,
+          -0.005385569014745827
+        ],
+        "groups": 48,
+        "groupsBetter": 0,
+        "groupsWorse": 48,
+        "mean": -0.006304013222646884
+      }
+    }
+  },
+  "probe": "344aaefc0d350aea9fd7344d7ba2dae2c7343207cbf87cbc27c441461ab70649"
+}

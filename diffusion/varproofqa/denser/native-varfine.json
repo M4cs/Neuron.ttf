@@ -1,0 +1,1133 @@
+{
+  "cases": [
+    {
+      "details": {
+        "action": "cycling",
+        "actorFields": 6,
+        "actorSHA": "4b11f8dc707bdedc48e52743222245abce9056a559936c79216e905590c3ae8c",
+        "attachment": [
+          771,
+          771,
+          1941
+        ],
+        "conditions": 12,
+        "fusedSHA": "a43d85f9a1a1808abcda584cc7182221629b648f0e24ed0e3c955483d7e20fd5",
+        "objectSupport": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "routes": [
+          [
+            6761,
+            717
+          ],
+          [
+            7967,
+            717
+          ],
+          [
+            7968,
+            717
+          ],
+          [
+            6764,
+            717
+          ],
+          [
+            7969,
+            717
+          ],
+          [
+            7970,
+            717
+          ],
+          [
+            6761,
+            717
+          ],
+          [
+            7967,
+            717
+          ],
+          [
+            7968,
+            717
+          ],
+          [
+            6764,
+            717
+          ],
+          [
+            6761,
+            718
+          ],
+          [
+            7967,
+            718
+          ],
+          [
+            7968,
+            718
+          ],
+          [
+            6764,
+            718
+          ],
+          [
+            7969,
+            718
+          ],
+          [
+            7970,
+            718
+          ]
+        ],
+        "setting": 2134,
+        "subject": 1941,
+        "worldFields": 2,
+        "worldSHA": "f72797c09a8453e42ff242ef3843aca118312fd3fa35e7ab13803f4110735d3a"
+      },
+      "prompt": "a pelican riding a bicycle in a rainbow valley",
+      "records": [
+        {
+          "codes": "3195858287f2efe5f12d354f4ae3685860ced7e5879cd2a5599c4ee8f104e71f",
+          "inputHash": "e700263e82da4207d53b1ddfe604de8e29cde9b19b5a1d2ee5e279e396272d92",
+          "kind": "normal",
+          "pixels": "97f48501a191709dcd6696ef043d5d275988683dfa1f42632413297ad2449d10",
+          "selector": 0,
+          "stage": 0,
+          "tape": 0
+        },
+        {
+          "codes": "e4e450785bcbcd2ca2d2a35230d616680f0fafec46222be0e1c1d111416123db",
+          "inputHash": "e700263e82da4207d53b1ddfe604de8e29cde9b19b5a1d2ee5e279e396272d92",
+          "kind": "normal",
+          "pixels": "720b0b2ff569f93fafa307321d5e90f5930fa1470935c7e3c63d4abb669df6ec",
+          "selector": 0,
+          "stage": 4,
+          "tape": 0
+        },
+        {
+          "codes": "c2be722f138c051552de5809dc2ac0d5caf2a46ec4d38cf33d17fc1cbbd206fe",
+          "inputHash": "e700263e82da4207d53b1ddfe604de8e29cde9b19b5a1d2ee5e279e396272d92",
+          "kind": "normal",
+          "pixels": "b42f225d3c26bbb3afc7327b515c8e971679d81a753e80c8f1d4bd9ac3c67001",
+          "selector": 0,
+          "stage": 8,
+          "tape": 0
+        },
+        {
+          "codes": "3195858287f2efe5f12d354f4ae3685860ced7e5879cd2a5599c4ee8f104e71f",
+          "inputHash": "9e469895f0540714eb1f048ec00f4f1b5cc0a96e798f9586e66dbca8689a3b9c",
+          "kind": "normal",
+          "pixels": "97f48501a191709dcd6696ef043d5d275988683dfa1f42632413297ad2449d10",
+          "selector": 5,
+          "stage": 0,
+          "tape": 5
+        },
+        {
+          "codes": "81d489e7d50b5b23d8392e93b9252d37cb9fe5cdf1d01242a84954e242630dcf",
+          "inputHash": "9e469895f0540714eb1f048ec00f4f1b5cc0a96e798f9586e66dbca8689a3b9c",
+          "kind": "normal",
+          "pixels": "d4266709946d2de093b48c8f8773f9ed7ac6849a99ee34083bb2aac1ba022814",
+          "selector": 5,
+          "stage": 4,
+          "tape": 5
+        },
+        {
+          "codes": "03735ac8d71ae9d8d3d9691a67b8115d3266b10b73f2bf25e3e07b19abc1512a",
+          "inputHash": "9e469895f0540714eb1f048ec00f4f1b5cc0a96e798f9586e66dbca8689a3b9c",
+          "kind": "normal",
+          "pixels": "e02c0a3a1de205a98789f74b34882092ec6ae817c13df5552a6c933f2c5eb494",
+          "selector": 5,
+          "stage": 8,
+          "tape": 5
+        },
+        {
+          "codes": "3195858287f2efe5f12d354f4ae3685860ced7e5879cd2a5599c4ee8f104e71f",
+          "inputHash": "479031b064ec4d6bd152328a5da7a4ff76d1cc52f1bc99595887fce1a65f1a1c",
+          "kind": "fixed",
+          "pixels": "97f48501a191709dcd6696ef043d5d275988683dfa1f42632413297ad2449d10",
+          "selector": 0,
+          "stage": 0,
+          "tape": 5
+        },
+        {
+          "codes": "15db35becaa06300d03fbc88bf0957ab5dcdf832cf96abfab697ab0ba447e0e8",
+          "inputHash": "479031b064ec4d6bd152328a5da7a4ff76d1cc52f1bc99595887fce1a65f1a1c",
+          "kind": "fixed",
+          "pixels": "f87734de3dbbcb6c355a185338057d7a99727db86f51d8fa0424160986d01aab",
+          "selector": 0,
+          "stage": 4,
+          "tape": 5
+        },
+        {
+          "codes": "56809aa3151e54273b3a121d5b3bd4b1a7fcc228b665294d7a633659e24f69a5",
+          "inputHash": "479031b064ec4d6bd152328a5da7a4ff76d1cc52f1bc99595887fce1a65f1a1c",
+          "kind": "fixed",
+          "pixels": "26ffc95dc52d3a7e453bb530c856f59c22a85b03fe218cf20d401a6f65fa8354",
+          "selector": 0,
+          "stage": 8,
+          "tape": 5
+        }
+      ]
+    },
+    {
+      "details": {
+        "action": "riding",
+        "actorFields": 10,
+        "actorSHA": "3d9d42897bef061de6bb9d30956700ed4e343cd0267739bba0524a61ce33350b",
+        "attachment": null,
+        "conditions": 16,
+        "fusedSHA": "c794401be409f1e7f0cfba55264263eeebfaee249caa15594778a7b030f5d260",
+        "objectSupport": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "routes": [
+          [
+            580,
+            360
+          ],
+          [
+            581,
+            360
+          ],
+          [
+            582,
+            360
+          ],
+          [
+            583,
+            360
+          ],
+          [
+            584,
+            360
+          ],
+          [
+            585,
+            360
+          ],
+          [
+            586,
+            360
+          ],
+          [
+            587,
+            360
+          ],
+          [
+            588,
+            360
+          ],
+          [
+            589,
+            360
+          ],
+          [
+            580,
+            361
+          ],
+          [
+            581,
+            361
+          ],
+          [
+            582,
+            361
+          ],
+          [
+            583,
+            361
+          ],
+          [
+            584,
+            361
+          ],
+          [
+            585,
+            361
+          ]
+        ],
+        "setting": 534,
+        "subject": 26,
+        "worldFields": 2,
+        "worldSHA": "a212f4f8e58d1e99a5cb2b471bc00f32888fb6bd664bee048558768ee4e04355"
+      },
+      "prompt": "a robot riding a motorcycle in the mountains",
+      "records": [
+        {
+          "codes": "3195858287f2efe5f12d354f4ae3685860ced7e5879cd2a5599c4ee8f104e71f",
+          "inputHash": "ce547a7020ac772c89f428fb210aae1709f4bbb4762e0ef84bcff71dad493251",
+          "kind": "normal",
+          "pixels": "97f48501a191709dcd6696ef043d5d275988683dfa1f42632413297ad2449d10",
+          "selector": 0,
+          "stage": 0,
+          "tape": 0
+        },
+        {
+          "codes": "5ef67ad6f04c37dfc9240f575f28840f229eadee96c3f67c0aef39787e689fb7",
+          "inputHash": "ce547a7020ac772c89f428fb210aae1709f4bbb4762e0ef84bcff71dad493251",
+          "kind": "normal",
+          "pixels": "85d3cd170bc4e721274aca2be1add701ab47239a461b6c2c4e4d8948e3068131",
+          "selector": 0,
+          "stage": 4,
+          "tape": 0
+        },
+        {
+          "codes": "2f3cc50eb84fae93ea37d8bff928a91d938f62c5dcb64dde400cdf61d2f6799c",
+          "inputHash": "ce547a7020ac772c89f428fb210aae1709f4bbb4762e0ef84bcff71dad493251",
+          "kind": "normal",
+          "pixels": "7bf339a45d52c6c6ddd0227cecb46d54ac9515069272df96c1a38d93152b9d5c",
+          "selector": 0,
+          "stage": 8,
+          "tape": 0
+        },
+        {
+          "codes": "3195858287f2efe5f12d354f4ae3685860ced7e5879cd2a5599c4ee8f104e71f",
+          "inputHash": "e58f11f644242f06cd8c7a33f83a3d567c5bdc2f77a2a40000e8e1a54de19898",
+          "kind": "normal",
+          "pixels": "97f48501a191709dcd6696ef043d5d275988683dfa1f42632413297ad2449d10",
+          "selector": 5,
+          "stage": 0,
+          "tape": 5
+        },
+        {
+          "codes": "251e04f389e0b8bc0d9b967e81270563225a42dfeeb0446339ebb5f77e264a51",
+          "inputHash": "e58f11f644242f06cd8c7a33f83a3d567c5bdc2f77a2a40000e8e1a54de19898",
+          "kind": "normal",
+          "pixels": "e4b2abf99ec395d716375bd286230110ac926a98f95b31e74aea55babc20b646",
+          "selector": 5,
+          "stage": 4,
+          "tape": 5
+        },
+        {
+          "codes": "6d758a2e83eaf9270c6b82713e35a4ca74badd6d1deab106053c4f7c7387446f",
+          "inputHash": "e58f11f644242f06cd8c7a33f83a3d567c5bdc2f77a2a40000e8e1a54de19898",
+          "kind": "normal",
+          "pixels": "e440b347008ebe128842219d5c98cd8be73588299baaef1138782d85d252cec6",
+          "selector": 5,
+          "stage": 8,
+          "tape": 5
+        },
+        {
+          "codes": "3195858287f2efe5f12d354f4ae3685860ced7e5879cd2a5599c4ee8f104e71f",
+          "inputHash": "87110aa585e272eb487d3b06ba8f902ce53fe55c8662b9e42039fe49bb0e4c76",
+          "kind": "fixed",
+          "pixels": "97f48501a191709dcd6696ef043d5d275988683dfa1f42632413297ad2449d10",
+          "selector": 0,
+          "stage": 0,
+          "tape": 5
+        },
+        {
+          "codes": "aa09d2d947b419e188d87d6f67e80710990de4f28dd588a3ab1572a7ecb422d5",
+          "inputHash": "87110aa585e272eb487d3b06ba8f902ce53fe55c8662b9e42039fe49bb0e4c76",
+          "kind": "fixed",
+          "pixels": "bc9d00f2aae2ea097e8dedcbf7f43970d0b3bd46cb4444f51a7d07bea54aaa4b",
+          "selector": 0,
+          "stage": 4,
+          "tape": 5
+        },
+        {
+          "codes": "743bc3687738265b36f15fbe46f7c3ee507b49e2652e830253bd07495e2ca643",
+          "inputHash": "87110aa585e272eb487d3b06ba8f902ce53fe55c8662b9e42039fe49bb0e4c76",
+          "kind": "fixed",
+          "pixels": "729e4c84ab51e3ae5b8d6884ec13f90f2a0f5d6b991137c21d1c02ab54a22062",
+          "selector": 0,
+          "stage": 8,
+          "tape": 5
+        }
+      ]
+    },
+    {
+      "details": {
+        "action": "fishing",
+        "actorFields": 10,
+        "actorSHA": "4c7f657536c6355d5c0e5a68a8d80572ef6184eaf9f0e1f6d54e0974b026b127",
+        "attachment": null,
+        "conditions": 16,
+        "fusedSHA": "210a8c3782101137c05b4ec25ea1f6c4e23551cbfc4677eee94bca5eff0285fb",
+        "objectSupport": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "routes": [
+          [
+            966,
+            357
+          ],
+          [
+            967,
+            357
+          ],
+          [
+            968,
+            357
+          ],
+          [
+            969,
+            357
+          ],
+          [
+            970,
+            357
+          ],
+          [
+            971,
+            357
+          ],
+          [
+            972,
+            357
+          ],
+          [
+            973,
+            357
+          ],
+          [
+            974,
+            357
+          ],
+          [
+            975,
+            357
+          ],
+          [
+            966,
+            358
+          ],
+          [
+            967,
+            358
+          ],
+          [
+            968,
+            358
+          ],
+          [
+            969,
+            358
+          ],
+          [
+            970,
+            358
+          ],
+          [
+            971,
+            358
+          ]
+        ],
+        "setting": 229,
+        "subject": 38,
+        "worldFields": 2,
+        "worldSHA": "77f495120d00c260b5d8141efec02e3a7a3c12b4e9a43a3366baa24e1010cbd6"
+      },
+      "prompt": "a fox fishing beside a city canal at dawn",
+      "records": [
+        {
+          "codes": "3195858287f2efe5f12d354f4ae3685860ced7e5879cd2a5599c4ee8f104e71f",
+          "inputHash": "f933e47f54fda0e9d167ea9dad43cfe21a65faf69102fb8f6dac05891c8bb94e",
+          "kind": "normal",
+          "pixels": "97f48501a191709dcd6696ef043d5d275988683dfa1f42632413297ad2449d10",
+          "selector": 0,
+          "stage": 0,
+          "tape": 0
+        },
+        {
+          "codes": "f51371c2817ca5a66c8da4cf04037a5108f7ead3eb11bf7e96310c4dbf6c90d0",
+          "inputHash": "f933e47f54fda0e9d167ea9dad43cfe21a65faf69102fb8f6dac05891c8bb94e",
+          "kind": "normal",
+          "pixels": "f60d89b92c9b33de2a95d618fda49f65644e47bb338fa29c8112f23f251228af",
+          "selector": 0,
+          "stage": 4,
+          "tape": 0
+        },
+        {
+          "codes": "3ce3153968891466a968b7537d79e06779952e89cd67730e27365b58756c2377",
+          "inputHash": "f933e47f54fda0e9d167ea9dad43cfe21a65faf69102fb8f6dac05891c8bb94e",
+          "kind": "normal",
+          "pixels": "c9b0fd9bc81737e7a53b506421328e22ef49457ccbe017ddc24f4bc89077c6b7",
+          "selector": 0,
+          "stage": 8,
+          "tape": 0
+        },
+        {
+          "codes": "3195858287f2efe5f12d354f4ae3685860ced7e5879cd2a5599c4ee8f104e71f",
+          "inputHash": "0a3bb2f9611304a585f7f0f94ca6bfd3b75fd1036556d2c15dad2029be7ea7fb",
+          "kind": "normal",
+          "pixels": "97f48501a191709dcd6696ef043d5d275988683dfa1f42632413297ad2449d10",
+          "selector": 5,
+          "stage": 0,
+          "tape": 5
+        },
+        {
+          "codes": "0b0acd8f0945be118cd81ba2e8c1f85ed83fb345c5747a9e68984625e8fac693",
+          "inputHash": "0a3bb2f9611304a585f7f0f94ca6bfd3b75fd1036556d2c15dad2029be7ea7fb",
+          "kind": "normal",
+          "pixels": "7fd8d7272ef348185ecd56cf9ea66bc1cea338688cb932ca9c87a8bcbdfd448c",
+          "selector": 5,
+          "stage": 4,
+          "tape": 5
+        },
+        {
+          "codes": "6463059856b4798a97313021bebb81d87c2d7d0a023b9b8cf82ef115446c1cc3",
+          "inputHash": "0a3bb2f9611304a585f7f0f94ca6bfd3b75fd1036556d2c15dad2029be7ea7fb",
+          "kind": "normal",
+          "pixels": "4af80635b07984e4d79e6f16a049e8a946f57d53541a949dd3052814e12c6118",
+          "selector": 5,
+          "stage": 8,
+          "tape": 5
+        },
+        {
+          "codes": "3195858287f2efe5f12d354f4ae3685860ced7e5879cd2a5599c4ee8f104e71f",
+          "inputHash": "f6865dd50e8a2c76a3489495ed28cd56fe5c608f36a39bf521f1c38132764969",
+          "kind": "fixed",
+          "pixels": "97f48501a191709dcd6696ef043d5d275988683dfa1f42632413297ad2449d10",
+          "selector": 0,
+          "stage": 0,
+          "tape": 5
+        },
+        {
+          "codes": "319f6672fb25659a06f65b327cd2545ab40fabe59426c7be79b89c415f190d45",
+          "inputHash": "f6865dd50e8a2c76a3489495ed28cd56fe5c608f36a39bf521f1c38132764969",
+          "kind": "fixed",
+          "pixels": "3a68ad11a88f60710a0ed91602922cf160a1de83966a6cd585c41f5a90d85dfa",
+          "selector": 0,
+          "stage": 4,
+          "tape": 5
+        },
+        {
+          "codes": "d682f96cecb932a77db91184ab4642aa0edd7f6064106f80e8274d9eecfb6348",
+          "inputHash": "f6865dd50e8a2c76a3489495ed28cd56fe5c608f36a39bf521f1c38132764969",
+          "kind": "fixed",
+          "pixels": "36e7de6ad98bc6a4667099e4b52eb71687ad3d67b39c94c691b1ed2fd7c6c057",
+          "selector": 0,
+          "stage": 8,
+          "tape": 5
+        }
+      ]
+    },
+    {
+      "details": {
+        "action": "driving",
+        "actorFields": 10,
+        "actorSHA": "99c6a869b39daa0d982c056092c10e057759283485d7b2c15c1e4cb38064c3f5",
+        "attachment": null,
+        "conditions": 16,
+        "fusedSHA": "9232367b673a8c67b861d0cd0e92724405d30a96e6391a2c7a5ab21f31e1fb93",
+        "objectSupport": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "routes": [
+          [
+            3058,
+            81
+          ],
+          [
+            3059,
+            81
+          ],
+          [
+            3060,
+            81
+          ],
+          [
+            3061,
+            81
+          ],
+          [
+            3062,
+            81
+          ],
+          [
+            3063,
+            81
+          ],
+          [
+            3064,
+            81
+          ],
+          [
+            3065,
+            81
+          ],
+          [
+            3066,
+            81
+          ],
+          [
+            3067,
+            81
+          ],
+          [
+            3058,
+            82
+          ],
+          [
+            3059,
+            82
+          ],
+          [
+            3060,
+            82
+          ],
+          [
+            3061,
+            82
+          ],
+          [
+            3062,
+            82
+          ],
+          [
+            3063,
+            82
+          ]
+        ],
+        "setting": 27,
+        "subject": 149,
+        "worldFields": 2,
+        "worldSHA": "899dd77fb4d8761fd66a2a97d8d8a49e66992aad5da2563d46f06590649ff250"
+      },
+      "prompt": "an owl driving a car in a city",
+      "records": [
+        {
+          "codes": "3195858287f2efe5f12d354f4ae3685860ced7e5879cd2a5599c4ee8f104e71f",
+          "inputHash": "cf72c322cc4444914e49063ce09459867434603a329a4168fb45ccf6bf1c692b",
+          "kind": "normal",
+          "pixels": "97f48501a191709dcd6696ef043d5d275988683dfa1f42632413297ad2449d10",
+          "selector": 0,
+          "stage": 0,
+          "tape": 0
+        },
+        {
+          "codes": "e05be536f89651aa8651687bac303ec98d40dc917cf444c3b97f82f34a4f8ae3",
+          "inputHash": "cf72c322cc4444914e49063ce09459867434603a329a4168fb45ccf6bf1c692b",
+          "kind": "normal",
+          "pixels": "7bef60519a759bd3b93a7991d81cdd1795c652eeb1dab9306a04c1a39ea9affc",
+          "selector": 0,
+          "stage": 4,
+          "tape": 0
+        },
+        {
+          "codes": "a8bb2549a875f8c84c00a86ea250cc7dc8aabd3d31f331675334056d8ee99f32",
+          "inputHash": "cf72c322cc4444914e49063ce09459867434603a329a4168fb45ccf6bf1c692b",
+          "kind": "normal",
+          "pixels": "5f4147a07f3c8e2ff7b94bc3251415a85a5696e674c017f09978c77b3a2bcf46",
+          "selector": 0,
+          "stage": 8,
+          "tape": 0
+        },
+        {
+          "codes": "3195858287f2efe5f12d354f4ae3685860ced7e5879cd2a5599c4ee8f104e71f",
+          "inputHash": "32d0921caa62ca0e38a7b1a40f2b7b4bfd8937c57602e0910f32c12a3504cdb9",
+          "kind": "normal",
+          "pixels": "97f48501a191709dcd6696ef043d5d275988683dfa1f42632413297ad2449d10",
+          "selector": 5,
+          "stage": 0,
+          "tape": 5
+        },
+        {
+          "codes": "61bcad04615ba61319366850466b1d97672d095eb36cba7ca80d3fb0997daf06",
+          "inputHash": "32d0921caa62ca0e38a7b1a40f2b7b4bfd8937c57602e0910f32c12a3504cdb9",
+          "kind": "normal",
+          "pixels": "3340ff63976b6abe17d0b4952dc2f65db942922d949740b74ac0c59874bb68ae",
+          "selector": 5,
+          "stage": 4,
+          "tape": 5
+        },
+        {
+          "codes": "895de5ad5a1d7b0f71af15de85d8898b87fa06fd7ac5ff7e6cdf6a045236854b",
+          "inputHash": "32d0921caa62ca0e38a7b1a40f2b7b4bfd8937c57602e0910f32c12a3504cdb9",
+          "kind": "normal",
+          "pixels": "bd6aab294b96d36b6249b9edf883a588828acc24a4b855e2041319c3417f5973",
+          "selector": 5,
+          "stage": 8,
+          "tape": 5
+        },
+        {
+          "codes": "3195858287f2efe5f12d354f4ae3685860ced7e5879cd2a5599c4ee8f104e71f",
+          "inputHash": "93ad0b28479291eb0913db3fcaab0ef6a4bf5f5f0521b36b5875360893f0475a",
+          "kind": "fixed",
+          "pixels": "97f48501a191709dcd6696ef043d5d275988683dfa1f42632413297ad2449d10",
+          "selector": 0,
+          "stage": 0,
+          "tape": 5
+        },
+        {
+          "codes": "ae1bd9f1cdc7e192cfc23fddd26542ed86c24b1420007fca8f21cfdce2a75efc",
+          "inputHash": "93ad0b28479291eb0913db3fcaab0ef6a4bf5f5f0521b36b5875360893f0475a",
+          "kind": "fixed",
+          "pixels": "8660c6ef66a549b530ef6b8709b23fe07694db0fea3c5d675a1f2f8150cdc6ee",
+          "selector": 0,
+          "stage": 4,
+          "tape": 5
+        },
+        {
+          "codes": "c84f6a77063be8856a68ce74509329565c0152f5c564265556721955e45c61b3",
+          "inputHash": "93ad0b28479291eb0913db3fcaab0ef6a4bf5f5f0521b36b5875360893f0475a",
+          "kind": "fixed",
+          "pixels": "a3fb7a970c91bc60e4250e35850d60bd6b40ea35bd439e5e72ea69fd892ab445",
+          "selector": 0,
+          "stage": 8,
+          "tape": 5
+        }
+      ]
+    },
+    {
+      "details": {
+        "action": "running",
+        "actorFields": 6,
+        "actorSHA": "12b9da5914c4c275b810d123cfbe84a156b5de2f61c39019a7d87fb53499968f",
+        "attachment": [
+          154,
+          154,
+          1748
+        ],
+        "conditions": 12,
+        "fusedSHA": "260a6072969eb47d13ae39260d541797f82171abc3f9d4a08425d60dcb2b5bde",
+        "objectSupport": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "routes": [
+          [
+            7283,
+            687
+          ],
+          [
+            7284,
+            687
+          ],
+          [
+            7285,
+            687
+          ],
+          [
+            7286,
+            687
+          ],
+          [
+            7287,
+            687
+          ],
+          [
+            7288,
+            687
+          ],
+          [
+            7283,
+            687
+          ],
+          [
+            7284,
+            687
+          ],
+          [
+            7285,
+            687
+          ],
+          [
+            7286,
+            687
+          ],
+          [
+            7283,
+            688
+          ],
+          [
+            7284,
+            688
+          ],
+          [
+            7285,
+            688
+          ],
+          [
+            7286,
+            688
+          ],
+          [
+            7287,
+            688
+          ],
+          [
+            7288,
+            688
+          ]
+        ],
+        "setting": 1857,
+        "subject": 1748,
+        "worldFields": 2,
+        "worldSHA": "26425669effd4d502065dbf884d8f215ad79e642ab2249d8957e9933c726dfa9"
+      },
+      "prompt": "a raccoon running in a forest",
+      "records": [
+        {
+          "codes": "3195858287f2efe5f12d354f4ae3685860ced7e5879cd2a5599c4ee8f104e71f",
+          "inputHash": "83660cbb0bf277a868a95b5185c3967c5ae68d12dfd558a40d516166614d9cbc",
+          "kind": "normal",
+          "pixels": "97f48501a191709dcd6696ef043d5d275988683dfa1f42632413297ad2449d10",
+          "selector": 0,
+          "stage": 0,
+          "tape": 0
+        },
+        {
+          "codes": "2a8e8fc79a412435285950b6470d925e0a17da929f2af286139d8931616e500e",
+          "inputHash": "83660cbb0bf277a868a95b5185c3967c5ae68d12dfd558a40d516166614d9cbc",
+          "kind": "normal",
+          "pixels": "351a5cc7a6a0e81193236edd8878fbace7e876986043e60da941e5578dbf2d00",
+          "selector": 0,
+          "stage": 4,
+          "tape": 0
+        },
+        {
+          "codes": "a0b55f650d209e43ba90e8eaaae334f7992dbf3c744cbc847703b535ed242179",
+          "inputHash": "83660cbb0bf277a868a95b5185c3967c5ae68d12dfd558a40d516166614d9cbc",
+          "kind": "normal",
+          "pixels": "ba5ad2898956dd2c0b1cbb779b4376d75933d298e1eadba1dbb0a29f4c9380cd",
+          "selector": 0,
+          "stage": 8,
+          "tape": 0
+        },
+        {
+          "codes": "3195858287f2efe5f12d354f4ae3685860ced7e5879cd2a5599c4ee8f104e71f",
+          "inputHash": "1d6884dd7d66beb5fc4c880c86028dbced6dc6e2a27cad8b8539c08e905812a7",
+          "kind": "normal",
+          "pixels": "97f48501a191709dcd6696ef043d5d275988683dfa1f42632413297ad2449d10",
+          "selector": 5,
+          "stage": 0,
+          "tape": 5
+        },
+        {
+          "codes": "f86d11cb90725a8e41c049e344100e77445e3e212e2b79258e3ed16fc4dcd36f",
+          "inputHash": "1d6884dd7d66beb5fc4c880c86028dbced6dc6e2a27cad8b8539c08e905812a7",
+          "kind": "normal",
+          "pixels": "a2412729a5c583f366627a42b0f7b05806825d1f0345db8547a55e82c452e57f",
+          "selector": 5,
+          "stage": 4,
+          "tape": 5
+        },
+        {
+          "codes": "56ff3e83377b8ba88c5adf4c844fe61cbeac29be154d21a44e306401a1b28bf7",
+          "inputHash": "1d6884dd7d66beb5fc4c880c86028dbced6dc6e2a27cad8b8539c08e905812a7",
+          "kind": "normal",
+          "pixels": "d7b106bf20b00f01463a0c1d37df68c0f93e781b9a76d0e44de3fecf90b5ff19",
+          "selector": 5,
+          "stage": 8,
+          "tape": 5
+        },
+        {
+          "codes": "3195858287f2efe5f12d354f4ae3685860ced7e5879cd2a5599c4ee8f104e71f",
+          "inputHash": "651ed5beffcb2183bebc5756c0e0a8294e332454682193cacd88f8e65f94e6e8",
+          "kind": "fixed",
+          "pixels": "97f48501a191709dcd6696ef043d5d275988683dfa1f42632413297ad2449d10",
+          "selector": 0,
+          "stage": 0,
+          "tape": 5
+        },
+        {
+          "codes": "9c8e219d6da9680af9f1f302284f866c0777558a7f13fc49041789d04ec024d7",
+          "inputHash": "651ed5beffcb2183bebc5756c0e0a8294e332454682193cacd88f8e65f94e6e8",
+          "kind": "fixed",
+          "pixels": "c05fc8e207d6ddaf9c93d17a401f09c8759cf0836f29a7d028049c00ae293bed",
+          "selector": 0,
+          "stage": 4,
+          "tape": 5
+        },
+        {
+          "codes": "9412054b0fd279cde451abfb6847da591f79f68be3c524aad1c8e1895ded5208",
+          "inputHash": "651ed5beffcb2183bebc5756c0e0a8294e332454682193cacd88f8e65f94e6e8",
+          "kind": "fixed",
+          "pixels": "34213792aafd370aebe7b4c2d34ac31d852dab62e9ec501e3dec1eb29f2b4302",
+          "selector": 0,
+          "stage": 8,
+          "tape": 5
+        }
+      ]
+    },
+    {
+      "details": {
+        "action": "show sky",
+        "actorFields": 1,
+        "actorSHA": "0f64e2f824ca00bc06f151eda12986f6c81ef809d7cb69ec8981a036c03bf354",
+        "attachment": [
+          564,
+          515,
+          1421
+        ],
+        "conditions": 2,
+        "fusedSHA": "ae924245b84cd7da12c5799d70aab1556a4d3804737f6c5dbd7b8c90673cd84c",
+        "objectSupport": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "routes": [
+          [
+            5684,
+            612
+          ],
+          [
+            5684,
+            612
+          ],
+          [
+            5684,
+            612
+          ],
+          [
+            5684,
+            612
+          ],
+          [
+            5684,
+            612
+          ],
+          [
+            5684,
+            612
+          ],
+          [
+            5684,
+            612
+          ],
+          [
+            5684,
+            612
+          ],
+          [
+            5684,
+            612
+          ],
+          [
+            5684,
+            612
+          ],
+          [
+            5684,
+            613
+          ],
+          [
+            5684,
+            613
+          ],
+          [
+            5684,
+            613
+          ],
+          [
+            5684,
+            613
+          ],
+          [
+            5684,
+            613
+          ],
+          [
+            5684,
+            613
+          ]
+        ],
+        "setting": 853,
+        "subject": 1421,
+        "worldFields": 2,
+        "worldSHA": "45ba8ff7cfd74e3f88bb688ee10f2d4d1e9121b2ee42cd0fd875b6d88632208d"
+      },
+      "prompt": "a spaceship approaching a planet",
+      "records": [
+        {
+          "codes": "3195858287f2efe5f12d354f4ae3685860ced7e5879cd2a5599c4ee8f104e71f",
+          "inputHash": "6fe8eba8fd95899d2e19e4ec2714ebcae7a1191bb34ba529b10ad3fbbdb7c831",
+          "kind": "normal",
+          "pixels": "97f48501a191709dcd6696ef043d5d275988683dfa1f42632413297ad2449d10",
+          "selector": 0,
+          "stage": 0,
+          "tape": 0
+        },
+        {
+          "codes": "5029daab9ba19ff8ebd3c419d6d7dcbaa36a4338f2c8fc5c25a68396ef974d14",
+          "inputHash": "6fe8eba8fd95899d2e19e4ec2714ebcae7a1191bb34ba529b10ad3fbbdb7c831",
+          "kind": "normal",
+          "pixels": "7a8b6b5c46564f9bdc99d910698aa3a4daa25e56d2fe024023dd845bbd2fe6b4",
+          "selector": 0,
+          "stage": 4,
+          "tape": 0
+        },
+        {
+          "codes": "a4e38b55c01986c03a75b03128b58d503db29dfe80f03777427c3920b06b597d",
+          "inputHash": "6fe8eba8fd95899d2e19e4ec2714ebcae7a1191bb34ba529b10ad3fbbdb7c831",
+          "kind": "normal",
+          "pixels": "e10ea2cf77d7171fedfca8a5fc8f86ed285bb7faa2ca2c8c89a34461ac49969f",
+          "selector": 0,
+          "stage": 8,
+          "tape": 0
+        },
+        {
+          "codes": "3195858287f2efe5f12d354f4ae3685860ced7e5879cd2a5599c4ee8f104e71f",
+          "inputHash": "3988e17f10ab29af4b0d7112c9d4e42b7d6c2fbc257c150fcdf8d873625a16b7",
+          "kind": "normal",
+          "pixels": "97f48501a191709dcd6696ef043d5d275988683dfa1f42632413297ad2449d10",
+          "selector": 5,
+          "stage": 0,
+          "tape": 5
+        },
+        {
+          "codes": "db83f348178b99b30ba5dd9e22017a32e0dd02441b8589c2da271894b3a1324d",
+          "inputHash": "3988e17f10ab29af4b0d7112c9d4e42b7d6c2fbc257c150fcdf8d873625a16b7",
+          "kind": "normal",
+          "pixels": "a7c04e1ddae3a65358a7fbac213f7b29aa48885ff4d2e95a103f72dac3f17dfd",
+          "selector": 5,
+          "stage": 4,
+          "tape": 5
+        },
+        {
+          "codes": "dd1d2a43ffd3c2290864c516152adada4a14464552ca367720d8f639db578e8e",
+          "inputHash": "3988e17f10ab29af4b0d7112c9d4e42b7d6c2fbc257c150fcdf8d873625a16b7",
+          "kind": "normal",
+          "pixels": "bf1ba1c5b62831016f6baa128c69073707470ca57dc33a0fa4109302ad80547e",
+          "selector": 5,
+          "stage": 8,
+          "tape": 5
+        },
+        {
+          "codes": "3195858287f2efe5f12d354f4ae3685860ced7e5879cd2a5599c4ee8f104e71f",
+          "inputHash": "0d75cbb0c4b0a6d855fa7ea61018d1c80a150489b2c67c9908a68c9886defd51",
+          "kind": "fixed",
+          "pixels": "97f48501a191709dcd6696ef043d5d275988683dfa1f42632413297ad2449d10",
+          "selector": 0,
+          "stage": 0,
+          "tape": 5
+        },
+        {
+          "codes": "db83f348178b99b30ba5dd9e22017a32e0dd02441b8589c2da271894b3a1324d",
+          "inputHash": "0d75cbb0c4b0a6d855fa7ea61018d1c80a150489b2c67c9908a68c9886defd51",
+          "kind": "fixed",
+          "pixels": "a7c04e1ddae3a65358a7fbac213f7b29aa48885ff4d2e95a103f72dac3f17dfd",
+          "selector": 0,
+          "stage": 4,
+          "tape": 5
+        },
+        {
+          "codes": "dd1d2a43ffd3c2290864c516152adada4a14464552ca367720d8f639db578e8e",
+          "inputHash": "0d75cbb0c4b0a6d855fa7ea61018d1c80a150489b2c67c9908a68c9886defd51",
+          "kind": "fixed",
+          "pixels": "bf1ba1c5b62831016f6baa128c69073707470ca57dc33a0fa4109302ad80547e",
+          "selector": 0,
+          "stage": 8,
+          "tape": 5
+        }
+      ]
+    }
+  ],
+  "frames": 54,
+  "harfbuzz": "15.0.0",
+  "inputs": {
+    "Latent.json": "e5dba084380ccaff5704a23d2577d29144e7dff1d087265c98bb0fd953bb9a4c",
+    "Latent.ttf": "5d8dc5e88837630a8706c867283f8b1439ce14000ea86be31871731783e07349",
+    "actors.u16": "b4a2bd8d273fb1f951bbcbabe174ee09179fdcf2ffd1da1a50cbf94fd4b4411f",
+    "codec.json": "740d818bc828d9dc3495089466b69924326bcd6a48b54de91a0e6cb3a983cb4e",
+    "decoder.u8": "7f062d7cc658a6f17c486166c87b8e62edf8e2d0035052f5c9402ef1251e48a3",
+    "freeze.json": "011193b387b1f463538caecd110d0c21c0f81d2ac74eab3cc1da1c29f2200ca8",
+    "fusion.u16": "6b49027fd96b768e0dd3c41aa781f5d1d9691d1fcda7c8dc50c2c11324d23363",
+    "independent.u16": "642d2bb60008b635d0aea6df76758828badb70ccbfc66103a91cc65058e3a04c",
+    "prior.json": "7b78c926585a98d0f7a698e0d5880f3e64e810a5c1370cda53578cdf9ab97eda",
+    "route.u16": "0f7ed0e11627512b68d3c0bc567978fad5578667a8a44ad299fed3ca10d893df",
+    "sampler.json": "78fe726302bc20899318f2051306a64725a2e8af498c467d649ad08f54729655",
+    "training.npz": "c06c6eccd42934c4ac2c28ac1db9823ef1443899601d8f4f68a01a08d82abae3",
+    "transition.u16": "24403fd41332dfa1592ae9c55d936f8d2952ce77682828beac264780b61575cf",
+    "weights.npz": "ac4b94ec5506a69e55abacfc3a16e1d5008413f1936d579dda4827a97cbdde36",
+    "worlds.u16": "c41f4576f77c7fc10e51751e7f4bd26e89fa184acd796af5e0489e6eefd378e7"
+  },
+  "timingMilliseconds": {
+    "medianBatched": null,
+    "medianHB": 49.0706,
+    "medianReference": 2.9052,
+    "medianShapeAndCheck": 57.26685
+  }
+}

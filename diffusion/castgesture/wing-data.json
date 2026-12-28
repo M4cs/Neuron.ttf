@@ -1,0 +1,2398 @@
+{
+  "1": {
+    "new": {
+      "authored/fixed/all": {
+        "body": {
+          "contact": 29,
+          "n": 30,
+          "near": 30
+        },
+        "direct": {
+          "contact": 24,
+          "n": 30,
+          "near": 30
+        },
+        "hip": {
+          "contact": 28,
+          "n": 30,
+          "near": 30
+        }
+      },
+      "authored/fixed/harespring": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 9,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "authored/fixed/lop": {
+        "body": {
+          "contact": 9,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 4,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 9,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "authored/fixed/velvet": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "authored/varied/all": {
+        "body": {
+          "contact": 29,
+          "n": 30,
+          "near": 30
+        },
+        "direct": {
+          "contact": 24,
+          "n": 30,
+          "near": 28
+        },
+        "hip": {
+          "contact": 29,
+          "n": 30,
+          "near": 30
+        }
+      },
+      "authored/varied/harespring": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "authored/varied/lop": {
+        "body": {
+          "contact": 9,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 4,
+          "n": 10,
+          "near": 8
+        },
+        "hip": {
+          "contact": 9,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "authored/varied/velvet": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "hybrid/fixed/all": {
+        "body": {
+          "contact": 28,
+          "n": 30,
+          "near": 30
+        },
+        "direct": {
+          "contact": 25,
+          "n": 30,
+          "near": 30
+        },
+        "hip": {
+          "contact": 29,
+          "n": 30,
+          "near": 30
+        }
+      },
+      "hybrid/fixed/harespring": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "hybrid/fixed/lop": {
+        "body": {
+          "contact": 8,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 5,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 9,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "hybrid/fixed/velvet": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "hybrid/varied/all": {
+        "body": {
+          "contact": 27,
+          "n": 30,
+          "near": 30
+        },
+        "direct": {
+          "contact": 26,
+          "n": 30,
+          "near": 29
+        },
+        "hip": {
+          "contact": 28,
+          "n": 30,
+          "near": 30
+        }
+      },
+      "hybrid/varied/harespring": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 9,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "hybrid/varied/lop": {
+        "body": {
+          "contact": 7,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 6,
+          "n": 10,
+          "near": 9
+        },
+        "hip": {
+          "contact": 9,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "hybrid/varied/velvet": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "learned/fixed/all": {
+        "body": {
+          "contact": 27,
+          "n": 30,
+          "near": 30
+        },
+        "direct": {
+          "contact": 25,
+          "n": 30,
+          "near": 29
+        },
+        "hip": {
+          "contact": 29,
+          "n": 30,
+          "near": 30
+        }
+      },
+      "learned/fixed/harespring": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "learned/fixed/lop": {
+        "body": {
+          "contact": 7,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 5,
+          "n": 10,
+          "near": 9
+        },
+        "hip": {
+          "contact": 9,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "learned/fixed/velvet": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "learned/varied/all": {
+        "body": {
+          "contact": 27,
+          "n": 30,
+          "near": 30
+        },
+        "direct": {
+          "contact": 26,
+          "n": 30,
+          "near": 28
+        },
+        "hip": {
+          "contact": 29,
+          "n": 30,
+          "near": 30
+        }
+      },
+      "learned/varied/harespring": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "learned/varied/lop": {
+        "body": {
+          "contact": 7,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 6,
+          "n": 10,
+          "near": 8
+        },
+        "hip": {
+          "contact": 9,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "learned/varied/velvet": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "noise/fixed/all": {
+        "body": {
+          "contact": 30,
+          "n": 30,
+          "near": 30
+        },
+        "direct": {
+          "contact": 20,
+          "n": 30,
+          "near": 30
+        },
+        "hip": {
+          "contact": 30,
+          "n": 30,
+          "near": 30
+        }
+      },
+      "noise/fixed/harespring": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "noise/fixed/lop": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 0,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "noise/fixed/velvet": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "noise/varied/all": {
+        "body": {
+          "contact": 28,
+          "n": 30,
+          "near": 30
+        },
+        "direct": {
+          "contact": 20,
+          "n": 30,
+          "near": 23
+        },
+        "hip": {
+          "contact": 29,
+          "n": 30,
+          "near": 30
+        }
+      },
+      "noise/varied/harespring": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 9,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "noise/varied/lop": {
+        "body": {
+          "contact": 8,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 0,
+          "n": 10,
+          "near": 3
+        },
+        "hip": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "noise/varied/velvet": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "projected/fixed/all": {
+        "body": {
+          "contact": 28,
+          "n": 30,
+          "near": 30
+        },
+        "direct": {
+          "contact": 24,
+          "n": 30,
+          "near": 29
+        },
+        "hip": {
+          "contact": 28,
+          "n": 30,
+          "near": 30
+        }
+      },
+      "projected/fixed/harespring": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "projected/fixed/lop": {
+        "body": {
+          "contact": 8,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 4,
+          "n": 10,
+          "near": 9
+        },
+        "hip": {
+          "contact": 9,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "projected/fixed/velvet": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 9,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "projected/varied/all": {
+        "body": {
+          "contact": 28,
+          "n": 30,
+          "near": 30
+        },
+        "direct": {
+          "contact": 26,
+          "n": 30,
+          "near": 29
+        },
+        "hip": {
+          "contact": 29,
+          "n": 30,
+          "near": 30
+        }
+      },
+      "projected/varied/harespring": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "projected/varied/lop": {
+        "body": {
+          "contact": 8,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 6,
+          "n": 10,
+          "near": 9
+        },
+        "hip": {
+          "contact": 9,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "projected/varied/velvet": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "stretch/fixed/all": {
+        "body": {
+          "contact": 28,
+          "n": 30,
+          "near": 30
+        },
+        "direct": {
+          "contact": 25,
+          "n": 30,
+          "near": 28
+        },
+        "hip": {
+          "contact": 27,
+          "n": 30,
+          "near": 29
+        }
+      },
+      "stretch/fixed/harespring": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "stretch/fixed/lop": {
+        "body": {
+          "contact": 8,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 5,
+          "n": 10,
+          "near": 8
+        },
+        "hip": {
+          "contact": 7,
+          "n": 10,
+          "near": 9
+        }
+      },
+      "stretch/fixed/velvet": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "stretch/varied/all": {
+        "body": {
+          "contact": 28,
+          "n": 30,
+          "near": 30
+        },
+        "direct": {
+          "contact": 25,
+          "n": 30,
+          "near": 29
+        },
+        "hip": {
+          "contact": 23,
+          "n": 30,
+          "near": 30
+        }
+      },
+      "stretch/varied/harespring": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 7,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "stretch/varied/lop": {
+        "body": {
+          "contact": 8,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 5,
+          "n": 10,
+          "near": 9
+        },
+        "hip": {
+          "contact": 8,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "stretch/varied/velvet": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 8,
+          "n": 10,
+          "near": 10
+        }
+      }
+    },
+    "source": {
+      "absent": {
+        "calibration": {
+          "body": {
+            "contact": 137,
+            "n": 240,
+            "near": 138,
+            "root2": 240
+          },
+          "direct": {
+            "contact": 94,
+            "n": 240,
+            "near": 99,
+            "root2": 187
+          },
+          "hip": {
+            "contact": 137,
+            "n": 240,
+            "near": 138,
+            "root2": 240
+          }
+        },
+        "harespring": {
+          "body": {
+            "contact": 142,
+            "n": 192,
+            "near": 142,
+            "root2": 192
+          },
+          "direct": {
+            "contact": 72,
+            "n": 192,
+            "near": 84,
+            "root2": 116
+          },
+          "hip": {
+            "contact": 141,
+            "n": 192,
+            "near": 141,
+            "root2": 192
+          }
+        },
+        "lop": {
+          "body": {
+            "contact": 61,
+            "n": 192,
+            "near": 65,
+            "root2": 191
+          },
+          "direct": {
+            "contact": 10,
+            "n": 192,
+            "near": 12,
+            "root2": 32
+          },
+          "hip": {
+            "contact": 57,
+            "n": 192,
+            "near": 58,
+            "root2": 170
+          }
+        },
+        "test_action": {
+          "body": {
+            "contact": 294,
+            "n": 576,
+            "near": 298,
+            "root2": 575
+          },
+          "direct": {
+            "contact": 116,
+            "n": 576,
+            "near": 136,
+            "root2": 240
+          },
+          "hip": {
+            "contact": 289,
+            "n": 576,
+            "near": 290,
+            "root2": 554
+          }
+        },
+        "velvet": {
+          "body": {
+            "contact": 91,
+            "n": 192,
+            "near": 91,
+            "root2": 192
+          },
+          "direct": {
+            "contact": 34,
+            "n": 192,
+            "near": 40,
+            "root2": 92
+          },
+          "hip": {
+            "contact": 91,
+            "n": 192,
+            "near": 91,
+            "root2": 192
+          }
+        }
+      },
+      "attached": {
+        "calibration": {
+          "body": {
+            "contact": 240,
+            "n": 240,
+            "near": 240,
+            "root2": 240
+          },
+          "direct": {
+            "contact": 240,
+            "n": 240,
+            "near": 240,
+            "root2": 240
+          },
+          "hip": {
+            "contact": 240,
+            "n": 240,
+            "near": 240,
+            "root2": 240
+          }
+        },
+        "harespring": {
+          "body": {
+            "contact": 192,
+            "n": 192,
+            "near": 192,
+            "root2": 192
+          },
+          "direct": {
+            "contact": 192,
+            "n": 192,
+            "near": 192,
+            "root2": 192
+          },
+          "hip": {
+            "contact": 192,
+            "n": 192,
+            "near": 192,
+            "root2": 192
+          }
+        },
+        "lop": {
+          "body": {
+            "contact": 184,
+            "n": 192,
+            "near": 192,
+            "root2": 192
+          },
+          "direct": {
+            "contact": 128,
+            "n": 192,
+            "near": 188,
+            "root2": 118
+          },
+          "hip": {
+            "contact": 170,
+            "n": 192,
+            "near": 192,
+            "root2": 184
+          }
+        },
+        "test_action": {
+          "body": {
+            "contact": 568,
+            "n": 576,
+            "near": 576,
+            "root2": 576
+          },
+          "direct": {
+            "contact": 512,
+            "n": 576,
+            "near": 572,
+            "root2": 502
+          },
+          "hip": {
+            "contact": 554,
+            "n": 576,
+            "near": 576,
+            "root2": 568
+          }
+        },
+        "velvet": {
+          "body": {
+            "contact": 192,
+            "n": 192,
+            "near": 192,
+            "root2": 192
+          },
+          "direct": {
+            "contact": 192,
+            "n": 192,
+            "near": 192,
+            "root2": 192
+          },
+          "hip": {
+            "contact": 192,
+            "n": 192,
+            "near": 192,
+            "root2": 192
+          }
+        }
+      },
+      "offset": {
+        "calibration": {
+          "body": {
+            "contact": 185,
+            "n": 240,
+            "near": 188,
+            "root2": 240
+          },
+          "direct": {
+            "contact": 147,
+            "n": 240,
+            "near": 173,
+            "root2": 189
+          },
+          "hip": {
+            "contact": 186,
+            "n": 240,
+            "near": 188,
+            "root2": 240
+          }
+        },
+        "harespring": {
+          "body": {
+            "contact": 170,
+            "n": 192,
+            "near": 170,
+            "root2": 192
+          },
+          "direct": {
+            "contact": 84,
+            "n": 192,
+            "near": 162,
+            "root2": 83
+          },
+          "hip": {
+            "contact": 168,
+            "n": 192,
+            "near": 170,
+            "root2": 192
+          }
+        },
+        "lop": {
+          "body": {
+            "contact": 108,
+            "n": 192,
+            "near": 108,
+            "root2": 189
+          },
+          "direct": {
+            "contact": 63,
+            "n": 192,
+            "near": 122,
+            "root2": 32
+          },
+          "hip": {
+            "contact": 94,
+            "n": 192,
+            "near": 104,
+            "root2": 167
+          }
+        },
+        "test_action": {
+          "body": {
+            "contact": 427,
+            "n": 576,
+            "near": 429,
+            "root2": 573
+          },
+          "direct": {
+            "contact": 229,
+            "n": 576,
+            "near": 424,
+            "root2": 196
+          },
+          "hip": {
+            "contact": 411,
+            "n": 576,
+            "near": 425,
+            "root2": 551
+          }
+        },
+        "velvet": {
+          "body": {
+            "contact": 149,
+            "n": 192,
+            "near": 151,
+            "root2": 192
+          },
+          "direct": {
+            "contact": 82,
+            "n": 192,
+            "near": 140,
+            "root2": 81
+          },
+          "hip": {
+            "contact": 149,
+            "n": 192,
+            "near": 151,
+            "root2": 192
+          }
+        }
+      }
+    },
+    "wide": {
+      "all": {
+        "body": {
+          "contact": 26,
+          "n": 32,
+          "near": 32
+        },
+        "direct": {
+          "contact": 24,
+          "n": 32,
+          "near": 29
+        },
+        "hip": {
+          "contact": 25,
+          "n": 32,
+          "near": 30
+        }
+      },
+      "harespring": {
+        "body": {
+          "contact": 10,
+          "n": 12,
+          "near": 12
+        },
+        "direct": {
+          "contact": 11,
+          "n": 12,
+          "near": 12
+        },
+        "hip": {
+          "contact": 8,
+          "n": 12,
+          "near": 12
+        }
+      },
+      "lop": {
+        "body": {
+          "contact": 6,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 3,
+          "n": 10,
+          "near": 7
+        },
+        "hip": {
+          "contact": 7,
+          "n": 10,
+          "near": 8
+        }
+      },
+      "velvet": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        }
+      }
+    }
+  },
+  "2": {
+    "new": {
+      "authored/fixed/all": {
+        "body": {
+          "contact": 29,
+          "n": 30,
+          "near": 30
+        },
+        "direct": {
+          "contact": 23,
+          "n": 30,
+          "near": 28
+        },
+        "hip": {
+          "contact": 26,
+          "n": 30,
+          "near": 30
+        }
+      },
+      "authored/fixed/harespring": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "authored/fixed/lop": {
+        "body": {
+          "contact": 9,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 3,
+          "n": 10,
+          "near": 8
+        },
+        "hip": {
+          "contact": 6,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "authored/fixed/velvet": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "authored/varied/all": {
+        "body": {
+          "contact": 29,
+          "n": 30,
+          "near": 30
+        },
+        "direct": {
+          "contact": 24,
+          "n": 30,
+          "near": 28
+        },
+        "hip": {
+          "contact": 28,
+          "n": 30,
+          "near": 30
+        }
+      },
+      "authored/varied/harespring": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "authored/varied/lop": {
+        "body": {
+          "contact": 9,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 4,
+          "n": 10,
+          "near": 8
+        },
+        "hip": {
+          "contact": 8,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "authored/varied/velvet": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "hybrid/fixed/all": {
+        "body": {
+          "contact": 28,
+          "n": 30,
+          "near": 30
+        },
+        "direct": {
+          "contact": 23,
+          "n": 30,
+          "near": 28
+        },
+        "hip": {
+          "contact": 27,
+          "n": 30,
+          "near": 30
+        }
+      },
+      "hybrid/fixed/harespring": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "hybrid/fixed/lop": {
+        "body": {
+          "contact": 8,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 3,
+          "n": 10,
+          "near": 8
+        },
+        "hip": {
+          "contact": 8,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "hybrid/fixed/velvet": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 9,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "hybrid/varied/all": {
+        "body": {
+          "contact": 29,
+          "n": 30,
+          "near": 30
+        },
+        "direct": {
+          "contact": 24,
+          "n": 30,
+          "near": 29
+        },
+        "hip": {
+          "contact": 26,
+          "n": 30,
+          "near": 30
+        }
+      },
+      "hybrid/varied/harespring": {
+        "body": {
+          "contact": 9,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 8,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "hybrid/varied/lop": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 4,
+          "n": 10,
+          "near": 9
+        },
+        "hip": {
+          "contact": 9,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "hybrid/varied/velvet": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 9,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "learned/fixed/all": {
+        "body": {
+          "contact": 27,
+          "n": 30,
+          "near": 30
+        },
+        "direct": {
+          "contact": 22,
+          "n": 30,
+          "near": 28
+        },
+        "hip": {
+          "contact": 27,
+          "n": 30,
+          "near": 30
+        }
+      },
+      "learned/fixed/harespring": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "learned/fixed/lop": {
+        "body": {
+          "contact": 7,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 2,
+          "n": 10,
+          "near": 8
+        },
+        "hip": {
+          "contact": 8,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "learned/fixed/velvet": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 9,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "learned/varied/all": {
+        "body": {
+          "contact": 29,
+          "n": 30,
+          "near": 30
+        },
+        "direct": {
+          "contact": 24,
+          "n": 30,
+          "near": 29
+        },
+        "hip": {
+          "contact": 26,
+          "n": 30,
+          "near": 30
+        }
+      },
+      "learned/varied/harespring": {
+        "body": {
+          "contact": 9,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 8,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "learned/varied/lop": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 4,
+          "n": 10,
+          "near": 9
+        },
+        "hip": {
+          "contact": 9,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "learned/varied/velvet": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 9,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "noise/fixed/all": {
+        "body": {
+          "contact": 30,
+          "n": 30,
+          "near": 30
+        },
+        "direct": {
+          "contact": 20,
+          "n": 30,
+          "near": 20
+        },
+        "hip": {
+          "contact": 30,
+          "n": 30,
+          "near": 30
+        }
+      },
+      "noise/fixed/harespring": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "noise/fixed/lop": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 0,
+          "n": 10,
+          "near": 0
+        },
+        "hip": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "noise/fixed/velvet": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "noise/varied/all": {
+        "body": {
+          "contact": 30,
+          "n": 30,
+          "near": 30
+        },
+        "direct": {
+          "contact": 20,
+          "n": 30,
+          "near": 20
+        },
+        "hip": {
+          "contact": 22,
+          "n": 30,
+          "near": 30
+        }
+      },
+      "noise/varied/harespring": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 5,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "noise/varied/lop": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 0,
+          "n": 10,
+          "near": 0
+        },
+        "hip": {
+          "contact": 9,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "noise/varied/velvet": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 8,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "projected/fixed/all": {
+        "body": {
+          "contact": 27,
+          "n": 30,
+          "near": 30
+        },
+        "direct": {
+          "contact": 24,
+          "n": 30,
+          "near": 29
+        },
+        "hip": {
+          "contact": 23,
+          "n": 30,
+          "near": 30
+        }
+      },
+      "projected/fixed/harespring": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 8,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "projected/fixed/lop": {
+        "body": {
+          "contact": 7,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 4,
+          "n": 10,
+          "near": 9
+        },
+        "hip": {
+          "contact": 6,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "projected/fixed/velvet": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 9,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "projected/varied/all": {
+        "body": {
+          "contact": 29,
+          "n": 30,
+          "near": 30
+        },
+        "direct": {
+          "contact": 24,
+          "n": 30,
+          "near": 29
+        },
+        "hip": {
+          "contact": 27,
+          "n": 30,
+          "near": 30
+        }
+      },
+      "projected/varied/harespring": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "projected/varied/lop": {
+        "body": {
+          "contact": 9,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 4,
+          "n": 10,
+          "near": 9
+        },
+        "hip": {
+          "contact": 8,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "projected/varied/velvet": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 9,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "stretch/fixed/all": {
+        "body": {
+          "contact": 29,
+          "n": 30,
+          "near": 30
+        },
+        "direct": {
+          "contact": 24,
+          "n": 30,
+          "near": 30
+        },
+        "hip": {
+          "contact": 20,
+          "n": 30,
+          "near": 30
+        }
+      },
+      "stretch/fixed/harespring": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 7,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "stretch/fixed/lop": {
+        "body": {
+          "contact": 9,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 4,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 4,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "stretch/fixed/velvet": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 9,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "stretch/varied/all": {
+        "body": {
+          "contact": 28,
+          "n": 30,
+          "near": 30
+        },
+        "direct": {
+          "contact": 25,
+          "n": 30,
+          "near": 29
+        },
+        "hip": {
+          "contact": 23,
+          "n": 30,
+          "near": 30
+        }
+      },
+      "stretch/varied/harespring": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 7,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "stretch/varied/lop": {
+        "body": {
+          "contact": 8,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 5,
+          "n": 10,
+          "near": 9
+        },
+        "hip": {
+          "contact": 7,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "stretch/varied/velvet": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 9,
+          "n": 10,
+          "near": 10
+        }
+      }
+    },
+    "source": {
+      "absent": {
+        "calibration": {
+          "body": {
+            "contact": 154,
+            "n": 240,
+            "near": 154,
+            "root2": 240
+          },
+          "direct": {
+            "contact": 98,
+            "n": 240,
+            "near": 100,
+            "root2": 139
+          },
+          "hip": {
+            "contact": 154,
+            "n": 240,
+            "near": 154,
+            "root2": 240
+          }
+        },
+        "harespring": {
+          "body": {
+            "contact": 132,
+            "n": 192,
+            "near": 132,
+            "root2": 192
+          },
+          "direct": {
+            "contact": 50,
+            "n": 192,
+            "near": 53,
+            "root2": 55
+          },
+          "hip": {
+            "contact": 132,
+            "n": 192,
+            "near": 132,
+            "root2": 192
+          }
+        },
+        "lop": {
+          "body": {
+            "contact": 47,
+            "n": 192,
+            "near": 48,
+            "root2": 191
+          },
+          "direct": {
+            "contact": 8,
+            "n": 192,
+            "near": 12,
+            "root2": 7
+          },
+          "hip": {
+            "contact": 46,
+            "n": 192,
+            "near": 47,
+            "root2": 187
+          }
+        },
+        "test_action": {
+          "body": {
+            "contact": 277,
+            "n": 576,
+            "near": 278,
+            "root2": 575
+          },
+          "direct": {
+            "contact": 97,
+            "n": 576,
+            "near": 106,
+            "root2": 112
+          },
+          "hip": {
+            "contact": 276,
+            "n": 576,
+            "near": 277,
+            "root2": 571
+          }
+        },
+        "velvet": {
+          "body": {
+            "contact": 98,
+            "n": 192,
+            "near": 98,
+            "root2": 192
+          },
+          "direct": {
+            "contact": 39,
+            "n": 192,
+            "near": 41,
+            "root2": 50
+          },
+          "hip": {
+            "contact": 98,
+            "n": 192,
+            "near": 98,
+            "root2": 192
+          }
+        }
+      },
+      "attached": {
+        "calibration": {
+          "body": {
+            "contact": 240,
+            "n": 240,
+            "near": 240,
+            "root2": 240
+          },
+          "direct": {
+            "contact": 240,
+            "n": 240,
+            "near": 240,
+            "root2": 240
+          },
+          "hip": {
+            "contact": 240,
+            "n": 240,
+            "near": 240,
+            "root2": 240
+          }
+        },
+        "harespring": {
+          "body": {
+            "contact": 192,
+            "n": 192,
+            "near": 192,
+            "root2": 192
+          },
+          "direct": {
+            "contact": 192,
+            "n": 192,
+            "near": 192,
+            "root2": 192
+          },
+          "hip": {
+            "contact": 192,
+            "n": 192,
+            "near": 192,
+            "root2": 192
+          }
+        },
+        "lop": {
+          "body": {
+            "contact": 192,
+            "n": 192,
+            "near": 192,
+            "root2": 192
+          },
+          "direct": {
+            "contact": 131,
+            "n": 192,
+            "near": 184,
+            "root2": 130
+          },
+          "hip": {
+            "contact": 191,
+            "n": 192,
+            "near": 191,
+            "root2": 190
+          }
+        },
+        "test_action": {
+          "body": {
+            "contact": 576,
+            "n": 576,
+            "near": 576,
+            "root2": 576
+          },
+          "direct": {
+            "contact": 515,
+            "n": 576,
+            "near": 568,
+            "root2": 514
+          },
+          "hip": {
+            "contact": 575,
+            "n": 576,
+            "near": 575,
+            "root2": 574
+          }
+        },
+        "velvet": {
+          "body": {
+            "contact": 192,
+            "n": 192,
+            "near": 192,
+            "root2": 192
+          },
+          "direct": {
+            "contact": 192,
+            "n": 192,
+            "near": 192,
+            "root2": 192
+          },
+          "hip": {
+            "contact": 192,
+            "n": 192,
+            "near": 192,
+            "root2": 192
+          }
+        }
+      },
+      "offset": {
+        "calibration": {
+          "body": {
+            "contact": 205,
+            "n": 240,
+            "near": 205,
+            "root2": 240
+          },
+          "direct": {
+            "contact": 134,
+            "n": 240,
+            "near": 184,
+            "root2": 136
+          },
+          "hip": {
+            "contact": 205,
+            "n": 240,
+            "near": 205,
+            "root2": 240
+          }
+        },
+        "harespring": {
+          "body": {
+            "contact": 179,
+            "n": 192,
+            "near": 179,
+            "root2": 192
+          },
+          "direct": {
+            "contact": 92,
+            "n": 192,
+            "near": 154,
+            "root2": 47
+          },
+          "hip": {
+            "contact": 179,
+            "n": 192,
+            "near": 180,
+            "root2": 192
+          }
+        },
+        "lop": {
+          "body": {
+            "contact": 106,
+            "n": 192,
+            "near": 106,
+            "root2": 191
+          },
+          "direct": {
+            "contact": 42,
+            "n": 192,
+            "near": 128,
+            "root2": 7
+          },
+          "hip": {
+            "contact": 103,
+            "n": 192,
+            "near": 104,
+            "root2": 187
+          }
+        },
+        "test_action": {
+          "body": {
+            "contact": 424,
+            "n": 576,
+            "near": 424,
+            "root2": 575
+          },
+          "direct": {
+            "contact": 215,
+            "n": 576,
+            "near": 426,
+            "root2": 108
+          },
+          "hip": {
+            "contact": 422,
+            "n": 576,
+            "near": 424,
+            "root2": 571
+          }
+        },
+        "velvet": {
+          "body": {
+            "contact": 139,
+            "n": 192,
+            "near": 139,
+            "root2": 192
+          },
+          "direct": {
+            "contact": 81,
+            "n": 192,
+            "near": 144,
+            "root2": 54
+          },
+          "hip": {
+            "contact": 140,
+            "n": 192,
+            "near": 140,
+            "root2": 192
+          }
+        }
+      }
+    },
+    "wide": {
+      "all": {
+        "body": {
+          "contact": 29,
+          "n": 32,
+          "near": 32
+        },
+        "direct": {
+          "contact": 23,
+          "n": 32,
+          "near": 30
+        },
+        "hip": {
+          "contact": 25,
+          "n": 32,
+          "near": 32
+        }
+      },
+      "harespring": {
+        "body": {
+          "contact": 12,
+          "n": 12,
+          "near": 12
+        },
+        "direct": {
+          "contact": 12,
+          "n": 12,
+          "near": 12
+        },
+        "hip": {
+          "contact": 10,
+          "n": 12,
+          "near": 12
+        }
+      },
+      "lop": {
+        "body": {
+          "contact": 7,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 1,
+          "n": 10,
+          "near": 8
+        },
+        "hip": {
+          "contact": 5,
+          "n": 10,
+          "near": 10
+        }
+      },
+      "velvet": {
+        "body": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "direct": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        },
+        "hip": {
+          "contact": 10,
+          "n": 10,
+          "near": 10
+        }
+      }
+    }
+  }
+}

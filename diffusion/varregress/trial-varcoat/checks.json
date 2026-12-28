@@ -1,0 +1,34 @@
+{
+  "candidate": "varcoat",
+  "focus": false,
+  "hb": "15.0.0",
+  "uharfbuzz": "0.57.0",
+  "suite": "266010289740c389368661f3845ef4b1da3c37caebcf11cf5f1c6b9e6a6ed21e",
+  "files": {
+    "ultra": {
+      "Neuron.ttf": "694caef4bce2302db2f5ba7f345369701769e0cee9dbbd4455a2456893208ddb",
+      "Parser.ttf": "d43fef8f6e10f6abcc8bc02a4c46d85e2c05f07726d81a5e8c4462c3a73cff07",
+      "noise.txt": "804df574add6c0da9b3f6eedb91e3a662804f28224caa7be3023e34476268982",
+      "Neuron.json": "3d90beba24ca8820e0e44d9f535311ef58aafc5569c3efb175c9aec07963a8d4",
+      "Parser.json": "95ef4558e57838d00bded0346e67f2f7c8c2efa239ad566361e99f1b0a10147d",
+      "vocab.json": "bba691f9e03b2dcbb6e9c0dbed0b5c9ab479007085261dbaa8ab6777a8fecd3b"
+    },
+    "vartone": {
+      "Latent.ttf": "fed80444f8124a6d4d1fdca21882d777889753daff9f164a5e19aea145228000",
+      "Selector.ttf": "c6b02bc6a7918a62a41072496f1ae6c329c1149347a70e61dada43c8ea840f7d",
+      "Selector.json": "db01028adcf3a166604a8da3f22e99f8ade17dd0a80061bf18ca04ba73b843e1",
+      "Latent.json": "44e513c97cb5989a44e0e838e65fb1c95c382ba57b28b54e71363d82cd7e3e74",
+      "prior.json": "a77d7ced5f96939f93c8055b44fc7836d76ab0cec1be30e3c9d44df5ed792633"
+    }
+  },
+  "fullUltra": 194,
+  "fullVartone": 194,
+  "play": [
+    16,
+    8
+  ],
+  "default": [
+    107,
+    0
+  ]
+}

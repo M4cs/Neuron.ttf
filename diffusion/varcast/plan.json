@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "title": "Varcast",
+  "width": 192,
+  "height": 128,
+  "transparent": 16,
+  "palette": [
+    [
+      23,
+      20,
+      38
+    ],
+    [
+      56,
+      50,
+      81
+    ],
+    [
+      116,
+      73,
+      151
+    ],
+    [
+      187,
+      131,
+      217
+    ],
+    [
+      119,
+      56,
+      70
+    ],
+    [
+      222,
+      87,
+      72
+    ],
+    [
+      255,
+      150,
+      84
+    ],
+    [
+      255,
+      210,
+      119
+    ],
+    [
+      255,
+      241,
+      201
+    ],
+    [
+      23,
+      75,
+      99
+    ],
+    [
+      37,
+      138,
+      150
+    ],
+    [
+      99,
+      206,
+      191
+    ],
+    [
+      182,
+      231,
+      219
+    ],
+    [
+      82,
+      132,
+      78
+    ],
+    [
+      178,
+      207,
+      95
+    ],
+    [
+      250,
+      148,
+      171
+    ]
+  ],
+  "robots": {
+    "train": [
+      "relay",
+      "lens",
+      "foundry",
+      "kestrel"
+    ],
+    "test": [
+      "survey",
+      "kettle"
+    ]
+  },
+  "bikes": {
+    "train": [
+      "dart",
+      "scrambler",
+      "cruiser",
+      "scooter"
+    ],
+    "test": [
+      "tourer",
+      "orbit"
+    ]
+  },
+  "heldPairs": [
+    [
+      "relay",
+      "scrambler"
+    ],
+    [
+      "lens",
+      "cruiser"
+    ],
+    [
+      "foundry",
+      "scooter"
+    ],
+    [
+      "kestrel",
+      "dart"
+    ]
+  ],
+  "parts": [
+    "clear",
+    "head",
+    "eye",
+    "torso",
+    "neck",
+    "farArm",
+    "nearArm",
+    "farHand",
+    "nearHand",
+    "farLeg",
+    "nearLeg",
+    "farFoot",
+    "nearFoot",
+    "detail",
+    "antenna",
+    "frontTire",
+    "rearTire",
+    "frontHub",
+    "rearHub",
+    "frame",
+    "motor",
+    "bodywork",
+    "seat",
+    "controls",
+    "lamp",
+    "windshield",
+    "exhaust",
+    "cargo",
+    "footpeg",
+    "fork",
+    "trim",
+    "farGrip",
+    "nearGrip",
+    "rearFender",
+    "frontFender"
+  ],
+  "generator": "Varcast original paths and geometric rig. No imported images, pretrained weights, or downloaded artwork.",
+  "reserved": [
+    [
+      "robot",
+      "riding",
+      "pine lake"
+    ],
+    [
+      "rabbit",
+      "riding",
+      "mountains"
+    ]
+  ]
+}

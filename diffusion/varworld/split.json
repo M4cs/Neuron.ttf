@@ -1,0 +1,190 @@
+{
+  "designs": {
+    "canal": {
+      "test": [
+        "glass-waterfront",
+        "swing-bridge"
+      ],
+      "train": [
+        "gable-row",
+        "tile-canal",
+        "arcade",
+        "locks",
+        "neon-market"
+      ]
+    },
+    "cherry grove": {
+      "test": [
+        "paper-lights",
+        "bamboo-path"
+      ],
+      "train": [
+        "snow-roofs",
+        "old-sakura",
+        "vermilion-gate",
+        "moon-bridge",
+        "pagoda-steps"
+      ]
+    },
+    "cherry pond": {
+      "test": [
+        "floating-lanterns",
+        "mill-race"
+      ],
+      "train": [
+        "reed-pool",
+        "white-teahouse",
+        "curved-crossing",
+        "willow-garden",
+        "bell-pavilion"
+      ]
+    },
+    "city": {
+      "test": [
+        "orbit-deck",
+        "festival-wheel"
+      ],
+      "train": [
+        "tower-express",
+        "glass-skywalk",
+        "clock-quarter",
+        "bay-suspension",
+        "spire-gardens"
+      ]
+    },
+    "harbor": {
+      "test": [
+        "trawler",
+        "shore-resort"
+      ],
+      "train": [
+        "schooner",
+        "breakwater",
+        "cargo-wharf",
+        "red-light",
+        "mast-forest"
+      ]
+    },
+    "mountains": {
+      "test": [
+        "ember-caldera",
+        "karst-spires"
+      ],
+      "train": [
+        "ice-teeth",
+        "snow-cone",
+        "red-mesas",
+        "tram-pass",
+        "hanging-falls"
+      ]
+    },
+    "pine lake": {
+      "test": [
+        "fishers-hut",
+        "crooked-pine"
+      ],
+      "train": [
+        "fir-islet",
+        "lantern-lodge",
+        "glacier-shelf",
+        "reed-valley",
+        "timber-crossing"
+      ]
+    },
+    "sea cliffs": {
+      "test": [
+        "wreck-sands",
+        "cape-fort"
+      ],
+      "train": [
+        "white-beacon",
+        "tidal-arch",
+        "terraced-villas",
+        "basalt-cascade",
+        "cliff-viaduct"
+      ]
+    }
+  },
+  "palette": [
+    [
+      23,
+      20,
+      38
+    ],
+    [
+      56,
+      50,
+      81
+    ],
+    [
+      116,
+      73,
+      151
+    ],
+    [
+      187,
+      131,
+      217
+    ],
+    [
+      119,
+      56,
+      70
+    ],
+    [
+      222,
+      87,
+      72
+    ],
+    [
+      255,
+      150,
+      84
+    ],
+    [
+      255,
+      210,
+      119
+    ],
+    [
+      255,
+      241,
+      201
+    ],
+    [
+      23,
+      75,
+      99
+    ],
+    [
+      37,
+      138,
+      150
+    ],
+    [
+      99,
+      206,
+      191
+    ],
+    [
+      182,
+      231,
+      219
+    ],
+    [
+      82,
+      132,
+      78
+    ],
+    [
+      178,
+      207,
+      95
+    ],
+    [
+      250,
+      148,
+      171
+    ]
+  ]
+}

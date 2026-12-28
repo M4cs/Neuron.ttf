@@ -1,0 +1,297 @@
+{
+  "all_exceptions": "abe991b5b375b9cf8008da8dc02ec92ee2d4e5b5ac6d6825172b1445b465a744",
+  "counts": {
+    "o": {
+      "empty": 107,
+      "matched": 99391,
+      "other": 20
+    },
+    "o_3": {
+      "empty": 16,
+      "matched": 3173,
+      "other": 1
+    },
+    "o_4": {
+      "empty": 46,
+      "matched": 62213,
+      "other": 6
+    },
+    "o_5": {
+      "empty": 39,
+      "matched": 33310,
+      "other": 11
+    },
+    "o_6": {
+      "empty": 6,
+      "matched": 695,
+      "other": 2
+    },
+    "s": {
+      "empty": 22,
+      "matched": 19125,
+      "other": 15
+    },
+    "s_3": {
+      "matched": 182
+    },
+    "s_4": {
+      "empty": 3,
+      "matched": 7417,
+      "other": 2
+    },
+    "s_5": {
+      "empty": 9,
+      "matched": 11142,
+      "other": 10
+    },
+    "s_6": {
+      "empty": 10,
+      "matched": 384,
+      "other": 3
+    }
+  },
+  "examples": [
+    {
+      "code": "o882",
+      "rank": 6,
+      "selected": 881,
+      "word": "adorable face"
+    },
+    {
+      "code": "o910",
+      "rank": 3,
+      "selected": 0,
+      "word": "air travel"
+    },
+    {
+      "code": "s6",
+      "rank": 5,
+      "selected": 63,
+      "word": "antarctic peninsula"
+    },
+    {
+      "code": "s6",
+      "rank": 5,
+      "selected": 54,
+      "word": "baja california"
+    },
+    {
+      "code": "o353",
+      "rank": 4,
+      "selected": 972,
+      "word": "baked alaska"
+    },
+    {
+      "code": "o353",
+      "rank": 4,
+      "selected": 0,
+      "word": "baked alaskas"
+    },
+    {
+      "code": "o339",
+      "rank": 4,
+      "selected": 0,
+      "word": "baking tray"
+    },
+    {
+      "code": "o339",
+      "rank": 4,
+      "selected": 0,
+      "word": "baking trays"
+    },
+    {
+      "code": "o479",
+      "rank": 5,
+      "selected": 0,
+      "word": "bore bit"
+    },
+    {
+      "code": "o1189",
+      "rank": 4,
+      "selected": 0,
+      "word": "bouncing bess"
+    },
+    {
+      "code": "o1189",
+      "rank": 4,
+      "selected": 0,
+      "word": "bouncing bet"
+    },
+    {
+      "code": "o1189",
+      "rank": 4,
+      "selected": 1558,
+      "word": "bouncing bets"
+    },
+    {
+      "code": "o479",
+      "rank": 5,
+      "selected": 0,
+      "word": "chamfer bit"
+    },
+    {
+      "code": "o1173",
+      "rank": 3,
+      "selected": 0,
+      "word": "computing cluster"
+    },
+    {
+      "code": "o189",
+      "rank": 5,
+      "selected": 0,
+      "word": "creeping snowberries"
+    },
+    {
+      "code": "o189",
+      "rank": 5,
+      "selected": 0,
+      "word": "creeping snowberry"
+    },
+    {
+      "code": "o479",
+      "rank": 5,
+      "selected": 2051,
+      "word": "crosscut handsaw"
+    },
+    {
+      "code": "o479",
+      "rank": 4,
+      "selected": 0,
+      "word": "cutting implement"
+    },
+    {
+      "code": "o112",
+      "rank": 4,
+      "selected": 0,
+      "word": "dita bark"
+    },
+    {
+      "code": "o112",
+      "rank": 4,
+      "selected": 0,
+      "word": "dita barks"
+    },
+    {
+      "code": "o479",
+      "rank": 5,
+      "selected": 2029,
+      "word": "ditch spade"
+    },
+    {
+      "code": "o479",
+      "rank": 5,
+      "selected": 0,
+      "word": "drilling bit"
+    },
+    {
+      "code": "s24",
+      "rank": 6,
+      "selected": 0,
+      "word": "driving lane"
+    },
+    {
+      "code": "s3",
+      "rank": 5,
+      "selected": 71,
+      "word": "east india"
+    },
+    {
+      "code": "s0",
+      "rank": 5,
+      "selected": 61,
+      "word": "eastern highlands"
+    },
+    {
+      "code": "o1135",
+      "rank": 3,
+      "selected": 0,
+      "word": "eight bit"
+    },
+    {
+      "code": "s35",
+      "rank": 5,
+      "selected": 85,
+      "word": "exhibition area"
+    },
+    {
+      "code": "s35",
+      "rank": 5,
+      "selected": 85,
+      "word": "exhibition areas"
+    },
+    {
+      "code": "s35",
+      "rank": 5,
+      "selected": 85,
+      "word": "exhibition hall"
+    },
+    {
+      "code": "s35",
+      "rank": 5,
+      "selected": 85,
+      "word": "exhibition halls"
+    },
+    {
+      "code": "o479",
+      "rank": 5,
+      "selected": 0,
+      "word": "expansion bit"
+    },
+    {
+      "code": "o479",
+      "rank": 5,
+      "selected": 0,
+      "word": "expansive bit"
+    },
+    {
+      "code": "o1673",
+      "rank": 3,
+      "selected": 0,
+      "word": "fishing smack"
+    },
+    {
+      "code": "o1673",
+      "rank": 3,
+      "selected": 0,
+      "word": "fishing smacks"
+    },
+    {
+      "code": "o1673",
+      "rank": 3,
+      "selected": 0,
+      "word": "fishing vessel"
+    },
+    {
+      "code": "o1673",
+      "rank": 3,
+      "selected": 0,
+      "word": "fishing vessels"
+    },
+    {
+      "code": "o1032",
+      "rank": 3,
+      "selected": 0,
+      "word": "formula racing"
+    },
+    {
+      "code": "o76",
+      "rank": 3,
+      "selected": 0,
+      "word": "game engine"
+    },
+    {
+      "code": "o813",
+      "rank": 5,
+      "selected": 0,
+      "word": "games master"
+    },
+    {
+      "code": "o813",
+      "rank": 5,
+      "selected": 0,
+      "word": "games masters"
+    }
+  ],
+  "exceptions": 164,
+  "source": "fallback"
+}

@@ -1,0 +1,39 @@
+{
+  "candidate": "varbind",
+  "focus": true,
+  "harfbuzz": "15.0.0",
+  "uharfbuzz": "0.57.0",
+  "panel": "28d2aee01b0a7c8a64d3f932706afb7a97b7a5e89b99a9c5c6c3d8cc4c4055c5",
+  "files": {
+    "ultra": {
+      "Neuron.ttf": "694caef4bce2302db2f5ba7f345369701769e0cee9dbbd4455a2456893208ddb",
+      "Parser.ttf": "d43fef8f6e10f6abcc8bc02a4c46d85e2c05f07726d81a5e8c4462c3a73cff07",
+      "noise.txt": "804df574add6c0da9b3f6eedb91e3a662804f28224caa7be3023e34476268982",
+      "Neuron.json": "3d90beba24ca8820e0e44d9f535311ef58aafc5569c3efb175c9aec07963a8d4",
+      "Parser.json": "95ef4558e57838d00bded0346e67f2f7c8c2efa239ad566361e99f1b0a10147d",
+      "vocab.json": "bba691f9e03b2dcbb6e9c0dbed0b5c9ab479007085261dbaa8ab6777a8fecd3b"
+    },
+    "candidate": {
+      "Latent.ttf": "523e804025f5d1a6fabbdcbad9833fe65bf0098f11f5d9be8455e7765b3d93c8",
+      "Selector.ttf": "8ec7a12ffe3aeaec34a378077f325f463be410f896f2cbe325f902c5f88e1a8d",
+      "Selector.json": "086686dbde707baa885b4204d948d6d3f26ce0728091e7aeea9dcf3965a5c61d",
+      "Latent.json": "8863cab027abbeebca8de0be8c3059ea97b014c5a00eb6cb67b8f37edd18e6e2",
+      "prior.json": "2755350b9b25e578263b580739aa089eccd05f250bb4a6518705beaea91c71e2",
+      "decoder.u8": "7f062d7cc658a6f17c486166c87b8e62edf8e2d0035052f5c9402ef1251e48a3"
+    }
+  },
+  "renderRows": 24,
+  "texts": 8,
+  "seeds": [
+    107,
+    0,
+    31
+  ],
+  "ultraParity": 24,
+  "candidateParity": 24,
+  "play": [
+    16,
+    8
+  ],
+  "records": "6858a05e2dd6c07d2e05dbb26fd9031120377084b7d545020b917c1cc8aed8bb"
+}

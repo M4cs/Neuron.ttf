@@ -1,0 +1,57 @@
+{
+  "version": "159.0.8154.113",
+  "rows": [
+    {
+      "name": "compact-96-1024",
+      "input": 769,
+      "output": 6913,
+      "cellScale": 3,
+      "cells": 6144,
+      "same": 6144,
+      "blank": 0,
+      "firstFailure": null,
+      "loadMs": 41.5,
+      "screenMs": 420.8,
+      "notes": []
+    },
+    {
+      "name": "compact-384-1024",
+      "input": 12289,
+      "output": 110593,
+      "cellScale": 3,
+      "cells": 98304,
+      "same": 98304,
+      "blank": 0,
+      "firstFailure": null,
+      "loadMs": 22.2,
+      "screenMs": 5341.5,
+      "notes": []
+    },
+    {
+      "name": "compact-576-1024",
+      "input": 27649,
+      "output": 248833,
+      "cellScale": 3,
+      "cells": 221184,
+      "same": 221184,
+      "blank": 0,
+      "firstFailure": null,
+      "loadMs": 29.9,
+      "screenMs": 12940.6,
+      "notes": []
+    },
+    {
+      "name": "compact-768-1024",
+      "input": 49153,
+      "output": 442369,
+      "cellScale": 3,
+      "cells": 393216,
+      "same": 393216,
+      "blank": 0,
+      "firstFailure": null,
+      "loadMs": 32.6,
+      "screenMs": 27887.8,
+      "notes": []
+    }
+  ]
+}

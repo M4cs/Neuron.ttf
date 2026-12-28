@@ -1,0 +1,312 @@
+{
+  "aliases": {
+    "fallback": {
+      "o": {
+        "empty": 107,
+        "matched": 99391,
+        "other": 20
+      },
+      "o_3": {
+        "empty": 16,
+        "matched": 3173,
+        "other": 1
+      },
+      "o_4": {
+        "empty": 46,
+        "matched": 62213,
+        "other": 6
+      },
+      "o_5": {
+        "empty": 39,
+        "matched": 33310,
+        "other": 11
+      },
+      "o_6": {
+        "empty": 6,
+        "matched": 695,
+        "other": 2
+      },
+      "s": {
+        "empty": 22,
+        "matched": 19125,
+        "other": 15
+      },
+      "s_3": {
+        "matched": 182
+      },
+      "s_4": {
+        "empty": 3,
+        "matched": 7417,
+        "other": 2
+      },
+      "s_5": {
+        "empty": 9,
+        "matched": 11142,
+        "other": 10
+      },
+      "s_6": {
+        "empty": 10,
+        "matched": 384,
+        "other": 3
+      }
+    },
+    "words": {
+      "o": {
+        "matched": 35053
+      },
+      "o_0": {
+        "matched": 4370
+      },
+      "o_1": {
+        "matched": 3699
+      },
+      "o_2": {
+        "matched": 26984
+      },
+      "s": {
+        "matched": 2079
+      },
+      "s_0": {
+        "matched": 1998
+      },
+      "s_2": {
+        "matched": 81
+      }
+    }
+  },
+  "allVocabularyEqual": true,
+  "browserCells": 1499136,
+  "coreByPrefix": {
+    "c": 59,
+    "f": 124,
+    "l": 121,
+    "o": 35053,
+    "q": 9,
+    "r": 4311,
+    "s": 2079
+  },
+  "counts": {
+    "cameraSeeds": 100,
+    "cameras": 29,
+    "colors": 12,
+    "fallback": 124247,
+    "interactionTargets": 112,
+    "languages": 6,
+    "layouts": 4897,
+    "lights": 14,
+    "objects": 2062,
+    "portraits": 10,
+    "quads": 2419,
+    "relations": 224,
+    "scenes": 144,
+    "triples": 2350,
+    "words": 41756
+  },
+  "labels": 2206,
+  "nativeCells": 14991360,
+  "study": "c36e1ca3b65a3ae57ef8512b442eb0e5aa7ae2daa0114921d01dc531571f8c97",
+  "summary": "2248e02bc6d08217adee8d8ee180e640ac8188eef6f6399893cbb9135ebffbd2",
+  "tiers": {
+    "hd": {
+      "axis": [
+        {
+          "axis": "PLAY",
+          "default": 16.0,
+          "low": 0.0,
+          "maximum": 17.0
+        }
+      ],
+      "browser": "159.0.8154.113",
+      "browserCells": 393216,
+      "bytes": 69447104,
+      "catalog": "70f3b5e393e5836734a165a575e8f2e909c0d61bd8244ae288c11506937a049c",
+      "glyphs": 48465,
+      "height": 64,
+      "loadedDefaultMedianMs": 296.559,
+      "lookups": [
+        1063,
+        1064,
+        1065
+      ],
+      "mediansMs": {
+        "0": 237.74,
+        "16": 296.559,
+        "32": 364.628,
+        "8": 269.306
+      },
+      "positionCells": 3932160,
+      "rssDelta": 78700544,
+      "source": {
+        "Neuron.json": "3d90beba24ca8820e0e44d9f535311ef58aafc5569c3efb175c9aec07963a8d4",
+        "Neuron.ttf": "694caef4bce2302db2f5ba7f345369701769e0cee9dbbd4455a2456893208ddb",
+        "Parser.json": "95ef4558e57838d00bded0346e67f2f7c8c2efa239ad566361e99f1b0a10147d",
+        "Parser.ttf": "d43fef8f6e10f6abcc8bc02a4c46d85e2c05f07726d81a5e8c4462c3a73cff07",
+        "noise.txt": "804df574add6c0da9b3f6eedb91e3a662804f28224caa7be3023e34476268982",
+        "projection.npz": "67f749ae2c233edc22d6d46934143a1a56264e1c5b85ba3dbadc0a81348d1ca8",
+        "reverse.u8": "d3c61ead6d3c1fafa53cc05c75b28522ea62a6b71a4d831d7f447f9fd26196fe",
+        "spec.json": "2e53255a8a2bd65f87aba70b5e15421f9dae5c4476af8526ff5480bc675fd936",
+        "vocab.json": "bba691f9e03b2dcbb6e9c0dbed0b5c9ab479007085261dbaa8ab6777a8fecd3b",
+        "weights.npz": "5be0a9702abda236e44a7767b69f4a68099596a896993c8b7bbcd57474156f2c"
+      },
+      "tables": {
+        "COLR": 26154,
+        "CPAL": 10474,
+        "DIFS": 31795,
+        "DIFW": 17006731,
+        "GDEF": 52,
+        "GPOS": 86018,
+        "GSUB": 51729850,
+        "OS/2": 96,
+        "STAT": 28,
+        "cmap": 1780,
+        "fvar": 36,
+        "glyf": 62760,
+        "gvar": 96952,
+        "head": 54,
+        "hhea": 36,
+        "hmtx": 193860,
+        "loca": 193864,
+        "maxp": 32,
+        "name": 6156,
+        "post": 32
+      },
+      "tapeCharacters": 12288,
+      "title": "Ultra",
+      "width": 96
+    },
+    "max": {
+      "axis": [
+        {
+          "axis": "PLAY",
+          "default": 16.0,
+          "low": 0.0,
+          "maximum": 17.0
+        }
+      ],
+      "browser": "159.0.8154.113",
+      "browserCells": 884736,
+      "bytes": 118341608,
+      "catalog": "70f3b5e393e5836734a165a575e8f2e909c0d61bd8244ae288c11506937a049c",
+      "glyphs": 55623,
+      "height": 96,
+      "loadedDefaultMedianMs": 701.039,
+      "lookups": [
+        1063,
+        1064,
+        1065
+      ],
+      "mediansMs": {
+        "0": 558.696,
+        "16": 701.039,
+        "32": 843.58,
+        "8": 646.863
+      },
+      "positionCells": 8847360,
+      "rssDelta": 137347072,
+      "source": {
+        "Neuron.json": "2f1914979731bd854211b328c06571131b05e50664ce37d5622d2155846b0c12",
+        "Neuron.ttf": "dbd670626ab66af8bc562369532c8d7b10f570b566b7a878f9a31912c5a7c20e",
+        "Parser.json": "95ef4558e57838d00bded0346e67f2f7c8c2efa239ad566361e99f1b0a10147d",
+        "Parser.ttf": "98bd7b17f9bd02377ff218218e44f72fff9a4011d4c6a34dbc8d7c8bf6ea15e6",
+        "noise.txt": "77869eb592fbb3102665985de15ec8b5aa4bfb4279fb254bd8a9a8bf6797b046",
+        "projection.npz": "27e4359d222ee4476906bad12d473e73acc50488e4cca13a366560068c45a57c",
+        "reverse.u8": "8e3647cf1df6e5ddf4c50564c29ba198a41490ecdb389327cfafb9ce286ea7a3",
+        "spec.json": "83c85c9d132ef69e90067857904c4bc55d6e44f06aacf440e218d0f994bb6850",
+        "vocab.json": "bba691f9e03b2dcbb6e9c0dbed0b5c9ab479007085261dbaa8ab6777a8fecd3b",
+        "weights.npz": "4b33c49088af7a63e120a76b0332169086eb76cfb838319095902aec59125113"
+      },
+      "tables": {
+        "COLR": 26154,
+        "CPAL": 10474,
+        "DIFS": 31801,
+        "DIFW": 25386462,
+        "GDEF": 52,
+        "GPOS": 147330,
+        "GSUB": 92111744,
+        "OS/2": 96,
+        "STAT": 28,
+        "cmap": 1780,
+        "fvar": 36,
+        "glyf": 62760,
+        "gvar": 111268,
+        "head": 54,
+        "hhea": 36,
+        "hmtx": 222492,
+        "loca": 222496,
+        "maxp": 32,
+        "name": 6136,
+        "post": 32
+      },
+      "tapeCharacters": 27648,
+      "title": "Max",
+      "width": 144
+    },
+    "xl": {
+      "axis": [
+        {
+          "axis": "PLAY",
+          "default": 16.0,
+          "low": 0.0,
+          "maximum": 17.0
+        }
+      ],
+      "browser": "159.0.8154.113",
+      "browserCells": 221184,
+      "bytes": 51782880,
+      "catalog": "70f3b5e393e5836734a165a575e8f2e909c0d61bd8244ae288c11506937a049c",
+      "glyphs": 51567,
+      "height": 48,
+      "loadedDefaultMedianMs": 177.81,
+      "lookups": [
+        1063,
+        1064,
+        1065
+      ],
+      "mediansMs": {
+        "0": 138.12,
+        "16": 177.81,
+        "32": 211.842,
+        "8": 154.17
+      },
+      "positionCells": 2211840,
+      "rssDelta": 57618432,
+      "source": {
+        "Neuron.json": "527e69c6ede9c13f67694d6d93441ccc36428e4c2183821d90f5ce44164b99ee",
+        "Neuron.ttf": "614bad1e5aaee6cb3c0f7240b6759e4fb17318e895933af4067c30f4ca0e4fc8",
+        "Parser.json": "95ef4558e57838d00bded0346e67f2f7c8c2efa239ad566361e99f1b0a10147d",
+        "Parser.ttf": "633898999ef6ad4511e37593d677e20cfd41fe42cb04b15f73d9768afd630628",
+        "noise.txt": "4e83931b25646174d946bef53bdfa2fd19378e0b3cda5c4f2cd11c3986c8646c",
+        "projection.npz": "1fb30ae0906f9ef60ba075074d3c2188c1f6c565fb33ffe3804157438421c1c7",
+        "reverse.u8": "bcbe4b5c86661424fb156f96b085f9ee46fe5d569e6f7b85c3741cbe3cef1b3d",
+        "spec.json": "75be770eac9a4bc767704e64007fc2071ccfbbd5f52ded4cec6667f797142d75",
+        "vocab.json": "bba691f9e03b2dcbb6e9c0dbed0b5c9ab479007085261dbaa8ab6777a8fecd3b",
+        "weights.npz": "188be7c5ed2fbf804a2a5a40d3c6b16b4b57573961cd0bfcc45fad123460ca49"
+      },
+      "tables": {
+        "COLR": 26154,
+        "CPAL": 10474,
+        "DIFS": 31792,
+        "DIFW": 13183941,
+        "GDEF": 52,
+        "GPOS": 59970,
+        "GSUB": 37883476,
+        "OS/2": 96,
+        "STAT": 28,
+        "cmap": 1780,
+        "fvar": 36,
+        "glyf": 62760,
+        "gvar": 103156,
+        "head": 54,
+        "hhea": 36,
+        "hmtx": 206268,
+        "loca": 206272,
+        "maxp": 32,
+        "name": 6126,
+        "post": 32
+      },
+      "tapeCharacters": 6912,
+      "title": "XL",
+      "width": 72
+    }
+  }
+}

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline'; font-src 'self' data:; base-uri 'none'; form-action 'none'">
+<title>Neuron.ttf · @@NAME@@ · 16 matched seeds</title>
+<style>
+@font-face{font-family:NeuronVar;src:url("@@URL@@") format("truetype");font-display:block}
+*{box-sizing:border-box}
+html{font:16px/1.35 "Segoe UI",system-ui,sans-serif;color:#1b1c1c;background:#f7f5ee}
+body{width:min(1572px,calc(100% - 28px));margin:14px auto}
+header,nav,figcaption{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{justify-content:space-between;border-bottom:1px solid #242424;padding-bottom:10px}
+b{font-size:24px;letter-spacing:-.045em}
+em{font-style:normal;color:#e64614}
+small,label,figcaption,nav a{font:600 13px/1 Consolas,monospace}
+a{color:inherit;text-underline-offset:3px}
+label,a{cursor:pointer}
+label{display:flex;gap:4px;align-items:center}
+input{accent-color:#ff5124}
+h1{font-size:26px;letter-spacing:-.035em;margin:12px 0 4px;line-height:1.25}
+p{margin:0 0 10px;color:#514f48;font-size:15px}
+nav{gap:6px}
+h1,b{line-height:32px}p{line-height:20px}
+nav a{text-decoration:none;background:#eae5da;border-radius:5px;padding:10px 15px}
+nav a:hover{background:#ffd3b7}
+article,.target{display:none}
+@@SELECTION@@
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+figure{margin:0;min-width:0}
+figcaption{line-height:24px;justify-content:space-between;font-weight:500;font-size:12px}
+figcaption strong{font-weight:700}
+.frame{position:relative;container-type:inline-size;aspect-ratio:3/2;overflow:hidden;background:#171626}
+pre{position:absolute;inset:0 auto auto 0;width:768px;height:512px;transform-origin:0 0;transform:scale(tan(atan2(100cqw,768px))) perspective(100000px) rotateX(.01deg);will-change:transform;font:512px/1 NeuronVar;font-synthesis:none;font-kerning:normal;font-feature-settings:"rlig" 1,"kern" 1;font-variation-settings:"PLAY" @@STEP@@;letter-spacing:0;word-spacing:0;white-space:pre;direction:ltr;overflow:hidden;color:white;margin:0;padding:0;user-select:none}
+body:has(#raw:checked) pre{transform:none;width:100%;height:100%;font:13px/1.35 Consolas,monospace;color:#ffdfb6;white-space:pre-wrap;overflow-wrap:anywhere;padding:12px;overflow:auto;user-select:text;will-change:auto}
+body:has(#raw:checked) pre::first-line{color:#acf6d0}
+@media(max-width:1210px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:605px){.grid{grid-template-columns:minmax(0,1fr)}nav a{padding-inline:9px}h1{font-size:20px}}
+</style>
+</head>
+<body>
+@@TARGETS@@
+<header>
+<b>Neuron<em>.ttf</em> <small>@@NAME@@ / 192 × 128</small></b>
+<nav aria-label="Prompt">@@LINKS@@</nav>
+<label><input type="checkbox" id="raw"> Inspect text</label>
+<a href="@@FILE@@" download>Download .ttf</a>
+</header>
+<main>@@CASES@@</main>
+</body>
+</html>

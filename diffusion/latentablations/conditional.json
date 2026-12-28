@@ -1,0 +1,938 @@
+{
+  "floor": 0.01,
+  "inputs": {
+    "captions": 847,
+    "captionsAndNoise": "b65fecf097298223c1daff6ba22e82706ad80bea9b6b43331cf871234d1596ea",
+    "clusters": 48,
+    "fields": "678e1681bb0818fed36087981f981051e57a53dfc0488f5e7d56f6bcb19d908a",
+    "rows": 3319,
+    "selection": "ec6cc789c6a2775bd9d16d98d663689aee0a924132a4d87c6b2677286c7a0212",
+    "split": {
+      "test_both": 144,
+      "test_color": 439,
+      "test_combo": 576,
+      "test_design": 2160
+    },
+    "stepsTable": "e94c969e6176bf6a885fb2b6ffcfb368e03e5cf3b49a85f2ca84f691b7273224"
+  },
+  "methods": {
+    "cpu32": {
+      "all": {
+        "cells": 5097984,
+        "drawCoverage": 0.3064966465175251,
+        "drawNllWithFloor": 8.636181294208312,
+        "floatCoverage": 0.4688333662875372,
+        "floatNllRetained": 2.1153735759526455,
+        "floatNllWithFloor": 7.4918645298347855,
+        "medianDrawHit": 0.2516724258059659,
+        "n": 3319,
+        "retained": 0.4688333662875372
+      },
+      "test_both": {
+        "cells": 221184,
+        "drawCoverage": 0.3371943721064815,
+        "drawNllWithFloor": 8.253951785452,
+        "floatCoverage": 0.49893753616898157,
+        "floatNllRetained": 1.988347018191247,
+        "floatNllWithFloor": 7.124223466459878,
+        "medianDrawHit": 0.2843288845486112,
+        "n": 144,
+        "retained": 0.49893753616898157
+      },
+      "test_color": {
+        "cells": 674304,
+        "drawCoverage": 0.29812369495064517,
+        "drawNllWithFloor": 8.731649256101601,
+        "floatCoverage": 0.4677356207289292,
+        "floatNllRetained": 2.1868906865903757,
+        "floatNllWithFloor": 7.5364902729472725,
+        "medianDrawHit": 0.2457763857251329,
+        "n": 439,
+        "retained": 0.4677356207289292
+      },
+      "test_combo": {
+        "cells": 884736,
+        "drawCoverage": 0.31854587131076406,
+        "drawNllWithFloor": 8.466880410924892,
+        "floatCoverage": 0.47246410228587965,
+        "floatNllRetained": 1.9884023711244858,
+        "floatNllWithFloor": 7.395102112148099,
+        "medianDrawHit": 0.2712391040943287,
+        "n": 576,
+        "retained": 0.47246410228587965
+      },
+      "test_design": {
+        "cells": 3317760,
+        "drawCoverage": 0.30293872974537034,
+        "drawNllWithFloor": 8.687407184375457,
+        "floatCoverage": 0.46608133198302365,
+        "floatNllRetained": 2.1441748821632824,
+        "floatNllWithFloor": 7.5331074763566,
+        "medianDrawHit": 0.24547586323302445,
+        "n": 2160,
+        "retained": 0.46608133198302365
+      }
+    },
+    "cpu32at8": {
+      "all": {
+        "cells": 5097984,
+        "drawCoverage": 0.3060084143065184,
+        "drawNllWithFloor": 8.642960009774288,
+        "floatCoverage": 0.4688333662875372,
+        "floatNllRetained": 2.1215025943662384,
+        "floatNllWithFloor": 7.494743978288429,
+        "medianDrawHit": 0.2507542197072408,
+        "n": 3319,
+        "retained": 0.4688333662875372
+      },
+      "test_both": {
+        "cells": 221184,
+        "drawCoverage": 0.3366744429976852,
+        "drawNllWithFloor": 8.261106625467274,
+        "floatCoverage": 0.49893753616898157,
+        "floatNllRetained": 1.9945481717693145,
+        "floatNllWithFloor": 7.127319253505844,
+        "medianDrawHit": 0.28346535011574076,
+        "n": 144,
+        "retained": 0.49893753616898157
+      },
+      "test_color": {
+        "cells": 674304,
+        "drawCoverage": 0.2976906558466211,
+        "drawNllWithFloor": 8.73781327323418,
+        "floatCoverage": 0.4677356207289292,
+        "floatNllRetained": 2.192648228636409,
+        "floatNllWithFloor": 7.539189197896826,
+        "medianDrawHit": 0.244922171602126,
+        "n": 439,
+        "retained": 0.4677356207289292
+      },
+      "test_combo": {
+        "cells": 884736,
+        "drawCoverage": 0.3179694281684032,
+        "drawNllWithFloor": 8.474470649972805,
+        "floatCoverage": 0.47246410228587965,
+        "floatNllRetained": 1.9944499694257711,
+        "floatNllWithFloor": 7.3979679889692385,
+        "medianDrawHit": 0.2703280978732638,
+        "n": 576,
+        "retained": 0.47246410228587965
+      },
+      "test_design": {
+        "cells": 3317760,
+        "drawCoverage": 0.30246491608796305,
+        "drawNllWithFloor": 8.694069350481207,
+        "floatCoverage": 0.46608133198302365,
+        "floatNllRetained": 2.150396529028431,
+        "floatNllWithFloor": 7.536012811070109,
+        "medianDrawHit": 0.24453908661265475,
+        "n": 2160,
+        "retained": 0.46608133198302365
+      }
+    },
+    "cpu8": {
+      "all": {
+        "cells": 5097984,
+        "drawCoverage": 0.30603744539017746,
+        "drawNllWithFloor": 8.643071072120284,
+        "floatCoverage": 0.4688333662875372,
+        "floatNllRetained": 2.1222654157537932,
+        "floatNllWithFloor": 7.4951106498573825,
+        "medianDrawHit": 0.2505884679120213,
+        "n": 3319,
+        "retained": 0.4688333662875372
+      },
+      "test_both": {
+        "cells": 221184,
+        "drawCoverage": 0.3367693865740741,
+        "drawNllWithFloor": 8.260711623601914,
+        "floatCoverage": 0.49893753616898157,
+        "floatNllRetained": 1.9952914823856627,
+        "floatNllWithFloor": 7.127707793363797,
+        "medianDrawHit": 0.28327094184027757,
+        "n": 144,
+        "retained": 0.49893753616898157
+      },
+      "test_color": {
+        "cells": 674304,
+        "drawCoverage": 0.2978048476651482,
+        "drawNllWithFloor": 8.73703268765661,
+        "floatCoverage": 0.4677356207289292,
+        "floatNllRetained": 2.1930463742517685,
+        "floatNllWithFloor": 7.539351714487336,
+        "medianDrawHit": 0.2446878559225512,
+        "n": 439,
+        "retained": 0.4677356207289292
+      },
+      "test_combo": {
+        "cells": 884736,
+        "drawCoverage": 0.3180869773582178,
+        "drawNllWithFloor": 8.473717925551046,
+        "floatCoverage": 0.47246410228587965,
+        "floatNllRetained": 1.995031652787907,
+        "floatNllWithFloor": 7.398269753859337,
+        "medianDrawHit": 0.2701755099826388,
+        "n": 576,
+        "retained": 0.47246410228587965
+      },
+      "test_design": {
+        "cells": 3317760,
+        "drawCoverage": 0.30244864004629657,
+        "drawNllWithFloor": 8.694625712763822,
+        "floatCoverage": 0.46608133198302365,
+        "floatNllRetained": 2.1512840878366286,
+        "floatNllWithFloor": 7.536436825809894,
+        "medianDrawHit": 0.244385669849537,
+        "n": 2160,
+        "retained": 0.46608133198302365
+      }
+    },
+    "cpu8at32": {
+      "all": {
+        "cells": 5097984,
+        "drawCoverage": 0.3064493729285929,
+        "drawNllWithFloor": 8.63697728019874,
+        "floatCoverage": 0.4688333662875372,
+        "floatNllRetained": 2.1163130184966357,
+        "floatNllWithFloor": 7.492315757268095,
+        "medianDrawHit": 0.25147489674349716,
+        "n": 3319,
+        "retained": 0.4688333662875372
+      },
+      "test_both": {
+        "cells": 221184,
+        "drawCoverage": 0.3371536820023147,
+        "drawNllWithFloor": 8.25463542021929,
+        "floatCoverage": 0.49893753616898157,
+        "floatNllRetained": 1.9892143770884412,
+        "floatNllWithFloor": 7.12467092868378,
+        "medianDrawHit": 0.2840937861689815,
+        "n": 144,
+        "retained": 0.49893753616898157
+      },
+      "test_color": {
+        "cells": 674304,
+        "drawCoverage": 0.29815632118451046,
+        "drawNllWithFloor": 8.73135048065324,
+        "floatCoverage": 0.4677356207289292,
+        "floatNllRetained": 2.1873151367773374,
+        "floatNllWithFloor": 7.536666256944081,
+        "medianDrawHit": 0.24555096810933957,
+        "n": 439,
+        "retained": 0.4677356207289292
+      },
+      "test_combo": {
+        "cells": 884736,
+        "drawCoverage": 0.3185560438368054,
+        "drawNllWithFloor": 8.467096710364421,
+        "floatCoverage": 0.47246410228587965,
+        "floatNllRetained": 1.989255907334158,
+        "floatNllWithFloor": 7.395536417788275,
+        "medianDrawHit": 0.27105825918692106,
+        "n": 576,
+        "retained": 0.47246410228587965
+      },
+      "test_design": {
+        "cells": 3317760,
+        "drawCoverage": 0.3028594593942901,
+        "drawNllWithFloor": 8.6885877436534,
+        "floatCoverage": 0.46608133198302365,
+        "floatNllRetained": 2.145247730056169,
+        "floatNllWithFloor": 7.533619407961934,
+        "medianDrawHit": 0.24528205777391943,
+        "n": 2160,
+        "retained": 0.46608133198302365
+      }
+    },
+    "full": {
+      "all": {
+        "cells": 5097984,
+        "drawCoverage": 0.3056435642010651,
+        "drawNllWithFloor": 8.647275443474843,
+        "floatCoverage": 0.4688333662875372,
+        "floatNllRetained": 2.1256776027887256,
+        "floatNllWithFloor": 7.49672307436096,
+        "medianDrawHit": 0.2503740694360753,
+        "n": 3319,
+        "retained": 0.4688333662875372
+      },
+      "test_both": {
+        "cells": 221184,
+        "drawCoverage": 0.33598271122685186,
+        "drawNllWithFloor": 8.26863665508229,
+        "floatCoverage": 0.49893753616898157,
+        "floatNllRetained": 1.998394767641737,
+        "floatNllWithFloor": 7.129260686268113,
+        "medianDrawHit": 0.28294542100694453,
+        "n": 144,
+        "retained": 0.49893753616898157
+      },
+      "test_color": {
+        "cells": 674304,
+        "drawCoverage": 0.2972057113705391,
+        "drawNllWithFloor": 8.743256714599589,
+        "floatCoverage": 0.4677356207289292,
+        "floatNllRetained": 2.1979417709518048,
+        "floatNllWithFloor": 7.541660594266139,
+        "medianDrawHit": 0.24433786541381952,
+        "n": 439,
+        "retained": 0.4677356207289292
+      },
+      "test_combo": {
+        "cells": 884736,
+        "drawCoverage": 0.3177512839988423,
+        "drawNllWithFloor": 8.477699069373811,
+        "floatCoverage": 0.47246410228587965,
+        "floatNllRetained": 1.998506054142888,
+        "floatNllWithFloor": 7.399922928469473,
+        "medianDrawHit": 0.26977652090567117,
+        "n": 576,
+        "retained": 0.47246410228587965
+      },
+      "test_design": {
+        "cells": 3317760,
+        "drawCoverage": 0.30210714457947546,
+        "drawNllWithFloor": 8.698231091154012,
+        "floatCoverage": 0.46608133198302365,
+        "floatNllRetained": 2.154398983786,
+        "floatNllWithFloor": 7.53790080430562,
+        "medianDrawHit": 0.24425546151620406,
+        "n": 2160,
+        "retained": 0.46608133198302365
+      }
+    },
+    "independent": {
+      "all": {
+        "cells": 5097984,
+        "drawCoverage": 0.30108941102992853,
+        "drawNllWithFloor": 8.713879771423278,
+        "floatCoverage": 0.4688333662875372,
+        "floatNllRetained": 2.185334611382035,
+        "floatNllWithFloor": 7.524712019047474,
+        "medianDrawHit": 0.240835789206086,
+        "n": 3319,
+        "retained": 0.4688333662875372
+      },
+      "test_both": {
+        "cells": 221184,
+        "drawCoverage": 0.33136664496527773,
+        "drawNllWithFloor": 8.336046109209692,
+        "floatCoverage": 0.49893753616898157,
+        "floatNllRetained": 2.0563397560053334,
+        "floatNllWithFloor": 7.158193854720854,
+        "medianDrawHit": 0.27363642939814814,
+        "n": 144,
+        "retained": 0.49893753616898157
+      },
+      "test_color": {
+        "cells": 674304,
+        "drawCoverage": 0.29255943906605913,
+        "drawNllWithFloor": 8.809366407999912,
+        "floatCoverage": 0.4677356207289292,
+        "floatNllRetained": 2.2545727552238777,
+        "floatNllWithFloor": 7.568177658153953,
+        "medianDrawHit": 0.2359054669703873,
+        "n": 439,
+        "retained": 0.4677356207289292
+      },
+      "test_combo": {
+        "cells": 884736,
+        "drawCoverage": 0.31296454535590296,
+        "drawNllWithFloor": 8.54561107116514,
+        "floatCoverage": 0.47246410228587965,
+        "floatNllRetained": 2.0571769298153564,
+        "floatNllWithFloor": 7.427661850454147,
+        "medianDrawHit": 0.26088008174189814,
+        "n": 576,
+        "retained": 0.47246410228587965
+      },
+      "test_design": {
+        "cells": 3317760,
+        "drawCoverage": 0.29763786410107895,
+        "drawNllWithFloor": 8.764533560891008,
+        "floatCoverage": 0.46608133198302365,
+        "floatNllRetained": 2.2150619372720004,
+        "floatNllWithFloor": 7.566192619605346,
+        "medianDrawHit": 0.23430597752700613,
+        "n": 2160,
+        "retained": 0.46608133198302365
+      }
+    },
+    "masked": {
+      "all": {
+        "cells": 5097984,
+        "drawCoverage": 0.30067532577583556,
+        "drawNllWithFloor": 8.71763429123397,
+        "floatCoverage": 0.4688333662875372,
+        "floatNllRetained": 2.188650322692284,
+        "floatNllWithFloor": 7.526254253067996,
+        "medianDrawHit": 0.24082186213216797,
+        "n": 3319,
+        "retained": 0.4688333662875372
+      },
+      "test_both": {
+        "cells": 221184,
+        "drawCoverage": 0.33117223668981477,
+        "drawNllWithFloor": 8.337907394512856,
+        "floatCoverage": 0.49893753616898157,
+        "floatNllRetained": 2.0593113128517895,
+        "floatNllWithFloor": 7.159662351363197,
+        "medianDrawHit": 0.2737539785879629,
+        "n": 144,
+        "retained": 0.49893753616898157
+      },
+      "test_color": {
+        "cells": 674304,
+        "drawCoverage": 0.29237999477980253,
+        "drawNllWithFloor": 8.810863180882638,
+        "floatCoverage": 0.4677356207289292,
+        "floatNllRetained": 2.2582741351459834,
+        "floatNllWithFloor": 7.569896004078949,
+        "medianDrawHit": 0.2355762386104783,
+        "n": 439,
+        "retained": 0.4677356207289292
+      },
+      "test_combo": {
+        "cells": 884736,
+        "drawCoverage": 0.31275205258969907,
+        "drawNllWithFloor": 8.547707136697557,
+        "floatCoverage": 0.47246410228587965,
+        "floatNllRetained": 2.0603519883921733,
+        "floatNllWithFloor": 7.429149615505011,
+        "medianDrawHit": 0.2607659233940971,
+        "n": 576,
+        "retained": 0.47246410228587965
+      },
+      "test_design": {
+        "cells": 3317760,
+        "drawCoverage": 0.2971076871141974,
+        "drawNllWithFloor": 8.769315416967808,
+        "floatCoverage": 0.46608133198302365,
+        "floatNllRetained": 2.2183615688712113,
+        "floatNllWithFloor": 7.5677185013957935,
+        "medianDrawHit": 0.23437409577546298,
+        "n": 2160,
+        "retained": 0.46608133198302365
+      }
+    },
+    "mode": {
+      "all": {
+        "cells": 5097984,
+        "drawCoverage": 0.24441132023952913,
+        "drawNllWithFloor": 9.243145464720236,
+        "floatCoverage": 0.24441132023952913,
+        "floatNllWithFloor": 9.243145464720236,
+        "medianDrawHit": 0.24441132023952913,
+        "n": 3319,
+        "retained": 0.4688333662875372
+      },
+      "test_both": {
+        "cells": 221184,
+        "drawCoverage": 0.27723072193287024,
+        "drawNllWithFloor": 8.842100785394923,
+        "floatCoverage": 0.27723072193287024,
+        "floatNllWithFloor": 8.842100785394923,
+        "medianDrawHit": 0.27723072193287024,
+        "n": 144,
+        "retained": 0.49893753616898157
+      },
+      "test_color": {
+        "cells": 674304,
+        "drawCoverage": 0.2403737779992405,
+        "drawNllWithFloor": 9.292483196350739,
+        "floatCoverage": 0.2403737779992405,
+        "floatNllWithFloor": 9.292483196350739,
+        "medianDrawHit": 0.2403737779992405,
+        "n": 439,
+        "retained": 0.4677356207289292
+      },
+      "test_combo": {
+        "cells": 884736,
+        "drawCoverage": 0.2644868073640046,
+        "drawNllWithFloor": 8.997828156033044,
+        "floatCoverage": 0.2644868073640046,
+        "floatNllWithFloor": 8.997828156033044,
+        "medianDrawHit": 0.2644868073640046,
+        "n": 576,
+        "retained": 0.47246410228587965
+      },
+      "test_design": {
+        "cells": 3317760,
+        "drawCoverage": 0.2376904899691363,
+        "drawNllWithFloor": 9.325272288535459,
+        "floatCoverage": 0.2376904899691363,
+        "floatNllWithFloor": 9.325272288535459,
+        "medianDrawHit": 0.2376904899691363,
+        "n": 2160,
+        "retained": 0.46608133198302365
+      }
+    },
+    "weakFull": {
+      "all": {
+        "cells": 5097984,
+        "drawCoverage": 0.3096822194812689,
+        "drawNllWithFloor": 8.604982657266227,
+        "floatCoverage": 0.47852896360600466,
+        "floatNllRetained": 2.089453981923107,
+        "floatNllWithFloor": 7.382035680624289,
+        "medianDrawHit": 0.25353943833483944,
+        "n": 3319,
+        "retained": 0.47852896360600466
+      },
+      "test_both": {
+        "cells": 221184,
+        "drawCoverage": 0.338134765625,
+        "drawNllWithFloor": 8.24396810842293,
+        "floatCoverage": 0.5093270760995371,
+        "floatNllRetained": 1.9761430954826722,
+        "floatNllWithFloor": 7.0123265416130165,
+        "medianDrawHit": 0.2861282913773149,
+        "n": 144,
+        "retained": 0.5093270760995371
+      },
+      "test_color": {
+        "cells": 674304,
+        "drawCoverage": 0.30440721099088835,
+        "drawNllWithFloor": 8.671890911285091,
+        "floatCoverage": 0.47539537063401666,
+        "floatNllRetained": 2.1369391890623732,
+        "floatNllWithFloor": 7.436351279174932,
+        "medianDrawHit": 0.24751002515186032,
+        "n": 439,
+        "retained": 0.47539537063401666
+      },
+      "test_combo": {
+        "cells": 884736,
+        "drawCoverage": 0.3224114312065975,
+        "drawNllWithFloor": 8.428290237268877,
+        "floatCoverage": 0.4885717321325229,
+        "floatNllRetained": 1.9910134398825017,
+        "floatNllWithFloor": 7.232203752886325,
+        "medianDrawHit": 0.2737969292534724,
+        "n": 576,
+        "retained": 0.4885717321325229
+      },
+      "test_design": {
+        "cells": 3317760,
+        "drawCoverage": 0.3054630232445982,
+        "drawNllWithFloor": 8.662569789413249,
+        "floatCoverage": 0.4744345582561733,
+        "floatNllRetained": 2.114926165834141,
+        "floatNllWithFloor": 7.435598994805267,
+        "medianDrawHit": 0.2471902729552473,
+        "n": 2160,
+        "retained": 0.4744345582561733
+      }
+    },
+    "weakIndependent": {
+      "all": {
+        "cells": 5097984,
+        "drawCoverage": 0.2937814241865019,
+        "drawNllWithFloor": 8.784072237381018,
+        "floatCoverage": 0.47852896360600466,
+        "floatNllRetained": 2.226335072807435,
+        "floatNllWithFloor": 7.447536734041638,
+        "medianDrawHit": 0.24452724841819826,
+        "n": 3319,
+        "retained": 0.47852896360600466
+      },
+      "test_both": {
+        "cells": 221184,
+        "drawCoverage": 0.32293023003472215,
+        "drawNllWithFloor": 8.414665483251744,
+        "floatCoverage": 0.5093270760995371,
+        "floatNllRetained": 2.1000068259711746,
+        "floatNllWithFloor": 7.0754131116957115,
+        "medianDrawHit": 0.27749746817129634,
+        "n": 144,
+        "retained": 0.5093270760995371
+      },
+      "test_color": {
+        "cells": 674304,
+        "drawCoverage": 0.2879324458997722,
+        "drawNllWithFloor": 8.856952749857172,
+        "floatCoverage": 0.47539537063401666,
+        "floatNllRetained": 2.2803411080243627,
+        "floatNllWithFloor": 7.504522631015427,
+        "medianDrawHit": 0.23956850322703113,
+        "n": 439,
+        "retained": 0.47539537063401666
+      },
+      "test_combo": {
+        "cells": 884736,
+        "drawCoverage": 0.3074080855758099,
+        "drawNllWithFloor": 8.596531325645055,
+        "floatCoverage": 0.4885717321325229,
+        "floatNllRetained": 2.120358448103602,
+        "floatNllWithFloor": 7.295397117484157,
+        "medianDrawHit": 0.26506664134837976,
+        "n": 576,
+        "retained": 0.4885717321325229
+      },
+      "test_design": {
+        "cells": 3317760,
+        "drawCoverage": 0.2893931447723766,
+        "drawNllWithFloor": 8.843897974778013,
+        "floatCoverage": 0.4744345582561733,
+        "floatNllRetained": 2.253480428039611,
+        "floatNllWithFloor": 7.501333684033974,
+        "medianDrawHit": 0.2378598813657409,
+        "n": 2160,
+        "retained": 0.4744345582561733
+      }
+    },
+    "weakMasked": {
+      "all": {
+        "cells": 5097984,
+        "drawCoverage": 0.2936290109972879,
+        "drawNllWithFloor": 8.784410308726395,
+        "floatCoverage": 0.47852896360600466,
+        "floatNllRetained": 2.2290531461861876,
+        "floatNllWithFloor": 7.448835588836156,
+        "medianDrawHit": 0.24465259208345935,
+        "n": 3319,
+        "retained": 0.47852896360600466
+      },
+      "test_both": {
+        "cells": 221184,
+        "drawCoverage": 0.32291214554398134,
+        "drawNllWithFloor": 8.414096922081795,
+        "floatCoverage": 0.5093270760995371,
+        "floatNllRetained": 2.1020642700372636,
+        "floatNllWithFloor": 7.0764591785242335,
+        "medianDrawHit": 0.2775426793981482,
+        "n": 144,
+        "retained": 0.5093270760995371
+      },
+      "test_color": {
+        "cells": 674304,
+        "drawCoverage": 0.2878642274107819,
+        "drawNllWithFloor": 8.856078667291797,
+        "floatCoverage": 0.47539537063401666,
+        "floatNllRetained": 2.282745835126709,
+        "floatNllWithFloor": 7.50566420045168,
+        "medianDrawHit": 0.23923037680334092,
+        "n": 439,
+        "retained": 0.47539537063401666
+      },
+      "test_combo": {
+        "cells": 884736,
+        "drawCoverage": 0.30734365957754645,
+        "drawNllWithFloor": 8.596623737329962,
+        "floatCoverage": 0.4885717321325229,
+        "floatNllRetained": 2.122605245322419,
+        "floatNllWithFloor": 7.296492843211253,
+        "medianDrawHit": 0.26483380353009245,
+        "n": 576,
+        "retained": 0.4885717321325229
+      },
+      "test_design": {
+        "cells": 3317760,
+        "drawCoverage": 0.2891912012924384,
+        "drawNllWithFloor": 8.844608356592566,
+        "floatCoverage": 0.4744345582561733,
+        "floatNllRetained": 2.256439014619898,
+        "floatNllWithFloor": 7.502735525903578,
+        "medianDrawHit": 0.23818027826003044,
+        "n": 2160,
+        "retained": 0.4744345582561733
+      }
+    },
+    "weakMode": {
+      "all": {
+        "cells": 5097984,
+        "drawCoverage": 0.241931124146329,
+        "drawNllWithFloor": 9.273452825474603,
+        "floatCoverage": 0.241931124146329,
+        "floatNllWithFloor": 9.273452825474603,
+        "medianDrawHit": 0.241931124146329,
+        "n": 3319,
+        "retained": 0.47852896360600466
+      },
+      "test_both": {
+        "cells": 221184,
+        "drawCoverage": 0.2747441044560185,
+        "drawNllWithFloor": 8.872486613812114,
+        "floatCoverage": 0.2747441044560185,
+        "floatNllWithFloor": 8.872486613812114,
+        "medianDrawHit": 0.2747441044560185,
+        "n": 144,
+        "retained": 0.5093270760995371
+      },
+      "test_color": {
+        "cells": 674304,
+        "drawCoverage": 0.23525145928246033,
+        "drawNllWithFloor": 9.355076618569948,
+        "floatCoverage": 0.23525145928246033,
+        "floatNllWithFloor": 9.355076618569948,
+        "medianDrawHit": 0.23525145928246033,
+        "n": 439,
+        "retained": 0.47539537063401666
+      },
+      "test_combo": {
+        "cells": 884736,
+        "drawCoverage": 0.2628162525318285,
+        "drawNllWithFloor": 9.018241908033321,
+        "floatCoverage": 0.2628162525318285,
+        "floatNllWithFloor": 9.018241908033321,
+        "medianDrawHit": 0.2628162525318285,
+        "n": 576,
+        "retained": 0.4885717321325229
+      },
+      "test_design": {
+        "cells": 3317760,
+        "drawCoverage": 0.2355318045910496,
+        "drawNllWithFloor": 9.351650870732332,
+        "floatCoverage": 0.2355318045910496,
+        "floatNllWithFloor": 9.351650870732332,
+        "medianDrawHit": 0.2355318045910496,
+        "n": 2160,
+        "retained": 0.4744345582561733
+      }
+    }
+  },
+  "paired": {
+    "cpu32-cpu32at8": {
+      "drawNllWithFloor": {
+        "clusterBootstrap95": [
+          -0.007324837919001639,
+          -0.006257199363123201
+        ],
+        "groups": 48,
+        "groupsBetter": 48,
+        "groupsWorse": 0,
+        "mean": -0.006778715565969494
+      },
+      "floatNllWithFloor": {
+        "clusterBootstrap95": [
+          -0.0030169452973012674,
+          -0.0027442017970820682
+        ],
+        "groups": 48,
+        "groupsBetter": 48,
+        "groupsWorse": 0,
+        "mean": -0.002879448453637732
+      }
+    },
+    "cpu32-cpu8": {
+      "drawNllWithFloor": {
+        "clusterBootstrap95": [
+          -0.007984941349966405,
+          -0.005726988372664152
+        ],
+        "groups": 48,
+        "groupsBetter": 47,
+        "groupsWorse": 1,
+        "mean": -0.0068897779119529694
+      },
+      "floatNllWithFloor": {
+        "clusterBootstrap95": [
+          -0.0034255336831161983,
+          -0.0030684815526580626
+        ],
+        "groups": 48,
+        "groupsBetter": 48,
+        "groupsWorse": 0,
+        "mean": -0.0032461200226057943
+      }
+    },
+    "cpu32-cpu8at32": {
+      "drawNllWithFloor": {
+        "clusterBootstrap95": [
+          -0.002077687441647574,
+          0.00050791371564882
+        ],
+        "groups": 48,
+        "groupsBetter": 29,
+        "groupsWorse": 19,
+        "mean": -0.0007959859904169596
+      },
+      "floatNllWithFloor": {
+        "clusterBootstrap95": [
+          -0.0006625355427130119,
+          -0.00026303376303061333
+        ],
+        "groups": 48,
+        "groupsBetter": 39,
+        "groupsWorse": 9,
+        "mean": -0.00045122743328244655
+      }
+    },
+    "cpu8-full": {
+      "drawNllWithFloor": {
+        "clusterBootstrap95": [
+          -0.005223570502843525,
+          -0.0030944764870532563
+        ],
+        "groups": 48,
+        "groupsBetter": 40,
+        "groupsWorse": 8,
+        "mean": -0.00420437135459311
+      },
+      "floatNllWithFloor": {
+        "clusterBootstrap95": [
+          -0.0018069504626728535,
+          -0.0014047621598808875
+        ],
+        "groups": 48,
+        "groupsBetter": 48,
+        "groupsWorse": 0,
+        "mean": -0.0016124245035524347
+      }
+    },
+    "cpu8at32-cpu8": {
+      "drawNllWithFloor": {
+        "clusterBootstrap95": [
+          -0.006634358195537564,
+          -0.005475302277297036
+        ],
+        "groups": 48,
+        "groupsBetter": 48,
+        "groupsWorse": 0,
+        "mean": -0.006093791921536009
+      },
+      "floatNllWithFloor": {
+        "clusterBootstrap95": [
+          -0.0029397621985790823,
+          -0.0026551399349644587
+        ],
+        "groups": 48,
+        "groupsBetter": 48,
+        "groupsWorse": 0,
+        "mean": -0.0027948925893233473
+      }
+    },
+    "full-independent": {
+      "drawNllWithFloor": {
+        "clusterBootstrap95": [
+          -0.06998763289465235,
+          -0.06337661653801314
+        ],
+        "groups": 48,
+        "groupsBetter": 48,
+        "groupsWorse": 0,
+        "mean": -0.06660432794841585
+      },
+      "floatNllWithFloor": {
+        "clusterBootstrap95": [
+          -0.028975026807357366,
+          -0.027127730513126894
+        ],
+        "groups": 48,
+        "groupsBetter": 48,
+        "groupsWorse": 0,
+        "mean": -0.027988944686523912
+      }
+    },
+    "full-masked": {
+      "drawNllWithFloor": {
+        "clusterBootstrap95": [
+          -0.07351675744300568,
+          -0.0675320179011659
+        ],
+        "groups": 48,
+        "groupsBetter": 48,
+        "groupsWorse": 0,
+        "mean": -0.07035884775912804
+      },
+      "floatNllWithFloor": {
+        "clusterBootstrap95": [
+          -0.03048686525935733,
+          -0.028675551341349984
+        ],
+        "groups": 48,
+        "groupsBetter": 48,
+        "groupsWorse": 0,
+        "mean": -0.029531178707070227
+      }
+    },
+    "masked-independent": {
+      "drawNllWithFloor": {
+        "clusterBootstrap95": [
+          0.002542385784992305,
+          0.005211407997731273
+        ],
+        "groups": 48,
+        "groupsBetter": 9,
+        "groupsWorse": 39,
+        "mean": 0.0037545198107121823
+      },
+      "floatNllWithFloor": {
+        "clusterBootstrap95": [
+          0.0014225915296209044,
+          0.0016526336327720896
+        ],
+        "groups": 48,
+        "groupsBetter": 0,
+        "groupsWorse": 48,
+        "mean": 0.0015422340205463196
+      }
+    },
+    "weakFull-full": {
+      "drawNllWithFloor": {
+        "clusterBootstrap95": [
+          -0.061719152638324754,
+          -0.021374790768099727
+        ],
+        "groups": 48,
+        "groupsBetter": 37,
+        "groupsWorse": 11,
+        "mean": -0.04229278620864125
+      },
+      "floatNllWithFloor": {
+        "clusterBootstrap95": [
+          -0.1410944213246129,
+          -0.08452719382275302
+        ],
+        "groups": 48,
+        "groupsBetter": 40,
+        "groupsWorse": 8,
+        "mean": -0.11468739373666019
+      }
+    },
+    "weakFull-weakIndependent": {
+      "drawNllWithFloor": {
+        "clusterBootstrap95": [
+          -0.1854391846668767,
+          -0.17304236563827588
+        ],
+        "groups": 48,
+        "groupsBetter": 48,
+        "groupsWorse": 0,
+        "mean": -0.1790895801148029
+      },
+      "floatNllWithFloor": {
+        "clusterBootstrap95": [
+          -0.06700583242963962,
+          -0.0638394335750906
+        ],
+        "groups": 48,
+        "groupsBetter": 48,
+        "groupsWorse": 0,
+        "mean": -0.06550105341736162
+      }
+    },
+    "weakFull-weakMasked": {
+      "drawNllWithFloor": {
+        "clusterBootstrap95": [
+          -0.18606800905071366,
+          -0.17318300639022835
+        ],
+        "groups": 48,
+        "groupsBetter": 48,
+        "groupsWorse": 0,
+        "mean": -0.17942765146017717
+      },
+      "floatNllWithFloor": {
+        "clusterBootstrap95": [
+          -0.06836060265439356,
+          -0.06512514019378013
+        ],
+        "groups": 48,
+        "groupsBetter": 48,
+        "groupsWorse": 0,
+        "mean": -0.06679990821186281
+      }
+    }
+  }
+}

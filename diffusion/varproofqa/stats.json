@@ -1,0 +1,2948 @@
+{
+  "varbeasts": {
+    "average": {
+      "classification": {
+        "accuracy": 100.0,
+        "classBalanced": 100.0,
+        "classes": 12.333333,
+        "uniform": 14.236111
+      },
+      "crossedSpread": {
+        "fixedHeader": 6.618555,
+        "fixedTape": 35.609084
+      },
+      "paired": {
+        "fixedMaskedMode": {
+          "latent": 14.981418,
+          "mixed": 5.272931,
+          "opaque": 2.403481,
+          "pixels": 4.65978,
+          "rgb8MAE": 2.237987,
+          "strongCells": 1.09592,
+          "world": 5.476012
+        },
+        "fixedMode": {
+          "latent": 14.952257,
+          "mixed": 5.3051,
+          "opaque": 2.395395,
+          "pixels": 4.651472,
+          "rgb8MAE": 2.242644,
+          "strongCells": 1.112196,
+          "world": 5.464328
+        },
+        "greedy": {
+          "latent": 13.432482,
+          "mixed": 4.785226,
+          "opaque": 1.96585,
+          "pixels": 4.322433,
+          "rgb8MAE": 1.994761,
+          "strongCells": 0.854492,
+          "world": 5.235836
+        },
+        "hist": {
+          "latent": 6.413439,
+          "mixed": 2.407089,
+          "opaque": 1.190238,
+          "pixels": 2.091005,
+          "rgb8MAE": 1.120568,
+          "strongCells": 0.404188,
+          "world": 2.363075
+        },
+        "naturalMaskedMode": {
+          "latent": 15.726047,
+          "pixels": 5.041462,
+          "rgb8MAE": 2.369488,
+          "strongCells": 1.017253
+        },
+        "naturalMode": {
+          "latent": 15.717231,
+          "pixels": 5.035485,
+          "rgb8MAE": 2.374641,
+          "strongCells": 1.030816
+        },
+        "naturalNoNeighbor": {
+          "latent": 6.414795,
+          "pixels": 2.148861,
+          "rgb8MAE": 1.110509,
+          "strongCells": 0.358073
+        },
+        "naturalPrior": {
+          "latent": 6.748454,
+          "pixels": 2.297507,
+          "rgb8MAE": 1.183733,
+          "strongCells": 0.420464
+        },
+        "noNeighbor": {
+          "latent": 6.09063,
+          "mixed": 2.337089,
+          "opaque": 1.155336,
+          "pixels": 1.960415,
+          "rgb8MAE": 1.043986,
+          "strongCells": 0.363498,
+          "world": 2.185148
+        },
+        "rollOnly": {
+          "latent": 6.898329,
+          "mixed": 2.806275,
+          "opaque": 1.236144,
+          "pixels": 2.258428,
+          "rgb8MAE": 1.156409,
+          "strongCells": 0.442166,
+          "world": 2.558918
+        },
+        "timingOnly": {
+          "latent": 16.392687,
+          "mixed": 6.069667,
+          "opaque": 2.395907,
+          "pixels": 5.323622,
+          "rgb8MAE": 2.246346,
+          "strongCells": 0.895182,
+          "world": 6.419932
+        }
+      },
+      "scope": {
+        "uniqueActor": 7.166667,
+        "uniqueBackground": 2.0,
+        "uniqueConditions": 12.333333,
+        "variableConditionalSites": 89.963108,
+        "variableSampledSites": 36.783854
+      },
+      "spread": {
+        "fixed": {
+          "largestMax": 3.833333,
+          "largestMean": 1.373611,
+          "latent": 19.043421,
+          "medianCells": 3.5,
+          "mixed": 6.894876,
+          "opaque": 2.977867,
+          "pixels": 6.060768,
+          "rgb8MAE": 2.510873,
+          "strongCells": 0.956308,
+          "unique": 16.0,
+          "world": 7.176632
+        },
+        "greedy": {
+          "latent": 4.67457,
+          "mixed": 1.708926,
+          "opaque": 1.062549,
+          "pixels": 1.217663,
+          "rgb8MAE": 0.786667,
+          "strongCells": 0.460431,
+          "unique": 16.0,
+          "world": 1.164933
+        },
+        "headerOnly": {
+          "largestMax": 170.5,
+          "largestMean": 90.223611,
+          "latent": 48.215603,
+          "medianCells": 100.916667,
+          "pixels": 35.584299,
+          "rgb8MAE": 18.382118,
+          "strongCells": 28.619068,
+          "unique": 12.333333
+        },
+        "hist": {
+          "latent": 17.809245,
+          "mixed": 6.401805,
+          "opaque": 2.70552,
+          "pixels": 5.761221,
+          "rgb8MAE": 2.404048,
+          "strongCells": 0.899161,
+          "unique": 16.0,
+          "world": 6.897612
+        },
+        "natural": {
+          "largestMax": 172.0,
+          "largestMean": 90.922222,
+          "latent": 55.910645,
+          "medianCells": 104.083333,
+          "pixels": 38.259464,
+          "rgb8MAE": 19.333498,
+          "strongCells": 29.201751,
+          "unique": 16.0
+        },
+        "noNeighbor": {
+          "latent": 17.859881,
+          "mixed": 6.402077,
+          "opaque": 2.717792,
+          "pixels": 5.722295,
+          "rgb8MAE": 2.393149,
+          "strongCells": 0.89265,
+          "unique": 16.0,
+          "world": 6.82624
+        },
+        "rollOnly": {
+          "latent": 17.525861,
+          "mixed": 6.341645,
+          "opaque": 2.613174,
+          "pixels": 5.720497,
+          "rgb8MAE": 2.405817,
+          "strongCells": 0.924479,
+          "unique": 16.0,
+          "world": 6.906588
+        },
+        "timingOnly": {
+          "latent": 7.198803,
+          "mixed": 2.596665,
+          "opaque": 1.413983,
+          "pixels": 2.351266,
+          "rgb8MAE": 1.182704,
+          "strongCells": 0.398944,
+          "unique": 16.0,
+          "world": 2.690155
+        }
+      },
+      "variance": {
+        "labels": {
+          "header": 81.178748,
+          "interaction": 10.269948,
+          "residualAfterHeader": 18.821252,
+          "tape": 8.551304,
+          "total": 0.361288
+        },
+        "rgb8": {
+          "header": 96.536734,
+          "interaction": 1.860097,
+          "residualAfterHeader": 3.463266,
+          "tape": 1.603169,
+          "total": 599.894122
+        }
+      }
+    },
+    "prompts": [
+      {
+        "classification": {
+          "accuracy": 100.0,
+          "classBalanced": 100.0,
+          "classes": 12,
+          "uniform": 8.333333
+        },
+        "crossedSpread": {
+          "fixedHeader": 2.853868,
+          "fixedTape": 42.201345
+        },
+        "paired": {
+          "fixedMaskedMode": {
+            "latent": 11.291504,
+            "mixed": 5.480831,
+            "opaque": 1.388656,
+            "pixels": 2.078756,
+            "rgb8MAE": 1.235612,
+            "strongCells": 0.146484,
+            "world": 1.238622
+          },
+          "fixedMode": {
+            "latent": 11.246745,
+            "mixed": 5.459354,
+            "opaque": 1.388656,
+            "pixels": 2.068075,
+            "rgb8MAE": 1.228812,
+            "strongCells": 0.130208,
+            "world": 1.226975
+          },
+          "greedy": {
+            "latent": 9.395345,
+            "mixed": 4.946574,
+            "opaque": 1.09752,
+            "pixels": 1.832835,
+            "rgb8MAE": 1.094188,
+            "strongCells": 0.113932,
+            "world": 1.108264
+          },
+          "hist": {
+            "latent": 5.114746,
+            "mixed": 2.550473,
+            "opaque": 0.675478,
+            "pixels": 0.944773,
+            "rgb8MAE": 0.630782,
+            "strongCells": 0.065104,
+            "world": 0.524118
+          },
+          "naturalMaskedMode": {
+            "latent": 11.791992,
+            "pixels": 2.092489,
+            "rgb8MAE": 1.200577,
+            "strongCells": 0.048828
+          },
+          "naturalMode": {
+            "latent": 11.714681,
+            "pixels": 2.0696,
+            "rgb8MAE": 1.188677,
+            "strongCells": 0.048828
+          },
+          "naturalNoNeighbor": {
+            "latent": 5.476888,
+            "pixels": 0.976054,
+            "rgb8MAE": 0.607092,
+            "strongCells": 0.032552
+          },
+          "naturalPrior": {
+            "latent": 5.582682,
+            "pixels": 1.00708,
+            "rgb8MAE": 0.624838,
+            "strongCells": 0.032552
+          },
+          "noNeighbor": {
+            "latent": 5.021159,
+            "mixed": 2.519598,
+            "opaque": 0.650343,
+            "pixels": 0.925446,
+            "rgb8MAE": 0.621783,
+            "strongCells": 0.065104,
+            "world": 0.511127
+          },
+          "rollOnly": {
+            "latent": 5.737305,
+            "mixed": 2.804177,
+            "opaque": 0.796959,
+            "pixels": 1.07193,
+            "rgb8MAE": 0.697151,
+            "strongCells": 0.032552,
+            "world": 0.611471
+          },
+          "timingOnly": {
+            "latent": 12.145996,
+            "mixed": 6.240604,
+            "opaque": 1.492334,
+            "pixels": 2.364858,
+            "rgb8MAE": 1.340485,
+            "strongCells": 0.065104,
+            "world": 1.444685
+          }
+        },
+        "prompt": "a pelican riding a bicycle in a rainbow valley",
+        "scope": {
+          "uniqueActor": 6,
+          "uniqueBackground": 2,
+          "uniqueConditions": 12,
+          "variableConditionalSites": 89.127604,
+          "variableSampledSites": 35.15625
+        },
+        "spread": {
+          "fixed": {
+            "largestMax": 1,
+            "largestMean": 0.408333,
+            "latent": 14.700521,
+            "medianCells": 0.0,
+            "mixed": 7.400308,
+            "opaque": 1.801832,
+            "pixels": 2.830946,
+            "rgb8MAE": 1.602347,
+            "strongCells": 0.128038,
+            "unique": 16,
+            "world": 1.746285
+          },
+          "greedy": {
+            "latent": 5.030924,
+            "mixed": 1.544781,
+            "opaque": 0.700402,
+            "pixels": 0.731337,
+            "rgb8MAE": 0.503444,
+            "strongCells": 0.032552,
+            "unique": 16,
+            "world": 0.47311
+          },
+          "headerOnly": {
+            "largestMax": 251,
+            "largestMean": 129.333333,
+            "latent": 54.490017,
+            "medianCells": 126.0,
+            "pixels": 42.167833,
+            "rgb8MAE": 22.640787,
+            "strongCells": 37.725694,
+            "unique": 12
+          },
+          "hist": {
+            "latent": 13.43316,
+            "mixed": 6.81701,
+            "opaque": 1.605228,
+            "pixels": 2.556695,
+            "rgb8MAE": 1.469454,
+            "strongCells": 0.164931,
+            "unique": 16,
+            "world": 1.541953
+          },
+          "natural": {
+            "largestMax": 252,
+            "largestMean": 133.591667,
+            "latent": 59.91645,
+            "medianCells": 127.0,
+            "pixels": 43.183763,
+            "rgb8MAE": 23.144503,
+            "strongCells": 37.916667,
+            "unique": 16
+          },
+          "noNeighbor": {
+            "latent": 13.606771,
+            "mixed": 6.814863,
+            "opaque": 1.620308,
+            "pixels": 2.573242,
+            "rgb8MAE": 1.499128,
+            "strongCells": 0.164931,
+            "unique": 16,
+            "world": 1.565367
+          },
+          "rollOnly": {
+            "latent": 13.046332,
+            "mixed": 6.687965,
+            "opaque": 1.529965,
+            "pixels": 2.544149,
+            "rgb8MAE": 1.437119,
+            "strongCells": 0.099826,
+            "unique": 16,
+            "world": 1.595112
+          },
+          "timingOnly": {
+            "latent": 6.225586,
+            "mixed": 2.716029,
+            "opaque": 1.005502,
+            "pixels": 1.123386,
+            "rgb8MAE": 0.733095,
+            "strongCells": 0.0,
+            "unique": 16,
+            "world": 0.642321
+          }
+        },
+        "variance": {
+          "labels": {
+            "header": 93.4135,
+            "interaction": 3.983838,
+            "residualAfterHeader": 6.5865,
+            "tape": 2.602662,
+            "total": 0.40621
+          },
+          "rgb8": {
+            "header": 99.226004,
+            "interaction": 0.493108,
+            "residualAfterHeader": 0.773996,
+            "tape": 0.280888,
+            "total": 783.691542
+          }
+        }
+      },
+      {
+        "classification": {
+          "accuracy": 100.0,
+          "classBalanced": 100.0,
+          "classes": 16,
+          "uniform": 6.25
+        },
+        "crossedSpread": {
+          "fixedHeader": 6.882275,
+          "fixedTape": 44.180107
+        },
+        "paired": {
+          "fixedMaskedMode": {
+            "latent": 17.390951,
+            "mixed": 5.295139,
+            "opaque": 2.29093,
+            "pixels": 5.168915,
+            "rgb8MAE": 2.036575,
+            "strongCells": 0.439453,
+            "world": 7.593394
+          },
+          "fixedMode": {
+            "latent": 17.415365,
+            "mixed": 5.295139,
+            "opaque": 2.276189,
+            "pixels": 5.181122,
+            "rgb8MAE": 2.047545,
+            "strongCells": 0.439453,
+            "world": 7.631045
+          },
+          "greedy": {
+            "latent": 15.755208,
+            "mixed": 4.820261,
+            "opaque": 1.732017,
+            "pixels": 4.888916,
+            "rgb8MAE": 1.87467,
+            "strongCells": 0.390625,
+            "world": 7.59078
+          },
+          "hist": {
+            "latent": 6.933594,
+            "mixed": 2.481618,
+            "opaque": 1.311296,
+            "pixels": 2.154541,
+            "rgb8MAE": 0.978324,
+            "strongCells": 0.195312,
+            "world": 2.805493
+          },
+          "naturalMaskedMode": {
+            "latent": 17.313639,
+            "pixels": 5.295563,
+            "rgb8MAE": 2.034815,
+            "strongCells": 0.260417
+          },
+          "naturalMode": {
+            "latent": 17.43571,
+            "pixels": 5.330658,
+            "rgb8MAE": 2.056441,
+            "strongCells": 0.276693
+          },
+          "naturalNoNeighbor": {
+            "latent": 6.380208,
+            "pixels": 2.020264,
+            "rgb8MAE": 0.90028,
+            "strongCells": 0.211589
+          },
+          "naturalPrior": {
+            "latent": 6.819661,
+            "pixels": 2.181244,
+            "rgb8MAE": 0.938187,
+            "strongCells": 0.179036
+          },
+          "noNeighbor": {
+            "latent": 6.424967,
+            "mixed": 2.244179,
+            "opaque": 1.204427,
+            "pixels": 1.987966,
+            "rgb8MAE": 0.901089,
+            "strongCells": 0.211589,
+            "world": 2.602598
+          },
+          "rollOnly": {
+            "latent": 7.096354,
+            "mixed": 2.415237,
+            "opaque": 1.217325,
+            "pixels": 2.318573,
+            "rgb8MAE": 1.018315,
+            "strongCells": 0.260417,
+            "world": 3.236383
+          },
+          "timingOnly": {
+            "latent": 19.144694,
+            "mixed": 6.058517,
+            "opaque": 2.018229,
+            "pixels": 5.91507,
+            "rgb8MAE": 2.075267,
+            "strongCells": 0.455729,
+            "world": 9.203481
+          }
+        },
+        "prompt": "a robot riding a motorcycle in the mountains",
+        "scope": {
+          "uniqueActor": 10,
+          "uniqueBackground": 2,
+          "uniqueConditions": 16,
+          "variableConditionalSites": 96.744792,
+          "variableSampledSites": 40.559896
+        },
+        "spread": {
+          "fixed": {
+            "largestMax": 4,
+            "largestMean": 1.408333,
+            "latent": 21.898872,
+            "medianCells": 2.0,
+            "mixed": 6.985975,
+            "opaque": 2.699817,
+            "pixels": 6.722955,
+            "rgb8MAE": 2.374076,
+            "strongCells": 0.577257,
+            "unique": 16,
+            "world": 10.094405
+          },
+          "greedy": {
+            "latent": 4.26161,
+            "mixed": 1.495779,
+            "opaque": 0.999574,
+            "pixels": 1.068387,
+            "rgb8MAE": 0.619188,
+            "strongCells": 0.297309,
+            "unique": 16,
+            "world": 1.039436
+          },
+          "headerOnly": {
+            "largestMax": 169,
+            "largestMean": 118.875,
+            "latent": 60.719401,
+            "medianCells": 127.5,
+            "pixels": 44.134589,
+            "rgb8MAE": 20.421011,
+            "strongCells": 33.671875,
+            "unique": 16
+          },
+          "hist": {
+            "latent": 21.308594,
+            "mixed": 6.650327,
+            "opaque": 2.514413,
+            "pixels": 6.41805,
+            "rgb8MAE": 2.247107,
+            "strongCells": 0.377604,
+            "unique": 16,
+            "world": 9.694054
+          },
+          "natural": {
+            "largestMax": 169,
+            "largestMean": 118.5,
+            "latent": 67.354601,
+            "medianCells": 130.5,
+            "pixels": 46.562432,
+            "rgb8MAE": 21.129358,
+            "strongCells": 34.0625,
+            "unique": 16
+          },
+          "noNeighbor": {
+            "latent": 21.236979,
+            "mixed": 6.655773,
+            "opaque": 2.540291,
+            "pixels": 6.396484,
+            "rgb8MAE": 2.246159,
+            "strongCells": 0.392795,
+            "unique": 16,
+            "world": 9.626562
+          },
+          "rollOnly": {
+            "latent": 20.646159,
+            "mixed": 6.732026,
+            "opaque": 2.199538,
+            "pixels": 6.421339,
+            "rgb8MAE": 2.306798,
+            "strongCells": 0.581597,
+            "unique": 16,
+            "world": 9.95217
+          },
+          "timingOnly": {
+            "latent": 7.414822,
+            "mixed": 2.26988,
+            "opaque": 1.277843,
+            "pixels": 2.477044,
+            "rgb8MAE": 1.037016,
+            "strongCells": 0.31684,
+            "unique": 16,
+            "world": 3.540481
+          }
+        },
+        "variance": {
+          "labels": {
+            "header": 85.318012,
+            "interaction": 8.931599,
+            "residualAfterHeader": 14.681988,
+            "tape": 5.750389,
+            "total": 0.439459
+          },
+          "rgb8": {
+            "header": 97.549335,
+            "interaction": 1.403425,
+            "residualAfterHeader": 2.450665,
+            "tape": 1.04724,
+            "total": 585.455214
+          }
+        }
+      },
+      {
+        "classification": {
+          "accuracy": 100.0,
+          "classBalanced": 100.0,
+          "classes": 16,
+          "uniform": 6.25
+        },
+        "crossedSpread": {
+          "fixedHeader": 12.03082,
+          "fixedTape": 38.02348
+        },
+        "paired": {
+          "fixedMaskedMode": {
+            "latent": 26.647949,
+            "mixed": 6.209463,
+            "opaque": 4.92849,
+            "pixels": 9.4251,
+            "rgb8MAE": 4.614033,
+            "strongCells": 3.173828,
+            "world": 11.095057
+          },
+          "fixedMode": {
+            "latent": 26.680501,
+            "mixed": 6.202093,
+            "opaque": 4.92849,
+            "pixels": 9.41213,
+            "rgb8MAE": 4.588397,
+            "strongCells": 3.190104,
+            "world": 11.077994
+          },
+          "greedy": {
+            "latent": 25.012207,
+            "mixed": 5.671433,
+            "opaque": 4.164567,
+            "pixels": 9.002686,
+            "rgb8MAE": 4.332018,
+            "strongCells": 2.669271,
+            "world": 10.774135
+          },
+          "hist": {
+            "latent": 10.595703,
+            "mixed": 2.942585,
+            "opaque": 2.244519,
+            "pixels": 3.970337,
+            "rgb8MAE": 2.178157,
+            "strongCells": 0.602214,
+            "world": 4.570603
+          },
+          "naturalMaskedMode": {
+            "latent": 26.009115,
+            "pixels": 9.367371,
+            "rgb8MAE": 4.574741,
+            "strongCells": 2.522786
+          },
+          "naturalMode": {
+            "latent": 26.098633,
+            "pixels": 9.355672,
+            "rgb8MAE": 4.563266,
+            "strongCells": 2.539062
+          },
+          "naturalNoNeighbor": {
+            "latent": 9.757487,
+            "pixels": 3.622182,
+            "rgb8MAE": 2.016964,
+            "strongCells": 0.488281
+          },
+          "naturalPrior": {
+            "latent": 10.359701,
+            "pixels": 3.913116,
+            "rgb8MAE": 2.136892,
+            "strongCells": 0.602214
+          },
+          "noNeighbor": {
+            "latent": 10.005697,
+            "mixed": 2.902049,
+            "opaque": 2.231918,
+            "pixels": 3.760274,
+            "rgb8MAE": 2.064435,
+            "strongCells": 0.569661,
+            "world": 4.281628
+          },
+          "rollOnly": {
+            "latent": 11.250814,
+            "mixed": 3.3977,
+            "opaque": 2.384703,
+            "pixels": 4.22465,
+            "rgb8MAE": 2.223337,
+            "strongCells": 0.69987,
+            "world": 4.811658
+          },
+          "timingOnly": {
+            "latent": 29.671224,
+            "mixed": 7.062574,
+            "opaque": 4.870212,
+            "pixels": 10.918935,
+            "rgb8MAE": 4.664152,
+            "strongCells": 2.750651,
+            "world": 13.072868
+          }
+        },
+        "prompt": "a fox fishing beside a city canal at dawn",
+        "scope": {
+          "uniqueActor": 10,
+          "uniqueBackground": 2,
+          "uniqueConditions": 16,
+          "variableConditionalSites": 95.638021,
+          "variableSampledSites": 57.682292
+        },
+        "spread": {
+          "fixed": {
+            "largestMax": 7,
+            "largestMean": 2.216667,
+            "latent": 33.391927,
+            "medianCells": 8.0,
+            "mixed": 8.03066,
+            "opaque": 5.93036,
+            "pixels": 12.162069,
+            "rgb8MAE": 4.939063,
+            "strongCells": 2.211372,
+            "unique": 16,
+            "world": 14.412368
+          },
+          "greedy": {
+            "latent": 7.436523,
+            "mixed": 1.962952,
+            "opaque": 2.050151,
+            "pixels": 2.309604,
+            "rgb8MAE": 1.45081,
+            "strongCells": 0.616319,
+            "unique": 16,
+            "world": 2.437703
+          },
+          "headerOnly": {
+            "largestMax": 204,
+            "largestMean": 104.008333,
+            "latent": 53.12934,
+            "medianCells": 116.0,
+            "pixels": 37.737223,
+            "rgb8MAE": 20.184792,
+            "strongCells": 33.231337,
+            "unique": 16
+          },
+          "hist": {
+            "latent": 31.636285,
+            "mixed": 7.070558,
+            "opaque": 5.61828,
+            "pixels": 11.70261,
+            "rgb8MAE": 4.831765,
+            "strongCells": 2.248264,
+            "unique": 16,
+            "world": 14.017581
+          },
+          "natural": {
+            "largestMax": 204,
+            "largestMean": 103.633333,
+            "latent": 64.739041,
+            "medianCells": 122.0,
+            "pixels": 42.737393,
+            "rgb8MAE": 21.773764,
+            "strongCells": 33.841146,
+            "unique": 16
+          },
+          "noNeighbor": {
+            "latent": 31.599392,
+            "mixed": 7.086281,
+            "opaque": 5.643481,
+            "pixels": 11.522488,
+            "rgb8MAE": 4.783201,
+            "strongCells": 2.280816,
+            "unique": 16,
+            "world": 13.751549
+          },
+          "rollOnly": {
+            "latent": 31.305881,
+            "mixed": 7.156053,
+            "opaque": 5.368574,
+            "pixels": 11.650696,
+            "rgb8MAE": 4.814254,
+            "strongCells": 2.18533,
+            "unique": 16,
+            "world": 13.984181
+          },
+          "timingOnly": {
+            "latent": 12.527669,
+            "mixed": 3.182734,
+            "opaque": 2.846102,
+            "pixels": 4.620192,
+            "rgb8MAE": 2.402212,
+            "strongCells": 0.677083,
+            "unique": 16,
+            "world": 5.312306
+          }
+        },
+        "variance": {
+          "labels": {
+            "header": 72.1408,
+            "interaction": 15.908374,
+            "residualAfterHeader": 27.8592,
+            "tape": 11.950826,
+            "total": 0.404853
+          },
+          "rgb8": {
+            "header": 93.479189,
+            "interaction": 3.636823,
+            "residualAfterHeader": 6.520811,
+            "tape": 2.883988,
+            "total": 626.489422
+          }
+        }
+      },
+      {
+        "classification": {
+          "accuracy": 100.0,
+          "classBalanced": 100.0,
+          "classes": 16,
+          "uniform": 6.25
+        },
+        "crossedSpread": {
+          "fixedHeader": 8.1588,
+          "fixedTape": 28.924224
+        },
+        "paired": {
+          "fixedMaskedMode": {
+            "latent": 17.997233,
+            "mixed": 5.006068,
+            "opaque": 3.575834,
+            "pixels": 6.429799,
+            "rgb8MAE": 2.833528,
+            "strongCells": 1.204427,
+            "world": 8.277695
+          },
+          "fixedMode": {
+            "latent": 17.899577,
+            "mixed": 5.032615,
+            "opaque": 3.542058,
+            "pixels": 6.393433,
+            "rgb8MAE": 2.879688,
+            "strongCells": 1.302083,
+            "world": 8.232606
+          },
+          "greedy": {
+            "latent": 16.145833,
+            "mixed": 4.516839,
+            "opaque": 2.859199,
+            "pixels": 5.891673,
+            "rgb8MAE": 2.513825,
+            "strongCells": 1.057943,
+            "world": 7.83938
+          },
+          "hist": {
+            "latent": 8.410645,
+            "mixed": 2.093447,
+            "opaque": 1.845189,
+            "pixels": 3.121948,
+            "rgb8MAE": 1.410882,
+            "strongCells": 0.472005,
+            "world": 3.993393
+          },
+          "naturalMaskedMode": {
+            "latent": 17.602539,
+            "pixels": 6.277212,
+            "rgb8MAE": 2.817715,
+            "strongCells": 1.269531
+          },
+          "naturalMode": {
+            "latent": 17.582194,
+            "pixels": 6.268565,
+            "rgb8MAE": 2.85614,
+            "strongCells": 1.318359
+          },
+          "naturalNoNeighbor": {
+            "latent": 7.539876,
+            "pixels": 2.825928,
+            "rgb8MAE": 1.286763,
+            "strongCells": 0.406901
+          },
+          "naturalPrior": {
+            "latent": 7.967122,
+            "pixels": 3.024801,
+            "rgb8MAE": 1.347218,
+            "strongCells": 0.406901
+          },
+          "noNeighbor": {
+            "latent": 7.897949,
+            "mixed": 2.051729,
+            "opaque": 1.803336,
+            "pixels": 2.847799,
+            "rgb8MAE": 1.322278,
+            "strongCells": 0.472005,
+            "world": 3.555511
+          },
+          "rollOnly": {
+            "latent": 9.138997,
+            "mixed": 3.14017,
+            "opaque": 1.960468,
+            "pixels": 3.340149,
+            "rgb8MAE": 1.481285,
+            "strongCells": 0.61849,
+            "world": 4.17765
+          },
+          "timingOnly": {
+            "latent": 19.380697,
+            "mixed": 6.037621,
+            "opaque": 3.45615,
+            "pixels": 7.09788,
+            "rgb8MAE": 2.757298,
+            "strongCells": 0.94401,
+            "world": 9.369364
+          }
+        },
+        "prompt": "an owl driving a car in a city",
+        "scope": {
+          "uniqueActor": 10,
+          "uniqueBackground": 2,
+          "uniqueConditions": 16,
+          "variableConditionalSites": 87.434896,
+          "variableSampledSites": 41.601562
+        },
+        "spread": {
+          "fixed": {
+            "largestMax": 5,
+            "largestMean": 1.841667,
+            "latent": 22.678494,
+            "medianCells": 5.0,
+            "mixed": 6.749595,
+            "opaque": 4.412007,
+            "pixels": 8.144497,
+            "rgb8MAE": 3.094831,
+            "strongCells": 1.295573,
+            "unique": 16,
+            "world": 10.507827
+          },
+          "greedy": {
+            "latent": 5.610352,
+            "mixed": 1.77235,
+            "opaque": 1.791784,
+            "pixels": 1.744283,
+            "rgb8MAE": 0.996804,
+            "strongCells": 0.553385,
+            "unique": 16,
+            "world": 1.713027
+          },
+          "headerOnly": {
+            "largestMax": 160,
+            "largestMean": 80.708333,
+            "latent": 41.574436,
+            "medianCells": 82.0,
+            "pixels": 29.106208,
+            "rgb8MAE": 15.369593,
+            "strongCells": 24.53125,
+            "unique": 16
+          },
+          "hist": {
+            "latent": 21.011285,
+            "mixed": 6.484628,
+            "opaque": 3.982613,
+            "pixels": 7.835286,
+            "rgb8MAE": 2.935924,
+            "strongCells": 1.048177,
+            "unique": 16,
+            "world": 10.264521
+          },
+          "natural": {
+            "largestMax": 165,
+            "largestMean": 79.716667,
+            "latent": 52.316081,
+            "medianCells": 87.0,
+            "pixels": 32.890998,
+            "rgb8MAE": 16.812492,
+            "strongCells": 25.407986,
+            "unique": 16
+          },
+          "noNeighbor": {
+            "latent": 21.161024,
+            "mixed": 6.488673,
+            "opaque": 4.017466,
+            "pixels": 7.745904,
+            "rgb8MAE": 2.928729,
+            "strongCells": 1.059028,
+            "unique": 16,
+            "world": 10.091102
+          },
+          "rollOnly": {
+            "latent": 20.677626,
+            "mixed": 6.404227,
+            "opaque": 3.842321,
+            "pixels": 7.595723,
+            "rgb8MAE": 2.912103,
+            "strongCells": 1.178385,
+            "unique": 16,
+            "world": 9.948148
+          },
+          "timingOnly": {
+            "latent": 8.633898,
+            "mixed": 2.279531,
+            "opaque": 1.888119,
+            "pixels": 3.195597,
+            "rgb8MAE": 1.387782,
+            "strongCells": 0.392795,
+            "unique": 16,
+            "world": 4.072327
+          }
+        },
+        "variance": {
+          "labels": {
+            "header": 75.421691,
+            "interaction": 11.712261,
+            "residualAfterHeader": 24.578309,
+            "tape": 12.866048,
+            "total": 0.311204
+          },
+          "rgb8": {
+            "header": 95.316342,
+            "interaction": 2.076425,
+            "residualAfterHeader": 4.683658,
+            "tape": 2.607233,
+            "total": 489.693351
+          }
+        }
+      },
+      {
+        "classification": {
+          "accuracy": 100.0,
+          "classBalanced": 100.0,
+          "classes": 12,
+          "uniform": 8.333333
+        },
+        "crossedSpread": {
+          "fixedHeader": 2.933858,
+          "fixedTape": 42.599341
+        },
+        "paired": {
+          "fixedMaskedMode": {
+            "latent": 8.793132,
+            "mixed": 6.568545,
+            "opaque": 0.741506,
+            "pixels": 1.8514,
+            "rgb8MAE": 0.896474,
+            "strongCells": 0.130208,
+            "world": 1.450348
+          },
+          "fixedMode": {
+            "latent": 8.711751,
+            "mixed": 6.763858,
+            "opaque": 0.741506,
+            "pixels": 1.853434,
+            "rgb8MAE": 0.902913,
+            "strongCells": 0.130208,
+            "world": 1.421356
+          },
+          "greedy": {
+            "latent": 7.23877,
+            "mixed": 6.105841,
+            "opaque": 0.638172,
+            "pixels": 1.61616,
+            "rgb8MAE": 0.794987,
+            "strongCells": 0.08138,
+            "world": 1.208115
+          },
+          "hist": {
+            "latent": 4.333496,
+            "mixed": 3.366815,
+            "opaque": 0.424691,
+            "pixels": 1.000722,
+            "rgb8MAE": 0.51779,
+            "strongCells": 0.113932,
+            "world": 0.806046
+          },
+          "naturalMaskedMode": {
+            "latent": 9.643555,
+            "pixels": 2.148946,
+            "rgb8MAE": 1.09149,
+            "strongCells": 0.146484
+          },
+          "naturalMode": {
+            "latent": 9.505208,
+            "pixels": 2.139028,
+            "rgb8MAE": 1.094841,
+            "strongCells": 0.146484
+          },
+          "naturalNoNeighbor": {
+            "latent": 4.504395,
+            "pixels": 1.138814,
+            "rgb8MAE": 0.603574,
+            "strongCells": 0.08138
+          },
+          "naturalPrior": {
+            "latent": 4.654948,
+            "pixels": 1.17391,
+            "rgb8MAE": 0.616028,
+            "strongCells": 0.08138
+          },
+          "noNeighbor": {
+            "latent": 4.23584,
+            "mixed": 3.290086,
+            "opaque": 0.415607,
+            "pixels": 0.988515,
+            "rgb8MAE": 0.51432,
+            "strongCells": 0.113932,
+            "world": 0.803375
+          },
+          "rollOnly": {
+            "latent": 4.80957,
+            "mixed": 3.806269,
+            "opaque": 0.458757,
+            "pixels": 1.137797,
+            "rgb8MAE": 0.562597,
+            "strongCells": 0.16276,
+            "world": 0.928116
+          },
+          "timingOnly": {
+            "latent": 9.065755,
+            "mixed": 7.66369,
+            "opaque": 0.81191,
+            "pixels": 2.115122,
+            "rgb8MAE": 1.041501,
+            "strongCells": 0.16276,
+            "world": 1.642609
+          }
+        },
+        "prompt": "a raccoon running in a forest",
+        "scope": {
+          "uniqueActor": 6,
+          "uniqueBackground": 2,
+          "uniqueConditions": 12,
+          "variableConditionalSites": 91.276042,
+          "variableSampledSites": 25.585938
+        },
+        "spread": {
+          "fixed": {
+            "largestMax": 1,
+            "largestMean": 0.55,
+            "latent": 11.395399,
+            "medianCells": 1.0,
+            "mixed": 8.58755,
+            "opaque": 1.091479,
+            "pixels": 2.533196,
+            "rgb8MAE": 1.17493,
+            "strongCells": 0.169271,
+            "unique": 16,
+            "world": 2.024231
+          },
+          "greedy": {
+            "latent": 3.785807,
+            "mixed": 2.306548,
+            "opaque": 0.318405,
+            "pixels": 0.746494,
+            "rgb8MAE": 0.404171,
+            "strongCells": 0.269097,
+            "unique": 16,
+            "world": 0.634359
+          },
+          "headerOnly": {
+            "largestMax": 161,
+            "largestMean": 69.416667,
+            "latent": 58.286675,
+            "medianCells": 91.0,
+            "pixels": 42.562086,
+            "rgb8MAE": 18.398849,
+            "strongCells": 26.148003,
+            "unique": 12
+          },
+          "hist": {
+            "latent": 9.424913,
+            "mixed": 7.998512,
+            "opaque": 0.818798,
+            "pixels": 2.096354,
+            "rgb8MAE": 1.031493,
+            "strongCells": 0.138889,
+            "unique": 16,
+            "world": 1.55721
+          },
+          "natural": {
+            "largestMax": 160,
+            "largestMean": 69.858333,
+            "latent": 62.089301,
+            "medianCells": 90.5,
+            "pixels": 43.410814,
+            "rgb8MAE": 18.696705,
+            "strongCells": 26.453993,
+            "unique": 16
+          },
+          "noNeighbor": {
+            "latent": 9.455295,
+            "mixed": 7.97123,
+            "opaque": 0.833333,
+            "pixels": 2.09866,
+            "rgb8MAE": 1.034794,
+            "strongCells": 0.14974,
+            "unique": 16,
+            "world": 1.560262
+          },
+          "rollOnly": {
+            "latent": 9.824761,
+            "mixed": 7.721664,
+            "opaque": 0.983224,
+            "pixels": 2.232123,
+            "rgb8MAE": 1.064918,
+            "strongCells": 0.147569,
+            "unique": 16,
+            "world": 1.751048
+          },
+          "timingOnly": {
+            "latent": 5.016276,
+            "mixed": 4.102803,
+            "opaque": 0.469658,
+            "pixels": 1.226298,
+            "rgb8MAE": 0.651938,
+            "strongCells": 0.182292,
+            "unique": 16,
+            "world": 1.008555
+          }
+        },
+        "variance": {
+          "labels": {
+            "header": 93.262917,
+            "interaction": 4.558885,
+            "residualAfterHeader": 6.737083,
+            "tape": 2.178198,
+            "total": 0.408262
+          },
+          "rgb8": {
+            "header": 98.709399,
+            "interaction": 0.967895,
+            "residualAfterHeader": 1.290601,
+            "tape": 0.322706,
+            "total": 542.776304
+          }
+        }
+      },
+      {
+        "classification": {
+          "accuracy": 100.0,
+          "classBalanced": 100.0,
+          "classes": 2,
+          "uniform": 50.0
+        },
+        "crossedSpread": {
+          "fixedHeader": 6.851705,
+          "fixedTape": 17.726008
+        },
+        "paired": {
+          "fixedMaskedMode": {
+            "latent": 7.767741,
+            "mixed": 3.077541,
+            "opaque": 1.49547,
+            "pixels": 3.00471,
+            "rgb8MAE": 1.811696,
+            "strongCells": 1.48112,
+            "world": 3.200955
+          },
+          "fixedMode": {
+            "latent": 7.759603,
+            "mixed": 3.077541,
+            "opaque": 1.49547,
+            "pixels": 3.000641,
+            "rgb8MAE": 1.808512,
+            "strongCells": 1.48112,
+            "world": 3.195995
+          },
+          "greedy": {
+            "latent": 7.047526,
+            "mixed": 2.650409,
+            "opaque": 1.303624,
+            "pixels": 2.702332,
+            "rgb8MAE": 1.35888,
+            "strongCells": 0.813802,
+            "world": 2.894345
+          },
+          "hist": {
+            "latent": 3.092448,
+            "mixed": 1.007593,
+            "opaque": 0.640255,
+            "pixels": 1.353709,
+            "rgb8MAE": 1.007475,
+            "strongCells": 0.976562,
+            "world": 1.478795
+          },
+          "naturalMaskedMode": {
+            "latent": 11.995443,
+            "pixels": 5.06719,
+            "rgb8MAE": 2.497588,
+            "strongCells": 1.855469
+          },
+          "naturalMode": {
+            "latent": 11.96696,
+            "pixels": 5.049388,
+            "rgb8MAE": 2.488484,
+            "strongCells": 1.855469
+          },
+          "naturalNoNeighbor": {
+            "latent": 4.829915,
+            "pixels": 2.309926,
+            "rgb8MAE": 1.248383,
+            "strongCells": 0.927734
+          },
+          "naturalPrior": {
+            "latent": 5.106608,
+            "pixels": 2.484894,
+            "rgb8MAE": 1.439238,
+            "strongCells": 1.220703
+          },
+          "noNeighbor": {
+            "latent": 2.958171,
+            "mixed": 1.014895,
+            "opaque": 0.626387,
+            "pixels": 1.252492,
+            "rgb8MAE": 0.840013,
+            "strongCells": 0.748698,
+            "world": 1.356647
+          },
+          "rollOnly": {
+            "latent": 3.356934,
+            "mixed": 1.274095,
+            "opaque": 0.59865,
+            "pixels": 1.457469,
+            "rgb8MAE": 0.95577,
+            "strongCells": 0.878906,
+            "world": 1.588232
+          },
+          "timingOnly": {
+            "latent": 8.947754,
+            "mixed": 3.354994,
+            "opaque": 1.726609,
+            "pixels": 3.529867,
+            "rgb8MAE": 1.599372,
+            "strongCells": 0.992839,
+            "world": 3.786582
+          }
+        },
+        "prompt": "a spaceship approaching a planet",
+        "scope": {
+          "uniqueActor": 1,
+          "uniqueBackground": 2,
+          "uniqueConditions": 2,
+          "variableConditionalSites": 79.557292,
+          "variableSampledSites": 20.117188
+        },
+        "spread": {
+          "fixed": {
+            "largestMax": 5,
+            "largestMean": 1.816667,
+            "latent": 10.195312,
+            "medianCells": 5.0,
+            "mixed": 3.615167,
+            "opaque": 1.931706,
+            "pixels": 3.970947,
+            "rgb8MAE": 1.879992,
+            "strongCells": 1.356337,
+            "unique": 16,
+            "world": 4.274678
+          },
+          "greedy": {
+            "latent": 1.922201,
+            "mixed": 1.171145,
+            "opaque": 0.514978,
+            "pixels": 0.705872,
+            "rgb8MAE": 0.745588,
+            "strongCells": 0.993924,
+            "unique": 16,
+            "world": 0.691964
+          },
+          "headerOnly": {
+            "largestMax": 78,
+            "largestMean": 39.0,
+            "latent": 21.09375,
+            "medianCells": 63.0,
+            "pixels": 17.797852,
+            "rgb8MAE": 13.277677,
+            "strongCells": 16.40625,
+            "unique": 2
+          },
+          "hist": {
+            "latent": 10.041233,
+            "mixed": 3.389798,
+            "opaque": 1.693787,
+            "pixels": 3.958333,
+            "rgb8MAE": 1.908546,
+            "strongCells": 1.417101,
+            "unique": 16,
+            "world": 4.310351
+          },
+          "natural": {
+            "largestMax": 82,
+            "largestMean": 40.233333,
+            "latent": 29.048394,
+            "medianCells": 67.5,
+            "pixels": 20.771383,
+            "rgb8MAE": 14.444164,
+            "strongCells": 17.528212,
+            "unique": 16
+          },
+          "noNeighbor": {
+            "latent": 10.099826,
+            "mixed": 3.395639,
+            "opaque": 1.651874,
+            "pixels": 3.996989,
+            "rgb8MAE": 1.866883,
+            "strongCells": 1.308594,
+            "unique": 16,
+            "world": 4.362599
+          },
+          "rollOnly": {
+            "latent": 9.654405,
+            "mixed": 3.347936,
+            "opaque": 1.755424,
+            "pixels": 3.878954,
+            "rgb8MAE": 1.899713,
+            "strongCells": 1.354167,
+            "unique": 16,
+            "world": 4.208871
+          },
+          "timingOnly": {
+            "latent": 3.374566,
+            "mixed": 1.029011,
+            "opaque": 0.996672,
+            "pixels": 1.465081,
+            "rgb8MAE": 0.884183,
+            "strongCells": 0.824653,
+            "unique": 16,
+            "world": 1.564939
+          }
+        },
+        "variance": {
+          "labels": {
+            "header": 67.515567,
+            "interaction": 16.524731,
+            "residualAfterHeader": 32.484433,
+            "tape": 15.959702,
+            "total": 0.19774
+          },
+          "rgb8": {
+            "header": 94.940137,
+            "interaction": 2.582905,
+            "residualAfterHeader": 5.059863,
+            "tape": 2.476958,
+            "total": 571.2589
+          }
+        }
+      }
+    ]
+  },
+  "varstudent": {
+    "average": {
+      "classification": {
+        "accuracy": 100.0,
+        "classBalanced": 100.0,
+        "classes": 12.333333,
+        "uniform": 14.236111
+      },
+      "crossedSpread": {
+        "fixedHeader": 6.526099,
+        "fixedTape": 35.538552
+      },
+      "paired": {
+        "fixedMaskedMode": {
+          "latent": 14.898682,
+          "mixed": 5.107329,
+          "opaque": 2.497246,
+          "pixels": 4.623328,
+          "rgb8MAE": 2.216154,
+          "strongCells": 1.041667,
+          "world": 5.433645
+        },
+        "fixedMode": {
+          "latent": 14.895969,
+          "mixed": 5.074747,
+          "opaque": 2.495954,
+          "pixels": 4.613029,
+          "rgb8MAE": 2.217648,
+          "strongCells": 1.057943,
+          "world": 5.428675
+        },
+        "greedy": {
+          "latent": 13.448758,
+          "mixed": 4.652844,
+          "opaque": 2.046691,
+          "pixels": 4.265722,
+          "rgb8MAE": 1.937177,
+          "strongCells": 0.775825,
+          "world": 5.15769
+        },
+        "hist": {
+          "latent": 6.454129,
+          "mixed": 2.50602,
+          "opaque": 1.310804,
+          "pixels": 2.163272,
+          "rgb8MAE": 1.11188,
+          "strongCells": 0.401476,
+          "world": 2.420505
+        },
+        "naturalMaskedMode": {
+          "latent": 15.625678,
+          "pixels": 4.976357,
+          "rgb8MAE": 2.319825,
+          "strongCells": 0.998264
+        },
+        "naturalMode": {
+          "latent": 15.65077,
+          "pixels": 4.974153,
+          "rgb8MAE": 2.316079,
+          "strongCells": 0.998264
+        },
+        "naturalNoNeighbor": {
+          "latent": 6.26492,
+          "pixels": 2.108256,
+          "rgb8MAE": 1.080152,
+          "strongCells": 0.368924
+        },
+        "naturalPrior": {
+          "latent": 6.665717,
+          "pixels": 2.288183,
+          "rgb8MAE": 1.154885,
+          "strongCells": 0.401476
+        },
+        "noNeighbor": {
+          "latent": 6.091309,
+          "mixed": 2.418797,
+          "opaque": 1.22883,
+          "pixels": 2.012931,
+          "rgb8MAE": 1.056211,
+          "strongCells": 0.404188,
+          "world": 2.22721
+        },
+        "rollOnly": {
+          "latent": 6.833225,
+          "mixed": 2.725926,
+          "opaque": 1.347759,
+          "pixels": 2.269109,
+          "rgb8MAE": 1.136475,
+          "strongCells": 0.472005,
+          "world": 2.537398
+        },
+        "timingOnly": {
+          "latent": 16.578505,
+          "mixed": 5.911214,
+          "opaque": 2.508878,
+          "pixels": 5.316798,
+          "rgb8MAE": 2.20386,
+          "strongCells": 0.849067,
+          "world": 6.400174
+        }
+      },
+      "scope": {
+        "uniqueActor": 7.166667,
+        "uniqueBackground": 2.0,
+        "uniqueConditions": 12.333333,
+        "variableConditionalSites": 89.963108,
+        "variableSampledSites": 37.554253
+      },
+      "spread": {
+        "fixed": {
+          "largestMax": 3.5,
+          "largestMean": 1.375,
+          "latent": 19.080223,
+          "medianCells": 3.5,
+          "mixed": 6.632602,
+          "opaque": 3.163202,
+          "pixels": 6.003424,
+          "rgb8MAE": 2.467212,
+          "strongCells": 0.920139,
+          "unique": 16.0,
+          "world": 7.099537
+        },
+        "greedy": {
+          "latent": 4.753237,
+          "mixed": 1.739294,
+          "opaque": 1.09937,
+          "pixels": 1.361395,
+          "rgb8MAE": 0.833372,
+          "strongCells": 0.480324,
+          "unique": 16.0,
+          "world": 1.364201
+        },
+        "headerOnly": {
+          "largestMax": 167.0,
+          "largestMean": 89.225,
+          "latent": 48.150409,
+          "medianCells": 101.666667,
+          "pixels": 35.519534,
+          "rgb8MAE": 18.369471,
+          "strongCells": 28.606047,
+          "unique": 12.333333
+        },
+        "hist": {
+          "latent": 17.855179,
+          "mixed": 6.052738,
+          "opaque": 2.83273,
+          "pixels": 5.70525,
+          "rgb8MAE": 2.355313,
+          "strongCells": 0.934968,
+          "unique": 16.0,
+          "world": 6.819889
+        },
+        "natural": {
+          "largestMax": 172.166667,
+          "largestMean": 90.683333,
+          "latent": 55.914533,
+          "medianCells": 104.333333,
+          "pixels": 38.205289,
+          "rgb8MAE": 19.310225,
+          "strongCells": 29.172815,
+          "unique": 16.0
+        },
+        "noNeighbor": {
+          "latent": 17.849031,
+          "mixed": 6.179372,
+          "opaque": 2.85763,
+          "pixels": 5.672653,
+          "rgb8MAE": 2.340799,
+          "strongCells": 0.928096,
+          "unique": 16.0,
+          "world": 6.740618
+        },
+        "rollOnly": {
+          "latent": 17.641059,
+          "mixed": 6.213596,
+          "opaque": 2.790412,
+          "pixels": 5.669092,
+          "rgb8MAE": 2.329726,
+          "strongCells": 0.843461,
+          "unique": 16.0,
+          "world": 6.809166
+        },
+        "timingOnly": {
+          "latent": 7.038122,
+          "mixed": 2.835152,
+          "opaque": 1.34603,
+          "pixels": 2.345496,
+          "rgb8MAE": 1.182375,
+          "strongCells": 0.428602,
+          "unique": 16.0,
+          "world": 2.616569
+        }
+      },
+      "variance": {
+        "labels": {
+          "header": 81.446665,
+          "interaction": 10.042445,
+          "residualAfterHeader": 18.553335,
+          "tape": 8.51089,
+          "total": 0.360532
+        },
+        "rgb8": {
+          "header": 96.597742,
+          "interaction": 1.819562,
+          "residualAfterHeader": 3.402258,
+          "tape": 1.582696,
+          "total": 599.950045
+        }
+      }
+    },
+    "prompts": [
+      {
+        "classification": {
+          "accuracy": 100.0,
+          "classBalanced": 100.0,
+          "classes": 12,
+          "uniform": 8.333333
+        },
+        "crossedSpread": {
+          "fixedHeader": 2.943876,
+          "fixedTape": 42.201203
+        },
+        "paired": {
+          "fixedMaskedMode": {
+            "latent": 11.621094,
+            "mixed": 4.879457,
+            "opaque": 2.096599,
+            "pixels": 2.152761,
+            "rgb8MAE": 1.250444,
+            "strongCells": 0.146484,
+            "world": 1.266843
+          },
+          "fixedMode": {
+            "latent": 11.625163,
+            "mixed": 4.927781,
+            "opaque": 2.096599,
+            "pixels": 2.159119,
+            "rgb8MAE": 1.248895,
+            "strongCells": 0.146484,
+            "world": 1.261916
+          },
+          "greedy": {
+            "latent": 9.769694,
+            "mixed": 4.455273,
+            "opaque": 1.66932,
+            "pixels": 1.840464,
+            "rgb8MAE": 1.074254,
+            "strongCells": 0.097656,
+            "world": 1.041069
+          },
+          "hist": {
+            "latent": 5.529785,
+            "mixed": 2.447111,
+            "opaque": 1.258797,
+            "pixels": 1.107279,
+            "rgb8MAE": 0.705997,
+            "strongCells": 0.08138,
+            "world": 0.595345
+          },
+          "naturalMaskedMode": {
+            "latent": 12.032064,
+            "pixels": 2.182007,
+            "rgb8MAE": 1.208171,
+            "strongCells": 0.097656
+          },
+          "naturalMode": {
+            "latent": 12.023926,
+            "pixels": 2.179718,
+            "rgb8MAE": 1.206163,
+            "strongCells": 0.097656
+          },
+          "naturalNoNeighbor": {
+            "latent": 5.794271,
+            "pixels": 1.093292,
+            "rgb8MAE": 0.672166,
+            "strongCells": 0.0
+          },
+          "naturalPrior": {
+            "latent": 5.973307,
+            "pixels": 1.155345,
+            "rgb8MAE": 0.702938,
+            "strongCells": 0.0
+          },
+          "noNeighbor": {
+            "latent": 5.423991,
+            "mixed": 2.428318,
+            "opaque": 1.227379,
+            "pixels": 1.087697,
+            "rgb8MAE": 0.704002,
+            "strongCells": 0.08138,
+            "world": 0.580562
+          },
+          "rollOnly": {
+            "latent": 6.225586,
+            "mixed": 2.895457,
+            "opaque": 1.43683,
+            "pixels": 1.2441,
+            "rgb8MAE": 0.772418,
+            "strongCells": 0.048828,
+            "world": 0.610576
+          },
+          "timingOnly": {
+            "latent": 13.346354,
+            "mixed": 6.126503,
+            "opaque": 2.172001,
+            "pixels": 2.571106,
+            "rgb8MAE": 1.440756,
+            "strongCells": 0.211589,
+            "world": 1.555333
+          }
+        },
+        "prompt": "a pelican riding a bicycle in a rainbow valley",
+        "scope": {
+          "uniqueActor": 6,
+          "uniqueBackground": 2,
+          "uniqueConditions": 12,
+          "variableConditionalSites": 89.127604,
+          "variableSampledSites": 38.085938
+        },
+        "spread": {
+          "fixed": {
+            "largestMax": 1,
+            "largestMean": 0.375,
+            "latent": 15.604384,
+            "medianCells": 0.0,
+            "mixed": 6.810209,
+            "opaque": 2.749944,
+            "pixels": 2.949931,
+            "rgb8MAE": 1.609049,
+            "strongCells": 0.132378,
+            "unique": 16,
+            "world": 1.747241
+          },
+          "greedy": {
+            "latent": 5.078125,
+            "mixed": 1.951425,
+            "opaque": 1.175017,
+            "pixels": 0.937907,
+            "rgb8MAE": 0.604899,
+            "strongCells": 0.091146,
+            "unique": 16,
+            "world": 0.498256
+          },
+          "headerOnly": {
+            "largestMax": 229,
+            "largestMean": 124.391667,
+            "latent": 54.348416,
+            "medianCells": 125.5,
+            "pixels": 42.14959,
+            "rgb8MAE": 22.655813,
+            "strongCells": 37.254774,
+            "unique": 12
+          },
+          "hist": {
+            "latent": 13.452691,
+            "mixed": 5.960767,
+            "opaque": 2.109584,
+            "pixels": 2.488471,
+            "rgb8MAE": 1.387413,
+            "strongCells": 0.234375,
+            "unique": 16,
+            "world": 1.491781
+          },
+          "natural": {
+            "largestMax": 248,
+            "largestMean": 131.783333,
+            "latent": 60.31033,
+            "medianCells": 127.5,
+            "pixels": 43.275011,
+            "rgb8MAE": 23.141096,
+            "strongCells": 37.845052,
+            "unique": 16
+          },
+          "noNeighbor": {
+            "latent": 13.704427,
+            "mixed": 6.572165,
+            "opaque": 2.082775,
+            "pixels": 2.608371,
+            "rgb8MAE": 1.437401,
+            "strongCells": 0.253906,
+            "unique": 16,
+            "world": 1.510417
+          },
+          "rollOnly": {
+            "latent": 13.63878,
+            "mixed": 6.294208,
+            "opaque": 2.311634,
+            "pixels": 2.640449,
+            "rgb8MAE": 1.449118,
+            "strongCells": 0.175781,
+            "unique": 16,
+            "world": 1.561783
+          },
+          "timingOnly": {
+            "latent": 6.883681,
+            "mixed": 3.235968,
+            "opaque": 1.495616,
+            "pixels": 1.375393,
+            "rgb8MAE": 0.901153,
+            "strongCells": 0.197483,
+            "unique": 16,
+            "world": 0.703065
+          }
+        },
+        "variance": {
+          "labels": {
+            "header": 93.212301,
+            "interaction": 4.091073,
+            "residualAfterHeader": 6.787699,
+            "tape": 2.696626,
+            "total": 0.406601
+          },
+          "rgb8": {
+            "header": 99.22574,
+            "interaction": 0.498877,
+            "residualAfterHeader": 0.77426,
+            "tape": 0.275384,
+            "total": 782.122782
+          }
+        }
+      },
+      {
+        "classification": {
+          "accuracy": 100.0,
+          "classBalanced": 100.0,
+          "classes": 16,
+          "uniform": 6.25
+        },
+        "crossedSpread": {
+          "fixedHeader": 6.906293,
+          "fixedTape": 44.177288
+        },
+        "paired": {
+          "fixedMaskedMode": {
+            "latent": 17.093913,
+            "mixed": 4.6875,
+            "opaque": 2.22644,
+            "pixels": 5.147552,
+            "rgb8MAE": 2.008151,
+            "strongCells": 0.455729,
+            "world": 7.728832
+          },
+          "fixedMode": {
+            "latent": 17.207845,
+            "mixed": 4.707925,
+            "opaque": 2.211699,
+            "pixels": 5.175527,
+            "rgb8MAE": 2.008803,
+            "strongCells": 0.455729,
+            "world": 7.794721
+          },
+          "greedy": {
+            "latent": 15.576172,
+            "mixed": 4.467933,
+            "opaque": 1.701307,
+            "pixels": 4.848735,
+            "rgb8MAE": 1.790014,
+            "strongCells": 0.276693,
+            "world": 7.606468
+          },
+          "hist": {
+            "latent": 6.799316,
+            "mixed": 2.142055,
+            "opaque": 1.29717,
+            "pixels": 2.051036,
+            "rgb8MAE": 0.930816,
+            "strongCells": 0.195312,
+            "world": 2.674239
+          },
+          "naturalMaskedMode": {
+            "latent": 17.150879,
+            "pixels": 5.348714,
+            "rgb8MAE": 2.032005,
+            "strongCells": 0.276693
+          },
+          "naturalMode": {
+            "latent": 17.277018,
+            "pixels": 5.371602,
+            "rgb8MAE": 2.030291,
+            "strongCells": 0.276693
+          },
+          "naturalNoNeighbor": {
+            "latent": 6.099447,
+            "pixels": 1.932526,
+            "rgb8MAE": 0.824782,
+            "strongCells": 0.130208
+          },
+          "naturalPrior": {
+            "latent": 6.656901,
+            "pixels": 2.148946,
+            "rgb8MAE": 0.920791,
+            "strongCells": 0.179036
+          },
+          "noNeighbor": {
+            "latent": 6.262207,
+            "mixed": 2.055249,
+            "opaque": 1.148536,
+            "pixels": 1.839193,
+            "rgb8MAE": 0.826018,
+            "strongCells": 0.16276,
+            "world": 2.382969
+          },
+          "rollOnly": {
+            "latent": 7.010905,
+            "mixed": 2.438215,
+            "opaque": 1.219168,
+            "pixels": 2.154795,
+            "rgb8MAE": 0.912209,
+            "strongCells": 0.227865,
+            "world": 2.893344
+          },
+          "timingOnly": {
+            "latent": 19.156901,
+            "mixed": 5.670445,
+            "opaque": 2.090089,
+            "pixels": 6.009674,
+            "rgb8MAE": 2.033051,
+            "strongCells": 0.341797,
+            "world": 9.416311
+          }
+        },
+        "prompt": "a robot riding a motorcycle in the mountains",
+        "scope": {
+          "uniqueActor": 10,
+          "uniqueBackground": 2,
+          "uniqueConditions": 16,
+          "variableConditionalSites": 96.744792,
+          "variableSampledSites": 41.471354
+        },
+        "spread": {
+          "fixed": {
+            "largestMax": 3,
+            "largestMean": 1.4,
+            "latent": 21.703016,
+            "medianCells": 2.0,
+            "mixed": 6.308892,
+            "opaque": 2.668288,
+            "pixels": 6.70756,
+            "rgb8MAE": 2.300359,
+            "strongCells": 0.518663,
+            "unique": 16,
+            "world": 10.228274
+          },
+          "greedy": {
+            "latent": 4.164497,
+            "mixed": 1.272808,
+            "opaque": 0.963869,
+            "pixels": 1.015693,
+            "rgb8MAE": 0.584316,
+            "strongCells": 0.347222,
+            "unique": 16,
+            "world": 1.007154
+          },
+          "headerOnly": {
+            "largestMax": 170,
+            "largestMean": 119.341667,
+            "latent": 60.81543,
+            "medianCells": 128.0,
+            "pixels": 44.12635,
+            "rgb8MAE": 20.394327,
+            "strongCells": 33.628472,
+            "unique": 16
+          },
+          "hist": {
+            "latent": 21.193576,
+            "mixed": 6.273148,
+            "opaque": 2.591392,
+            "pixels": 6.353353,
+            "rgb8MAE": 2.20646,
+            "strongCells": 0.384115,
+            "unique": 16,
+            "world": 9.572735
+          },
+          "natural": {
+            "largestMax": 173,
+            "largestMean": 118.841667,
+            "latent": 67.35026,
+            "medianCells": 131.0,
+            "pixels": 46.629571,
+            "rgb8MAE": 21.109898,
+            "strongCells": 34.051649,
+            "unique": 16
+          },
+          "noNeighbor": {
+            "latent": 21.126302,
+            "mixed": 6.28268,
+            "opaque": 2.580909,
+            "pixels": 6.460775,
+            "rgb8MAE": 2.23628,
+            "strongCells": 0.425347,
+            "unique": 16,
+            "world": 9.800591
+          },
+          "rollOnly": {
+            "latent": 20.583767,
+            "mixed": 6.553649,
+            "opaque": 2.279301,
+            "pixels": 6.468879,
+            "rgb8MAE": 2.256476,
+            "strongCells": 0.527344,
+            "unique": 16,
+            "world": 10.018546
+          },
+          "timingOnly": {
+            "latent": 6.990017,
+            "mixed": 2.045207,
+            "opaque": 1.311665,
+            "pixels": 2.169596,
+            "rgb8MAE": 0.985385,
+            "strongCells": 0.292969,
+            "unique": 16,
+            "world": 2.925522
+          }
+        },
+        "variance": {
+          "labels": {
+            "header": 85.278537,
+            "interaction": 8.889825,
+            "residualAfterHeader": 14.721463,
+            "tape": 5.831638,
+            "total": 0.43981
+          },
+          "rgb8": {
+            "header": 97.617965,
+            "interaction": 1.371417,
+            "residualAfterHeader": 2.382035,
+            "tape": 1.010618,
+            "total": 583.936381
+          }
+        }
+      },
+      {
+        "classification": {
+          "accuracy": 100.0,
+          "classBalanced": 100.0,
+          "classes": 16,
+          "uniform": 6.25
+        },
+        "crossedSpread": {
+          "fixedHeader": 11.996051,
+          "fixedTape": 38.05269
+        },
+        "paired": {
+          "fixedMaskedMode": {
+            "latent": 26.525879,
+            "mixed": 5.846477,
+            "opaque": 4.707976,
+            "pixels": 9.334564,
+            "rgb8MAE": 4.515649,
+            "strongCells": 2.799479,
+            "world": 11.088159
+          },
+          "fixedMode": {
+            "latent": 26.444499,
+            "mixed": 5.608785,
+            "opaque": 4.736328,
+            "pixels": 9.270223,
+            "rgb8MAE": 4.54776,
+            "strongCells": 2.913411,
+            "world": 11.036608
+          },
+          "greedy": {
+            "latent": 24.841309,
+            "mixed": 5.26054,
+            "opaque": 3.847971,
+            "pixels": 8.851878,
+            "rgb8MAE": 4.246867,
+            "strongCells": 2.392578,
+            "world": 10.712782
+          },
+          "hist": {
+            "latent": 10.892741,
+            "mixed": 2.771226,
+            "opaque": 2.515436,
+            "pixels": 4.332479,
+            "rgb8MAE": 2.107239,
+            "strongCells": 0.537109,
+            "world": 5.058884
+          },
+          "naturalMaskedMode": {
+            "latent": 25.948079,
+            "pixels": 9.31015,
+            "rgb8MAE": 4.504063,
+            "strongCells": 2.392578
+          },
+          "naturalMode": {
+            "latent": 25.98877,
+            "pixels": 9.285482,
+            "rgb8MAE": 4.516972,
+            "strongCells": 2.457682
+          },
+          "naturalNoNeighbor": {
+            "latent": 9.765625,
+            "pixels": 3.780365,
+            "rgb8MAE": 1.940306,
+            "strongCells": 0.488281
+          },
+          "naturalPrior": {
+            "latent": 10.441081,
+            "pixels": 4.104869,
+            "rgb8MAE": 2.064547,
+            "strongCells": 0.488281
+          },
+          "noNeighbor": {
+            "latent": 10.241699,
+            "mixed": 2.653302,
+            "opaque": 2.408329,
+            "pixels": 4.011536,
+            "rgb8MAE": 1.999937,
+            "strongCells": 0.569661,
+            "world": 4.648655
+          },
+          "rollOnly": {
+            "latent": 11.161296,
+            "mixed": 3.126843,
+            "opaque": 2.316973,
+            "pixels": 4.313405,
+            "rgb8MAE": 2.140079,
+            "strongCells": 0.748698,
+            "world": 5.007333
+          },
+          "timingOnly": {
+            "latent": 29.695638,
+            "mixed": 6.62957,
+            "opaque": 4.583543,
+            "pixels": 10.884857,
+            "rgb8MAE": 4.551595,
+            "strongCells": 2.457682,
+            "world": 13.175607
+          }
+        },
+        "prompt": "a fox fishing beside a city canal at dawn",
+        "scope": {
+          "uniqueActor": 10,
+          "uniqueBackground": 2,
+          "uniqueConditions": 16,
+          "variableConditionalSites": 95.638021,
+          "variableSampledSites": 57.552083
+        },
+        "spread": {
+          "fixed": {
+            "largestMax": 6,
+            "largestMean": 2.216667,
+            "latent": 33.050673,
+            "medianCells": 8.0,
+            "mixed": 7.177182,
+            "opaque": 5.813382,
+            "pixels": 12.001478,
+            "rgb8MAE": 4.847717,
+            "strongCells": 2.167969,
+            "unique": 16,
+            "world": 14.378243
+          },
+          "greedy": {
+            "latent": 7.639431,
+            "mixed": 1.852398,
+            "opaque": 1.962366,
+            "pixels": 2.556424,
+            "rgb8MAE": 1.577062,
+            "strongCells": 0.772569,
+            "unique": 16,
+            "world": 2.832055
+          },
+          "headerOnly": {
+            "largestMax": 196,
+            "largestMean": 101.841667,
+            "latent": 53.249783,
+            "medianCells": 115.5,
+            "pixels": 37.912428,
+            "rgb8MAE": 20.140411,
+            "strongCells": 32.680122,
+            "unique": 16
+          },
+          "hist": {
+            "latent": 31.644965,
+            "mixed": 7.116745,
+            "opaque": 5.434308,
+            "pixels": 11.558702,
+            "rgb8MAE": 4.743755,
+            "strongCells": 2.18316,
+            "unique": 16,
+            "world": 13.845454
+          },
+          "natural": {
+            "largestMax": 202,
+            "largestMean": 105.483333,
+            "latent": 64.903971,
+            "medianCells": 121.5,
+            "pixels": 42.764384,
+            "rgb8MAE": 21.819128,
+            "strongCells": 33.990885,
+            "unique": 16
+          },
+          "noNeighbor": {
+            "latent": 31.462674,
+            "mixed": 7.008648,
+            "opaque": 5.500672,
+            "pixels": 11.219211,
+            "rgb8MAE": 4.589602,
+            "strongCells": 2.000868,
+            "unique": 16,
+            "world": 13.366829
+          },
+          "rollOnly": {
+            "latent": 31.384006,
+            "mixed": 7.032478,
+            "opaque": 5.323841,
+            "pixels": 11.571011,
+            "rgb8MAE": 4.775816,
+            "strongCells": 2.100694,
+            "unique": 16,
+            "world": 13.905088
+          },
+          "timingOnly": {
+            "latent": 11.636827,
+            "mixed": 3.325963,
+            "opaque": 2.399824,
+            "pixels": 4.716797,
+            "rgb8MAE": 2.355412,
+            "strongCells": 0.835503,
+            "unique": 16,
+            "world": 5.524851
+          }
+        },
+        "variance": {
+          "labels": {
+            "header": 72.249884,
+            "interaction": 15.7763,
+            "residualAfterHeader": 27.750116,
+            "tape": 11.973816,
+            "total": 0.40527
+          },
+          "rgb8": {
+            "header": 93.496099,
+            "interaction": 3.652106,
+            "residualAfterHeader": 6.503901,
+            "tape": 2.851795,
+            "total": 629.475892
+          }
+        }
+      },
+      {
+        "classification": {
+          "accuracy": 100.0,
+          "classBalanced": 100.0,
+          "classes": 16,
+          "uniform": 6.25
+        },
+        "crossedSpread": {
+          "fixedHeader": 8.143934,
+          "fixedTape": 28.897769
+        },
+        "paired": {
+          "fixedMaskedMode": {
+            "latent": 17.976888,
+            "mixed": 5.320843,
+            "opaque": 3.750587,
+            "pixels": 6.47405,
+            "rgb8MAE": 2.90312,
+            "strongCells": 1.253255,
+            "world": 8.213964
+          },
+          "fixedMode": {
+            "latent": 17.879232,
+            "mixed": 5.294296,
+            "opaque": 3.731497,
+            "pixels": 6.441752,
+            "rgb8MAE": 2.879764,
+            "strongCells": 1.236979,
+            "world": 8.17321
+          },
+          "greedy": {
+            "latent": 16.194661,
+            "mixed": 5.002275,
+            "opaque": 3.036889,
+            "pixels": 5.94101,
+            "rgb8MAE": 2.47182,
+            "strongCells": 0.86263,
+            "world": 7.763076
+          },
+          "hist": {
+            "latent": 8.736165,
+            "mixed": 2.567506,
+            "opaque": 1.89879,
+            "pixels": 3.320058,
+            "rgb8MAE": 1.445724,
+            "strongCells": 0.406901,
+            "world": 4.245283
+          },
+          "naturalMaskedMode": {
+            "latent": 17.651367,
+            "pixels": 6.306966,
+            "rgb8MAE": 2.830523,
+            "strongCells": 1.302083
+          },
+          "naturalMode": {
+            "latent": 17.622884,
+            "pixels": 6.301117,
+            "rgb8MAE": 2.800545,
+            "strongCells": 1.253255
+          },
+          "naturalNoNeighbor": {
+            "latent": 7.389323,
+            "pixels": 2.775065,
+            "rgb8MAE": 1.237758,
+            "strongCells": 0.260417
+          },
+          "naturalPrior": {
+            "latent": 7.918294,
+            "pixels": 3.034719,
+            "rgb8MAE": 1.311929,
+            "strongCells": 0.325521
+          },
+          "noNeighbor": {
+            "latent": 8.117676,
+            "mixed": 2.415807,
+            "opaque": 1.779106,
+            "pixels": 3.038025,
+            "rgb8MAE": 1.345139,
+            "strongCells": 0.390625,
+            "world": 3.85249
+          },
+          "rollOnly": {
+            "latent": 9.204102,
+            "mixed": 2.722998,
+            "opaque": 1.934769,
+            "pixels": 3.52122,
+            "rgb8MAE": 1.477509,
+            "strongCells": 0.537109,
+            "world": 4.549199
+          },
+          "timingOnly": {
+            "latent": 19.32373,
+            "mixed": 6.238623,
+            "opaque": 3.575834,
+            "pixels": 7.053884,
+            "rgb8MAE": 2.691742,
+            "strongCells": 0.797526,
+            "world": 9.200714
+          }
+        },
+        "prompt": "an owl driving a car in a city",
+        "scope": {
+          "uniqueActor": 10,
+          "uniqueBackground": 2,
+          "uniqueConditions": 16,
+          "variableConditionalSites": 87.434896,
+          "variableSampledSites": 41.927083
+        },
+        "spread": {
+          "fixed": {
+            "largestMax": 4,
+            "largestMean": 1.708333,
+            "latent": 22.753364,
+            "medianCells": 4.0,
+            "mixed": 7.272957,
+            "opaque": 4.523418,
+            "pixels": 8.177931,
+            "rgb8MAE": 3.103893,
+            "strongCells": 1.08941,
+            "unique": 16,
+            "world": 10.439211
+          },
+          "greedy": {
+            "latent": 6.291233,
+            "mixed": 1.349616,
+            "opaque": 1.766819,
+            "pixels": 2.236837,
+            "rgb8MAE": 1.080836,
+            "strongCells": 0.518663,
+            "unique": 16,
+            "world": 2.615786
+          },
+          "headerOnly": {
+            "largestMax": 162,
+            "largestMean": 78.808333,
+            "latent": 41.612956,
+            "medianCells": 83.5,
+            "pixels": 29.034424,
+            "rgb8MAE": 15.4274,
+            "strongCells": 24.976128,
+            "unique": 16
+          },
+          "hist": {
+            "latent": 21.102431,
+            "mixed": 5.889968,
+            "opaque": 4.19917,
+            "pixels": 7.837863,
+            "rgb8MAE": 2.973428,
+            "strongCells": 1.106771,
+            "unique": 16,
+            "world": 10.209027
+          },
+          "natural": {
+            "largestMax": 168,
+            "largestMean": 77.516667,
+            "latent": 52.356771,
+            "medianCells": 85.5,
+            "pixels": 32.920295,
+            "rgb8MAE": 16.788078,
+            "strongCells": 25.117188,
+            "unique": 16
+          },
+          "noNeighbor": {
+            "latent": 21.193576,
+            "mixed": 5.978964,
+            "opaque": 4.256736,
+            "pixels": 7.722168,
+            "rgb8MAE": 2.91494,
+            "strongCells": 1.09809,
+            "unique": 16,
+            "world": 9.967629
+          },
+          "rollOnly": {
+            "latent": 20.622287,
+            "mixed": 6.73746,
+            "opaque": 3.807566,
+            "pixels": 7.533264,
+            "rgb8MAE": 2.85782,
+            "strongCells": 1.009115,
+            "unique": 16,
+            "world": 9.824096
+          },
+          "timingOnly": {
+            "latent": 9.456923,
+            "mixed": 2.711873,
+            "opaque": 1.996006,
+            "pixels": 3.527764,
+            "rgb8MAE": 1.526992,
+            "strongCells": 0.329861,
+            "unique": 16,
+            "world": 4.525469
+          }
+        },
+        "variance": {
+          "labels": {
+            "header": 75.462953,
+            "interaction": 11.603808,
+            "residualAfterHeader": 24.537047,
+            "tape": 12.933239,
+            "total": 0.31116
+          },
+          "rgb8": {
+            "header": 95.523077,
+            "interaction": 2.00906,
+            "residualAfterHeader": 4.476923,
+            "tape": 2.467863,
+            "total": 490.358063
+          }
+        }
+      },
+      {
+        "classification": {
+          "accuracy": 100.0,
+          "classBalanced": 100.0,
+          "classes": 12,
+          "uniform": 8.333333
+        },
+        "crossedSpread": {
+          "fixedHeader": 2.50142,
+          "fixedTape": 42.17826
+        },
+        "paired": {
+          "fixedMaskedMode": {
+            "latent": 8.874512,
+            "mixed": 6.682478,
+            "opaque": 0.895939,
+            "pixels": 1.797994,
+            "rgb8MAE": 0.849908,
+            "strongCells": 0.146484,
+            "world": 1.299667
+          },
+          "fixedMode": {
+            "latent": 8.886719,
+            "mixed": 6.682478,
+            "opaque": 0.893668,
+            "pixels": 1.798503,
+            "rgb8MAE": 0.85072,
+            "strongCells": 0.146484,
+            "world": 1.301193
+          },
+          "greedy": {
+            "latent": 7.572428,
+            "mixed": 5.733817,
+            "opaque": 0.788063,
+            "pixels": 1.550293,
+            "rgb8MAE": 0.711785,
+            "strongCells": 0.16276,
+            "world": 1.119995
+          },
+          "hist": {
+            "latent": 3.898112,
+            "mixed": 3.783017,
+            "opaque": 0.383812,
+            "pixels": 0.840251,
+            "rgb8MAE": 0.467667,
+            "strongCells": 0.097656,
+            "world": 0.510788
+          },
+          "naturalMaskedMode": {
+            "latent": 9.517415,
+            "pixels": 1.878866,
+            "rgb8MAE": 0.906731,
+            "strongCells": 0.097656
+          },
+          "naturalMode": {
+            "latent": 9.529622,
+            "pixels": 1.881663,
+            "rgb8MAE": 0.908986,
+            "strongCells": 0.097656
+          },
+          "naturalNoNeighbor": {
+            "latent": 4.052734,
+            "pixels": 0.831858,
+            "rgb8MAE": 0.462802,
+            "strongCells": 0.097656
+          },
+          "naturalPrior": {
+            "latent": 4.219564,
+            "pixels": 0.864156,
+            "rgb8MAE": 0.479549,
+            "strongCells": 0.08138
+          },
+          "noNeighbor": {
+            "latent": 3.731283,
+            "mixed": 3.67141,
+            "opaque": 0.354288,
+            "pixels": 0.815328,
+            "rgb8MAE": 0.456657,
+            "strongCells": 0.097656,
+            "world": 0.501633
+          },
+          "rollOnly": {
+            "latent": 4.215495,
+            "mixed": 3.9016,
+            "opaque": 0.455351,
+            "pixels": 0.922648,
+            "rgb8MAE": 0.497039,
+            "strongCells": 0.130208,
+            "world": 0.590897
+          },
+          "timingOnly": {
+            "latent": 9.346517,
+            "mixed": 7.480004,
+            "opaque": 0.960665,
+            "pixels": 1.954905,
+            "rgb8MAE": 0.887671,
+            "strongCells": 0.195312,
+            "world": 1.382446
+          }
+        },
+        "prompt": "a raccoon running in a forest",
+        "scope": {
+          "uniqueActor": 6,
+          "uniqueBackground": 2,
+          "uniqueConditions": 12,
+          "variableConditionalSites": 91.276042,
+          "variableSampledSites": 26.757812
+        },
+        "spread": {
+          "fixed": {
+            "largestMax": 2,
+            "largestMean": 0.525,
+            "latent": 11.520725,
+            "medianCells": 1.0,
+            "mixed": 8.619482,
+            "opaque": 1.192315,
+            "pixels": 2.347751,
+            "rgb8MAE": 1.04403,
+            "strongCells": 0.171441,
+            "unique": 16,
+            "world": 1.70695
+          },
+          "greedy": {
+            "latent": 3.611111,
+            "mixed": 2.429005,
+            "opaque": 0.274195,
+            "pixels": 0.657756,
+            "rgb8MAE": 0.365058,
+            "strongCells": 0.084635,
+            "unique": 16,
+            "world": 0.496012
+          },
+          "headerOnly": {
+            "largestMax": 167,
+            "largestMean": 71.966667,
+            "latent": 57.977431,
+            "medianCells": 94.5,
+            "pixels": 42.196248,
+            "rgb8MAE": 18.274599,
+            "strongCells": 26.690538,
+            "unique": 12
+          },
+          "hist": {
+            "latent": 9.99566,
+            "mixed": 7.672371,
+            "opaque": 0.878149,
+            "pixels": 2.051866,
+            "rgb8MAE": 0.929273,
+            "strongCells": 0.301649,
+            "unique": 16,
+            "world": 1.524048
+          },
+          "natural": {
+            "largestMax": 159,
+            "largestMean": 70.35,
+            "latent": 61.829427,
+            "medianCells": 93.0,
+            "pixels": 42.913174,
+            "rgb8MAE": 18.532768,
+            "strongCells": 26.540799,
+            "unique": 16
+          },
+          "noNeighbor": {
+            "latent": 10.043403,
+            "mixed": 7.986111,
+            "opaque": 0.884205,
+            "pixels": 2.074788,
+            "rgb8MAE": 0.941364,
+            "strongCells": 0.292969,
+            "unique": 16,
+            "world": 1.504924
+          },
+          "rollOnly": {
+            "latent": 10.311957,
+            "mixed": 7.520771,
+            "opaque": 1.046512,
+            "pixels": 2.103238,
+            "rgb8MAE": 0.927989,
+            "strongCells": 0.16276,
+            "unique": 16,
+            "world": 1.569417
+          },
+          "timingOnly": {
+            "latent": 4.17372,
+            "mixed": 4.262773,
+            "opaque": 0.461028,
+            "pixels": 0.953064,
+            "rgb8MAE": 0.521138,
+            "strongCells": 0.106337,
+            "unique": 16,
+            "world": 0.575358
+          }
+        },
+        "variance": {
+          "labels": {
+            "header": 94.185208,
+            "interaction": 3.862227,
+            "residualAfterHeader": 5.814792,
+            "tape": 1.952564,
+            "total": 0.403296
+          },
+          "rgb8": {
+            "header": 99.109881,
+            "interaction": 0.656977,
+            "residualAfterHeader": 0.890119,
+            "tape": 0.233141,
+            "total": 540.893547
+          }
+        }
+      },
+      {
+        "classification": {
+          "accuracy": 100.0,
+          "classBalanced": 100.0,
+          "classes": 2,
+          "uniform": 50.0
+        },
+        "crossedSpread": {
+          "fixedHeader": 6.665022,
+          "fixedTape": 17.724101
+        },
+        "paired": {
+          "fixedMaskedMode": {
+            "latent": 7.299805,
+            "mixed": 3.22722,
+            "opaque": 1.305936,
+            "pixels": 2.833049,
+            "rgb8MAE": 1.769654,
+            "strongCells": 1.448568,
+            "world": 3.004402
+          },
+          "fixedMode": {
+            "latent": 7.332357,
+            "mixed": 3.22722,
+            "opaque": 1.305936,
+            "pixels": 2.833049,
+            "rgb8MAE": 1.769948,
+            "strongCells": 1.448568,
+            "world": 3.004402
+          },
+          "greedy": {
+            "latent": 6.738281,
+            "mixed": 2.997225,
+            "opaque": 1.236594,
+            "pixels": 2.561951,
+            "rgb8MAE": 1.328322,
+            "strongCells": 0.86263,
+            "world": 2.702753
+          },
+          "hist": {
+            "latent": 2.868652,
+            "mixed": 1.325204,
+            "opaque": 0.510817,
+            "pixels": 1.328532,
+            "rgb8MAE": 1.013839,
+            "strongCells": 1.090495,
+            "world": 1.438492
+          },
+          "naturalMaskedMode": {
+            "latent": 11.454264,
+            "pixels": 4.831441,
+            "rgb8MAE": 2.437457,
+            "strongCells": 1.822917
+          },
+          "naturalMode": {
+            "latent": 11.462402,
+            "pixels": 4.825338,
+            "rgb8MAE": 2.433515,
+            "strongCells": 1.806641
+          },
+          "naturalNoNeighbor": {
+            "latent": 4.488118,
+            "pixels": 2.23643,
+            "rgb8MAE": 1.3431,
+            "strongCells": 1.236979
+          },
+          "naturalPrior": {
+            "latent": 4.785156,
+            "pixels": 2.421061,
+            "rgb8MAE": 1.449559,
+            "strongCells": 1.334635
+          },
+          "noNeighbor": {
+            "latent": 2.770996,
+            "mixed": 1.288697,
+            "opaque": 0.455344,
+            "pixels": 1.285807,
+            "rgb8MAE": 1.005516,
+            "strongCells": 1.123047,
+            "world": 1.396949
+          },
+          "rollOnly": {
+            "latent": 3.181966,
+            "mixed": 1.270444,
+            "opaque": 0.723465,
+            "pixels": 1.458486,
+            "rgb8MAE": 1.019599,
+            "strongCells": 1.139323,
+            "world": 1.573041
+          },
+          "timingOnly": {
+            "latent": 8.601888,
+            "mixed": 3.322138,
+            "opaque": 1.671135,
+            "pixels": 3.426361,
+            "rgb8MAE": 1.618346,
+            "strongCells": 1.090495,
+            "world": 3.670635
+          }
+        },
+        "prompt": "a spaceship approaching a planet",
+        "scope": {
+          "uniqueActor": 1,
+          "uniqueBackground": 2,
+          "uniqueConditions": 2,
+          "variableConditionalSites": 79.557292,
+          "variableSampledSites": 19.53125
+        },
+        "spread": {
+          "fixed": {
+            "largestMax": 5,
+            "largestMean": 2.025,
+            "latent": 9.849175,
+            "medianCells": 6.0,
+            "mixed": 3.606893,
+            "opaque": 2.031866,
+            "pixels": 3.83589,
+            "rgb8MAE": 1.898226,
+            "strongCells": 1.440972,
+            "unique": 16,
+            "world": 4.097305
+          },
+          "greedy": {
+            "latent": 1.735026,
+            "mixed": 1.58051,
+            "opaque": 0.453957,
+            "pixels": 0.763753,
+            "rgb8MAE": 0.788063,
+            "strongCells": 1.067708,
+            "unique": 16,
+            "world": 0.735946
+          },
+          "headerOnly": {
+            "largestMax": 78,
+            "largestMean": 39.0,
+            "latent": 20.898438,
+            "medianCells": 63.0,
+            "pixels": 17.698161,
+            "rgb8MAE": 13.324273,
+            "strongCells": 16.40625,
+            "unique": 2
+          },
+          "hist": {
+            "latent": 9.741753,
+            "mixed": 3.403427,
+            "opaque": 1.783777,
+            "pixels": 3.941243,
+            "rgb8MAE": 1.891553,
+            "strongCells": 1.39974,
+            "unique": 16,
+            "world": 4.27629
+          },
+          "natural": {
+            "largestMax": 83,
+            "largestMean": 40.125,
+            "latent": 28.736437,
+            "medianCells": 67.5,
+            "pixels": 20.729302,
+            "rgb8MAE": 14.470382,
+            "strongCells": 17.491319,
+            "unique": 16
+          },
+          "noNeighbor": {
+            "latent": 9.563802,
+            "mixed": 3.247664,
+            "opaque": 1.840483,
+            "pixels": 3.950602,
+            "rgb8MAE": 1.925208,
+            "strongCells": 1.497396,
+            "unique": 16,
+            "world": 4.29332
+          },
+          "rollOnly": {
+            "latent": 9.305556,
+            "mixed": 3.14301,
+            "opaque": 1.973619,
+            "pixels": 3.697713,
+            "rgb8MAE": 1.711137,
+            "strongCells": 1.085069,
+            "unique": 16,
+            "world": 3.976066
+          },
+          "timingOnly": {
+            "latent": 3.087565,
+            "mixed": 1.429128,
+            "opaque": 0.412044,
+            "pixels": 1.330363,
+            "rgb8MAE": 0.804171,
+            "strongCells": 0.809462,
+            "unique": 16,
+            "world": 1.445147
+          }
+        },
+        "variance": {
+          "labels": {
+            "header": 68.291108,
+            "interaction": 16.031434,
+            "residualAfterHeader": 31.708892,
+            "tape": 15.677458,
+            "total": 0.197057
+          },
+          "rgb8": {
+            "header": 94.613691,
+            "interaction": 2.728933,
+            "residualAfterHeader": 5.386309,
+            "tape": 2.657376,
+            "total": 572.913608
+          }
+        }
+      }
+    ]
+  }
+}

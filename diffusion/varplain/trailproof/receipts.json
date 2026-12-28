@@ -1,0 +1,362 @@
+{
+  "displaySizes": {
+    "1440": [
+      768,
+      512
+    ],
+    "408": [
+      384,
+      256
+    ]
+  },
+  "models": {
+    "vartrail": {
+      "browsers": {
+        "chrome": {
+          "centerMismatch": 0,
+          "exactRestores": 12,
+          "fileURL": true,
+          "framesChecked": 108,
+          "identicalNodeSelections": 12,
+          "pixelMismatch": 0,
+          "receiptSHA256": "2d72556ddb1b268a3a4fdf723549e5b7ec35d3d68141191ba0f960a9c7c8adb3",
+          "samplePixels": 26542080,
+          "scriptTags": 0,
+          "scriptingDisabled": true,
+          "version": "159.0.8154.113"
+        },
+        "firefox": {
+          "centerMismatch": 0,
+          "exactRestores": 12,
+          "fileURL": true,
+          "framesChecked": 108,
+          "identicalNodeSelections": 12,
+          "pixelMismatch": 0,
+          "receiptSHA256": "823f7d62c431c8bc1ed654720295f64d9b4da3ff96a1101e7011c2db3252843a",
+          "samplePixels": 26542080,
+          "scriptTags": 0,
+          "scriptingDisabled": true,
+          "version": "162.0.2"
+        }
+      },
+      "fontBytes": 82653444,
+      "native": {
+        "cases": [
+          {
+            "caption": "a wizard eating a blackberry",
+            "chars": 12319,
+            "inputSHA256": "ea2433103b36942822d79db260f3aabe36a190b84b34c8c0b36bad4b1662fc04",
+            "nativeArchive": false,
+            "scene": "wizard",
+            "seed": 107,
+            "steps": [
+              "97f48501a191709dcd6696ef043d5d275988683dfa1f42632413297ad2449d10",
+              "f617eb07606aa0514e8fe37fb32fdbd0630f8f64fa9e0dd1701ff93292098ad9",
+              "ecce2098ce3f9f7bde670f79a54644ebd36eb727945effbcc298fd91d4d7669d",
+              "aa38012291d0c9486e0556c9fee78dbf7057cdd43128a11bb1e9eeda0605ac52",
+              "5535c490da9084ed7ebfe8c4e09192c0e41992a3b4d12b3cc0335c5cb505136b",
+              "88da8fb660511b7085f328e28b743ced757f06b5550f551725f91ecfe715aee7",
+              "aeac592ca2d82ff02a8d226934109909d3c7536976fa47de69ea17047cecf9e4",
+              "77da638d18af0c1fdb6cf211aeecafbe5d88f423d6cdcbc983b02ba18c5ba248",
+              "d4147e6aaf8dd64b40da95a629cc161c80097cb7bee387c57a9f61f2b248b85e"
+            ]
+          },
+          {
+            "caption": "a cat throwing three balls",
+            "chars": 12317,
+            "inputSHA256": "af0eeb31ee0d6b657af23f77ca3cfb8b5c716d68482283cf68b241ec09c64b47",
+            "nativeArchive": false,
+            "scene": "cat",
+            "seed": 107,
+            "steps": [
+              "97f48501a191709dcd6696ef043d5d275988683dfa1f42632413297ad2449d10",
+              "77c27d372e3d24ade640b4ff40c50080cd4a8a907e8663fca7f1c53d15a609c3",
+              "0f5321a14ce6e0a2f6854b37cfbaea9e880b3623e0182c436c236fc6ac3cd037",
+              "99b65b45a09656c926fe17c9c0782eb7c07e036b1c463e73123e883aa9822d9e",
+              "942f2adcbdd57144e240323fb9e4b0af43d3610a1d1057c0e2cd9fdd355d356e",
+              "08f00138c7b2158236d0116408cf65c1bc595bb482595c31e4124c940d566331",
+              "326316f978d4d8b3fd83fa464095a6b84cc753fa22c59af326ec2a8038dcf622",
+              "75d51adde070be14c78e4d00e60bf1c752d56630fd90e6f865c6a11896ce0dc9",
+              "37a9ea5f145373dbe7ca9da965737e53239649d6d7d71bafa6b5b8ef57871c73"
+            ]
+          },
+          {
+            "caption": "a pelican riding a bicycle in a rainbow valley",
+            "chars": 12337,
+            "inputSHA256": "e700263e82da4207d53b1ddfe604de8e29cde9b19b5a1d2ee5e279e396272d92",
+            "nativeArchive": false,
+            "scene": "pelican",
+            "seed": 0,
+            "steps": [
+              "97f48501a191709dcd6696ef043d5d275988683dfa1f42632413297ad2449d10",
+              "3e178a91ecfc907f0bab2cdded03f50c79804c7069bb669f06dd5141011e7ded",
+              "1fefec8efc01901e4739973327b3ce46c9c52ab99e62ae9dc5867fde7131348b",
+              "47d2105b057255d8339bdb2a71bd5fe12572fa05a3a4cb4552988c586cdb1a88",
+              "720b0b2ff569f93fafa307321d5e90f5930fa1470935c7e3c63d4abb669df6ec",
+              "4cfab64f8fa88df2c37e0393ebb014c78329521835e1819172ef5a95086d3a1a",
+              "63cb4b73717d3a3c024ff6bbea4b180c0d0cf4084ff320b7b00675c1898f781f",
+              "cf86e35e12394b99cb7277098b4f3ddc3f6d986953ae71e1be4408de5c063ed4",
+              "b42f225d3c26bbb3afc7327b515c8e971679d81a753e80c8f1d4bd9ac3c67001"
+            ]
+          },
+          {
+            "caption": "a rabbit riding a unicorn",
+            "chars": 12316,
+            "inputSHA256": "f52378ed0236f551db78546bc8cdb6f1b1e70a572d35a1570c4d4feb49f189d9",
+            "nativeArchive": false,
+            "scene": "rabbit",
+            "seed": 3,
+            "steps": [
+              "97f48501a191709dcd6696ef043d5d275988683dfa1f42632413297ad2449d10",
+              "b5da92a40c9a7ace82276c5129c2a5cb75f78cfee3469f3e7e2eb4c006c1d227",
+              "c9daf0c4c0cee645723e6f474f1ef250c6ccdcd3eb6d30fdf649779392506bd5",
+              "6c4b5d9248aa628607ea10ce8e0643d65dd0847642e979fe055892645bdc873f",
+              "cc5779b4038d34f2cc3402139f19058e2ca384ac7a25e4a040784989ff5ea673",
+              "1d06605ff303caf203d936fa3dc7308a834342a14d0b090e04edd40ded18ba65",
+              "178c8888331b0e34ed9ac532b7f2d537cf1220aa04da569ed02185a532901fa2",
+              "6d94b530aac0b032a87b6c9f47b7d7b5cac36334eff1699e64e94c5f09b9bedc",
+              "e91c0b15d59e4a6bde9e542658acbabb9a21c30d57b8e0793a606db2c4ae3463"
+            ]
+          },
+          {
+            "caption": "a fox reading a book",
+            "chars": 12311,
+            "inputSHA256": "c9b7f7d94817d44c2235dc85585660881f91b3e91d1c42b8fd9166fe6f8fb4b7",
+            "nativeArchive": false,
+            "scene": "fox",
+            "seed": 107,
+            "steps": [
+              "97f48501a191709dcd6696ef043d5d275988683dfa1f42632413297ad2449d10",
+              "b2f4be975b78547b5cd74bf98443b48d6ec7a183146db2e068ba7adeee85cf4a",
+              "1f974c376ab2e7be1559312842907d09cfb13c18e1fce43547afa25bc8bdce05",
+              "6a6d034ff776f90e459bc9841964ecc5454a2fc95300c123e436faa62b43c284",
+              "9bf3d0a7de3b61913b9b91c7ff986f0a4e14571e3903674004a80e9a232a1a9e",
+              "0ad861e4ba02162907eb9310fc28b0c3568e345a76f2a7af737c3a18e5fdcebb",
+              "5bc161d067992757946cc7667073043ed013bde6ff3f6a5f3c95889f172986af",
+              "79e91083a396d518ed3261e096d94434ea4d58478ea3b27222d23b8d3eb80c75",
+              "b81f8f794c5362e384a4d5a3b37737c90d880072bca866bfca6676b68fd4c36f"
+            ]
+          },
+          {
+            "caption": "a blue toad driving a car",
+            "chars": 12316,
+            "inputSHA256": "93eb847e31e234699e0783dc966c0f5180c9c77cd8fecf4d3a4b811553527490",
+            "nativeArchive": false,
+            "scene": "toad",
+            "seed": 1,
+            "steps": [
+              "97f48501a191709dcd6696ef043d5d275988683dfa1f42632413297ad2449d10",
+              "cda296057797c1abe676e9e9ce3bb74bbfdd943d521e5f5b1ea3513c18209b63",
+              "13b84fd086b027828b9688eb693396774481093b0fa893869a3190e5f8be004b",
+              "03ba2e353c2a645ebe49b191a31e94ff220e972c0ee6e7d283e2a4d6c273b58f",
+              "49680928aeb36926ed42e4543bdd683b692542826c4cc541881785b7d0bb737d",
+              "e1acc01fe3957990c68e3c406e5bbc33f38b15c5461f41a06024facf24a37796",
+              "fe50e1a60a10f68f2dd3ce74418339b6e726dd9b362ee032c4a164e5d4226cdc",
+              "ecb10d19217a0ee1f974cdf51f5e835b6eda7fab04191734ae18c13fac98c49e",
+              "8e081be696de6e8891582c5c87d41b0db12e74449001988457ab02dcf792e02d"
+            ]
+          }
+        ],
+        "height": 128,
+        "input": "007db085b80bea59435b1f33f87953d22ddccfad1ee58cb4c8c5af1a737a2601",
+        "matchedNativeSites": 1327104,
+        "model": "vartrail",
+        "page": "6782a540cdd7ef7d3753b1cd989a32850c598b3b436eb9d287e5909e0c4e5b51",
+        "samplerFrames": 54,
+        "steps": 8,
+        "ttf": "fc399dd451fa46c0b13d577707a30fef92309e2a0a8816f0cf3c437354f7036a",
+        "width": 192
+      },
+      "nativeSHA256": "a6bbd9590c65230abca33b6477423f648857444baaffae0d2b0cac42bbd03128",
+      "orderedPanelDigest": "59c77e7d07b4f20196e53fc5b44fae3d01ea301a6efed25213f16236fdd0dc09",
+      "sameBrowserPixels": true
+    },
+    "vartrail96": {
+      "browsers": {
+        "chrome": {
+          "centerMismatch": 0,
+          "exactRestores": 12,
+          "fileURL": true,
+          "framesChecked": 108,
+          "identicalNodeSelections": 12,
+          "pixelMismatch": 0,
+          "receiptSHA256": "a293a87bca76bab0cbb9c8ebf3398ffc24836ec84d0e37379c45f01122cd2ed7",
+          "samplePixels": 26542080,
+          "scriptTags": 0,
+          "scriptingDisabled": true,
+          "version": "159.0.8154.113"
+        },
+        "firefox": {
+          "centerMismatch": 0,
+          "exactRestores": 12,
+          "fileURL": true,
+          "framesChecked": 108,
+          "identicalNodeSelections": 12,
+          "pixelMismatch": 0,
+          "receiptSHA256": "0ba5a0ab99e49ed126d9af89b42116e6cf5bcf4e9cf5182db61501f0889bdf3a",
+          "samplePixels": 26542080,
+          "scriptTags": 0,
+          "scriptingDisabled": true,
+          "version": "162.0.2"
+        }
+      },
+      "fontBytes": 82625960,
+      "native": {
+        "cases": [
+          {
+            "caption": "a wizard eating a blackberry",
+            "chars": 12319,
+            "inputSHA256": "ea2433103b36942822d79db260f3aabe36a190b84b34c8c0b36bad4b1662fc04",
+            "nativeArchive": false,
+            "scene": "wizard",
+            "seed": 107,
+            "steps": [
+              "d66fbc15aff6dc6fa8b536f3f7b718257cd1176c45ec38a4b72e3d8e878d5482",
+              "9141ba5b0f9785ed8618cfe327299462d416dce7f9f03983ef53222af3b92488",
+              "0b65b6e3dda2174abad516aa38a368cf6737225f0f0b221bcb0b235739d977b5",
+              "e50eda52645cafb5d523d51fdafc27812c1014f789fcab4d8a58d01a39ab8cf8",
+              "e54b2af14add692b77e677f01c58fde48dd35bd11555d0751766211607d0152b",
+              "9a5d7d85a391143af211390df54c8ded253f2cd10eaa1aaee3d69a63ed394c73",
+              "10cab07211f3672a52d25787644080e2a6722fd4e4d96e517b924ee41d478512",
+              "e10889eb0443b13d0a1bf234bc06e7ccc9f77fcbdbebfd3057302af660e8733c",
+              "c1fd71126162bf320a5476139b44f009f9a3afd45a401dfd0fe6151fc9ae8d7c"
+            ]
+          },
+          {
+            "caption": "a cat throwing three balls",
+            "chars": 12317,
+            "inputSHA256": "af0eeb31ee0d6b657af23f77ca3cfb8b5c716d68482283cf68b241ec09c64b47",
+            "nativeArchive": false,
+            "scene": "cat",
+            "seed": 107,
+            "steps": [
+              "d66fbc15aff6dc6fa8b536f3f7b718257cd1176c45ec38a4b72e3d8e878d5482",
+              "a17b41de16422980657259f6e51523971b21020c8a2596fc1cccfcd181495068",
+              "e77cfc3784961bbbeb0ba4681017e0b7aa5318f1b23272a5c7851e5ada79abf3",
+              "e59e5f9070d6a0f35d6f225f271c4c0b1221970b7e15d8f0d3905d402f2ed6a6",
+              "afe5d0ca01a2af79f5d1d761744daa959d78aa3e1a522effd7fb246aa19feca6",
+              "cdfadefcdecf13c35dc1ad15dfb32131352c594c5406d37a4834ab4b56b73ab8",
+              "8f2baef0fdcd1b62faf92be78b5a31be18517cf612b6954133c646cff9fe46be",
+              "9c81a14ac6549aad39fea221853ed7c75cd6e14772c10129e3bbe83ec3df98b8",
+              "a49bbfc684f53b48040c16c1292fd441d0ddb69ae1e6664f63d61e1be13433d0"
+            ]
+          },
+          {
+            "caption": "a pelican riding a bicycle in a rainbow valley",
+            "chars": 12337,
+            "inputSHA256": "e700263e82da4207d53b1ddfe604de8e29cde9b19b5a1d2ee5e279e396272d92",
+            "nativeArchive": false,
+            "scene": "pelican",
+            "seed": 0,
+            "steps": [
+              "d66fbc15aff6dc6fa8b536f3f7b718257cd1176c45ec38a4b72e3d8e878d5482",
+              "600400c93dab23403c54231105e392f94abeb7000f5f8c755de1bbd4df201fd6",
+              "b3184c13beaa6771c6265e2c0774084f0cc43b01f440c032759fa2220d73d72d",
+              "19bff919631acca0275ce995bd980a3c393174c1fa665ab722977ffb62217ba7",
+              "e4800dbc188ec0d163502c2cafc3b9661c9b84524d08be8b2c0fb1aa1f971ace",
+              "ffefc8235e6e2cf9bc8d57c7205fc6d273c7bbe58d2d76ed5a7b6f26d73e9f1a",
+              "eab959acebc52120c0688857ca3e2a345cf0be2ad4c80d6288375a83493b2872",
+              "bc24dfd71f0bf83d59a6a8d184da78c5450dc6ec630509f31518a2ed7e7682b3",
+              "2e37aceb930cdf0bb790e51f85c5bfb2a982adc246067312311c3de17352e5df"
+            ]
+          },
+          {
+            "caption": "a rabbit riding a unicorn",
+            "chars": 12316,
+            "inputSHA256": "f52378ed0236f551db78546bc8cdb6f1b1e70a572d35a1570c4d4feb49f189d9",
+            "nativeArchive": false,
+            "scene": "rabbit",
+            "seed": 3,
+            "steps": [
+              "d66fbc15aff6dc6fa8b536f3f7b718257cd1176c45ec38a4b72e3d8e878d5482",
+              "8b0a1088c8b994c1679fa27724c0ee3b12dc2283d58fce0f227fdb48caa560d8",
+              "d9232065922c5f8f23e17893728943c9c333dd854869471309a26488e131eecd",
+              "3dac9829558c276488c19f5b74b11ea88d6febdadc283946cc16ca49a2f257e8",
+              "cb080250c7409d2d57dea101a509cb0a684b133ce8e5436f004f92ec9a156adf",
+              "3124f09b567fa0335b9353c9bcf2c35a286625b7ae514dfc373f08ad142924db",
+              "21dd9feda5e28f1277ee9cd3e6dc7f3a46e25adb2c53145fb261153bc326202e",
+              "f5e1a930053a0379b5143dba64a0b9a07ce4ca625aa1125ea2c690632022e865",
+              "669bb993934d7b85458827a68397c5aa4d28ec9a7e4e2cbc38190f2d3d518ac4"
+            ]
+          },
+          {
+            "caption": "a fox reading a book",
+            "chars": 12311,
+            "inputSHA256": "c9b7f7d94817d44c2235dc85585660881f91b3e91d1c42b8fd9166fe6f8fb4b7",
+            "nativeArchive": false,
+            "scene": "fox",
+            "seed": 107,
+            "steps": [
+              "d66fbc15aff6dc6fa8b536f3f7b718257cd1176c45ec38a4b72e3d8e878d5482",
+              "bf6610debe42d9f0c9cbccef4709b071092d89320e384fc649be438830963b9f",
+              "a80b07c56da8b5b8f1f42b58c53db287b154558678e96a0153399e07d74b1d85",
+              "2223c33561577b651cc46f0381d2c53b2931df8f68b50b8531f84612ee58a22c",
+              "0243395886941f1b1da4ff6f64e5d0073bd7e34f8af96522ae515d30631814eb",
+              "5ca1e147cbf88f516e50f7391b5e3d8d1db8c3733860db218a8ae96e26a2846c",
+              "1b94abf1d427604e493b2670b39fe557248709072dce32c296cf0b22d9217cc9",
+              "40fe0afd5fc3159ce23f833ee253e60ff063a975c048b7414f29b426eca55a17",
+              "25d232e620e9404ec0207136d31fb1129978599abc2779ef1066368a9d338588"
+            ]
+          },
+          {
+            "caption": "a blue toad driving a car",
+            "chars": 12316,
+            "inputSHA256": "93eb847e31e234699e0783dc966c0f5180c9c77cd8fecf4d3a4b811553527490",
+            "nativeArchive": false,
+            "scene": "toad",
+            "seed": 1,
+            "steps": [
+              "d66fbc15aff6dc6fa8b536f3f7b718257cd1176c45ec38a4b72e3d8e878d5482",
+              "3215ec211bbe67eb9f74800231f64aeff08b9285d2bfea9c12adf53bfb4270da",
+              "ae7f3fe8bbd646ee9f480f278236f64e2c316e861e5b40d5cd55226434401817",
+              "cf0355f6f762a4570411eb944b09d14f818467e171c2c8d4be8b2baeee8b9ad0",
+              "c9c4234e7ed019cab0674983f08dbd20c0c415966be639f99d1b1422df7da08a",
+              "e3c086ce138427ff2976f03571c85217fd22cc3672caec98483aae62deee03d4",
+              "cd8892677c419b36930d112f9280203c06aebdcf7914ce33d069c5ba457d186e",
+              "561046c2aed5fa5f93edaadae2fcf77af26b14d3a01cb7f0497f764fb6f80ce4",
+              "119c28212b089c7c4dfa51df705fbdbae9e906da2dd0e29d3131e372a05aa6f9"
+            ]
+          }
+        ],
+        "height": 64,
+        "input": "007db085b80bea59435b1f33f87953d22ddccfad1ee58cb4c8c5af1a737a2601",
+        "matchedNativeSites": 331776,
+        "model": "vartrail96",
+        "page": "c1a9a0ed31ad66ecfc968ee74633357fbb068a24b2ba74de29be388106d83b88",
+        "samplerFrames": 54,
+        "steps": 8,
+        "ttf": "21d8ea2006d52ba0b2ffadc6cc4001828f513acfe0a9d970c42cba787006daa9",
+        "width": 96
+      },
+      "nativeSHA256": "0f1a37b7b8df1febf66cbcf2339ac4b2f07d576021ef27f52741f651a35646c9",
+      "orderedPanelDigest": "7c30c428392b4ff2ac3d53a1c48b9d081c8204c9a3ffee079a65fdf9e0c9a53b",
+      "sameBrowserPixels": true
+    }
+  },
+  "totals": {
+    "browserFrames": 432,
+    "browserPixels": 106168320,
+    "nativeFrames": 108,
+    "nativeSites": 1658880,
+    "pixelMismatch": 0,
+    "restores": 48,
+    "selections": 48
+  },
+  "viewportChecks": [
+    320,
+    360,
+    390,
+    412,
+    480,
+    645,
+    646,
+    768,
+    900,
+    901,
+    1024,
+    1215,
+    1216,
+    1280,
+    1440
+  ]
+}

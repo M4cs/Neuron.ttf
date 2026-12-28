@@ -1,0 +1,53 @@
+<noscript><p class="nojs">Try all 17 frames without JavaScript in the <a href="@@PROOFPATH@@">script-free proof</a>.</p><style>.workspace{display:none!important}</style></noscript>
+<div class="workspace" id="work" tabindex="-1">
+  <section class="viewer" id="viewer" aria-label="Font output">
+    <div class="stage" id="stage" aria-busy="true">
+      <pre id="art" dir="ltr" translate="no" spellcheck="false" aria-label="@@OPENING@@" role="img">@@LINE@@</pre>
+      <div id="loader" role="status">
+        <span><i></i>Opening Neuron @@NAME@@…</span>
+        <small>@@SIZE@@ MB font</small>
+      </div>
+    </div>
+
+    <div class="transport">
+      <div class="tools">
+        <button id="play" class="btn accent" aria-label="Replay all sixteen passes" disabled><span class="replay">[icon:restart]</span><span class="run">[icon:play]</span><span class="pause">[icon:stop]</span><b>Replay</b></button>
+        <div class="jump"><button id="prev" class="arrow" title="Previous step (Left arrow)" aria-label="Previous step">[icon:left]</button><button id="next" class="arrow" title="Next step (Right arrow)" aria-label="Next step">[icon:right]</button></div>
+        <span class="status" id="status">Final · 16 / 16</span>
+        <button id="compare" class="reveal" title="Switch between the coarse preview and final image">Compare 8 ↔ 16</button>
+        <button class="reveal" id="reveal" aria-label="Show the exact source text" title="Show the exact text (T)" aria-pressed="false"><span class="toText">[icon:text] Text</span><span class="toArt">[icon:art] Image</span></button>
+        <button class="expand" id="expand" title="Fullscreen (F)" aria-label="Fullscreen" aria-pressed="false"><span class="enter">[icon:resize]</span><span class="exit">[icon:shrink]</span></button>
+      </div>
+      @@STEPS@@
+    </div>
+    <span role="status" class="sr" id="narrate"></span>
+  </section>
+  <aside class="panel" aria-label="Landscape controls">
+    <form id="editor" autocomplete="off" novalidate>
+      <div class="subhead"><h2><label for="prompt">Prompt</label></h2>
+        <button class="link" type="button" id="browse" aria-haspopup="dialog">[icon:book] Prompt guide</button></div>
+      <textarea rows="2" id="prompt" maxlength="96" autocomplete="off" autocapitalize="off" spellcheck="false" autocorrect="off" enterkeyhint="go" aria-describedby="readout">@@OPENING@@</textarea>
+      <div id="readout" role="status">Actions set framing. Only scenery appears.</div>
+      <button type="button" id="clean" hidden>Use lowercase and single spaces [icon:arrow]</button>
+      <div class="mix">@@MIX@@</div>
+      <section class="settings" aria-label="Random inputs">
+        <div class="subhead"><h3>Random inputs</h3>
+          <button class="link" id="reset" type="button">[icon:restart] Reset</button></div>
+        <p class="hint">Lock any value to keep it when you shuffle.</p>
+        <div class="seeds">@@SEEDS@@</div>
+        <div class="actions">
+          <button id="shuffle" type="button" class="btn outline" title="Change unlocked inputs">[icon:shuffle] Shuffle</button>
+          <button id="generate" type="submit" class="btn accent">Generate [icon:enter]</button>
+        </div>
+      </section>
+    </form>
+    <div class="samples">
+      <div class="subhead"><h3>Try a view</h3><small>Same inputs</small></div>
+      <div class="choices">@@CHOICES@@</div>
+    </div>
+    <div class="share">
+      <button id="copy" class="btn outline" title="Copy the complete font input">[icon:copy] Copy text</button>
+      <button id="share" class="btn outline" title="Copy a link to this prompt, inputs and step">[icon:link] Copy link</button>
+    </div>
+  </aside>
+</div>

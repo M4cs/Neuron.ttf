@@ -1,0 +1,1673 @@
+{
+  "models": {
+    "cast": {
+      "all": {
+        "action": 1.0,
+        "actor": 0.9908854166666666,
+        "actor_action_pose": 0.9908854166666666,
+        "body_behind_door": 0.9765625,
+        "color": 0.9583333333333334,
+        "contact": 0.8754340277777778,
+        "contact_all": 0.7591145833333334,
+        "contact_majority": 0.9010416666666666,
+        "continuity": 0.5352557520002666,
+        "continuityDeficit": 0.2891537275843586,
+        "diagonalContinuity": 0.6540800801724732,
+        "edgeRate": 0.12496230884166937,
+        "estimated_facing": 0.9930555555555557,
+        "explicit_color": 0.9583333333333334,
+        "eye_peak": 0.7755421996116638,
+        "fault_clean": 1.0,
+        "fault_front": 0.0,
+        "fault_offset": 0.0,
+        "gear_endpoints": 0.9934895833333333,
+        "gear_proximity": 0.9544270833333334,
+        "gridEdges": 0.29595066973249057,
+        "gridExcess": 0.22646903198970625,
+        "insideContinuity": 0.8244094795846252,
+        "insideEdges": 0.06948163774278428,
+        "isolated_eye_color": 0.0033223234041695545,
+        "key_positions": 0.9505208333333333,
+        "landmark_visible": 0.9366319444444443,
+        "mean_joint_peak": 0.8463086485862732,
+        "n": 768,
+        "pose": 1.0,
+        "sameInkContinuity": 0.30847768207599063,
+        "singleton8": 19.684895833333332,
+        "straddle_wheel": 0.8515625,
+        "strict": 5.635416666666667
+      },
+      "driving": {
+        "action": 1.0,
+        "actor": 0.9609375,
+        "actor_action_pose": 0.9609375,
+        "body_behind_door": 0.9765625,
+        "color": 1.0,
+        "contact": 0.7343749999999999,
+        "contact_all": 0.5078125,
+        "contact_majority": 0.7734375,
+        "continuity": 0.5502624819918378,
+        "continuityDeficit": 0.23630100047190902,
+        "diagonalContinuity": 0.70991806294385,
+        "edgeRate": 0.1365253092917605,
+        "estimated_facing": 0.9895833333333333,
+        "explicit_color": 1.0,
+        "eye_peak": 0.6971577405929565,
+        "fault_clean": 1.0,
+        "fault_front": 0.0,
+        "fault_offset": 0.0,
+        "gear_endpoints": 0.9869791666666666,
+        "gear_proximity": 0.9635416666666666,
+        "gridEdges": 0.2831290826948031,
+        "gridExcess": 0.1941523286122293,
+        "insideContinuity": 0.7865634824637469,
+        "insideEdges": 0.08897675408257377,
+        "isolated_eye_color": 0.003137879285721613,
+        "landmark_visible": 0.8385416666666666,
+        "mean_joint_peak": 0.8052758574485779,
+        "n": 128,
+        "pose": 1.0,
+        "sameInkContinuity": 0.36275806408071054,
+        "singleton8": 25.3125,
+        "straddle_wheel": 0.8515625,
+        "strict": 12.1953125
+      },
+      "held": {
+        "action": 1.0,
+        "actor": 0.9947916666666666,
+        "actor_action_pose": 0.9947916666666666,
+        "body_behind_door": 0.9635416666666666,
+        "color": 0.921875,
+        "contact": 0.8324652777777777,
+        "contact_all": 0.6875,
+        "contact_majority": 0.8619791666666666,
+        "continuity": 0.5251108802316221,
+        "continuityDeficit": 0.297283937469667,
+        "diagonalContinuity": 0.6451213058556604,
+        "edgeRate": 0.1238806468041388,
+        "estimated_facing": 0.9895833333333334,
+        "explicit_color": 0.921875,
+        "eye_peak": 0.7712796330451965,
+        "fault_clean": 1.0,
+        "fault_front": 0.0,
+        "fault_offset": 0.0,
+        "gear_endpoints": 0.9921875,
+        "gear_proximity": 0.9513888888888888,
+        "gridEdges": 0.2943310492882183,
+        "gridExcess": 0.22575677967558808,
+        "insideContinuity": 0.8223948177012891,
+        "insideEdges": 0.0685742696126302,
+        "isolated_eye_color": 0.003301743096394978,
+        "key_positions": 0.9322916666666667,
+        "landmark_visible": 0.9053819444444443,
+        "mean_joint_peak": 0.8016314506530762,
+        "n": 384,
+        "pose": 1.0,
+        "sameInkContinuity": 0.297486293051007,
+        "singleton8": 20.536458333333332,
+        "straddle_wheel": 0.7447916666666666,
+        "strict": 6.3046875
+      },
+      "playing keys": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_action_pose": 1.0,
+        "color": 0.984375,
+        "contact": 0.9375,
+        "contact_all": 0.8359375,
+        "contact_majority": 0.9765625,
+        "continuity": 0.5481755163881543,
+        "continuityDeficit": 0.28206308376488587,
+        "diagonalContinuity": 0.6607313087989228,
+        "edgeRate": 0.1334476775248672,
+        "estimated_facing": 0.9869791666666666,
+        "explicit_color": 0.984375,
+        "eye_peak": 0.8622140288352966,
+        "fault_clean": 1.0,
+        "fault_front": 0.0,
+        "fault_offset": 0.0,
+        "gear_endpoints": 1.0,
+        "gear_proximity": 1.0,
+        "gridEdges": 0.2906858661959685,
+        "gridExcess": 0.2082695436997662,
+        "insideContinuity": 0.8302386001530402,
+        "insideEdges": 0.08241632249620226,
+        "isolated_eye_color": 0.003945772149376128,
+        "key_positions": 0.9505208333333334,
+        "landmark_visible": 0.9869791666666667,
+        "mean_joint_peak": 0.90137779712677,
+        "n": 128,
+        "pose": 1.0,
+        "sameInkContinuity": 0.36202354648673774,
+        "singleton8": 18.1953125,
+        "strict": 3.875
+      },
+      "seen": {
+        "action": 1.0,
+        "actor": 0.9869791666666666,
+        "actor_action_pose": 0.9869791666666666,
+        "body_behind_door": 0.9895833333333333,
+        "color": 0.9947916666666666,
+        "contact": 0.9184027777777778,
+        "contact_all": 0.8307291666666666,
+        "contact_majority": 0.9401041666666666,
+        "continuity": 0.5454006237689111,
+        "continuityDeficit": 0.28102351769905015,
+        "diagonalContinuity": 0.6630388544892861,
+        "edgeRate": 0.12604397087919997,
+        "estimated_facing": 0.9965277777777778,
+        "explicit_color": 0.9947916666666666,
+        "eye_peak": 0.7798047065734863,
+        "fault_clean": 1.0,
+        "fault_front": 0.0,
+        "fault_offset": 0.0,
+        "gear_endpoints": 0.9947916666666666,
+        "gear_proximity": 0.9574652777777777,
+        "gridEdges": 0.2975702901767628,
+        "gridExcess": 0.22718128430382442,
+        "insideContinuity": 0.8264241414679612,
+        "insideEdges": 0.07038900587293836,
+        "isolated_eye_color": 0.003342903711944131,
+        "key_positions": 0.96875,
+        "landmark_visible": 0.9678819444444445,
+        "mean_joint_peak": 0.8909857869148254,
+        "n": 384,
+        "pose": 1.0,
+        "sameInkContinuity": 0.3194690711009742,
+        "singleton8": 18.833333333333332,
+        "straddle_wheel": 0.9583333333333333,
+        "strict": 4.966145833333333
+      }
+    },
+    "review25-edge9": {
+      "all": {
+        "action": 1.0,
+        "actor": 0.98828125,
+        "actor_action_pose": 0.98828125,
+        "body_behind_door": 0.9739583333333333,
+        "color": 0.9544270833333334,
+        "contact": 0.900173611111111,
+        "contact_all": 0.8098958333333334,
+        "contact_majority": 0.9244791666666666,
+        "continuity": 0.5426784957774383,
+        "continuityDeficit": 0.266983947608478,
+        "diagonalContinuity": 0.6753428612473865,
+        "edgeRate": 0.12008011448502533,
+        "estimated_facing": 0.99609375,
+        "explicit_color": 0.9544270833333334,
+        "eye_peak": 0.8057782053947449,
+        "fault_clean": 1.0,
+        "fault_front": 0.0,
+        "fault_offset": 0.0,
+        "gear_endpoints": 0.9973958333333333,
+        "gear_proximity": 0.9743923611111112,
+        "gridEdges": 0.2712437997627593,
+        "gridExcess": 0.20020000816843056,
+        "insideContinuity": 0.8096624433859163,
+        "insideEdges": 0.0710437915943287,
+        "isolated_eye_color": 0.0033783893319807488,
+        "key_positions": 0.9166666666666666,
+        "landmark_visible": 0.9444444444444443,
+        "mean_joint_peak": 0.8716208934783936,
+        "n": 768,
+        "pose": 1.0,
+        "sameInkContinuity": 0.3441756396913183,
+        "singleton8": 19.239583333333332,
+        "straddle_wheel": 0.7942708333333333,
+        "strict": 4.546875
+      },
+      "driving": {
+        "action": 1.0,
+        "actor": 0.9609375,
+        "actor_action_pose": 0.9609375,
+        "body_behind_door": 0.9739583333333333,
+        "color": 0.9921875,
+        "contact": 0.71875,
+        "contact_all": 0.5,
+        "contact_majority": 0.7734375,
+        "continuity": 0.5619788410955904,
+        "continuityDeficit": 0.20790758701747988,
+        "diagonalContinuity": 0.7373495626084186,
+        "edgeRate": 0.13431732512806654,
+        "estimated_facing": 0.9895833333333333,
+        "explicit_color": 0.9921875,
+        "eye_peak": 0.7465015053749084,
+        "fault_clean": 1.0,
+        "fault_front": 0.0,
+        "fault_offset": 0.0,
+        "gear_endpoints": 0.9947916666666666,
+        "gear_proximity": 0.953125,
+        "gridEdges": 0.2650637307011053,
+        "gridExcess": 0.17314266611234663,
+        "insideContinuity": 0.7698864281130702,
+        "insideEdges": 0.09192106458875868,
+        "isolated_eye_color": 0.003687842935092982,
+        "landmark_visible": 0.8229166666666667,
+        "mean_joint_peak": 0.8405017852783203,
+        "n": 128,
+        "pose": 1.0,
+        "sameInkContinuity": 0.391611769241073,
+        "singleton8": 23.7890625,
+        "straddle_wheel": 0.7942708333333333,
+        "strict": 10.1875
+      },
+      "held": {
+        "action": 1.0,
+        "actor": 0.9895833333333334,
+        "actor_action_pose": 0.9895833333333334,
+        "body_behind_door": 0.9583333333333333,
+        "color": 0.9114583333333334,
+        "contact": 0.8420138888888888,
+        "contact_all": 0.7239583333333334,
+        "contact_majority": 0.8671875,
+        "continuity": 0.5317462074441629,
+        "continuityDeficit": 0.2745790422541552,
+        "diagonalContinuity": 0.6659427973159421,
+        "edgeRate": 0.11890005708144313,
+        "estimated_facing": 0.993923611111111,
+        "explicit_color": 0.9114583333333334,
+        "eye_peak": 0.8127147555351257,
+        "fault_clean": 1.0,
+        "fault_front": 0.0,
+        "fault_offset": 0.0,
+        "gear_endpoints": 0.9947916666666666,
+        "gear_proximity": 0.9609375,
+        "gridEdges": 0.26907352356455067,
+        "gridExcess": 0.1988867672892324,
+        "insideContinuity": 0.8063252496983182,
+        "insideEdges": 0.07018675627531828,
+        "isolated_eye_color": 0.0033373618221867415,
+        "key_positions": 0.8802083333333333,
+        "landmark_visible": 0.9036458333333334,
+        "mean_joint_peak": 0.8280153274536133,
+        "n": 384,
+        "pose": 1.0,
+        "sameInkContinuity": 0.3320999752694857,
+        "singleton8": 20.9609375,
+        "straddle_wheel": 0.6354166666666666,
+        "strict": 5.325520833333333
+      },
+      "playing keys": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_action_pose": 1.0,
+        "color": 0.984375,
+        "contact": 0.9140625,
+        "contact_all": 0.8125,
+        "contact_majority": 0.9375,
+        "continuity": 0.5531087167698043,
+        "continuityDeficit": 0.26534370876910923,
+        "diagonalContinuity": 0.6766310484102733,
+        "edgeRate": 0.1297219341914619,
+        "estimated_facing": 0.9947916666666666,
+        "explicit_color": 0.984375,
+        "eye_peak": 0.8997794985771179,
+        "fault_clean": 1.0,
+        "fault_front": 0.0,
+        "fault_offset": 0.0,
+        "gear_endpoints": 1.0,
+        "gear_proximity": 0.9973958333333333,
+        "gridEdges": 0.2699442671245853,
+        "gridExcess": 0.18572571209800115,
+        "insideContinuity": 0.8184524255389136,
+        "insideEdges": 0.0842185550265842,
+        "isolated_eye_color": 0.0034921689136905446,
+        "key_positions": 0.9166666666666666,
+        "landmark_visible": 0.9947916666666666,
+        "mean_joint_peak": 0.9274999499320984,
+        "n": 128,
+        "pose": 1.0,
+        "sameInkContinuity": 0.39064174092910275,
+        "singleton8": 16.2578125,
+        "strict": 2.8359375
+      },
+      "seen": {
+        "action": 1.0,
+        "actor": 0.9869791666666666,
+        "actor_action_pose": 0.9869791666666666,
+        "body_behind_door": 0.9895833333333333,
+        "color": 0.9973958333333334,
+        "contact": 0.9583333333333334,
+        "contact_all": 0.8958333333333334,
+        "contact_majority": 0.9817708333333334,
+        "continuity": 0.5536107841107136,
+        "continuityDeficit": 0.2593888529628008,
+        "diagonalContinuity": 0.684742925178831,
+        "edgeRate": 0.12126017188860753,
+        "estimated_facing": 0.998263888888889,
+        "explicit_color": 0.9973958333333334,
+        "eye_peak": 0.798841655254364,
+        "fault_clean": 1.0,
+        "fault_front": 0.0,
+        "fault_offset": 0.0,
+        "gear_endpoints": 1.0,
+        "gear_proximity": 0.9878472222222223,
+        "gridEdges": 0.27341407596096784,
+        "gridExcess": 0.20151324904762877,
+        "insideContinuity": 0.8129996370735144,
+        "insideEdges": 0.07190082691333911,
+        "isolated_eye_color": 0.003419416841774756,
+        "key_positions": 0.953125,
+        "landmark_visible": 0.9852430555555555,
+        "mean_joint_peak": 0.9152264595031738,
+        "n": 384,
+        "pose": 1.0,
+        "sameInkContinuity": 0.356251304113151,
+        "singleton8": 17.518229166666668,
+        "straddle_wheel": 0.953125,
+        "strict": 3.7682291666666665
+      }
+    }
+  },
+  "paired": {
+    "all": {
+      "action": {
+        "delta": 0.0,
+        "hi": 0.0,
+        "lo": 0.0,
+        "negative": 0,
+        "positive": 0,
+        "prompts": 24
+      },
+      "actor": {
+        "delta": -0.0026041666666666665,
+        "hi": 0.0026041666666666665,
+        "lo": -0.009114583333333334,
+        "negative": 6,
+        "positive": 4,
+        "prompts": 24
+      },
+      "actor_action_pose": {
+        "delta": -0.0026041666666666665,
+        "hi": 0.0026041666666666665,
+        "lo": -0.009114583333333334,
+        "negative": 6,
+        "positive": 4,
+        "prompts": 24
+      },
+      "body_behind_door": {
+        "delta": -0.002604166666666667,
+        "hi": 0.010416666666666668,
+        "lo": -0.015625,
+        "negative": 6,
+        "positive": 5,
+        "prompts": 4
+      },
+      "color": {
+        "delta": -0.00390625,
+        "hi": 0.0026041666666666665,
+        "lo": -0.01171875,
+        "negative": 4,
+        "positive": 1,
+        "prompts": 24
+      },
+      "contact": {
+        "delta": 0.024739583333333332,
+        "hi": 0.0546875,
+        "lo": -0.006076388888888891,
+        "negative": 64,
+        "positive": 116,
+        "prompts": 24
+      },
+      "contact_all": {
+        "delta": 0.05078125,
+        "hi": 0.10550130208333286,
+        "lo": -0.0078125,
+        "negative": 50,
+        "positive": 89,
+        "prompts": 24
+      },
+      "contact_majority": {
+        "delta": 0.0234375,
+        "hi": 0.049479166666666664,
+        "lo": -0.00390625,
+        "negative": 21,
+        "positive": 39,
+        "prompts": 24
+      },
+      "continuity": {
+        "delta": 0.007422743777171746,
+        "hi": 0.010002562560320961,
+        "lo": 0.004859764551704599,
+        "negative": 222,
+        "positive": 546,
+        "prompts": 24
+      },
+      "continuityDeficit": {
+        "delta": -0.022169779975880585,
+        "hi": -0.018575716043686602,
+        "lo": -0.025636266272018118,
+        "negative": 701,
+        "positive": 67,
+        "prompts": 24
+      },
+      "diagonalContinuity": {
+        "delta": 0.021262781074913254,
+        "hi": 0.02424684189148612,
+        "lo": 0.018159866746370955,
+        "negative": 62,
+        "positive": 706,
+        "prompts": 24
+      },
+      "edgeRate": {
+        "delta": -0.0048821943566440444,
+        "hi": -0.003923442154023976,
+        "lo": -0.005972571490342391,
+        "negative": 749,
+        "positive": 19,
+        "prompts": 24
+      },
+      "estimated_facing": {
+        "delta": 0.0030381944444444445,
+        "hi": 0.006076388888888891,
+        "lo": 4.336808689942018e-19,
+        "negative": 5,
+        "positive": 12,
+        "prompts": 24
+      },
+      "explicit_color": {
+        "delta": -0.00390625,
+        "hi": 0.0026041666666666665,
+        "lo": -0.01171875,
+        "negative": 4,
+        "positive": 1,
+        "prompts": 24
+      },
+      "eye_peak": {
+        "delta": 0.030236048420192674,
+        "hi": 0.048826541056526666,
+        "lo": 0.012571352892458285,
+        "negative": 318,
+        "positive": 450,
+        "prompts": 24
+      },
+      "fault_clean": {
+        "delta": 0.0,
+        "hi": 0.0,
+        "lo": 0.0,
+        "negative": 0,
+        "positive": 0,
+        "prompts": 8
+      },
+      "fault_front": {
+        "delta": 0.0,
+        "hi": 0.0,
+        "lo": 0.0,
+        "negative": 0,
+        "positive": 0,
+        "prompts": 8
+      },
+      "fault_offset": {
+        "delta": 0.0,
+        "hi": 0.0,
+        "lo": 0.0,
+        "negative": 0,
+        "positive": 0,
+        "prompts": 8
+      },
+      "gear_endpoints": {
+        "delta": 0.00390625,
+        "hi": 0.0078125,
+        "lo": 0.0013020833333333335,
+        "negative": 2,
+        "positive": 5,
+        "prompts": 8
+      },
+      "gear_proximity": {
+        "delta": 0.019965277777777776,
+        "hi": 0.036458333333333336,
+        "lo": 0.004763454861111114,
+        "negative": 24,
+        "positive": 57,
+        "prompts": 24
+      },
+      "gridEdges": {
+        "delta": -0.02470686996973125,
+        "hi": -0.021361396700532453,
+        "lo": -0.0286162866659171,
+        "negative": 768,
+        "positive": 0,
+        "prompts": 24
+      },
+      "gridExcess": {
+        "delta": -0.02626902382127567,
+        "hi": -0.023039662012829292,
+        "lo": -0.030043664389244013,
+        "negative": 768,
+        "positive": 0,
+        "prompts": 24
+      },
+      "insideContinuity": {
+        "delta": -0.014747036198708837,
+        "hi": -0.012831128240928538,
+        "lo": -0.01676583093325418,
+        "negative": 739,
+        "positive": 29,
+        "prompts": 24
+      },
+      "insideEdges": {
+        "delta": 0.001562153851544415,
+        "hi": 0.0019131439703482167,
+        "lo": 0.001225407035262496,
+        "negative": 113,
+        "positive": 654,
+        "prompts": 24
+      },
+      "isolated_eye_color": {
+        "delta": 5.606592781119493e-05,
+        "hi": 0.0002966520397077449,
+        "lo": -0.00019145171709548047,
+        "negative": 371,
+        "positive": 381,
+        "prompts": 24
+      },
+      "key_positions": {
+        "delta": -0.03385416666666667,
+        "hi": 0.07291666666666667,
+        "lo": -0.15885416666666669,
+        "negative": 21,
+        "positive": 16,
+        "prompts": 4
+      },
+      "landmark_visible": {
+        "delta": 0.007812500000000002,
+        "hi": 0.025173611111111115,
+        "lo": -0.00998263888888889,
+        "negative": 41,
+        "positive": 55,
+        "prompts": 24
+      },
+      "mean_joint_peak": {
+        "delta": 0.0253122536232695,
+        "hi": 0.03193743173518063,
+        "lo": 0.0187920312047936,
+        "negative": 236,
+        "positive": 532,
+        "prompts": 24
+      },
+      "pose": {
+        "delta": 0.0,
+        "hi": 0.0,
+        "lo": 0.0,
+        "negative": 0,
+        "positive": 0,
+        "prompts": 24
+      },
+      "sameInkContinuity": {
+        "delta": 0.03569795761532769,
+        "hi": 0.03940254053476376,
+        "lo": 0.032363525057950863,
+        "negative": 2,
+        "positive": 766,
+        "prompts": 24
+      },
+      "singleton8": {
+        "delta": -0.4453125,
+        "hi": 0.26826171874999954,
+        "lo": -1.1523763020833333,
+        "negative": 381,
+        "positive": 335,
+        "prompts": 24
+      },
+      "straddle_wheel": {
+        "delta": -0.057291666666666664,
+        "hi": -0.0026041666666666704,
+        "lo": -0.11718749999999999,
+        "negative": 28,
+        "positive": 14,
+        "prompts": 4
+      },
+      "strict": {
+        "delta": -1.0885416666666667,
+        "hi": -0.8176757812500005,
+        "lo": -1.36982421875,
+        "negative": 452,
+        "positive": 205,
+        "prompts": 24
+      }
+    },
+    "driving": {
+      "action": {
+        "delta": 0.0,
+        "hi": 0.0,
+        "lo": 0.0,
+        "negative": 0,
+        "positive": 0,
+        "prompts": 4
+      },
+      "actor": {
+        "delta": 0.0,
+        "hi": 0.0,
+        "lo": 0.0,
+        "negative": 3,
+        "positive": 3,
+        "prompts": 4
+      },
+      "actor_action_pose": {
+        "delta": 0.0,
+        "hi": 0.0,
+        "lo": 0.0,
+        "negative": 3,
+        "positive": 3,
+        "prompts": 4
+      },
+      "body_behind_door": {
+        "delta": -0.002604166666666667,
+        "hi": 0.010416666666666668,
+        "lo": -0.015625,
+        "negative": 6,
+        "positive": 5,
+        "prompts": 4
+      },
+      "color": {
+        "delta": -0.0078125,
+        "hi": 0.0,
+        "lo": -0.0234375,
+        "negative": 1,
+        "positive": 0,
+        "prompts": 4
+      },
+      "contact": {
+        "delta": -0.015625,
+        "hi": 0.0625,
+        "lo": -0.08854166666666667,
+        "negative": 27,
+        "positive": 27,
+        "prompts": 4
+      },
+      "contact_all": {
+        "delta": -0.0078125,
+        "hi": 0.1015625,
+        "lo": -0.09375,
+        "negative": 18,
+        "positive": 17,
+        "prompts": 4
+      },
+      "contact_majority": {
+        "delta": 0.0,
+        "hi": 0.046875,
+        "lo": -0.0625,
+        "negative": 12,
+        "positive": 12,
+        "prompts": 4
+      },
+      "continuity": {
+        "delta": 0.011716359103752433,
+        "hi": 0.016980279116166244,
+        "lo": 0.0060817918098107285,
+        "negative": 22,
+        "positive": 106,
+        "prompts": 4
+      },
+      "continuityDeficit": {
+        "delta": -0.02839341345442913,
+        "hi": -0.021137961522669863,
+        "lo": -0.03505800791551401,
+        "negative": 122,
+        "positive": 6,
+        "prompts": 4
+      },
+      "diagonalContinuity": {
+        "delta": 0.027431499664568648,
+        "hi": 0.03166533562270597,
+        "lo": 0.022073971801886277,
+        "negative": 3,
+        "positive": 125,
+        "prompts": 4
+      },
+      "edgeRate": {
+        "delta": -0.0022079841636939435,
+        "hi": -0.0017251802341635082,
+        "lo": -0.0028473305916150923,
+        "negative": 117,
+        "positive": 11,
+        "prompts": 4
+      },
+      "estimated_facing": {
+        "delta": 8.673617379884035e-19,
+        "hi": 0.0078125,
+        "lo": -0.007812499999999998,
+        "negative": 3,
+        "positive": 3,
+        "prompts": 4
+      },
+      "explicit_color": {
+        "delta": -0.0078125,
+        "hi": 0.0,
+        "lo": -0.0234375,
+        "negative": 1,
+        "positive": 0,
+        "prompts": 4
+      },
+      "eye_peak": {
+        "delta": 0.04934372362913564,
+        "hi": 0.10507145605515689,
+        "lo": -0.0014820757205598056,
+        "negative": 45,
+        "positive": 83,
+        "prompts": 4
+      },
+      "fault_clean": {
+        "delta": 0.0,
+        "hi": 0.0,
+        "lo": 0.0,
+        "negative": 0,
+        "positive": 0,
+        "prompts": 4
+      },
+      "fault_front": {
+        "delta": 0.0,
+        "hi": 0.0,
+        "lo": 0.0,
+        "negative": 0,
+        "positive": 0,
+        "prompts": 4
+      },
+      "fault_offset": {
+        "delta": 0.0,
+        "hi": 0.0,
+        "lo": 0.0,
+        "negative": 0,
+        "positive": 0,
+        "prompts": 4
+      },
+      "gear_endpoints": {
+        "delta": 0.0078125,
+        "hi": 0.010416666666666668,
+        "lo": 0.002604166666666667,
+        "negative": 2,
+        "positive": 5,
+        "prompts": 4
+      },
+      "gear_proximity": {
+        "delta": -0.010416666666666668,
+        "hi": 0.015625,
+        "lo": -0.04427083333333335,
+        "negative": 10,
+        "positive": 6,
+        "prompts": 4
+      },
+      "gridEdges": {
+        "delta": -0.01806535199369781,
+        "hi": -0.015820065343224523,
+        "lo": -0.02090792720308568,
+        "negative": 128,
+        "positive": 0,
+        "prompts": 4
+      },
+      "gridExcess": {
+        "delta": -0.021009662499882703,
+        "hi": -0.01860090139518929,
+        "lo": -0.023840448016897817,
+        "negative": 128,
+        "positive": 0,
+        "prompts": 4
+      },
+      "insideContinuity": {
+        "delta": -0.016677054350676696,
+        "hi": -0.013539926178592815,
+        "lo": -0.020913921215878574,
+        "negative": 127,
+        "positive": 1,
+        "prompts": 4
+      },
+      "insideEdges": {
+        "delta": 0.002944310506184895,
+        "hi": 0.0032691955566406233,
+        "lo": 0.0026921166314019113,
+        "negative": 0,
+        "positive": 128,
+        "prompts": 4
+      },
+      "isolated_eye_color": {
+        "delta": 0.0005499636493713693,
+        "hi": 0.0009748363591118604,
+        "lo": -4.809858340705311e-05,
+        "negative": 56,
+        "positive": 72,
+        "prompts": 4
+      },
+      "key_positions": {},
+      "landmark_visible": {
+        "delta": -0.015625,
+        "hi": 0.04427083333333333,
+        "lo": -0.09114583333333334,
+        "negative": 24,
+        "positive": 18,
+        "prompts": 4
+      },
+      "mean_joint_peak": {
+        "delta": 0.03522592503577471,
+        "hi": 0.045622640289366245,
+        "lo": 0.02482920978218317,
+        "negative": 36,
+        "positive": 92,
+        "prompts": 4
+      },
+      "pose": {
+        "delta": 0.0,
+        "hi": 0.0,
+        "lo": 0.0,
+        "negative": 0,
+        "positive": 0,
+        "prompts": 4
+      },
+      "sameInkContinuity": {
+        "delta": 0.02885370516036252,
+        "hi": 0.030711544995371712,
+        "lo": 0.026234861254220206,
+        "negative": 0,
+        "positive": 128,
+        "prompts": 4
+      },
+      "singleton8": {
+        "delta": -1.5234375,
+        "hi": -0.75,
+        "lo": -2.296875,
+        "negative": 75,
+        "positive": 43,
+        "prompts": 4
+      },
+      "straddle_wheel": {
+        "delta": -0.057291666666666664,
+        "hi": -0.0026041666666666704,
+        "lo": -0.11718749999999999,
+        "negative": 28,
+        "positive": 14,
+        "prompts": 4
+      },
+      "strict": {
+        "delta": -2.0078125,
+        "hi": -1.65625,
+        "lo": -2.3984375,
+        "negative": 79,
+        "positive": 36,
+        "prompts": 4
+      }
+    },
+    "held": {
+      "action": {
+        "delta": 0.0,
+        "hi": 0.0,
+        "lo": 0.0,
+        "negative": 0,
+        "positive": 0,
+        "prompts": 12
+      },
+      "actor": {
+        "delta": -0.005208333333333333,
+        "hi": 0.0,
+        "lo": -0.015625,
+        "negative": 3,
+        "positive": 1,
+        "prompts": 12
+      },
+      "actor_action_pose": {
+        "delta": -0.005208333333333333,
+        "hi": 0.0,
+        "lo": -0.015625,
+        "negative": 3,
+        "positive": 1,
+        "prompts": 12
+      },
+      "body_behind_door": {
+        "delta": -0.005208333333333334,
+        "hi": 0.010416666666666668,
+        "lo": -0.020833333333333336,
+        "negative": 4,
+        "positive": 3,
+        "prompts": 2
+      },
+      "color": {
+        "delta": -0.010416666666666666,
+        "hi": 0.0,
+        "lo": -0.0234375,
+        "negative": 4,
+        "positive": 0,
+        "prompts": 12
+      },
+      "contact": {
+        "delta": 0.009548611111111112,
+        "hi": 0.0546875,
+        "lo": -0.03993055555555556,
+        "negative": 45,
+        "positive": 60,
+        "prompts": 12
+      },
+      "contact_all": {
+        "delta": 0.036458333333333336,
+        "hi": 0.125,
+        "lo": -0.059895833333333336,
+        "negative": 31,
+        "positive": 45,
+        "prompts": 12
+      },
+      "contact_majority": {
+        "delta": 0.005208333333333333,
+        "hi": 0.036458333333333336,
+        "lo": -0.033854166666666664,
+        "negative": 17,
+        "positive": 19,
+        "prompts": 12
+      },
+      "continuity": {
+        "delta": 0.0066353272125409014,
+        "hi": 0.010043738427121338,
+        "lo": 0.003368530501867821,
+        "negative": 120,
+        "positive": 264,
+        "prompts": 12
+      },
+      "continuityDeficit": {
+        "delta": -0.022704895215511833,
+        "hi": -0.01857651233277861,
+        "lo": -0.027446676495127928,
+        "negative": 351,
+        "positive": 33,
+        "prompts": 12
+      },
+      "diagonalContinuity": {
+        "delta": 0.020821491460281616,
+        "hi": 0.024386729951787468,
+        "lo": 0.017344703507235118,
+        "negative": 35,
+        "positive": 349,
+        "prompts": 12
+      },
+      "edgeRate": {
+        "delta": -0.004980589722695668,
+        "hi": -0.0037983402691254492,
+        "lo": -0.00625687855724028,
+        "negative": 377,
+        "positive": 7,
+        "prompts": 12
+      },
+      "estimated_facing": {
+        "delta": 0.004340277777777778,
+        "hi": 0.008680555555555558,
+        "lo": 5.782411586589357e-19,
+        "negative": 4,
+        "positive": 9,
+        "prompts": 12
+      },
+      "explicit_color": {
+        "delta": -0.010416666666666666,
+        "hi": 0.0,
+        "lo": -0.0234375,
+        "negative": 4,
+        "positive": 0,
+        "prompts": 12
+      },
+      "eye_peak": {
+        "delta": 0.04143512111234789,
+        "hi": 0.07379993240125865,
+        "lo": 0.010607015452599929,
+        "negative": 146,
+        "positive": 238,
+        "prompts": 12
+      },
+      "fault_clean": {
+        "delta": 0.0,
+        "hi": 0.0,
+        "lo": 0.0,
+        "negative": 0,
+        "positive": 0,
+        "prompts": 4
+      },
+      "fault_front": {
+        "delta": 0.0,
+        "hi": 0.0,
+        "lo": 0.0,
+        "negative": 0,
+        "positive": 0,
+        "prompts": 4
+      },
+      "fault_offset": {
+        "delta": 0.0,
+        "hi": 0.0,
+        "lo": 0.0,
+        "negative": 0,
+        "positive": 0,
+        "prompts": 4
+      },
+      "gear_endpoints": {
+        "delta": 0.002604166666666667,
+        "hi": 0.0078125,
+        "lo": 0.0,
+        "negative": 2,
+        "positive": 3,
+        "prompts": 4
+      },
+      "gear_proximity": {
+        "delta": 0.009548611111111112,
+        "hi": 0.026909722222222224,
+        "lo": -0.007812500000000003,
+        "negative": 19,
+        "positive": 28,
+        "prompts": 12
+      },
+      "gridEdges": {
+        "delta": -0.02525752572366759,
+        "hi": -0.021202649090552434,
+        "lo": -0.029676151501089692,
+        "negative": 384,
+        "positive": 0,
+        "prompts": 12
+      },
+      "gridExcess": {
+        "delta": -0.02687001238635567,
+        "hi": -0.022905096591629558,
+        "lo": -0.031177932516275625,
+        "negative": 384,
+        "positive": 0,
+        "prompts": 12
+      },
+      "insideContinuity": {
+        "delta": -0.016069568002970932,
+        "hi": -0.013865731697725266,
+        "lo": -0.018338778346943207,
+        "negative": 376,
+        "positive": 8,
+        "prompts": 12
+      },
+      "insideEdges": {
+        "delta": 0.001612486662688078,
+        "hi": 0.0021696108358877668,
+        "lo": 0.001082552803887261,
+        "negative": 56,
+        "positive": 327,
+        "prompts": 12
+      },
+      "isolated_eye_color": {
+        "delta": 3.561872579176422e-05,
+        "hi": 0.0004006773248544595,
+        "lo": -0.0003281741713858825,
+        "negative": 190,
+        "positive": 188,
+        "prompts": 12
+      },
+      "key_positions": {
+        "delta": -0.05208333333333334,
+        "hi": 0.10416666666666666,
+        "lo": -0.20833333333333334,
+        "negative": 15,
+        "positive": 11,
+        "prompts": 2
+      },
+      "landmark_visible": {
+        "delta": -0.0017361111111111117,
+        "hi": 0.02951388888888889,
+        "lo": -0.03298611111111111,
+        "negative": 34,
+        "positive": 30,
+        "prompts": 12
+      },
+      "mean_joint_peak": {
+        "delta": 0.02638387253197531,
+        "hi": 0.035322908983410645,
+        "lo": 0.017495969498607638,
+        "negative": 124,
+        "positive": 260,
+        "prompts": 12
+      },
+      "pose": {
+        "delta": 0.0,
+        "hi": 0.0,
+        "lo": 0.0,
+        "negative": 0,
+        "positive": 0,
+        "prompts": 12
+      },
+      "sameInkContinuity": {
+        "delta": 0.034613682218478645,
+        "hi": 0.03876782858319274,
+        "lo": 0.030547674980796906,
+        "negative": 1,
+        "positive": 383,
+        "prompts": 12
+      },
+      "singleton8": {
+        "delta": 0.4244791666666667,
+        "hi": 1.3204427083333314,
+        "lo": -0.5235026041666666,
+        "negative": 161,
+        "positive": 192,
+        "prompts": 12
+      },
+      "straddle_wheel": {
+        "delta": -0.109375,
+        "hi": -0.07291666666666667,
+        "lo": -0.14583333333333331,
+        "negative": 24,
+        "positive": 9,
+        "prompts": 2
+      },
+      "strict": {
+        "delta": -0.9791666666666666,
+        "hi": -0.6639973958333343,
+        "lo": -1.296875,
+        "negative": 218,
+        "positive": 110,
+        "prompts": 12
+      }
+    },
+    "playing keys": {
+      "action": {
+        "delta": 0.0,
+        "hi": 0.0,
+        "lo": 0.0,
+        "negative": 0,
+        "positive": 0,
+        "prompts": 4
+      },
+      "actor": {
+        "delta": 0.0,
+        "hi": 0.0,
+        "lo": 0.0,
+        "negative": 0,
+        "positive": 0,
+        "prompts": 4
+      },
+      "actor_action_pose": {
+        "delta": 0.0,
+        "hi": 0.0,
+        "lo": 0.0,
+        "negative": 0,
+        "positive": 0,
+        "prompts": 4
+      },
+      "body_behind_door": {},
+      "color": {
+        "delta": 0.0,
+        "hi": 0.0234375,
+        "lo": -0.0234375,
+        "negative": 1,
+        "positive": 1,
+        "prompts": 4
+      },
+      "contact": {
+        "delta": -0.023437500000000014,
+        "hi": 0.07291666666666667,
+        "lo": -0.13802083333333334,
+        "negative": 20,
+        "positive": 18,
+        "prompts": 4
+      },
+      "contact_all": {
+        "delta": -0.0234375,
+        "hi": 0.1953125,
+        "lo": -0.265625,
+        "negative": 20,
+        "positive": 17,
+        "prompts": 4
+      },
+      "contact_majority": {
+        "delta": -0.0390625,
+        "hi": 0.015625,
+        "lo": -0.1171875,
+        "negative": 8,
+        "positive": 3,
+        "prompts": 4
+      },
+      "continuity": {
+        "delta": 0.004933200381650089,
+        "hi": 0.007345666944916028,
+        "lo": 0.003072225953516173,
+        "negative": 43,
+        "positive": 85,
+        "prompts": 4
+      },
+      "continuityDeficit": {
+        "delta": -0.01671937499577665,
+        "hi": -0.014478179449188009,
+        "lo": -0.02038630881920519,
+        "negative": 116,
+        "positive": 12,
+        "prompts": 4
+      },
+      "diagonalContinuity": {
+        "delta": 0.01589973961135064,
+        "hi": 0.021619804330184,
+        "lo": 0.011944484499912554,
+        "negative": 15,
+        "positive": 113,
+        "prompts": 4
+      },
+      "edgeRate": {
+        "delta": -0.003725743333405262,
+        "hi": -0.002369070477051945,
+        "lo": -0.005683733381622655,
+        "negative": 123,
+        "positive": 5,
+        "prompts": 4
+      },
+      "estimated_facing": {
+        "delta": 0.0078125,
+        "hi": 0.015625,
+        "lo": 0.0,
+        "negative": 1,
+        "positive": 4,
+        "prompts": 4
+      },
+      "explicit_color": {
+        "delta": 0.0,
+        "hi": 0.0234375,
+        "lo": -0.0234375,
+        "negative": 1,
+        "positive": 1,
+        "prompts": 4
+      },
+      "eye_peak": {
+        "delta": 0.03756545257056132,
+        "hi": 0.05050725070759654,
+        "lo": 0.0246236544335261,
+        "negative": 39,
+        "positive": 89,
+        "prompts": 4
+      },
+      "fault_clean": {
+        "delta": 0.0,
+        "hi": 0.0,
+        "lo": 0.0,
+        "negative": 0,
+        "positive": 0,
+        "prompts": 4
+      },
+      "fault_front": {
+        "delta": 0.0,
+        "hi": 0.0,
+        "lo": 0.0,
+        "negative": 0,
+        "positive": 0,
+        "prompts": 4
+      },
+      "fault_offset": {
+        "delta": 0.0,
+        "hi": 0.0,
+        "lo": 0.0,
+        "negative": 0,
+        "positive": 0,
+        "prompts": 4
+      },
+      "gear_endpoints": {
+        "delta": 0.0,
+        "hi": 0.0,
+        "lo": 0.0,
+        "negative": 0,
+        "positive": 0,
+        "prompts": 4
+      },
+      "gear_proximity": {
+        "delta": -0.002604166666666667,
+        "hi": 0.0,
+        "lo": -0.0078125,
+        "negative": 1,
+        "positive": 0,
+        "prompts": 4
+      },
+      "gridEdges": {
+        "delta": -0.020741599071383118,
+        "hi": -0.014909851171964361,
+        "lo": -0.029624287909213422,
+        "negative": 128,
+        "positive": 0,
+        "prompts": 4
+      },
+      "gridExcess": {
+        "delta": -0.022543831601765058,
+        "hi": -0.016739830221308358,
+        "lo": -0.0315899326391663,
+        "negative": 128,
+        "positive": 0,
+        "prompts": 4
+      },
+      "insideContinuity": {
+        "delta": -0.01178617461412656,
+        "hi": -0.008052431375244104,
+        "lo": -0.015932476000957034,
+        "negative": 120,
+        "positive": 8,
+        "prompts": 4
+      },
+      "insideEdges": {
+        "delta": 0.0018022325303819438,
+        "hi": 0.0020813412136501726,
+        "lo": 0.0014820098876953125,
+        "negative": 10,
+        "positive": 118,
+        "prompts": 4
+      },
+      "isolated_eye_color": {
+        "delta": -0.0004536032356855837,
+        "hi": -0.00014036290555400043,
+        "lo": -0.0007598460775185891,
+        "negative": 77,
+        "positive": 43,
+        "prompts": 4
+      },
+      "key_positions": {
+        "delta": -0.03385416666666667,
+        "hi": 0.07291666666666667,
+        "lo": -0.15885416666666669,
+        "negative": 21,
+        "positive": 16,
+        "prompts": 4
+      },
+      "landmark_visible": {
+        "delta": 0.0078125,
+        "hi": 0.015625,
+        "lo": 0.0,
+        "negative": 0,
+        "positive": 3,
+        "prompts": 4
+      },
+      "mean_joint_peak": {
+        "delta": 0.026122152339667082,
+        "hi": 0.04655635030940175,
+        "lo": 0.011102617718279362,
+        "negative": 33,
+        "positive": 95,
+        "prompts": 4
+      },
+      "pose": {
+        "delta": 0.0,
+        "hi": 0.0,
+        "lo": 0.0,
+        "negative": 0,
+        "positive": 0,
+        "prompts": 4
+      },
+      "sameInkContinuity": {
+        "delta": 0.028618194442365068,
+        "hi": 0.035222574082388165,
+        "lo": 0.023787694622647224,
+        "negative": 2,
+        "positive": 126,
+        "prompts": 4
+      },
+      "singleton8": {
+        "delta": -1.9375,
+        "hi": -0.671875,
+        "lo": -3.203125,
+        "negative": 80,
+        "positive": 39,
+        "prompts": 4
+      },
+      "straddle_wheel": {},
+      "strict": {
+        "delta": -1.0390625,
+        "hi": -0.6484375,
+        "lo": -1.4375,
+        "negative": 78,
+        "positive": 29,
+        "prompts": 4
+      }
+    },
+    "seen": {
+      "action": {
+        "delta": 0.0,
+        "hi": 0.0,
+        "lo": 0.0,
+        "negative": 0,
+        "positive": 0,
+        "prompts": 12
+      },
+      "actor": {
+        "delta": 0.0,
+        "hi": 0.0078125,
+        "lo": -0.0078125,
+        "negative": 3,
+        "positive": 3,
+        "prompts": 12
+      },
+      "actor_action_pose": {
+        "delta": 0.0,
+        "hi": 0.0078125,
+        "lo": -0.0078125,
+        "negative": 3,
+        "positive": 3,
+        "prompts": 12
+      },
+      "body_behind_door": {
+        "delta": 0.0,
+        "hi": 0.010416666666666668,
+        "lo": -0.010416666666666668,
+        "negative": 2,
+        "positive": 2,
+        "prompts": 2
+      },
+      "color": {
+        "delta": 0.0026041666666666665,
+        "hi": 0.0078125,
+        "lo": 0.0,
+        "negative": 0,
+        "positive": 1,
+        "prompts": 12
+      },
+      "contact": {
+        "delta": 0.03993055555555556,
+        "hi": 0.07465277777777778,
+        "lo": 0.0078125,
+        "negative": 19,
+        "positive": 56,
+        "prompts": 12
+      },
+      "contact_all": {
+        "delta": 0.06510416666666667,
+        "hi": 0.12239583333333333,
+        "lo": 0.010416666666666666,
+        "negative": 19,
+        "positive": 44,
+        "prompts": 12
+      },
+      "contact_majority": {
+        "delta": 0.041666666666666664,
+        "hi": 0.08072916666666667,
+        "lo": 0.0078125,
+        "negative": 4,
+        "positive": 20,
+        "prompts": 12
+      },
+      "continuity": {
+        "delta": 0.00821016034180259,
+        "hi": 0.011877858236744027,
+        "lo": 0.0043707444067057665,
+        "negative": 102,
+        "positive": 282,
+        "prompts": 12
+      },
+      "continuityDeficit": {
+        "delta": -0.021634664736249327,
+        "hi": -0.016159936030798776,
+        "lo": -0.02669284243735999,
+        "negative": 350,
+        "positive": 34,
+        "prompts": 12
+      },
+      "diagonalContinuity": {
+        "delta": 0.0217040706895449,
+        "hi": 0.02629450662642167,
+        "lo": 0.01669465806821474,
+        "negative": 27,
+        "positive": 357,
+        "prompts": 12
+      },
+      "edgeRate": {
+        "delta": -0.00478379899059242,
+        "hi": -0.0033029571118172027,
+        "lo": -0.006610266098938984,
+        "negative": 372,
+        "positive": 12,
+        "prompts": 12
+      },
+      "estimated_facing": {
+        "delta": 0.001736111111111111,
+        "hi": 0.006076388888888889,
+        "lo": -0.0017361111111111112,
+        "negative": 1,
+        "positive": 3,
+        "prompts": 12
+      },
+      "explicit_color": {
+        "delta": 0.0026041666666666665,
+        "hi": 0.0078125,
+        "lo": 0.0,
+        "negative": 0,
+        "positive": 1,
+        "prompts": 12
+      },
+      "eye_peak": {
+        "delta": 0.019036975728037458,
+        "hi": 0.03310058851008458,
+        "lo": 0.005541864440116721,
+        "negative": 172,
+        "positive": 212,
+        "prompts": 12
+      },
+      "fault_clean": {
+        "delta": 0.0,
+        "hi": 0.0,
+        "lo": 0.0,
+        "negative": 0,
+        "positive": 0,
+        "prompts": 4
+      },
+      "fault_front": {
+        "delta": 0.0,
+        "hi": 0.0,
+        "lo": 0.0,
+        "negative": 0,
+        "positive": 0,
+        "prompts": 4
+      },
+      "fault_offset": {
+        "delta": 0.0,
+        "hi": 0.0,
+        "lo": 0.0,
+        "negative": 0,
+        "positive": 0,
+        "prompts": 4
+      },
+      "gear_endpoints": {
+        "delta": 0.005208333333333334,
+        "hi": 0.010416666666666668,
+        "lo": 0.0,
+        "negative": 0,
+        "positive": 2,
+        "prompts": 4
+      },
+      "gear_proximity": {
+        "delta": 0.030381944444444448,
+        "hi": 0.05902777777777777,
+        "lo": 0.006076388888888889,
+        "negative": 5,
+        "positive": 29,
+        "prompts": 12
+      },
+      "gridEdges": {
+        "delta": -0.02415621421579492,
+        "hi": -0.019036503982863953,
+        "lo": -0.03064956019219805,
+        "negative": 384,
+        "positive": 0,
+        "prompts": 12
+      },
+      "gridExcess": {
+        "delta": -0.025668035256195668,
+        "hi": -0.02078805553788571,
+        "lo": -0.03184017058099309,
+        "negative": 384,
+        "positive": 0,
+        "prompts": 12
+      },
+      "insideContinuity": {
+        "delta": -0.013424504394446741,
+        "hi": -0.01067220589880148,
+        "lo": -0.016562488613751567,
+        "negative": 363,
+        "positive": 21,
+        "prompts": 12
+      },
+      "insideEdges": {
+        "delta": 0.001511821040400752,
+        "hi": 0.001937571278324832,
+        "lo": 0.001090480663158275,
+        "negative": 57,
+        "positive": 327,
+        "prompts": 12
+      },
+      "isolated_eye_color": {
+        "delta": 7.651312983062568e-05,
+        "hi": 0.0004135891130879268,
+        "lo": -0.0002695407391584331,
+        "negative": 181,
+        "positive": 193,
+        "prompts": 12
+      },
+      "key_positions": {
+        "delta": -0.015625,
+        "hi": -0.010416666666666668,
+        "lo": -0.020833333333333336,
+        "negative": 6,
+        "positive": 5,
+        "prompts": 2
+      },
+      "landmark_visible": {
+        "delta": 0.017361111111111115,
+        "hi": 0.02951388888888889,
+        "lo": 0.0078125,
+        "negative": 7,
+        "positive": 25,
+        "prompts": 12
+      },
+      "mean_joint_peak": {
+        "delta": 0.024240634714563686,
+        "hi": 0.0335906308532382,
+        "lo": 0.014291107371294251,
+        "negative": 112,
+        "positive": 272,
+        "prompts": 12
+      },
+      "pose": {
+        "delta": 0.0,
+        "hi": 0.0,
+        "lo": 0.0,
+        "negative": 0,
+        "positive": 0,
+        "prompts": 12
+      },
+      "sameInkContinuity": {
+        "delta": 0.03678223301217672,
+        "hi": 0.04276028725246107,
+        "lo": 0.03177203370612817,
+        "negative": 1,
+        "positive": 383,
+        "prompts": 12
+      },
+      "singleton8": {
+        "delta": -1.3151041666666667,
+        "hi": -0.4348958333333333,
+        "lo": -2.15625,
+        "negative": 220,
+        "positive": 143,
+        "prompts": 12
+      },
+      "straddle_wheel": {
+        "delta": -0.005208333333333334,
+        "hi": 0.020833333333333332,
+        "lo": -0.03125,
+        "negative": 4,
+        "positive": 5,
+        "prompts": 2
+      },
+      "strict": {
+        "delta": -1.1979166666666667,
+        "hi": -0.7838541666666666,
+        "lo": -1.6328125,
+        "negative": 234,
+        "positive": 95,
+        "prompts": 12
+      }
+    }
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "contacts": {
+    "cycling/farGrip": {
+      "count": 468,
+      "offsetWithin2": 0,
+      "within1": 468,
+      "within2": 468
+    },
+    "cycling/farPedal": {
+      "count": 468,
+      "offsetWithin2": 0,
+      "within1": 468,
+      "within2": 468
+    },
+    "cycling/nearGrip": {
+      "count": 468,
+      "offsetWithin2": 0,
+      "within1": 468,
+      "within2": 468
+    },
+    "cycling/nearPedal": {
+      "count": 468,
+      "offsetWithin2": 0,
+      "within1": 468,
+      "within2": 468
+    },
+    "driving/farGrip": {
+      "count": 468,
+      "offsetWithin2": 0,
+      "within1": 468,
+      "within2": 468
+    },
+    "driving/nearGrip": {
+      "count": 468,
+      "offsetWithin2": 0,
+      "within1": 468,
+      "within2": 468
+    },
+    "riding/farGrip": {
+      "count": 468,
+      "offsetWithin2": 0,
+      "within1": 468,
+      "within2": 468
+    },
+    "riding/nearGrip": {
+      "count": 468,
+      "offsetWithin2": 0,
+      "within1": 468,
+      "within2": 468
+    },
+    "riding/nearPeg": {
+      "count": 468,
+      "offsetWithin2": 0,
+      "within1": 468,
+      "within2": 468
+    },
+    "skateboarding/farContact": {
+      "count": 468,
+      "offsetWithin2": 0,
+      "within1": 468,
+      "within2": 468
+    },
+    "skateboarding/nearContact": {
+      "count": 468,
+      "offsetWithin2": 0,
+      "within1": 468,
+      "within2": 468
+    },
+    "snowboarding/farContact": {
+      "count": 468,
+      "offsetWithin2": 0,
+      "within1": 468,
+      "within2": 468
+    },
+    "snowboarding/nearContact": {
+      "count": 468,
+      "offsetWithin2": 0,
+      "within1": 468,
+      "within2": 468
+    },
+    "surfing/farContact": {
+      "count": 468,
+      "offsetWithin2": 0,
+      "within1": 468,
+      "within2": 468
+    },
+    "surfing/nearContact": {
+      "count": 468,
+      "offsetWithin2": 0,
+      "within1": 468,
+      "within2": 468
+    }
+  },
+  "headVisibility": {
+    "cycling": {
+      "count": 468,
+      "mean": 0.931356,
+      "minimum": 0.864666
+    },
+    "dancing": {
+      "count": 468,
+      "mean": 0.950718,
+      "minimum": 0.737517
+    },
+    "driving": {
+      "count": 468,
+      "mean": 0.93817,
+      "minimum": 0.751929
+    },
+    "jumping": {
+      "count": 468,
+      "mean": 0.961787,
+      "minimum": 0.70791
+    },
+    "riding": {
+      "count": 468,
+      "mean": 0.95847,
+      "minimum": 0.883783
+    },
+    "running": {
+      "count": 468,
+      "mean": 0.970221,
+      "minimum": 0.855943
+    },
+    "skateboarding": {
+      "count": 468,
+      "mean": 0.962855,
+      "minimum": 0.878922
+    },
+    "sleeping": {
+      "count": 468,
+      "mean": 0.953495,
+      "minimum": 0.876524
+    },
+    "snowboarding": {
+      "count": 468,
+      "mean": 0.953658,
+      "minimum": 0.811312
+    },
+    "surfing": {
+      "count": 468,
+      "mean": 0.954951,
+      "minimum": 0.764472
+    }
+  },
+  "issues": {
+    "hiddenInnerBand": [
+      4582,
+      6529,
+      6636,
+      8856,
+      8881
+    ]
+  },
+  "landmarksBySplit": {
+    "test_transfer": 738,
+    "train": 6282
+  },
+  "occlusion": {
+    "doorAtHip": 468
+  },
+  "overlapCounts": {
+    "actorAction": 0,
+    "actors": 26,
+    "bodyIdentity": 282,
+    "captions": 0,
+    "foregrounds": 0,
+    "frames": 0,
+    "headLabels": 75,
+    "motions": 10,
+    "portraitId": 78,
+    "source": 0,
+    "worlds": 338
+  },
+  "pelicanCyclingRainbowVisibleBands": {
+    "8": 9
+  },
+  "rainbowVisibleBands": {
+    "7": 5,
+    "8": 1165
+  },
+  "reconstructedBySplit": {
+    "test_transfer": 936,
+    "train": 8424
+  },
+  "test_transfer": {
+    "distinctBackgrounds": 338,
+    "distinctHeads": 78,
+    "foregrounds": 468,
+    "pairs": 26,
+    "rows": 936
+  },
+  "totals": {
+    "count": 7020,
+    "offsetWithin2": 0,
+    "within1": 7020,
+    "within2": 7020
+  },
+  "train": {
+    "distinctBackgrounds": 383,
+    "distinctHeads": 117,
+    "foregrounds": 4212,
+    "pairs": 234,
+    "rows": 8424
+  },
+  "worstDistance": {
+    "cycling/farGrip": 0,
+    "cycling/farPedal": 0,
+    "cycling/nearGrip": 0,
+    "cycling/nearPedal": 0,
+    "driving/farGrip": 0,
+    "driving/nearGrip": 0,
+    "riding/farGrip": 1,
+    "riding/nearGrip": 0,
+    "riding/nearPeg": 1,
+    "skateboarding/farContact": 0,
+    "skateboarding/nearContact": 0,
+    "snowboarding/farContact": 0,
+    "snowboarding/nearContact": 0,
+    "surfing/farContact": 0,
+    "surfing/nearContact": 0
+  }
+}

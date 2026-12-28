@@ -1,0 +1,232 @@
+{
+  "version": 1,
+  "name": "Vardrive",
+  "actor": "toad",
+  "action": "driving",
+  "object": "convertible",
+  "width": 192,
+  "height": 128,
+  "transparent": 16,
+  "palette": [
+    [
+      23,
+      20,
+      38
+    ],
+    [
+      56,
+      50,
+      81
+    ],
+    [
+      116,
+      73,
+      151
+    ],
+    [
+      187,
+      131,
+      217
+    ],
+    [
+      119,
+      56,
+      70
+    ],
+    [
+      222,
+      87,
+      72
+    ],
+    [
+      255,
+      150,
+      84
+    ],
+    [
+      255,
+      210,
+      119
+    ],
+    [
+      255,
+      241,
+      201
+    ],
+    [
+      23,
+      75,
+      99
+    ],
+    [
+      37,
+      138,
+      150
+    ],
+    [
+      99,
+      206,
+      191
+    ],
+    [
+      182,
+      231,
+      219
+    ],
+    [
+      82,
+      132,
+      78
+    ],
+    [
+      178,
+      207,
+      95
+    ],
+    [
+      250,
+      148,
+      171
+    ]
+  ],
+  "defaultColor": "blue",
+  "colors": [
+    "blue",
+    "green",
+    "purple",
+    "rose",
+    "golden"
+  ],
+  "lights": [
+    "daylight",
+    "sunset",
+    "moonlight",
+    "dawn"
+  ],
+  "toads": {
+    "train": [
+      "brook",
+      "dune",
+      "willow",
+      "spade"
+    ],
+    "test": [
+      "moss",
+      "cinder"
+    ]
+  },
+  "cars": {
+    "train": [
+      "roadster",
+      "fin",
+      "buggy",
+      "tourer"
+    ],
+    "test": [
+      "racer",
+      "landau"
+    ]
+  },
+  "heldPairs": [
+    [
+      "brook",
+      "fin"
+    ],
+    [
+      "dune",
+      "buggy"
+    ],
+    [
+      "willow",
+      "tourer"
+    ],
+    [
+      "spade",
+      "roadster"
+    ]
+  ],
+  "trainingWorlds": [
+    "mountains",
+    "cherry grove",
+    "sea cliffs",
+    "cherry pond",
+    "pine lake",
+    "harbor",
+    "canal"
+  ],
+  "reservedWorlds": [
+    "city"
+  ],
+  "pose": {
+    "lean": [
+      -5,
+      -3,
+      -1
+    ],
+    "steering": [
+      -2,
+      -1,
+      1,
+      2
+    ],
+    "reach": [
+      -2,
+      0,
+      2
+    ],
+    "pitch": [
+      -2,
+      0,
+      2
+    ],
+    "bounce": [
+      -1,
+      1
+    ]
+  },
+  "poseTrainStop": 200,
+  "permutation": {
+    "multiplier": 137,
+    "offset": 162,
+    "modulus": 216
+  },
+  "parts": [
+    "clear",
+    "head",
+    "eye",
+    "torso",
+    "neck",
+    "farArm",
+    "nearArm",
+    "farHand",
+    "nearHand",
+    "farLeg",
+    "nearLeg",
+    "farFoot",
+    "nearFoot",
+    "detail",
+    "crest",
+    "frontTire",
+    "rearTire",
+    "frontHub",
+    "rearHub",
+    "frame",
+    "motor",
+    "bodywork",
+    "seat",
+    "controls",
+    "lamp",
+    "windshield",
+    "windshieldFrame",
+    "cargo",
+    "dash",
+    "mirror",
+    "trim",
+    "farGrip",
+    "nearGrip",
+    "door",
+    "frontFender",
+    "rearFender"
+  ],
+  "generator": "Original toad anatomy, vehicle paths and rig. No imported images, pretrained weights or downloaded artwork."
+}

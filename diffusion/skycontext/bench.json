@@ -1,0 +1,29 @@
+{
+  "prompts": 96,
+  "rounds": 3,
+  "shaper": "15.0.0",
+  "times": {
+    "SkyV": {
+      "fasterThanBaseline": 0,
+      "mean": 10.744513541666667,
+      "median": 10.252849999999999,
+      "p95": 13.639259999999997,
+      "rows": 288
+    },
+    "look": {
+      "fasterThanBaseline": 11,
+      "mean": 14.012097222222222,
+      "median": 13.42765,
+      "p95": 17.807505,
+      "rows": 288
+    },
+    "lookMode": {
+      "fasterThanBaseline": 18,
+      "mean": 13.502743402777778,
+      "median": 12.958499999999999,
+      "p95": 16.730189999999997,
+      "rows": 288
+    }
+  },
+  "unit": "milliseconds"
+}

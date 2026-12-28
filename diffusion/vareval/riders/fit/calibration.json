@@ -1,0 +1,34 @@
+{
+  "grip": {
+    "threshold": 0.825,
+    "correctPositive": 60,
+    "totalPositive": 60,
+    "falsePositive": 0,
+    "totalNegative": 180,
+    "balancedAccuracy": 1.0,
+    "positiveMedian": 0.982414,
+    "negativeMedian": 1.0500000000000001e-05
+  },
+  "wheel": {
+    "threshold": 0.2,
+    "correctPositive": 59,
+    "totalPositive": 60,
+    "falsePositive": 1,
+    "totalNegative": 60,
+    "balancedAccuracy": 0.98333,
+    "positiveMedian": 0.333333,
+    "negativeMedian": 0.055556
+  },
+  "weights": "ac1d6169ce86ecbd45b76a000f53774a85a31d643f2495f85b69171a7402be4e",
+  "split": "ba5e28613676fe5259c518b39597cd51fb31a4b6346bd30e95f83f5baf0d55e7",
+  "decisionSource": "f10f5be096d99df10bc44d8be5c70564a87703b2bad5cb3df3bb80f0b64a088c",
+  "support": "53b9e9ad33648721dfc85a1aca6f6b97c249bff97ea82e6516243b666351e256",
+  "supportSource": "d76db077ccbfc70dba63d5a39287c7346761c4b66d4fed7f24f4b13671985c69",
+  "negatives": [
+    "erase one hand",
+    "erase one grip",
+    "move one hand up 14 pixels",
+    "erase one tire and hub"
+  ],
+  "criterion": "Maximize calibration balanced accuracy on a 0.05 to 0.95 grid by 0.025, ties toward 0.50."
+}

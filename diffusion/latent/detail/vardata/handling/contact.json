@@ -1,0 +1,45 @@
+{
+  "actionOnly": {
+    "faceMAE": 3.1295454545454544,
+    "mae": 4.5375,
+    "max": 20.0,
+    "propMAE": 5.945454545454545,
+    "within2": 0.06136363636363636,
+    "within4": 0.17727272727272728
+  },
+  "allFit": {
+    "faceMAE": 0.004545454545454545,
+    "mae": 0.12272727272727273,
+    "max": 2.0,
+    "propMAE": 0.2409090909090909,
+    "within2": 1.0,
+    "within4": 1.0
+  },
+  "axes": [
+    "face",
+    "prop"
+  ],
+  "crossFit": {
+    "faceMAE": 0.011363636363636364,
+    "mae": 0.21704545454545454,
+    "max": 4.0,
+    "propMAE": 0.42272727272727273,
+    "within2": 0.9659090909090909,
+    "within4": 1.0
+  },
+  "dimensions": [
+    208,
+    4
+  ],
+  "inputs": [
+    "action",
+    "design",
+    "gesture"
+  ],
+  "method": "pairwise ridge on interactions, l2=0.012, snap to 2px grid",
+  "partition": "(action_index+design_index+gesture)%5",
+  "rows": 440,
+  "seed": null,
+  "source": "f2b3543e3bc04b41a585577d5d8cb4486da3a0435821b72008764941f3296b7f",
+  "weightsHash": "dd3374b5f56a426e9ed541192ddc31dd5708d02a9c907c7a3dfaabc5b6e8e192"
+}

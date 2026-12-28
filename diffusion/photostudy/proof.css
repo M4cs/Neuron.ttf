@@ -1,0 +1,33 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f7f5ee;color:#18191b;font:500 16px/1.4 Grotesk,Arial,sans-serif}
+main{width:min(94%,1472px);margin:0 auto;padding:20px 0 36px}
+header{display:flex;align-items:center;gap:8px;font-weight:700;letter-spacing:-.02em}
+header span,figcaption,.cap span{font:500 12px/1.25 Plex,monospace;letter-spacing:-.02em}
+header span{margin-left:auto}
+.symbol{height:28px;color:#ff592b}
+h1{font-size:clamp(42px,5vw,68px);font-weight:700;line-height:1;letter-spacing:-.075em;margin:0}
+em{font-style:normal;color:#ff592b}
+.title,.cap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.title{margin:17px 0 8px}
+.controls{display:flex;gap:4px;padding:4px;background:#e8e5db;border-radius:10px;font-size:15px}
+.controls label{cursor:pointer;padding:9px 18px;position:relative;border-radius:7px}
+.controls input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
+.controls label:has(:checked){background:#18191b;color:white}
+.controls label:has(:focus-visible){outline:3px solid #e24b1c}
+.intro{margin:12px 0 17px;color:#4d4a43}
+section{display:none}
+main:has(#t0:checked) .v0,main:has(#t1:checked) .v1,main:has(#t2:checked) .v2{display:block}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.grid figure{margin:0;position:relative}
+.grid img{width:100%;height:auto;display:block;border-radius:6px}
+.pixel{image-rendering:pixelated}
+figcaption{color:#34342f;font-size:12px;margin:2px 0 5px}
+.cap{font-size:14px;margin:5px 0 14px;line-height:1.2}
+a{color:inherit;text-underline-offset:3px}
+.detail{border-left:4px solid #fd542c;background:#ede9dd;padding:14px 18px;margin:24px 0}
+footer{border-top:1px solid #cdc8c0;margin-top:25px}
+footer h2{letter-spacing:-.04em;margin:18px 0 10px}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.cols p{margin:0;font-size:14px}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.cols{grid-template-columns:1fr;gap:12px}.controls label{padding:8px 12px}}
+@media(max-width:500px){.controls{font-size:13px}.controls label{padding:8px}header span{font-size:10px}.cap span{font-size:10px}figcaption{font-size:10px}.intro{font-size:14px}.title{gap:15px}}

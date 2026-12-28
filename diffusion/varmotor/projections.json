@@ -1,0 +1,79 @@
+{
+  "model": "cfbc14ee1a3c88997debaa40ead96ee705bc5462bb51a358eae5ade38a9dd7bd",
+  "source": "bdbe894fd932dd6cd66b098dcd1d9d031d49fba28ced0f210faa6899c2b8caaf",
+  "actors": [
+    "bear",
+    "hamster",
+    "koala",
+    "lion",
+    "panda",
+    "polar bear",
+    "raccoon",
+    "wolf",
+    "axolotl",
+    "guinea pig",
+    "squirrel",
+    "lemur",
+    "corgi",
+    "husky",
+    "pug",
+    "golden retriever",
+    "calico cat",
+    "panther",
+    "chinchilla",
+    "flying squirrel",
+    "meerkat",
+    "wombat",
+    "hyena",
+    "warthog",
+    "chimpanzee",
+    "fennec fox",
+    "dalmatian",
+    "border collie",
+    "french bulldog",
+    "tuxedo cat",
+    "snow leopard",
+    "cheetah"
+  ],
+  "projectedGeometry": 2048,
+  "colorEquivalentRows": 12288,
+  "positiveTests": {
+    "riding collar": 960,
+    "riding nearHand": 1024,
+    "riding nearGrip": 1024,
+    "riding farHand": 1024,
+    "riding farGrip": 1024,
+    "riding frontWheel": 1024,
+    "riding rearWheel": 1024,
+    "riding nearFoot": 1024,
+    "riding footpeg": 1024,
+    "riding saddle": 1024,
+    "driving collar": 832,
+    "driving nearHand": 1024,
+    "driving nearGrip": 1024,
+    "driving farHand": 1024,
+    "driving farGrip": 1024,
+    "driving frontWheel": 1024,
+    "driving rearWheel": 1024,
+    "driving door": 1024,
+    "driving windshield": 1024,
+    "driving bodyBehindDoor": 1024,
+    "driving wheelHub": 1024
+  },
+  "frontPlaneUncoveredShare": {
+    "riding": {
+      "n": 1024,
+      "minimum": 0.732904,
+      "mean": 0.877044
+    },
+    "driving": {
+      "n": 1024,
+      "minimum": 0.653258,
+      "mean": 0.860757
+    }
+  },
+  "issues": {
+    "contact riding collar": 64,
+    "contact driving collar": 192
+  }
+}

@@ -1,0 +1,491 @@
+{
+  "cases": [
+    {
+      "changingActor": 23.362376,
+      "changingBackdrop": 45.498098,
+      "changingTape": 1.463609,
+      "coarse": {
+        "backdrop": 70.873033,
+        "backdrop+tape": 0.10748,
+        "foreground": 28.025463,
+        "foreground+backdrop": 0.835655,
+        "foreground+backdrop+tape": 0.004227,
+        "foreground+tape": 0.038471,
+        "tape": 0.115672
+      },
+      "headerAB": 23.701986,
+      "headerAF": 0.0,
+      "headerAK": 45.227051,
+      "palette": {
+        "backdrop": 52.340056,
+        "backdrop+tape": 1.103432,
+        "foreground": 42.82623,
+        "foreground+backdrop": 1.515756,
+        "foreground+backdrop+tape": 0.050239,
+        "foreground+tape": 0.80183,
+        "tape": 1.362457
+      },
+      "prompt": "a wizard eating a blackberry"
+    },
+    {
+      "changingActor": 29.962145,
+      "changingBackdrop": 40.076548,
+      "changingTape": 0.856001,
+      "coarse": {
+        "backdrop": 42.576503,
+        "backdrop+tape": 0.034291,
+        "foreground": 54.141344,
+        "foreground+backdrop": 3.139486,
+        "foreground+backdrop+tape": 0.006243,
+        "foreground+tape": 0.054345,
+        "tape": 0.047788
+      },
+      "headerAB": 27.734375,
+      "headerAF": 0.0,
+      "headerAK": 40.470378,
+      "palette": {
+        "backdrop": 42.357434,
+        "backdrop+tape": 0.468443,
+        "foreground": 51.393466,
+        "foreground+backdrop": 4.356218,
+        "foreground+backdrop+tape": 0.082749,
+        "foreground+tape": 0.705615,
+        "tape": 0.636074
+      },
+      "prompt": "a cat throwing a ball"
+    },
+    {
+      "changingActor": 30.029844,
+      "changingBackdrop": 41.114807,
+      "changingTape": 0.821194,
+      "coarse": {
+        "backdrop": 43.734652,
+        "backdrop+tape": 0.035895,
+        "foreground": 54.39517,
+        "foreground+backdrop": 1.740693,
+        "foreground+backdrop+tape": 0.006464,
+        "foreground+tape": 0.040958,
+        "tape": 0.046167
+      },
+      "headerAB": 27.294922,
+      "headerAF": 0.0,
+      "headerAK": 41.190592,
+      "palette": {
+        "backdrop": 43.336456,
+        "backdrop+tape": 0.485216,
+        "foreground": 51.25727,
+        "foreground+backdrop": 3.626001,
+        "foreground+backdrop+tape": 0.089988,
+        "foreground+tape": 0.580391,
+        "tape": 0.624678
+      },
+      "prompt": "a red panda holding a guitar"
+    },
+    {
+      "changingActor": 19.412816,
+      "changingBackdrop": 54.161784,
+      "changingTape": 1.150201,
+      "coarse": {
+        "backdrop": 64.5134,
+        "backdrop+tape": 0.055716,
+        "foreground": 34.250018,
+        "foreground+backdrop": 1.011941,
+        "foreground+backdrop+tape": 0.020784,
+        "foreground+tape": 0.074147,
+        "tape": 0.073994
+      },
+      "headerAB": 19.970703,
+      "headerAF": 19.091797,
+      "headerAK": 53.601074,
+      "palette": {
+        "backdrop": 61.257458,
+        "backdrop+tape": 0.68917,
+        "foreground": 33.550793,
+        "foreground+backdrop": 2.611779,
+        "foreground+backdrop+tape": 0.235284,
+        "foreground+tape": 0.759799,
+        "tape": 0.895717
+      },
+      "prompt": "a pelican riding a bicycle in a rainbow valley"
+    },
+    {
+      "changingActor": 37.034543,
+      "changingBackdrop": 20.257772,
+      "changingTape": 0.855401,
+      "coarse": {
+        "backdrop": 18.553743,
+        "backdrop+tape": 0.065468,
+        "foreground": 79.491425,
+        "foreground+backdrop": 1.689947,
+        "foreground+backdrop+tape": 0.028567,
+        "foreground+tape": 0.081393,
+        "tape": 0.089457
+      },
+      "headerAB": 38.623047,
+      "headerAF": 39.725749,
+      "headerAK": 19.136556,
+      "palette": {
+        "backdrop": 22.169831,
+        "backdrop+tape": 0.53434,
+        "foreground": 72.486212,
+        "foreground+backdrop": 3.27099,
+        "foreground+backdrop+tape": 0.207462,
+        "foreground+tape": 0.621173,
+        "tape": 0.709992
+      },
+      "prompt": "a robot riding a motorcycle in the mountains"
+    },
+    {
+      "changingActor": 23.89473,
+      "changingBackdrop": 29.204712,
+      "changingTape": 1.563863,
+      "coarse": {
+        "backdrop": 42.225046,
+        "backdrop+tape": 0.193154,
+        "foreground": 54.502941,
+        "foreground+backdrop": 2.740395,
+        "foreground+backdrop+tape": 0.035568,
+        "foreground+tape": 0.073772,
+        "tape": 0.229123
+      },
+      "headerAB": 27.722168,
+      "headerAF": 22.298177,
+      "headerAK": 29.366048,
+      "palette": {
+        "backdrop": 38.677122,
+        "backdrop+tape": 1.592305,
+        "foreground": 53.235908,
+        "foreground+backdrop": 3.647203,
+        "foreground+backdrop+tape": 0.302794,
+        "foreground+tape": 0.701257,
+        "tape": 1.843411
+      },
+      "prompt": "a fox fishing beside a city canal at dawn"
+    },
+    {
+      "changingActor": 17.344691,
+      "changingBackdrop": 25.065969,
+      "changingTape": 0.993605,
+      "coarse": {
+        "backdrop": 49.178717,
+        "backdrop+tape": 0.111106,
+        "foreground": 50.399155,
+        "foreground+backdrop": 0.060134,
+        "foreground+backdrop+tape": 0.004041,
+        "foreground+tape": 0.040558,
+        "tape": 0.206288
+      },
+      "headerAB": 20.528158,
+      "headerAF": 20.100911,
+      "headerAK": 25.179036,
+      "palette": {
+        "backdrop": 45.24032,
+        "backdrop+tape": 1.05552,
+        "foreground": 50.872215,
+        "foreground+backdrop": 0.412831,
+        "foreground+backdrop+tape": 0.041009,
+        "foreground+tape": 0.432327,
+        "tape": 1.945778
+      },
+      "prompt": "an owl driving a car in a city"
+    },
+    {
+      "changingActor": 23.702723,
+      "changingBackdrop": 46.904297,
+      "changingTape": 0.791551,
+      "coarse": {
+        "backdrop": 48.645927,
+        "backdrop+tape": 0.042971,
+        "foreground": 48.648262,
+        "foreground+backdrop": 2.536694,
+        "foreground+backdrop+tape": 0.011187,
+        "foreground+tape": 0.059439,
+        "tape": 0.055521
+      },
+      "headerAB": 22.424316,
+      "headerAF": 19.974772,
+      "headerAK": 45.198568,
+      "palette": {
+        "backdrop": 52.614948,
+        "backdrop+tape": 0.422627,
+        "foreground": 41.355188,
+        "foreground+backdrop": 4.215353,
+        "foreground+backdrop+tape": 0.091579,
+        "foreground+tape": 0.703644,
+        "tape": 0.59666
+      },
+      "prompt": "a raccoon running in a forest"
+    },
+    {
+      "changingActor": 0.0,
+      "changingBackdrop": 35.085042,
+      "changingTape": 0.590939,
+      "coarse": {
+        "backdrop": 99.859806,
+        "backdrop+tape": 0.038308,
+        "foreground": 0,
+        "foreground+backdrop": 0,
+        "foreground+backdrop+tape": 0.0,
+        "foreground+tape": 0,
+        "tape": 0.101886
+      },
+      "headerAB": 0.0,
+      "headerAF": 0.0,
+      "headerAK": 35.058594,
+      "palette": {
+        "backdrop": 96.914775,
+        "backdrop+tape": 0.778542,
+        "foreground": 0,
+        "foreground+backdrop": 0,
+        "foreground+backdrop+tape": 0.0,
+        "foreground+tape": 0,
+        "tape": 2.306682
+      },
+      "prompt": "a spaceship approaching a planet"
+    }
+  ],
+  "groups": {
+    "all": {
+      "changingActor": 22.749319,
+      "changingBackdrop": 37.485448,
+      "changingTape": 1.009596,
+      "coarse": {
+        "backdrop": 53.351203,
+        "backdrop+tape": 0.076043,
+        "foreground": 44.872642,
+        "foreground+backdrop": 1.528327,
+        "foreground+backdrop+tape": 0.013009,
+        "foreground+tape": 0.051454,
+        "tape": 0.107322
+      },
+      "headerAB": 23.111075,
+      "headerAF": 13.465712,
+      "headerAK": 37.158655,
+      "palette": {
+        "backdrop": 50.545378,
+        "backdrop+tape": 0.792177,
+        "foreground": 44.108587,
+        "foreground+backdrop": 2.628459,
+        "foreground+backdrop+tape": 0.122345,
+        "foreground+tape": 0.58956,
+        "tape": 1.213494
+      }
+    },
+    "handling": {
+      "changingActor": 27.784788,
+      "changingBackdrop": 42.229818,
+      "changingTape": 1.046935,
+      "coarse": {
+        "backdrop": 52.394729,
+        "backdrop+tape": 0.059222,
+        "foreground": 45.520659,
+        "foreground+backdrop": 1.905278,
+        "foreground+backdrop+tape": 0.005644,
+        "foreground+tape": 0.044591,
+        "tape": 0.069876
+      },
+      "headerAB": 26.243761,
+      "headerAF": 0.0,
+      "headerAK": 42.296007,
+      "palette": {
+        "backdrop": 46.011315,
+        "backdrop+tape": 0.685697,
+        "foreground": 48.492322,
+        "foreground+backdrop": 3.165992,
+        "foreground+backdrop+tape": 0.074325,
+        "foreground+tape": 0.695946,
+        "tape": 0.874403
+      }
+    },
+    "legacy": {
+      "changingActor": 20.231584,
+      "changingBackdrop": 35.113263,
+      "changingTape": 0.990927,
+      "coarse": {
+        "backdrop": 53.82944,
+        "backdrop+tape": 0.084454,
+        "foreground": 44.548634,
+        "foreground+backdrop": 1.339852,
+        "foreground+backdrop+tape": 0.016691,
+        "foreground+tape": 0.054885,
+        "tape": 0.126045
+      },
+      "headerAB": 21.544732,
+      "headerAF": 20.198568,
+      "headerAK": 34.589979,
+      "palette": {
+        "backdrop": 52.812409,
+        "backdrop+tape": 0.845418,
+        "foreground": 41.916719,
+        "foreground+backdrop": 2.359693,
+        "foreground+backdrop+tape": 0.146355,
+        "foreground+tape": 0.536367,
+        "tape": 1.38304
+      }
+    }
+  },
+  "native": [
+    {
+      "codes": "853b913a8602ddf9ad596bc79984e4ffade021490a7ea42b8214de5d9f630ed5",
+      "inputHash": "93b191e868b53a44088560d4acbd35cbee226c526c2466a5f53d7c70cff3bcdc",
+      "pixels": "3e67ff62cb790e2283260bd7de095846ebb58722e8bdd6c3e49f421c987a024d",
+      "prompt": "a wizard eating a blackberry",
+      "selector": 1,
+      "stage": 8,
+      "tape": 0
+    },
+    {
+      "codes": "ee31ff4e8ba09cbb24fdabfa89f9276783c930d8ee40443a3e794a502be089dd",
+      "inputHash": "37c0115147c5324a1c88d8c439791281fc692e9525293c5f1bdaca73274e041e",
+      "pixels": "d3ac36b271723b14b97f6b2e3dab0714d5dd2da6e23731f1023ee454b56cd003",
+      "prompt": "a wizard eating a blackberry",
+      "selector": 10,
+      "stage": 8,
+      "tape": 0
+    },
+    {
+      "codes": "fb071d3edf21b6709d2659aecf81515d55373b7b6fc243f0115c441a55c51db3",
+      "inputHash": "33898463b66ed362e6f21fa074ded80999a48a86d0871cca7f1b3f4ac92107d3",
+      "pixels": "52135c7f7420aa979272e8b38f0dcf36b1d98145d8c04f9330e1e9b7bcb4b2bd",
+      "prompt": "a cat throwing a ball",
+      "selector": 1,
+      "stage": 8,
+      "tape": 0
+    },
+    {
+      "codes": "dab42000cf0b9dbb371b86fff81dd41637b8cd1b05b48f1eaa7e4b344e846c6f",
+      "inputHash": "ccad8d3d3715138ffd5fa1eedd33fe17228ac86bce92d1168e2d5a55b9d184f1",
+      "pixels": "e0af8efd8fb9c75204d7bead8f89b5f49951f8c04734b1504bcff456d13d45df",
+      "prompt": "a cat throwing a ball",
+      "selector": 10,
+      "stage": 8,
+      "tape": 0
+    },
+    {
+      "codes": "149c44f565ce1b26e3347dbb6be279f5c595471b3cc0d7a17471f60569cfbf6c",
+      "inputHash": "6f255fafb552dd70372986c3ab451ad3b0d701e1f816dcf70f0bbb2cfccc9030",
+      "pixels": "6e0ca44cb732602d1b81133801e55eefd520badbd2e17e638499cfd5fb674fb5",
+      "prompt": "a red panda holding a guitar",
+      "selector": 1,
+      "stage": 8,
+      "tape": 0
+    },
+    {
+      "codes": "3521ee172ebd8009da1d2626112232fccf02c270613ce8e778d60060cf6fd74c",
+      "inputHash": "77dfe303ba5f362a8a2d1d31ff39aeb5700f59ca5d98ebbbacff1b3730a596f7",
+      "pixels": "78ce73dd71c930b821ff2765e035136f00d4260e3c1337bcf954efe36ef1257b",
+      "prompt": "a red panda holding a guitar",
+      "selector": 10,
+      "stage": 8,
+      "tape": 0
+    },
+    {
+      "codes": "1ff24b0e4667ce4af7ea154af5655203fd406b46ba87e6eeb4e94d38fe3899b8",
+      "inputHash": "6d39d1e2a49402f083cec669fa5db4cec2d54e21e16e3013a241afb3ea0a45d6",
+      "pixels": "7d5de79cb8e21108042df2b0dd84676bdb52265afed03428ef8c224e72171b7f",
+      "prompt": "a pelican riding a bicycle in a rainbow valley",
+      "selector": 1,
+      "stage": 8,
+      "tape": 0
+    },
+    {
+      "codes": "31e992d43a6cbac68e8999b7529e7e0d785505b672e8ddc1f3e9390af4421af5",
+      "inputHash": "1bab9afbbe7b2d66234971c0beca13e6c1410ac69f661be16e514ca469a06aa8",
+      "pixels": "840fa7ac5af35db0df0d05e3bf61f53417126b33ed7c8c3a53fd742aceca4d0e",
+      "prompt": "a pelican riding a bicycle in a rainbow valley",
+      "selector": 10,
+      "stage": 8,
+      "tape": 0
+    },
+    {
+      "codes": "5330558e97c7bbb17a7b476ee02df178acb4dab4d2b5d8fce42d08d54f19c487",
+      "inputHash": "d83535aeba9bbdbb1d6dc3ea4ca56b017c31b3f636bfc6e017b2b402deaa0c5c",
+      "pixels": "e32d10022598ae2aca2eac07a6a82d6252524161230dad9a1767ccb96d703ae2",
+      "prompt": "a robot riding a motorcycle in the mountains",
+      "selector": 1,
+      "stage": 8,
+      "tape": 0
+    },
+    {
+      "codes": "8dea259d04b465d7434d8c8cae5d595bce132e366b125256eac3a0fef15d35d3",
+      "inputHash": "cdab4c4fd66fe3aa5bb9ce1dac72c6bb2a909fcdea9970d615ddf024ca5cf89c",
+      "pixels": "a74d94f9ca0021faf3cc7c79779f13ee4d49e80a492c7316c8c74d063da7432d",
+      "prompt": "a robot riding a motorcycle in the mountains",
+      "selector": 10,
+      "stage": 8,
+      "tape": 0
+    },
+    {
+      "codes": "fab60d588fd72da05bea620a47db27f7969731558a11d7d6c320ca5550ef2749",
+      "inputHash": "a604403eb5a120dc98fdf5d8e08ac6d0b98d6ee0f3c3525853c61825348a4aa0",
+      "pixels": "0331e7d8e56ab36e0e56a20eab295b3e309a9cffd287376bbd6293beaff71f70",
+      "prompt": "a fox fishing beside a city canal at dawn",
+      "selector": 1,
+      "stage": 8,
+      "tape": 0
+    },
+    {
+      "codes": "d50080b576073d6002f2c198682fd90869cbcb6bc5170acbe98d94c78ad011f5",
+      "inputHash": "f0ab16b8f4d6a64551ca14bff3d95a54d9239d6469f67e759a72a0b459b9c9ef",
+      "pixels": "2f37fd47a88768b773ba537a0b3df49a1112f76e24817eda2877a00998d72727",
+      "prompt": "a fox fishing beside a city canal at dawn",
+      "selector": 10,
+      "stage": 8,
+      "tape": 0
+    },
+    {
+      "codes": "f34f1ba3cf031f76b7bae5e8feae8f15b045231b407bb346c9d519d91c2f721f",
+      "inputHash": "135802329a382daa537a82716a7680ec639051ed73fb04e602b8a255c7cf473a",
+      "pixels": "779e7af1e53565d9a2ae46adc8145304ea770dbfc4119b3160d774694610206c",
+      "prompt": "an owl driving a car in a city",
+      "selector": 1,
+      "stage": 8,
+      "tape": 0
+    },
+    {
+      "codes": "181bd894f954a3cb6d03b3fdecc3f276599ba57e50692512f66bf63c9b214468",
+      "inputHash": "e3bdc0c038fe46689398ca06c0a8fc4bcb07cecade4da8b405319bcda77b12a0",
+      "pixels": "0de5a43ec69041c8104e0c6ba4c894830b13570a41299b353de53597ee515611",
+      "prompt": "an owl driving a car in a city",
+      "selector": 10,
+      "stage": 8,
+      "tape": 0
+    },
+    {
+      "codes": "77f991f3c7d48bcfee16ddd25cf48c02780a2f673b7d2c0b4f98606b5df81a69",
+      "inputHash": "665aff4d3c3b2feda274173e34e1f4d5fffa06f3d179f661ead178346df9508e",
+      "pixels": "d580db914628f52777c9e8e37c7b45ff9380c520f2f873ac3b919d1c35b0e34c",
+      "prompt": "a raccoon running in a forest",
+      "selector": 1,
+      "stage": 8,
+      "tape": 0
+    },
+    {
+      "codes": "9946041831a8545a4db6071bd0351673991402630bd855cdabeb43a6de9e77da",
+      "inputHash": "1d93c9906876e485683bc21b7069ba9870f2d3fb23194470ac713dbc41002f2d",
+      "pixels": "bb10456b7449ad4c42dd12748dcc16c0b565a034aa014f7853a785aa8875c654",
+      "prompt": "a raccoon running in a forest",
+      "selector": 10,
+      "stage": 8,
+      "tape": 0
+    },
+    {
+      "codes": "a4e38b55c01986c03a75b03128b58d503db29dfe80f03777427c3920b06b597d",
+      "inputHash": "16621ea93848cb0eda9d91b330e6c6932037ab2eee9f503084f93163e1721103",
+      "pixels": "e10ea2cf77d7171fedfca8a5fc8f86ed285bb7faa2ca2c8c89a34461ac49969f",
+      "prompt": "a spaceship approaching a planet",
+      "selector": 1,
+      "stage": 8,
+      "tape": 0
+    },
+    {
+      "codes": "345cf4267e6516f59986d44fea286821f30943d279b2720428a18c0c06475a4f",
+      "inputHash": "98364f04169c23ca4360fa3be06f6e3d46726ac09e80567339f4bf2da91d62fa",
+      "pixels": "55eeb4f96819c913957e433643eb9652602629f7d99ff8a97e7d65616dd1b12e",
+      "prompt": "a spaceship approaching a planet",
+      "selector": 10,
+      "stage": 8,
+      "tape": 0
+    }
+  ]
+}

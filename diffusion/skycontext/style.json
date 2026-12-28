@@ -1,0 +1,39 @@
+{
+  "allStages": 96,
+  "hashes": {
+    "children": "ee858a457e918d5df5356fda5a0dc7b938ac462ad4920b3a21a039509a14ba1d",
+    "coarse": "e4736bfdced8efe5643ca452d004709e07dd13ca29319c3ae70436315ada1bb9",
+    "fields": "f396e84d7d05cdd22328c3f15568279a711038a648371967dd6762f880825506",
+    "fine": "3ffe2fc14b66a85de2a1bd09fe4b4a664bf2c88fd2cc6a14b01921a050bcfdda",
+    "parents": "f4e7714ff8c6d4664b3cff8e621379802d8c0488f560dfe3948771909be3dde2"
+  },
+  "lines": "5d6fff8c9c4b8fbeefa65af39543b5b5dbe458366f67ca61fb806a81931410d4",
+  "mismatches": 0,
+  "native": 768,
+  "pins": {
+    "Sky.ttf": "94987d378d16a4423ef7b4b81851701f232e0171fd287e7ed1b5f15cd677e3c6",
+    "coarse/layout.u16": "f396e84d7d05cdd22328c3f15568279a711038a648371967dd6762f880825506",
+    "coarse/training.npz": "082ca6a0237460c4a8edd9634dd53fa592d1f039aa4d8802fe73df5c3b7457ff",
+    "coarse/transition.u16": "586b9ba331ec496b2daed99ca3d9a3d05345f540fb7484b55dc1514ac1b01d7b",
+    "decoder.u8": "02d498961bb5a2da3cf61408445eb2337cf9f16e9c45b72a5339b096f2b3cea4",
+    "fine/expand.u16": "94fbe54945cafe339ff3896deacb1ad5b06e7fff7e02f955f561edaa0e4b858f",
+    "fine/training.npz": "d3389d0cca05167434d8117b45e87bb4d8bade95657677b0697fcbcab2331613",
+    "fine/transition.u16": "923f7770550f8f1596ebeb43428f88e4c35b80e71d605b3f817106d12ab4da2c",
+    "sky8/coarse.u8": "3368158b12bdc8f840cc63da52a6f725a8723d6a9ea001efea76ac7ac33ac66b"
+  },
+  "preview": "7246ea9310a62de7cb39cdb517e610a73947395acfaed64cbf7a8ab6bc3a0d21",
+  "prompts": 96,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "shaper": "15.0.0",
+  "step8to16": 0.01218769285413954,
+  "visible": "1de59aa8191e2558da043e9701d2a4a9263c9a76553dc0ec76695941e6fe331b"
+}

@@ -1,0 +1,106 @@
+{
+  "candidate": {
+    "all": {
+      "available": 612,
+      "bothMatch": 486,
+      "changed": 594,
+      "fixed": 576,
+      "fixedAndChanged": 558,
+      "total": 612,
+      "verified": 468,
+      "verifiedMedianChangedFraction": 0.033346
+    },
+    "drinking": {
+      "available": 108,
+      "bothMatch": 18,
+      "changed": 108,
+      "fixed": 108,
+      "fixedAndChanged": 108,
+      "total": 108,
+      "verified": 18,
+      "verifiedMedianChangedFraction": 0.024821
+    },
+    "eating": {
+      "available": 270,
+      "bothMatch": 270,
+      "changed": 270,
+      "fixed": 270,
+      "fixedAndChanged": 270,
+      "total": 270,
+      "verified": 270,
+      "verifiedMedianChangedFraction": 0.03186
+    },
+    "holding": {
+      "available": 180,
+      "bothMatch": 180,
+      "changed": 180,
+      "fixed": 180,
+      "fixedAndChanged": 180,
+      "total": 180,
+      "verified": 180,
+      "verifiedMedianChangedFraction": 0.035889
+    },
+    "riding": {
+      "available": 54,
+      "bothMatch": 18,
+      "changed": 36,
+      "fixed": 18,
+      "fixedAndChanged": 0,
+      "total": 54,
+      "verified": 0,
+      "verifiedMedianChangedFraction": null
+    }
+  },
+  "ultra": {
+    "all": {
+      "available": 612,
+      "bothMatch": 378,
+      "changed": 594,
+      "fixed": 342,
+      "fixedAndChanged": 324,
+      "total": 612,
+      "verified": 324,
+      "verifiedMedianChangedFraction": 0.042318
+    },
+    "drinking": {
+      "available": 108,
+      "bothMatch": 0,
+      "changed": 90,
+      "fixed": 18,
+      "fixedAndChanged": 0,
+      "total": 108,
+      "verified": 0,
+      "verifiedMedianChangedFraction": null
+    },
+    "eating": {
+      "available": 270,
+      "bothMatch": 270,
+      "changed": 270,
+      "fixed": 270,
+      "fixedAndChanged": 270,
+      "total": 270,
+      "verified": 270,
+      "verifiedMedianChangedFraction": 0.041667
+    },
+    "holding": {
+      "available": 180,
+      "bothMatch": 54,
+      "changed": 180,
+      "fixed": 54,
+      "fixedAndChanged": 54,
+      "total": 180,
+      "verified": 54,
+      "verifiedMedianChangedFraction": 0.08488
+    },
+    "riding": {
+      "available": 54,
+      "bothMatch": 54,
+      "changed": 54,
+      "fixed": 0,
+      "fixedAndChanged": 0,
+      "total": 54,
+      "verified": 0,
+      "verifiedMedianChangedFraction": null
+    }
+  }
+}

@@ -1,0 +1,338 @@
+{
+  "candidates": 9360,
+  "duplicates": [],
+  "foregrounds": 4680,
+  "hashes": {
+    "rows.jsonl": "1421e414dfcaa4e2563680d99f4929e7a4ed48efb3d74f3bb8ee2f51f41864db",
+    "scenes.u8": "a0a5ed55fec9261e48730951aabe085d3487d44f7b4697c1456495e4fcebc705"
+  },
+  "palette": [
+    [
+      23,
+      20,
+      38
+    ],
+    [
+      56,
+      50,
+      81
+    ],
+    [
+      116,
+      73,
+      151
+    ],
+    [
+      187,
+      131,
+      217
+    ],
+    [
+      119,
+      56,
+      70
+    ],
+    [
+      222,
+      87,
+      72
+    ],
+    [
+      255,
+      150,
+      84
+    ],
+    [
+      255,
+      210,
+      119
+    ],
+    [
+      255,
+      241,
+      201
+    ],
+    [
+      23,
+      75,
+      99
+    ],
+    [
+      37,
+      138,
+      150
+    ],
+    [
+      99,
+      206,
+      191
+    ],
+    [
+      182,
+      231,
+      219
+    ],
+    [
+      82,
+      132,
+      78
+    ],
+    [
+      178,
+      207,
+      95
+    ],
+    [
+      250,
+      148,
+      171
+    ]
+  ],
+  "plan": "1f6ea59dc4c659fada4895aba2fbf3c4f30ac48e901062ab9ce1a3cc70f30760",
+  "ranges": {
+    "test_transfer": [
+      8424,
+      9360
+    ],
+    "train": [
+      0,
+      8424
+    ]
+  },
+  "shape": [
+    9360,
+    128,
+    192
+  ],
+  "sources": {
+    "varbirds": {
+      "__init__.py": "d9e891bf8b261e9678b8a7f9f59a8a780a51b44b3c9d0db9b5af454a9f4be9f9",
+      "out2x/manifest.json": "da1d6c59aa11584b3fbfc816f7369eabebbfff7cf2d69a6c54659c7b266759fa",
+      "plan.json": "7eb6a747818a6bee2b79dc5856cd49a094fe6224837d86542ef92ff3f52fdb77"
+    },
+    "varfur": {
+      "__init__.py": "81ed6c636478ee0d6cb624bbf9eace6ebbf336907cb61763bd9ef0b438ef1a53",
+      "out2x/manifest.json": "9fa491e5619aa7709a359b6a38595fb5b29019157bb2a864c48d0abd875d3a9a",
+      "plan.json": "2b8cb7f4e19d2c20429fd6255f9e7b9272a619530ac1539609fa5527e6b2d098"
+    },
+    "varmuzzles": {
+      "__init__.py": "5021460b0b33729ca6a192f80982da7812fd4282c6eab4989178a8d329e25a93",
+      "out2x/manifest.json": "274aae401b2e1b41201babbb3dd51cda775b48210ff6c8366432fca1750678eb",
+      "plan.json": "c89a32dd82023495fc74455e3c9612388ba30a2c388942d400b82ef22494eb29"
+    },
+    "varplume": {
+      "__init__.py": "9f92f13d058b8215b5474f2c835f6c97fb81944b44f1e5a6241f6e6ae9c4ad75",
+      "out2x/manifest.json": "6c9fd4322a93ef9c92de4fb19e69cbe5753f9dc1452f803d14a558043389cd31",
+      "plan.json": "dd1ecbed13c4a504a9ba332ed9db8e7a0c72edd464e54135370a00005f2d358a"
+    },
+    "varvalley": {
+      "__init__.py": "c6da6dfe6f1b688fa3a356d25287329a03d3dfbbdad1ff18ca52f5e7ae96d4a3",
+      "out2x/manifest.json": "b898ea088783077f645303a24ebab9e3b6e51679e2fac0db555b4575324841c4",
+      "plan.json": "8f2000bd3432b4ba2255683e8d39daa1cc637b2752f83362ec25dc64a6c19525"
+    },
+    "varweather": {
+      "__init__.py": "6cf2b62bae55d8efaf9bff21be268ee0ff1452eb42856f021b580766842230dd",
+      "out2x/manifest.json": "88f9d75bffa09f04e397b77e4ab58d78554407f19fae9d68d33c05996e47d854",
+      "plan.json": "06340529baae5713885e9dbc66507b221d1ea7d1cd882faa9bf8091a45a60e6c"
+    }
+  },
+  "summary": {
+    "test_transfer": {
+      "actions": {
+        "cycling": 108,
+        "dancing": 108,
+        "driving": 108,
+        "jumping": 72,
+        "riding": 108,
+        "running": 108,
+        "skateboarding": 108,
+        "sleeping": 72,
+        "snowboarding": 72,
+        "surfing": 72
+      },
+      "bodies": 408,
+      "count": 936,
+      "families": {
+        "feathers": 432,
+        "mammals": 504
+      },
+      "foregrounds": 468,
+      "gestures": {
+        "0": 156,
+        "1": 156,
+        "2": 156,
+        "3": 156,
+        "4": 156,
+        "5": 156
+      },
+      "heads": 78,
+      "layouts": {
+        "0": 312,
+        "1": 312,
+        "2": 312
+      },
+      "lights": {
+        "daylight": 468,
+        "sunset": 468
+      },
+      "meanVisible": 0.953103,
+      "minBandPixels": 0,
+      "minVisible": 0.764472,
+      "nouns": {
+        "cardinal": 36,
+        "cow": 36,
+        "deer": 36,
+        "dog": 36,
+        "duck": 36,
+        "eagle": 36,
+        "elephant": 36,
+        "ewe": 36,
+        "giraffe": 36,
+        "goat": 36,
+        "horse": 36,
+        "kingfisher": 36,
+        "monkey": 36,
+        "mouse": 36,
+        "owl": 36,
+        "parrot": 36,
+        "pelican": 36,
+        "penguin": 36,
+        "pig": 36,
+        "puffin": 36,
+        "raven": 36,
+        "rhinoceros": 36,
+        "seagull": 36,
+        "tiger": 36,
+        "toucan": 36,
+        "zebra": 36
+      },
+      "pairs": 26,
+      "rainbows": 123,
+      "settings": {
+        "beach": 129,
+        "desert": 102,
+        "forest": 129,
+        "meadow": 114,
+        "rainbow valley": 123,
+        "snowy mountains": 132,
+        "valley": 132,
+        "workshop": 75
+      },
+      "variants": {
+        "0": 124,
+        "1": 99,
+        "2": 113,
+        "3": 115,
+        "4": 137,
+        "5": 119,
+        "6": 102,
+        "7": 127
+      },
+      "worldLayouts": {
+        "0": 312,
+        "1": 312,
+        "2": 312
+      },
+      "worlds": 338
+    },
+    "train": {
+      "actions": {
+        "cycling": 828,
+        "dancing": 828,
+        "driving": 828,
+        "jumping": 864,
+        "riding": 828,
+        "running": 828,
+        "skateboarding": 828,
+        "sleeping": 864,
+        "snowboarding": 864,
+        "surfing": 864
+      },
+      "bodies": 2274,
+      "count": 8424,
+      "families": {
+        "feathers": 3888,
+        "mammals": 4536
+      },
+      "foregrounds": 4212,
+      "gestures": {
+        "0": 1404,
+        "1": 1404,
+        "2": 1404,
+        "3": 1404,
+        "4": 1404,
+        "5": 1404
+      },
+      "heads": 78,
+      "layouts": {
+        "0": 2808,
+        "1": 2808,
+        "2": 2808
+      },
+      "lights": {
+        "daylight": 4212,
+        "sunset": 4212
+      },
+      "meanVisible": 0.95362,
+      "minBandPixels": 0,
+      "minVisible": 0.70791,
+      "nouns": {
+        "cardinal": 324,
+        "cow": 324,
+        "deer": 324,
+        "dog": 324,
+        "duck": 324,
+        "eagle": 324,
+        "elephant": 324,
+        "ewe": 324,
+        "giraffe": 324,
+        "goat": 324,
+        "horse": 324,
+        "kingfisher": 324,
+        "monkey": 324,
+        "mouse": 324,
+        "owl": 324,
+        "parrot": 324,
+        "pelican": 324,
+        "penguin": 324,
+        "pig": 324,
+        "puffin": 324,
+        "raven": 324,
+        "rhinoceros": 324,
+        "seagull": 324,
+        "tiger": 324,
+        "toucan": 324,
+        "zebra": 324
+      },
+      "pairs": 234,
+      "rainbows": 1047,
+      "settings": {
+        "beach": 1353,
+        "desert": 834,
+        "forest": 1119,
+        "meadow": 978,
+        "rainbow valley": 1047,
+        "snowy mountains": 1272,
+        "valley": 1116,
+        "workshop": 705
+      },
+      "variants": {
+        "0": 1086,
+        "1": 994,
+        "2": 1075,
+        "3": 1064,
+        "4": 1047,
+        "5": 1002,
+        "6": 1054,
+        "7": 1102
+      },
+      "worldLayouts": {
+        "0": 2808,
+        "1": 2808,
+        "2": 2808
+      },
+      "worlds": 383
+    }
+  },
+  "unique": 9360
+}

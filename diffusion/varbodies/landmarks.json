@@ -1,0 +1,603 @@
+{
+ "model": "cfbc14ee1a3c88997debaa40ead96ee705bc5462bb51a358eae5ade38a9dd7bd",
+ "palette": [
+  [
+   23,
+   20,
+   38
+  ],
+  [
+   56,
+   50,
+   81
+  ],
+  [
+   116,
+   73,
+   151
+  ],
+  [
+   187,
+   131,
+   217
+  ],
+  [
+   119,
+   56,
+   70
+  ],
+  [
+   222,
+   87,
+   72
+  ],
+  [
+   255,
+   150,
+   84
+  ],
+  [
+   255,
+   210,
+   119
+  ],
+  [
+   255,
+   241,
+   201
+  ],
+  [
+   23,
+   75,
+   99
+  ],
+  [
+   37,
+   138,
+   150
+  ],
+  [
+   99,
+   206,
+   191
+  ],
+  [
+   182,
+   231,
+   219
+  ],
+  [
+   82,
+   132,
+   78
+  ],
+  [
+   178,
+   207,
+   95
+  ],
+  [
+   250,
+   148,
+   171
+  ]
+ ],
+ "notices": {
+  "Fluent-LICENSE.txt": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+  "WordNet-LICENSE.txt": "7731175a77952e259390b496fab905e57118b8d19ad3a8383c67eee724ff443f"
+ },
+ "faces": [
+  {
+   "id": 61,
+   "name": "bear",
+   "noun": "bear",
+   "origin": "Fluent",
+   "sourceId": 87,
+   "sample84SHA256": "bcb56f4cb7c79c4c7c829aa22131a8c0e470bfdabb43d3227f7cff1b2522d7ce",
+   "legacySplit": "train",
+   "leftEye": [
+    39.5,
+    29.7
+   ],
+   "width": 58,
+   "chin": 57,
+   "top": 6
+  },
+  {
+   "id": 111,
+   "name": "hamster",
+   "noun": "hamster",
+   "origin": "Fluent",
+   "sourceId": 143,
+   "sample84SHA256": "0ca8396da8c6aec14643a44bafd1498991be458e8528e325bae6965f2575fa99",
+   "legacySplit": "train",
+   "leftEye": [
+    39.5,
+    36.2
+   ],
+   "width": 58,
+   "chin": 57,
+   "top": 5
+  },
+  {
+   "id": 122,
+   "name": "koala",
+   "noun": "koala",
+   "origin": "Fluent",
+   "sourceId": 155,
+   "sample84SHA256": "665e26338e0a2e101ae92ad391926f7e755b83f5bcea1c8a1f7dfedbbc28a7ba",
+   "legacySplit": "train",
+   "leftEye": [
+    35.5,
+    35.3
+   ],
+   "width": 58,
+   "chin": 57,
+   "top": 6
+  },
+  {
+   "id": 126,
+   "name": "lion",
+   "noun": "lion",
+   "origin": "Fluent",
+   "sourceId": 159,
+   "sample84SHA256": "8fa2a9ea35cf16b157b2b781973c9e74efb9adb7dc5a413be6f40279b8b333da",
+   "legacySplit": "test_family",
+   "leftEye": [
+    39.5,
+    28.5
+   ],
+   "width": 58,
+   "chin": 60,
+   "top": 3
+  },
+  {
+   "id": 144,
+   "name": "panda",
+   "noun": "panda",
+   "origin": "Fluent",
+   "sourceId": 179,
+   "sample84SHA256": "2dfd57eb67afdabe4dc58dc9b5ef039073a077d0fc94c6f9ccc22552c2f472c8",
+   "legacySplit": "test_family",
+   "leftEye": [
+    39.9,
+    28.9
+   ],
+   "width": 58,
+   "chin": 57,
+   "top": 6
+  },
+  {
+   "id": 150,
+   "name": "polar-bear",
+   "noun": "polar bear",
+   "origin": "Fluent",
+   "sourceId": 188,
+   "sample84SHA256": "3e933430ed2b71f9b0693394c376c9ab5ae81f404ae9562406fa32c3c7cd8909",
+   "legacySplit": "train",
+   "leftEye": [
+    39.6,
+    30.9
+   ],
+   "width": 58,
+   "chin": 58,
+   "top": 5
+  },
+  {
+   "id": 154,
+   "name": "raccoon",
+   "noun": "raccoon",
+   "origin": "Fluent",
+   "sourceId": 193,
+   "sample84SHA256": "fa44b1810069a771e57b8e0e17a936a1a8b4643a1f885a935ae883bfb8e6102e",
+   "legacySplit": "train",
+   "leftEye": [
+    39.5,
+    33.5
+   ],
+   "width": 58,
+   "chin": 55,
+   "top": 8
+  },
+  {
+   "id": 188,
+   "name": "wolf",
+   "noun": "wolf",
+   "origin": "Fluent",
+   "sourceId": 232,
+   "sample84SHA256": "ebd69ee903e42926a02171b7758db1b1ca5bc50a328e0ac8aa39186d820a3d7d",
+   "legacySplit": "train",
+   "leftEye": [
+    39.5,
+    30.5
+   ],
+   "width": 58,
+   "chin": 60,
+   "top": 3
+  },
+  {
+   "id": 572,
+   "name": "axolotl",
+   "noun": "axolotl",
+   "origin": "Studio",
+   "sourceId": 1141,
+   "sample84SHA256": "c4a157b66287aad68a88c3debacd3978a8da18914f78315331a352414fef28a7",
+   "legacySplit": "train",
+   "leftEye": [
+    37,
+    33.2
+   ],
+   "width": 58,
+   "chin": 51,
+   "top": 12
+  },
+  {
+   "id": 573,
+   "name": "guinea-pig",
+   "noun": "guinea pig",
+   "origin": "Studio",
+   "sourceId": 1142,
+   "sample84SHA256": "c3bf063bdba9cd7f7e43ffb0ae63fa03312c71c00a456defb6ace4bcd0b5723d",
+   "legacySplit": "test_family",
+   "leftEye": [
+    34.2,
+    31.1
+   ],
+   "width": 58,
+   "chin": 57,
+   "top": 6
+  },
+  {
+   "id": 574,
+   "name": "squirrel",
+   "noun": "squirrel",
+   "origin": "Studio",
+   "sourceId": 1143,
+   "sample84SHA256": "37da7b9a32766c85499ef58e13328bd5186f517edfda3afb3b93540967ca22e5",
+   "legacySplit": "test_family",
+   "leftEye": [
+    36.7,
+    31.8
+   ],
+   "width": 56,
+   "chin": 60,
+   "top": 3
+  },
+  {
+   "id": 575,
+   "name": "lemur",
+   "noun": "lemur",
+   "origin": "Studio",
+   "sourceId": 1144,
+   "sample84SHA256": "55fab9b72d9ee60989334a90b15149902b7abefab427295f9f5bcdd44b266037",
+   "legacySplit": "train",
+   "leftEye": [
+    36.9,
+    30.1
+   ],
+   "width": 56,
+   "chin": 55,
+   "top": 7
+  },
+  {
+   "id": 576,
+   "name": "corgi",
+   "noun": "corgi",
+   "origin": "Studio",
+   "sourceId": 1145,
+   "sample84SHA256": "fa97c4d1c789139671fe75375aca8b4dd1f64da0430327875ee78dfba1394d7a",
+   "legacySplit": "train",
+   "leftEye": [
+    35.6,
+    33.6
+   ],
+   "width": 58,
+   "chin": 60,
+   "top": 3
+  },
+  {
+   "id": 578,
+   "name": "husky",
+   "noun": "husky",
+   "origin": "Studio",
+   "sourceId": 1147,
+   "sample84SHA256": "5084b2f45d2544605b3a7c761d568c4bcfb49e2ac100dfeeefda91817b756be8",
+   "legacySplit": "train",
+   "leftEye": [
+    37.1,
+    32.6
+   ],
+   "width": 58,
+   "chin": 58,
+   "top": 5
+  },
+  {
+   "id": 579,
+   "name": "pug",
+   "noun": "pug",
+   "origin": "Studio",
+   "sourceId": 1148,
+   "sample84SHA256": "6a7e0ebbbdb9dfca467fc0d886faaa99929ad3d07c53bada19fd1855e82b3f50",
+   "legacySplit": "train",
+   "leftEye": [
+    35,
+    27.8
+   ],
+   "width": 58,
+   "chin": 57,
+   "top": 6
+  },
+  {
+   "id": 580,
+   "name": "golden-retriever",
+   "noun": "golden retriever",
+   "origin": "Studio",
+   "sourceId": 1149,
+   "sample84SHA256": "f0ea5ecd2c64ae4191a383c4a26e4fdca0976cf37a775ebe2f2e854b7dd54096",
+   "legacySplit": "test_family",
+   "leftEye": [
+    38.2,
+    26.2
+   ],
+   "width": 58,
+   "chin": 55,
+   "top": 8
+  },
+  {
+   "id": 582,
+   "name": "calico-cat",
+   "noun": "calico cat",
+   "origin": "Studio",
+   "sourceId": 1151,
+   "sample84SHA256": "7dd3ec4726105984bb52f713a682d711babc4f33080689609e76208aeca4125d",
+   "legacySplit": "test_family",
+   "leftEye": [
+    37.8,
+    32.8
+   ],
+   "width": 58,
+   "chin": 56,
+   "top": 7
+  },
+  {
+   "id": 583,
+   "name": "panther",
+   "noun": "panther",
+   "origin": "Studio",
+   "sourceId": 1152,
+   "sample84SHA256": "a98c410b729ad9f4f61ad4fdbb3360c6902f2386a6a15ee0680823b99792cfa0",
+   "legacySplit": "train",
+   "leftEye": [
+    37.7,
+    31.9
+   ],
+   "width": 58,
+   "chin": 55,
+   "top": 8
+  },
+  {
+   "id": 677,
+   "name": "chinchilla",
+   "noun": "chinchilla",
+   "origin": "Studio",
+   "sourceId": 1281,
+   "sample84SHA256": "39f218c662efaebeb3791233dde1035944a39553f02d667d07f68b12017905d3",
+   "legacySplit": "train",
+   "leftEye": [
+    36.2,
+    32
+   ],
+   "width": 58,
+   "chin": 57,
+   "top": 5
+  },
+  {
+   "id": 678,
+   "name": "flying-squirrel",
+   "noun": "flying squirrel",
+   "origin": "Studio",
+   "sourceId": 1282,
+   "sample84SHA256": "7ebd139a6e7c889a005407ffc766fa18f9d33e61dff579a7e98fb22c93e7255e",
+   "legacySplit": "test_family",
+   "leftEye": [
+    34.5,
+    33.1
+   ],
+   "width": 58,
+   "chin": 57,
+   "top": 6
+  },
+  {
+   "id": 681,
+   "name": "meerkat",
+   "noun": "meerkat",
+   "origin": "Studio",
+   "sourceId": 1285,
+   "sample84SHA256": "7508f84a877ebe0576abed588e4d7b697b076659009cae104c054b9c67522bab",
+   "legacySplit": "train",
+   "leftEye": [
+    36.6,
+    26.1
+   ],
+   "width": 58,
+   "chin": 60,
+   "top": 3
+  },
+  {
+   "id": 683,
+   "name": "wombat",
+   "noun": "wombat",
+   "origin": "Studio",
+   "sourceId": 1287,
+   "sample84SHA256": "2a40ed59653e5c5d11a14b0ad258c95d44fdd706b77bf9fd59286d7543e47291",
+   "legacySplit": "train",
+   "leftEye": [
+    33.1,
+    31.9
+   ],
+   "width": 58,
+   "chin": 56,
+   "top": 7
+  },
+  {
+   "id": 689,
+   "name": "hyena",
+   "noun": "hyena",
+   "origin": "Studio",
+   "sourceId": 1293,
+   "sample84SHA256": "728073602540a5a95e56dd458a7b09cabbf1c457463d321fcf286ea898280146",
+   "legacySplit": "train",
+   "leftEye": [
+    37.2,
+    30.8
+   ],
+   "width": 56,
+   "chin": 56,
+   "top": 7
+  },
+  {
+   "id": 690,
+   "name": "warthog",
+   "noun": "warthog",
+   "origin": "Studio",
+   "sourceId": 1294,
+   "sample84SHA256": "8729efdbc6ea59d889a469bff8296f6e9a0416756ee476ff27ca31f8479bbe5a",
+   "legacySplit": "train",
+   "leftEye": [
+    38.5,
+    27.9
+   ],
+   "width": 58,
+   "chin": 55,
+   "top": 9
+  },
+  {
+   "id": 695,
+   "name": "chimpanzee",
+   "noun": "chimpanzee",
+   "origin": "Studio",
+   "sourceId": 1299,
+   "sample84SHA256": "109dc28cb80d54b7bbfcc0337ff471bd47118e58a671632bbb900b88dfd639ca",
+   "legacySplit": "train",
+   "leftEye": [
+    38,
+    31.2
+   ],
+   "width": 58,
+   "chin": 57,
+   "top": 6
+  },
+  {
+   "id": 697,
+   "name": "fennec-fox",
+   "noun": "fennec fox",
+   "origin": "Studio",
+   "sourceId": 1301,
+   "sample84SHA256": "185c8b5809838799369c0bfdc0df85b8f44663da937677ab31680b41b1f083f3",
+   "legacySplit": "train",
+   "leftEye": [
+    37.3,
+    36.4
+   ],
+   "width": 58,
+   "chin": 57,
+   "top": 6
+  },
+  {
+   "id": 703,
+   "name": "dalmatian",
+   "noun": "dalmatian",
+   "origin": "Studio",
+   "sourceId": 1307,
+   "sample84SHA256": "17401012b3bf57bb2eb4ac9f03d3576818b7422026b445113d008da6a17352e4",
+   "legacySplit": "train",
+   "leftEye": [
+    38.3,
+    26
+   ],
+   "width": 58,
+   "chin": 54,
+   "top": 9
+  },
+  {
+   "id": 705,
+   "name": "border-collie",
+   "noun": "border collie",
+   "origin": "Studio",
+   "sourceId": 1309,
+   "sample84SHA256": "282a4215c6f2b98c2c0c6de3e646bb83de856f14ce1c4a020bc078cb1eb81108",
+   "legacySplit": "train",
+   "leftEye": [
+    37.1,
+    32.4
+   ],
+   "width": 58,
+   "chin": 58,
+   "top": 5
+  },
+  {
+   "id": 709,
+   "name": "french-bulldog",
+   "noun": "french bulldog",
+   "origin": "Studio",
+   "sourceId": 1313,
+   "sample84SHA256": "698da2662a6362a87b0411c7d8db72f460592d02a8a0488cb183e6a68b499f8a",
+   "legacySplit": "train",
+   "leftEye": [
+    36.2,
+    35.1
+   ],
+   "width": 52,
+   "chin": 60,
+   "top": 3
+  },
+  {
+   "id": 719,
+   "name": "tuxedo-cat",
+   "noun": "tuxedo cat",
+   "origin": "Studio",
+   "sourceId": 1323,
+   "sample84SHA256": "b94cd85022f4ac7657ec86bdcd9d98a86c2d889e5bcf27ec0af0d9323f73d262",
+   "legacySplit": "test_family",
+   "leftEye": [
+    37.7,
+    33.1
+   ],
+   "width": 58,
+   "chin": 56,
+   "top": 7
+  },
+  {
+   "id": 725,
+   "name": "snow-leopard",
+   "noun": "snow leopard",
+   "origin": "Studio",
+   "sourceId": 1329,
+   "sample84SHA256": "80317a569cb1ebb5150c023ac38d8080feb804c9592d2d823d35dee6d78919c5",
+   "legacySplit": "train",
+   "leftEye": [
+    37.8,
+    32.1
+   ],
+   "width": 58,
+   "chin": 55,
+   "top": 8
+  },
+  {
+   "id": 726,
+   "name": "cheetah",
+   "noun": "cheetah",
+   "origin": "Studio",
+   "sourceId": 1330,
+   "sample84SHA256": "6fab6d587ce75c6167cb12e8a98bd78797626db47d6c7bcb38e3bac1f96c714b",
+   "legacySplit": "test_family",
+   "leftEye": [
+    37.8,
+    32
+   ],
+   "width": 58,
+   "chin": 55,
+   "top": 8
+  }
+ ]
+}

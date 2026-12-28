@@ -1,0 +1,220 @@
+{
+  "name": "Varmounts",
+  "version": 1,
+  "shape": [
+    128,
+    192
+  ],
+  "bounds": [
+    24,
+    32,
+    168,
+    128
+  ],
+  "transparent": 16,
+  "facing": "left",
+  "anchors": {
+    "saddleBack": [
+      96,
+      70
+    ],
+    "hand": [
+      72,
+      66
+    ],
+    "foot": [
+      92,
+      94
+    ]
+  },
+  "train": [
+    0,
+    1,
+    2
+  ],
+  "test": [
+    3
+  ],
+  "palette": [
+    [
+      23,
+      20,
+      38
+    ],
+    [
+      56,
+      50,
+      81
+    ],
+    [
+      116,
+      73,
+      151
+    ],
+    [
+      187,
+      131,
+      217
+    ],
+    [
+      119,
+      56,
+      70
+    ],
+    [
+      222,
+      87,
+      72
+    ],
+    [
+      255,
+      150,
+      84
+    ],
+    [
+      255,
+      210,
+      119
+    ],
+    [
+      255,
+      241,
+      201
+    ],
+    [
+      23,
+      75,
+      99
+    ],
+    [
+      37,
+      138,
+      150
+    ],
+    [
+      99,
+      206,
+      191
+    ],
+    [
+      182,
+      231,
+      219
+    ],
+    [
+      82,
+      132,
+      78
+    ],
+    [
+      178,
+      207,
+      95
+    ],
+    [
+      250,
+      148,
+      171
+    ]
+  ],
+  "animals": {
+    "horse": [
+      118,
+      "Sorrel courser",
+      "Dapple grey",
+      "Night charger",
+      "Pinto draft"
+    ],
+    "unicorn": [
+      184,
+      "Orchard star",
+      "Blue comet",
+      "Nebula colt",
+      "Apricot dawn"
+    ],
+    "pegasus": [
+      653,
+      "Cirrus racer",
+      "Firebird runner",
+      "Midnight roan",
+      "Jade cloud"
+    ],
+    "camel": [
+      74,
+      "Saffron caravan",
+      "Sandstone pacer",
+      "Snow steppe",
+      "Cedar dunes"
+    ],
+    "elephant": [
+      94,
+      "River giant",
+      "Amber ear",
+      "Mist valley",
+      "Copper tusk"
+    ],
+    "rhinoceros": [
+      156,
+      "Slate sentinel",
+      "Clay horn",
+      "Granite ridge",
+      "Tundra guard"
+    ],
+    "tiger": [
+      178,
+      "Bengal flame",
+      "Snow Bengal",
+      "Marsh tiger",
+      "Russet tiger"
+    ],
+    "dog": [
+      87,
+      "Hill collie",
+      "Cattle dog",
+      "Arctic husky",
+      "Copper setter"
+    ],
+    "lion": [
+      126,
+      "Dune king",
+      "White mane",
+      "Ember lord",
+      "Dawn lion"
+    ],
+    "sauropod": [
+      159,
+      "Fern giant",
+      "Tide pools",
+      "Orange cliff",
+      "Bramble neck"
+    ],
+    "t-rex": [
+      177,
+      "Cinder jaw",
+      "Jade tyrant",
+      "Night quarry",
+      "Marsh king"
+    ],
+    "dragon": [
+      91,
+      "Tidal horn",
+      "Ember crest",
+      "Violet sky",
+      "Gold thorns"
+    ],
+    "whale": [
+      186,
+      "Indigo humpback",
+      "Orca",
+      "Glacier blue",
+      "Scarlet reef"
+    ],
+    "dolphin": [
+      88,
+      "Streamline",
+      "Rose river",
+      "Dusky spinner",
+      "Silver wave"
+    ]
+  }
+}

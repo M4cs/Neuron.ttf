@@ -1,0 +1,94 @@
+{
+  "inputs": {
+    "captions": 847,
+    "captionsAndNoise": "b65fecf097298223c1daff6ba22e82706ad80bea9b6b43331cf871234d1596ea",
+    "clusters": 48,
+    "fields": "678e1681bb0818fed36087981f981051e57a53dfc0488f5e7d56f6bcb19d908a",
+    "rows": 3319,
+    "selection": "ec6cc789c6a2775bd9d16d98d663689aee0a924132a4d87c6b2677286c7a0212",
+    "split": {
+      "test_both": 144,
+      "test_color": 439,
+      "test_combo": 576,
+      "test_design": 2160
+    },
+    "stepsTable": "e94c969e6176bf6a885fb2b6ffcfb368e03e5cf3b49a85f2ca84f691b7273224"
+  },
+  "scores": {
+    "all": {
+      "edges": 0.15402716579659503,
+      "innerMidline": 0.23912513750533543,
+      "isolated4": 45.24284423018982,
+      "patchBoundary": 0.2403516241686369,
+      "probeAll": 0.8710454956312143,
+      "probe_action": 0.9981922265742693,
+      "probe_actor": 0.9668574871949382,
+      "probe_color": 0.9062970774329617,
+      "probe_light": 0.9996987044290448,
+      "probe_setting": 0.9981922265742693,
+      "seamExcess": 0.0012264866633014317,
+      "subpixel": 0.06952536286893016,
+      "uniformSpecks": 6.71979511901175
+    },
+    "test_both": {
+      "edges": 0.14823542033530507,
+      "innerMidline": 0.2337640832971644,
+      "isolated4": 40.5,
+      "patchBoundary": 0.23457599601977364,
+      "probeAll": 0.7569444444444444,
+      "probe_action": 1.0,
+      "probe_actor": 1.0,
+      "probe_color": 0.7638888888888888,
+      "probe_light": 1.0,
+      "probe_setting": 0.9930555555555556,
+      "seamExcess": 0.0008119127226092842,
+      "subpixel": 0.06351470947265625,
+      "uniformSpecks": 4.888888888888889
+    },
+    "test_color": {
+      "edges": 0.1562986925389939,
+      "innerMidline": 0.24043180079014806,
+      "isolated4": 53.924829157175395,
+      "patchBoundary": 0.24134197833463356,
+      "probeAll": 0.8838268792710706,
+      "probe_action": 0.9977220956719818,
+      "probe_actor": 0.8906605922551253,
+      "probe_color": 1.0,
+      "probe_light": 0.9977220956719818,
+      "probe_setting": 0.9977220956719818,
+      "seamExcess": 0.0009101775444855127,
+      "subpixel": 0.07289970473258353,
+      "uniformSpecks": 8.990888382687928
+    },
+    "test_combo": {
+      "edges": 0.1488717862927287,
+      "innerMidline": 0.23691912050600403,
+      "isolated4": 42.486111111111114,
+      "patchBoundary": 0.23836930638915504,
+      "probeAll": 0.9791666666666666,
+      "probe_action": 0.9947916666666666,
+      "probe_actor": 0.9947916666666666,
+      "probe_color": 0.9930555555555556,
+      "probe_light": 1.0,
+      "probe_setting": 0.9965277777777778,
+      "seamExcess": 0.001450185883150954,
+      "subpixel": 0.061352341263382515,
+      "uniformSpecks": 5.095486111111111
+    },
+    "test_design": {
+      "edges": 0.15532638325064116,
+      "innerMidline": 0.23980524510513113,
+      "isolated4": 44.52962962962963,
+      "patchBoundary": 0.2410640038054634,
+      "probeAll": 0.8472222222222222,
+      "probe_action": 0.9990740740740741,
+      "probe_actor": 0.9726851851851852,
+      "probe_color": 0.8736111111111111,
+      "probe_light": 1.0,
+      "probe_setting": 0.9990740740740741,
+      "seamExcess": 0.001258758700332234,
+      "subpixel": 0.07141974178361304,
+      "uniformSpecks": 6.813425925925926
+    }
+  }
+}

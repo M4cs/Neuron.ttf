@@ -1,0 +1,7123 @@
+{
+  "categories": [
+    "fantasy",
+    "food",
+    "games",
+    "nature",
+    "plant",
+    "structures",
+    "things",
+    "transport",
+    "wildlife"
+  ],
+  "checkpoint": "80fa8a7526859d584d0ef18e9b403ece4756a7ddc0fbd7b411fb391b8ed69ab8",
+  "history": [
+    {
+      "accuracy": 0.0469207763671875,
+      "ce": 2.82315731048584,
+      "step": 1
+    },
+    {
+      "accuracy": 0.9957275390625,
+      "ce": 0.015859829261898994,
+      "step": 1000
+    },
+    {
+      "accuracy": 1.0,
+      "ce": 0.00030683312797918916,
+      "step": 2000
+    },
+    {
+      "accuracy": 1.0,
+      "ce": 0.00012906281335745007,
+      "step": 3000
+    },
+    {
+      "accuracy": 1.0,
+      "ce": 6.966400542296469e-05,
+      "step": 4000
+    },
+    {
+      "accuracy": 1.0,
+      "ce": 5.765774039900862e-05,
+      "step": 5000
+    },
+    {
+      "accuracy": 1.0,
+      "ce": 4.626641020877287e-05,
+      "step": 6000
+    }
+  ],
+  "items": [
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 0,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 1,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 2,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 3,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 4,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 5,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 6,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 7,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 8,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 9,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 10,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 11,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 12,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 13,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 14,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 15,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 16,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 17,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 18,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 19,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 20,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 21,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 22,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 23,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 24,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 25,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 26,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 27,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 28,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 29,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 30,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 31,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 32,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 33,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 34,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 35,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 36,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 37,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 38,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 39,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 40,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 41,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 42,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 43,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 44,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 45,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 46,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 47,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 48,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 49,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 50,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 51,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 52,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 53,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 54,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 55,
+      "source": "condition teacher"
+    },
+    {
+      "category": "games",
+      "layout": 0,
+      "legacyId": 56,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 57,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 58,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 59,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 60,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 61,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 62,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 63,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 64,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 65,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 66,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 67,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 68,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 69,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 70,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 71,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 72,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 73,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 74,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 75,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 76,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 77,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 78,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 79,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 80,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 81,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 82,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 83,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 84,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 85,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 86,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 87,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 88,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 89,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 90,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 91,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 92,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 93,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 94,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 95,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 96,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 97,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 98,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 99,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 101,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 102,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 103,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 104,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 105,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 106,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 107,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 108,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 109,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 110,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 111,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 112,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 113,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 114,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 115,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 116,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 117,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 118,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 119,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 120,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 121,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 122,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 123,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 124,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 125,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 126,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 127,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 128,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 129,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 130,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 131,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 132,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 133,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 134,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 135,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 136,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 137,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 138,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 139,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 140,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 141,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 142,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 143,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 144,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 145,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 146,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 147,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 148,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 149,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 150,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 151,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 152,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 153,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 154,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 155,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 156,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 157,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 158,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 159,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 160,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 161,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 162,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 163,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 164,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 165,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 166,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 167,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 168,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 169,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 170,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 171,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 172,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 173,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 174,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 175,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 176,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 177,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 178,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 179,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 180,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 181,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 182,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 183,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 184,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 185,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 186,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 187,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 188,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 189,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 190,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 191,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 193,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 194,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 195,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 197,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 198,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 199,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 200,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 203,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 206,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 207,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 209,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 210,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 211,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 215,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 217,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 218,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 219,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 221,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 224,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 225,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 226,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 227,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 228,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 229,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 231,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 233,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 234,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 235,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 236,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 237,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 238,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 239,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 240,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 241,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 242,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 243,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 245,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 247,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 248,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 251,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 253,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 255,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 257,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 258,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 259,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 261,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 263,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 264,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 266,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 267,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 268,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 269,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 270,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 271,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 273,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 275,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 278,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 279,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 280,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 281,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 282,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 284,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 285,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 286,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 287,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 289,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 290,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 291,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 292,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 293,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 294,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 295,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 296,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 298,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 301,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 303,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 304,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 306,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 308,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 309,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 310,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 311,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 312,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 313,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 314,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 315,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 316,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 317,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 318,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 319,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 320,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 321,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 322,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 323,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 324,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 325,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 326,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 327,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 328,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 329,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 330,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 331,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 332,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 333,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 334,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 335,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 336,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 337,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 338,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 339,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 340,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 341,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 342,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 343,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 344,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 345,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 346,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 347,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 348,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 349,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 350,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 351,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 352,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 353,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 354,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 355,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 356,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 357,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 358,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 359,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 360,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 361,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 362,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 363,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 364,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 365,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 366,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 367,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 368,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 369,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 370,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 371,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 372,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 373,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 374,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 375,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 376,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 377,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 378,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 379,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 380,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 381,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 382,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 383,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 384,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 385,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 386,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 387,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 388,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 389,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 390,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 391,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 392,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 393,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 394,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 395,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 396,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 397,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 398,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 399,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 400,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 401,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 402,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 403,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 404,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 405,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 406,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 407,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 408,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 409,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 410,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 411,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 412,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 413,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 414,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 415,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 416,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 417,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 418,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 419,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 420,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 421,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 422,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 423,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 424,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 425,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 426,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 427,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 428,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 429,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 430,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 431,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 432,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 433,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 434,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 435,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 436,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 437,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 438,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 439,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 440,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 441,
+      "source": "condition teacher"
+    },
+    {
+      "category": "fantasy",
+      "layout": 0,
+      "legacyId": 442,
+      "source": "condition teacher"
+    },
+    {
+      "category": "fantasy",
+      "layout": 0,
+      "legacyId": 443,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 444,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 445,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 446,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 447,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 448,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 449,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 450,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 451,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 452,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 453,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 454,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 455,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 456,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 457,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 458,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 459,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 460,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 461,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 462,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 463,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 464,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 465,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 466,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 467,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 468,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 469,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 470,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 471,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 472,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 473,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 474,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 475,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 476,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 477,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 478,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 479,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 480,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 481,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 482,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 483,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 484,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 485,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 486,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 487,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 488,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 489,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 490,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 491,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 492,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 493,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 494,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 495,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 496,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 497,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 498,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 499,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 500,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 501,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 502,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 503,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 504,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 505,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 506,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 507,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 508,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 509,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 510,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 511,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 512,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 513,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 514,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 515,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 516,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 517,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 518,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 519,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 520,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 521,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 522,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 523,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 524,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 525,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 526,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 527,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 528,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 529,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 530,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 531,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 532,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 533,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 534,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 535,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 536,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 537,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 538,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 539,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 540,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 541,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 542,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 543,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 544,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 545,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 546,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 547,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 548,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 549,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 550,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 551,
+      "source": "condition teacher"
+    },
+    {
+      "category": "fantasy",
+      "layout": 0,
+      "legacyId": 552,
+      "source": "condition teacher"
+    },
+    {
+      "category": "fantasy",
+      "layout": 0,
+      "legacyId": 553,
+      "source": "condition teacher"
+    },
+    {
+      "category": "fantasy",
+      "layout": 0,
+      "legacyId": 554,
+      "source": "condition teacher"
+    },
+    {
+      "category": "fantasy",
+      "layout": 0,
+      "legacyId": 555,
+      "source": "condition teacher"
+    },
+    {
+      "category": "fantasy",
+      "layout": 0,
+      "legacyId": 556,
+      "source": "condition teacher"
+    },
+    {
+      "category": "fantasy",
+      "layout": 0,
+      "legacyId": 557,
+      "source": "condition teacher"
+    },
+    {
+      "category": "fantasy",
+      "layout": 0,
+      "legacyId": 558,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 559,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 560,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 561,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 562,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 563,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 564,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 565,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 566,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 567,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 568,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 569,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 570,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 571,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 572,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 573,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 574,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 575,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 576,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 577,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 578,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 579,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 580,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 581,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 582,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 583,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 584,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 585,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 586,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 587,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 588,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 589,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 590,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 591,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 592,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 593,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 594,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 595,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 596,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 597,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 598,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 599,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 600,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 601,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 602,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 603,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 604,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 605,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 606,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 607,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 608,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 609,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 610,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 611,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 612,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 613,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 614,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 615,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 616,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 617,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 618,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 619,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 620,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 621,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 622,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 623,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 625,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 627,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 628,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 629,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 630,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 631,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 632,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 633,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 634,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 635,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 636,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 637,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 638,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 639,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 640,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 641,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 642,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 643,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 644,
+      "source": "condition teacher"
+    },
+    {
+      "category": "fantasy",
+      "layout": 0,
+      "legacyId": 645,
+      "source": "condition teacher"
+    },
+    {
+      "category": "fantasy",
+      "layout": 0,
+      "legacyId": 646,
+      "source": "condition teacher"
+    },
+    {
+      "category": "fantasy",
+      "layout": 0,
+      "legacyId": 647,
+      "source": "condition teacher"
+    },
+    {
+      "category": "fantasy",
+      "layout": 0,
+      "legacyId": 648,
+      "source": "condition teacher"
+    },
+    {
+      "category": "fantasy",
+      "layout": 0,
+      "legacyId": 649,
+      "source": "condition teacher"
+    },
+    {
+      "category": "fantasy",
+      "layout": 0,
+      "legacyId": 650,
+      "source": "condition teacher"
+    },
+    {
+      "category": "fantasy",
+      "layout": 0,
+      "legacyId": 651,
+      "source": "condition teacher"
+    },
+    {
+      "category": "fantasy",
+      "layout": 0,
+      "legacyId": 652,
+      "source": "condition teacher"
+    },
+    {
+      "category": "fantasy",
+      "layout": 0,
+      "legacyId": 653,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 654,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 655,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 656,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 657,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 658,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 659,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 660,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 661,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 662,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 663,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 664,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 665,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 666,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 667,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 668,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 669,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 670,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 671,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 672,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 673,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 674,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 675,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 676,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 677,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 678,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 679,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 680,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 681,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 682,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 683,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 684,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 685,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 686,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 687,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 688,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 689,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 690,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 691,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 692,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 693,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 694,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 695,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 696,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 697,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 698,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 699,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 700,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 701,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 702,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 703,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 704,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 705,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 706,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 707,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 708,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 709,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 710,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 711,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 712,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 713,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 714,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 715,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 716,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 717,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 718,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 719,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 720,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 721,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 722,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 723,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 724,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 725,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 726,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 727,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 728,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 729,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 730,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 731,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 732,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 733,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 734,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 735,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 736,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 737,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 738,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 739,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 740,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 741,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 742,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 743,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 744,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 745,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 746,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 747,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 748,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 749,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 750,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 751,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 752,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 753,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 754,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 755,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 756,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 757,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 758,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 759,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 760,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 761,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 762,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 763,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 764,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 765,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 766,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 767,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 768,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 769,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 770,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 771,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 772,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 773,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 774,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 775,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 776,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 777,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 778,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 779,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 780,
+      "source": "condition teacher"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 781,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 782,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 783,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 784,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 785,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 786,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 787,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 788,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 789,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 790,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 791,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 792,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 793,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 794,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 795,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 796,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 797,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 798,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 799,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 800,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 801,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 802,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 803,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 804,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 805,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 806,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 807,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 808,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 809,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 810,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 811,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 812,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 813,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 814,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 815,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 816,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 817,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 818,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 819,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 820,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 821,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 822,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 823,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 824,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 825,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 826,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 827,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 828,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 829,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 830,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 831,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 832,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 833,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 834,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 835,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 836,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 837,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 838,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 839,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 840,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 841,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 842,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 843,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 844,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 845,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 846,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 847,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 848,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 849,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 850,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 851,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 852,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 853,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 854,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 855,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 856,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 857,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 858,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 859,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 860,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 861,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 862,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 863,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 864,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 865,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 866,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 867,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 868,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 869,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 870,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 871,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 872,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 873,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 874,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 875,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 876,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 877,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 878,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 879,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 880,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 881,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 882,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 883,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 884,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 885,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 886,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 887,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 888,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 889,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 890,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 891,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 892,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 893,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 894,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 895,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 896,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 897,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 898,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 899,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 900,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 901,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 902,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 903,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 904,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 905,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 906,
+      "source": "condition teacher"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 907,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 908,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 909,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 910,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 911,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 912,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 913,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 914,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 915,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 917,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 918,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 919,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 920,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 921,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 922,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 923,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 924,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 925,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 926,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 927,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 928,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 930,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 931,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 932,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 933,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 934,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 935,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 936,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 937,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 938,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 939,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 940,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 941,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 942,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 943,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 944,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 945,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 946,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 947,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 948,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 949,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 950,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 951,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 952,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 953,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 954,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 955,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 956,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 957,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 958,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 959,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 960,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 961,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 962,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 963,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 964,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 965,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 966,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 967,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 968,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 969,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 970,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 971,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 972,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 973,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 974,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 975,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 976,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 977,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 978,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 979,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 980,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 981,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 982,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 983,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 984,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 985,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 986,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 987,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 988,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 989,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 990,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 991,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 992,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 993,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 994,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 995,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 996,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 997,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 998,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 999,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 1000,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 1001,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 1002,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 1003,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 1004,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 1005,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 1006,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 1007,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 1008,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 1009,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 1010,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 1011,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 1012,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 1013,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 1014,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 1015,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 1016,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 1017,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 1018,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 1019,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 1020,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 1021,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 1022,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 1023,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 1024,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 1025,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 1026,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 1027,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 1028,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 1029,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 1030,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 1031,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 1032,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 1033,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 1034,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 1035,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 1036,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 1037,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 1038,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 1039,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 1040,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 1041,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 1042,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 1043,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 1044,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 1045,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 1046,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 1047,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 1048,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 1049,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 1050,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 1051,
+      "source": "condition teacher"
+    },
+    {
+      "category": "transport",
+      "layout": 0,
+      "legacyId": 1052,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 1053,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 1054,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 1055,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 1056,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 1057,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 1058,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 1059,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 1060,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 1061,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 1062,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 1063,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 1064,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 1065,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 1066,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 1067,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 1068,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 1069,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 1070,
+      "source": "condition teacher"
+    },
+    {
+      "category": "structures",
+      "layout": 0,
+      "legacyId": 1071,
+      "source": "condition teacher"
+    },
+    {
+      "category": "fantasy",
+      "layout": 0,
+      "legacyId": 1072,
+      "source": "condition teacher"
+    },
+    {
+      "category": "fantasy",
+      "layout": 0,
+      "legacyId": 1073,
+      "source": "condition teacher"
+    },
+    {
+      "category": "fantasy",
+      "layout": 0,
+      "legacyId": 1074,
+      "source": "condition teacher"
+    },
+    {
+      "category": "fantasy",
+      "layout": 0,
+      "legacyId": 1075,
+      "source": "condition teacher"
+    },
+    {
+      "category": "fantasy",
+      "layout": 0,
+      "legacyId": 1076,
+      "source": "condition teacher"
+    },
+    {
+      "category": "fantasy",
+      "layout": 0,
+      "legacyId": 1077,
+      "source": "condition teacher"
+    },
+    {
+      "category": "fantasy",
+      "layout": 0,
+      "legacyId": 1078,
+      "source": "condition teacher"
+    },
+    {
+      "category": "fantasy",
+      "layout": 0,
+      "legacyId": 1079,
+      "source": "condition teacher"
+    },
+    {
+      "category": "fantasy",
+      "layout": 0,
+      "legacyId": 1080,
+      "source": "condition teacher"
+    },
+    {
+      "category": "fantasy",
+      "layout": 0,
+      "legacyId": 1081,
+      "source": "condition teacher"
+    },
+    {
+      "category": "fantasy",
+      "layout": 0,
+      "legacyId": 1082,
+      "source": "condition teacher"
+    },
+    {
+      "category": "fantasy",
+      "layout": 0,
+      "legacyId": 1083,
+      "source": "condition teacher"
+    },
+    {
+      "category": "fantasy",
+      "layout": 0,
+      "legacyId": 1084,
+      "source": "condition teacher"
+    },
+    {
+      "category": "fantasy",
+      "layout": 0,
+      "legacyId": 1085,
+      "source": "condition teacher"
+    },
+    {
+      "category": "nature",
+      "layout": 0,
+      "legacyId": 1086,
+      "source": "condition teacher"
+    },
+    {
+      "category": "fantasy",
+      "layout": 0,
+      "legacyId": 1087,
+      "source": "condition teacher"
+    },
+    {
+      "category": "fantasy",
+      "layout": 0,
+      "legacyId": 1088,
+      "source": "condition teacher"
+    },
+    {
+      "category": "things",
+      "layout": 0,
+      "legacyId": 1089,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 1090,
+      "source": "condition teacher"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 929,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 1,
+      "legacyId": 929,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 2,
+      "legacyId": 929,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 624,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 1,
+      "legacyId": 624,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 2,
+      "legacyId": 624,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 297,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 1,
+      "legacyId": 297,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 2,
+      "legacyId": 297,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 202,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 1,
+      "legacyId": 202,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 2,
+      "legacyId": 202,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 283,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 1,
+      "legacyId": 283,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 2,
+      "legacyId": 283,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 302,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 1,
+      "legacyId": 302,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 2,
+      "legacyId": 302,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 196,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 1,
+      "legacyId": 196,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 2,
+      "legacyId": 196,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 307,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 1,
+      "legacyId": 307,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 2,
+      "legacyId": 307,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 274,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 1,
+      "legacyId": 274,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 2,
+      "legacyId": 274,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 272,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 1,
+      "legacyId": 272,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 2,
+      "legacyId": 272,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 214,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 1,
+      "legacyId": 214,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 2,
+      "legacyId": 214,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 244,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 1,
+      "legacyId": 244,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 2,
+      "legacyId": 244,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 276,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 1,
+      "legacyId": 276,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 2,
+      "legacyId": 276,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 260,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 1,
+      "legacyId": 260,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 2,
+      "legacyId": 260,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 916,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 1,
+      "legacyId": 916,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 2,
+      "legacyId": 916,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 254,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 1,
+      "legacyId": 254,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 2,
+      "legacyId": 254,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 256,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 1,
+      "legacyId": 256,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 2,
+      "legacyId": 256,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 212,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 1,
+      "legacyId": 212,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 2,
+      "legacyId": 212,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 205,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 1,
+      "legacyId": 205,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 2,
+      "legacyId": 205,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 305,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 1,
+      "legacyId": 305,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 2,
+      "legacyId": 305,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 232,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 1,
+      "legacyId": 232,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 2,
+      "legacyId": 232,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 277,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 1,
+      "legacyId": 277,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 2,
+      "legacyId": 277,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 246,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 1,
+      "legacyId": 246,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 2,
+      "legacyId": 246,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 300,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 1,
+      "legacyId": 300,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 2,
+      "legacyId": 300,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 288,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 1,
+      "legacyId": 288,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 2,
+      "legacyId": 288,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 262,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 1,
+      "legacyId": 262,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 2,
+      "legacyId": 262,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 222,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 1,
+      "legacyId": 222,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 2,
+      "legacyId": 222,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 216,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 1,
+      "legacyId": 216,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 2,
+      "legacyId": 216,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 220,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 1,
+      "legacyId": 220,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 2,
+      "legacyId": 220,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 230,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 1,
+      "legacyId": 230,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 2,
+      "legacyId": 230,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 626,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 1,
+      "legacyId": 626,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 2,
+      "legacyId": 626,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 252,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 1,
+      "legacyId": 252,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 2,
+      "legacyId": 252,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 201,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 1,
+      "legacyId": 201,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 2,
+      "legacyId": 201,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 249,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 1,
+      "legacyId": 249,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 2,
+      "legacyId": 249,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 299,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 1,
+      "legacyId": 299,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 2,
+      "legacyId": 299,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 208,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 1,
+      "legacyId": 208,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 2,
+      "legacyId": 208,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 204,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 1,
+      "legacyId": 204,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 2,
+      "legacyId": 204,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 213,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 1,
+      "legacyId": 213,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 2,
+      "legacyId": 213,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 223,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 1,
+      "legacyId": 223,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 2,
+      "legacyId": 223,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 250,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 1,
+      "legacyId": 250,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 2,
+      "legacyId": 250,
+      "source": "original"
+    },
+    {
+      "category": "plant",
+      "layout": 0,
+      "legacyId": 265,
+      "source": "original"
+    },
+    {
+      "category": "plant",
+      "layout": 1,
+      "legacyId": 265,
+      "source": "original"
+    },
+    {
+      "category": "plant",
+      "layout": 2,
+      "legacyId": 265,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 0,
+      "legacyId": 192,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 1,
+      "legacyId": 192,
+      "source": "original"
+    },
+    {
+      "category": "food",
+      "layout": 2,
+      "legacyId": 192,
+      "source": "original"
+    },
+    {
+      "category": "wildlife",
+      "layout": 0,
+      "legacyId": 100,
+      "source": "original"
+    },
+    {
+      "category": "wildlife",
+      "layout": 1,
+      "legacyId": 100,
+      "source": "original"
+    },
+    {
+      "category": "wildlife",
+      "layout": 2,
+      "legacyId": 100,
+      "source": "original"
+    }
+  ],
+  "rows": 1177,
+  "seconds": 18.523806299999706,
+  "seed": 11479,
+  "steps": 6000,
+  "subset": "train",
+  "trainOnly": true,
+  "trainingHash": "47f6ca81f916e6d03b91595d369b33c56315700fe584963127246bf983148d21",
+  "weights": 8183752
+}

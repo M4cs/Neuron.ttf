@@ -1,0 +1,591 @@
+{
+  "batch": 24576,
+  "channels": 2,
+  "checkpoint": "0ce8c498b97d2317d1849a26803f0851cadc82ee86d6dfaad9a3a74d88991695",
+  "corpus": "a4a4121849412e760e77b3ec3c6020b321bf7d46a39b067999b4dce13aa4344c",
+  "detail": [
+    [
+      "pelican",
+      "Harbor elder",
+      0
+    ],
+    [
+      "pelican",
+      "Rose pouched",
+      0
+    ],
+    [
+      "pelican",
+      "Crested voyager",
+      0
+    ],
+    [
+      "duck",
+      "Mallard",
+      0
+    ],
+    [
+      "duck",
+      "Buttercup",
+      0
+    ],
+    [
+      "duck",
+      "Mandarin",
+      0
+    ],
+    [
+      "seagull",
+      "Breakwater",
+      0
+    ],
+    [
+      "seagull",
+      "Black hood",
+      0
+    ],
+    [
+      "seagull",
+      "Storm crest",
+      0
+    ],
+    [
+      "eagle",
+      "White crown",
+      0
+    ],
+    [
+      "eagle",
+      "Gold mantle",
+      0
+    ],
+    [
+      "eagle",
+      "Harpy crest",
+      0
+    ],
+    [
+      "parrot",
+      "Scarlet macaw",
+      0
+    ],
+    [
+      "parrot",
+      "Budgie",
+      0
+    ],
+    [
+      "parrot",
+      "Sulphur crest",
+      0
+    ],
+    [
+      "toucan",
+      "Toco",
+      0
+    ],
+    [
+      "toucan",
+      "Keel bill",
+      0
+    ],
+    [
+      "toucan",
+      "Emerald",
+      0
+    ],
+    [
+      "puffin",
+      "North cliff",
+      0
+    ],
+    [
+      "puffin",
+      "Puffling",
+      0
+    ],
+    [
+      "puffin",
+      "Tufted",
+      0
+    ],
+    [
+      "owl",
+      "Horned",
+      0
+    ],
+    [
+      "owl",
+      "Snowy",
+      0
+    ],
+    [
+      "owl",
+      "Scops",
+      0
+    ],
+    [
+      "cardinal",
+      "Vermilion",
+      0
+    ],
+    [
+      "cardinal",
+      "Rose",
+      0
+    ],
+    [
+      "cardinal",
+      "Long crest",
+      0
+    ],
+    [
+      "raven",
+      "Midnight",
+      0
+    ],
+    [
+      "raven",
+      "Indigo",
+      0
+    ],
+    [
+      "raven",
+      "Ruffled",
+      0
+    ],
+    [
+      "kingfisher",
+      "River jewel",
+      0
+    ],
+    [
+      "kingfisher",
+      "Belted",
+      0
+    ],
+    [
+      "kingfisher",
+      "Oriental",
+      0
+    ],
+    [
+      "penguin",
+      "Emperor",
+      0
+    ],
+    [
+      "penguin",
+      "Chick",
+      0
+    ],
+    [
+      "penguin",
+      "Rockhopper",
+      0
+    ]
+  ],
+  "faces": [
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ],
+    [
+      48,
+      24
+    ]
+  ],
+  "history": [
+    {
+      "ce": 2.828967809677124,
+      "ink": 0.036628175526857376,
+      "step": 1
+    },
+    {
+      "ce": 0.02546357549726963,
+      "ink": 0.9825029373168945,
+      "step": 1000
+    },
+    {
+      "ce": 0.0005982670118100941,
+      "ink": 0.9999558329582214,
+      "step": 2000
+    },
+    {
+      "ce": 0.00015884048480074853,
+      "ink": 1.0,
+      "step": 3000
+    },
+    {
+      "ce": 9.974063141271472e-05,
+      "ink": 1.0,
+      "step": 4000
+    },
+    {
+      "ce": 9.631345164962113e-05,
+      "ink": 1.0,
+      "step": 4500
+    }
+  ],
+  "keys": [
+    "noun",
+    "design",
+    "variant",
+    "tone"
+  ],
+  "keysHash": "9ed639ff41419227d08834eb75b5bbe701d0cec7b03bd9f2a3a74c35e2447f21",
+  "n": 17,
+  "params": 3644224,
+  "rowCount": 36,
+  "seconds": 28.68699999999808,
+  "seed": 432109,
+  "split": "train",
+  "steps": 4500,
+  "structures": [
+    [
+      "pelican",
+      "Harbor elder"
+    ],
+    [
+      "pelican",
+      "Rose pouched"
+    ],
+    [
+      "pelican",
+      "Crested voyager"
+    ],
+    [
+      "duck",
+      "Mallard"
+    ],
+    [
+      "duck",
+      "Buttercup"
+    ],
+    [
+      "duck",
+      "Mandarin"
+    ],
+    [
+      "seagull",
+      "Breakwater"
+    ],
+    [
+      "seagull",
+      "Black hood"
+    ],
+    [
+      "seagull",
+      "Storm crest"
+    ],
+    [
+      "eagle",
+      "White crown"
+    ],
+    [
+      "eagle",
+      "Gold mantle"
+    ],
+    [
+      "eagle",
+      "Harpy crest"
+    ],
+    [
+      "parrot",
+      "Scarlet macaw"
+    ],
+    [
+      "parrot",
+      "Budgie"
+    ],
+    [
+      "parrot",
+      "Sulphur crest"
+    ],
+    [
+      "toucan",
+      "Toco"
+    ],
+    [
+      "toucan",
+      "Keel bill"
+    ],
+    [
+      "toucan",
+      "Emerald"
+    ],
+    [
+      "puffin",
+      "North cliff"
+    ],
+    [
+      "puffin",
+      "Puffling"
+    ],
+    [
+      "puffin",
+      "Tufted"
+    ],
+    [
+      "owl",
+      "Horned"
+    ],
+    [
+      "owl",
+      "Snowy"
+    ],
+    [
+      "owl",
+      "Scops"
+    ],
+    [
+      "cardinal",
+      "Vermilion"
+    ],
+    [
+      "cardinal",
+      "Rose"
+    ],
+    [
+      "cardinal",
+      "Long crest"
+    ],
+    [
+      "raven",
+      "Midnight"
+    ],
+    [
+      "raven",
+      "Indigo"
+    ],
+    [
+      "raven",
+      "Ruffled"
+    ],
+    [
+      "kingfisher",
+      "River jewel"
+    ],
+    [
+      "kingfisher",
+      "Belted"
+    ],
+    [
+      "kingfisher",
+      "Oriental"
+    ],
+    [
+      "penguin",
+      "Emperor"
+    ],
+    [
+      "penguin",
+      "Chick"
+    ],
+    [
+      "penguin",
+      "Rockhopper"
+    ]
+  ],
+  "trainingOnly": {
+    "fitInk": 1.0,
+    "fitMask": 1.0,
+    "unique": 36
+  },
+  "vocab": {
+    "design": [
+      "Harbor elder",
+      "Rose pouched",
+      "Crested voyager",
+      "Mallard",
+      "Buttercup",
+      "Mandarin",
+      "Breakwater",
+      "Black hood",
+      "Storm crest",
+      "White crown",
+      "Gold mantle",
+      "Harpy crest",
+      "Scarlet macaw",
+      "Budgie",
+      "Sulphur crest",
+      "Toco",
+      "Keel bill",
+      "Emerald",
+      "North cliff",
+      "Puffling",
+      "Tufted",
+      "Horned",
+      "Snowy",
+      "Scops",
+      "Vermilion",
+      "Rose",
+      "Long crest",
+      "Midnight",
+      "Indigo",
+      "Ruffled",
+      "River jewel",
+      "Belted",
+      "Oriental",
+      "Emperor",
+      "Chick",
+      "Rockhopper"
+    ],
+    "noun": [
+      "pelican",
+      "duck",
+      "seagull",
+      "eagle",
+      "parrot",
+      "toucan",
+      "puffin",
+      "owl",
+      "cardinal",
+      "raven",
+      "kingfisher",
+      "penguin"
+    ],
+    "tone": [
+      0
+    ],
+    "variant": [
+      0
+    ]
+  }
+}

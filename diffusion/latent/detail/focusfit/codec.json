@@ -1,0 +1,113 @@
+{
+  "block": 4,
+  "codeBits": 14,
+  "codes": 12288,
+  "codesDigest": "739b9eab32b0cf913941275d5dd1c006995db87d4a0436e0ce7f662aa67edfbc",
+  "height": 128,
+  "inputRows": "950326b8314fa75917dc9e03e2f40c729a4f9dbe669b5b0f24f4d1afa2510a17",
+  "inputScenes": "f293b62d88a3deb74f12e81d8a1a3e7db745eee14096666ffa8f6beaa2915f30",
+  "latentsPerImage": 1536,
+  "method": "native categorical VQ and independent lower-resolution readout",
+  "objective": [
+    184330800,
+    172571045,
+    169927263,
+    169266896,
+    169076143,
+    169033022,
+    169013409,
+    169008944,
+    169006984,
+    169006623,
+    169006623
+  ],
+  "palette": [
+    [
+      23,
+      20,
+      38
+    ],
+    [
+      56,
+      50,
+      81
+    ],
+    [
+      116,
+      73,
+      151
+    ],
+    [
+      187,
+      131,
+      217
+    ],
+    [
+      119,
+      56,
+      70
+    ],
+    [
+      222,
+      87,
+      72
+    ],
+    [
+      255,
+      150,
+      84
+    ],
+    [
+      255,
+      210,
+      119
+    ],
+    [
+      255,
+      241,
+      201
+    ],
+    [
+      23,
+      75,
+      99
+    ],
+    [
+      37,
+      138,
+      150
+    ],
+    [
+      99,
+      206,
+      191
+    ],
+    [
+      182,
+      231,
+      219
+    ],
+    [
+      82,
+      132,
+      78
+    ],
+    [
+      178,
+      207,
+      95
+    ],
+    [
+      250,
+      148,
+      171
+    ]
+  ],
+  "projection": "4e88b4ed58a0bf9a78026bfaf04488796eda8760f85006dce7d2ff20c821e63f",
+  "seed": 6011,
+  "small": "4c07ca9c29a2c33a07435fbe66f80c5cca24cfe9eed2e9e59d4896cd26af4aab",
+  "torch": "2.4.0+cu124",
+  "trainPatches": 157433,
+  "trainingImages": 1728,
+  "width": 192
+}

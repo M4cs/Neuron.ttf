@@ -1,0 +1,2024 @@
+{
+  "plan": "bf151daec386ff938b05a7a6865d07d305989dcfae52e326c13eb86c8fe50621",
+  "selection": "27b8125d4c0bf3603023bd8fa846d7a8e3234182d0896f2ac03f3c8cfe9afd6b",
+  "groups": [
+    {
+      "cat": "marmalade",
+      "instrument": "upright",
+      "actor": "cat",
+      "catKey": "varkeys/cats/marmalade",
+      "instrumentKey": "varkeys/instruments/upright",
+      "split": "train"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "synth",
+      "actor": "cat",
+      "catKey": "varkeys/cats/marmalade",
+      "instrumentKey": "varkeys/instruments/synth",
+      "split": "test_pair"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "grand",
+      "actor": "cat",
+      "catKey": "varkeys/cats/marmalade",
+      "instrumentKey": "varkeys/instruments/grand",
+      "split": "train"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "organ",
+      "actor": "cat",
+      "catKey": "varkeys/cats/marmalade",
+      "instrumentKey": "varkeys/instruments/organ",
+      "split": "train"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "toy",
+      "actor": "cat",
+      "catKey": "varkeys/cats/marmalade",
+      "instrumentKey": "varkeys/instruments/toy",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "celesta",
+      "actor": "cat",
+      "catKey": "varkeys/cats/marmalade",
+      "instrumentKey": "varkeys/instruments/celesta",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "upright",
+      "actor": "cat",
+      "catKey": "varkeys/cats/lynx",
+      "instrumentKey": "varkeys/instruments/upright",
+      "split": "train"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "synth",
+      "actor": "cat",
+      "catKey": "varkeys/cats/lynx",
+      "instrumentKey": "varkeys/instruments/synth",
+      "split": "train"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "grand",
+      "actor": "cat",
+      "catKey": "varkeys/cats/lynx",
+      "instrumentKey": "varkeys/instruments/grand",
+      "split": "test_pair"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "organ",
+      "actor": "cat",
+      "catKey": "varkeys/cats/lynx",
+      "instrumentKey": "varkeys/instruments/organ",
+      "split": "train"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "toy",
+      "actor": "cat",
+      "catKey": "varkeys/cats/lynx",
+      "instrumentKey": "varkeys/instruments/toy",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "celesta",
+      "actor": "cat",
+      "catKey": "varkeys/cats/lynx",
+      "instrumentKey": "varkeys/instruments/celesta",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "upright",
+      "actor": "cat",
+      "catKey": "varkeys/cats/cloudcoat",
+      "instrumentKey": "varkeys/instruments/upright",
+      "split": "train"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "synth",
+      "actor": "cat",
+      "catKey": "varkeys/cats/cloudcoat",
+      "instrumentKey": "varkeys/instruments/synth",
+      "split": "train"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "grand",
+      "actor": "cat",
+      "catKey": "varkeys/cats/cloudcoat",
+      "instrumentKey": "varkeys/instruments/grand",
+      "split": "train"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "organ",
+      "actor": "cat",
+      "catKey": "varkeys/cats/cloudcoat",
+      "instrumentKey": "varkeys/instruments/organ",
+      "split": "test_pair"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "toy",
+      "actor": "cat",
+      "catKey": "varkeys/cats/cloudcoat",
+      "instrumentKey": "varkeys/instruments/toy",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "celesta",
+      "actor": "cat",
+      "catKey": "varkeys/cats/cloudcoat",
+      "instrumentKey": "varkeys/instruments/celesta",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "domino",
+      "instrument": "upright",
+      "actor": "cat",
+      "catKey": "varkeys/cats/domino",
+      "instrumentKey": "varkeys/instruments/upright",
+      "split": "test_pair"
+    },
+    {
+      "cat": "domino",
+      "instrument": "synth",
+      "actor": "cat",
+      "catKey": "varkeys/cats/domino",
+      "instrumentKey": "varkeys/instruments/synth",
+      "split": "train"
+    },
+    {
+      "cat": "domino",
+      "instrument": "grand",
+      "actor": "cat",
+      "catKey": "varkeys/cats/domino",
+      "instrumentKey": "varkeys/instruments/grand",
+      "split": "train"
+    },
+    {
+      "cat": "domino",
+      "instrument": "organ",
+      "actor": "cat",
+      "catKey": "varkeys/cats/domino",
+      "instrumentKey": "varkeys/instruments/organ",
+      "split": "train"
+    },
+    {
+      "cat": "domino",
+      "instrument": "toy",
+      "actor": "cat",
+      "catKey": "varkeys/cats/domino",
+      "instrumentKey": "varkeys/instruments/toy",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "domino",
+      "instrument": "celesta",
+      "actor": "cat",
+      "catKey": "varkeys/cats/domino",
+      "instrumentKey": "varkeys/instruments/celesta",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "sable",
+      "instrument": "upright",
+      "actor": "cat",
+      "catKey": "varkeys/cats/sable",
+      "instrumentKey": "varkeys/instruments/upright",
+      "split": "test_cat"
+    },
+    {
+      "cat": "sable",
+      "instrument": "synth",
+      "actor": "cat",
+      "catKey": "varkeys/cats/sable",
+      "instrumentKey": "varkeys/instruments/synth",
+      "split": "test_cat"
+    },
+    {
+      "cat": "sable",
+      "instrument": "grand",
+      "actor": "cat",
+      "catKey": "varkeys/cats/sable",
+      "instrumentKey": "varkeys/instruments/grand",
+      "split": "test_cat"
+    },
+    {
+      "cat": "sable",
+      "instrument": "organ",
+      "actor": "cat",
+      "catKey": "varkeys/cats/sable",
+      "instrumentKey": "varkeys/instruments/organ",
+      "split": "test_cat"
+    },
+    {
+      "cat": "sable",
+      "instrument": "toy",
+      "actor": "cat",
+      "catKey": "varkeys/cats/sable",
+      "instrumentKey": "varkeys/instruments/toy",
+      "split": "test_both"
+    },
+    {
+      "cat": "sable",
+      "instrument": "celesta",
+      "actor": "cat",
+      "catKey": "varkeys/cats/sable",
+      "instrumentKey": "varkeys/instruments/celesta",
+      "split": "test_both"
+    },
+    {
+      "cat": "curl",
+      "instrument": "upright",
+      "actor": "cat",
+      "catKey": "varkeys/cats/curl",
+      "instrumentKey": "varkeys/instruments/upright",
+      "split": "test_cat"
+    },
+    {
+      "cat": "curl",
+      "instrument": "synth",
+      "actor": "cat",
+      "catKey": "varkeys/cats/curl",
+      "instrumentKey": "varkeys/instruments/synth",
+      "split": "test_cat"
+    },
+    {
+      "cat": "curl",
+      "instrument": "grand",
+      "actor": "cat",
+      "catKey": "varkeys/cats/curl",
+      "instrumentKey": "varkeys/instruments/grand",
+      "split": "test_cat"
+    },
+    {
+      "cat": "curl",
+      "instrument": "organ",
+      "actor": "cat",
+      "catKey": "varkeys/cats/curl",
+      "instrumentKey": "varkeys/instruments/organ",
+      "split": "test_cat"
+    },
+    {
+      "cat": "curl",
+      "instrument": "toy",
+      "actor": "cat",
+      "catKey": "varkeys/cats/curl",
+      "instrumentKey": "varkeys/instruments/toy",
+      "split": "test_both"
+    },
+    {
+      "cat": "curl",
+      "instrument": "celesta",
+      "actor": "cat",
+      "catKey": "varkeys/cats/curl",
+      "instrumentKey": "varkeys/instruments/celesta",
+      "split": "test_both"
+    }
+  ],
+  "worlds": [
+    {
+      "cat": "marmalade",
+      "instrument": "upright",
+      "setting": "mountains",
+      "split": "train"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "upright",
+      "setting": "cherry grove",
+      "split": "train"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "upright",
+      "setting": "city",
+      "split": "train"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "upright",
+      "setting": "sea cliffs",
+      "split": "train"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "upright",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "upright",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "upright",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "upright",
+      "setting": "pine lake",
+      "split": "test_transfer"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "synth",
+      "setting": "mountains",
+      "split": "test_pair"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "synth",
+      "setting": "cherry grove",
+      "split": "test_pair"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "synth",
+      "setting": "city",
+      "split": "test_pair"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "synth",
+      "setting": "sea cliffs",
+      "split": "test_pair"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "synth",
+      "setting": "cherry pond",
+      "split": "test_pair"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "synth",
+      "setting": "harbor",
+      "split": "test_pair"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "synth",
+      "setting": "canal",
+      "split": "test_pair"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "synth",
+      "setting": "pine lake",
+      "split": "transfer_test_pair"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "grand",
+      "setting": "mountains",
+      "split": "train"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "grand",
+      "setting": "cherry grove",
+      "split": "train"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "grand",
+      "setting": "city",
+      "split": "train"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "grand",
+      "setting": "sea cliffs",
+      "split": "train"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "grand",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "grand",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "grand",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "grand",
+      "setting": "pine lake",
+      "split": "test_transfer"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "organ",
+      "setting": "mountains",
+      "split": "train"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "organ",
+      "setting": "cherry grove",
+      "split": "train"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "organ",
+      "setting": "city",
+      "split": "train"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "organ",
+      "setting": "sea cliffs",
+      "split": "train"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "organ",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "organ",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "organ",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "organ",
+      "setting": "pine lake",
+      "split": "test_transfer"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "toy",
+      "setting": "mountains",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "toy",
+      "setting": "cherry grove",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "toy",
+      "setting": "city",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "toy",
+      "setting": "sea cliffs",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "toy",
+      "setting": "cherry pond",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "toy",
+      "setting": "harbor",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "toy",
+      "setting": "canal",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "toy",
+      "setting": "pine lake",
+      "split": "transfer_test_instrument"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "celesta",
+      "setting": "mountains",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "celesta",
+      "setting": "cherry grove",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "celesta",
+      "setting": "city",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "celesta",
+      "setting": "sea cliffs",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "celesta",
+      "setting": "cherry pond",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "celesta",
+      "setting": "harbor",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "celesta",
+      "setting": "canal",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "marmalade",
+      "instrument": "celesta",
+      "setting": "pine lake",
+      "split": "transfer_test_instrument"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "upright",
+      "setting": "mountains",
+      "split": "train"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "upright",
+      "setting": "cherry grove",
+      "split": "train"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "upright",
+      "setting": "city",
+      "split": "train"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "upright",
+      "setting": "sea cliffs",
+      "split": "train"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "upright",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "upright",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "upright",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "upright",
+      "setting": "pine lake",
+      "split": "test_transfer"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "synth",
+      "setting": "mountains",
+      "split": "train"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "synth",
+      "setting": "cherry grove",
+      "split": "train"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "synth",
+      "setting": "city",
+      "split": "train"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "synth",
+      "setting": "sea cliffs",
+      "split": "train"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "synth",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "synth",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "synth",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "synth",
+      "setting": "pine lake",
+      "split": "test_transfer"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "grand",
+      "setting": "mountains",
+      "split": "test_pair"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "grand",
+      "setting": "cherry grove",
+      "split": "test_pair"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "grand",
+      "setting": "city",
+      "split": "test_pair"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "grand",
+      "setting": "sea cliffs",
+      "split": "test_pair"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "grand",
+      "setting": "cherry pond",
+      "split": "test_pair"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "grand",
+      "setting": "harbor",
+      "split": "test_pair"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "grand",
+      "setting": "canal",
+      "split": "test_pair"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "grand",
+      "setting": "pine lake",
+      "split": "transfer_test_pair"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "organ",
+      "setting": "mountains",
+      "split": "train"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "organ",
+      "setting": "cherry grove",
+      "split": "train"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "organ",
+      "setting": "city",
+      "split": "train"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "organ",
+      "setting": "sea cliffs",
+      "split": "train"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "organ",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "organ",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "organ",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "organ",
+      "setting": "pine lake",
+      "split": "test_transfer"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "toy",
+      "setting": "mountains",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "toy",
+      "setting": "cherry grove",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "toy",
+      "setting": "city",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "toy",
+      "setting": "sea cliffs",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "toy",
+      "setting": "cherry pond",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "toy",
+      "setting": "harbor",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "toy",
+      "setting": "canal",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "toy",
+      "setting": "pine lake",
+      "split": "transfer_test_instrument"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "celesta",
+      "setting": "mountains",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "celesta",
+      "setting": "cherry grove",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "celesta",
+      "setting": "city",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "celesta",
+      "setting": "sea cliffs",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "celesta",
+      "setting": "cherry pond",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "celesta",
+      "setting": "harbor",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "celesta",
+      "setting": "canal",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "lynx",
+      "instrument": "celesta",
+      "setting": "pine lake",
+      "split": "transfer_test_instrument"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "upright",
+      "setting": "mountains",
+      "split": "train"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "upright",
+      "setting": "cherry grove",
+      "split": "train"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "upright",
+      "setting": "city",
+      "split": "train"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "upright",
+      "setting": "sea cliffs",
+      "split": "train"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "upright",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "upright",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "upright",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "upright",
+      "setting": "pine lake",
+      "split": "test_transfer"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "synth",
+      "setting": "mountains",
+      "split": "train"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "synth",
+      "setting": "cherry grove",
+      "split": "train"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "synth",
+      "setting": "city",
+      "split": "train"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "synth",
+      "setting": "sea cliffs",
+      "split": "train"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "synth",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "synth",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "synth",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "synth",
+      "setting": "pine lake",
+      "split": "test_transfer"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "grand",
+      "setting": "mountains",
+      "split": "train"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "grand",
+      "setting": "cherry grove",
+      "split": "train"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "grand",
+      "setting": "city",
+      "split": "train"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "grand",
+      "setting": "sea cliffs",
+      "split": "train"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "grand",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "grand",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "grand",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "grand",
+      "setting": "pine lake",
+      "split": "test_transfer"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "organ",
+      "setting": "mountains",
+      "split": "test_pair"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "organ",
+      "setting": "cherry grove",
+      "split": "test_pair"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "organ",
+      "setting": "city",
+      "split": "test_pair"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "organ",
+      "setting": "sea cliffs",
+      "split": "test_pair"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "organ",
+      "setting": "cherry pond",
+      "split": "test_pair"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "organ",
+      "setting": "harbor",
+      "split": "test_pair"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "organ",
+      "setting": "canal",
+      "split": "test_pair"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "organ",
+      "setting": "pine lake",
+      "split": "transfer_test_pair"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "toy",
+      "setting": "mountains",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "toy",
+      "setting": "cherry grove",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "toy",
+      "setting": "city",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "toy",
+      "setting": "sea cliffs",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "toy",
+      "setting": "cherry pond",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "toy",
+      "setting": "harbor",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "toy",
+      "setting": "canal",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "toy",
+      "setting": "pine lake",
+      "split": "transfer_test_instrument"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "celesta",
+      "setting": "mountains",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "celesta",
+      "setting": "cherry grove",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "celesta",
+      "setting": "city",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "celesta",
+      "setting": "sea cliffs",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "celesta",
+      "setting": "cherry pond",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "celesta",
+      "setting": "harbor",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "celesta",
+      "setting": "canal",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "cloudcoat",
+      "instrument": "celesta",
+      "setting": "pine lake",
+      "split": "transfer_test_instrument"
+    },
+    {
+      "cat": "domino",
+      "instrument": "upright",
+      "setting": "mountains",
+      "split": "test_pair"
+    },
+    {
+      "cat": "domino",
+      "instrument": "upright",
+      "setting": "cherry grove",
+      "split": "test_pair"
+    },
+    {
+      "cat": "domino",
+      "instrument": "upright",
+      "setting": "city",
+      "split": "test_pair"
+    },
+    {
+      "cat": "domino",
+      "instrument": "upright",
+      "setting": "sea cliffs",
+      "split": "test_pair"
+    },
+    {
+      "cat": "domino",
+      "instrument": "upright",
+      "setting": "cherry pond",
+      "split": "test_pair"
+    },
+    {
+      "cat": "domino",
+      "instrument": "upright",
+      "setting": "harbor",
+      "split": "test_pair"
+    },
+    {
+      "cat": "domino",
+      "instrument": "upright",
+      "setting": "canal",
+      "split": "test_pair"
+    },
+    {
+      "cat": "domino",
+      "instrument": "upright",
+      "setting": "pine lake",
+      "split": "transfer_test_pair"
+    },
+    {
+      "cat": "domino",
+      "instrument": "synth",
+      "setting": "mountains",
+      "split": "train"
+    },
+    {
+      "cat": "domino",
+      "instrument": "synth",
+      "setting": "cherry grove",
+      "split": "train"
+    },
+    {
+      "cat": "domino",
+      "instrument": "synth",
+      "setting": "city",
+      "split": "train"
+    },
+    {
+      "cat": "domino",
+      "instrument": "synth",
+      "setting": "sea cliffs",
+      "split": "train"
+    },
+    {
+      "cat": "domino",
+      "instrument": "synth",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "cat": "domino",
+      "instrument": "synth",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "cat": "domino",
+      "instrument": "synth",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "cat": "domino",
+      "instrument": "synth",
+      "setting": "pine lake",
+      "split": "test_transfer"
+    },
+    {
+      "cat": "domino",
+      "instrument": "grand",
+      "setting": "mountains",
+      "split": "train"
+    },
+    {
+      "cat": "domino",
+      "instrument": "grand",
+      "setting": "cherry grove",
+      "split": "train"
+    },
+    {
+      "cat": "domino",
+      "instrument": "grand",
+      "setting": "city",
+      "split": "train"
+    },
+    {
+      "cat": "domino",
+      "instrument": "grand",
+      "setting": "sea cliffs",
+      "split": "train"
+    },
+    {
+      "cat": "domino",
+      "instrument": "grand",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "cat": "domino",
+      "instrument": "grand",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "cat": "domino",
+      "instrument": "grand",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "cat": "domino",
+      "instrument": "grand",
+      "setting": "pine lake",
+      "split": "test_transfer"
+    },
+    {
+      "cat": "domino",
+      "instrument": "organ",
+      "setting": "mountains",
+      "split": "train"
+    },
+    {
+      "cat": "domino",
+      "instrument": "organ",
+      "setting": "cherry grove",
+      "split": "train"
+    },
+    {
+      "cat": "domino",
+      "instrument": "organ",
+      "setting": "city",
+      "split": "train"
+    },
+    {
+      "cat": "domino",
+      "instrument": "organ",
+      "setting": "sea cliffs",
+      "split": "train"
+    },
+    {
+      "cat": "domino",
+      "instrument": "organ",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "cat": "domino",
+      "instrument": "organ",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "cat": "domino",
+      "instrument": "organ",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "cat": "domino",
+      "instrument": "organ",
+      "setting": "pine lake",
+      "split": "test_transfer"
+    },
+    {
+      "cat": "domino",
+      "instrument": "toy",
+      "setting": "mountains",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "domino",
+      "instrument": "toy",
+      "setting": "cherry grove",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "domino",
+      "instrument": "toy",
+      "setting": "city",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "domino",
+      "instrument": "toy",
+      "setting": "sea cliffs",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "domino",
+      "instrument": "toy",
+      "setting": "cherry pond",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "domino",
+      "instrument": "toy",
+      "setting": "harbor",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "domino",
+      "instrument": "toy",
+      "setting": "canal",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "domino",
+      "instrument": "toy",
+      "setting": "pine lake",
+      "split": "transfer_test_instrument"
+    },
+    {
+      "cat": "domino",
+      "instrument": "celesta",
+      "setting": "mountains",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "domino",
+      "instrument": "celesta",
+      "setting": "cherry grove",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "domino",
+      "instrument": "celesta",
+      "setting": "city",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "domino",
+      "instrument": "celesta",
+      "setting": "sea cliffs",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "domino",
+      "instrument": "celesta",
+      "setting": "cherry pond",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "domino",
+      "instrument": "celesta",
+      "setting": "harbor",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "domino",
+      "instrument": "celesta",
+      "setting": "canal",
+      "split": "test_instrument"
+    },
+    {
+      "cat": "domino",
+      "instrument": "celesta",
+      "setting": "pine lake",
+      "split": "transfer_test_instrument"
+    },
+    {
+      "cat": "sable",
+      "instrument": "upright",
+      "setting": "mountains",
+      "split": "test_cat"
+    },
+    {
+      "cat": "sable",
+      "instrument": "upright",
+      "setting": "cherry grove",
+      "split": "test_cat"
+    },
+    {
+      "cat": "sable",
+      "instrument": "upright",
+      "setting": "city",
+      "split": "test_cat"
+    },
+    {
+      "cat": "sable",
+      "instrument": "upright",
+      "setting": "sea cliffs",
+      "split": "test_cat"
+    },
+    {
+      "cat": "sable",
+      "instrument": "upright",
+      "setting": "cherry pond",
+      "split": "test_cat"
+    },
+    {
+      "cat": "sable",
+      "instrument": "upright",
+      "setting": "harbor",
+      "split": "test_cat"
+    },
+    {
+      "cat": "sable",
+      "instrument": "upright",
+      "setting": "canal",
+      "split": "test_cat"
+    },
+    {
+      "cat": "sable",
+      "instrument": "upright",
+      "setting": "pine lake",
+      "split": "transfer_test_cat"
+    },
+    {
+      "cat": "sable",
+      "instrument": "synth",
+      "setting": "mountains",
+      "split": "test_cat"
+    },
+    {
+      "cat": "sable",
+      "instrument": "synth",
+      "setting": "cherry grove",
+      "split": "test_cat"
+    },
+    {
+      "cat": "sable",
+      "instrument": "synth",
+      "setting": "city",
+      "split": "test_cat"
+    },
+    {
+      "cat": "sable",
+      "instrument": "synth",
+      "setting": "sea cliffs",
+      "split": "test_cat"
+    },
+    {
+      "cat": "sable",
+      "instrument": "synth",
+      "setting": "cherry pond",
+      "split": "test_cat"
+    },
+    {
+      "cat": "sable",
+      "instrument": "synth",
+      "setting": "harbor",
+      "split": "test_cat"
+    },
+    {
+      "cat": "sable",
+      "instrument": "synth",
+      "setting": "canal",
+      "split": "test_cat"
+    },
+    {
+      "cat": "sable",
+      "instrument": "synth",
+      "setting": "pine lake",
+      "split": "transfer_test_cat"
+    },
+    {
+      "cat": "sable",
+      "instrument": "grand",
+      "setting": "mountains",
+      "split": "test_cat"
+    },
+    {
+      "cat": "sable",
+      "instrument": "grand",
+      "setting": "cherry grove",
+      "split": "test_cat"
+    },
+    {
+      "cat": "sable",
+      "instrument": "grand",
+      "setting": "city",
+      "split": "test_cat"
+    },
+    {
+      "cat": "sable",
+      "instrument": "grand",
+      "setting": "sea cliffs",
+      "split": "test_cat"
+    },
+    {
+      "cat": "sable",
+      "instrument": "grand",
+      "setting": "cherry pond",
+      "split": "test_cat"
+    },
+    {
+      "cat": "sable",
+      "instrument": "grand",
+      "setting": "harbor",
+      "split": "test_cat"
+    },
+    {
+      "cat": "sable",
+      "instrument": "grand",
+      "setting": "canal",
+      "split": "test_cat"
+    },
+    {
+      "cat": "sable",
+      "instrument": "grand",
+      "setting": "pine lake",
+      "split": "transfer_test_cat"
+    },
+    {
+      "cat": "sable",
+      "instrument": "organ",
+      "setting": "mountains",
+      "split": "test_cat"
+    },
+    {
+      "cat": "sable",
+      "instrument": "organ",
+      "setting": "cherry grove",
+      "split": "test_cat"
+    },
+    {
+      "cat": "sable",
+      "instrument": "organ",
+      "setting": "city",
+      "split": "test_cat"
+    },
+    {
+      "cat": "sable",
+      "instrument": "organ",
+      "setting": "sea cliffs",
+      "split": "test_cat"
+    },
+    {
+      "cat": "sable",
+      "instrument": "organ",
+      "setting": "cherry pond",
+      "split": "test_cat"
+    },
+    {
+      "cat": "sable",
+      "instrument": "organ",
+      "setting": "harbor",
+      "split": "test_cat"
+    },
+    {
+      "cat": "sable",
+      "instrument": "organ",
+      "setting": "canal",
+      "split": "test_cat"
+    },
+    {
+      "cat": "sable",
+      "instrument": "organ",
+      "setting": "pine lake",
+      "split": "transfer_test_cat"
+    },
+    {
+      "cat": "sable",
+      "instrument": "toy",
+      "setting": "mountains",
+      "split": "test_both"
+    },
+    {
+      "cat": "sable",
+      "instrument": "toy",
+      "setting": "cherry grove",
+      "split": "test_both"
+    },
+    {
+      "cat": "sable",
+      "instrument": "toy",
+      "setting": "city",
+      "split": "test_both"
+    },
+    {
+      "cat": "sable",
+      "instrument": "toy",
+      "setting": "sea cliffs",
+      "split": "test_both"
+    },
+    {
+      "cat": "sable",
+      "instrument": "toy",
+      "setting": "cherry pond",
+      "split": "test_both"
+    },
+    {
+      "cat": "sable",
+      "instrument": "toy",
+      "setting": "harbor",
+      "split": "test_both"
+    },
+    {
+      "cat": "sable",
+      "instrument": "toy",
+      "setting": "canal",
+      "split": "test_both"
+    },
+    {
+      "cat": "sable",
+      "instrument": "toy",
+      "setting": "pine lake",
+      "split": "transfer_test_both"
+    },
+    {
+      "cat": "sable",
+      "instrument": "celesta",
+      "setting": "mountains",
+      "split": "test_both"
+    },
+    {
+      "cat": "sable",
+      "instrument": "celesta",
+      "setting": "cherry grove",
+      "split": "test_both"
+    },
+    {
+      "cat": "sable",
+      "instrument": "celesta",
+      "setting": "city",
+      "split": "test_both"
+    },
+    {
+      "cat": "sable",
+      "instrument": "celesta",
+      "setting": "sea cliffs",
+      "split": "test_both"
+    },
+    {
+      "cat": "sable",
+      "instrument": "celesta",
+      "setting": "cherry pond",
+      "split": "test_both"
+    },
+    {
+      "cat": "sable",
+      "instrument": "celesta",
+      "setting": "harbor",
+      "split": "test_both"
+    },
+    {
+      "cat": "sable",
+      "instrument": "celesta",
+      "setting": "canal",
+      "split": "test_both"
+    },
+    {
+      "cat": "sable",
+      "instrument": "celesta",
+      "setting": "pine lake",
+      "split": "transfer_test_both"
+    },
+    {
+      "cat": "curl",
+      "instrument": "upright",
+      "setting": "mountains",
+      "split": "test_cat"
+    },
+    {
+      "cat": "curl",
+      "instrument": "upright",
+      "setting": "cherry grove",
+      "split": "test_cat"
+    },
+    {
+      "cat": "curl",
+      "instrument": "upright",
+      "setting": "city",
+      "split": "test_cat"
+    },
+    {
+      "cat": "curl",
+      "instrument": "upright",
+      "setting": "sea cliffs",
+      "split": "test_cat"
+    },
+    {
+      "cat": "curl",
+      "instrument": "upright",
+      "setting": "cherry pond",
+      "split": "test_cat"
+    },
+    {
+      "cat": "curl",
+      "instrument": "upright",
+      "setting": "harbor",
+      "split": "test_cat"
+    },
+    {
+      "cat": "curl",
+      "instrument": "upright",
+      "setting": "canal",
+      "split": "test_cat"
+    },
+    {
+      "cat": "curl",
+      "instrument": "upright",
+      "setting": "pine lake",
+      "split": "transfer_test_cat"
+    },
+    {
+      "cat": "curl",
+      "instrument": "synth",
+      "setting": "mountains",
+      "split": "test_cat"
+    },
+    {
+      "cat": "curl",
+      "instrument": "synth",
+      "setting": "cherry grove",
+      "split": "test_cat"
+    },
+    {
+      "cat": "curl",
+      "instrument": "synth",
+      "setting": "city",
+      "split": "test_cat"
+    },
+    {
+      "cat": "curl",
+      "instrument": "synth",
+      "setting": "sea cliffs",
+      "split": "test_cat"
+    },
+    {
+      "cat": "curl",
+      "instrument": "synth",
+      "setting": "cherry pond",
+      "split": "test_cat"
+    },
+    {
+      "cat": "curl",
+      "instrument": "synth",
+      "setting": "harbor",
+      "split": "test_cat"
+    },
+    {
+      "cat": "curl",
+      "instrument": "synth",
+      "setting": "canal",
+      "split": "test_cat"
+    },
+    {
+      "cat": "curl",
+      "instrument": "synth",
+      "setting": "pine lake",
+      "split": "transfer_test_cat"
+    },
+    {
+      "cat": "curl",
+      "instrument": "grand",
+      "setting": "mountains",
+      "split": "test_cat"
+    },
+    {
+      "cat": "curl",
+      "instrument": "grand",
+      "setting": "cherry grove",
+      "split": "test_cat"
+    },
+    {
+      "cat": "curl",
+      "instrument": "grand",
+      "setting": "city",
+      "split": "test_cat"
+    },
+    {
+      "cat": "curl",
+      "instrument": "grand",
+      "setting": "sea cliffs",
+      "split": "test_cat"
+    },
+    {
+      "cat": "curl",
+      "instrument": "grand",
+      "setting": "cherry pond",
+      "split": "test_cat"
+    },
+    {
+      "cat": "curl",
+      "instrument": "grand",
+      "setting": "harbor",
+      "split": "test_cat"
+    },
+    {
+      "cat": "curl",
+      "instrument": "grand",
+      "setting": "canal",
+      "split": "test_cat"
+    },
+    {
+      "cat": "curl",
+      "instrument": "grand",
+      "setting": "pine lake",
+      "split": "transfer_test_cat"
+    },
+    {
+      "cat": "curl",
+      "instrument": "organ",
+      "setting": "mountains",
+      "split": "test_cat"
+    },
+    {
+      "cat": "curl",
+      "instrument": "organ",
+      "setting": "cherry grove",
+      "split": "test_cat"
+    },
+    {
+      "cat": "curl",
+      "instrument": "organ",
+      "setting": "city",
+      "split": "test_cat"
+    },
+    {
+      "cat": "curl",
+      "instrument": "organ",
+      "setting": "sea cliffs",
+      "split": "test_cat"
+    },
+    {
+      "cat": "curl",
+      "instrument": "organ",
+      "setting": "cherry pond",
+      "split": "test_cat"
+    },
+    {
+      "cat": "curl",
+      "instrument": "organ",
+      "setting": "harbor",
+      "split": "test_cat"
+    },
+    {
+      "cat": "curl",
+      "instrument": "organ",
+      "setting": "canal",
+      "split": "test_cat"
+    },
+    {
+      "cat": "curl",
+      "instrument": "organ",
+      "setting": "pine lake",
+      "split": "transfer_test_cat"
+    },
+    {
+      "cat": "curl",
+      "instrument": "toy",
+      "setting": "mountains",
+      "split": "test_both"
+    },
+    {
+      "cat": "curl",
+      "instrument": "toy",
+      "setting": "cherry grove",
+      "split": "test_both"
+    },
+    {
+      "cat": "curl",
+      "instrument": "toy",
+      "setting": "city",
+      "split": "test_both"
+    },
+    {
+      "cat": "curl",
+      "instrument": "toy",
+      "setting": "sea cliffs",
+      "split": "test_both"
+    },
+    {
+      "cat": "curl",
+      "instrument": "toy",
+      "setting": "cherry pond",
+      "split": "test_both"
+    },
+    {
+      "cat": "curl",
+      "instrument": "toy",
+      "setting": "harbor",
+      "split": "test_both"
+    },
+    {
+      "cat": "curl",
+      "instrument": "toy",
+      "setting": "canal",
+      "split": "test_both"
+    },
+    {
+      "cat": "curl",
+      "instrument": "toy",
+      "setting": "pine lake",
+      "split": "transfer_test_both"
+    },
+    {
+      "cat": "curl",
+      "instrument": "celesta",
+      "setting": "mountains",
+      "split": "test_both"
+    },
+    {
+      "cat": "curl",
+      "instrument": "celesta",
+      "setting": "cherry grove",
+      "split": "test_both"
+    },
+    {
+      "cat": "curl",
+      "instrument": "celesta",
+      "setting": "city",
+      "split": "test_both"
+    },
+    {
+      "cat": "curl",
+      "instrument": "celesta",
+      "setting": "sea cliffs",
+      "split": "test_both"
+    },
+    {
+      "cat": "curl",
+      "instrument": "celesta",
+      "setting": "cherry pond",
+      "split": "test_both"
+    },
+    {
+      "cat": "curl",
+      "instrument": "celesta",
+      "setting": "harbor",
+      "split": "test_both"
+    },
+    {
+      "cat": "curl",
+      "instrument": "celesta",
+      "setting": "canal",
+      "split": "test_both"
+    },
+    {
+      "cat": "curl",
+      "instrument": "celesta",
+      "setting": "pine lake",
+      "split": "transfer_test_both"
+    }
+  ]
+}

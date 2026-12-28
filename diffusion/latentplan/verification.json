@@ -1,0 +1,75 @@
+{
+  "bytes": 54672440,
+  "font": "3c909d26b1fb01faefc8221ecc049f41b97167eaaf425ef4e1ec8fb9066cc382",
+  "glyphs": 35480,
+  "inputs": {
+    "captions": 847,
+    "captionsAndNoise": "b65fecf097298223c1daff6ba22e82706ad80bea9b6b43331cf871234d1596ea",
+    "clusters": 48,
+    "fields": "678e1681bb0818fed36087981f981051e57a53dfc0488f5e7d56f6bcb19d908a",
+    "rows": 3319,
+    "selection": "ec6cc789c6a2775bd9d16d98d663689aee0a924132a4d87c6b2677286c7a0212",
+    "split": {
+      "test_both": 144,
+      "test_color": 439,
+      "test_combo": 576,
+      "test_design": 2160
+    },
+    "stepsTable": "e94c969e6176bf6a885fb2b6ffcfb368e03e5cf3b49a85f2ca84f691b7273224"
+  },
+  "lookups": 3486,
+  "modes": {
+    "A": {
+      "finalCodes": 1300992,
+      "finals": 847,
+      "medianMs": 10.0877,
+      "output": "12ba8833a0104f3ab7ffd9196dd85411ad432dce8ae186383a90cebe6f1adc7c",
+      "p95Ms": 12.60991,
+      "selector": 6912,
+      "stageColors": 663552,
+      "stages": 108,
+      "strings": "a822311943826a25ba1174d85ee618cf97ddfcb359f22a741f7ddde073f8fa2a",
+      "traceCodes": 165888
+    },
+    "F": {
+      "finalCodes": 1300992,
+      "finals": 847,
+      "medianMs": 10.6304,
+      "output": "fb6aaf7aeab2c7afbac32853573368c33d7a2a5a11f6a70b75589d741e415d9b",
+      "p95Ms": 13.26774,
+      "selector": 6912,
+      "stageColors": 663552,
+      "stages": 108,
+      "strings": "c7433dd394c0142560dbd7bf311d1516ca8bf4276f21c716e88ba919b801c2a8",
+      "traceCodes": 165888
+    },
+    "H": {
+      "finalCodes": 1300992,
+      "finals": 847,
+      "medianMs": 11.2665,
+      "output": "424d0c1fec9ffe5a9e28c3db8712daf84ae8186655e77124ad7c9a9413c4cb4b",
+      "p95Ms": 13.625119999999999,
+      "selector": 6912,
+      "stageColors": 663552,
+      "stages": 108,
+      "strings": "81907b4b1f2bc1a59fb8e488dc114532612494fe822eefd20d781569d4551873",
+      "traceCodes": 165888
+    },
+    "M": {
+      "finalCodes": 1300992,
+      "finals": 847,
+      "medianMs": 10.718,
+      "output": "8e810286b7c7b84df07d82bff2a6621e092752acc183c7e4ff01783f975e9a91",
+      "p95Ms": 13.90532,
+      "selector": 6912,
+      "stageColors": 663552,
+      "stages": 108,
+      "strings": "ef520cd9c4ee69f203ddb2e5689e76868145ca9526a18225650bd17aa921f909",
+      "traceCodes": 165888
+    }
+  },
+  "passes": 95,
+  "selector": "8fd6a95cafed20183da499f28f551885b1ab34d8c0b4758b7e74e16bc5c54d5a",
+  "shaper": "15.0.0",
+  "trace": "e5e67f18cd9e02f96ee3a875714122f829cdd14118c26f2dce6309c8e99d90d8"
+}

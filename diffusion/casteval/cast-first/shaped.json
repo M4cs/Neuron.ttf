@@ -1,0 +1,44 @@
+{
+  "grammar": "c8681dc6e3ddae2d0c5da4bda3397b46d309af90ef8917aaf00c6208abe8b220",
+  "harfbuzz": "15.0.0",
+  "latent_sha256": "a99f07fe6def9d631607b3c975adde9a90f8af72d2902e2421783c2d6dd0e8ad",
+  "latent_shape": [
+    384,
+    32,
+    48
+  ],
+  "metadata": "2b8cc524d2dbea60595728ace6b53cec48e347743a81908e8adf6aa0c7b2043d",
+  "model": "cast-first",
+  "paired_numerical_trajectories": true,
+  "pairs": 384,
+  "plan": "1ee77b82ab60089f853ab45690bd32d6e1cae94172a791aa8019229bf463e402",
+  "scales": {
+    "1": {
+      "distinct": 384,
+      "font": "c27fc3ee10269a721ee3572fa9daff3b95f260f61da11e222e1376727b8a887e",
+      "median_shaping_ms": 7.078249999722175,
+      "reference_mismatches": 0,
+      "sha256": "f5c3f57f0b429faba6f9f03923b5dc06d2d4ae1d29a39702116bc2aa2d213b52",
+      "shape": [
+        384,
+        64,
+        96
+      ],
+      "steps": 8
+    },
+    "2": {
+      "distinct": 384,
+      "font": "75997371a7fd75fe94d10575be947280663f0a266bb7ac45edee27a1b0e4b6b1",
+      "median_shaping_ms": 7.021850000455743,
+      "reference_mismatches": 0,
+      "sha256": "3ffe7eccc65042e5d30d15d6099c03ebdf99809a9cb8ad873619cb329256cd9b",
+      "shape": [
+        384,
+        128,
+        192
+      ],
+      "steps": 8
+    }
+  },
+  "uharfbuzz": "0.57.0"
+}

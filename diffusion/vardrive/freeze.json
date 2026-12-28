@@ -1,0 +1,3538 @@
+{
+  "plan": "256e0334151dbbe5e1fbdad306e1f2bbac9f6b56302f64c47bfec292e96270a6",
+  "selection": "a7f9d41ba410e0f94bdba37b2db821f823c8137ae0f9924aed1a53cda6097672",
+  "groups": [
+    {
+      "toad": "brook",
+      "car": "roadster",
+      "actor": "toad",
+      "toadKey": "vardrive/toads/brook",
+      "carKey": "vardrive/cars/roadster",
+      "split": "train"
+    },
+    {
+      "toad": "brook",
+      "car": "fin",
+      "actor": "toad",
+      "toadKey": "vardrive/toads/brook",
+      "carKey": "vardrive/cars/fin",
+      "split": "test_pair"
+    },
+    {
+      "toad": "brook",
+      "car": "buggy",
+      "actor": "toad",
+      "toadKey": "vardrive/toads/brook",
+      "carKey": "vardrive/cars/buggy",
+      "split": "train"
+    },
+    {
+      "toad": "brook",
+      "car": "tourer",
+      "actor": "toad",
+      "toadKey": "vardrive/toads/brook",
+      "carKey": "vardrive/cars/tourer",
+      "split": "train"
+    },
+    {
+      "toad": "brook",
+      "car": "racer",
+      "actor": "toad",
+      "toadKey": "vardrive/toads/brook",
+      "carKey": "vardrive/cars/racer",
+      "split": "test_car"
+    },
+    {
+      "toad": "brook",
+      "car": "landau",
+      "actor": "toad",
+      "toadKey": "vardrive/toads/brook",
+      "carKey": "vardrive/cars/landau",
+      "split": "test_car"
+    },
+    {
+      "toad": "dune",
+      "car": "roadster",
+      "actor": "toad",
+      "toadKey": "vardrive/toads/dune",
+      "carKey": "vardrive/cars/roadster",
+      "split": "train"
+    },
+    {
+      "toad": "dune",
+      "car": "fin",
+      "actor": "toad",
+      "toadKey": "vardrive/toads/dune",
+      "carKey": "vardrive/cars/fin",
+      "split": "train"
+    },
+    {
+      "toad": "dune",
+      "car": "buggy",
+      "actor": "toad",
+      "toadKey": "vardrive/toads/dune",
+      "carKey": "vardrive/cars/buggy",
+      "split": "test_pair"
+    },
+    {
+      "toad": "dune",
+      "car": "tourer",
+      "actor": "toad",
+      "toadKey": "vardrive/toads/dune",
+      "carKey": "vardrive/cars/tourer",
+      "split": "train"
+    },
+    {
+      "toad": "dune",
+      "car": "racer",
+      "actor": "toad",
+      "toadKey": "vardrive/toads/dune",
+      "carKey": "vardrive/cars/racer",
+      "split": "test_car"
+    },
+    {
+      "toad": "dune",
+      "car": "landau",
+      "actor": "toad",
+      "toadKey": "vardrive/toads/dune",
+      "carKey": "vardrive/cars/landau",
+      "split": "test_car"
+    },
+    {
+      "toad": "willow",
+      "car": "roadster",
+      "actor": "toad",
+      "toadKey": "vardrive/toads/willow",
+      "carKey": "vardrive/cars/roadster",
+      "split": "train"
+    },
+    {
+      "toad": "willow",
+      "car": "fin",
+      "actor": "toad",
+      "toadKey": "vardrive/toads/willow",
+      "carKey": "vardrive/cars/fin",
+      "split": "train"
+    },
+    {
+      "toad": "willow",
+      "car": "buggy",
+      "actor": "toad",
+      "toadKey": "vardrive/toads/willow",
+      "carKey": "vardrive/cars/buggy",
+      "split": "train"
+    },
+    {
+      "toad": "willow",
+      "car": "tourer",
+      "actor": "toad",
+      "toadKey": "vardrive/toads/willow",
+      "carKey": "vardrive/cars/tourer",
+      "split": "test_pair"
+    },
+    {
+      "toad": "willow",
+      "car": "racer",
+      "actor": "toad",
+      "toadKey": "vardrive/toads/willow",
+      "carKey": "vardrive/cars/racer",
+      "split": "test_car"
+    },
+    {
+      "toad": "willow",
+      "car": "landau",
+      "actor": "toad",
+      "toadKey": "vardrive/toads/willow",
+      "carKey": "vardrive/cars/landau",
+      "split": "test_car"
+    },
+    {
+      "toad": "spade",
+      "car": "roadster",
+      "actor": "toad",
+      "toadKey": "vardrive/toads/spade",
+      "carKey": "vardrive/cars/roadster",
+      "split": "test_pair"
+    },
+    {
+      "toad": "spade",
+      "car": "fin",
+      "actor": "toad",
+      "toadKey": "vardrive/toads/spade",
+      "carKey": "vardrive/cars/fin",
+      "split": "train"
+    },
+    {
+      "toad": "spade",
+      "car": "buggy",
+      "actor": "toad",
+      "toadKey": "vardrive/toads/spade",
+      "carKey": "vardrive/cars/buggy",
+      "split": "train"
+    },
+    {
+      "toad": "spade",
+      "car": "tourer",
+      "actor": "toad",
+      "toadKey": "vardrive/toads/spade",
+      "carKey": "vardrive/cars/tourer",
+      "split": "train"
+    },
+    {
+      "toad": "spade",
+      "car": "racer",
+      "actor": "toad",
+      "toadKey": "vardrive/toads/spade",
+      "carKey": "vardrive/cars/racer",
+      "split": "test_car"
+    },
+    {
+      "toad": "spade",
+      "car": "landau",
+      "actor": "toad",
+      "toadKey": "vardrive/toads/spade",
+      "carKey": "vardrive/cars/landau",
+      "split": "test_car"
+    },
+    {
+      "toad": "moss",
+      "car": "roadster",
+      "actor": "toad",
+      "toadKey": "vardrive/toads/moss",
+      "carKey": "vardrive/cars/roadster",
+      "split": "test_toad"
+    },
+    {
+      "toad": "moss",
+      "car": "fin",
+      "actor": "toad",
+      "toadKey": "vardrive/toads/moss",
+      "carKey": "vardrive/cars/fin",
+      "split": "test_toad"
+    },
+    {
+      "toad": "moss",
+      "car": "buggy",
+      "actor": "toad",
+      "toadKey": "vardrive/toads/moss",
+      "carKey": "vardrive/cars/buggy",
+      "split": "test_toad"
+    },
+    {
+      "toad": "moss",
+      "car": "tourer",
+      "actor": "toad",
+      "toadKey": "vardrive/toads/moss",
+      "carKey": "vardrive/cars/tourer",
+      "split": "test_toad"
+    },
+    {
+      "toad": "moss",
+      "car": "racer",
+      "actor": "toad",
+      "toadKey": "vardrive/toads/moss",
+      "carKey": "vardrive/cars/racer",
+      "split": "test_both"
+    },
+    {
+      "toad": "moss",
+      "car": "landau",
+      "actor": "toad",
+      "toadKey": "vardrive/toads/moss",
+      "carKey": "vardrive/cars/landau",
+      "split": "test_both"
+    },
+    {
+      "toad": "cinder",
+      "car": "roadster",
+      "actor": "toad",
+      "toadKey": "vardrive/toads/cinder",
+      "carKey": "vardrive/cars/roadster",
+      "split": "test_toad"
+    },
+    {
+      "toad": "cinder",
+      "car": "fin",
+      "actor": "toad",
+      "toadKey": "vardrive/toads/cinder",
+      "carKey": "vardrive/cars/fin",
+      "split": "test_toad"
+    },
+    {
+      "toad": "cinder",
+      "car": "buggy",
+      "actor": "toad",
+      "toadKey": "vardrive/toads/cinder",
+      "carKey": "vardrive/cars/buggy",
+      "split": "test_toad"
+    },
+    {
+      "toad": "cinder",
+      "car": "tourer",
+      "actor": "toad",
+      "toadKey": "vardrive/toads/cinder",
+      "carKey": "vardrive/cars/tourer",
+      "split": "test_toad"
+    },
+    {
+      "toad": "cinder",
+      "car": "racer",
+      "actor": "toad",
+      "toadKey": "vardrive/toads/cinder",
+      "carKey": "vardrive/cars/racer",
+      "split": "test_both"
+    },
+    {
+      "toad": "cinder",
+      "car": "landau",
+      "actor": "toad",
+      "toadKey": "vardrive/toads/cinder",
+      "carKey": "vardrive/cars/landau",
+      "split": "test_both"
+    }
+  ],
+  "worlds": [
+    {
+      "toad": "brook",
+      "car": "roadster",
+      "setting": "mountains",
+      "split": "train"
+    },
+    {
+      "toad": "brook",
+      "car": "roadster",
+      "setting": "cherry grove",
+      "split": "train"
+    },
+    {
+      "toad": "brook",
+      "car": "roadster",
+      "setting": "sea cliffs",
+      "split": "train"
+    },
+    {
+      "toad": "brook",
+      "car": "roadster",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "toad": "brook",
+      "car": "roadster",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "toad": "brook",
+      "car": "roadster",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "toad": "brook",
+      "car": "roadster",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "toad": "brook",
+      "car": "roadster",
+      "setting": "city",
+      "split": "test_transfer"
+    },
+    {
+      "toad": "brook",
+      "car": "fin",
+      "setting": "mountains",
+      "split": "test_pair"
+    },
+    {
+      "toad": "brook",
+      "car": "fin",
+      "setting": "cherry grove",
+      "split": "test_pair"
+    },
+    {
+      "toad": "brook",
+      "car": "fin",
+      "setting": "sea cliffs",
+      "split": "test_pair"
+    },
+    {
+      "toad": "brook",
+      "car": "fin",
+      "setting": "cherry pond",
+      "split": "test_pair"
+    },
+    {
+      "toad": "brook",
+      "car": "fin",
+      "setting": "pine lake",
+      "split": "test_pair"
+    },
+    {
+      "toad": "brook",
+      "car": "fin",
+      "setting": "harbor",
+      "split": "test_pair"
+    },
+    {
+      "toad": "brook",
+      "car": "fin",
+      "setting": "canal",
+      "split": "test_pair"
+    },
+    {
+      "toad": "brook",
+      "car": "fin",
+      "setting": "city",
+      "split": "transfer_test_pair"
+    },
+    {
+      "toad": "brook",
+      "car": "buggy",
+      "setting": "mountains",
+      "split": "train"
+    },
+    {
+      "toad": "brook",
+      "car": "buggy",
+      "setting": "cherry grove",
+      "split": "train"
+    },
+    {
+      "toad": "brook",
+      "car": "buggy",
+      "setting": "sea cliffs",
+      "split": "train"
+    },
+    {
+      "toad": "brook",
+      "car": "buggy",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "toad": "brook",
+      "car": "buggy",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "toad": "brook",
+      "car": "buggy",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "toad": "brook",
+      "car": "buggy",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "toad": "brook",
+      "car": "buggy",
+      "setting": "city",
+      "split": "test_transfer"
+    },
+    {
+      "toad": "brook",
+      "car": "tourer",
+      "setting": "mountains",
+      "split": "train"
+    },
+    {
+      "toad": "brook",
+      "car": "tourer",
+      "setting": "cherry grove",
+      "split": "train"
+    },
+    {
+      "toad": "brook",
+      "car": "tourer",
+      "setting": "sea cliffs",
+      "split": "train"
+    },
+    {
+      "toad": "brook",
+      "car": "tourer",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "toad": "brook",
+      "car": "tourer",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "toad": "brook",
+      "car": "tourer",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "toad": "brook",
+      "car": "tourer",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "toad": "brook",
+      "car": "tourer",
+      "setting": "city",
+      "split": "test_transfer"
+    },
+    {
+      "toad": "brook",
+      "car": "racer",
+      "setting": "mountains",
+      "split": "test_car"
+    },
+    {
+      "toad": "brook",
+      "car": "racer",
+      "setting": "cherry grove",
+      "split": "test_car"
+    },
+    {
+      "toad": "brook",
+      "car": "racer",
+      "setting": "sea cliffs",
+      "split": "test_car"
+    },
+    {
+      "toad": "brook",
+      "car": "racer",
+      "setting": "cherry pond",
+      "split": "test_car"
+    },
+    {
+      "toad": "brook",
+      "car": "racer",
+      "setting": "pine lake",
+      "split": "test_car"
+    },
+    {
+      "toad": "brook",
+      "car": "racer",
+      "setting": "harbor",
+      "split": "test_car"
+    },
+    {
+      "toad": "brook",
+      "car": "racer",
+      "setting": "canal",
+      "split": "test_car"
+    },
+    {
+      "toad": "brook",
+      "car": "racer",
+      "setting": "city",
+      "split": "transfer_test_car"
+    },
+    {
+      "toad": "brook",
+      "car": "landau",
+      "setting": "mountains",
+      "split": "test_car"
+    },
+    {
+      "toad": "brook",
+      "car": "landau",
+      "setting": "cherry grove",
+      "split": "test_car"
+    },
+    {
+      "toad": "brook",
+      "car": "landau",
+      "setting": "sea cliffs",
+      "split": "test_car"
+    },
+    {
+      "toad": "brook",
+      "car": "landau",
+      "setting": "cherry pond",
+      "split": "test_car"
+    },
+    {
+      "toad": "brook",
+      "car": "landau",
+      "setting": "pine lake",
+      "split": "test_car"
+    },
+    {
+      "toad": "brook",
+      "car": "landau",
+      "setting": "harbor",
+      "split": "test_car"
+    },
+    {
+      "toad": "brook",
+      "car": "landau",
+      "setting": "canal",
+      "split": "test_car"
+    },
+    {
+      "toad": "brook",
+      "car": "landau",
+      "setting": "city",
+      "split": "transfer_test_car"
+    },
+    {
+      "toad": "dune",
+      "car": "roadster",
+      "setting": "mountains",
+      "split": "train"
+    },
+    {
+      "toad": "dune",
+      "car": "roadster",
+      "setting": "cherry grove",
+      "split": "train"
+    },
+    {
+      "toad": "dune",
+      "car": "roadster",
+      "setting": "sea cliffs",
+      "split": "train"
+    },
+    {
+      "toad": "dune",
+      "car": "roadster",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "toad": "dune",
+      "car": "roadster",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "toad": "dune",
+      "car": "roadster",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "toad": "dune",
+      "car": "roadster",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "toad": "dune",
+      "car": "roadster",
+      "setting": "city",
+      "split": "test_transfer"
+    },
+    {
+      "toad": "dune",
+      "car": "fin",
+      "setting": "mountains",
+      "split": "train"
+    },
+    {
+      "toad": "dune",
+      "car": "fin",
+      "setting": "cherry grove",
+      "split": "train"
+    },
+    {
+      "toad": "dune",
+      "car": "fin",
+      "setting": "sea cliffs",
+      "split": "train"
+    },
+    {
+      "toad": "dune",
+      "car": "fin",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "toad": "dune",
+      "car": "fin",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "toad": "dune",
+      "car": "fin",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "toad": "dune",
+      "car": "fin",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "toad": "dune",
+      "car": "fin",
+      "setting": "city",
+      "split": "test_transfer"
+    },
+    {
+      "toad": "dune",
+      "car": "buggy",
+      "setting": "mountains",
+      "split": "test_pair"
+    },
+    {
+      "toad": "dune",
+      "car": "buggy",
+      "setting": "cherry grove",
+      "split": "test_pair"
+    },
+    {
+      "toad": "dune",
+      "car": "buggy",
+      "setting": "sea cliffs",
+      "split": "test_pair"
+    },
+    {
+      "toad": "dune",
+      "car": "buggy",
+      "setting": "cherry pond",
+      "split": "test_pair"
+    },
+    {
+      "toad": "dune",
+      "car": "buggy",
+      "setting": "pine lake",
+      "split": "test_pair"
+    },
+    {
+      "toad": "dune",
+      "car": "buggy",
+      "setting": "harbor",
+      "split": "test_pair"
+    },
+    {
+      "toad": "dune",
+      "car": "buggy",
+      "setting": "canal",
+      "split": "test_pair"
+    },
+    {
+      "toad": "dune",
+      "car": "buggy",
+      "setting": "city",
+      "split": "transfer_test_pair"
+    },
+    {
+      "toad": "dune",
+      "car": "tourer",
+      "setting": "mountains",
+      "split": "train"
+    },
+    {
+      "toad": "dune",
+      "car": "tourer",
+      "setting": "cherry grove",
+      "split": "train"
+    },
+    {
+      "toad": "dune",
+      "car": "tourer",
+      "setting": "sea cliffs",
+      "split": "train"
+    },
+    {
+      "toad": "dune",
+      "car": "tourer",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "toad": "dune",
+      "car": "tourer",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "toad": "dune",
+      "car": "tourer",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "toad": "dune",
+      "car": "tourer",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "toad": "dune",
+      "car": "tourer",
+      "setting": "city",
+      "split": "test_transfer"
+    },
+    {
+      "toad": "dune",
+      "car": "racer",
+      "setting": "mountains",
+      "split": "test_car"
+    },
+    {
+      "toad": "dune",
+      "car": "racer",
+      "setting": "cherry grove",
+      "split": "test_car"
+    },
+    {
+      "toad": "dune",
+      "car": "racer",
+      "setting": "sea cliffs",
+      "split": "test_car"
+    },
+    {
+      "toad": "dune",
+      "car": "racer",
+      "setting": "cherry pond",
+      "split": "test_car"
+    },
+    {
+      "toad": "dune",
+      "car": "racer",
+      "setting": "pine lake",
+      "split": "test_car"
+    },
+    {
+      "toad": "dune",
+      "car": "racer",
+      "setting": "harbor",
+      "split": "test_car"
+    },
+    {
+      "toad": "dune",
+      "car": "racer",
+      "setting": "canal",
+      "split": "test_car"
+    },
+    {
+      "toad": "dune",
+      "car": "racer",
+      "setting": "city",
+      "split": "transfer_test_car"
+    },
+    {
+      "toad": "dune",
+      "car": "landau",
+      "setting": "mountains",
+      "split": "test_car"
+    },
+    {
+      "toad": "dune",
+      "car": "landau",
+      "setting": "cherry grove",
+      "split": "test_car"
+    },
+    {
+      "toad": "dune",
+      "car": "landau",
+      "setting": "sea cliffs",
+      "split": "test_car"
+    },
+    {
+      "toad": "dune",
+      "car": "landau",
+      "setting": "cherry pond",
+      "split": "test_car"
+    },
+    {
+      "toad": "dune",
+      "car": "landau",
+      "setting": "pine lake",
+      "split": "test_car"
+    },
+    {
+      "toad": "dune",
+      "car": "landau",
+      "setting": "harbor",
+      "split": "test_car"
+    },
+    {
+      "toad": "dune",
+      "car": "landau",
+      "setting": "canal",
+      "split": "test_car"
+    },
+    {
+      "toad": "dune",
+      "car": "landau",
+      "setting": "city",
+      "split": "transfer_test_car"
+    },
+    {
+      "toad": "willow",
+      "car": "roadster",
+      "setting": "mountains",
+      "split": "train"
+    },
+    {
+      "toad": "willow",
+      "car": "roadster",
+      "setting": "cherry grove",
+      "split": "train"
+    },
+    {
+      "toad": "willow",
+      "car": "roadster",
+      "setting": "sea cliffs",
+      "split": "train"
+    },
+    {
+      "toad": "willow",
+      "car": "roadster",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "toad": "willow",
+      "car": "roadster",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "toad": "willow",
+      "car": "roadster",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "toad": "willow",
+      "car": "roadster",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "toad": "willow",
+      "car": "roadster",
+      "setting": "city",
+      "split": "test_transfer"
+    },
+    {
+      "toad": "willow",
+      "car": "fin",
+      "setting": "mountains",
+      "split": "train"
+    },
+    {
+      "toad": "willow",
+      "car": "fin",
+      "setting": "cherry grove",
+      "split": "train"
+    },
+    {
+      "toad": "willow",
+      "car": "fin",
+      "setting": "sea cliffs",
+      "split": "train"
+    },
+    {
+      "toad": "willow",
+      "car": "fin",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "toad": "willow",
+      "car": "fin",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "toad": "willow",
+      "car": "fin",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "toad": "willow",
+      "car": "fin",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "toad": "willow",
+      "car": "fin",
+      "setting": "city",
+      "split": "test_transfer"
+    },
+    {
+      "toad": "willow",
+      "car": "buggy",
+      "setting": "mountains",
+      "split": "train"
+    },
+    {
+      "toad": "willow",
+      "car": "buggy",
+      "setting": "cherry grove",
+      "split": "train"
+    },
+    {
+      "toad": "willow",
+      "car": "buggy",
+      "setting": "sea cliffs",
+      "split": "train"
+    },
+    {
+      "toad": "willow",
+      "car": "buggy",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "toad": "willow",
+      "car": "buggy",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "toad": "willow",
+      "car": "buggy",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "toad": "willow",
+      "car": "buggy",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "toad": "willow",
+      "car": "buggy",
+      "setting": "city",
+      "split": "test_transfer"
+    },
+    {
+      "toad": "willow",
+      "car": "tourer",
+      "setting": "mountains",
+      "split": "test_pair"
+    },
+    {
+      "toad": "willow",
+      "car": "tourer",
+      "setting": "cherry grove",
+      "split": "test_pair"
+    },
+    {
+      "toad": "willow",
+      "car": "tourer",
+      "setting": "sea cliffs",
+      "split": "test_pair"
+    },
+    {
+      "toad": "willow",
+      "car": "tourer",
+      "setting": "cherry pond",
+      "split": "test_pair"
+    },
+    {
+      "toad": "willow",
+      "car": "tourer",
+      "setting": "pine lake",
+      "split": "test_pair"
+    },
+    {
+      "toad": "willow",
+      "car": "tourer",
+      "setting": "harbor",
+      "split": "test_pair"
+    },
+    {
+      "toad": "willow",
+      "car": "tourer",
+      "setting": "canal",
+      "split": "test_pair"
+    },
+    {
+      "toad": "willow",
+      "car": "tourer",
+      "setting": "city",
+      "split": "transfer_test_pair"
+    },
+    {
+      "toad": "willow",
+      "car": "racer",
+      "setting": "mountains",
+      "split": "test_car"
+    },
+    {
+      "toad": "willow",
+      "car": "racer",
+      "setting": "cherry grove",
+      "split": "test_car"
+    },
+    {
+      "toad": "willow",
+      "car": "racer",
+      "setting": "sea cliffs",
+      "split": "test_car"
+    },
+    {
+      "toad": "willow",
+      "car": "racer",
+      "setting": "cherry pond",
+      "split": "test_car"
+    },
+    {
+      "toad": "willow",
+      "car": "racer",
+      "setting": "pine lake",
+      "split": "test_car"
+    },
+    {
+      "toad": "willow",
+      "car": "racer",
+      "setting": "harbor",
+      "split": "test_car"
+    },
+    {
+      "toad": "willow",
+      "car": "racer",
+      "setting": "canal",
+      "split": "test_car"
+    },
+    {
+      "toad": "willow",
+      "car": "racer",
+      "setting": "city",
+      "split": "transfer_test_car"
+    },
+    {
+      "toad": "willow",
+      "car": "landau",
+      "setting": "mountains",
+      "split": "test_car"
+    },
+    {
+      "toad": "willow",
+      "car": "landau",
+      "setting": "cherry grove",
+      "split": "test_car"
+    },
+    {
+      "toad": "willow",
+      "car": "landau",
+      "setting": "sea cliffs",
+      "split": "test_car"
+    },
+    {
+      "toad": "willow",
+      "car": "landau",
+      "setting": "cherry pond",
+      "split": "test_car"
+    },
+    {
+      "toad": "willow",
+      "car": "landau",
+      "setting": "pine lake",
+      "split": "test_car"
+    },
+    {
+      "toad": "willow",
+      "car": "landau",
+      "setting": "harbor",
+      "split": "test_car"
+    },
+    {
+      "toad": "willow",
+      "car": "landau",
+      "setting": "canal",
+      "split": "test_car"
+    },
+    {
+      "toad": "willow",
+      "car": "landau",
+      "setting": "city",
+      "split": "transfer_test_car"
+    },
+    {
+      "toad": "spade",
+      "car": "roadster",
+      "setting": "mountains",
+      "split": "test_pair"
+    },
+    {
+      "toad": "spade",
+      "car": "roadster",
+      "setting": "cherry grove",
+      "split": "test_pair"
+    },
+    {
+      "toad": "spade",
+      "car": "roadster",
+      "setting": "sea cliffs",
+      "split": "test_pair"
+    },
+    {
+      "toad": "spade",
+      "car": "roadster",
+      "setting": "cherry pond",
+      "split": "test_pair"
+    },
+    {
+      "toad": "spade",
+      "car": "roadster",
+      "setting": "pine lake",
+      "split": "test_pair"
+    },
+    {
+      "toad": "spade",
+      "car": "roadster",
+      "setting": "harbor",
+      "split": "test_pair"
+    },
+    {
+      "toad": "spade",
+      "car": "roadster",
+      "setting": "canal",
+      "split": "test_pair"
+    },
+    {
+      "toad": "spade",
+      "car": "roadster",
+      "setting": "city",
+      "split": "transfer_test_pair"
+    },
+    {
+      "toad": "spade",
+      "car": "fin",
+      "setting": "mountains",
+      "split": "train"
+    },
+    {
+      "toad": "spade",
+      "car": "fin",
+      "setting": "cherry grove",
+      "split": "train"
+    },
+    {
+      "toad": "spade",
+      "car": "fin",
+      "setting": "sea cliffs",
+      "split": "train"
+    },
+    {
+      "toad": "spade",
+      "car": "fin",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "toad": "spade",
+      "car": "fin",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "toad": "spade",
+      "car": "fin",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "toad": "spade",
+      "car": "fin",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "toad": "spade",
+      "car": "fin",
+      "setting": "city",
+      "split": "test_transfer"
+    },
+    {
+      "toad": "spade",
+      "car": "buggy",
+      "setting": "mountains",
+      "split": "train"
+    },
+    {
+      "toad": "spade",
+      "car": "buggy",
+      "setting": "cherry grove",
+      "split": "train"
+    },
+    {
+      "toad": "spade",
+      "car": "buggy",
+      "setting": "sea cliffs",
+      "split": "train"
+    },
+    {
+      "toad": "spade",
+      "car": "buggy",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "toad": "spade",
+      "car": "buggy",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "toad": "spade",
+      "car": "buggy",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "toad": "spade",
+      "car": "buggy",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "toad": "spade",
+      "car": "buggy",
+      "setting": "city",
+      "split": "test_transfer"
+    },
+    {
+      "toad": "spade",
+      "car": "tourer",
+      "setting": "mountains",
+      "split": "train"
+    },
+    {
+      "toad": "spade",
+      "car": "tourer",
+      "setting": "cherry grove",
+      "split": "train"
+    },
+    {
+      "toad": "spade",
+      "car": "tourer",
+      "setting": "sea cliffs",
+      "split": "train"
+    },
+    {
+      "toad": "spade",
+      "car": "tourer",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "toad": "spade",
+      "car": "tourer",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "toad": "spade",
+      "car": "tourer",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "toad": "spade",
+      "car": "tourer",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "toad": "spade",
+      "car": "tourer",
+      "setting": "city",
+      "split": "test_transfer"
+    },
+    {
+      "toad": "spade",
+      "car": "racer",
+      "setting": "mountains",
+      "split": "test_car"
+    },
+    {
+      "toad": "spade",
+      "car": "racer",
+      "setting": "cherry grove",
+      "split": "test_car"
+    },
+    {
+      "toad": "spade",
+      "car": "racer",
+      "setting": "sea cliffs",
+      "split": "test_car"
+    },
+    {
+      "toad": "spade",
+      "car": "racer",
+      "setting": "cherry pond",
+      "split": "test_car"
+    },
+    {
+      "toad": "spade",
+      "car": "racer",
+      "setting": "pine lake",
+      "split": "test_car"
+    },
+    {
+      "toad": "spade",
+      "car": "racer",
+      "setting": "harbor",
+      "split": "test_car"
+    },
+    {
+      "toad": "spade",
+      "car": "racer",
+      "setting": "canal",
+      "split": "test_car"
+    },
+    {
+      "toad": "spade",
+      "car": "racer",
+      "setting": "city",
+      "split": "transfer_test_car"
+    },
+    {
+      "toad": "spade",
+      "car": "landau",
+      "setting": "mountains",
+      "split": "test_car"
+    },
+    {
+      "toad": "spade",
+      "car": "landau",
+      "setting": "cherry grove",
+      "split": "test_car"
+    },
+    {
+      "toad": "spade",
+      "car": "landau",
+      "setting": "sea cliffs",
+      "split": "test_car"
+    },
+    {
+      "toad": "spade",
+      "car": "landau",
+      "setting": "cherry pond",
+      "split": "test_car"
+    },
+    {
+      "toad": "spade",
+      "car": "landau",
+      "setting": "pine lake",
+      "split": "test_car"
+    },
+    {
+      "toad": "spade",
+      "car": "landau",
+      "setting": "harbor",
+      "split": "test_car"
+    },
+    {
+      "toad": "spade",
+      "car": "landau",
+      "setting": "canal",
+      "split": "test_car"
+    },
+    {
+      "toad": "spade",
+      "car": "landau",
+      "setting": "city",
+      "split": "transfer_test_car"
+    },
+    {
+      "toad": "moss",
+      "car": "roadster",
+      "setting": "mountains",
+      "split": "test_toad"
+    },
+    {
+      "toad": "moss",
+      "car": "roadster",
+      "setting": "cherry grove",
+      "split": "test_toad"
+    },
+    {
+      "toad": "moss",
+      "car": "roadster",
+      "setting": "sea cliffs",
+      "split": "test_toad"
+    },
+    {
+      "toad": "moss",
+      "car": "roadster",
+      "setting": "cherry pond",
+      "split": "test_toad"
+    },
+    {
+      "toad": "moss",
+      "car": "roadster",
+      "setting": "pine lake",
+      "split": "test_toad"
+    },
+    {
+      "toad": "moss",
+      "car": "roadster",
+      "setting": "harbor",
+      "split": "test_toad"
+    },
+    {
+      "toad": "moss",
+      "car": "roadster",
+      "setting": "canal",
+      "split": "test_toad"
+    },
+    {
+      "toad": "moss",
+      "car": "roadster",
+      "setting": "city",
+      "split": "transfer_test_toad"
+    },
+    {
+      "toad": "moss",
+      "car": "fin",
+      "setting": "mountains",
+      "split": "test_toad"
+    },
+    {
+      "toad": "moss",
+      "car": "fin",
+      "setting": "cherry grove",
+      "split": "test_toad"
+    },
+    {
+      "toad": "moss",
+      "car": "fin",
+      "setting": "sea cliffs",
+      "split": "test_toad"
+    },
+    {
+      "toad": "moss",
+      "car": "fin",
+      "setting": "cherry pond",
+      "split": "test_toad"
+    },
+    {
+      "toad": "moss",
+      "car": "fin",
+      "setting": "pine lake",
+      "split": "test_toad"
+    },
+    {
+      "toad": "moss",
+      "car": "fin",
+      "setting": "harbor",
+      "split": "test_toad"
+    },
+    {
+      "toad": "moss",
+      "car": "fin",
+      "setting": "canal",
+      "split": "test_toad"
+    },
+    {
+      "toad": "moss",
+      "car": "fin",
+      "setting": "city",
+      "split": "transfer_test_toad"
+    },
+    {
+      "toad": "moss",
+      "car": "buggy",
+      "setting": "mountains",
+      "split": "test_toad"
+    },
+    {
+      "toad": "moss",
+      "car": "buggy",
+      "setting": "cherry grove",
+      "split": "test_toad"
+    },
+    {
+      "toad": "moss",
+      "car": "buggy",
+      "setting": "sea cliffs",
+      "split": "test_toad"
+    },
+    {
+      "toad": "moss",
+      "car": "buggy",
+      "setting": "cherry pond",
+      "split": "test_toad"
+    },
+    {
+      "toad": "moss",
+      "car": "buggy",
+      "setting": "pine lake",
+      "split": "test_toad"
+    },
+    {
+      "toad": "moss",
+      "car": "buggy",
+      "setting": "harbor",
+      "split": "test_toad"
+    },
+    {
+      "toad": "moss",
+      "car": "buggy",
+      "setting": "canal",
+      "split": "test_toad"
+    },
+    {
+      "toad": "moss",
+      "car": "buggy",
+      "setting": "city",
+      "split": "transfer_test_toad"
+    },
+    {
+      "toad": "moss",
+      "car": "tourer",
+      "setting": "mountains",
+      "split": "test_toad"
+    },
+    {
+      "toad": "moss",
+      "car": "tourer",
+      "setting": "cherry grove",
+      "split": "test_toad"
+    },
+    {
+      "toad": "moss",
+      "car": "tourer",
+      "setting": "sea cliffs",
+      "split": "test_toad"
+    },
+    {
+      "toad": "moss",
+      "car": "tourer",
+      "setting": "cherry pond",
+      "split": "test_toad"
+    },
+    {
+      "toad": "moss",
+      "car": "tourer",
+      "setting": "pine lake",
+      "split": "test_toad"
+    },
+    {
+      "toad": "moss",
+      "car": "tourer",
+      "setting": "harbor",
+      "split": "test_toad"
+    },
+    {
+      "toad": "moss",
+      "car": "tourer",
+      "setting": "canal",
+      "split": "test_toad"
+    },
+    {
+      "toad": "moss",
+      "car": "tourer",
+      "setting": "city",
+      "split": "transfer_test_toad"
+    },
+    {
+      "toad": "moss",
+      "car": "racer",
+      "setting": "mountains",
+      "split": "test_both"
+    },
+    {
+      "toad": "moss",
+      "car": "racer",
+      "setting": "cherry grove",
+      "split": "test_both"
+    },
+    {
+      "toad": "moss",
+      "car": "racer",
+      "setting": "sea cliffs",
+      "split": "test_both"
+    },
+    {
+      "toad": "moss",
+      "car": "racer",
+      "setting": "cherry pond",
+      "split": "test_both"
+    },
+    {
+      "toad": "moss",
+      "car": "racer",
+      "setting": "pine lake",
+      "split": "test_both"
+    },
+    {
+      "toad": "moss",
+      "car": "racer",
+      "setting": "harbor",
+      "split": "test_both"
+    },
+    {
+      "toad": "moss",
+      "car": "racer",
+      "setting": "canal",
+      "split": "test_both"
+    },
+    {
+      "toad": "moss",
+      "car": "racer",
+      "setting": "city",
+      "split": "transfer_test_both"
+    },
+    {
+      "toad": "moss",
+      "car": "landau",
+      "setting": "mountains",
+      "split": "test_both"
+    },
+    {
+      "toad": "moss",
+      "car": "landau",
+      "setting": "cherry grove",
+      "split": "test_both"
+    },
+    {
+      "toad": "moss",
+      "car": "landau",
+      "setting": "sea cliffs",
+      "split": "test_both"
+    },
+    {
+      "toad": "moss",
+      "car": "landau",
+      "setting": "cherry pond",
+      "split": "test_both"
+    },
+    {
+      "toad": "moss",
+      "car": "landau",
+      "setting": "pine lake",
+      "split": "test_both"
+    },
+    {
+      "toad": "moss",
+      "car": "landau",
+      "setting": "harbor",
+      "split": "test_both"
+    },
+    {
+      "toad": "moss",
+      "car": "landau",
+      "setting": "canal",
+      "split": "test_both"
+    },
+    {
+      "toad": "moss",
+      "car": "landau",
+      "setting": "city",
+      "split": "transfer_test_both"
+    },
+    {
+      "toad": "cinder",
+      "car": "roadster",
+      "setting": "mountains",
+      "split": "test_toad"
+    },
+    {
+      "toad": "cinder",
+      "car": "roadster",
+      "setting": "cherry grove",
+      "split": "test_toad"
+    },
+    {
+      "toad": "cinder",
+      "car": "roadster",
+      "setting": "sea cliffs",
+      "split": "test_toad"
+    },
+    {
+      "toad": "cinder",
+      "car": "roadster",
+      "setting": "cherry pond",
+      "split": "test_toad"
+    },
+    {
+      "toad": "cinder",
+      "car": "roadster",
+      "setting": "pine lake",
+      "split": "test_toad"
+    },
+    {
+      "toad": "cinder",
+      "car": "roadster",
+      "setting": "harbor",
+      "split": "test_toad"
+    },
+    {
+      "toad": "cinder",
+      "car": "roadster",
+      "setting": "canal",
+      "split": "test_toad"
+    },
+    {
+      "toad": "cinder",
+      "car": "roadster",
+      "setting": "city",
+      "split": "transfer_test_toad"
+    },
+    {
+      "toad": "cinder",
+      "car": "fin",
+      "setting": "mountains",
+      "split": "test_toad"
+    },
+    {
+      "toad": "cinder",
+      "car": "fin",
+      "setting": "cherry grove",
+      "split": "test_toad"
+    },
+    {
+      "toad": "cinder",
+      "car": "fin",
+      "setting": "sea cliffs",
+      "split": "test_toad"
+    },
+    {
+      "toad": "cinder",
+      "car": "fin",
+      "setting": "cherry pond",
+      "split": "test_toad"
+    },
+    {
+      "toad": "cinder",
+      "car": "fin",
+      "setting": "pine lake",
+      "split": "test_toad"
+    },
+    {
+      "toad": "cinder",
+      "car": "fin",
+      "setting": "harbor",
+      "split": "test_toad"
+    },
+    {
+      "toad": "cinder",
+      "car": "fin",
+      "setting": "canal",
+      "split": "test_toad"
+    },
+    {
+      "toad": "cinder",
+      "car": "fin",
+      "setting": "city",
+      "split": "transfer_test_toad"
+    },
+    {
+      "toad": "cinder",
+      "car": "buggy",
+      "setting": "mountains",
+      "split": "test_toad"
+    },
+    {
+      "toad": "cinder",
+      "car": "buggy",
+      "setting": "cherry grove",
+      "split": "test_toad"
+    },
+    {
+      "toad": "cinder",
+      "car": "buggy",
+      "setting": "sea cliffs",
+      "split": "test_toad"
+    },
+    {
+      "toad": "cinder",
+      "car": "buggy",
+      "setting": "cherry pond",
+      "split": "test_toad"
+    },
+    {
+      "toad": "cinder",
+      "car": "buggy",
+      "setting": "pine lake",
+      "split": "test_toad"
+    },
+    {
+      "toad": "cinder",
+      "car": "buggy",
+      "setting": "harbor",
+      "split": "test_toad"
+    },
+    {
+      "toad": "cinder",
+      "car": "buggy",
+      "setting": "canal",
+      "split": "test_toad"
+    },
+    {
+      "toad": "cinder",
+      "car": "buggy",
+      "setting": "city",
+      "split": "transfer_test_toad"
+    },
+    {
+      "toad": "cinder",
+      "car": "tourer",
+      "setting": "mountains",
+      "split": "test_toad"
+    },
+    {
+      "toad": "cinder",
+      "car": "tourer",
+      "setting": "cherry grove",
+      "split": "test_toad"
+    },
+    {
+      "toad": "cinder",
+      "car": "tourer",
+      "setting": "sea cliffs",
+      "split": "test_toad"
+    },
+    {
+      "toad": "cinder",
+      "car": "tourer",
+      "setting": "cherry pond",
+      "split": "test_toad"
+    },
+    {
+      "toad": "cinder",
+      "car": "tourer",
+      "setting": "pine lake",
+      "split": "test_toad"
+    },
+    {
+      "toad": "cinder",
+      "car": "tourer",
+      "setting": "harbor",
+      "split": "test_toad"
+    },
+    {
+      "toad": "cinder",
+      "car": "tourer",
+      "setting": "canal",
+      "split": "test_toad"
+    },
+    {
+      "toad": "cinder",
+      "car": "tourer",
+      "setting": "city",
+      "split": "transfer_test_toad"
+    },
+    {
+      "toad": "cinder",
+      "car": "racer",
+      "setting": "mountains",
+      "split": "test_both"
+    },
+    {
+      "toad": "cinder",
+      "car": "racer",
+      "setting": "cherry grove",
+      "split": "test_both"
+    },
+    {
+      "toad": "cinder",
+      "car": "racer",
+      "setting": "sea cliffs",
+      "split": "test_both"
+    },
+    {
+      "toad": "cinder",
+      "car": "racer",
+      "setting": "cherry pond",
+      "split": "test_both"
+    },
+    {
+      "toad": "cinder",
+      "car": "racer",
+      "setting": "pine lake",
+      "split": "test_both"
+    },
+    {
+      "toad": "cinder",
+      "car": "racer",
+      "setting": "harbor",
+      "split": "test_both"
+    },
+    {
+      "toad": "cinder",
+      "car": "racer",
+      "setting": "canal",
+      "split": "test_both"
+    },
+    {
+      "toad": "cinder",
+      "car": "racer",
+      "setting": "city",
+      "split": "transfer_test_both"
+    },
+    {
+      "toad": "cinder",
+      "car": "landau",
+      "setting": "mountains",
+      "split": "test_both"
+    },
+    {
+      "toad": "cinder",
+      "car": "landau",
+      "setting": "cherry grove",
+      "split": "test_both"
+    },
+    {
+      "toad": "cinder",
+      "car": "landau",
+      "setting": "sea cliffs",
+      "split": "test_both"
+    },
+    {
+      "toad": "cinder",
+      "car": "landau",
+      "setting": "cherry pond",
+      "split": "test_both"
+    },
+    {
+      "toad": "cinder",
+      "car": "landau",
+      "setting": "pine lake",
+      "split": "test_both"
+    },
+    {
+      "toad": "cinder",
+      "car": "landau",
+      "setting": "harbor",
+      "split": "test_both"
+    },
+    {
+      "toad": "cinder",
+      "car": "landau",
+      "setting": "canal",
+      "split": "test_both"
+    },
+    {
+      "toad": "cinder",
+      "car": "landau",
+      "setting": "city",
+      "split": "transfer_test_both"
+    }
+  ],
+  "poses": [
+    {
+      "lean": -5,
+      "steering": 1,
+      "reach": 0,
+      "pitch": 0,
+      "bounce": 1
+    },
+    {
+      "lean": -1,
+      "steering": 2,
+      "reach": -2,
+      "pitch": 2,
+      "bounce": -1
+    },
+    {
+      "lean": -3,
+      "steering": -1,
+      "reach": -2,
+      "pitch": -2,
+      "bounce": -1
+    },
+    {
+      "lean": -5,
+      "steering": 2,
+      "reach": 2,
+      "pitch": -2,
+      "bounce": 1
+    },
+    {
+      "lean": -1,
+      "steering": -2,
+      "reach": 2,
+      "pitch": 0,
+      "bounce": -1
+    },
+    {
+      "lean": -3,
+      "steering": 1,
+      "reach": 0,
+      "pitch": 2,
+      "bounce": 1
+    },
+    {
+      "lean": -5,
+      "steering": -2,
+      "reach": 0,
+      "pitch": -2,
+      "bounce": 1
+    },
+    {
+      "lean": -1,
+      "steering": -1,
+      "reach": -2,
+      "pitch": 0,
+      "bounce": -1
+    },
+    {
+      "lean": -3,
+      "steering": 2,
+      "reach": 2,
+      "pitch": 0,
+      "bounce": 1
+    },
+    {
+      "lean": -5,
+      "steering": -1,
+      "reach": 2,
+      "pitch": 2,
+      "bounce": -1
+    },
+    {
+      "lean": -1,
+      "steering": 1,
+      "reach": 0,
+      "pitch": -2,
+      "bounce": -1
+    },
+    {
+      "lean": -3,
+      "steering": -2,
+      "reach": 0,
+      "pitch": 0,
+      "bounce": 1
+    },
+    {
+      "lean": -5,
+      "steering": 1,
+      "reach": -2,
+      "pitch": 2,
+      "bounce": -1
+    },
+    {
+      "lean": -1,
+      "steering": 2,
+      "reach": 2,
+      "pitch": 2,
+      "bounce": 1
+    },
+    {
+      "lean": -3,
+      "steering": -1,
+      "reach": 2,
+      "pitch": -2,
+      "bounce": 1
+    },
+    {
+      "lean": -5,
+      "steering": 2,
+      "reach": 0,
+      "pitch": 0,
+      "bounce": -1
+    },
+    {
+      "lean": -1,
+      "steering": -2,
+      "reach": 0,
+      "pitch": 2,
+      "bounce": 1
+    },
+    {
+      "lean": -3,
+      "steering": 1,
+      "reach": -2,
+      "pitch": -2,
+      "bounce": 1
+    },
+    {
+      "lean": -5,
+      "steering": -2,
+      "reach": -2,
+      "pitch": 0,
+      "bounce": -1
+    },
+    {
+      "lean": -1,
+      "steering": -1,
+      "reach": 2,
+      "pitch": 0,
+      "bounce": 1
+    },
+    {
+      "lean": -3,
+      "steering": 2,
+      "reach": 0,
+      "pitch": 2,
+      "bounce": -1
+    },
+    {
+      "lean": -5,
+      "steering": -1,
+      "reach": 0,
+      "pitch": -2,
+      "bounce": -1
+    },
+    {
+      "lean": -1,
+      "steering": 1,
+      "reach": -2,
+      "pitch": 0,
+      "bounce": 1
+    },
+    {
+      "lean": -3,
+      "steering": -2,
+      "reach": -2,
+      "pitch": 2,
+      "bounce": -1
+    },
+    {
+      "lean": -5,
+      "steering": 1,
+      "reach": 2,
+      "pitch": 2,
+      "bounce": 1
+    },
+    {
+      "lean": -1,
+      "steering": 2,
+      "reach": 0,
+      "pitch": -2,
+      "bounce": 1
+    },
+    {
+      "lean": -3,
+      "steering": -1,
+      "reach": 0,
+      "pitch": 0,
+      "bounce": -1
+    },
+    {
+      "lean": -5,
+      "steering": 2,
+      "reach": -2,
+      "pitch": 2,
+      "bounce": 1
+    },
+    {
+      "lean": -1,
+      "steering": -2,
+      "reach": -2,
+      "pitch": -2,
+      "bounce": 1
+    },
+    {
+      "lean": -3,
+      "steering": 1,
+      "reach": 2,
+      "pitch": -2,
+      "bounce": -1
+    },
+    {
+      "lean": -5,
+      "steering": -2,
+      "reach": 2,
+      "pitch": 0,
+      "bounce": 1
+    },
+    {
+      "lean": -1,
+      "steering": -1,
+      "reach": 0,
+      "pitch": 2,
+      "bounce": -1
+    },
+    {
+      "lean": -3,
+      "steering": 2,
+      "reach": -2,
+      "pitch": -2,
+      "bounce": -1
+    },
+    {
+      "lean": -5,
+      "steering": -1,
+      "reach": -2,
+      "pitch": 0,
+      "bounce": 1
+    },
+    {
+      "lean": -1,
+      "steering": 1,
+      "reach": 2,
+      "pitch": 0,
+      "bounce": -1
+    },
+    {
+      "lean": -3,
+      "steering": -2,
+      "reach": 2,
+      "pitch": 2,
+      "bounce": 1
+    },
+    {
+      "lean": -5,
+      "steering": 1,
+      "reach": 0,
+      "pitch": -2,
+      "bounce": 1
+    },
+    {
+      "lean": -1,
+      "steering": 2,
+      "reach": -2,
+      "pitch": 0,
+      "bounce": -1
+    },
+    {
+      "lean": -3,
+      "steering": -1,
+      "reach": -2,
+      "pitch": 2,
+      "bounce": 1
+    },
+    {
+      "lean": -5,
+      "steering": 2,
+      "reach": 2,
+      "pitch": 2,
+      "bounce": -1
+    },
+    {
+      "lean": -1,
+      "steering": -2,
+      "reach": 2,
+      "pitch": -2,
+      "bounce": -1
+    },
+    {
+      "lean": -3,
+      "steering": 1,
+      "reach": 0,
+      "pitch": 0,
+      "bounce": 1
+    },
+    {
+      "lean": -5,
+      "steering": -2,
+      "reach": 0,
+      "pitch": 2,
+      "bounce": -1
+    },
+    {
+      "lean": -1,
+      "steering": -1,
+      "reach": -2,
+      "pitch": -2,
+      "bounce": -1
+    },
+    {
+      "lean": -3,
+      "steering": 2,
+      "reach": 2,
+      "pitch": -2,
+      "bounce": 1
+    },
+    {
+      "lean": -5,
+      "steering": -1,
+      "reach": 2,
+      "pitch": 0,
+      "bounce": -1
+    },
+    {
+      "lean": -1,
+      "steering": 1,
+      "reach": 0,
+      "pitch": 2,
+      "bounce": 1
+    },
+    {
+      "lean": -3,
+      "steering": -2,
+      "reach": 0,
+      "pitch": -2,
+      "bounce": 1
+    },
+    {
+      "lean": -5,
+      "steering": 1,
+      "reach": -2,
+      "pitch": 0,
+      "bounce": -1
+    },
+    {
+      "lean": -1,
+      "steering": 2,
+      "reach": 2,
+      "pitch": 0,
+      "bounce": 1
+    },
+    {
+      "lean": -3,
+      "steering": -1,
+      "reach": 2,
+      "pitch": 2,
+      "bounce": -1
+    },
+    {
+      "lean": -5,
+      "steering": 2,
+      "reach": 0,
+      "pitch": -2,
+      "bounce": -1
+    },
+    {
+      "lean": -1,
+      "steering": -2,
+      "reach": 0,
+      "pitch": 0,
+      "bounce": 1
+    },
+    {
+      "lean": -3,
+      "steering": 1,
+      "reach": -2,
+      "pitch": 2,
+      "bounce": -1
+    },
+    {
+      "lean": -5,
+      "steering": -2,
+      "reach": -2,
+      "pitch": -2,
+      "bounce": -1
+    },
+    {
+      "lean": -1,
+      "steering": -1,
+      "reach": 2,
+      "pitch": -2,
+      "bounce": 1
+    },
+    {
+      "lean": -3,
+      "steering": 2,
+      "reach": 0,
+      "pitch": 0,
+      "bounce": -1
+    },
+    {
+      "lean": -5,
+      "steering": -1,
+      "reach": 0,
+      "pitch": 2,
+      "bounce": 1
+    },
+    {
+      "lean": -1,
+      "steering": 1,
+      "reach": -2,
+      "pitch": -2,
+      "bounce": 1
+    },
+    {
+      "lean": -3,
+      "steering": -2,
+      "reach": -2,
+      "pitch": 0,
+      "bounce": -1
+    },
+    {
+      "lean": -5,
+      "steering": 1,
+      "reach": 2,
+      "pitch": 0,
+      "bounce": 1
+    },
+    {
+      "lean": -1,
+      "steering": 2,
+      "reach": 0,
+      "pitch": 2,
+      "bounce": -1
+    },
+    {
+      "lean": -3,
+      "steering": -1,
+      "reach": 0,
+      "pitch": -2,
+      "bounce": -1
+    },
+    {
+      "lean": -5,
+      "steering": 2,
+      "reach": -2,
+      "pitch": 0,
+      "bounce": 1
+    },
+    {
+      "lean": -1,
+      "steering": -2,
+      "reach": -2,
+      "pitch": 2,
+      "bounce": -1
+    },
+    {
+      "lean": -3,
+      "steering": 1,
+      "reach": 2,
+      "pitch": 2,
+      "bounce": 1
+    },
+    {
+      "lean": -5,
+      "steering": -2,
+      "reach": 2,
+      "pitch": -2,
+      "bounce": 1
+    },
+    {
+      "lean": -1,
+      "steering": -1,
+      "reach": 0,
+      "pitch": 0,
+      "bounce": -1
+    },
+    {
+      "lean": -3,
+      "steering": 2,
+      "reach": -2,
+      "pitch": 2,
+      "bounce": 1
+    },
+    {
+      "lean": -5,
+      "steering": -1,
+      "reach": -2,
+      "pitch": -2,
+      "bounce": 1
+    },
+    {
+      "lean": -1,
+      "steering": 1,
+      "reach": 2,
+      "pitch": -2,
+      "bounce": -1
+    },
+    {
+      "lean": -3,
+      "steering": -2,
+      "reach": 2,
+      "pitch": 0,
+      "bounce": 1
+    },
+    {
+      "lean": -5,
+      "steering": 1,
+      "reach": 0,
+      "pitch": 2,
+      "bounce": -1
+    },
+    {
+      "lean": -1,
+      "steering": 2,
+      "reach": -2,
+      "pitch": -2,
+      "bounce": -1
+    },
+    {
+      "lean": -3,
+      "steering": -1,
+      "reach": -2,
+      "pitch": 0,
+      "bounce": 1
+    },
+    {
+      "lean": -5,
+      "steering": 2,
+      "reach": 2,
+      "pitch": 0,
+      "bounce": -1
+    },
+    {
+      "lean": -1,
+      "steering": -2,
+      "reach": 2,
+      "pitch": 2,
+      "bounce": 1
+    },
+    {
+      "lean": -3,
+      "steering": 1,
+      "reach": 0,
+      "pitch": -2,
+      "bounce": 1
+    },
+    {
+      "lean": -5,
+      "steering": -2,
+      "reach": 0,
+      "pitch": 0,
+      "bounce": -1
+    },
+    {
+      "lean": -1,
+      "steering": -1,
+      "reach": -2,
+      "pitch": 2,
+      "bounce": 1
+    },
+    {
+      "lean": -3,
+      "steering": 2,
+      "reach": 2,
+      "pitch": 2,
+      "bounce": -1
+    },
+    {
+      "lean": -5,
+      "steering": -1,
+      "reach": 2,
+      "pitch": -2,
+      "bounce": -1
+    },
+    {
+      "lean": -1,
+      "steering": 1,
+      "reach": 0,
+      "pitch": 0,
+      "bounce": 1
+    },
+    {
+      "lean": -3,
+      "steering": -2,
+      "reach": 0,
+      "pitch": 2,
+      "bounce": -1
+    },
+    {
+      "lean": -5,
+      "steering": 1,
+      "reach": -2,
+      "pitch": -2,
+      "bounce": -1
+    },
+    {
+      "lean": -1,
+      "steering": 2,
+      "reach": 2,
+      "pitch": -2,
+      "bounce": 1
+    },
+    {
+      "lean": -3,
+      "steering": -1,
+      "reach": 2,
+      "pitch": 0,
+      "bounce": -1
+    },
+    {
+      "lean": -5,
+      "steering": 2,
+      "reach": 0,
+      "pitch": 2,
+      "bounce": 1
+    },
+    {
+      "lean": -1,
+      "steering": -2,
+      "reach": 0,
+      "pitch": -2,
+      "bounce": 1
+    },
+    {
+      "lean": -3,
+      "steering": 1,
+      "reach": -2,
+      "pitch": 0,
+      "bounce": -1
+    },
+    {
+      "lean": -5,
+      "steering": -2,
+      "reach": -2,
+      "pitch": 2,
+      "bounce": 1
+    },
+    {
+      "lean": -1,
+      "steering": -1,
+      "reach": 2,
+      "pitch": 2,
+      "bounce": -1
+    },
+    {
+      "lean": -3,
+      "steering": 2,
+      "reach": 0,
+      "pitch": -2,
+      "bounce": -1
+    },
+    {
+      "lean": -5,
+      "steering": -1,
+      "reach": 0,
+      "pitch": 0,
+      "bounce": 1
+    },
+    {
+      "lean": -1,
+      "steering": 1,
+      "reach": -2,
+      "pitch": 2,
+      "bounce": -1
+    },
+    {
+      "lean": -3,
+      "steering": -2,
+      "reach": -2,
+      "pitch": -2,
+      "bounce": -1
+    },
+    {
+      "lean": -5,
+      "steering": 1,
+      "reach": 2,
+      "pitch": -2,
+      "bounce": 1
+    },
+    {
+      "lean": -1,
+      "steering": 2,
+      "reach": 0,
+      "pitch": 0,
+      "bounce": -1
+    },
+    {
+      "lean": -3,
+      "steering": -1,
+      "reach": 0,
+      "pitch": 2,
+      "bounce": 1
+    },
+    {
+      "lean": -5,
+      "steering": 2,
+      "reach": -2,
+      "pitch": -2,
+      "bounce": 1
+    },
+    {
+      "lean": -1,
+      "steering": -2,
+      "reach": -2,
+      "pitch": 0,
+      "bounce": -1
+    },
+    {
+      "lean": -3,
+      "steering": 1,
+      "reach": 2,
+      "pitch": 0,
+      "bounce": 1
+    },
+    {
+      "lean": -5,
+      "steering": -2,
+      "reach": 2,
+      "pitch": 2,
+      "bounce": -1
+    },
+    {
+      "lean": -1,
+      "steering": -1,
+      "reach": 0,
+      "pitch": -2,
+      "bounce": -1
+    },
+    {
+      "lean": -3,
+      "steering": 2,
+      "reach": -2,
+      "pitch": 0,
+      "bounce": 1
+    },
+    {
+      "lean": -5,
+      "steering": -1,
+      "reach": -2,
+      "pitch": 2,
+      "bounce": -1
+    },
+    {
+      "lean": -1,
+      "steering": 1,
+      "reach": 2,
+      "pitch": 2,
+      "bounce": 1
+    },
+    {
+      "lean": -3,
+      "steering": -2,
+      "reach": 2,
+      "pitch": -2,
+      "bounce": 1
+    },
+    {
+      "lean": -5,
+      "steering": 1,
+      "reach": 0,
+      "pitch": 0,
+      "bounce": -1
+    },
+    {
+      "lean": -1,
+      "steering": 2,
+      "reach": -2,
+      "pitch": 2,
+      "bounce": 1
+    },
+    {
+      "lean": -3,
+      "steering": -1,
+      "reach": -2,
+      "pitch": -2,
+      "bounce": 1
+    },
+    {
+      "lean": -5,
+      "steering": 2,
+      "reach": 2,
+      "pitch": -2,
+      "bounce": -1
+    },
+    {
+      "lean": -1,
+      "steering": -2,
+      "reach": 2,
+      "pitch": 0,
+      "bounce": 1
+    },
+    {
+      "lean": -3,
+      "steering": 1,
+      "reach": 0,
+      "pitch": 2,
+      "bounce": -1
+    },
+    {
+      "lean": -5,
+      "steering": -2,
+      "reach": 0,
+      "pitch": -2,
+      "bounce": -1
+    },
+    {
+      "lean": -1,
+      "steering": -1,
+      "reach": -2,
+      "pitch": 0,
+      "bounce": 1
+    },
+    {
+      "lean": -3,
+      "steering": 2,
+      "reach": 2,
+      "pitch": 0,
+      "bounce": -1
+    },
+    {
+      "lean": -5,
+      "steering": -1,
+      "reach": 2,
+      "pitch": 2,
+      "bounce": 1
+    },
+    {
+      "lean": -1,
+      "steering": 1,
+      "reach": 0,
+      "pitch": -2,
+      "bounce": 1
+    },
+    {
+      "lean": -3,
+      "steering": -2,
+      "reach": 0,
+      "pitch": 0,
+      "bounce": -1
+    },
+    {
+      "lean": -5,
+      "steering": 1,
+      "reach": -2,
+      "pitch": 2,
+      "bounce": 1
+    },
+    {
+      "lean": -1,
+      "steering": 2,
+      "reach": 2,
+      "pitch": 2,
+      "bounce": -1
+    },
+    {
+      "lean": -3,
+      "steering": -1,
+      "reach": 2,
+      "pitch": -2,
+      "bounce": -1
+    },
+    {
+      "lean": -5,
+      "steering": 2,
+      "reach": 0,
+      "pitch": 0,
+      "bounce": 1
+    },
+    {
+      "lean": -1,
+      "steering": -2,
+      "reach": 0,
+      "pitch": 2,
+      "bounce": -1
+    },
+    {
+      "lean": -3,
+      "steering": 1,
+      "reach": -2,
+      "pitch": -2,
+      "bounce": -1
+    },
+    {
+      "lean": -5,
+      "steering": -2,
+      "reach": -2,
+      "pitch": 0,
+      "bounce": 1
+    },
+    {
+      "lean": -1,
+      "steering": -1,
+      "reach": 2,
+      "pitch": 0,
+      "bounce": -1
+    },
+    {
+      "lean": -3,
+      "steering": 2,
+      "reach": 0,
+      "pitch": 2,
+      "bounce": 1
+    },
+    {
+      "lean": -5,
+      "steering": -1,
+      "reach": 0,
+      "pitch": -2,
+      "bounce": 1
+    },
+    {
+      "lean": -1,
+      "steering": 1,
+      "reach": -2,
+      "pitch": 0,
+      "bounce": -1
+    },
+    {
+      "lean": -3,
+      "steering": -2,
+      "reach": -2,
+      "pitch": 2,
+      "bounce": 1
+    },
+    {
+      "lean": -5,
+      "steering": 1,
+      "reach": 2,
+      "pitch": 2,
+      "bounce": -1
+    },
+    {
+      "lean": -1,
+      "steering": 2,
+      "reach": 0,
+      "pitch": -2,
+      "bounce": -1
+    },
+    {
+      "lean": -3,
+      "steering": -1,
+      "reach": 0,
+      "pitch": 0,
+      "bounce": 1
+    },
+    {
+      "lean": -5,
+      "steering": 2,
+      "reach": -2,
+      "pitch": 2,
+      "bounce": -1
+    },
+    {
+      "lean": -1,
+      "steering": -2,
+      "reach": -2,
+      "pitch": -2,
+      "bounce": -1
+    },
+    {
+      "lean": -3,
+      "steering": 1,
+      "reach": 2,
+      "pitch": -2,
+      "bounce": 1
+    },
+    {
+      "lean": -5,
+      "steering": -2,
+      "reach": 2,
+      "pitch": 0,
+      "bounce": -1
+    },
+    {
+      "lean": -1,
+      "steering": -1,
+      "reach": 0,
+      "pitch": 2,
+      "bounce": 1
+    },
+    {
+      "lean": -3,
+      "steering": 2,
+      "reach": -2,
+      "pitch": -2,
+      "bounce": 1
+    },
+    {
+      "lean": -5,
+      "steering": -1,
+      "reach": -2,
+      "pitch": 0,
+      "bounce": -1
+    },
+    {
+      "lean": -1,
+      "steering": 1,
+      "reach": 2,
+      "pitch": 0,
+      "bounce": 1
+    },
+    {
+      "lean": -3,
+      "steering": -2,
+      "reach": 2,
+      "pitch": 2,
+      "bounce": -1
+    },
+    {
+      "lean": -5,
+      "steering": 1,
+      "reach": 0,
+      "pitch": -2,
+      "bounce": -1
+    },
+    {
+      "lean": -1,
+      "steering": 2,
+      "reach": -2,
+      "pitch": 0,
+      "bounce": 1
+    },
+    {
+      "lean": -3,
+      "steering": -1,
+      "reach": -2,
+      "pitch": 2,
+      "bounce": -1
+    },
+    {
+      "lean": -5,
+      "steering": 2,
+      "reach": 2,
+      "pitch": 2,
+      "bounce": 1
+    },
+    {
+      "lean": -1,
+      "steering": -2,
+      "reach": 2,
+      "pitch": -2,
+      "bounce": 1
+    },
+    {
+      "lean": -3,
+      "steering": 1,
+      "reach": 0,
+      "pitch": 0,
+      "bounce": -1
+    },
+    {
+      "lean": -5,
+      "steering": -2,
+      "reach": 0,
+      "pitch": 2,
+      "bounce": 1
+    },
+    {
+      "lean": -1,
+      "steering": -1,
+      "reach": -2,
+      "pitch": -2,
+      "bounce": 1
+    },
+    {
+      "lean": -3,
+      "steering": 2,
+      "reach": 2,
+      "pitch": -2,
+      "bounce": -1
+    },
+    {
+      "lean": -5,
+      "steering": -1,
+      "reach": 2,
+      "pitch": 0,
+      "bounce": 1
+    },
+    {
+      "lean": -1,
+      "steering": 1,
+      "reach": 0,
+      "pitch": 2,
+      "bounce": -1
+    },
+    {
+      "lean": -3,
+      "steering": -2,
+      "reach": 0,
+      "pitch": -2,
+      "bounce": -1
+    },
+    {
+      "lean": -5,
+      "steering": 1,
+      "reach": -2,
+      "pitch": 0,
+      "bounce": 1
+    },
+    {
+      "lean": -1,
+      "steering": 2,
+      "reach": 2,
+      "pitch": 0,
+      "bounce": -1
+    },
+    {
+      "lean": -3,
+      "steering": -1,
+      "reach": 2,
+      "pitch": 2,
+      "bounce": 1
+    },
+    {
+      "lean": -5,
+      "steering": 2,
+      "reach": 0,
+      "pitch": -2,
+      "bounce": 1
+    },
+    {
+      "lean": -1,
+      "steering": -2,
+      "reach": 0,
+      "pitch": 0,
+      "bounce": -1
+    },
+    {
+      "lean": -3,
+      "steering": 1,
+      "reach": -2,
+      "pitch": 2,
+      "bounce": 1
+    },
+    {
+      "lean": -5,
+      "steering": -2,
+      "reach": -2,
+      "pitch": -2,
+      "bounce": 1
+    },
+    {
+      "lean": -1,
+      "steering": -1,
+      "reach": 2,
+      "pitch": -2,
+      "bounce": -1
+    },
+    {
+      "lean": -3,
+      "steering": 2,
+      "reach": 0,
+      "pitch": 0,
+      "bounce": 1
+    },
+    {
+      "lean": -5,
+      "steering": -1,
+      "reach": 0,
+      "pitch": 2,
+      "bounce": -1
+    },
+    {
+      "lean": -1,
+      "steering": 1,
+      "reach": -2,
+      "pitch": -2,
+      "bounce": -1
+    },
+    {
+      "lean": -3,
+      "steering": -2,
+      "reach": -2,
+      "pitch": 0,
+      "bounce": 1
+    },
+    {
+      "lean": -5,
+      "steering": 1,
+      "reach": 2,
+      "pitch": 0,
+      "bounce": -1
+    },
+    {
+      "lean": -1,
+      "steering": 2,
+      "reach": 0,
+      "pitch": 2,
+      "bounce": 1
+    },
+    {
+      "lean": -3,
+      "steering": -1,
+      "reach": 0,
+      "pitch": -2,
+      "bounce": 1
+    },
+    {
+      "lean": -5,
+      "steering": 2,
+      "reach": -2,
+      "pitch": 0,
+      "bounce": -1
+    },
+    {
+      "lean": -1,
+      "steering": -2,
+      "reach": -2,
+      "pitch": 2,
+      "bounce": 1
+    },
+    {
+      "lean": -3,
+      "steering": 1,
+      "reach": 2,
+      "pitch": 2,
+      "bounce": -1
+    },
+    {
+      "lean": -5,
+      "steering": -2,
+      "reach": 2,
+      "pitch": -2,
+      "bounce": -1
+    },
+    {
+      "lean": -1,
+      "steering": -1,
+      "reach": 0,
+      "pitch": 0,
+      "bounce": 1
+    },
+    {
+      "lean": -3,
+      "steering": 2,
+      "reach": -2,
+      "pitch": 2,
+      "bounce": -1
+    },
+    {
+      "lean": -5,
+      "steering": -1,
+      "reach": -2,
+      "pitch": -2,
+      "bounce": -1
+    },
+    {
+      "lean": -1,
+      "steering": 1,
+      "reach": 2,
+      "pitch": -2,
+      "bounce": 1
+    },
+    {
+      "lean": -3,
+      "steering": -2,
+      "reach": 2,
+      "pitch": 0,
+      "bounce": -1
+    },
+    {
+      "lean": -5,
+      "steering": 1,
+      "reach": 0,
+      "pitch": 2,
+      "bounce": 1
+    },
+    {
+      "lean": -1,
+      "steering": 2,
+      "reach": -2,
+      "pitch": -2,
+      "bounce": 1
+    },
+    {
+      "lean": -3,
+      "steering": -1,
+      "reach": -2,
+      "pitch": 0,
+      "bounce": -1
+    },
+    {
+      "lean": -5,
+      "steering": 2,
+      "reach": 2,
+      "pitch": 0,
+      "bounce": 1
+    },
+    {
+      "lean": -1,
+      "steering": -2,
+      "reach": 2,
+      "pitch": 2,
+      "bounce": -1
+    },
+    {
+      "lean": -3,
+      "steering": 1,
+      "reach": 0,
+      "pitch": -2,
+      "bounce": -1
+    },
+    {
+      "lean": -5,
+      "steering": -2,
+      "reach": 0,
+      "pitch": 0,
+      "bounce": 1
+    },
+    {
+      "lean": -1,
+      "steering": -1,
+      "reach": -2,
+      "pitch": 2,
+      "bounce": -1
+    },
+    {
+      "lean": -3,
+      "steering": 2,
+      "reach": 2,
+      "pitch": 2,
+      "bounce": 1
+    },
+    {
+      "lean": -5,
+      "steering": -1,
+      "reach": 2,
+      "pitch": -2,
+      "bounce": 1
+    },
+    {
+      "lean": -1,
+      "steering": 1,
+      "reach": 0,
+      "pitch": 0,
+      "bounce": -1
+    },
+    {
+      "lean": -3,
+      "steering": -2,
+      "reach": 0,
+      "pitch": 2,
+      "bounce": 1
+    },
+    {
+      "lean": -5,
+      "steering": 1,
+      "reach": -2,
+      "pitch": -2,
+      "bounce": 1
+    },
+    {
+      "lean": -1,
+      "steering": 2,
+      "reach": 2,
+      "pitch": -2,
+      "bounce": -1
+    },
+    {
+      "lean": -3,
+      "steering": -1,
+      "reach": 2,
+      "pitch": 0,
+      "bounce": 1
+    },
+    {
+      "lean": -5,
+      "steering": 2,
+      "reach": 0,
+      "pitch": 2,
+      "bounce": -1
+    },
+    {
+      "lean": -1,
+      "steering": -2,
+      "reach": 0,
+      "pitch": -2,
+      "bounce": -1
+    },
+    {
+      "lean": -3,
+      "steering": 1,
+      "reach": -2,
+      "pitch": 0,
+      "bounce": 1
+    },
+    {
+      "lean": -5,
+      "steering": -2,
+      "reach": -2,
+      "pitch": 2,
+      "bounce": -1
+    },
+    {
+      "lean": -1,
+      "steering": -1,
+      "reach": 2,
+      "pitch": 2,
+      "bounce": 1
+    },
+    {
+      "lean": -3,
+      "steering": 2,
+      "reach": 0,
+      "pitch": -2,
+      "bounce": 1
+    },
+    {
+      "lean": -5,
+      "steering": -1,
+      "reach": 0,
+      "pitch": 0,
+      "bounce": -1
+    },
+    {
+      "lean": -1,
+      "steering": 1,
+      "reach": -2,
+      "pitch": 2,
+      "bounce": 1
+    },
+    {
+      "lean": -3,
+      "steering": -2,
+      "reach": -2,
+      "pitch": -2,
+      "bounce": 1
+    },
+    {
+      "lean": -5,
+      "steering": 1,
+      "reach": 2,
+      "pitch": -2,
+      "bounce": -1
+    },
+    {
+      "lean": -1,
+      "steering": 2,
+      "reach": 0,
+      "pitch": 0,
+      "bounce": 1
+    },
+    {
+      "lean": -3,
+      "steering": -1,
+      "reach": 0,
+      "pitch": 2,
+      "bounce": -1
+    },
+    {
+      "lean": -5,
+      "steering": 2,
+      "reach": -2,
+      "pitch": -2,
+      "bounce": -1
+    },
+    {
+      "lean": -1,
+      "steering": -2,
+      "reach": -2,
+      "pitch": 0,
+      "bounce": 1
+    },
+    {
+      "lean": -3,
+      "steering": 1,
+      "reach": 2,
+      "pitch": 0,
+      "bounce": -1
+    },
+    {
+      "lean": -5,
+      "steering": -2,
+      "reach": 2,
+      "pitch": 2,
+      "bounce": 1
+    },
+    {
+      "lean": -1,
+      "steering": -1,
+      "reach": 0,
+      "pitch": -2,
+      "bounce": 1
+    },
+    {
+      "lean": -3,
+      "steering": 2,
+      "reach": -2,
+      "pitch": 0,
+      "bounce": -1
+    },
+    {
+      "lean": -5,
+      "steering": -1,
+      "reach": -2,
+      "pitch": 2,
+      "bounce": 1
+    },
+    {
+      "lean": -1,
+      "steering": 1,
+      "reach": 2,
+      "pitch": 2,
+      "bounce": -1
+    },
+    {
+      "lean": -3,
+      "steering": -2,
+      "reach": 2,
+      "pitch": -2,
+      "bounce": -1
+    }
+  ]
+}

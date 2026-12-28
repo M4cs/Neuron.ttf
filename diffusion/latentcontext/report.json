@@ -1,0 +1,1090 @@
+{
+  "inputs": {
+    "captions": 847,
+    "captionsAndNoise": "b65fecf097298223c1daff6ba22e82706ad80bea9b6b43331cf871234d1596ea",
+    "clusters": 48,
+    "fields": "678e1681bb0818fed36087981f981051e57a53dfc0488f5e7d56f6bcb19d908a",
+    "rows": 3319,
+    "selection": "ec6cc789c6a2775bd9d16d98d663689aee0a924132a4d87c6b2677286c7a0212",
+    "split": {
+      "test_both": 144,
+      "test_color": 439,
+      "test_combo": 576,
+      "test_design": 2160
+    },
+    "stepsTable": "e94c969e6176bf6a885fb2b6ffcfb368e03e5cf3b49a85f2ca84f691b7273224"
+  },
+  "models": {
+    "strong-bit9": {
+      "captions": 847,
+      "free": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.9882494727327509,
+        "agreement": 0.39506758946281506,
+        "allTop1": 0.9671587827658933,
+        "colorTop1": 0.9852365170231998,
+        "edgeF1": 0.3453686679352841,
+        "gridEdges": 0.3094588619145718,
+        "gridExcess": 0.14639744391090598,
+        "insideEdges": 0.16306141800366578,
+        "isolated": 13.860500150647786,
+        "lightTop1": 1.0,
+        "mae": 53.40339754891345,
+        "probeContourF1": 0.11244125995882524,
+        "probeGearIoU": 0.21892175286609236,
+        "probePersonIoU": 0.473337457650549,
+        "settingTop1": 0.9936727930099427,
+        "ssim8": 0.11494128396426434
+      },
+      "independent": {
+        "cells": 5097984,
+        "drawCoverage": 0.30108941102992853,
+        "drawNllWithFloor": 8.713879771423278,
+        "floatCoverage": 0.4688333662875372,
+        "floatNllRetained": 2.185334611382035,
+        "floatNllWithFloor": 7.524712019047474,
+        "medianDrawHit": 0.240835789206086,
+        "n": 3319,
+        "retained": 0.4688333662875372
+      },
+      "ownContext": {
+        "all": {
+          "drawCoverage": 0.2942922143341365,
+          "drawNllWithFloor": 8.782417972818719,
+          "floatNllRetained": 2.2384444344205625,
+          "floatNllWithFloor": 7.5495212393506606,
+          "medianDrawHit": 0.2403681533719989,
+          "retained": 0.4688333662875372
+        },
+        "test_both": {
+          "drawCoverage": 0.3249556929976853,
+          "drawNllWithFloor": 8.401545557943061,
+          "floatNllRetained": 2.1108076285041344,
+          "floatNllWithFloor": 7.185266238373962,
+          "medianDrawHit": 0.2726508246527778,
+          "retained": 0.49893753616898157
+        },
+        "test_color": {
+          "drawCoverage": 0.2868172219058466,
+          "drawNllWithFloor": 8.865743770603652,
+          "floatNllRetained": 2.299022186479744,
+          "floatNllWithFloor": 7.588871998582552,
+          "medianDrawHit": 0.23580313923690188,
+          "retained": 0.4677356207289292
+        },
+        "test_combo": {
+          "drawCoverage": 0.30681468822337965,
+          "drawNllWithFloor": 8.608065416243889,
+          "floatNllRetained": 2.110551383701071,
+          "floatNllWithFloor": 7.452780967032642,
+          "medianDrawHit": 0.2603409378616898,
+          "retained": 0.47246410228587965
+        },
+        "test_design": {
+          "drawCoverage": 0.290427879050926,
+          "drawNllWithFloor": 8.837368285365768,
+          "floatNllRetained": 2.2697696985342426,
+          "floatNllWithFloor": 7.591604634578879,
+          "medianDrawHit": 0.23381769627700638,
+          "retained": 0.46608133198302365
+        }
+      },
+      "ownVsIndependent": 0.06853820139545341,
+      "teacher": {
+        "drawCoverage": 0.30608079585969683,
+        "drawNllWithFloor": 8.643236978862742,
+        "floatNllRetained": 2.1242596779874447,
+        "floatNllWithFloor": 7.496058595127025,
+        "medianDrawHit": 0.2506441762076924,
+        "retained": 0.4688333662875372
+      },
+      "teacherToOwnLoss": 0.13918099395597502,
+      "uniquePromptTop1": 0.9669421487603306
+    },
+    "strong-edge16": {
+      "captions": 847,
+      "free": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.9870442904489304,
+        "agreement": 0.39497343459689166,
+        "allTop1": 0.9644471226272974,
+        "colorTop1": 0.9837300391684243,
+        "edgeF1": 0.3430850190754296,
+        "gridEdges": 0.2980820789518471,
+        "gridExcess": 0.13409789422313864,
+        "insideEdges": 0.16398418472870843,
+        "isolated": 12.695088882193431,
+        "lightTop1": 1.0,
+        "mae": 53.50889600019667,
+        "probeContourF1": 0.11203587655083427,
+        "probeGearIoU": 0.21867976495548247,
+        "probePersonIoU": 0.47358617454178975,
+        "settingTop1": 0.9936727930099427,
+        "ssim8": 0.11428796751879378
+      },
+      "independent": {
+        "cells": 5097984,
+        "drawCoverage": 0.30108941102992853,
+        "drawNllWithFloor": 8.713879771423278,
+        "floatCoverage": 0.4688333662875372,
+        "floatNllRetained": 2.185334611382035,
+        "floatNllWithFloor": 7.524712019047474,
+        "medianDrawHit": 0.240835789206086,
+        "n": 3319,
+        "retained": 0.4688333662875372
+      },
+      "ownContext": {
+        "all": {
+          "drawCoverage": 0.2877133392337048,
+          "drawNllWithFloor": 8.85015894893291,
+          "floatNllRetained": 2.312271345694025,
+          "floatNllWithFloor": 7.583918503877473,
+          "medianDrawHit": 0.2393985544089584,
+          "retained": 0.4688333662875372
+        },
+        "test_both": {
+          "drawCoverage": 0.319408275462963,
+          "drawNllWithFloor": 8.458310106544568,
+          "floatNllRetained": 2.1770999742347636,
+          "floatNllWithFloor": 7.218085510027537,
+          "medianDrawHit": 0.27218514901620355,
+          "retained": 0.49893753616898157
+        },
+        "test_color": {
+          "drawCoverage": 0.2810038202353833,
+          "drawNllWithFloor": 8.927459726560306,
+          "floatNllRetained": 2.3710031385940247,
+          "floatNllWithFloor": 7.622360217281333,
+          "medianDrawHit": 0.23457965546697016,
+          "retained": 0.4677356207289292
+        },
+        "test_combo": {
+          "drawCoverage": 0.3016809534143521,
+          "drawNllWithFloor": 8.660803693010605,
+          "floatNllRetained": 2.1782024821978494,
+          "floatNllWithFloor": 7.4845280351075685,
+          "medianDrawHit": 0.2596435546875,
+          "retained": 0.47246410228587965
+        },
+        "test_design": {
+          "drawCoverage": 0.2832392939814816,
+          "drawNllWithFloor": 8.911066272699875,
+          "floatNllRetained": 2.346180266363287,
+          "floatNllWithFloor": 7.626998572831886,
+          "medianDrawHit": 0.23279351128472228,
+          "retained": 0.46608133198302365
+        }
+      },
+      "ownVsIndependent": 0.13627917750960528,
+      "teacher": {
+        "drawCoverage": 0.3159390064778547,
+        "drawNllWithFloor": 8.53011167173243,
+        "floatNllRetained": 2.039039159149076,
+        "floatNllWithFloor": 7.4561382991041665,
+        "medianDrawHit": 0.25931682013909757,
+        "retained": 0.4688333662875372
+      },
+      "teacherToOwnLoss": 0.32004727720045667,
+      "uniquePromptTop1": 0.9645808736717828
+    },
+    "strong-edge9": {
+      "captions": 847,
+      "free": {
+        "actionTop1": 1.0,
+        "actorTop1": 1.0,
+        "agreement": 0.394683614150221,
+        "allTop1": 0.9771015366074118,
+        "colorTop1": 0.986140403736065,
+        "edgeF1": 0.34335337064253046,
+        "gridEdges": 0.2990751058308448,
+        "gridExcess": 0.13526476433114606,
+        "insideEdges": 0.1638103414996987,
+        "isolated": 13.09912624284423,
+        "lightTop1": 1.0,
+        "mae": 53.54482387874632,
+        "probeContourF1": 0.11208040968758666,
+        "probeGearIoU": 0.21943832511758946,
+        "probePersonIoU": 0.47328715920331804,
+        "settingTop1": 0.9909611328713468,
+        "ssim8": 0.11414508979317592
+      },
+      "independent": {
+        "cells": 5097984,
+        "drawCoverage": 0.30108941102992853,
+        "drawNllWithFloor": 8.713879771423278,
+        "floatCoverage": 0.4688333662875372,
+        "floatNllRetained": 2.185334611382035,
+        "floatNllWithFloor": 7.524712019047474,
+        "medianDrawHit": 0.240835789206086,
+        "n": 3319,
+        "retained": 0.4688333662875372
+      },
+      "ownContext": {
+        "all": {
+          "drawCoverage": 0.2870740669252786,
+          "drawNllWithFloor": 8.855811626886503,
+          "floatNllRetained": 2.2930775936158785,
+          "floatNllWithFloor": 7.575072313040043,
+          "medianDrawHit": 0.23920749849352202,
+          "retained": 0.4688333662875372
+        },
+        "test_both": {
+          "drawCoverage": 0.31875271267361105,
+          "drawNllWithFloor": 8.464291256356583,
+          "floatNllRetained": 2.157074442425842,
+          "floatNllWithFloor": 7.208288034738519,
+          "medianDrawHit": 0.2719590928819444,
+          "retained": 0.49893753616898157
+        },
+        "test_color": {
+          "drawCoverage": 0.2797373291571755,
+          "drawNllWithFloor": 8.939621999180076,
+          "floatNllRetained": 2.3566351725819303,
+          "floatNllWithFloor": 7.615752444141919,
+          "medianDrawHit": 0.2339834851936218,
+          "retained": 0.4677356207289292
+        },
+        "test_combo": {
+          "drawCoverage": 0.3010739926938657,
+          "drawNllWithFloor": 8.666315597800011,
+          "floatNllRetained": 2.1598810185108905,
+          "floatNllWithFloor": 7.476026732529186,
+          "medianDrawHit": 0.2593462908709489,
+          "retained": 0.47246410228587965
+        },
+        "test_design": {
+          "drawCoverage": 0.2827199676890431,
+          "drawNllWithFloor": 8.915411577198197,
+          "floatNllRetained": 2.3258258020722438,
+          "floatNllWithFloor": 7.61766889308449,
+          "medianDrawHit": 0.23271544656635795,
+          "retained": 0.46608133198302365
+        }
+      },
+      "ownVsIndependent": 0.14193185546321985,
+      "teacher": {
+        "drawCoverage": 0.3147353934417996,
+        "drawNllWithFloor": 8.541914109562777,
+        "floatNllRetained": 2.050204363364764,
+        "floatNllWithFloor": 7.461355285836386,
+        "medianDrawHit": 0.2584452991613935,
+        "retained": 0.4688333662875372
+      },
+      "teacherToOwnLoss": 0.3138975173237079,
+      "uniquePromptTop1": 0.9704840613931524
+    },
+    "weak-bit9": {
+      "captions": 847,
+      "free": {
+        "actionTop1": 1.0,
+        "actorTop1": 0.8885206387466105,
+        "agreement": 0.3848588971640554,
+        "allTop1": 0.800241036456764,
+        "colorTop1": 0.8888219343175655,
+        "edgeF1": 0.3331173628098983,
+        "gridEdges": 0.3537327863536612,
+        "gridExcess": 0.24019859322947718,
+        "insideEdges": 0.11353419312418397,
+        "isolated": 7.162097017173847,
+        "lightTop1": 1.0,
+        "mae": 54.225044318172316,
+        "probeContourF1": 0.10826145325053443,
+        "probeGearIoU": 0.18991900531959574,
+        "probePersonIoU": 0.4639192382753204,
+        "settingTop1": 0.9990961132871347,
+        "ssim8": 0.11271929798021738
+      },
+      "independent": {
+        "cells": 5097984,
+        "drawCoverage": 0.2937814241865019,
+        "drawNllWithFloor": 8.784072237381018,
+        "floatCoverage": 0.47852896360600466,
+        "floatNllRetained": 2.226335072807435,
+        "floatNllWithFloor": 7.447536734041638,
+        "medianDrawHit": 0.24452724841819826,
+        "n": 3319,
+        "retained": 0.47852896360600466
+      },
+      "ownContext": {
+        "all": {
+          "drawCoverage": 0.2884920784372801,
+          "drawNllWithFloor": 8.836724565878296,
+          "floatNllRetained": 2.3238424711820462,
+          "floatNllWithFloor": 7.494034941876555,
+          "medianDrawHit": 0.24116945051220254,
+          "retained": 0.47852896360600466
+        },
+        "test_both": {
+          "drawCoverage": 0.3191596137152778,
+          "drawNllWithFloor": 8.453237924790368,
+          "floatNllRetained": 2.1818452902549796,
+          "floatNllWithFloor": 7.116930539245796,
+          "medianDrawHit": 0.27441406249999983,
+          "retained": 0.5093270760995371
+        },
+        "test_color": {
+          "drawCoverage": 0.2820567577828397,
+          "drawNllWithFloor": 8.913124158185049,
+          "floatNllRetained": 2.3799888746528675,
+          "floatNllWithFloor": 7.55173978968284,
+          "medianDrawHit": 0.23543386958997725,
+          "retained": 0.47539537063401666
+        },
+        "test_combo": {
+          "drawCoverage": 0.30265751591435197,
+          "drawNllWithFloor": 8.644593424408875,
+          "floatNllRetained": 2.21089581294862,
+          "floatNllWithFloor": 7.339470350794155,
+          "medianDrawHit": 0.26201149269386526,
+          "retained": 0.4885717321325229
+        },
+        "test_design": {
+          "drawCoverage": 0.2839780454282404,
+          "drawNllWithFloor": 8.897997803276594,
+          "floatNllRetained": 2.3535874166239794,
+          "floatNllWithFloor": 7.548664483661424,
+          "medianDrawHit": 0.23456096884645022,
+          "retained": 0.4744345582561733
+        }
+      },
+      "ownVsIndependent": 0.052652328497261536,
+      "teacher": {
+        "drawCoverage": 0.3096608384804658,
+        "drawNllWithFloor": 8.605416554765194,
+        "floatNllRetained": 2.0904249688710794,
+        "floatNllWithFloor": 7.382497353913472,
+        "medianDrawHit": 0.25289094669579165,
+        "retained": 0.47852896360600466
+      },
+      "teacherToOwnLoss": 0.23130801111309396,
+      "uniquePromptTop1": 0.7886658795749705
+    },
+    "weak-edge16": {
+      "captions": 847,
+      "free": {
+        "actionTop1": 0.9981922265742693,
+        "actorTop1": 0.9340162699608315,
+        "agreement": 0.38535576023777235,
+        "allTop1": 0.8345887315456463,
+        "colorTop1": 0.904489304007231,
+        "edgeF1": 0.3310137409243729,
+        "gridEdges": 0.33321159546447804,
+        "gridExcess": 0.2133050794769818,
+        "insideEdges": 0.11990651598749623,
+        "isolated": 6.119313046098222,
+        "lightTop1": 1.0,
+        "mae": 54.56026341327604,
+        "probeContourF1": 0.10900492790620699,
+        "probeGearIoU": 0.19443317632326876,
+        "probePersonIoU": 0.46500725367487555,
+        "settingTop1": 0.9936727930099427,
+        "ssim8": 0.11014134390481775
+      },
+      "independent": {
+        "cells": 5097984,
+        "drawCoverage": 0.2937814241865019,
+        "drawNllWithFloor": 8.784072237381018,
+        "floatCoverage": 0.47852896360600466,
+        "floatNllRetained": 2.226335072807435,
+        "floatNllWithFloor": 7.447536734041638,
+        "medianDrawHit": 0.24452724841819826,
+        "n": 3319,
+        "retained": 0.47852896360600466
+      },
+      "ownContext": {
+        "all": {
+          "drawCoverage": 0.27849832404338687,
+          "drawNllWithFloor": 8.935711763296458,
+          "floatNllRetained": 2.466578902480289,
+          "floatNllWithFloor": 7.5618627251532935,
+          "medianDrawHit": 0.240082746434669,
+          "retained": 0.47852896360600466
+        },
+        "test_both": {
+          "drawCoverage": 0.31032986111111116,
+          "drawNllWithFloor": 8.542499186794483,
+          "floatNllRetained": 2.3135820065559463,
+          "floatNllWithFloor": 7.183532246750037,
+          "medianDrawHit": 0.2729085286458335,
+          "retained": 0.5093270760995371
+        },
+        "test_color": {
+          "drawCoverage": 0.272138382687927,
+          "drawNllWithFloor": 9.012964301782752,
+          "floatNllRetained": 2.5162466961024,
+          "floatNllWithFloor": 7.6160371681073835,
+          "medianDrawHit": 0.2341406843204251,
+          "retained": 0.47539537063401666
+        },
+        "test_combo": {
+          "drawCoverage": 0.2952134874131943,
+          "drawNllWithFloor": 8.719253237539208,
+          "floatNllRetained": 2.344542945926047,
+          "floatNllWithFloor": 7.404246667773679,
+          "medianDrawHit": 0.260875560619213,
+          "retained": 0.4885717321325229
+        },
+        "test_design": {
+          "drawCoverage": 0.27321144386574103,
+          "drawNllWithFloor": 9.003947345452465,
+          "floatNllRetained": 2.5009265157804825,
+          "floatNllWithFloor": 7.618105251766216,
+          "medianDrawHit": 0.23355727961033948,
+          "retained": 0.4744345582561733
+        }
+      },
+      "ownVsIndependent": 0.1516395259154546,
+      "teacher": {
+        "drawCoverage": 0.331732308300693,
+        "drawNllWithFloor": 8.345976896835106,
+        "floatNllRetained": 1.8633704549067889,
+        "floatNllWithFloor": 7.273854832499133,
+        "medianDrawHit": 0.27102419309279896,
+        "retained": 0.47852896360600466
+      },
+      "teacherToOwnLoss": 0.5897348664613605,
+      "uniquePromptTop1": 0.846517119244392
+    },
+    "weak-edge9": {
+      "captions": 847,
+      "free": {
+        "actionTop1": 0.9981922265742693,
+        "actorTop1": 0.9460680927990358,
+        "agreement": 0.38493319123794817,
+        "allTop1": 0.8644169930702019,
+        "colorTop1": 0.9162398312744803,
+        "edgeF1": 0.3314082376294692,
+        "gridEdges": 0.337607557125013,
+        "gridExcess": 0.22000523628603036,
+        "insideEdges": 0.11760232083898262,
+        "isolated": 6.04067490207894,
+        "lightTop1": 1.0,
+        "mae": 54.56977112586728,
+        "probeContourF1": 0.10919650241904467,
+        "probeGearIoU": 0.19367431624259643,
+        "probePersonIoU": 0.4650846638908501,
+        "settingTop1": 0.9972883398614041,
+        "ssim8": 0.10936568429926002
+      },
+      "independent": {
+        "cells": 5097984,
+        "drawCoverage": 0.2937814241865019,
+        "drawNllWithFloor": 8.784072237381018,
+        "floatCoverage": 0.47852896360600466,
+        "floatNllRetained": 2.226335072807435,
+        "floatNllWithFloor": 7.447536734041638,
+        "medianDrawHit": 0.24452724841819826,
+        "n": 3319,
+        "retained": 0.47852896360600466
+      },
+      "ownContext": {
+        "all": {
+          "drawCoverage": 0.2797941303856585,
+          "drawNllWithFloor": 8.924484938307796,
+          "floatNllRetained": 2.4331284120568624,
+          "floatNllWithFloor": 7.546180942241669,
+          "medianDrawHit": 0.23956293311238308,
+          "retained": 0.47852896360600466
+        },
+        "test_both": {
+          "drawCoverage": 0.311550564236111,
+          "drawNllWithFloor": 8.531625837194877,
+          "floatNllRetained": 2.282010341817704,
+          "floatNllWithFloor": 7.1678025039426405,
+          "medianDrawHit": 0.27243833188657407,
+          "retained": 0.5093270760995371
+        },
+        "test_color": {
+          "drawCoverage": 0.2731646260440393,
+          "drawNllWithFloor": 9.00470843982127,
+          "floatNllRetained": 2.4900335344839175,
+          "floatNllWithFloor": 7.603887776011785,
+          "medianDrawHit": 0.23354748006833684,
+          "retained": 0.47539537063401666
+        },
+        "test_combo": {
+          "drawCoverage": 0.29641949688946784,
+          "drawNllWithFloor": 8.708521974659924,
+          "floatNllRetained": 2.3138927038272525,
+          "floatNllWithFloor": 7.389630750428089,
+          "medianDrawHit": 0.2603511103877313,
+          "retained": 0.4885717321325229
+        },
+        "test_design": {
+          "drawCoverage": 0.2745909891010809,
+          "drawNllWithFloor": 8.991960984815687,
+          "floatNllRetained": 2.4650986754423956,
+          "floatNllWithFloor": 7.601424509637279,
+          "medianDrawHit": 0.23305031105324095,
+          "retained": 0.4744345582561733
+        }
+      },
+      "ownVsIndependent": 0.1404127009267615,
+      "teacher": {
+        "drawCoverage": 0.32964324721301547,
+        "drawNllWithFloor": 8.375990474669756,
+        "floatNllRetained": 1.9039836449550875,
+        "floatNllWithFloor": 7.293287783672906,
+        "medianDrawHit": 0.2673191991187105,
+        "retained": 0.47852896360600466
+      },
+      "teacherToOwnLoss": 0.5484944636379959,
+      "uniquePromptTop1": 0.8642266824085005
+    }
+  },
+  "paired": {
+    "strong-edge16-minus-strong-bit9": {
+      "allTop1": {
+        "clusterBootstrap95": [
+          -0.007445498435346151,
+          0.0010925180862064938
+        ],
+        "groups": 48,
+        "groupsHigher": 3,
+        "groupsLower": 6,
+        "mean": -0.0027116601385959627
+      },
+      "edgeF1": {
+        "clusterBootstrap95": [
+          -0.0026770423387270643,
+          -0.001928090956764373
+        ],
+        "groups": 48,
+        "groupsHigher": 2,
+        "groupsLower": 46,
+        "mean": -0.002283648859854483
+      },
+      "gridExcess": {
+        "clusterBootstrap95": [
+          -0.013633354031675714,
+          -0.011146466699706535
+        ],
+        "groups": 48,
+        "groupsHigher": 0,
+        "groupsLower": 48,
+        "mean": -0.012299549687767303
+      },
+      "isolated": {
+        "clusterBootstrap95": [
+          -1.7389313925390895,
+          -0.7161485011705478
+        ],
+        "groups": 48,
+        "groupsHigher": 8,
+        "groupsLower": 40,
+        "mean": -1.1654112684543536
+      },
+      "mae": {
+        "clusterBootstrap95": [
+          0.06848977732630601,
+          0.14864472132866394
+        ],
+        "groups": 48,
+        "groupsHigher": 42,
+        "groupsLower": 6,
+        "mean": 0.1054984512832262
+      },
+      "ownNll": {
+        "clusterBootstrap95": [
+          0.060245428132559474,
+          0.07609730811714005
+        ],
+        "groups": 48,
+        "groupsHigher": 48,
+        "groupsLower": 0,
+        "mean": 0.0677409761141532
+      },
+      "probePersonIoU": {
+        "clusterBootstrap95": [
+          -0.0005039145966730022,
+          0.0010789408709561779
+        ],
+        "groups": 48,
+        "groupsHigher": 26,
+        "groupsLower": 22,
+        "mean": 0.00024871689124071785
+      },
+      "ssim8": {
+        "clusterBootstrap95": [
+          -0.001098582613086411,
+          -0.00020761268902683868
+        ],
+        "groups": 48,
+        "groupsHigher": 21,
+        "groupsLower": 27,
+        "mean": -0.000653316445470582
+      },
+      "teacherNll": {
+        "clusterBootstrap95": [
+          -0.11960273066778539,
+          -0.10722261758611025
+        ],
+        "groups": 48,
+        "groupsHigher": 0,
+        "groupsLower": 48,
+        "mean": -0.11312530713032845
+      }
+    },
+    "strong-edge16-minus-strong-edge9": {
+      "allTop1": {
+        "clusterBootstrap95": [
+          -0.03941913505859861,
+          0.004717055345120344
+        ],
+        "groups": 48,
+        "groupsHigher": 3,
+        "groupsLower": 6,
+        "mean": -0.012654413980114493
+      },
+      "edgeF1": {
+        "clusterBootstrap95": [
+          -0.00047994617900618485,
+          -2.1612062237929365e-05
+        ],
+        "groups": 48,
+        "groupsHigher": 17,
+        "groupsLower": 31,
+        "mean": -0.0002683515671008404
+      },
+      "gridExcess": {
+        "clusterBootstrap95": [
+          -0.0017285506425025372,
+          -0.0006644967175433887
+        ],
+        "groups": 48,
+        "groupsHigher": 12,
+        "groupsLower": 36,
+        "mean": -0.001166870108007413
+      },
+      "isolated": {
+        "clusterBootstrap95": [
+          -0.8069342870288185,
+          -0.07938427403658996
+        ],
+        "groups": 48,
+        "groupsHigher": 21,
+        "groupsLower": 27,
+        "mean": -0.4040373606507984
+      },
+      "mae": {
+        "clusterBootstrap95": [
+          -0.07024969945108364,
+          -0.0011976522524113715
+        ],
+        "groups": 48,
+        "groupsHigher": 23,
+        "groupsLower": 25,
+        "mean": -0.03592787854963847
+      },
+      "ownNll": {
+        "clusterBootstrap95": [
+          -0.008175093773909532,
+          -0.0032493083777493624
+        ],
+        "groups": 48,
+        "groupsHigher": 12,
+        "groupsLower": 36,
+        "mean": -0.005652677953612994
+      },
+      "probePersonIoU": {
+        "clusterBootstrap95": [
+          -0.00034601007386338026,
+          0.000978900677725978
+        ],
+        "groups": 48,
+        "groupsHigher": 31,
+        "groupsLower": 17,
+        "mean": 0.00029901533847168907
+      },
+      "ssim8": {
+        "clusterBootstrap95": [
+          -0.00024604061907743325,
+          0.0005846831631601926
+        ],
+        "groups": 48,
+        "groupsHigher": 23,
+        "groupsLower": 25,
+        "mean": 0.00014287772561786402
+      },
+      "teacherNll": {
+        "clusterBootstrap95": [
+          -0.013424183759215518,
+          -0.010144331245324802
+        ],
+        "groups": 48,
+        "groupsHigher": 1,
+        "groupsLower": 47,
+        "mean": -0.011802437830361775
+      }
+    },
+    "strong-edge9-minus-strong-bit9": {
+      "allTop1": {
+        "clusterBootstrap95": [
+          -0.007790378124699491,
+          0.03734236337691697
+        ],
+        "groups": 48,
+        "groupsHigher": 6,
+        "groupsLower": 7,
+        "mean": 0.009942753841518529
+      },
+      "edgeF1": {
+        "clusterBootstrap95": [
+          -0.002491400071468915,
+          -0.0016007254482129332
+        ],
+        "groups": 48,
+        "groupsHigher": 2,
+        "groupsLower": 46,
+        "mean": -0.002015297292753642
+      },
+      "gridExcess": {
+        "clusterBootstrap95": [
+          -0.01261752213730671,
+          -0.009789033105852198
+        ],
+        "groups": 48,
+        "groupsHigher": 0,
+        "groupsLower": 48,
+        "mean": -0.01113267957975989
+      },
+      "isolated": {
+        "clusterBootstrap95": [
+          -1.1170114436619718,
+          -0.4365813735189411
+        ],
+        "groups": 48,
+        "groupsHigher": 12,
+        "groupsLower": 34,
+        "mean": -0.7613739078035553
+      },
+      "mae": {
+        "clusterBootstrap95": [
+          0.10190119003630893,
+          0.1864967372865079
+        ],
+        "groups": 48,
+        "groupsHigher": 41,
+        "groupsLower": 7,
+        "mean": 0.14142632983286466
+      },
+      "ownNll": {
+        "clusterBootstrap95": [
+          0.0659032029552931,
+          0.08125149716797428
+        ],
+        "groups": 48,
+        "groupsHigher": 48,
+        "groupsLower": 0,
+        "mean": 0.07339365406776618
+      },
+      "probePersonIoU": {
+        "clusterBootstrap95": [
+          -0.0006814242043946377,
+          0.0006064473764663315
+        ],
+        "groups": 48,
+        "groupsHigher": 20,
+        "groupsLower": 28,
+        "mean": -5.0298447230971175e-05
+      },
+      "ssim8": {
+        "clusterBootstrap95": [
+          -0.0014566176390024108,
+          -0.0001870325101783669
+        ],
+        "groups": 48,
+        "groupsHigher": 17,
+        "groupsLower": 31,
+        "mean": -0.000796194171088446
+      },
+      "teacherNll": {
+        "clusterBootstrap95": [
+          -0.10682810984702941,
+          -0.09619280703982203
+        ],
+        "groups": 48,
+        "groupsHigher": 0,
+        "groupsLower": 48,
+        "mean": -0.10132286929996669
+      }
+    },
+    "weak-edge16-minus-weak-bit9": {
+      "allTop1": {
+        "clusterBootstrap95": [
+          -0.03258959383261059,
+          0.08780526102636217
+        ],
+        "groups": 48,
+        "groupsHigher": 32,
+        "groupsLower": 11,
+        "mean": 0.03434769508888219
+      },
+      "edgeF1": {
+        "clusterBootstrap95": [
+          -0.0028528133951451137,
+          -0.0013835160814345366
+        ],
+        "groups": 48,
+        "groupsHigher": 5,
+        "groupsLower": 43,
+        "mean": -0.0021036218855254142
+      },
+      "gridExcess": {
+        "clusterBootstrap95": [
+          -0.02875696058926246,
+          -0.02519775097476335
+        ],
+        "groups": 48,
+        "groupsHigher": 0,
+        "groupsLower": 48,
+        "mean": -0.026893513752495372
+      },
+      "isolated": {
+        "clusterBootstrap95": [
+          -1.5017691160624136,
+          -0.598033422020494
+        ],
+        "groups": 48,
+        "groupsHigher": 7,
+        "groupsLower": 41,
+        "mean": -1.0427839710756253
+      },
+      "mae": {
+        "clusterBootstrap95": [
+          0.30452115301382904,
+          0.3686768352614571
+        ],
+        "groups": 48,
+        "groupsHigher": 48,
+        "groupsLower": 0,
+        "mean": 0.33521909510373776
+      },
+      "ownNll": {
+        "clusterBootstrap95": [
+          0.08878886507242498,
+          0.11124833126131921
+        ],
+        "groups": 48,
+        "groupsHigher": 48,
+        "groupsLower": 0,
+        "mean": 0.09898719741819302
+      },
+      "probePersonIoU": {
+        "clusterBootstrap95": [
+          0.0002725743286069335,
+          0.0019475294577126871
+        ],
+        "groups": 48,
+        "groupsHigher": 30,
+        "groupsLower": 18,
+        "mean": 0.0010880153995551853
+      },
+      "ssim8": {
+        "clusterBootstrap95": [
+          -0.0031049220084738297,
+          -0.0020630131969881773
+        ],
+        "groups": 48,
+        "groupsHigher": 2,
+        "groupsLower": 46,
+        "mean": -0.002577954075399644
+      },
+      "teacherNll": {
+        "clusterBootstrap95": [
+          -0.27220951698516266,
+          -0.24695452023741377
+        ],
+        "groups": 48,
+        "groupsHigher": 0,
+        "groupsLower": 48,
+        "mean": -0.2594396579300736
+      }
+    },
+    "weak-edge16-minus-weak-edge9": {
+      "allTop1": {
+        "clusterBootstrap95": [
+          -0.0715071079886536,
+          0.015121694685419244
+        ],
+        "groups": 48,
+        "groupsHigher": 8,
+        "groupsLower": 21,
+        "mean": -0.029828261524555588
+      },
+      "edgeF1": {
+        "clusterBootstrap95": [
+          -0.0007133187523007232,
+          -4.578846254782262e-05
+        ],
+        "groups": 48,
+        "groupsHigher": 14,
+        "groupsLower": 34,
+        "mean": -0.0003944967050963004
+      },
+      "gridExcess": {
+        "clusterBootstrap95": [
+          -0.007059953996901658,
+          -0.006302859028766755
+        ],
+        "groups": 48,
+        "groupsHigher": 0,
+        "groupsLower": 48,
+        "mean": -0.006700156809048554
+      },
+      "isolated": {
+        "clusterBootstrap95": [
+          -0.08941794618481261,
+          0.24017596095101376
+        ],
+        "groups": 48,
+        "groupsHigher": 27,
+        "groupsLower": 20,
+        "mean": 0.07863814401928292
+      },
+      "mae": {
+        "clusterBootstrap95": [
+          -0.032743058268392446,
+          0.013259361621232351
+        ],
+        "groups": 48,
+        "groupsHigher": 19,
+        "groupsLower": 29,
+        "mean": -0.009507712591225587
+      },
+      "ownNll": {
+        "clusterBootstrap95": [
+          0.008462083981065745,
+          0.01381710379537421
+        ],
+        "groups": 48,
+        "groupsHigher": 43,
+        "groupsLower": 5,
+        "mean": 0.011226824988693897
+      },
+      "probePersonIoU": {
+        "clusterBootstrap95": [
+          -0.0008824325058322802,
+          0.0008322276697293466
+        ],
+        "groups": 48,
+        "groupsHigher": 29,
+        "groupsLower": 19,
+        "mean": -7.74102159746035e-05
+      },
+      "ssim8": {
+        "clusterBootstrap95": [
+          0.0004736914807184292,
+          0.0010938624416212644
+        ],
+        "groups": 48,
+        "groupsHigher": 41,
+        "groupsLower": 7,
+        "mean": 0.000775659605557705
+      },
+      "teacherNll": {
+        "clusterBootstrap95": [
+          -0.031723230760086034,
+          -0.028138820927640945
+        ],
+        "groups": 48,
+        "groupsHigher": 0,
+        "groupsLower": 48,
+        "mean": -0.030013577834670842
+      }
+    },
+    "weak-edge9-minus-weak-bit9": {
+      "allTop1": {
+        "clusterBootstrap95": [
+          0.0169132312464706,
+          0.10808781181695173
+        ],
+        "groups": 48,
+        "groupsHigher": 31,
+        "groupsLower": 10,
+        "mean": 0.06417595661343778
+      },
+      "edgeF1": {
+        "clusterBootstrap95": [
+          -0.002456804926395901,
+          -0.0009760436379704469
+        ],
+        "groups": 48,
+        "groupsHigher": 8,
+        "groupsLower": 40,
+        "mean": -0.0017091251804291138
+      },
+      "gridExcess": {
+        "clusterBootstrap95": [
+          -0.022017310462575473,
+          -0.01854623019785164
+        ],
+        "groups": 48,
+        "groupsHigher": 0,
+        "groupsLower": 48,
+        "mean": -0.020193356943446816
+      },
+      "isolated": {
+        "clusterBootstrap95": [
+          -1.5650014881624779,
+          -0.6790221266372161
+        ],
+        "groups": 48,
+        "groupsHigher": 7,
+        "groupsLower": 40,
+        "mean": -1.1214221150949082
+      },
+      "mae": {
+        "clusterBootstrap95": [
+          0.30754655783538487,
+          0.3897005862468105
+        ],
+        "groups": 48,
+        "groupsHigher": 48,
+        "groupsLower": 0,
+        "mean": 0.3447268076949634
+      },
+      "ownNll": {
+        "clusterBootstrap95": [
+          0.07845702663220583,
+          0.09916378241904636
+        ],
+        "groups": 48,
+        "groupsHigher": 48,
+        "groupsLower": 0,
+        "mean": 0.08776037242949913
+      },
+      "probePersonIoU": {
+        "clusterBootstrap95": [
+          1.075229859397059e-05,
+          0.0022639614861313965
+        ],
+        "groups": 48,
+        "groupsHigher": 29,
+        "groupsLower": 19,
+        "mean": 0.001165425615529789
+      },
+      "ssim8": {
+        "clusterBootstrap95": [
+          -0.003984269881090199,
+          -0.0027627723458379435
+        ],
+        "groups": 48,
+        "groupsHigher": 1,
+        "groupsLower": 47,
+        "mean": -0.0033536136809573496
+      },
+      "teacherNll": {
+        "clusterBootstrap95": [
+          -0.24111913100128304,
+          -0.21826533923705704
+        ],
+        "groups": 48,
+        "groupsHigher": 0,
+        "groupsLower": 48,
+        "mean": -0.22942608009540277
+      }
+    }
+  },
+  "probe": "344aaefc0d350aea9fd7344d7ba2dae2c7343207cbf87cbc27c441461ab70649"
+}

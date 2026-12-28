@@ -1,0 +1,167 @@
+{
+  "constant": [
+    2,
+    0
+  ],
+  "folds": 4,
+  "weight": 100.0,
+  "penalty": 0.005,
+  "bestCost": 0.5410262406511497,
+  "baselineCost": 0.7100339690211773,
+  "tune": [
+    {
+      "reg": 0.1,
+      "penalty": 0.0,
+      "cost": 0.5488827564728321
+    },
+    {
+      "reg": 1.0,
+      "penalty": 0.0,
+      "cost": 0.5464189433450509
+    },
+    {
+      "reg": 10.0,
+      "penalty": 0.0,
+      "cost": 0.5488290495364297
+    },
+    {
+      "reg": 100.0,
+      "penalty": 0.0,
+      "cost": 0.5412439972443476
+    },
+    {
+      "reg": 0.1,
+      "penalty": 0.001,
+      "cost": 0.5464186475684079
+    },
+    {
+      "reg": 1.0,
+      "penalty": 0.001,
+      "cost": 0.551308998844
+    },
+    {
+      "reg": 10.0,
+      "penalty": 0.001,
+      "cost": 0.5509267354203823
+    },
+    {
+      "reg": 100.0,
+      "penalty": 0.001,
+      "cost": 0.5453612449853736
+    },
+    {
+      "reg": 0.1,
+      "penalty": 0.0025,
+      "cost": 0.552078146097735
+    },
+    {
+      "reg": 1.0,
+      "penalty": 0.0025,
+      "cost": 0.545935386050114
+    },
+    {
+      "reg": 10.0,
+      "penalty": 0.0025,
+      "cost": 0.5507228315461554
+    },
+    {
+      "reg": 100.0,
+      "penalty": 0.0025,
+      "cost": 0.5445082352177153
+    },
+    {
+      "reg": 0.1,
+      "penalty": 0.005,
+      "cost": 0.5580585184982009
+    },
+    {
+      "reg": 1.0,
+      "penalty": 0.005,
+      "cost": 0.5534930167688823
+    },
+    {
+      "reg": 10.0,
+      "penalty": 0.005,
+      "cost": 0.5495972373030907
+    },
+    {
+      "reg": 100.0,
+      "penalty": 0.005,
+      "cost": 0.5410262406511497
+    },
+    {
+      "reg": 0.1,
+      "penalty": 0.01,
+      "cost": 0.5637837890525815
+    },
+    {
+      "reg": 1.0,
+      "penalty": 0.01,
+      "cost": 0.557012947556331
+    },
+    {
+      "reg": 10.0,
+      "penalty": 0.01,
+      "cost": 0.5622928841637548
+    },
+    {
+      "reg": 100.0,
+      "penalty": 0.01,
+      "cost": 0.5506094913214933
+    }
+  ],
+  "training": [
+    "avocado",
+    "banana",
+    "birthday-cake",
+    "bread",
+    "broccoli",
+    "burrito",
+    "cherries",
+    "chocolate-bar",
+    "cookie",
+    "croissant",
+    "doughnut",
+    "fish",
+    "grapes",
+    "hamburger",
+    "hot-dog",
+    "ice-cream",
+    "ice-pop",
+    "kiwi-fruit",
+    "lemon",
+    "mango",
+    "meat-on-bone",
+    "mushroom",
+    "peach",
+    "pear",
+    "pineapple",
+    "plum-fruit",
+    "red-apple",
+    "sandwich",
+    "sushi",
+    "taco",
+    "tangerine",
+    "tomato"
+  ],
+  "held": {
+    "berries": [
+      "blackberry",
+      "raspberry",
+      "strawberry",
+      "blueberries"
+    ],
+    "long vegetables": [
+      "carrot",
+      "cucumber",
+      "hot-pepper",
+      "ear-of-corn"
+    ],
+    "wedges": [
+      "pizza",
+      "watermelon",
+      "cheese-wedge"
+    ]
+  },
+  "objectDigest": "bab64232a6d417b218f9eccf1d3c5dbfd1185945bba15dbcf63c0343d94548b4"
+}

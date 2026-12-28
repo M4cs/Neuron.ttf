@@ -1,0 +1,45 @@
+{
+ "seed": "varlingua-v1-20261228",
+ "sources": {
+  "strict": "ba1d9101a6753af475ea219b8e8f23eedf4a728df25f5ed624b2a82da2fcdb85",
+  "blocklist": "bec81d8a7bf4b65912a3c2d10c20102c5b0e9c579945836887adf8667e12e747",
+  "wordnet": "cbda5ea6eef7f36a97a43d4a75f85e07fccbb4f23657d27b4ccbc93e2646ab59",
+  "snapshot": "ddbcdd0039c17f61e8e1f5730dac8f152eca8ba2877b4a11e19da7ddf5af25a3"
+ },
+ "hashes": {
+  "base.jsonl": "31bb7ff676dbddf8f544ac3c5f4e768d16adad5dd95319aeb5d8b86ef196564f",
+  "clean.jsonl": "cd96e2043eca1e8f034d35acb30bb3857d7e0aa8e5fa9d69c2e4d03992a763b3",
+  "augmented.jsonl": "d6b5bf6034ac78390b4474a7e7aca3b95bb505984235ed18e528fc127d1bb48a",
+  "proposals.jsonl": "e4695920b8d5eb99fbaf4ec950b885e31c4beb081e6f270d27a59f3409f50754",
+  "tests.jsonl": "caecdbb5a7e971f2659f61ac62dfa0111f14cbcf70555789a8bbea920640ec5c"
+ },
+ "classes": 859,
+ "counts": {
+  "train": 1845,
+  "root": 285,
+  "inflection": 183
+ },
+ "excludedReserved": [
+  "cacti",
+  "chopsticks",
+  "emerald",
+  "flowers",
+  "lighthouse",
+  "sapphire"
+ ],
+ "trainingAugmentations": 11693,
+ "protected": 694,
+ "competing": 205,
+ "proposalCount": 11040,
+ "testSizes": {
+  "root": 285,
+  "inflection": 183,
+  "one_edit": 1800,
+  "two_edit": 700,
+  "real_neighbor": 694,
+  "real_far": 1000,
+  "random": 1000,
+  "pronounceable": 1000,
+  "ambiguous": 205
+ }
+}

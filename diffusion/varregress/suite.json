@@ -1,0 +1,156 @@
+{
+  "fields": [
+    "caption",
+    "actor",
+    "verb",
+    "prop",
+    "place"
+  ],
+  "analogs": [
+    [
+      "a pelican riding a bicycle in a rainbow valley",
+      "pelican",
+      "riding",
+      "bicycle",
+      "rainbow valley"
+    ],
+    [
+      "a fox riding a bicycle in a rainbow valley",
+      "fox",
+      "riding",
+      "bicycle",
+      "rainbow valley"
+    ],
+    [
+      "a penguin riding a bicycle in a forest",
+      "penguin",
+      "riding",
+      "bicycle",
+      "forest"
+    ],
+    [
+      "an elephant riding a bicycle in a desert",
+      "elephant",
+      "riding",
+      "bicycle",
+      "desert"
+    ],
+    [
+      "a pelican driving a car in the city",
+      "pelican",
+      "driving",
+      "car",
+      "city"
+    ],
+    [
+      "a blue toad driving a car in the city",
+      "toad",
+      "driving",
+      "car",
+      "city"
+    ],
+    [
+      "a robot riding a motorcycle in the mountains",
+      "robot",
+      "riding",
+      "motorcycle",
+      "mountains"
+    ],
+    [
+      "a rabbit riding a motorcycle in a rainbow valley",
+      "rabbit",
+      "riding",
+      "motorcycle",
+      "rainbow valley"
+    ],
+    [
+      "a cat playing a guitar at the beach",
+      "cat",
+      "playing",
+      "guitar",
+      "beach"
+    ],
+    [
+      "a tiger playing the piano by a lake",
+      "tiger",
+      "playing",
+      "piano",
+      "lake"
+    ],
+    [
+      "a dog chasing a cat in a park",
+      "dog",
+      "chasing",
+      "cat",
+      "park"
+    ],
+    [
+      "a cow jumping over the moon in space",
+      "cow",
+      "jumping over",
+      "moon",
+      "space"
+    ]
+  ],
+  "matrix": {
+    "actors": [
+      "pelican",
+      "penguin",
+      "elephant",
+      "tiger",
+      "giraffe",
+      "owl",
+      "dog",
+      "cat",
+      "fox",
+      "rabbit",
+      "toad",
+      "robot"
+    ],
+    "verbs": [
+      [
+        "riding a bicycle",
+        "riding",
+        "bicycle"
+      ],
+      [
+        "riding a motorcycle",
+        "riding",
+        "motorcycle"
+      ],
+      [
+        "driving a car",
+        "driving",
+        "car"
+      ]
+    ],
+    "places": [
+      [
+        "in a rainbow valley",
+        "rainbow valley"
+      ],
+      [
+        "in the city",
+        "city"
+      ]
+    ]
+  },
+  "controls": [
+    "a pelican",
+    "a bicycle",
+    "a pelican riding a bicycle",
+    "a pelican in a rainbow valley",
+    "a pelican and a bicycle in a rainbow valley",
+    "a pelican riding a motorcycle in a rainbow valley",
+    "a pelican riding a bicycle in the city",
+    "a pelican riding a bicycle in the mountains"
+  ],
+  "seeds": [
+    0,
+    1,
+    7,
+    15,
+    31,
+    107
+  ]
+}

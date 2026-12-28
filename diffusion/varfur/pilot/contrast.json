@@ -1,0 +1,578 @@
+[
+  {
+    "action": "running",
+    "gesture": 0,
+    "color": "red",
+    "design": "fox",
+    "old": {
+      "farKnee": [
+        41,
+        45
+      ],
+      "farFoot": [
+        34,
+        55
+      ],
+      "nearKnee": [
+        63,
+        42
+      ],
+      "nearFoot": [
+        73,
+        36
+      ],
+      "face": [
+        40,
+        19
+      ],
+      "neck": [
+        40,
+        28
+      ],
+      "hip": [
+        51,
+        37
+      ],
+      "farShoulder": [
+        37,
+        30
+      ],
+      "nearShoulder": [
+        47,
+        30
+      ],
+      "farElbow": [
+        57,
+        34
+      ],
+      "farGrip": [
+        68,
+        25
+      ],
+      "nearElbow": [
+        37,
+        39
+      ],
+      "nearGrip": [
+        27,
+        30
+      ]
+    },
+    "fur": {
+      "farKnee": [
+        56,
+        41
+      ],
+      "farFoot": [
+        68,
+        50
+      ],
+      "nearKnee": [
+        58,
+        38
+      ],
+      "nearFoot": [
+        79,
+        40
+      ],
+      "face": [
+        26,
+        26
+      ],
+      "neck": [
+        26,
+        35
+      ],
+      "hip": [
+        59,
+        32
+      ],
+      "farShoulder": [
+        33,
+        34
+      ],
+      "nearShoulder": [
+        36,
+        36
+      ],
+      "farElbow": [
+        29,
+        40
+      ],
+      "farGrip": [
+        22,
+        47
+      ],
+      "nearElbow": [
+        25,
+        38
+      ],
+      "nearGrip": [
+        12,
+        36
+      ],
+      "farHock": [
+        69,
+        42
+      ],
+      "nearHock": [
+        74,
+        37
+      ]
+    }
+  },
+  {
+    "action": "surfing",
+    "gesture": 4,
+    "color": "red",
+    "design": "fox",
+    "old": {
+      "farFoot": [
+        32,
+        50
+      ],
+      "farContact": [
+        32,
+        53
+      ],
+      "farKnee": [
+        37,
+        43
+      ],
+      "nearFoot": [
+        64,
+        50
+      ],
+      "nearContact": [
+        64,
+        53
+      ],
+      "nearKnee": [
+        62,
+        43
+      ],
+      "deckNose": [
+        11,
+        51
+      ],
+      "deckTail": [
+        85,
+        51
+      ],
+      "face": [
+        42,
+        25
+      ],
+      "neck": [
+        42,
+        34
+      ],
+      "hip": [
+        54,
+        42
+      ],
+      "farShoulder": [
+        39,
+        36
+      ],
+      "nearShoulder": [
+        49,
+        36
+      ],
+      "farElbow": [
+        27,
+        38
+      ],
+      "farGrip": [
+        16,
+        44
+      ],
+      "nearElbow": [
+        59,
+        33
+      ],
+      "nearGrip": [
+        67,
+        26
+      ]
+    },
+    "fur": {
+      "farFoot": [
+        32,
+        50
+      ],
+      "farContact": [
+        32,
+        53
+      ],
+      "farKnee": [
+        37,
+        43
+      ],
+      "nearFoot": [
+        64,
+        50
+      ],
+      "nearContact": [
+        64,
+        53
+      ],
+      "nearKnee": [
+        62,
+        43
+      ],
+      "deckNose": [
+        11,
+        51
+      ],
+      "deckTail": [
+        85,
+        51
+      ],
+      "face": [
+        42,
+        26
+      ],
+      "neck": [
+        42,
+        35
+      ],
+      "hip": [
+        54,
+        42
+      ],
+      "farShoulder": [
+        40,
+        37
+      ],
+      "nearShoulder": [
+        48,
+        36
+      ],
+      "farElbow": [
+        28,
+        38
+      ],
+      "farGrip": [
+        18,
+        43
+      ],
+      "nearElbow": [
+        58,
+        33
+      ],
+      "nearGrip": [
+        65,
+        27
+      ]
+    }
+  },
+  {
+    "action": "cycling",
+    "gesture": 4,
+    "color": "red",
+    "design": "fox",
+    "old": {
+      "frontAxle": [
+        23,
+        46
+      ],
+      "rearAxle": [
+        70,
+        46
+      ],
+      "saddle": [
+        55,
+        34
+      ],
+      "crank": [
+        49,
+        48
+      ],
+      "frontContact": [
+        23,
+        59
+      ],
+      "rearContact": [
+        70,
+        59
+      ],
+      "farPedal": [
+        52,
+        48
+      ],
+      "farFoot": [
+        53,
+        45
+      ],
+      "farKnee": [
+        46,
+        35
+      ],
+      "nearPedal": [
+        46,
+        48
+      ],
+      "nearFoot": [
+        47,
+        45
+      ],
+      "nearKnee": [
+        42,
+        35
+      ],
+      "face": [
+        44,
+        18
+      ],
+      "neck": [
+        44,
+        27
+      ],
+      "hip": [
+        55,
+        31
+      ],
+      "farShoulder": [
+        41,
+        29
+      ],
+      "nearShoulder": [
+        51,
+        29
+      ],
+      "farElbow": [
+        35,
+        32
+      ],
+      "farGrip": [
+        24,
+        28
+      ],
+      "nearElbow": [
+        43,
+        33
+      ],
+      "nearGrip": [
+        32,
+        29
+      ]
+    },
+    "fur": {
+      "frontAxle": [
+        23,
+        46
+      ],
+      "rearAxle": [
+        70,
+        46
+      ],
+      "saddle": [
+        55,
+        34
+      ],
+      "crank": [
+        49,
+        48
+      ],
+      "frontContact": [
+        23,
+        59
+      ],
+      "rearContact": [
+        70,
+        59
+      ],
+      "farPedal": [
+        52,
+        48
+      ],
+      "farFoot": [
+        53,
+        45
+      ],
+      "farKnee": [
+        46,
+        35
+      ],
+      "nearPedal": [
+        46,
+        48
+      ],
+      "nearFoot": [
+        47,
+        45
+      ],
+      "nearKnee": [
+        42,
+        35
+      ],
+      "face": [
+        44,
+        18
+      ],
+      "neck": [
+        44,
+        27
+      ],
+      "hip": [
+        55,
+        31
+      ],
+      "farShoulder": [
+        42,
+        29
+      ],
+      "nearShoulder": [
+        50,
+        28
+      ],
+      "farElbow": [
+        35,
+        32
+      ],
+      "farGrip": [
+        24,
+        28
+      ],
+      "nearElbow": [
+        43,
+        33
+      ],
+      "nearGrip": [
+        32,
+        29
+      ]
+    }
+  },
+  {
+    "action": "sleeping",
+    "gesture": 4,
+    "color": "red",
+    "design": "fox",
+    "old": {
+      "farKnee": [
+        63,
+        41
+      ],
+      "farFoot": [
+        81,
+        44
+      ],
+      "nearKnee": [
+        60,
+        46
+      ],
+      "nearFoot": [
+        82,
+        49
+      ],
+      "pillow": [
+        25,
+        42
+      ],
+      "mattress": [
+        48,
+        55
+      ],
+      "face": [
+        25,
+        36
+      ],
+      "neck": [
+        25,
+        45
+      ],
+      "hip": [
+        53,
+        44
+      ],
+      "farShoulder": [
+        27,
+        43
+      ],
+      "nearShoulder": [
+        31,
+        47
+      ],
+      "farElbow": [
+        19,
+        46
+      ],
+      "farGrip": [
+        11,
+        42
+      ],
+      "nearElbow": [
+        43,
+        48
+      ],
+      "nearGrip": [
+        34,
+        50
+      ]
+    },
+    "fur": {
+      "farKnee": [
+        44,
+        44
+      ],
+      "farFoot": [
+        40,
+        47
+      ],
+      "nearKnee": [
+        49,
+        43
+      ],
+      "nearFoot": [
+        45,
+        48
+      ],
+      "pillow": [
+        25,
+        42
+      ],
+      "mattress": [
+        48,
+        55
+      ],
+      "face": [
+        26,
+        36
+      ],
+      "neck": [
+        26,
+        45
+      ],
+      "hip": [
+        54,
+        39
+      ],
+      "farShoulder": [
+        35,
+        40
+      ],
+      "nearShoulder": [
+        36,
+        43
+      ],
+      "farElbow": [
+        25,
+        44
+      ],
+      "farGrip": [
+        21,
+        46
+      ],
+      "nearElbow": [
+        34,
+        48
+      ],
+      "nearGrip": [
+        27,
+        47
+      ]
+    }
+  }
+]

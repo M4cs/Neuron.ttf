@@ -1,0 +1,10 @@
+# Factorized scene study
+
+This is a second study after the small fixed-art pilot. The art and original family split were frozen separately by designstudy. All numbers here are internal experiments. No external rater has judged these samples.
+
+* Use the 96 by 64 design study. Never consume test artwork in training, dictionaries, calibration or candidate ranking.
+* Exclude the official actor/action/setting triples and all families marked test before training. In the strict experiment also remove every purple flying fox from **all** model fitting, including VQ fitting. The corpus explicitly contains such examples so its original split would make a zero-shot attribute claim misleading.
+* Keep a separate transfer stress set dropping all readings by robots, guitar playing by foxes, and flights by toads. Label these results separately. Do not call a held-out actor/action/place a new verb.
+* Register the training characters with a translation from training hip labels, normalize orientation and use segmentation to supervise learned fields. At generation the model sees only prompt categories and independent random numbers. No source picture, test anchor, segmentation mask, foreground color sketch or patch string is permitted. A VQ index is required for all rendered cells. No skip.
+* Evaluate reconstruction, held-out prediction, prompt-only generation and compiled readback separately. Compare against an unconditional categorical mode, and independent draws conditioned on the same learned fields. Keep one evaluation with same camera orientation and framing. For the robot fishing prompt use the ten published seeds 0 to 9 without choosing replacements. Examine actor, support and rod continuity in addition to aggregate pixel scores.
+* Pilot comparison uses the 12 original text classes with seeds 0 through 9, identical coarse scene assignments and training split between the three resolutions. The 4x4 label, 2x2 label and direct pixel learn different categorical priors. Compare the final same-grid likelihoods with and without neighbors. Never compare categorical NLLs directly across alphabets.

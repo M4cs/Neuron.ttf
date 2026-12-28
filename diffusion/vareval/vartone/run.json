@@ -1,0 +1,6449 @@
+{
+  "panel": "1fd043cbca2bf7ad537254b6b60c57be4ef4240e0f53bcbd3f18d5f89baaeb8a",
+  "directory": "vartone",
+  "sourceHashes": {
+    "prior.json": "f9f2e35a4d2cc156c8d40431615466826ba2dd883b86e9ce688429fc1432e66e",
+    "sampler.json": "885cf60798a5923521d3c3b273fbbeb3ec6d653ccdfe00dd88e2189ff1994418",
+    "actors.u16": "c79a5103b3a4b8845ae6e35c9340915adcce750e6790e48f890ea3d99d404794",
+    "worlds.u16": "fe76d77c081147172de55c5750efa325a1d5057da7a866aacd7d0dee8709e55e",
+    "fusion.u16": "f3360be936f081865b3aceeabaf5ec789659a2e7f7d2effa3fcd1b2ed142efb3",
+    "transition.u16": "2852358ec8fc2eac51a3cffd442bed519daf9a57ebb4bd253af3cc9fda936f6f",
+    "decoder.u8": "2f9c163e1748f68f93e44e344c95d7cdf4a0c6142aa3a4f990a896f2519419c2",
+    "factors.npz": "daf4e916d5257f5d35260ef0c3c3f61ad1104024221020342eb61c50c1d233ed",
+    "route.u16": "bf05920de1c9aca5fb4ceafb56378d5c68b944531b755c2de69769122f1c32fc",
+    "codec.json": "41ba9e75031d782b99638c8be63357bf2003874096bdeed312796acf2a9a7e10",
+    "export-check.json": "5c9439e07c76e9e155a63960d35d42851b3fa7511e0a4e491d039e3dbf121e41",
+    "sourcePlan": "e938a37347ac2f13e276f1ed7be0b35179726d36477a5207fc474bc7d1a613aa",
+    "ttf": "50085449e15f8361033a758b820548bff6ee98ac774f2f5ee5992d8c427dc36b",
+    "ttfMeta": "f9af60b368c95c8a8d341a10286c6542bd7d12295b3ef2fd7c2f620ee5606046"
+  },
+  "render": "numerical and native TTF verified",
+  "nativeFrames": 80,
+  "steps": 8,
+  "codes": 12288,
+  "conditions": 12480,
+  "slots": 10,
+  "worlds": 3,
+  "poseControls": "Direct routing uses the first character. The remaining 3072 characters select update times and draws.",
+  "alpha": "mixed centroids and foreground field",
+  "prompts": {
+    "robot": {
+      "meaning": {
+        "action": "riding",
+        "actor": "robot",
+        "color": "silver",
+        "light": "sunset",
+        "setting": "mountains",
+        "view": "profile"
+      },
+      "controls": [
+        {
+          "actorRow": 580,
+          "worldRow": 360,
+          "actor": {
+            "actor": "robot",
+            "anchors": {
+              "face": [
+                46,
+                15
+              ],
+              "frontAxle": [
+                18,
+                49
+              ],
+              "handlebar": [
+                30,
+                29
+              ],
+              "hip": [
+                55,
+                34
+              ],
+              "nearElbow": [
+                51,
+                35
+              ],
+              "nearFoot": [
+                54,
+                48
+              ],
+              "nearGrip": [
+                35,
+                31
+              ],
+              "nearKnee": [
+                47,
+                34
+              ],
+              "neck": [
+                46,
+                23
+              ],
+              "rearAxle": [
+                75,
+                49
+              ]
+            },
+            "bike": "dart",
+            "bodyPaint": "3",
+            "color": "silver",
+            "cx": 52,
+            "cy": 38,
+            "design": "relay",
+            "facing": "left",
+            "gesture": "upright",
+            "kind": "varcast",
+            "lean": -6,
+            "object": "motorbike",
+            "paint": 3,
+            "pose": "riding",
+            "slot": 0,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "design": "ice-teeth",
+            "floor": 60,
+            "height": 0,
+            "horizon": 33,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "mountains",
+            "slot": 0,
+            "style": 425396305,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile",
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 581,
+          "worldRow": 360,
+          "actor": {
+            "actor": "robot",
+            "anchors": {
+              "face": [
+                45,
+                16
+              ],
+              "frontAxle": [
+                18,
+                48
+              ],
+              "handlebar": [
+                27,
+                24
+              ],
+              "hip": [
+                52,
+                33
+              ],
+              "nearElbow": [
+                45,
+                28
+              ],
+              "nearFoot": [
+                49,
+                46
+              ],
+              "nearGrip": [
+                32,
+                26
+              ],
+              "nearKnee": [
+                40,
+                36
+              ],
+              "neck": [
+                46,
+                24
+              ],
+              "rearAxle": [
+                74,
+                49
+              ]
+            },
+            "bike": "scrambler",
+            "bodyPaint": "2",
+            "color": "silver",
+            "cx": 52,
+            "cy": 38,
+            "design": "lens",
+            "facing": "left",
+            "gesture": "tucked",
+            "kind": "varcast",
+            "lean": -4,
+            "object": "motorbike",
+            "paint": 2,
+            "pose": "riding",
+            "slot": 1,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "design": "ice-teeth",
+            "floor": 60,
+            "height": 0,
+            "horizon": 33,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "mountains",
+            "slot": 0,
+            "style": 425396305,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile",
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 582,
+          "worldRow": 360,
+          "actor": {
+            "actor": "robot",
+            "anchors": {
+              "face": [
+                43,
+                20
+              ],
+              "frontAxle": [
+                14,
+                51
+              ],
+              "handlebar": [
+                26,
+                23
+              ],
+              "hip": [
+                53,
+                38
+              ],
+              "nearElbow": [
+                49,
+                35
+              ],
+              "nearFoot": [
+                39,
+                49
+              ],
+              "nearGrip": [
+                31,
+                25
+              ],
+              "nearKnee": [
+                40,
+                40
+              ],
+              "neck": [
+                45,
+                28
+              ],
+              "rearAxle": [
+                73,
+                48
+              ]
+            },
+            "bike": "cruiser",
+            "bodyPaint": "0",
+            "color": "silver",
+            "cx": 52,
+            "cy": 38,
+            "design": "foundry",
+            "facing": "left",
+            "gesture": "upright",
+            "kind": "varcast",
+            "lean": -10,
+            "object": "motorbike",
+            "paint": 0,
+            "pose": "riding",
+            "slot": 2,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "design": "ice-teeth",
+            "floor": 60,
+            "height": 0,
+            "horizon": 33,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "mountains",
+            "slot": 0,
+            "style": 425396305,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile",
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 583,
+          "worldRow": 360,
+          "actor": {
+            "actor": "robot",
+            "anchors": {
+              "face": [
+                47,
+                15
+              ],
+              "frontAxle": [
+                21,
+                52
+              ],
+              "handlebar": [
+                26,
+                23
+              ],
+              "hip": [
+                54,
+                35
+              ],
+              "nearElbow": [
+                46,
+                28
+              ],
+              "nearFoot": [
+                39,
+                49
+              ],
+              "nearGrip": [
+                31,
+                25
+              ],
+              "nearKnee": [
+                37,
+                35
+              ],
+              "neck": [
+                47,
+                24
+              ],
+              "rearAxle": [
+                73,
+                52
+              ]
+            },
+            "bike": "scooter",
+            "bodyPaint": "1",
+            "color": "silver",
+            "cx": 52,
+            "cy": 38,
+            "design": "kestrel",
+            "facing": "left",
+            "gesture": "upright",
+            "kind": "varcast",
+            "lean": -8,
+            "object": "motorbike",
+            "paint": 1,
+            "pose": "riding",
+            "slot": 3,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "design": "ice-teeth",
+            "floor": 60,
+            "height": 0,
+            "horizon": 33,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "mountains",
+            "slot": 0,
+            "style": 425396305,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile",
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 584,
+          "worldRow": 360,
+          "actor": {
+            "actor": "robot",
+            "anchors": {
+              "face": [
+                48,
+                21
+              ],
+              "frontAxle": [
+                14,
+                51
+              ],
+              "handlebar": [
+                30,
+                24
+              ],
+              "hip": [
+                54,
+                38
+              ],
+              "nearElbow": [
+                50,
+                36
+              ],
+              "nearFoot": [
+                39,
+                49
+              ],
+              "nearGrip": [
+                35,
+                26
+              ],
+              "nearKnee": [
+                39,
+                40
+              ],
+              "neck": [
+                48,
+                30
+              ],
+              "rearAxle": [
+                73,
+                48
+              ]
+            },
+            "bike": "cruiser",
+            "bodyPaint": "2",
+            "color": "silver",
+            "cx": 52,
+            "cy": 38,
+            "design": "relay",
+            "facing": "left",
+            "gesture": "tucked",
+            "kind": "varcast",
+            "lean": -6,
+            "object": "motorbike",
+            "paint": 2,
+            "pose": "riding",
+            "slot": 4,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "design": "ice-teeth",
+            "floor": 60,
+            "height": 0,
+            "horizon": 33,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "mountains",
+            "slot": 0,
+            "style": 425396305,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile",
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 585,
+          "worldRow": 360,
+          "actor": {
+            "actor": "robot",
+            "anchors": {
+              "face": [
+                51,
+                15
+              ],
+              "frontAxle": [
+                21,
+                52
+              ],
+              "handlebar": [
+                28,
+                25
+              ],
+              "hip": [
+                55,
+                35
+              ],
+              "nearElbow": [
+                54,
+                33
+              ],
+              "nearFoot": [
+                39,
+                49
+              ],
+              "nearGrip": [
+                33,
+                27
+              ],
+              "nearKnee": [
+                42,
+                36
+              ],
+              "neck": [
+                52,
+                23
+              ],
+              "rearAxle": [
+                73,
+                52
+              ]
+            },
+            "bike": "scooter",
+            "bodyPaint": "0",
+            "color": "silver",
+            "cx": 52,
+            "cy": 38,
+            "design": "lens",
+            "facing": "left",
+            "gesture": "upright",
+            "kind": "varcast",
+            "lean": -4,
+            "object": "motorbike",
+            "paint": 0,
+            "pose": "riding",
+            "slot": 5,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "design": "ice-teeth",
+            "floor": 60,
+            "height": 0,
+            "horizon": 33,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "mountains",
+            "slot": 0,
+            "style": 425396305,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile",
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 586,
+          "worldRow": 360,
+          "actor": {
+            "actor": "robot",
+            "anchors": {
+              "face": [
+                37,
+                20
+              ],
+              "frontAxle": [
+                18,
+                49
+              ],
+              "handlebar": [
+                30,
+                30
+              ],
+              "hip": [
+                54,
+                34
+              ],
+              "nearElbow": [
+                44,
+                36
+              ],
+              "nearFoot": [
+                54,
+                48
+              ],
+              "nearGrip": [
+                35,
+                32
+              ],
+              "nearKnee": [
+                44,
+                38
+              ],
+              "neck": [
+                39,
+                27
+              ],
+              "rearAxle": [
+                75,
+                49
+              ]
+            },
+            "bike": "dart",
+            "bodyPaint": "1",
+            "color": "silver",
+            "cx": 52,
+            "cy": 38,
+            "design": "foundry",
+            "facing": "left",
+            "gesture": "tucked",
+            "kind": "varcast",
+            "lean": -10,
+            "object": "motorbike",
+            "paint": 1,
+            "pose": "riding",
+            "slot": 6,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "design": "ice-teeth",
+            "floor": 60,
+            "height": 0,
+            "horizon": 33,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "mountains",
+            "slot": 0,
+            "style": 425396305,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile",
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 587,
+          "worldRow": 360,
+          "actor": {
+            "actor": "robot",
+            "anchors": {
+              "face": [
+                41,
+                16
+              ],
+              "frontAxle": [
+                18,
+                48
+              ],
+              "handlebar": [
+                25,
+                26
+              ],
+              "hip": [
+                51,
+                33
+              ],
+              "nearElbow": [
+                45,
+                34
+              ],
+              "nearFoot": [
+                49,
+                46
+              ],
+              "nearGrip": [
+                30,
+                28
+              ],
+              "nearKnee": [
+                43,
+                35
+              ],
+              "neck": [
+                41,
+                25
+              ],
+              "rearAxle": [
+                74,
+                49
+              ]
+            },
+            "bike": "scrambler",
+            "bodyPaint": "3",
+            "color": "silver",
+            "cx": 52,
+            "cy": 38,
+            "design": "kestrel",
+            "facing": "left",
+            "gesture": "tucked",
+            "kind": "varcast",
+            "lean": -8,
+            "object": "motorbike",
+            "paint": 3,
+            "pose": "riding",
+            "slot": 7,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "design": "ice-teeth",
+            "floor": 60,
+            "height": 0,
+            "horizon": 33,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "mountains",
+            "slot": 0,
+            "style": 425396305,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile",
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 588,
+          "worldRow": 360,
+          "actor": {
+            "actor": "robot",
+            "anchors": {
+              "face": [
+                48,
+                16
+              ],
+              "frontAxle": [
+                21,
+                52
+              ],
+              "handlebar": [
+                26,
+                23
+              ],
+              "hip": [
+                54,
+                35
+              ],
+              "nearElbow": [
+                47,
+                28
+              ],
+              "nearFoot": [
+                39,
+                49
+              ],
+              "nearGrip": [
+                31,
+                25
+              ],
+              "nearKnee": [
+                37,
+                36
+              ],
+              "neck": [
+                49,
+                24
+              ],
+              "rearAxle": [
+                73,
+                52
+              ]
+            },
+            "bike": "scooter",
+            "bodyPaint": "0",
+            "color": "silver",
+            "cx": 52,
+            "cy": 38,
+            "design": "relay",
+            "facing": "left",
+            "gesture": "upright",
+            "kind": "varcast",
+            "lean": -6,
+            "object": "motorbike",
+            "paint": 0,
+            "pose": "riding",
+            "slot": 8,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "design": "ice-teeth",
+            "floor": 60,
+            "height": 0,
+            "horizon": 33,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "mountains",
+            "slot": 0,
+            "style": 425396305,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile",
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 589,
+          "worldRow": 360,
+          "actor": {
+            "actor": "robot",
+            "anchors": {
+              "face": [
+                45,
+                18
+              ],
+              "frontAxle": [
+                18,
+                48
+              ],
+              "handlebar": [
+                29,
+                25
+              ],
+              "hip": [
+                52,
+                33
+              ],
+              "nearElbow": [
+                49,
+                32
+              ],
+              "nearFoot": [
+                49,
+                46
+              ],
+              "nearGrip": [
+                34,
+                27
+              ],
+              "nearKnee": [
+                42,
+                36
+              ],
+              "neck": [
+                46,
+                26
+              ],
+              "rearAxle": [
+                74,
+                49
+              ]
+            },
+            "bike": "scrambler",
+            "bodyPaint": "1",
+            "color": "silver",
+            "cx": 52,
+            "cy": 38,
+            "design": "foundry",
+            "facing": "left",
+            "gesture": "tucked",
+            "kind": "varcast",
+            "lean": -4,
+            "object": "motorbike",
+            "paint": 1,
+            "pose": "riding",
+            "slot": 9,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "design": "ice-teeth",
+            "floor": 60,
+            "height": 0,
+            "horizon": 33,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "mountains",
+            "slot": 0,
+            "style": 425396305,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile",
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 580,
+          "worldRow": 361,
+          "actor": {
+            "actor": "robot",
+            "anchors": {
+              "face": [
+                46,
+                15
+              ],
+              "frontAxle": [
+                18,
+                49
+              ],
+              "handlebar": [
+                30,
+                29
+              ],
+              "hip": [
+                55,
+                34
+              ],
+              "nearElbow": [
+                51,
+                35
+              ],
+              "nearFoot": [
+                54,
+                48
+              ],
+              "nearGrip": [
+                35,
+                31
+              ],
+              "nearKnee": [
+                47,
+                34
+              ],
+              "neck": [
+                46,
+                23
+              ],
+              "rearAxle": [
+                75,
+                49
+              ]
+            },
+            "bike": "dart",
+            "bodyPaint": "3",
+            "color": "silver",
+            "cx": 52,
+            "cy": 38,
+            "design": "relay",
+            "facing": "left",
+            "gesture": "upright",
+            "kind": "varcast",
+            "lean": -6,
+            "object": "motorbike",
+            "paint": 3,
+            "pose": "riding",
+            "slot": 0,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "design": "snow-cone",
+            "floor": 60,
+            "height": 0,
+            "horizon": 34,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 7,
+            "setting": "mountains",
+            "slot": 1,
+            "style": 1274652176,
+            "sunX": 18,
+            "sunY": 14,
+            "view": "profile",
+            "worldSlot": 1
+          }
+        },
+        {
+          "actorRow": 581,
+          "worldRow": 361,
+          "actor": {
+            "actor": "robot",
+            "anchors": {
+              "face": [
+                45,
+                16
+              ],
+              "frontAxle": [
+                18,
+                48
+              ],
+              "handlebar": [
+                27,
+                24
+              ],
+              "hip": [
+                52,
+                33
+              ],
+              "nearElbow": [
+                45,
+                28
+              ],
+              "nearFoot": [
+                49,
+                46
+              ],
+              "nearGrip": [
+                32,
+                26
+              ],
+              "nearKnee": [
+                40,
+                36
+              ],
+              "neck": [
+                46,
+                24
+              ],
+              "rearAxle": [
+                74,
+                49
+              ]
+            },
+            "bike": "scrambler",
+            "bodyPaint": "2",
+            "color": "silver",
+            "cx": 52,
+            "cy": 38,
+            "design": "lens",
+            "facing": "left",
+            "gesture": "tucked",
+            "kind": "varcast",
+            "lean": -4,
+            "object": "motorbike",
+            "paint": 2,
+            "pose": "riding",
+            "slot": 1,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "design": "snow-cone",
+            "floor": 60,
+            "height": 0,
+            "horizon": 34,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 7,
+            "setting": "mountains",
+            "slot": 1,
+            "style": 1274652176,
+            "sunX": 18,
+            "sunY": 14,
+            "view": "profile",
+            "worldSlot": 1
+          }
+        },
+        {
+          "actorRow": 582,
+          "worldRow": 361,
+          "actor": {
+            "actor": "robot",
+            "anchors": {
+              "face": [
+                43,
+                20
+              ],
+              "frontAxle": [
+                14,
+                51
+              ],
+              "handlebar": [
+                26,
+                23
+              ],
+              "hip": [
+                53,
+                38
+              ],
+              "nearElbow": [
+                49,
+                35
+              ],
+              "nearFoot": [
+                39,
+                49
+              ],
+              "nearGrip": [
+                31,
+                25
+              ],
+              "nearKnee": [
+                40,
+                40
+              ],
+              "neck": [
+                45,
+                28
+              ],
+              "rearAxle": [
+                73,
+                48
+              ]
+            },
+            "bike": "cruiser",
+            "bodyPaint": "0",
+            "color": "silver",
+            "cx": 52,
+            "cy": 38,
+            "design": "foundry",
+            "facing": "left",
+            "gesture": "upright",
+            "kind": "varcast",
+            "lean": -10,
+            "object": "motorbike",
+            "paint": 0,
+            "pose": "riding",
+            "slot": 2,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "design": "snow-cone",
+            "floor": 60,
+            "height": 0,
+            "horizon": 34,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 7,
+            "setting": "mountains",
+            "slot": 1,
+            "style": 1274652176,
+            "sunX": 18,
+            "sunY": 14,
+            "view": "profile",
+            "worldSlot": 1
+          }
+        },
+        {
+          "actorRow": 583,
+          "worldRow": 361,
+          "actor": {
+            "actor": "robot",
+            "anchors": {
+              "face": [
+                47,
+                15
+              ],
+              "frontAxle": [
+                21,
+                52
+              ],
+              "handlebar": [
+                26,
+                23
+              ],
+              "hip": [
+                54,
+                35
+              ],
+              "nearElbow": [
+                46,
+                28
+              ],
+              "nearFoot": [
+                39,
+                49
+              ],
+              "nearGrip": [
+                31,
+                25
+              ],
+              "nearKnee": [
+                37,
+                35
+              ],
+              "neck": [
+                47,
+                24
+              ],
+              "rearAxle": [
+                73,
+                52
+              ]
+            },
+            "bike": "scooter",
+            "bodyPaint": "1",
+            "color": "silver",
+            "cx": 52,
+            "cy": 38,
+            "design": "kestrel",
+            "facing": "left",
+            "gesture": "upright",
+            "kind": "varcast",
+            "lean": -8,
+            "object": "motorbike",
+            "paint": 1,
+            "pose": "riding",
+            "slot": 3,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "design": "snow-cone",
+            "floor": 60,
+            "height": 0,
+            "horizon": 34,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 7,
+            "setting": "mountains",
+            "slot": 1,
+            "style": 1274652176,
+            "sunX": 18,
+            "sunY": 14,
+            "view": "profile",
+            "worldSlot": 1
+          }
+        },
+        {
+          "actorRow": 584,
+          "worldRow": 361,
+          "actor": {
+            "actor": "robot",
+            "anchors": {
+              "face": [
+                48,
+                21
+              ],
+              "frontAxle": [
+                14,
+                51
+              ],
+              "handlebar": [
+                30,
+                24
+              ],
+              "hip": [
+                54,
+                38
+              ],
+              "nearElbow": [
+                50,
+                36
+              ],
+              "nearFoot": [
+                39,
+                49
+              ],
+              "nearGrip": [
+                35,
+                26
+              ],
+              "nearKnee": [
+                39,
+                40
+              ],
+              "neck": [
+                48,
+                30
+              ],
+              "rearAxle": [
+                73,
+                48
+              ]
+            },
+            "bike": "cruiser",
+            "bodyPaint": "2",
+            "color": "silver",
+            "cx": 52,
+            "cy": 38,
+            "design": "relay",
+            "facing": "left",
+            "gesture": "tucked",
+            "kind": "varcast",
+            "lean": -6,
+            "object": "motorbike",
+            "paint": 2,
+            "pose": "riding",
+            "slot": 4,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "design": "snow-cone",
+            "floor": 60,
+            "height": 0,
+            "horizon": 34,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 7,
+            "setting": "mountains",
+            "slot": 1,
+            "style": 1274652176,
+            "sunX": 18,
+            "sunY": 14,
+            "view": "profile",
+            "worldSlot": 1
+          }
+        },
+        {
+          "actorRow": 585,
+          "worldRow": 361,
+          "actor": {
+            "actor": "robot",
+            "anchors": {
+              "face": [
+                51,
+                15
+              ],
+              "frontAxle": [
+                21,
+                52
+              ],
+              "handlebar": [
+                28,
+                25
+              ],
+              "hip": [
+                55,
+                35
+              ],
+              "nearElbow": [
+                54,
+                33
+              ],
+              "nearFoot": [
+                39,
+                49
+              ],
+              "nearGrip": [
+                33,
+                27
+              ],
+              "nearKnee": [
+                42,
+                36
+              ],
+              "neck": [
+                52,
+                23
+              ],
+              "rearAxle": [
+                73,
+                52
+              ]
+            },
+            "bike": "scooter",
+            "bodyPaint": "0",
+            "color": "silver",
+            "cx": 52,
+            "cy": 38,
+            "design": "lens",
+            "facing": "left",
+            "gesture": "upright",
+            "kind": "varcast",
+            "lean": -4,
+            "object": "motorbike",
+            "paint": 0,
+            "pose": "riding",
+            "slot": 5,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "design": "snow-cone",
+            "floor": 60,
+            "height": 0,
+            "horizon": 34,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 7,
+            "setting": "mountains",
+            "slot": 1,
+            "style": 1274652176,
+            "sunX": 18,
+            "sunY": 14,
+            "view": "profile",
+            "worldSlot": 1
+          }
+        }
+      ],
+      "archive": "be97481304a7f8ab6562a4f50e3dbd128c265678c60f51dcbae0150cb2adc757"
+    },
+    "rabbit": {
+      "meaning": {
+        "action": "riding",
+        "actor": "rabbit",
+        "color": "purple",
+        "light": "sunset",
+        "setting": "mountains",
+        "view": "profile"
+      },
+      "controls": [
+        {
+          "actorRow": 2608,
+          "worldRow": 360,
+          "actor": {
+            "actor": "rabbit",
+            "anchors": {
+              "face": [
+                46,
+                16
+              ],
+              "frontAxle": [
+                18,
+                49
+              ],
+              "handlebar": [
+                30,
+                29
+              ],
+              "hip": [
+                55,
+                34
+              ],
+              "nearElbow": [
+                49,
+                34
+              ],
+              "nearFoot": [
+                54,
+                48
+              ],
+              "nearGrip": [
+                35,
+                31
+              ],
+              "nearKnee": [
+                47,
+                36
+              ],
+              "neck": [
+                47,
+                23
+              ],
+              "rearAxle": [
+                75,
+                49
+              ]
+            },
+            "bike": "dart",
+            "bodyPaint": "3",
+            "color": "purple",
+            "cx": 52,
+            "cy": 38,
+            "design": "courier",
+            "facing": "left",
+            "gesture": "upright",
+            "identity": "rabbit",
+            "kind": "varhare",
+            "lean": -6,
+            "object": "motorbike",
+            "paint": 3,
+            "pose": "riding",
+            "slot": 0,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "design": "ice-teeth",
+            "floor": 60,
+            "height": 0,
+            "horizon": 33,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "mountains",
+            "slot": 0,
+            "style": 425396305,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile",
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 2609,
+          "worldRow": 360,
+          "actor": {
+            "actor": "rabbit",
+            "anchors": {
+              "face": [
+                46,
+                17
+              ],
+              "frontAxle": [
+                18,
+                48
+              ],
+              "handlebar": [
+                27,
+                24
+              ],
+              "hip": [
+                52,
+                33
+              ],
+              "nearElbow": [
+                45,
+                28
+              ],
+              "nearFoot": [
+                49,
+                46
+              ],
+              "nearGrip": [
+                32,
+                26
+              ],
+              "nearKnee": [
+                41,
+                38
+              ],
+              "neck": [
+                47,
+                26
+              ],
+              "rearAxle": [
+                74,
+                49
+              ]
+            },
+            "bike": "scrambler",
+            "bodyPaint": "2",
+            "color": "purple",
+            "cx": 52,
+            "cy": 38,
+            "design": "willow",
+            "facing": "left",
+            "gesture": "tucked",
+            "identity": "rabbit",
+            "kind": "varhare",
+            "lean": -4,
+            "object": "motorbike",
+            "paint": 2,
+            "pose": "riding",
+            "slot": 1,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "design": "ice-teeth",
+            "floor": 60,
+            "height": 0,
+            "horizon": 33,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "mountains",
+            "slot": 0,
+            "style": 425396305,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile",
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 2610,
+          "worldRow": 360,
+          "actor": {
+            "actor": "rabbit",
+            "anchors": {
+              "face": [
+                44,
+                21
+              ],
+              "frontAxle": [
+                14,
+                51
+              ],
+              "handlebar": [
+                26,
+                23
+              ],
+              "hip": [
+                53,
+                38
+              ],
+              "nearElbow": [
+                49,
+                34
+              ],
+              "nearFoot": [
+                39,
+                49
+              ],
+              "nearGrip": [
+                31,
+                25
+              ],
+              "nearKnee": [
+                40,
+                42
+              ],
+              "neck": [
+                46,
+                28
+              ],
+              "rearAxle": [
+                73,
+                48
+              ]
+            },
+            "bike": "cruiser",
+            "bodyPaint": "0",
+            "color": "purple",
+            "cx": 52,
+            "cy": 38,
+            "design": "angora",
+            "facing": "left",
+            "gesture": "upright",
+            "identity": "rabbit",
+            "kind": "varhare",
+            "lean": -10,
+            "object": "motorbike",
+            "paint": 0,
+            "pose": "riding",
+            "slot": 2,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "design": "ice-teeth",
+            "floor": 60,
+            "height": 0,
+            "horizon": 33,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "mountains",
+            "slot": 0,
+            "style": 425396305,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile",
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 2611,
+          "worldRow": 360,
+          "actor": {
+            "actor": "rabbit",
+            "anchors": {
+              "face": [
+                46,
+                17
+              ],
+              "frontAxle": [
+                21,
+                52
+              ],
+              "handlebar": [
+                26,
+                23
+              ],
+              "hip": [
+                54,
+                35
+              ],
+              "nearElbow": [
+                44,
+                26
+              ],
+              "nearFoot": [
+                39,
+                49
+              ],
+              "nearGrip": [
+                31,
+                25
+              ],
+              "nearKnee": [
+                35,
+                37
+              ],
+              "neck": [
+                48,
+                23
+              ],
+              "rearAxle": [
+                73,
+                52
+              ]
+            },
+            "bike": "scooter",
+            "bodyPaint": "1",
+            "color": "purple",
+            "cx": 52,
+            "cy": 38,
+            "design": "jack",
+            "facing": "left",
+            "gesture": "upright",
+            "identity": "rabbit",
+            "kind": "varhare",
+            "lean": -8,
+            "object": "motorbike",
+            "paint": 1,
+            "pose": "riding",
+            "slot": 3,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "design": "ice-teeth",
+            "floor": 60,
+            "height": 0,
+            "horizon": 33,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "mountains",
+            "slot": 0,
+            "style": 425396305,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile",
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 2612,
+          "worldRow": 360,
+          "actor": {
+            "actor": "rabbit",
+            "anchors": {
+              "face": [
+                48,
+                21
+              ],
+              "frontAxle": [
+                14,
+                51
+              ],
+              "handlebar": [
+                30,
+                24
+              ],
+              "hip": [
+                54,
+                38
+              ],
+              "nearElbow": [
+                49,
+                34
+              ],
+              "nearFoot": [
+                39,
+                49
+              ],
+              "nearGrip": [
+                35,
+                26
+              ],
+              "nearKnee": [
+                39,
+                42
+              ],
+              "neck": [
+                49,
+                30
+              ],
+              "rearAxle": [
+                73,
+                48
+              ]
+            },
+            "bike": "cruiser",
+            "bodyPaint": "2",
+            "color": "purple",
+            "cx": 52,
+            "cy": 38,
+            "design": "courier",
+            "facing": "left",
+            "gesture": "tucked",
+            "identity": "rabbit",
+            "kind": "varhare",
+            "lean": -6,
+            "object": "motorbike",
+            "paint": 2,
+            "pose": "riding",
+            "slot": 4,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "design": "ice-teeth",
+            "floor": 60,
+            "height": 0,
+            "horizon": 33,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "mountains",
+            "slot": 0,
+            "style": 425396305,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile",
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 2613,
+          "worldRow": 360,
+          "actor": {
+            "actor": "rabbit",
+            "anchors": {
+              "face": [
+                52,
+                17
+              ],
+              "frontAxle": [
+                21,
+                52
+              ],
+              "handlebar": [
+                28,
+                25
+              ],
+              "hip": [
+                55,
+                35
+              ],
+              "nearElbow": [
+                53,
+                32
+              ],
+              "nearFoot": [
+                39,
+                49
+              ],
+              "nearGrip": [
+                33,
+                27
+              ],
+              "nearKnee": [
+                43,
+                38
+              ],
+              "neck": [
+                53,
+                25
+              ],
+              "rearAxle": [
+                73,
+                52
+              ]
+            },
+            "bike": "scooter",
+            "bodyPaint": "0",
+            "color": "purple",
+            "cx": 52,
+            "cy": 38,
+            "design": "willow",
+            "facing": "left",
+            "gesture": "upright",
+            "identity": "rabbit",
+            "kind": "varhare",
+            "lean": -4,
+            "object": "motorbike",
+            "paint": 0,
+            "pose": "riding",
+            "slot": 5,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "design": "ice-teeth",
+            "floor": 60,
+            "height": 0,
+            "horizon": 33,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "mountains",
+            "slot": 0,
+            "style": 425396305,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile",
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 2614,
+          "worldRow": 360,
+          "actor": {
+            "actor": "rabbit",
+            "anchors": {
+              "face": [
+                38,
+                20
+              ],
+              "frontAxle": [
+                18,
+                49
+              ],
+              "handlebar": [
+                30,
+                30
+              ],
+              "hip": [
+                54,
+                34
+              ],
+              "nearElbow": [
+                44,
+                34
+              ],
+              "nearFoot": [
+                54,
+                48
+              ],
+              "nearGrip": [
+                35,
+                32
+              ],
+              "nearKnee": [
+                44,
+                40
+              ],
+              "neck": [
+                40,
+                27
+              ],
+              "rearAxle": [
+                75,
+                49
+              ]
+            },
+            "bike": "dart",
+            "bodyPaint": "1",
+            "color": "purple",
+            "cx": 52,
+            "cy": 38,
+            "design": "angora",
+            "facing": "left",
+            "gesture": "tucked",
+            "identity": "rabbit",
+            "kind": "varhare",
+            "lean": -10,
+            "object": "motorbike",
+            "paint": 1,
+            "pose": "riding",
+            "slot": 6,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "design": "ice-teeth",
+            "floor": 60,
+            "height": 0,
+            "horizon": 33,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "mountains",
+            "slot": 0,
+            "style": 425396305,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile",
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 2615,
+          "worldRow": 360,
+          "actor": {
+            "actor": "rabbit",
+            "anchors": {
+              "face": [
+                40,
+                17
+              ],
+              "frontAxle": [
+                18,
+                48
+              ],
+              "handlebar": [
+                25,
+                26
+              ],
+              "hip": [
+                51,
+                33
+              ],
+              "nearElbow": [
+                44,
+                32
+              ],
+              "nearFoot": [
+                49,
+                46
+              ],
+              "nearGrip": [
+                30,
+                28
+              ],
+              "nearKnee": [
+                41,
+                37
+              ],
+              "neck": [
+                42,
+                24
+              ],
+              "rearAxle": [
+                74,
+                49
+              ]
+            },
+            "bike": "scrambler",
+            "bodyPaint": "3",
+            "color": "purple",
+            "cx": 52,
+            "cy": 38,
+            "design": "jack",
+            "facing": "left",
+            "gesture": "tucked",
+            "identity": "rabbit",
+            "kind": "varhare",
+            "lean": -8,
+            "object": "motorbike",
+            "paint": 3,
+            "pose": "riding",
+            "slot": 7,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "design": "ice-teeth",
+            "floor": 60,
+            "height": 0,
+            "horizon": 33,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "mountains",
+            "slot": 0,
+            "style": 425396305,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile",
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 2616,
+          "worldRow": 360,
+          "actor": {
+            "actor": "rabbit",
+            "anchors": {
+              "face": [
+                48,
+                17
+              ],
+              "frontAxle": [
+                21,
+                52
+              ],
+              "handlebar": [
+                26,
+                23
+              ],
+              "hip": [
+                54,
+                35
+              ],
+              "nearElbow": [
+                46,
+                26
+              ],
+              "nearFoot": [
+                39,
+                49
+              ],
+              "nearGrip": [
+                31,
+                25
+              ],
+              "nearKnee": [
+                37,
+                38
+              ],
+              "neck": [
+                50,
+                24
+              ],
+              "rearAxle": [
+                73,
+                52
+              ]
+            },
+            "bike": "scooter",
+            "bodyPaint": "0",
+            "color": "purple",
+            "cx": 52,
+            "cy": 38,
+            "design": "courier",
+            "facing": "left",
+            "gesture": "upright",
+            "identity": "rabbit",
+            "kind": "varhare",
+            "lean": -6,
+            "object": "motorbike",
+            "paint": 0,
+            "pose": "riding",
+            "slot": 8,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "design": "ice-teeth",
+            "floor": 60,
+            "height": 0,
+            "horizon": 33,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "mountains",
+            "slot": 0,
+            "style": 425396305,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile",
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 2617,
+          "worldRow": 360,
+          "actor": {
+            "actor": "rabbit",
+            "anchors": {
+              "face": [
+                46,
+                18
+              ],
+              "frontAxle": [
+                18,
+                48
+              ],
+              "handlebar": [
+                29,
+                25
+              ],
+              "hip": [
+                52,
+                33
+              ],
+              "nearElbow": [
+                48,
+                30
+              ],
+              "nearFoot": [
+                49,
+                46
+              ],
+              "nearGrip": [
+                34,
+                27
+              ],
+              "nearKnee": [
+                42,
+                38
+              ],
+              "neck": [
+                47,
+                26
+              ],
+              "rearAxle": [
+                74,
+                49
+              ]
+            },
+            "bike": "scrambler",
+            "bodyPaint": "1",
+            "color": "purple",
+            "cx": 52,
+            "cy": 38,
+            "design": "angora",
+            "facing": "left",
+            "gesture": "tucked",
+            "identity": "rabbit",
+            "kind": "varhare",
+            "lean": -4,
+            "object": "motorbike",
+            "paint": 1,
+            "pose": "riding",
+            "slot": 9,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "design": "ice-teeth",
+            "floor": 60,
+            "height": 0,
+            "horizon": 33,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "mountains",
+            "slot": 0,
+            "style": 425396305,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile",
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 2608,
+          "worldRow": 361,
+          "actor": {
+            "actor": "rabbit",
+            "anchors": {
+              "face": [
+                46,
+                16
+              ],
+              "frontAxle": [
+                18,
+                49
+              ],
+              "handlebar": [
+                30,
+                29
+              ],
+              "hip": [
+                55,
+                34
+              ],
+              "nearElbow": [
+                49,
+                34
+              ],
+              "nearFoot": [
+                54,
+                48
+              ],
+              "nearGrip": [
+                35,
+                31
+              ],
+              "nearKnee": [
+                47,
+                36
+              ],
+              "neck": [
+                47,
+                23
+              ],
+              "rearAxle": [
+                75,
+                49
+              ]
+            },
+            "bike": "dart",
+            "bodyPaint": "3",
+            "color": "purple",
+            "cx": 52,
+            "cy": 38,
+            "design": "courier",
+            "facing": "left",
+            "gesture": "upright",
+            "identity": "rabbit",
+            "kind": "varhare",
+            "lean": -6,
+            "object": "motorbike",
+            "paint": 3,
+            "pose": "riding",
+            "slot": 0,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "design": "snow-cone",
+            "floor": 60,
+            "height": 0,
+            "horizon": 34,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 7,
+            "setting": "mountains",
+            "slot": 1,
+            "style": 1274652176,
+            "sunX": 18,
+            "sunY": 14,
+            "view": "profile",
+            "worldSlot": 1
+          }
+        },
+        {
+          "actorRow": 2609,
+          "worldRow": 361,
+          "actor": {
+            "actor": "rabbit",
+            "anchors": {
+              "face": [
+                46,
+                17
+              ],
+              "frontAxle": [
+                18,
+                48
+              ],
+              "handlebar": [
+                27,
+                24
+              ],
+              "hip": [
+                52,
+                33
+              ],
+              "nearElbow": [
+                45,
+                28
+              ],
+              "nearFoot": [
+                49,
+                46
+              ],
+              "nearGrip": [
+                32,
+                26
+              ],
+              "nearKnee": [
+                41,
+                38
+              ],
+              "neck": [
+                47,
+                26
+              ],
+              "rearAxle": [
+                74,
+                49
+              ]
+            },
+            "bike": "scrambler",
+            "bodyPaint": "2",
+            "color": "purple",
+            "cx": 52,
+            "cy": 38,
+            "design": "willow",
+            "facing": "left",
+            "gesture": "tucked",
+            "identity": "rabbit",
+            "kind": "varhare",
+            "lean": -4,
+            "object": "motorbike",
+            "paint": 2,
+            "pose": "riding",
+            "slot": 1,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "design": "snow-cone",
+            "floor": 60,
+            "height": 0,
+            "horizon": 34,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 7,
+            "setting": "mountains",
+            "slot": 1,
+            "style": 1274652176,
+            "sunX": 18,
+            "sunY": 14,
+            "view": "profile",
+            "worldSlot": 1
+          }
+        },
+        {
+          "actorRow": 2610,
+          "worldRow": 361,
+          "actor": {
+            "actor": "rabbit",
+            "anchors": {
+              "face": [
+                44,
+                21
+              ],
+              "frontAxle": [
+                14,
+                51
+              ],
+              "handlebar": [
+                26,
+                23
+              ],
+              "hip": [
+                53,
+                38
+              ],
+              "nearElbow": [
+                49,
+                34
+              ],
+              "nearFoot": [
+                39,
+                49
+              ],
+              "nearGrip": [
+                31,
+                25
+              ],
+              "nearKnee": [
+                40,
+                42
+              ],
+              "neck": [
+                46,
+                28
+              ],
+              "rearAxle": [
+                73,
+                48
+              ]
+            },
+            "bike": "cruiser",
+            "bodyPaint": "0",
+            "color": "purple",
+            "cx": 52,
+            "cy": 38,
+            "design": "angora",
+            "facing": "left",
+            "gesture": "upright",
+            "identity": "rabbit",
+            "kind": "varhare",
+            "lean": -10,
+            "object": "motorbike",
+            "paint": 0,
+            "pose": "riding",
+            "slot": 2,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "design": "snow-cone",
+            "floor": 60,
+            "height": 0,
+            "horizon": 34,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 7,
+            "setting": "mountains",
+            "slot": 1,
+            "style": 1274652176,
+            "sunX": 18,
+            "sunY": 14,
+            "view": "profile",
+            "worldSlot": 1
+          }
+        },
+        {
+          "actorRow": 2611,
+          "worldRow": 361,
+          "actor": {
+            "actor": "rabbit",
+            "anchors": {
+              "face": [
+                46,
+                17
+              ],
+              "frontAxle": [
+                21,
+                52
+              ],
+              "handlebar": [
+                26,
+                23
+              ],
+              "hip": [
+                54,
+                35
+              ],
+              "nearElbow": [
+                44,
+                26
+              ],
+              "nearFoot": [
+                39,
+                49
+              ],
+              "nearGrip": [
+                31,
+                25
+              ],
+              "nearKnee": [
+                35,
+                37
+              ],
+              "neck": [
+                48,
+                23
+              ],
+              "rearAxle": [
+                73,
+                52
+              ]
+            },
+            "bike": "scooter",
+            "bodyPaint": "1",
+            "color": "purple",
+            "cx": 52,
+            "cy": 38,
+            "design": "jack",
+            "facing": "left",
+            "gesture": "upright",
+            "identity": "rabbit",
+            "kind": "varhare",
+            "lean": -8,
+            "object": "motorbike",
+            "paint": 1,
+            "pose": "riding",
+            "slot": 3,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "design": "snow-cone",
+            "floor": 60,
+            "height": 0,
+            "horizon": 34,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 7,
+            "setting": "mountains",
+            "slot": 1,
+            "style": 1274652176,
+            "sunX": 18,
+            "sunY": 14,
+            "view": "profile",
+            "worldSlot": 1
+          }
+        },
+        {
+          "actorRow": 2612,
+          "worldRow": 361,
+          "actor": {
+            "actor": "rabbit",
+            "anchors": {
+              "face": [
+                48,
+                21
+              ],
+              "frontAxle": [
+                14,
+                51
+              ],
+              "handlebar": [
+                30,
+                24
+              ],
+              "hip": [
+                54,
+                38
+              ],
+              "nearElbow": [
+                49,
+                34
+              ],
+              "nearFoot": [
+                39,
+                49
+              ],
+              "nearGrip": [
+                35,
+                26
+              ],
+              "nearKnee": [
+                39,
+                42
+              ],
+              "neck": [
+                49,
+                30
+              ],
+              "rearAxle": [
+                73,
+                48
+              ]
+            },
+            "bike": "cruiser",
+            "bodyPaint": "2",
+            "color": "purple",
+            "cx": 52,
+            "cy": 38,
+            "design": "courier",
+            "facing": "left",
+            "gesture": "tucked",
+            "identity": "rabbit",
+            "kind": "varhare",
+            "lean": -6,
+            "object": "motorbike",
+            "paint": 2,
+            "pose": "riding",
+            "slot": 4,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "design": "snow-cone",
+            "floor": 60,
+            "height": 0,
+            "horizon": 34,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 7,
+            "setting": "mountains",
+            "slot": 1,
+            "style": 1274652176,
+            "sunX": 18,
+            "sunY": 14,
+            "view": "profile",
+            "worldSlot": 1
+          }
+        },
+        {
+          "actorRow": 2613,
+          "worldRow": 361,
+          "actor": {
+            "actor": "rabbit",
+            "anchors": {
+              "face": [
+                52,
+                17
+              ],
+              "frontAxle": [
+                21,
+                52
+              ],
+              "handlebar": [
+                28,
+                25
+              ],
+              "hip": [
+                55,
+                35
+              ],
+              "nearElbow": [
+                53,
+                32
+              ],
+              "nearFoot": [
+                39,
+                49
+              ],
+              "nearGrip": [
+                33,
+                27
+              ],
+              "nearKnee": [
+                43,
+                38
+              ],
+              "neck": [
+                53,
+                25
+              ],
+              "rearAxle": [
+                73,
+                52
+              ]
+            },
+            "bike": "scooter",
+            "bodyPaint": "0",
+            "color": "purple",
+            "cx": 52,
+            "cy": 38,
+            "design": "willow",
+            "facing": "left",
+            "gesture": "upright",
+            "identity": "rabbit",
+            "kind": "varhare",
+            "lean": -4,
+            "object": "motorbike",
+            "paint": 0,
+            "pose": "riding",
+            "slot": 5,
+            "view": "profile"
+          },
+          "world": {
+            "action": "riding",
+            "cx": 52,
+            "cy": 38,
+            "design": "snow-cone",
+            "floor": 60,
+            "height": 0,
+            "horizon": 34,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 7,
+            "setting": "mountains",
+            "slot": 1,
+            "style": 1274652176,
+            "sunX": 18,
+            "sunY": 14,
+            "view": "profile",
+            "worldSlot": 1
+          }
+        }
+      ],
+      "archive": "d55214fdc51f517f8923498ace756daa2a383bff9041f8e0cf102cef7ff95edb"
+    },
+    "fox": {
+      "meaning": {
+        "action": "fishing",
+        "actor": "fox",
+        "color": "blue",
+        "light": "dawn",
+        "setting": "canal",
+        "view": "profile"
+      },
+      "controls": [
+        {
+          "actorRow": 924,
+          "worldRow": 357,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "face": [
+                58,
+                22
+              ],
+              "frontAxle": [
+                16,
+                10
+              ],
+              "handlebar": [
+                50,
+                34
+              ],
+              "hip": [
+                60,
+                42
+              ],
+              "nearElbow": [
+                61,
+                37
+              ],
+              "nearFoot": [
+                53,
+                52
+              ],
+              "nearGrip": [
+                50,
+                34
+              ],
+              "nearKnee": [
+                57,
+                41
+              ],
+              "neck": [
+                58,
+                32
+              ],
+              "rearAxle": [
+                16,
+                55
+              ]
+            },
+            "color": "blue",
+            "cx": 61,
+            "cy": 42,
+            "design": "fern",
+            "facing": "left",
+            "gesture": "upright",
+            "kind": "varfish",
+            "lean": -6,
+            "paint": 0,
+            "slot": 0,
+            "view": "profile"
+          },
+          "world": {
+            "action": "fishing",
+            "cx": 59,
+            "design": "gable-row",
+            "floor": 48,
+            "horizon": 39,
+            "kind": "varworld",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "canal",
+            "style": 1112547268,
+            "sunX": 18,
+            "sunY": 20,
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 925,
+          "worldRow": 357,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "face": [
+                62,
+                25
+              ],
+              "frontAxle": [
+                18,
+                14
+              ],
+              "handlebar": [
+                54,
+                36
+              ],
+              "hip": [
+                63,
+                41
+              ],
+              "nearElbow": [
+                62,
+                37
+              ],
+              "nearFoot": [
+                58,
+                53
+              ],
+              "nearGrip": [
+                54,
+                36
+              ],
+              "nearKnee": [
+                58,
+                40
+              ],
+              "neck": [
+                62,
+                33
+              ],
+              "rearAxle": [
+                16,
+                53
+              ]
+            },
+            "color": "blue",
+            "cx": 61,
+            "cy": 42,
+            "design": "dune",
+            "facing": "left",
+            "gesture": "tucked",
+            "kind": "varfish",
+            "lean": -4,
+            "paint": 3,
+            "slot": 1,
+            "view": "profile"
+          },
+          "world": {
+            "action": "fishing",
+            "cx": 59,
+            "design": "gable-row",
+            "floor": 48,
+            "horizon": 39,
+            "kind": "varworld",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "canal",
+            "style": 1112547268,
+            "sunX": 18,
+            "sunY": 20,
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 926,
+          "worldRow": 357,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "face": [
+                57,
+                23
+              ],
+              "frontAxle": [
+                14,
+                18
+              ],
+              "handlebar": [
+                47,
+                34
+              ],
+              "hip": [
+                61,
+                40
+              ],
+              "nearElbow": [
+                61,
+                37
+              ],
+              "nearFoot": [
+                54,
+                52
+              ],
+              "nearGrip": [
+                47,
+                34
+              ],
+              "nearKnee": [
+                57,
+                39
+              ],
+              "neck": [
+                57,
+                31
+              ],
+              "rearAxle": [
+                14,
+                55
+              ]
+            },
+            "color": "blue",
+            "cx": 61,
+            "cy": 42,
+            "design": "spur",
+            "facing": "left",
+            "gesture": "upright",
+            "kind": "varfish",
+            "lean": -10,
+            "paint": 2,
+            "slot": 2,
+            "view": "profile"
+          },
+          "world": {
+            "action": "fishing",
+            "cx": 59,
+            "design": "gable-row",
+            "floor": 48,
+            "horizon": 39,
+            "kind": "varworld",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "canal",
+            "style": 1112547268,
+            "sunX": 18,
+            "sunY": 20,
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 927,
+          "worldRow": 357,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "face": [
+                58,
+                19
+              ],
+              "frontAxle": [
+                18,
+                6
+              ],
+              "handlebar": [
+                49,
+                30
+              ],
+              "hip": [
+                61,
+                38
+              ],
+              "nearElbow": [
+                60,
+                32
+              ],
+              "nearFoot": [
+                56,
+                49
+              ],
+              "nearGrip": [
+                49,
+                30
+              ],
+              "nearKnee": [
+                56,
+                37
+              ],
+              "neck": [
+                58,
+                28
+              ],
+              "rearAxle": [
+                15,
+                53
+              ]
+            },
+            "color": "blue",
+            "cx": 61,
+            "cy": 42,
+            "design": "brook",
+            "facing": "left",
+            "gesture": "upright",
+            "kind": "varfish",
+            "lean": -8,
+            "paint": 1,
+            "slot": 3,
+            "view": "profile"
+          },
+          "world": {
+            "action": "fishing",
+            "cx": 59,
+            "design": "gable-row",
+            "floor": 48,
+            "horizon": 39,
+            "kind": "varworld",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "canal",
+            "style": 1112547268,
+            "sunX": 18,
+            "sunY": 20,
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 928,
+          "worldRow": 357,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "face": [
+                58,
+                22
+              ],
+              "frontAxle": [
+                22,
+                10
+              ],
+              "handlebar": [
+                51,
+                33
+              ],
+              "hip": [
+                61,
+                40
+              ],
+              "nearElbow": [
+                61,
+                36
+              ],
+              "nearFoot": [
+                55,
+                50
+              ],
+              "nearGrip": [
+                51,
+                33
+              ],
+              "nearKnee": [
+                56,
+                39
+              ],
+              "neck": [
+                59,
+                32
+              ],
+              "rearAxle": [
+                21,
+                54
+              ]
+            },
+            "color": "blue",
+            "cx": 61,
+            "cy": 42,
+            "design": "fern",
+            "facing": "left",
+            "gesture": "tucked",
+            "kind": "varfish",
+            "lean": -6,
+            "paint": 3,
+            "slot": 4,
+            "view": "profile"
+          },
+          "world": {
+            "action": "fishing",
+            "cx": 59,
+            "design": "gable-row",
+            "floor": 48,
+            "horizon": 39,
+            "kind": "varworld",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "canal",
+            "style": 1112547268,
+            "sunX": 18,
+            "sunY": 20,
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 929,
+          "worldRow": 357,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "face": [
+                61,
+                20
+              ],
+              "frontAxle": [
+                22,
+                11
+              ],
+              "handlebar": [
+                52,
+                31
+              ],
+              "hip": [
+                61,
+                38
+              ],
+              "nearElbow": [
+                62,
+                34
+              ],
+              "nearFoot": [
+                54,
+                49
+              ],
+              "nearGrip": [
+                52,
+                31
+              ],
+              "nearKnee": [
+                58,
+                37
+              ],
+              "neck": [
+                61,
+                28
+              ],
+              "rearAxle": [
+                22,
+                55
+              ]
+            },
+            "color": "blue",
+            "cx": 61,
+            "cy": 42,
+            "design": "dune",
+            "facing": "left",
+            "gesture": "upright",
+            "kind": "varfish",
+            "lean": -4,
+            "paint": 2,
+            "slot": 5,
+            "view": "profile"
+          },
+          "world": {
+            "action": "fishing",
+            "cx": 59,
+            "design": "gable-row",
+            "floor": 48,
+            "horizon": 39,
+            "kind": "varworld",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "canal",
+            "style": 1112547268,
+            "sunX": 18,
+            "sunY": 20,
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 930,
+          "worldRow": 357,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "face": [
+                57,
+                26
+              ],
+              "frontAxle": [
+                15,
+                21
+              ],
+              "handlebar": [
+                48,
+                37
+              ],
+              "hip": [
+                60,
+                42
+              ],
+              "nearElbow": [
+                60,
+                40
+              ],
+              "nearFoot": [
+                54,
+                54
+              ],
+              "nearGrip": [
+                48,
+                37
+              ],
+              "nearKnee": [
+                56,
+                41
+              ],
+              "neck": [
+                56,
+                34
+              ],
+              "rearAxle": [
+                13,
+                54
+              ]
+            },
+            "color": "blue",
+            "cx": 61,
+            "cy": 42,
+            "design": "spur",
+            "facing": "left",
+            "gesture": "tucked",
+            "kind": "varfish",
+            "lean": -10,
+            "paint": 1,
+            "slot": 6,
+            "view": "profile"
+          },
+          "world": {
+            "action": "fishing",
+            "cx": 59,
+            "design": "gable-row",
+            "floor": 48,
+            "horizon": 39,
+            "kind": "varworld",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "canal",
+            "style": 1112547268,
+            "sunX": 18,
+            "sunY": 20,
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 931,
+          "worldRow": 357,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "face": [
+                60,
+                24
+              ],
+              "frontAxle": [
+                14,
+                9
+              ],
+              "handlebar": [
+                51,
+                35
+              ],
+              "hip": [
+                63,
+                41
+              ],
+              "nearElbow": [
+                64,
+                38
+              ],
+              "nearFoot": [
+                56,
+                52
+              ],
+              "nearGrip": [
+                51,
+                35
+              ],
+              "nearKnee": [
+                60,
+                40
+              ],
+              "neck": [
+                60,
+                33
+              ],
+              "rearAxle": [
+                13,
+                55
+              ]
+            },
+            "color": "blue",
+            "cx": 61,
+            "cy": 42,
+            "design": "brook",
+            "facing": "left",
+            "gesture": "tucked",
+            "kind": "varfish",
+            "lean": -8,
+            "paint": 0,
+            "slot": 7,
+            "view": "profile"
+          },
+          "world": {
+            "action": "fishing",
+            "cx": 59,
+            "design": "gable-row",
+            "floor": 48,
+            "horizon": 39,
+            "kind": "varworld",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "canal",
+            "style": 1112547268,
+            "sunX": 18,
+            "sunY": 20,
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 932,
+          "worldRow": 357,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "face": [
+                59,
+                20
+              ],
+              "frontAxle": [
+                19,
+                11
+              ],
+              "handlebar": [
+                50,
+                31
+              ],
+              "hip": [
+                61,
+                38
+              ],
+              "nearElbow": [
+                60,
+                33
+              ],
+              "nearFoot": [
+                56,
+                49
+              ],
+              "nearGrip": [
+                50,
+                31
+              ],
+              "nearKnee": [
+                56,
+                37
+              ],
+              "neck": [
+                59,
+                29
+              ],
+              "rearAxle": [
+                16,
+                53
+              ]
+            },
+            "color": "blue",
+            "cx": 61,
+            "cy": 42,
+            "design": "fern",
+            "facing": "left",
+            "gesture": "upright",
+            "kind": "varfish",
+            "lean": -6,
+            "paint": 2,
+            "slot": 8,
+            "view": "profile"
+          },
+          "world": {
+            "action": "fishing",
+            "cx": 59,
+            "design": "gable-row",
+            "floor": 48,
+            "horizon": 39,
+            "kind": "varworld",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "canal",
+            "style": 1112547268,
+            "sunX": 18,
+            "sunY": 20,
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 933,
+          "worldRow": 357,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "face": [
+                63,
+                24
+              ],
+              "frontAxle": [
+                21,
+                14
+              ],
+              "handlebar": [
+                55,
+                36
+              ],
+              "hip": [
+                63,
+                41
+              ],
+              "nearElbow": [
+                63,
+                38
+              ],
+              "nearFoot": [
+                57,
+                53
+              ],
+              "nearGrip": [
+                55,
+                36
+              ],
+              "nearKnee": [
+                59,
+                40
+              ],
+              "neck": [
+                62,
+                33
+              ],
+              "rearAxle": [
+                20,
+                54
+              ]
+            },
+            "color": "blue",
+            "cx": 61,
+            "cy": 42,
+            "design": "spur",
+            "facing": "left",
+            "gesture": "tucked",
+            "kind": "varfish",
+            "lean": -4,
+            "paint": 1,
+            "slot": 9,
+            "view": "profile"
+          },
+          "world": {
+            "action": "fishing",
+            "cx": 59,
+            "design": "gable-row",
+            "floor": 48,
+            "horizon": 39,
+            "kind": "varworld",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "canal",
+            "style": 1112547268,
+            "sunX": 18,
+            "sunY": 20,
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 924,
+          "worldRow": 358,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "face": [
+                58,
+                22
+              ],
+              "frontAxle": [
+                16,
+                10
+              ],
+              "handlebar": [
+                50,
+                34
+              ],
+              "hip": [
+                60,
+                42
+              ],
+              "nearElbow": [
+                61,
+                37
+              ],
+              "nearFoot": [
+                53,
+                52
+              ],
+              "nearGrip": [
+                50,
+                34
+              ],
+              "nearKnee": [
+                57,
+                41
+              ],
+              "neck": [
+                58,
+                32
+              ],
+              "rearAxle": [
+                16,
+                55
+              ]
+            },
+            "color": "blue",
+            "cx": 61,
+            "cy": 42,
+            "design": "fern",
+            "facing": "left",
+            "gesture": "upright",
+            "kind": "varfish",
+            "lean": -6,
+            "paint": 0,
+            "slot": 0,
+            "view": "profile"
+          },
+          "world": {
+            "action": "fishing",
+            "cx": 57,
+            "design": "tile-canal",
+            "floor": 47,
+            "horizon": 38,
+            "kind": "varworld",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "canal",
+            "style": 796281346,
+            "sunX": 21,
+            "sunY": 21,
+            "worldSlot": 1
+          }
+        },
+        {
+          "actorRow": 925,
+          "worldRow": 358,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "face": [
+                62,
+                25
+              ],
+              "frontAxle": [
+                18,
+                14
+              ],
+              "handlebar": [
+                54,
+                36
+              ],
+              "hip": [
+                63,
+                41
+              ],
+              "nearElbow": [
+                62,
+                37
+              ],
+              "nearFoot": [
+                58,
+                53
+              ],
+              "nearGrip": [
+                54,
+                36
+              ],
+              "nearKnee": [
+                58,
+                40
+              ],
+              "neck": [
+                62,
+                33
+              ],
+              "rearAxle": [
+                16,
+                53
+              ]
+            },
+            "color": "blue",
+            "cx": 61,
+            "cy": 42,
+            "design": "dune",
+            "facing": "left",
+            "gesture": "tucked",
+            "kind": "varfish",
+            "lean": -4,
+            "paint": 3,
+            "slot": 1,
+            "view": "profile"
+          },
+          "world": {
+            "action": "fishing",
+            "cx": 57,
+            "design": "tile-canal",
+            "floor": 47,
+            "horizon": 38,
+            "kind": "varworld",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "canal",
+            "style": 796281346,
+            "sunX": 21,
+            "sunY": 21,
+            "worldSlot": 1
+          }
+        },
+        {
+          "actorRow": 926,
+          "worldRow": 358,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "face": [
+                57,
+                23
+              ],
+              "frontAxle": [
+                14,
+                18
+              ],
+              "handlebar": [
+                47,
+                34
+              ],
+              "hip": [
+                61,
+                40
+              ],
+              "nearElbow": [
+                61,
+                37
+              ],
+              "nearFoot": [
+                54,
+                52
+              ],
+              "nearGrip": [
+                47,
+                34
+              ],
+              "nearKnee": [
+                57,
+                39
+              ],
+              "neck": [
+                57,
+                31
+              ],
+              "rearAxle": [
+                14,
+                55
+              ]
+            },
+            "color": "blue",
+            "cx": 61,
+            "cy": 42,
+            "design": "spur",
+            "facing": "left",
+            "gesture": "upright",
+            "kind": "varfish",
+            "lean": -10,
+            "paint": 2,
+            "slot": 2,
+            "view": "profile"
+          },
+          "world": {
+            "action": "fishing",
+            "cx": 57,
+            "design": "tile-canal",
+            "floor": 47,
+            "horizon": 38,
+            "kind": "varworld",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "canal",
+            "style": 796281346,
+            "sunX": 21,
+            "sunY": 21,
+            "worldSlot": 1
+          }
+        },
+        {
+          "actorRow": 927,
+          "worldRow": 358,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "face": [
+                58,
+                19
+              ],
+              "frontAxle": [
+                18,
+                6
+              ],
+              "handlebar": [
+                49,
+                30
+              ],
+              "hip": [
+                61,
+                38
+              ],
+              "nearElbow": [
+                60,
+                32
+              ],
+              "nearFoot": [
+                56,
+                49
+              ],
+              "nearGrip": [
+                49,
+                30
+              ],
+              "nearKnee": [
+                56,
+                37
+              ],
+              "neck": [
+                58,
+                28
+              ],
+              "rearAxle": [
+                15,
+                53
+              ]
+            },
+            "color": "blue",
+            "cx": 61,
+            "cy": 42,
+            "design": "brook",
+            "facing": "left",
+            "gesture": "upright",
+            "kind": "varfish",
+            "lean": -8,
+            "paint": 1,
+            "slot": 3,
+            "view": "profile"
+          },
+          "world": {
+            "action": "fishing",
+            "cx": 57,
+            "design": "tile-canal",
+            "floor": 47,
+            "horizon": 38,
+            "kind": "varworld",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "canal",
+            "style": 796281346,
+            "sunX": 21,
+            "sunY": 21,
+            "worldSlot": 1
+          }
+        },
+        {
+          "actorRow": 928,
+          "worldRow": 358,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "face": [
+                58,
+                22
+              ],
+              "frontAxle": [
+                22,
+                10
+              ],
+              "handlebar": [
+                51,
+                33
+              ],
+              "hip": [
+                61,
+                40
+              ],
+              "nearElbow": [
+                61,
+                36
+              ],
+              "nearFoot": [
+                55,
+                50
+              ],
+              "nearGrip": [
+                51,
+                33
+              ],
+              "nearKnee": [
+                56,
+                39
+              ],
+              "neck": [
+                59,
+                32
+              ],
+              "rearAxle": [
+                21,
+                54
+              ]
+            },
+            "color": "blue",
+            "cx": 61,
+            "cy": 42,
+            "design": "fern",
+            "facing": "left",
+            "gesture": "tucked",
+            "kind": "varfish",
+            "lean": -6,
+            "paint": 3,
+            "slot": 4,
+            "view": "profile"
+          },
+          "world": {
+            "action": "fishing",
+            "cx": 57,
+            "design": "tile-canal",
+            "floor": 47,
+            "horizon": 38,
+            "kind": "varworld",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "canal",
+            "style": 796281346,
+            "sunX": 21,
+            "sunY": 21,
+            "worldSlot": 1
+          }
+        },
+        {
+          "actorRow": 929,
+          "worldRow": 358,
+          "actor": {
+            "actor": "fox",
+            "anchors": {
+              "face": [
+                61,
+                20
+              ],
+              "frontAxle": [
+                22,
+                11
+              ],
+              "handlebar": [
+                52,
+                31
+              ],
+              "hip": [
+                61,
+                38
+              ],
+              "nearElbow": [
+                62,
+                34
+              ],
+              "nearFoot": [
+                54,
+                49
+              ],
+              "nearGrip": [
+                52,
+                31
+              ],
+              "nearKnee": [
+                58,
+                37
+              ],
+              "neck": [
+                61,
+                28
+              ],
+              "rearAxle": [
+                22,
+                55
+              ]
+            },
+            "color": "blue",
+            "cx": 61,
+            "cy": 42,
+            "design": "dune",
+            "facing": "left",
+            "gesture": "upright",
+            "kind": "varfish",
+            "lean": -4,
+            "paint": 2,
+            "slot": 5,
+            "view": "profile"
+          },
+          "world": {
+            "action": "fishing",
+            "cx": 57,
+            "design": "tile-canal",
+            "floor": 47,
+            "horizon": 38,
+            "kind": "varworld",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "canal",
+            "style": 796281346,
+            "sunX": 21,
+            "sunY": 21,
+            "worldSlot": 1
+          }
+        }
+      ],
+      "archive": "45a5d100588628c3009dcee1c0a19c8a5ea85150a6c912352d01c5451e5e52f5"
+    },
+    "toad": {
+      "meaning": {
+        "action": "driving",
+        "actor": "toad",
+        "color": "blue",
+        "light": "sunset",
+        "setting": "cherry grove",
+        "view": "profile"
+      },
+      "controls": [
+        {
+          "actorRow": 1370,
+          "worldRow": 27,
+          "actor": {
+            "actor": "toad",
+            "anchors": {
+              "face": [
+                51,
+                16
+              ],
+              "frontAxle": [
+                19,
+                50
+              ],
+              "handlebar": [
+                36,
+                30
+              ],
+              "hip": [
+                55,
+                41
+              ],
+              "nearElbow": [
+                55,
+                35
+              ],
+              "nearFoot": [
+                44,
+                47
+              ],
+              "nearGrip": [
+                41,
+                32
+              ],
+              "nearKnee": [
+                43,
+                40
+              ],
+              "neck": [
+                52,
+                28
+              ],
+              "rearAxle": [
+                75,
+                50
+              ]
+            },
+            "color": "blue",
+            "cx": 55,
+            "cy": 41,
+            "design": "brook",
+            "facing": "left",
+            "gesture": "steering left",
+            "kind": "vardrive",
+            "lean": -3,
+            "object": "convertible",
+            "paint": 3,
+            "slot": 0,
+            "view": "profile"
+          },
+          "world": {
+            "action": "driving",
+            "cx": 55,
+            "cy": 41,
+            "design": "snow-roofs",
+            "floor": 59,
+            "height": 0,
+            "horizon": 33,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "cherry grove",
+            "slot": 0,
+            "style": 142344452,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile",
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 1371,
+          "worldRow": 27,
+          "actor": {
+            "actor": "toad",
+            "anchors": {
+              "face": [
+                48,
+                19
+              ],
+              "frontAxle": [
+                20,
+                51
+              ],
+              "handlebar": [
+                36,
+                28
+              ],
+              "hip": [
+                55,
+                41
+              ],
+              "nearElbow": [
+                55,
+                34
+              ],
+              "nearFoot": [
+                44,
+                47
+              ],
+              "nearGrip": [
+                41,
+                27
+              ],
+              "nearKnee": [
+                43,
+                40
+              ],
+              "neck": [
+                50,
+                29
+              ],
+              "rearAxle": [
+                73,
+                51
+              ]
+            },
+            "color": "blue",
+            "cx": 55,
+            "cy": 41,
+            "design": "dune",
+            "facing": "left",
+            "gesture": "steering right",
+            "kind": "vardrive",
+            "lean": -5,
+            "object": "convertible",
+            "paint": 0,
+            "slot": 1,
+            "view": "profile"
+          },
+          "world": {
+            "action": "driving",
+            "cx": 55,
+            "cy": 41,
+            "design": "snow-roofs",
+            "floor": 59,
+            "height": 0,
+            "horizon": 33,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "cherry grove",
+            "slot": 0,
+            "style": 142344452,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile",
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 1372,
+          "worldRow": 27,
+          "actor": {
+            "actor": "toad",
+            "anchors": {
+              "face": [
+                51,
+                19
+              ],
+              "frontAxle": [
+                17,
+                48
+              ],
+              "handlebar": [
+                35,
+                29
+              ],
+              "hip": [
+                55,
+                41
+              ],
+              "nearElbow": [
+                55,
+                34
+              ],
+              "nearFoot": [
+                44,
+                47
+              ],
+              "nearGrip": [
+                41,
+                30
+              ],
+              "nearKnee": [
+                43,
+                40
+              ],
+              "neck": [
+                54,
+                27
+              ],
+              "rearAxle": [
+                77,
+                47
+              ]
+            },
+            "color": "blue",
+            "cx": 55,
+            "cy": 41,
+            "design": "willow",
+            "facing": "left",
+            "gesture": "steering left",
+            "kind": "vardrive",
+            "lean": -1,
+            "object": "convertible",
+            "paint": 1,
+            "slot": 2,
+            "view": "profile"
+          },
+          "world": {
+            "action": "driving",
+            "cx": 55,
+            "cy": 41,
+            "design": "snow-roofs",
+            "floor": 59,
+            "height": 0,
+            "horizon": 33,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "cherry grove",
+            "slot": 0,
+            "style": 142344452,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile",
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 1373,
+          "worldRow": 27,
+          "actor": {
+            "actor": "toad",
+            "anchors": {
+              "face": [
+                52,
+                18
+              ],
+              "frontAxle": [
+                18,
+                50
+              ],
+              "handlebar": [
+                35,
+                29
+              ],
+              "hip": [
+                55,
+                41
+              ],
+              "nearElbow": [
+                55,
+                34
+              ],
+              "nearFoot": [
+                44,
+                47
+              ],
+              "nearGrip": [
+                40,
+                27
+              ],
+              "nearKnee": [
+                43,
+                40
+              ],
+              "neck": [
+                52,
+                29
+              ],
+              "rearAxle": [
+                75,
+                50
+              ]
+            },
+            "color": "blue",
+            "cx": 55,
+            "cy": 41,
+            "design": "spade",
+            "facing": "left",
+            "gesture": "steering right",
+            "kind": "vardrive",
+            "lean": -3,
+            "object": "convertible",
+            "paint": 2,
+            "slot": 3,
+            "view": "profile"
+          },
+          "world": {
+            "action": "driving",
+            "cx": 55,
+            "cy": 41,
+            "design": "snow-roofs",
+            "floor": 59,
+            "height": 0,
+            "horizon": 33,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "cherry grove",
+            "slot": 0,
+            "style": 142344452,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile",
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 1374,
+          "worldRow": 27,
+          "actor": {
+            "actor": "toad",
+            "anchors": {
+              "face": [
+                49,
+                16
+              ],
+              "frontAxle": [
+                17,
+                48
+              ],
+              "handlebar": [
+                39,
+                27
+              ],
+              "hip": [
+                55,
+                41
+              ],
+              "nearElbow": [
+                55,
+                34
+              ],
+              "nearFoot": [
+                44,
+                47
+              ],
+              "nearGrip": [
+                44,
+                28
+              ],
+              "nearKnee": [
+                43,
+                40
+              ],
+              "neck": [
+                50,
+                28
+              ],
+              "rearAxle": [
+                77,
+                47
+              ]
+            },
+            "color": "blue",
+            "cx": 55,
+            "cy": 41,
+            "design": "brook",
+            "facing": "left",
+            "gesture": "steering left",
+            "kind": "vardrive",
+            "lean": -5,
+            "object": "convertible",
+            "paint": 0,
+            "slot": 4,
+            "view": "profile"
+          },
+          "world": {
+            "action": "driving",
+            "cx": 55,
+            "cy": 41,
+            "design": "snow-roofs",
+            "floor": 59,
+            "height": 0,
+            "horizon": 33,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "cherry grove",
+            "slot": 0,
+            "style": 142344452,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile",
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 1375,
+          "worldRow": 27,
+          "actor": {
+            "actor": "toad",
+            "anchors": {
+              "face": [
+                52,
+                19
+              ],
+              "frontAxle": [
+                18,
+                50
+              ],
+              "handlebar": [
+                37,
+                29
+              ],
+              "hip": [
+                55,
+                41
+              ],
+              "nearElbow": [
+                59,
+                36
+              ],
+              "nearFoot": [
+                44,
+                47
+              ],
+              "nearGrip": [
+                42,
+                31
+              ],
+              "nearKnee": [
+                43,
+                40
+              ],
+              "neck": [
+                54,
+                29
+              ],
+              "rearAxle": [
+                75,
+                50
+              ]
+            },
+            "color": "blue",
+            "cx": 55,
+            "cy": 41,
+            "design": "dune",
+            "facing": "left",
+            "gesture": "steering left",
+            "kind": "vardrive",
+            "lean": -1,
+            "object": "convertible",
+            "paint": 1,
+            "slot": 5,
+            "view": "profile"
+          },
+          "world": {
+            "action": "driving",
+            "cx": 55,
+            "cy": 41,
+            "design": "snow-roofs",
+            "floor": 59,
+            "height": 0,
+            "horizon": 33,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "cherry grove",
+            "slot": 0,
+            "style": 142344452,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile",
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 1376,
+          "worldRow": 27,
+          "actor": {
+            "actor": "toad",
+            "anchors": {
+              "face": [
+                49,
+                19
+              ],
+              "frontAxle": [
+                19,
+                50
+              ],
+              "handlebar": [
+                36,
+                28
+              ],
+              "hip": [
+                55,
+                41
+              ],
+              "nearElbow": [
+                54,
+                32
+              ],
+              "nearFoot": [
+                44,
+                47
+              ],
+              "nearGrip": [
+                42,
+                27
+              ],
+              "nearKnee": [
+                43,
+                40
+              ],
+              "neck": [
+                52,
+                27
+              ],
+              "rearAxle": [
+                75,
+                50
+              ]
+            },
+            "color": "blue",
+            "cx": 55,
+            "cy": 41,
+            "design": "willow",
+            "facing": "left",
+            "gesture": "steering right",
+            "kind": "vardrive",
+            "lean": -3,
+            "object": "convertible",
+            "paint": 2,
+            "slot": 6,
+            "view": "profile"
+          },
+          "world": {
+            "action": "driving",
+            "cx": 55,
+            "cy": 41,
+            "design": "snow-roofs",
+            "floor": 59,
+            "height": 0,
+            "horizon": 33,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "cherry grove",
+            "slot": 0,
+            "style": 142344452,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile",
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 1377,
+          "worldRow": 27,
+          "actor": {
+            "actor": "toad",
+            "anchors": {
+              "face": [
+                50,
+                16
+              ],
+              "frontAxle": [
+                20,
+                51
+              ],
+              "handlebar": [
+                34,
+                28
+              ],
+              "hip": [
+                55,
+                41
+              ],
+              "nearElbow": [
+                53,
+                35
+              ],
+              "nearFoot": [
+                44,
+                47
+              ],
+              "nearGrip": [
+                39,
+                30
+              ],
+              "nearKnee": [
+                43,
+                40
+              ],
+              "neck": [
+                50,
+                28
+              ],
+              "rearAxle": [
+                73,
+                51
+              ]
+            },
+            "color": "blue",
+            "cx": 55,
+            "cy": 41,
+            "design": "spade",
+            "facing": "left",
+            "gesture": "steering left",
+            "kind": "vardrive",
+            "lean": -5,
+            "object": "convertible",
+            "paint": 3,
+            "slot": 7,
+            "view": "profile"
+          },
+          "world": {
+            "action": "driving",
+            "cx": 55,
+            "cy": 41,
+            "design": "snow-roofs",
+            "floor": 59,
+            "height": 0,
+            "horizon": 33,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "cherry grove",
+            "slot": 0,
+            "style": 142344452,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile",
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 1378,
+          "worldRow": 27,
+          "actor": {
+            "actor": "toad",
+            "anchors": {
+              "face": [
+                52,
+                18
+              ],
+              "frontAxle": [
+                18,
+                50
+              ],
+              "handlebar": [
+                35,
+                29
+              ],
+              "hip": [
+                55,
+                41
+              ],
+              "nearElbow": [
+                56,
+                33
+              ],
+              "nearFoot": [
+                44,
+                47
+              ],
+              "nearGrip": [
+                40,
+                27
+              ],
+              "nearKnee": [
+                43,
+                40
+              ],
+              "neck": [
+                54,
+                28
+              ],
+              "rearAxle": [
+                75,
+                50
+              ]
+            },
+            "color": "blue",
+            "cx": 55,
+            "cy": 41,
+            "design": "brook",
+            "facing": "left",
+            "gesture": "steering right",
+            "kind": "vardrive",
+            "lean": -1,
+            "object": "convertible",
+            "paint": 1,
+            "slot": 8,
+            "view": "profile"
+          },
+          "world": {
+            "action": "driving",
+            "cx": 55,
+            "cy": 41,
+            "design": "snow-roofs",
+            "floor": 59,
+            "height": 0,
+            "horizon": 33,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "cherry grove",
+            "slot": 0,
+            "style": 142344452,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile",
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 1379,
+          "worldRow": 27,
+          "actor": {
+            "actor": "toad",
+            "anchors": {
+              "face": [
+                50,
+                17
+              ],
+              "frontAxle": [
+                20,
+                51
+              ],
+              "handlebar": [
+                38,
+                28
+              ],
+              "hip": [
+                55,
+                41
+              ],
+              "nearElbow": [
+                55,
+                33
+              ],
+              "nearFoot": [
+                44,
+                47
+              ],
+              "nearGrip": [
+                44,
+                29
+              ],
+              "nearKnee": [
+                43,
+                40
+              ],
+              "neck": [
+                52,
+                27
+              ],
+              "rearAxle": [
+                73,
+                51
+              ]
+            },
+            "color": "blue",
+            "cx": 55,
+            "cy": 41,
+            "design": "willow",
+            "facing": "left",
+            "gesture": "steering left",
+            "kind": "vardrive",
+            "lean": -3,
+            "object": "convertible",
+            "paint": 2,
+            "slot": 9,
+            "view": "profile"
+          },
+          "world": {
+            "action": "driving",
+            "cx": 55,
+            "cy": 41,
+            "design": "snow-roofs",
+            "floor": 59,
+            "height": 0,
+            "horizon": 33,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 5,
+            "setting": "cherry grove",
+            "slot": 0,
+            "style": 142344452,
+            "sunX": 14,
+            "sunY": 18,
+            "view": "profile",
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 1370,
+          "worldRow": 28,
+          "actor": {
+            "actor": "toad",
+            "anchors": {
+              "face": [
+                51,
+                16
+              ],
+              "frontAxle": [
+                19,
+                50
+              ],
+              "handlebar": [
+                36,
+                30
+              ],
+              "hip": [
+                55,
+                41
+              ],
+              "nearElbow": [
+                55,
+                35
+              ],
+              "nearFoot": [
+                44,
+                47
+              ],
+              "nearGrip": [
+                41,
+                32
+              ],
+              "nearKnee": [
+                43,
+                40
+              ],
+              "neck": [
+                52,
+                28
+              ],
+              "rearAxle": [
+                75,
+                50
+              ]
+            },
+            "color": "blue",
+            "cx": 55,
+            "cy": 41,
+            "design": "brook",
+            "facing": "left",
+            "gesture": "steering left",
+            "kind": "vardrive",
+            "lean": -3,
+            "object": "convertible",
+            "paint": 3,
+            "slot": 0,
+            "view": "profile"
+          },
+          "world": {
+            "action": "driving",
+            "cx": 55,
+            "cy": 41,
+            "design": "old-sakura",
+            "floor": 59,
+            "height": 0,
+            "horizon": 34,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 6,
+            "setting": "cherry grove",
+            "slot": 1,
+            "style": 572618726,
+            "sunX": 18,
+            "sunY": 13,
+            "view": "profile",
+            "worldSlot": 1
+          }
+        },
+        {
+          "actorRow": 1371,
+          "worldRow": 28,
+          "actor": {
+            "actor": "toad",
+            "anchors": {
+              "face": [
+                48,
+                19
+              ],
+              "frontAxle": [
+                20,
+                51
+              ],
+              "handlebar": [
+                36,
+                28
+              ],
+              "hip": [
+                55,
+                41
+              ],
+              "nearElbow": [
+                55,
+                34
+              ],
+              "nearFoot": [
+                44,
+                47
+              ],
+              "nearGrip": [
+                41,
+                27
+              ],
+              "nearKnee": [
+                43,
+                40
+              ],
+              "neck": [
+                50,
+                29
+              ],
+              "rearAxle": [
+                73,
+                51
+              ]
+            },
+            "color": "blue",
+            "cx": 55,
+            "cy": 41,
+            "design": "dune",
+            "facing": "left",
+            "gesture": "steering right",
+            "kind": "vardrive",
+            "lean": -5,
+            "object": "convertible",
+            "paint": 0,
+            "slot": 1,
+            "view": "profile"
+          },
+          "world": {
+            "action": "driving",
+            "cx": 55,
+            "cy": 41,
+            "design": "old-sakura",
+            "floor": 59,
+            "height": 0,
+            "horizon": 34,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 6,
+            "setting": "cherry grove",
+            "slot": 1,
+            "style": 572618726,
+            "sunX": 18,
+            "sunY": 13,
+            "view": "profile",
+            "worldSlot": 1
+          }
+        },
+        {
+          "actorRow": 1372,
+          "worldRow": 28,
+          "actor": {
+            "actor": "toad",
+            "anchors": {
+              "face": [
+                51,
+                19
+              ],
+              "frontAxle": [
+                17,
+                48
+              ],
+              "handlebar": [
+                35,
+                29
+              ],
+              "hip": [
+                55,
+                41
+              ],
+              "nearElbow": [
+                55,
+                34
+              ],
+              "nearFoot": [
+                44,
+                47
+              ],
+              "nearGrip": [
+                41,
+                30
+              ],
+              "nearKnee": [
+                43,
+                40
+              ],
+              "neck": [
+                54,
+                27
+              ],
+              "rearAxle": [
+                77,
+                47
+              ]
+            },
+            "color": "blue",
+            "cx": 55,
+            "cy": 41,
+            "design": "willow",
+            "facing": "left",
+            "gesture": "steering left",
+            "kind": "vardrive",
+            "lean": -1,
+            "object": "convertible",
+            "paint": 1,
+            "slot": 2,
+            "view": "profile"
+          },
+          "world": {
+            "action": "driving",
+            "cx": 55,
+            "cy": 41,
+            "design": "old-sakura",
+            "floor": 59,
+            "height": 0,
+            "horizon": 34,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 6,
+            "setting": "cherry grove",
+            "slot": 1,
+            "style": 572618726,
+            "sunX": 18,
+            "sunY": 13,
+            "view": "profile",
+            "worldSlot": 1
+          }
+        },
+        {
+          "actorRow": 1373,
+          "worldRow": 28,
+          "actor": {
+            "actor": "toad",
+            "anchors": {
+              "face": [
+                52,
+                18
+              ],
+              "frontAxle": [
+                18,
+                50
+              ],
+              "handlebar": [
+                35,
+                29
+              ],
+              "hip": [
+                55,
+                41
+              ],
+              "nearElbow": [
+                55,
+                34
+              ],
+              "nearFoot": [
+                44,
+                47
+              ],
+              "nearGrip": [
+                40,
+                27
+              ],
+              "nearKnee": [
+                43,
+                40
+              ],
+              "neck": [
+                52,
+                29
+              ],
+              "rearAxle": [
+                75,
+                50
+              ]
+            },
+            "color": "blue",
+            "cx": 55,
+            "cy": 41,
+            "design": "spade",
+            "facing": "left",
+            "gesture": "steering right",
+            "kind": "vardrive",
+            "lean": -3,
+            "object": "convertible",
+            "paint": 2,
+            "slot": 3,
+            "view": "profile"
+          },
+          "world": {
+            "action": "driving",
+            "cx": 55,
+            "cy": 41,
+            "design": "old-sakura",
+            "floor": 59,
+            "height": 0,
+            "horizon": 34,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 6,
+            "setting": "cherry grove",
+            "slot": 1,
+            "style": 572618726,
+            "sunX": 18,
+            "sunY": 13,
+            "view": "profile",
+            "worldSlot": 1
+          }
+        },
+        {
+          "actorRow": 1374,
+          "worldRow": 28,
+          "actor": {
+            "actor": "toad",
+            "anchors": {
+              "face": [
+                49,
+                16
+              ],
+              "frontAxle": [
+                17,
+                48
+              ],
+              "handlebar": [
+                39,
+                27
+              ],
+              "hip": [
+                55,
+                41
+              ],
+              "nearElbow": [
+                55,
+                34
+              ],
+              "nearFoot": [
+                44,
+                47
+              ],
+              "nearGrip": [
+                44,
+                28
+              ],
+              "nearKnee": [
+                43,
+                40
+              ],
+              "neck": [
+                50,
+                28
+              ],
+              "rearAxle": [
+                77,
+                47
+              ]
+            },
+            "color": "blue",
+            "cx": 55,
+            "cy": 41,
+            "design": "brook",
+            "facing": "left",
+            "gesture": "steering left",
+            "kind": "vardrive",
+            "lean": -5,
+            "object": "convertible",
+            "paint": 0,
+            "slot": 4,
+            "view": "profile"
+          },
+          "world": {
+            "action": "driving",
+            "cx": 55,
+            "cy": 41,
+            "design": "old-sakura",
+            "floor": 59,
+            "height": 0,
+            "horizon": 34,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 6,
+            "setting": "cherry grove",
+            "slot": 1,
+            "style": 572618726,
+            "sunX": 18,
+            "sunY": 13,
+            "view": "profile",
+            "worldSlot": 1
+          }
+        },
+        {
+          "actorRow": 1375,
+          "worldRow": 28,
+          "actor": {
+            "actor": "toad",
+            "anchors": {
+              "face": [
+                52,
+                19
+              ],
+              "frontAxle": [
+                18,
+                50
+              ],
+              "handlebar": [
+                37,
+                29
+              ],
+              "hip": [
+                55,
+                41
+              ],
+              "nearElbow": [
+                59,
+                36
+              ],
+              "nearFoot": [
+                44,
+                47
+              ],
+              "nearGrip": [
+                42,
+                31
+              ],
+              "nearKnee": [
+                43,
+                40
+              ],
+              "neck": [
+                54,
+                29
+              ],
+              "rearAxle": [
+                75,
+                50
+              ]
+            },
+            "color": "blue",
+            "cx": 55,
+            "cy": 41,
+            "design": "dune",
+            "facing": "left",
+            "gesture": "steering left",
+            "kind": "vardrive",
+            "lean": -1,
+            "object": "convertible",
+            "paint": 1,
+            "slot": 5,
+            "view": "profile"
+          },
+          "world": {
+            "action": "driving",
+            "cx": 55,
+            "cy": 41,
+            "design": "old-sakura",
+            "floor": 59,
+            "height": 0,
+            "horizon": 34,
+            "kind": "varworld",
+            "light": "sunset",
+            "radius": 6,
+            "setting": "cherry grove",
+            "slot": 1,
+            "style": 572618726,
+            "sunX": 18,
+            "sunY": 13,
+            "view": "profile",
+            "worldSlot": 1
+          }
+        }
+      ],
+      "archive": "a87db7c72527de257937f76656b2f3995e515ed7ce39c5bcd94a8ed75b0b0ba9"
+    },
+    "cat": {
+      "meaning": {
+        "action": "playing keys",
+        "actor": "cat",
+        "color": "golden",
+        "light": "dawn",
+        "setting": "pine lake",
+        "view": "profile"
+      },
+      "controls": [
+        {
+          "actorRow": 2700,
+          "worldRow": 177,
+          "actor": {
+            "actor": "cat",
+            "anchors": {
+              "face": [
+                56,
+                18
+              ],
+              "frontAxle": [
+                8,
+                37
+              ],
+              "handlebar": [
+                29,
+                36
+              ],
+              "hip": [
+                62,
+                40
+              ],
+              "nearElbow": [
+                51,
+                28
+              ],
+              "nearFoot": [
+                53,
+                52
+              ],
+              "nearGrip": [
+                40,
+                35
+              ],
+              "nearKnee": [
+                56,
+                41
+              ],
+              "neck": [
+                57,
+                25
+              ],
+              "rearAxle": [
+                49,
+                37
+              ]
+            },
+            "color": "golden",
+            "cx": 57,
+            "cy": 40,
+            "design": "marmalade",
+            "facing": "left",
+            "gesture": "upright",
+            "kind": "varkeys",
+            "lean": -6,
+            "paint": 0,
+            "slot": 0,
+            "view": "profile"
+          },
+          "world": {
+            "action": "playing keys",
+            "cx": 55,
+            "design": "fir-islet",
+            "floor": 54,
+            "horizon": 35,
+            "kind": "varworld",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "pine lake",
+            "style": 1950144449,
+            "sunX": 15,
+            "sunY": 19,
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 2701,
+          "worldRow": 177,
+          "actor": {
+            "actor": "cat",
+            "anchors": {
+              "face": [
+                57,
+                21
+              ],
+              "frontAxle": [
+                9,
+                35
+              ],
+              "handlebar": [
+                29,
+                34
+              ],
+              "hip": [
+                63,
+                40
+              ],
+              "nearElbow": [
+                44,
+                33
+              ],
+              "nearFoot": [
+                51,
+                52
+              ],
+              "nearGrip": [
+                37,
+                33
+              ],
+              "nearKnee": [
+                57,
+                41
+              ],
+              "neck": [
+                58,
+                28
+              ],
+              "rearAxle": [
+                49,
+                35
+              ]
+            },
+            "color": "golden",
+            "cx": 57,
+            "cy": 40,
+            "design": "lynx",
+            "facing": "left",
+            "gesture": "tucked",
+            "kind": "varkeys",
+            "lean": -4,
+            "paint": 1,
+            "slot": 1,
+            "view": "profile"
+          },
+          "world": {
+            "action": "playing keys",
+            "cx": 55,
+            "design": "fir-islet",
+            "floor": 54,
+            "horizon": 35,
+            "kind": "varworld",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "pine lake",
+            "style": 1950144449,
+            "sunX": 15,
+            "sunY": 19,
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 2702,
+          "worldRow": 177,
+          "actor": {
+            "actor": "cat",
+            "anchors": {
+              "face": [
+                53,
+                20
+              ],
+              "frontAxle": [
+                7,
+                37
+              ],
+              "handlebar": [
+                28,
+                36
+              ],
+              "hip": [
+                61,
+                40
+              ],
+              "nearElbow": [
+                48,
+                32
+              ],
+              "nearFoot": [
+                53,
+                52
+              ],
+              "nearGrip": [
+                37,
+                35
+              ],
+              "nearKnee": [
+                55,
+                41
+              ],
+              "neck": [
+                54,
+                27
+              ],
+              "rearAxle": [
+                49,
+                37
+              ]
+            },
+            "color": "golden",
+            "cx": 57,
+            "cy": 40,
+            "design": "cloudcoat",
+            "facing": "left",
+            "gesture": "upright",
+            "kind": "varkeys",
+            "lean": -10,
+            "paint": 2,
+            "slot": 2,
+            "view": "profile"
+          },
+          "world": {
+            "action": "playing keys",
+            "cx": 55,
+            "design": "fir-islet",
+            "floor": 54,
+            "horizon": 35,
+            "kind": "varworld",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "pine lake",
+            "style": 1950144449,
+            "sunX": 15,
+            "sunY": 19,
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 2703,
+          "worldRow": 177,
+          "actor": {
+            "actor": "cat",
+            "anchors": {
+              "face": [
+                54,
+                18
+              ],
+              "frontAxle": [
+                9,
+                38
+              ],
+              "handlebar": [
+                29,
+                37
+              ],
+              "hip": [
+                62,
+                40
+              ],
+              "nearElbow": [
+                42,
+                29
+              ],
+              "nearFoot": [
+                51,
+                52
+              ],
+              "nearGrip": [
+                35,
+                36
+              ],
+              "nearKnee": [
+                56,
+                41
+              ],
+              "neck": [
+                55,
+                25
+              ],
+              "rearAxle": [
+                49,
+                38
+              ]
+            },
+            "color": "golden",
+            "cx": 57,
+            "cy": 40,
+            "design": "domino",
+            "facing": "left",
+            "gesture": "upright",
+            "kind": "varkeys",
+            "lean": -8,
+            "paint": 0,
+            "slot": 3,
+            "view": "profile"
+          },
+          "world": {
+            "action": "playing keys",
+            "cx": 55,
+            "design": "fir-islet",
+            "floor": 54,
+            "horizon": 35,
+            "kind": "varworld",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "pine lake",
+            "style": 1950144449,
+            "sunX": 15,
+            "sunY": 19,
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 2704,
+          "worldRow": 177,
+          "actor": {
+            "actor": "cat",
+            "anchors": {
+              "face": [
+                53,
+                20
+              ],
+              "frontAxle": [
+                7,
+                37
+              ],
+              "handlebar": [
+                28,
+                36
+              ],
+              "hip": [
+                62,
+                40
+              ],
+              "nearElbow": [
+                48,
+                33
+              ],
+              "nearFoot": [
+                52,
+                52
+              ],
+              "nearGrip": [
+                39,
+                35
+              ],
+              "nearKnee": [
+                56,
+                41
+              ],
+              "neck": [
+                54,
+                27
+              ],
+              "rearAxle": [
+                49,
+                37
+              ]
+            },
+            "color": "golden",
+            "cx": 57,
+            "cy": 40,
+            "design": "marmalade",
+            "facing": "left",
+            "gesture": "tucked",
+            "kind": "varkeys",
+            "lean": -6,
+            "paint": 1,
+            "slot": 4,
+            "view": "profile"
+          },
+          "world": {
+            "action": "playing keys",
+            "cx": 55,
+            "design": "fir-islet",
+            "floor": 54,
+            "horizon": 35,
+            "kind": "varworld",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "pine lake",
+            "style": 1950144449,
+            "sunX": 15,
+            "sunY": 19,
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 2705,
+          "worldRow": 177,
+          "actor": {
+            "actor": "cat",
+            "anchors": {
+              "face": [
+                60,
+                19
+              ],
+              "frontAxle": [
+                9,
+                38
+              ],
+              "handlebar": [
+                29,
+                37
+              ],
+              "hip": [
+                63,
+                40
+              ],
+              "nearElbow": [
+                52,
+                31
+              ],
+              "nearFoot": [
+                53,
+                52
+              ],
+              "nearGrip": [
+                41,
+                36
+              ],
+              "nearKnee": [
+                57,
+                41
+              ],
+              "neck": [
+                61,
+                26
+              ],
+              "rearAxle": [
+                49,
+                38
+              ]
+            },
+            "color": "golden",
+            "cx": 57,
+            "cy": 40,
+            "design": "lynx",
+            "facing": "left",
+            "gesture": "upright",
+            "kind": "varkeys",
+            "lean": -4,
+            "paint": 2,
+            "slot": 5,
+            "view": "profile"
+          },
+          "world": {
+            "action": "playing keys",
+            "cx": 55,
+            "design": "fir-islet",
+            "floor": 54,
+            "horizon": 35,
+            "kind": "varworld",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "pine lake",
+            "style": 1950144449,
+            "sunX": 15,
+            "sunY": 19,
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 2706,
+          "worldRow": 177,
+          "actor": {
+            "actor": "cat",
+            "anchors": {
+              "face": [
+                50,
+                22
+              ],
+              "frontAxle": [
+                8,
+                37
+              ],
+              "handlebar": [
+                29,
+                36
+              ],
+              "hip": [
+                61,
+                40
+              ],
+              "nearElbow": [
+                47,
+                37
+              ],
+              "nearFoot": [
+                52,
+                52
+              ],
+              "nearGrip": [
+                38,
+                35
+              ],
+              "nearKnee": [
+                55,
+                41
+              ],
+              "neck": [
+                51,
+                29
+              ],
+              "rearAxle": [
+                49,
+                37
+              ]
+            },
+            "color": "golden",
+            "cx": 57,
+            "cy": 40,
+            "design": "cloudcoat",
+            "facing": "left",
+            "gesture": "tucked",
+            "kind": "varkeys",
+            "lean": -10,
+            "paint": 0,
+            "slot": 6,
+            "view": "profile"
+          },
+          "world": {
+            "action": "playing keys",
+            "cx": 55,
+            "design": "fir-islet",
+            "floor": 54,
+            "horizon": 35,
+            "kind": "varworld",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "pine lake",
+            "style": 1950144449,
+            "sunX": 15,
+            "sunY": 19,
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 2707,
+          "worldRow": 177,
+          "actor": {
+            "actor": "cat",
+            "anchors": {
+              "face": [
+                51,
+                20
+              ],
+              "frontAxle": [
+                9,
+                35
+              ],
+              "handlebar": [
+                29,
+                34
+              ],
+              "hip": [
+                62,
+                40
+              ],
+              "nearElbow": [
+                50,
+                31
+              ],
+              "nearFoot": [
+                53,
+                52
+              ],
+              "nearGrip": [
+                39,
+                33
+              ],
+              "nearKnee": [
+                56,
+                41
+              ],
+              "neck": [
+                52,
+                27
+              ],
+              "rearAxle": [
+                49,
+                35
+              ]
+            },
+            "color": "golden",
+            "cx": 57,
+            "cy": 40,
+            "design": "domino",
+            "facing": "left",
+            "gesture": "tucked",
+            "kind": "varkeys",
+            "lean": -8,
+            "paint": 1,
+            "slot": 7,
+            "view": "profile"
+          },
+          "world": {
+            "action": "playing keys",
+            "cx": 55,
+            "design": "fir-islet",
+            "floor": 54,
+            "horizon": 35,
+            "kind": "varworld",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "pine lake",
+            "style": 1950144449,
+            "sunX": 15,
+            "sunY": 19,
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 2708,
+          "worldRow": 177,
+          "actor": {
+            "actor": "cat",
+            "anchors": {
+              "face": [
+                57,
+                19
+              ],
+              "frontAxle": [
+                9,
+                38
+              ],
+              "handlebar": [
+                29,
+                37
+              ],
+              "hip": [
+                62,
+                40
+              ],
+              "nearElbow": [
+                42,
+                31
+              ],
+              "nearFoot": [
+                51,
+                52
+              ],
+              "nearGrip": [
+                35,
+                36
+              ],
+              "nearKnee": [
+                56,
+                41
+              ],
+              "neck": [
+                58,
+                26
+              ],
+              "rearAxle": [
+                49,
+                38
+              ]
+            },
+            "color": "golden",
+            "cx": 57,
+            "cy": 40,
+            "design": "marmalade",
+            "facing": "left",
+            "gesture": "upright",
+            "kind": "varkeys",
+            "lean": -6,
+            "paint": 2,
+            "slot": 8,
+            "view": "profile"
+          },
+          "world": {
+            "action": "playing keys",
+            "cx": 55,
+            "design": "fir-islet",
+            "floor": 54,
+            "horizon": 35,
+            "kind": "varworld",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "pine lake",
+            "style": 1950144449,
+            "sunX": 15,
+            "sunY": 19,
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 2709,
+          "worldRow": 177,
+          "actor": {
+            "actor": "cat",
+            "anchors": {
+              "face": [
+                57,
+                21
+              ],
+              "frontAxle": [
+                9,
+                35
+              ],
+              "handlebar": [
+                29,
+                34
+              ],
+              "hip": [
+                63,
+                40
+              ],
+              "nearElbow": [
+                50,
+                33
+              ],
+              "nearFoot": [
+                52,
+                52
+              ],
+              "nearGrip": [
+                41,
+                33
+              ],
+              "nearKnee": [
+                57,
+                41
+              ],
+              "neck": [
+                58,
+                28
+              ],
+              "rearAxle": [
+                49,
+                35
+              ]
+            },
+            "color": "golden",
+            "cx": 57,
+            "cy": 40,
+            "design": "cloudcoat",
+            "facing": "left",
+            "gesture": "tucked",
+            "kind": "varkeys",
+            "lean": -4,
+            "paint": 0,
+            "slot": 9,
+            "view": "profile"
+          },
+          "world": {
+            "action": "playing keys",
+            "cx": 55,
+            "design": "fir-islet",
+            "floor": 54,
+            "horizon": 35,
+            "kind": "varworld",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "pine lake",
+            "style": 1950144449,
+            "sunX": 15,
+            "sunY": 19,
+            "worldSlot": 0
+          }
+        },
+        {
+          "actorRow": 2700,
+          "worldRow": 178,
+          "actor": {
+            "actor": "cat",
+            "anchors": {
+              "face": [
+                56,
+                18
+              ],
+              "frontAxle": [
+                8,
+                37
+              ],
+              "handlebar": [
+                29,
+                36
+              ],
+              "hip": [
+                62,
+                40
+              ],
+              "nearElbow": [
+                51,
+                28
+              ],
+              "nearFoot": [
+                53,
+                52
+              ],
+              "nearGrip": [
+                40,
+                35
+              ],
+              "nearKnee": [
+                56,
+                41
+              ],
+              "neck": [
+                57,
+                25
+              ],
+              "rearAxle": [
+                49,
+                37
+              ]
+            },
+            "color": "golden",
+            "cx": 57,
+            "cy": 40,
+            "design": "marmalade",
+            "facing": "left",
+            "gesture": "upright",
+            "kind": "varkeys",
+            "lean": -6,
+            "paint": 0,
+            "slot": 0,
+            "view": "profile"
+          },
+          "world": {
+            "action": "playing keys",
+            "cx": 54,
+            "design": "lantern-lodge",
+            "floor": 55,
+            "horizon": 36,
+            "kind": "varworld",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "pine lake",
+            "style": 2122560224,
+            "sunX": 21,
+            "sunY": 17,
+            "worldSlot": 1
+          }
+        },
+        {
+          "actorRow": 2701,
+          "worldRow": 178,
+          "actor": {
+            "actor": "cat",
+            "anchors": {
+              "face": [
+                57,
+                21
+              ],
+              "frontAxle": [
+                9,
+                35
+              ],
+              "handlebar": [
+                29,
+                34
+              ],
+              "hip": [
+                63,
+                40
+              ],
+              "nearElbow": [
+                44,
+                33
+              ],
+              "nearFoot": [
+                51,
+                52
+              ],
+              "nearGrip": [
+                37,
+                33
+              ],
+              "nearKnee": [
+                57,
+                41
+              ],
+              "neck": [
+                58,
+                28
+              ],
+              "rearAxle": [
+                49,
+                35
+              ]
+            },
+            "color": "golden",
+            "cx": 57,
+            "cy": 40,
+            "design": "lynx",
+            "facing": "left",
+            "gesture": "tucked",
+            "kind": "varkeys",
+            "lean": -4,
+            "paint": 1,
+            "slot": 1,
+            "view": "profile"
+          },
+          "world": {
+            "action": "playing keys",
+            "cx": 54,
+            "design": "lantern-lodge",
+            "floor": 55,
+            "horizon": 36,
+            "kind": "varworld",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "pine lake",
+            "style": 2122560224,
+            "sunX": 21,
+            "sunY": 17,
+            "worldSlot": 1
+          }
+        },
+        {
+          "actorRow": 2702,
+          "worldRow": 178,
+          "actor": {
+            "actor": "cat",
+            "anchors": {
+              "face": [
+                53,
+                20
+              ],
+              "frontAxle": [
+                7,
+                37
+              ],
+              "handlebar": [
+                28,
+                36
+              ],
+              "hip": [
+                61,
+                40
+              ],
+              "nearElbow": [
+                48,
+                32
+              ],
+              "nearFoot": [
+                53,
+                52
+              ],
+              "nearGrip": [
+                37,
+                35
+              ],
+              "nearKnee": [
+                55,
+                41
+              ],
+              "neck": [
+                54,
+                27
+              ],
+              "rearAxle": [
+                49,
+                37
+              ]
+            },
+            "color": "golden",
+            "cx": 57,
+            "cy": 40,
+            "design": "cloudcoat",
+            "facing": "left",
+            "gesture": "upright",
+            "kind": "varkeys",
+            "lean": -10,
+            "paint": 2,
+            "slot": 2,
+            "view": "profile"
+          },
+          "world": {
+            "action": "playing keys",
+            "cx": 54,
+            "design": "lantern-lodge",
+            "floor": 55,
+            "horizon": 36,
+            "kind": "varworld",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "pine lake",
+            "style": 2122560224,
+            "sunX": 21,
+            "sunY": 17,
+            "worldSlot": 1
+          }
+        },
+        {
+          "actorRow": 2703,
+          "worldRow": 178,
+          "actor": {
+            "actor": "cat",
+            "anchors": {
+              "face": [
+                54,
+                18
+              ],
+              "frontAxle": [
+                9,
+                38
+              ],
+              "handlebar": [
+                29,
+                37
+              ],
+              "hip": [
+                62,
+                40
+              ],
+              "nearElbow": [
+                42,
+                29
+              ],
+              "nearFoot": [
+                51,
+                52
+              ],
+              "nearGrip": [
+                35,
+                36
+              ],
+              "nearKnee": [
+                56,
+                41
+              ],
+              "neck": [
+                55,
+                25
+              ],
+              "rearAxle": [
+                49,
+                38
+              ]
+            },
+            "color": "golden",
+            "cx": 57,
+            "cy": 40,
+            "design": "domino",
+            "facing": "left",
+            "gesture": "upright",
+            "kind": "varkeys",
+            "lean": -8,
+            "paint": 0,
+            "slot": 3,
+            "view": "profile"
+          },
+          "world": {
+            "action": "playing keys",
+            "cx": 54,
+            "design": "lantern-lodge",
+            "floor": 55,
+            "horizon": 36,
+            "kind": "varworld",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "pine lake",
+            "style": 2122560224,
+            "sunX": 21,
+            "sunY": 17,
+            "worldSlot": 1
+          }
+        },
+        {
+          "actorRow": 2704,
+          "worldRow": 178,
+          "actor": {
+            "actor": "cat",
+            "anchors": {
+              "face": [
+                53,
+                20
+              ],
+              "frontAxle": [
+                7,
+                37
+              ],
+              "handlebar": [
+                28,
+                36
+              ],
+              "hip": [
+                62,
+                40
+              ],
+              "nearElbow": [
+                48,
+                33
+              ],
+              "nearFoot": [
+                52,
+                52
+              ],
+              "nearGrip": [
+                39,
+                35
+              ],
+              "nearKnee": [
+                56,
+                41
+              ],
+              "neck": [
+                54,
+                27
+              ],
+              "rearAxle": [
+                49,
+                37
+              ]
+            },
+            "color": "golden",
+            "cx": 57,
+            "cy": 40,
+            "design": "marmalade",
+            "facing": "left",
+            "gesture": "tucked",
+            "kind": "varkeys",
+            "lean": -6,
+            "paint": 1,
+            "slot": 4,
+            "view": "profile"
+          },
+          "world": {
+            "action": "playing keys",
+            "cx": 54,
+            "design": "lantern-lodge",
+            "floor": 55,
+            "horizon": 36,
+            "kind": "varworld",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "pine lake",
+            "style": 2122560224,
+            "sunX": 21,
+            "sunY": 17,
+            "worldSlot": 1
+          }
+        },
+        {
+          "actorRow": 2705,
+          "worldRow": 178,
+          "actor": {
+            "actor": "cat",
+            "anchors": {
+              "face": [
+                60,
+                19
+              ],
+              "frontAxle": [
+                9,
+                38
+              ],
+              "handlebar": [
+                29,
+                37
+              ],
+              "hip": [
+                63,
+                40
+              ],
+              "nearElbow": [
+                52,
+                31
+              ],
+              "nearFoot": [
+                53,
+                52
+              ],
+              "nearGrip": [
+                41,
+                36
+              ],
+              "nearKnee": [
+                57,
+                41
+              ],
+              "neck": [
+                61,
+                26
+              ],
+              "rearAxle": [
+                49,
+                38
+              ]
+            },
+            "color": "golden",
+            "cx": 57,
+            "cy": 40,
+            "design": "lynx",
+            "facing": "left",
+            "gesture": "upright",
+            "kind": "varkeys",
+            "lean": -4,
+            "paint": 2,
+            "slot": 5,
+            "view": "profile"
+          },
+          "world": {
+            "action": "playing keys",
+            "cx": 54,
+            "design": "lantern-lodge",
+            "floor": 55,
+            "horizon": 36,
+            "kind": "varworld",
+            "light": "dawn",
+            "radius": 6,
+            "setting": "pine lake",
+            "style": 2122560224,
+            "sunX": 21,
+            "sunY": 17,
+            "worldSlot": 1
+          }
+        }
+      ],
+      "archive": "2b838edc4835fcc77c466e960958012dbe0caf328b7770b54ba57c805af262d9"
+    }
+  },
+  "shapeMedianMs": 13.047
+}

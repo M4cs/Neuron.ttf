@@ -1,0 +1,185 @@
+{
+  "description": "Fixed prompt contrasts. Each canonical category is requested independent of font support.",
+  "seeds": [
+    107,
+    0,
+    31
+  ],
+  "actors": [
+    "wizard",
+    "red panda",
+    "robot",
+    "toad",
+    "rabbit",
+    "cat"
+  ],
+  "actions": {
+    "eating": [
+      "blackberry",
+      "apple",
+      "banana",
+      "pizza",
+      "noodles",
+      "carrot"
+    ],
+    "holding": [
+      "blackberry",
+      "apple",
+      "crystal",
+      "umbrella",
+      "book"
+    ],
+    "drinking": [
+      "coffee",
+      "tea",
+      "water",
+      "milk"
+    ],
+    "riding": [
+      "bicycle",
+      "motorcycle",
+      "horse"
+    ]
+  },
+  "plurals": {
+    "blackberry": "blackberries",
+    "apple": "apples",
+    "banana": "bananas",
+    "carrot": "carrots",
+    "crystal": "crystals",
+    "book": "books"
+  },
+  "pluralActors": [
+    "wizard",
+    "rabbit",
+    "robot"
+  ],
+  "mass": [
+    "coffee",
+    "tea",
+    "water",
+    "milk",
+    "noodles"
+  ],
+  "details": [
+    [
+      "wizard",
+      "eating",
+      "blackberry",
+      "blue",
+      "forest",
+      "in a forest"
+    ],
+    [
+      "red panda",
+      "eating",
+      "apple",
+      "purple",
+      "meadow",
+      "in a meadow"
+    ],
+    [
+      "toad",
+      "holding",
+      "crystal",
+      "blue",
+      "desert",
+      "in the desert"
+    ],
+    [
+      "wizard",
+      "drinking",
+      "coffee",
+      "red",
+      "city",
+      "in a city"
+    ],
+    [
+      "robot",
+      "riding",
+      "bicycle",
+      "green",
+      "rainbow valley",
+      "in a rainbow valley"
+    ],
+    [
+      "cat",
+      "holding",
+      "umbrella",
+      "pink",
+      "forest",
+      "in the forest"
+    ]
+  ],
+  "objectColor": [
+    [
+      "wizard",
+      "eating",
+      "blackberry",
+      "blue"
+    ],
+    [
+      "rabbit",
+      "eating",
+      "apple",
+      "green"
+    ],
+    [
+      "toad",
+      "holding",
+      "crystal",
+      "red"
+    ],
+    [
+      "robot",
+      "holding",
+      "umbrella",
+      "purple"
+    ],
+    [
+      "cat",
+      "riding",
+      "bicycle",
+      "yellow"
+    ]
+  ],
+  "focus": [
+    "a wizard eating a blackberry",
+    "a wizard eating an apple",
+    "a wizard eating blackberries",
+    "a wizard eating",
+    "a wizard a blackberry",
+    "a wizard holding a blackberry",
+    "a wizard",
+    "a blackberry"
+  ],
+  "examples": [
+    "a red panda eating noodles",
+    "a rabbit eating a carrot",
+    "a toad holding a crystal",
+    "a robot holding a book",
+    "a wizard drinking coffee",
+    "a cat drinking milk",
+    "a robot riding a bicycle",
+    "a rabbit riding a horse"
+  ],
+  "variants": [
+    "a wizard eating a blackberry",
+    "a red panda eating noodles",
+    "a rabbit holding an apple",
+    "a cat drinking milk",
+    "a toad riding a horse"
+  ],
+  "secondary": [
+    "a wizard eating two blackberries",
+    "a wizard eating one blackberry",
+    "a wizard eats a blackberry",
+    "a wizard eating a berry",
+    "a wizard eating a blueberry",
+    "a wizard drinking a blackberry",
+    "a wizard beside a blackberry",
+    "a wizard eating a black berry",
+    "a wizard eating a purple blackberry",
+    "a wizard holding two apples"
+  ]
+}

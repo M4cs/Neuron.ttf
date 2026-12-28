@@ -1,0 +1,382 @@
+{
+  "0": {
+    "action_prediction_agreement": 1.0,
+    "actor_1x": {
+      "across_pose_distance": 0.1713082079022041,
+      "same_pose_distance": 0.0274693797848023
+    },
+    "actor_2x": {
+      "across_pose_distance": 0.1634717168455471,
+      "same_pose_distance": 0.03042550666989112
+    },
+    "actor_mask_agreement_iou": 0.9422853814961967,
+    "actor_prediction_agreement": 1.0,
+    "color_prediction_agreement": 1.0,
+    "design_prediction_agreement": 1.0,
+    "distinct_visible_high": 32,
+    "distinct_visible_low": 32,
+    "fault_prediction_agreement": 1.0,
+    "gear_mask_agreement_iou": 0.9704563915784966,
+    "n": 32,
+    "nearest_error": 0.037195841471354164,
+    "nonuniform": 0.09713236490885416,
+    "paint_prediction_agreement": 1.0,
+    "planned_designs": [
+      "bull",
+      "pebble",
+      "reed"
+    ],
+    "pose_prediction_agreement": 1.0
+  },
+  "1": {
+    "action_prediction_agreement": 1.0,
+    "actor_1x": {
+      "across_pose_distance": 0.1735206818136105,
+      "same_pose_distance": 0.03572549193684002
+    },
+    "actor_2x": {
+      "across_pose_distance": 0.17390667114855915,
+      "same_pose_distance": 0.03254793404164784
+    },
+    "actor_mask_agreement_iou": 0.937588566186484,
+    "actor_prediction_agreement": 1.0,
+    "color_prediction_agreement": 1.0,
+    "design_prediction_agreement": 1.0,
+    "distinct_visible_high": 32,
+    "distinct_visible_low": 32,
+    "fault_prediction_agreement": 1.0,
+    "gear_mask_agreement_iou": 0.941961751725237,
+    "n": 32,
+    "nearest_error": 0.029415130615234375,
+    "nonuniform": 0.07452392578125,
+    "paint_prediction_agreement": 1.0,
+    "planned_designs": [
+      "cloud",
+      "tabby",
+      "tuxedo"
+    ],
+    "pose_prediction_agreement": 1.0
+  },
+  "10": {
+    "action_prediction_agreement": 1.0,
+    "actor_1x": {
+      "across_pose_distance": 0.18483726276880208,
+      "same_pose_distance": 0.02225174447215559
+    },
+    "actor_2x": {
+      "across_pose_distance": 0.18336495083655927,
+      "same_pose_distance": 0.016471306235992106
+    },
+    "actor_mask_agreement_iou": 0.9605298229777777,
+    "actor_prediction_agreement": 1.0,
+    "color_prediction_agreement": 1.0,
+    "design_prediction_agreement": 1.0,
+    "distinct_visible_high": 32,
+    "distinct_visible_low": 32,
+    "fault_prediction_agreement": 1.0,
+    "gear_mask_agreement_iou": 0.8869775048863653,
+    "n": 32,
+    "nearest_error": 0.023333231608072914,
+    "nonuniform": 0.05967203776041667,
+    "paint_prediction_agreement": 1.0,
+    "planned_designs": [
+      "cloud",
+      "tabby",
+      "tuxedo"
+    ],
+    "pose_prediction_agreement": 1.0
+  },
+  "11": {
+    "action_prediction_agreement": 1.0,
+    "actor_1x": {
+      "across_pose_distance": 0.17170129084983615,
+      "same_pose_distance": 0.03322225599023799
+    },
+    "actor_2x": {
+      "across_pose_distance": 0.1730389561268029,
+      "same_pose_distance": 0.028789661204934286
+    },
+    "actor_mask_agreement_iou": 0.9465613117003784,
+    "actor_prediction_agreement": 1.0,
+    "color_prediction_agreement": 0.96875,
+    "design_prediction_agreement": 1.0,
+    "distinct_visible_high": 32,
+    "distinct_visible_low": 32,
+    "fault_prediction_agreement": 1.0,
+    "gear_mask_agreement_iou": 0.8917225633291723,
+    "n": 32,
+    "nearest_error": 0.023924509684244793,
+    "nonuniform": 0.0635528564453125,
+    "paint_prediction_agreement": 1.0,
+    "planned_designs": [
+      "bull",
+      "pebble",
+      "reed"
+    ],
+    "pose_prediction_agreement": 1.0
+  },
+  "2": {
+    "action_prediction_agreement": 1.0,
+    "actor_1x": {
+      "across_pose_distance": 0.22939959408866353,
+      "same_pose_distance": 0.05323564358130394
+    },
+    "actor_2x": {
+      "across_pose_distance": 0.2610064926800059,
+      "same_pose_distance": 0.0662023868187697
+    },
+    "actor_mask_agreement_iou": 0.9027654735920645,
+    "actor_prediction_agreement": 1.0,
+    "color_prediction_agreement": 0.9375,
+    "design_prediction_agreement": 0.96875,
+    "distinct_visible_high": 32,
+    "distinct_visible_low": 32,
+    "fault_prediction_agreement": 1.0,
+    "gear_mask_agreement_iou": 0.8449829778458093,
+    "n": 32,
+    "nearest_error": 0.013598124186197916,
+    "nonuniform": 0.036198933919270836,
+    "paint_prediction_agreement": 1.0,
+    "planned_designs": [
+      "courier",
+      "lantern",
+      "riveter"
+    ],
+    "pose_prediction_agreement": 1.0
+  },
+  "3": {
+    "action_prediction_agreement": 1.0,
+    "actor_1x": {
+      "across_pose_distance": 0.2462021831536444,
+      "same_pose_distance": 0.0544581603526607
+    },
+    "actor_2x": {
+      "across_pose_distance": 0.25023670453436847,
+      "same_pose_distance": 0.04823759840782723
+    },
+    "actor_mask_agreement_iou": 0.9270229956278783,
+    "actor_prediction_agreement": 1.0,
+    "color_prediction_agreement": 1.0,
+    "design_prediction_agreement": 1.0,
+    "distinct_visible_high": 32,
+    "distinct_visible_low": 32,
+    "fault_prediction_agreement": 1.0,
+    "gear_mask_agreement_iou": 0.8512890793881046,
+    "n": 32,
+    "nearest_error": 0.023947397867838543,
+    "nonuniform": 0.063079833984375,
+    "paint_prediction_agreement": 1.0,
+    "planned_designs": [
+      "bristle",
+      "ember",
+      "fennec"
+    ],
+    "pose_prediction_agreement": 1.0
+  },
+  "4": {
+    "action_prediction_agreement": 1.0,
+    "actor_1x": {
+      "across_pose_distance": 0.15079881933182943,
+      "same_pose_distance": 0.02196946915561277
+    },
+    "actor_2x": {
+      "across_pose_distance": 0.14949524320760593,
+      "same_pose_distance": 0.02142328487182113
+    },
+    "actor_mask_agreement_iou": 0.9623836730697747,
+    "actor_prediction_agreement": 1.0,
+    "color_prediction_agreement": 1.0,
+    "design_prediction_agreement": 1.0,
+    "distinct_visible_high": 32,
+    "distinct_visible_low": 32,
+    "fault_prediction_agreement": 1.0,
+    "gear_mask_agreement_iou": 0.7753368549462524,
+    "n": 32,
+    "nearest_error": 0.026653289794921875,
+    "nonuniform": 0.0699920654296875,
+    "paint_prediction_agreement": 1.0,
+    "planned_designs": [
+      "barn",
+      "burrow",
+      "screech"
+    ],
+    "pose_prediction_agreement": 1.0
+  },
+  "5": {
+    "action_prediction_agreement": 1.0,
+    "actor_1x": {
+      "across_pose_distance": 0.21651042487772348,
+      "same_pose_distance": 0.06647733370228495
+    },
+    "actor_2x": {
+      "across_pose_distance": 0.2060264421171616,
+      "same_pose_distance": 0.05234336473954369
+    },
+    "actor_mask_agreement_iou": 0.9123244709303487,
+    "actor_prediction_agreement": 1.0,
+    "color_prediction_agreement": 1.0,
+    "design_prediction_agreement": 1.0,
+    "distinct_visible_high": 32,
+    "distinct_visible_low": 32,
+    "fault_prediction_agreement": 1.0,
+    "gear_mask_agreement_iou": 0.9104466044142545,
+    "n": 32,
+    "nearest_error": 0.025806427001953125,
+    "nonuniform": 0.068145751953125,
+    "paint_prediction_agreement": 1.0,
+    "planned_designs": [
+      "harespring",
+      "lop",
+      "velvet"
+    ],
+    "pose_prediction_agreement": 1.0
+  },
+  "6": {
+    "action_prediction_agreement": 1.0,
+    "actor_1x": {
+      "across_pose_distance": 0.18086622105396105,
+      "same_pose_distance": 0.03892957808766364
+    },
+    "actor_2x": {
+      "across_pose_distance": 0.17937397476250194,
+      "same_pose_distance": 0.03222649145751315
+    },
+    "actor_mask_agreement_iou": 0.9533502826199178,
+    "actor_prediction_agreement": 1.0,
+    "color_prediction_agreement": 1.0,
+    "design_prediction_agreement": 1.0,
+    "distinct_visible_high": 32,
+    "distinct_visible_low": 32,
+    "fault_prediction_agreement": 1.0,
+    "gear_mask_agreement_iou": 0.9231785835736084,
+    "n": 32,
+    "nearest_error": 0.019802093505859375,
+    "nonuniform": 0.05338033040364583,
+    "paint_prediction_agreement": 1.0,
+    "planned_designs": [
+      "bristle",
+      "ember",
+      "fennec"
+    ],
+    "pose_prediction_agreement": 1.0
+  },
+  "7": {
+    "action_prediction_agreement": 1.0,
+    "actor_1x": {
+      "across_pose_distance": 0.16249108054429662,
+      "same_pose_distance": 0.031720946988129016
+    },
+    "actor_2x": {
+      "across_pose_distance": 0.160086189161368,
+      "same_pose_distance": 0.026045704178668375
+    },
+    "actor_mask_agreement_iou": 0.9702402256673577,
+    "actor_prediction_agreement": 1.0,
+    "color_prediction_agreement": 1.0,
+    "design_prediction_agreement": 1.0,
+    "distinct_visible_high": 32,
+    "distinct_visible_low": 32,
+    "fault_prediction_agreement": 1.0,
+    "gear_mask_agreement_iou": 0.7683975178205666,
+    "n": 32,
+    "nearest_error": 0.01812744140625,
+    "nonuniform": 0.04711405436197917,
+    "paint_prediction_agreement": 1.0,
+    "planned_designs": [
+      "courier",
+      "lantern",
+      "riveter"
+    ],
+    "pose_prediction_agreement": 1.0
+  },
+  "8": {
+    "action_prediction_agreement": 1.0,
+    "actor_1x": {
+      "across_pose_distance": 0.23948676955228282,
+      "same_pose_distance": 0.019085565943609377
+    },
+    "actor_2x": {
+      "across_pose_distance": 0.23604676812290076,
+      "same_pose_distance": 0.017272280495786413
+    },
+    "actor_mask_agreement_iou": 0.9530704663675025,
+    "actor_prediction_agreement": 1.0,
+    "color_prediction_agreement": 1.0,
+    "design_prediction_agreement": 1.0,
+    "distinct_visible_high": 32,
+    "distinct_visible_low": 32,
+    "fault_prediction_agreement": 1.0,
+    "gear_mask_agreement_iou": 0.9724060782221976,
+    "n": 32,
+    "nearest_error": 0.03763071695963542,
+    "nonuniform": 0.0977783203125,
+    "paint_prediction_agreement": 1.0,
+    "planned_designs": [
+      "harespring",
+      "lop",
+      "velvet"
+    ],
+    "pose_prediction_agreement": 1.0
+  },
+  "9": {
+    "action_prediction_agreement": 1.0,
+    "actor_1x": {
+      "across_pose_distance": 0.1735184023345254,
+      "same_pose_distance": 0.02248984722668329
+    },
+    "actor_2x": {
+      "across_pose_distance": 0.17483884145676645,
+      "same_pose_distance": 0.0199859266238695
+    },
+    "actor_mask_agreement_iou": 0.9539918857423595,
+    "actor_prediction_agreement": 1.0,
+    "color_prediction_agreement": 1.0,
+    "design_prediction_agreement": 1.0,
+    "distinct_visible_high": 32,
+    "distinct_visible_low": 32,
+    "fault_prediction_agreement": 1.0,
+    "gear_mask_agreement_iou": 0.9492534667175281,
+    "n": 32,
+    "nearest_error": 0.02703221638997396,
+    "nonuniform": 0.06934611002604167,
+    "paint_prediction_agreement": 1.0,
+    "planned_designs": [
+      "barn",
+      "burrow",
+      "screech"
+    ],
+    "pose_prediction_agreement": 1.0
+  },
+  "held": {
+    "action_prediction_agreement": 1.0,
+    "actor_mask_agreement_iou": 0.9307284268171244,
+    "actor_prediction_agreement": 1.0,
+    "color_prediction_agreement": 0.9895833333333334,
+    "design_prediction_agreement": 0.9947916666666666,
+    "distinct_visible_high": 192,
+    "distinct_visible_low": 192,
+    "fault_prediction_agreement": 1.0,
+    "gear_mask_agreement_iou": 0.8824122766496924,
+    "n": 192,
+    "nearest_error": 0.026102701822916668,
+    "nonuniform": 0.06817881266276042,
+    "paint_prediction_agreement": 1.0,
+    "pose_prediction_agreement": 1.0
+  },
+  "seen": {
+    "action_prediction_agreement": 1.0,
+    "actor_mask_agreement_iou": 0.9562906658458824,
+    "actor_prediction_agreement": 1.0,
+    "color_prediction_agreement": 0.9947916666666666,
+    "design_prediction_agreement": 1.0,
+    "distinct_visible_high": 192,
+    "distinct_visible_low": 192,
+    "fault_prediction_agreement": 1.0,
+    "gear_mask_agreement_iou": 0.8986559524249064,
+    "n": 192,
+    "nearest_error": 0.02497503492567274,
+    "nonuniform": 0.06514061821831597,
+    "paint_prediction_agreement": 1.0,
+    "pose_prediction_agreement": 1.0
+  }
+}

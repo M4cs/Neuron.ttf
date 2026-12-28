@@ -1,0 +1,345 @@
+{
+  "sum": {
+    "noBorder": 7776,
+    "eye": 7776,
+    "leftTire": 7776,
+    "rightTire": 7776,
+    "nearHand": 7776,
+    "nearContact": 7776,
+    "farHand": 7776,
+    "farContact": 7776,
+    "hub": 7776,
+    "hipHidden": 7776,
+    "driverHidden": 7776,
+    "screen": 7776,
+    "overlap": 7776
+  },
+  "errors": {},
+  "example": {},
+  "stats": {
+    "brook/roadster": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 10961,
+      "maxArea": 11694,
+      "issues": {},
+      "minOverlap": 1372
+    },
+    "brook/fin": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 11373,
+      "maxArea": 12098,
+      "issues": {},
+      "minOverlap": 1426
+    },
+    "brook/buggy": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 12446,
+      "maxArea": 13200,
+      "issues": {},
+      "minOverlap": 1369
+    },
+    "brook/tourer": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 11261,
+      "maxArea": 12036,
+      "issues": {},
+      "minOverlap": 1420
+    },
+    "brook/racer": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 11336,
+      "maxArea": 12060,
+      "issues": {},
+      "minOverlap": 1294
+    },
+    "brook/landau": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 11702,
+      "maxArea": 12505,
+      "issues": {},
+      "minOverlap": 1456
+    },
+    "dune/roadster": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 10885,
+      "maxArea": 11701,
+      "issues": {},
+      "minOverlap": 1573
+    },
+    "dune/fin": {
+      "n": 216,
+      "unique": 216,
+      "masks": 215,
+      "minArea": 11316,
+      "maxArea": 12103,
+      "issues": {},
+      "minOverlap": 1592
+    },
+    "dune/buggy": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 12290,
+      "maxArea": 13122,
+      "issues": {},
+      "minOverlap": 1529
+    },
+    "dune/tourer": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 11160,
+      "maxArea": 11998,
+      "issues": {},
+      "minOverlap": 1605
+    },
+    "dune/racer": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 11210,
+      "maxArea": 12022,
+      "issues": {},
+      "minOverlap": 1477
+    },
+    "dune/landau": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 11628,
+      "maxArea": 12487,
+      "issues": {},
+      "minOverlap": 1591
+    },
+    "willow/roadster": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 11494,
+      "maxArea": 12271,
+      "issues": {},
+      "minOverlap": 1236
+    },
+    "willow/fin": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 11890,
+      "maxArea": 12691,
+      "issues": {},
+      "minOverlap": 1288
+    },
+    "willow/buggy": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 12669,
+      "maxArea": 13359,
+      "issues": {},
+      "minOverlap": 1239
+    },
+    "willow/tourer": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 11648,
+      "maxArea": 12569,
+      "issues": {},
+      "minOverlap": 1247
+    },
+    "willow/racer": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 11639,
+      "maxArea": 12402,
+      "issues": {},
+      "minOverlap": 1163
+    },
+    "willow/landau": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 12135,
+      "maxArea": 13073,
+      "issues": {},
+      "minOverlap": 1304
+    },
+    "spade/roadster": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 11023,
+      "maxArea": 11790,
+      "issues": {},
+      "minOverlap": 1540
+    },
+    "spade/fin": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 11441,
+      "maxArea": 12192,
+      "issues": {},
+      "minOverlap": 1576
+    },
+    "spade/buggy": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 12408,
+      "maxArea": 13234,
+      "issues": {},
+      "minOverlap": 1507
+    },
+    "spade/tourer": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 11304,
+      "maxArea": 12106,
+      "issues": {},
+      "minOverlap": 1573
+    },
+    "spade/racer": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 11346,
+      "maxArea": 12134,
+      "issues": {},
+      "minOverlap": 1449
+    },
+    "spade/landau": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 11772,
+      "maxArea": 12591,
+      "issues": {},
+      "minOverlap": 1578
+    },
+    "moss/roadster": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 11025,
+      "maxArea": 11754,
+      "issues": {},
+      "minOverlap": 1565
+    },
+    "moss/fin": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 11448,
+      "maxArea": 12158,
+      "issues": {},
+      "minOverlap": 1582
+    },
+    "moss/buggy": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 12390,
+      "maxArea": 13229,
+      "issues": {},
+      "minOverlap": 1522
+    },
+    "moss/tourer": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 11306,
+      "maxArea": 12103,
+      "issues": {},
+      "minOverlap": 1591
+    },
+    "moss/racer": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 11330,
+      "maxArea": 12117,
+      "issues": {},
+      "minOverlap": 1477
+    },
+    "moss/landau": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 11776,
+      "maxArea": 12566,
+      "issues": {},
+      "minOverlap": 1575
+    },
+    "cinder/roadster": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 11495,
+      "maxArea": 12396,
+      "issues": {},
+      "minOverlap": 1371
+    },
+    "cinder/fin": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 11890,
+      "maxArea": 12787,
+      "issues": {},
+      "minOverlap": 1424
+    },
+    "cinder/buggy": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 12585,
+      "maxArea": 13403,
+      "issues": {},
+      "minOverlap": 1374
+    },
+    "cinder/tourer": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 11648,
+      "maxArea": 12649,
+      "issues": {},
+      "minOverlap": 1395
+    },
+    "cinder/racer": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 11638,
+      "maxArea": 12522,
+      "issues": {},
+      "minOverlap": 1294
+    },
+    "cinder/landau": {
+      "n": 216,
+      "unique": 216,
+      "masks": 216,
+      "minArea": 12127,
+      "maxArea": 13157,
+      "issues": {},
+      "minOverlap": 1436
+    }
+  }
+}

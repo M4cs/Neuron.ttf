@@ -1,0 +1,186 @@
+{
+  "candidate": {
+    "actorColor": {
+      "all": 18,
+      "changed": 18,
+      "exact": 15,
+      "family": 18,
+      "misses": [],
+      "n": 18
+    },
+    "byFailure": {
+      "riding @ motorcycle": 18
+    },
+    "byVerb": {
+      "drinking": {
+        "bothAndChanged": 108,
+        "bothAndStableChanged": 108,
+        "changed": 108,
+        "n": 72,
+        "pairs": 108,
+        "prop": 72,
+        "sameControls": 108,
+        "svo": 72,
+        "verb": 72
+      },
+      "eating": {
+        "bothAndChanged": 270,
+        "bothAndStableChanged": 270,
+        "changed": 270,
+        "n": 108,
+        "pairs": 270,
+        "prop": 108,
+        "sameControls": 270,
+        "svo": 108,
+        "verb": 108
+      },
+      "holding": {
+        "bothAndChanged": 180,
+        "bothAndStableChanged": 180,
+        "changed": 180,
+        "n": 90,
+        "pairs": 180,
+        "prop": 90,
+        "sameControls": 180,
+        "svo": 90,
+        "verb": 90
+      },
+      "riding": {
+        "bothAndChanged": 18,
+        "bothAndStableChanged": 0,
+        "changed": 36,
+        "n": 54,
+        "pairs": 54,
+        "prop": 36,
+        "sameControls": 18,
+        "svo": 36,
+        "verb": 54
+      }
+    },
+    "n": 324,
+    "propColor": {
+      "all": 12,
+      "changed": 15,
+      "exact": 12,
+      "family": 12,
+      "misses": [
+        {
+          "all": false,
+          "changed": true,
+          "exact": false,
+          "expected": "yellow",
+          "family": false,
+          "received": "",
+          "seed": 107,
+          "text": "a cat riding a yellow bicycle"
+        }
+      ],
+      "n": 15
+    },
+    "svo": 306
+  },
+  "ultra": {
+    "actorColor": {
+      "all": 12,
+      "changed": 18,
+      "exact": 18,
+      "family": 18,
+      "misses": [
+        {
+          "all": false,
+          "changed": true,
+          "exact": true,
+          "expected": "red",
+          "family": true,
+          "received": "red",
+          "seed": 107,
+          "text": "a red wizard drinking coffee in a city"
+        },
+        {
+          "all": false,
+          "changed": true,
+          "exact": true,
+          "expected": "pink",
+          "family": true,
+          "received": "pink",
+          "seed": 107,
+          "text": "a pink cat holding an umbrella in the forest"
+        }
+      ],
+      "n": 18
+    },
+    "byFailure": {
+      "brewing coffee @ hot beverage": 36,
+      "reading @ book": 18,
+      "sheltering @ umbrella": 18,
+      "sipping @ generic beverage": 18
+    },
+    "byVerb": {
+      "drinking": {
+        "bothAndChanged": 0,
+        "bothAndStableChanged": 0,
+        "changed": 90,
+        "n": 72,
+        "pairs": 108,
+        "prop": 18,
+        "sameControls": 18,
+        "svo": 18,
+        "verb": 36
+      },
+      "eating": {
+        "bothAndChanged": 270,
+        "bothAndStableChanged": 270,
+        "changed": 270,
+        "n": 108,
+        "pairs": 270,
+        "prop": 108,
+        "sameControls": 270,
+        "svo": 108,
+        "verb": 108
+      },
+      "holding": {
+        "bothAndChanged": 54,
+        "bothAndStableChanged": 54,
+        "changed": 180,
+        "n": 90,
+        "pairs": 180,
+        "prop": 90,
+        "sameControls": 54,
+        "svo": 54,
+        "verb": 54
+      },
+      "riding": {
+        "bothAndChanged": 54,
+        "bothAndStableChanged": 0,
+        "changed": 54,
+        "n": 54,
+        "pairs": 54,
+        "prop": 54,
+        "sameControls": 0,
+        "svo": 54,
+        "verb": 54
+      }
+    },
+    "n": 324,
+    "propColor": {
+      "all": 12,
+      "changed": 15,
+      "exact": 15,
+      "family": 15,
+      "misses": [
+        {
+          "all": false,
+          "changed": true,
+          "exact": true,
+          "expected": "purple",
+          "family": true,
+          "received": "purple",
+          "seed": 107,
+          "text": "a robot holding a purple umbrella"
+        }
+      ],
+      "n": 15
+    },
+    "svo": 234
+  }
+}

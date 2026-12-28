@@ -1,0 +1,272 @@
+{
+  "coarse": {
+    "binary": {
+      "bins": 16,
+      "contexts": 81,
+      "decisions": "89286ba3998783a67d7013af938c2fdb8ac615353266159de2f9a0440c5314b8",
+      "draws": 4561920,
+      "nonconstant": 0.748895202020202,
+      "temperature": 0.47
+    },
+    "edge": {
+      "bins": 16,
+      "contexts": 81,
+      "decisions": "6ce557ff8a11f4f1c4b18c7d1d0a0a407b452605690f7e67db2b35aca206f601",
+      "draws": 4561920,
+      "nonconstant": 0.8144114758698092,
+      "temperature": 0.47
+    },
+    "edgeCold": {
+      "bins": 16,
+      "contexts": 81,
+      "decisions": "253ddc3da6a22bc1609032789cb94ebe7d439c0550edc9028cab2bded27e0914",
+      "draws": 4561920,
+      "nonconstant": 0.5733936588103254,
+      "temperature": 0.25
+    },
+    "edgeMode": {
+      "bins": 16,
+      "contexts": 81,
+      "decisions": "93ee7cfe8d31e869bf36a84eba952a2c9b0f21bb5642e7cd3136d03d8dcca44c",
+      "draws": 4561920,
+      "nonconstant": 0.0,
+      "temperature": 0
+    },
+    "edgeWarm": {
+      "bins": 16,
+      "contexts": 81,
+      "decisions": "4d36a88c4aff5e7f56292a97da3afb476caa35e8e7fab9da9dc747319e147eeb",
+      "draws": 4561920,
+      "nonconstant": 0.9610514870931538,
+      "temperature": 0.8
+    },
+    "independent": {
+      "bins": 16,
+      "contexts": 1,
+      "decisions": "277f73b3c3eaceddf02461e4d29bdd8f86b44c1d262948fac01f729b28c3f197",
+      "draws": 56320,
+      "nonconstant": 0.7213068181818182,
+      "temperature": 0.47
+    },
+    "mode": {
+      "bins": 16,
+      "contexts": 1,
+      "decisions": "bf49af18e38cd4969175afe9a344a36801605c55d29b13bd6d91301903782f8d",
+      "draws": 56320,
+      "nonconstant": 0.0,
+      "temperature": 0
+    },
+    "net": {
+      "bins": 16,
+      "contexts": 81,
+      "decisions": "16990882871fbf10fbf0d29686a208968f7646d4637fab07301315dc22561dfd",
+      "draws": 4561920,
+      "nonconstant": 0.7594135802469136,
+      "temperature": 0.47
+    },
+    "netCold": {
+      "bins": 16,
+      "contexts": 81,
+      "decisions": "e734d6528bd639574cf5575593719bfe13f5dcb3d2cd0f3b542b0b726b013d7c",
+      "draws": 4561920,
+      "nonconstant": 0.528219696969697,
+      "temperature": 0.25
+    },
+    "netMode": {
+      "bins": 16,
+      "contexts": 81,
+      "decisions": "38f3c69b6d2c90e0ad12d8b31c22a8e095014ce8a13f49461ed60fc8bada787d",
+      "draws": 4561920,
+      "nonconstant": 0.0,
+      "temperature": 0
+    },
+    "netWarm": {
+      "bins": 16,
+      "contexts": 81,
+      "decisions": "7f171ae6b72b82aba379a88a7e074a937b6fa8706b96c08b578397209ee271e5",
+      "draws": 4561920,
+      "nonconstant": 0.9627490179573512,
+      "temperature": 0.8
+    }
+  },
+  "fine": {
+    "binary": {
+      "bins": 16,
+      "contexts": 81,
+      "decisions": "bb0a7cd6141c8f0a7fe2d87e37bc4052b1e95cfdf7f9adbdf914241fd46cd338",
+      "draws": 4561920,
+      "nonconstant": 0.6159722222222223,
+      "temperature": 0.42
+    },
+    "edge": {
+      "bins": 16,
+      "contexts": 81,
+      "decisions": "394dc241c3f06593b9858d7720567668777cee97b6b2f6f75b6f103db43c2a97",
+      "draws": 4561920,
+      "nonconstant": 0.6870966610549943,
+      "temperature": 0.42
+    },
+    "edgeCold": {
+      "bins": 16,
+      "contexts": 81,
+      "decisions": "b59fadc3927dd9dc034692ccb49a4c5a74983634560ea5af0910daedde58124b",
+      "draws": 4561920,
+      "nonconstant": 0.4381137766554433,
+      "temperature": 0.25
+    },
+    "edgeMode": {
+      "bins": 16,
+      "contexts": 81,
+      "decisions": "4d1a6741d3b08ad82c3306f6face0c2ba1689e3c5b91655da95bd681c8420e7c",
+      "draws": 4561920,
+      "nonconstant": 0.0,
+      "temperature": 0
+    },
+    "edgeWarm": {
+      "bins": 16,
+      "contexts": 81,
+      "decisions": "8195118b58861d821af430647514e199fff5f9e558377d513f2339a4dcf80f48",
+      "draws": 4561920,
+      "nonconstant": 0.9601290684624018,
+      "temperature": 0.8
+    },
+    "independent": {
+      "bins": 16,
+      "contexts": 1,
+      "decisions": "012c25d5500431dbc3577e94ef4312cc190e07a7c2ba30825901d4b25af74a8f",
+      "draws": 56320,
+      "nonconstant": 0.5178977272727273,
+      "temperature": 0.42
+    },
+    "mode": {
+      "bins": 16,
+      "contexts": 1,
+      "decisions": "b977091a63796248714fc7987060b36386b8cffbd958adb51f4d60c8f9c257a7",
+      "draws": 56320,
+      "nonconstant": 0.0,
+      "temperature": 0
+    },
+    "net": {
+      "bins": 16,
+      "contexts": 81,
+      "decisions": "58c039faff623b583a991f00eb129a6584add1a28182046c7c083dcefb5213e3",
+      "draws": 4561920,
+      "nonconstant": 0.5765326879910213,
+      "temperature": 0.42
+    },
+    "netCold": {
+      "bins": 16,
+      "contexts": 81,
+      "decisions": "417fea76f0fd9908edd44a68590b38eab90bbfabbf0b738223d80b92db9c0cd4",
+      "draws": 4561920,
+      "nonconstant": 0.34486882716049383,
+      "temperature": 0.25
+    },
+    "netMode": {
+      "bins": 16,
+      "contexts": 81,
+      "decisions": "05f2d3df43526062438ce540ca1196442bfdb1a70fc2d721b3d97206ab64b4ff",
+      "draws": 4561920,
+      "nonconstant": 0.0,
+      "temperature": 0
+    },
+    "netWarm": {
+      "bins": 16,
+      "contexts": 81,
+      "decisions": "84098a10018dc0d1e51b109e9082d7a7278100676cbdd4a9326c3c0f0749bf78",
+      "draws": 4561920,
+      "nonconstant": 0.9489443041526375,
+      "temperature": 0.8
+    }
+  },
+  "style": {
+    "binary": {
+      "bins": 16,
+      "contexts": 81,
+      "decisions": "603a53d58742dbab182afe4d58f062e087e5e518420d547d99e2f36edd272eed",
+      "draws": 4924800,
+      "nonconstant": 0.7976770630279402,
+      "temperature": 0.54
+    },
+    "edge": {
+      "bins": 16,
+      "contexts": 81,
+      "decisions": "13983eba2f94ad5f6b615dd796536d0037e68fe5e3e61c239a350da00b68c71a",
+      "draws": 4924800,
+      "nonconstant": 0.8056530214424952,
+      "temperature": 0.54
+    },
+    "edgeCold": {
+      "bins": 16,
+      "contexts": 81,
+      "decisions": "a493b991d6fd7e5b0f55cc6658cf12741d5d0185af67c114a0abefec4bedc02c",
+      "draws": 4924800,
+      "nonconstant": 0.5320045484080572,
+      "temperature": 0.25
+    },
+    "edgeMode": {
+      "bins": 16,
+      "contexts": 81,
+      "decisions": "274eb92f91797315761a5acfdd3fa489b084e87696107cd0f71c5290130d6cd5",
+      "draws": 4924800,
+      "nonconstant": 0.0,
+      "temperature": 0
+    },
+    "edgeWarm": {
+      "bins": 16,
+      "contexts": 81,
+      "decisions": "57b24f5f6263aa3d7d1e7ddf25175416c16380c18812cc7d27b2bf9d266e9db5",
+      "draws": 4924800,
+      "nonconstant": 0.9146816114359974,
+      "temperature": 0.8
+    },
+    "independent": {
+      "bins": 16,
+      "contexts": 1,
+      "decisions": "a6d38b67544f2963644b1c3fd0342f82ea6516b07c11289c8f841958842bc520",
+      "draws": 60800,
+      "nonconstant": 0.795,
+      "temperature": 0.54
+    },
+    "mode": {
+      "bins": 16,
+      "contexts": 1,
+      "decisions": "cdf6631eeb8f3acad5d0cefda478a7cd675e41078e7d1e46a368a2c52e947767",
+      "draws": 60800,
+      "nonconstant": 0.0,
+      "temperature": 0
+    },
+    "net": {
+      "bins": 16,
+      "contexts": 81,
+      "decisions": "53e721a5f2ef9bca6fed4874a4f7c153ef8349e91c8850bd18333a85da16bf96",
+      "draws": 4924800,
+      "nonconstant": 0.7917836257309941,
+      "temperature": 0.54
+    },
+    "netCold": {
+      "bins": 16,
+      "contexts": 81,
+      "decisions": "b4715a5afb37370d1480d6e62f13ffb8e9c0b33d00a89685948a9aef4043938a",
+      "draws": 4924800,
+      "nonconstant": 0.5166536712150748,
+      "temperature": 0.25
+    },
+    "netMode": {
+      "bins": 16,
+      "contexts": 81,
+      "decisions": "dcbd1e666d498a42a075820922fb3495420a45079f04fcd38ca7ba27c12c3f23",
+      "draws": 4924800,
+      "nonconstant": 0.0,
+      "temperature": 0
+    },
+    "netWarm": {
+      "bins": 16,
+      "contexts": 81,
+      "decisions": "494298cc72b31772552d5c5ea41e2e09e62200447f3fd0bbd2e8f5beb5ba2848",
+      "draws": 4924800,
+      "nonconstant": 0.9084567901234568,
+      "temperature": 0.8
+    }
+  }
+}

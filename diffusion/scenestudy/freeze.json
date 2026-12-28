@@ -1,0 +1,517 @@
+{
+  "source": "1fc67efcb553bc0e3b33915f7bc0931634886f6143ed9f6d887cc0ebb485ca65",
+  "selection": "76b6a82255333c0864ccb61d457e8afe842bffe856bb139389fad370ce9af1db",
+  "counts": {
+    "test_action": 972,
+    "train": 1728,
+    "calibration": 216,
+    "test_both": 324,
+    "test_design": 648
+  },
+  "groups": [
+    {
+      "actor": "fox",
+      "subject": "fox",
+      "design": "russet",
+      "source": "overland/fox/russet",
+      "action": "driving",
+      "verb": "driving",
+      "object": "convertible",
+      "split": "test_action"
+    },
+    {
+      "actor": "fox",
+      "subject": "fox",
+      "design": "russet",
+      "source": "overland/fox/russet",
+      "action": "riding",
+      "verb": "riding",
+      "object": "motorbike",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "subject": "fox",
+      "design": "russet",
+      "source": "overland/fox/russet",
+      "action": "fishing",
+      "verb": "fishing",
+      "object": "fishing rod",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "subject": "fox",
+      "design": "dune",
+      "source": "overland/fox/dune",
+      "action": "driving",
+      "verb": "driving",
+      "object": "convertible",
+      "split": "test_action"
+    },
+    {
+      "actor": "fox",
+      "subject": "fox",
+      "design": "dune",
+      "source": "overland/fox/dune",
+      "action": "riding",
+      "verb": "riding",
+      "object": "motorbike",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "subject": "fox",
+      "design": "dune",
+      "source": "overland/fox/dune",
+      "action": "fishing",
+      "verb": "fishing",
+      "object": "fishing rod",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "subject": "fox",
+      "design": "brush",
+      "source": "overland/fox/brush",
+      "action": "driving",
+      "verb": "driving",
+      "object": "convertible",
+      "split": "test_action"
+    },
+    {
+      "actor": "fox",
+      "subject": "fox",
+      "design": "brush",
+      "source": "overland/fox/brush",
+      "action": "riding",
+      "verb": "riding",
+      "object": "motorbike",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "subject": "fox",
+      "design": "brush",
+      "source": "overland/fox/brush",
+      "action": "fishing",
+      "verb": "fishing",
+      "object": "fishing rod",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "subject": "fox",
+      "design": "fjord",
+      "source": "overland/fox/fjord",
+      "action": "driving",
+      "verb": "driving",
+      "object": "convertible",
+      "split": "test_both"
+    },
+    {
+      "actor": "fox",
+      "subject": "fox",
+      "design": "fjord",
+      "source": "overland/fox/fjord",
+      "action": "riding",
+      "verb": "riding",
+      "object": "motorbike",
+      "split": "test_design"
+    },
+    {
+      "actor": "fox",
+      "subject": "fox",
+      "design": "fjord",
+      "source": "overland/fox/fjord",
+      "action": "fishing",
+      "verb": "fishing",
+      "object": "fishing rod",
+      "split": "test_design"
+    },
+    {
+      "actor": "toad",
+      "subject": "toad",
+      "design": "pond",
+      "source": "overland/toad/pond",
+      "action": "driving",
+      "verb": "driving",
+      "object": "convertible",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "subject": "toad",
+      "design": "pond",
+      "source": "overland/toad/pond",
+      "action": "riding",
+      "verb": "riding",
+      "object": "motorbike",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "subject": "toad",
+      "design": "pond",
+      "source": "overland/toad/pond",
+      "action": "fishing",
+      "verb": "fishing",
+      "object": "fishing rod",
+      "split": "test_action"
+    },
+    {
+      "actor": "toad",
+      "subject": "toad",
+      "design": "bark",
+      "source": "overland/toad/bark",
+      "action": "driving",
+      "verb": "driving",
+      "object": "convertible",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "subject": "toad",
+      "design": "bark",
+      "source": "overland/toad/bark",
+      "action": "riding",
+      "verb": "riding",
+      "object": "motorbike",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "subject": "toad",
+      "design": "bark",
+      "source": "overland/toad/bark",
+      "action": "fishing",
+      "verb": "fishing",
+      "object": "fishing rod",
+      "split": "test_action"
+    },
+    {
+      "actor": "toad",
+      "subject": "toad",
+      "design": "glass",
+      "source": "overland/toad/glass",
+      "action": "driving",
+      "verb": "driving",
+      "object": "convertible",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "subject": "toad",
+      "design": "glass",
+      "source": "overland/toad/glass",
+      "action": "riding",
+      "verb": "riding",
+      "object": "motorbike",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "subject": "toad",
+      "design": "glass",
+      "source": "overland/toad/glass",
+      "action": "fishing",
+      "verb": "fishing",
+      "object": "fishing rod",
+      "split": "test_action"
+    },
+    {
+      "actor": "toad",
+      "subject": "toad",
+      "design": "crest",
+      "source": "overland/toad/crest",
+      "action": "driving",
+      "verb": "driving",
+      "object": "convertible",
+      "split": "test_design"
+    },
+    {
+      "actor": "toad",
+      "subject": "toad",
+      "design": "crest",
+      "source": "overland/toad/crest",
+      "action": "riding",
+      "verb": "riding",
+      "object": "motorbike",
+      "split": "test_design"
+    },
+    {
+      "actor": "toad",
+      "subject": "toad",
+      "design": "crest",
+      "source": "overland/toad/crest",
+      "action": "fishing",
+      "verb": "fishing",
+      "object": "fishing rod",
+      "split": "test_both"
+    },
+    {
+      "actor": "robot",
+      "subject": "robot",
+      "design": "harbor",
+      "source": "overland/robot/harbor",
+      "action": "driving",
+      "verb": "driving",
+      "object": "convertible",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "subject": "robot",
+      "design": "harbor",
+      "source": "overland/robot/harbor",
+      "action": "riding",
+      "verb": "riding",
+      "object": "motorbike",
+      "split": "test_action"
+    },
+    {
+      "actor": "robot",
+      "subject": "robot",
+      "design": "harbor",
+      "source": "overland/robot/harbor",
+      "action": "fishing",
+      "verb": "fishing",
+      "object": "fishing rod",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "subject": "robot",
+      "design": "gauge",
+      "source": "overland/robot/gauge",
+      "action": "driving",
+      "verb": "driving",
+      "object": "convertible",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "subject": "robot",
+      "design": "gauge",
+      "source": "overland/robot/gauge",
+      "action": "riding",
+      "verb": "riding",
+      "object": "motorbike",
+      "split": "test_action"
+    },
+    {
+      "actor": "robot",
+      "subject": "robot",
+      "design": "gauge",
+      "source": "overland/robot/gauge",
+      "action": "fishing",
+      "verb": "fishing",
+      "object": "fishing rod",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "subject": "robot",
+      "design": "arc",
+      "source": "overland/robot/arc",
+      "action": "driving",
+      "verb": "driving",
+      "object": "convertible",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "subject": "robot",
+      "design": "arc",
+      "source": "overland/robot/arc",
+      "action": "riding",
+      "verb": "riding",
+      "object": "motorbike",
+      "split": "test_action"
+    },
+    {
+      "actor": "robot",
+      "subject": "robot",
+      "design": "arc",
+      "source": "overland/robot/arc",
+      "action": "fishing",
+      "verb": "fishing",
+      "object": "fishing rod",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "subject": "robot",
+      "design": "beacon",
+      "source": "overland/robot/beacon",
+      "action": "driving",
+      "verb": "driving",
+      "object": "convertible",
+      "split": "test_design"
+    },
+    {
+      "actor": "robot",
+      "subject": "robot",
+      "design": "beacon",
+      "source": "overland/robot/beacon",
+      "action": "riding",
+      "verb": "riding",
+      "object": "motorbike",
+      "split": "test_both"
+    },
+    {
+      "actor": "robot",
+      "subject": "robot",
+      "design": "beacon",
+      "source": "overland/robot/beacon",
+      "action": "fishing",
+      "verb": "fishing",
+      "object": "fishing rod",
+      "split": "test_design"
+    }
+  ],
+  "parts": [
+    "sky",
+    "sun",
+    "landscape",
+    "foliage",
+    "architecture",
+    "water",
+    "road",
+    "foreground",
+    "fur",
+    "eye",
+    "head",
+    "torso",
+    "coat",
+    "arm",
+    "hand",
+    "leg",
+    "foot",
+    "metal",
+    "scarf",
+    "wheels",
+    "chrome",
+    "paint",
+    "glass",
+    "door",
+    "seat",
+    "controls",
+    "rod",
+    "line",
+    "lamp"
+  ],
+  "roles": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "palette": [
+    [
+      23,
+      20,
+      38
+    ],
+    [
+      56,
+      50,
+      81
+    ],
+    [
+      116,
+      73,
+      151
+    ],
+    [
+      187,
+      131,
+      217
+    ],
+    [
+      119,
+      56,
+      70
+    ],
+    [
+      222,
+      87,
+      72
+    ],
+    [
+      255,
+      150,
+      84
+    ],
+    [
+      255,
+      210,
+      119
+    ],
+    [
+      255,
+      241,
+      201
+    ],
+    [
+      23,
+      75,
+      99
+    ],
+    [
+      37,
+      138,
+      150
+    ],
+    [
+      99,
+      206,
+      191
+    ],
+    [
+      182,
+      231,
+      219
+    ],
+    [
+      82,
+      132,
+      78
+    ],
+    [
+      178,
+      207,
+      95
+    ],
+    [
+      250,
+      148,
+      171
+    ]
+  ]
+}

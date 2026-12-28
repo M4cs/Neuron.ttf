@@ -1,0 +1,49 @@
+track,root,predicate,expected,actual,baseline,correct
+root,seine,seines for fish,fish,fish,none,True
+root,harpoon,harpoons a fish,fish,fish,none,True
+root,spin,spins for bass,fish,fish,none,True
+root,dip,dips a line,fish,none,none,False
+root,snatch,snatches a trout,fish,fish,none,True
+root,nab,nabs a salmon,fish,fish,none,True
+root,levitate,levitates,fly,fly,none,True
+root,flit,flits through the sky,fly,fly,none,True
+root,circle,circles in the air,fly,none,none,False
+root,wheel,wheels above the clouds,fly,none,none,False
+root,coast,coasts through the air,fly,fly,none,True
+root,leap,leaps into flight,fly,none,none,False
+root,proofread,proofreads a book,read,read,none,True
+root,inspect,inspects a page,read,read,none,True
+root,devour,devours a novel,read,none,none,False
+root,absorb,absorbs a story,read,none,none,False
+root,translate,translates a letter,read,read,none,True
+root,check,checks a manual,read,read,none,True
+root,thrum,thrums a guitar,guitar,guitar,none,True
+root,twang,twangs the strings,guitar,guitar,none,True
+root,invent,invents a melody,guitar,none,none,False
+root,hammer,hammers a chord,guitar,none,none,False
+root,bend,bends a string,guitar,none,none,False
+root,fiddle,fiddles with a guitar,guitar,guitar,none,True
+negative,grill,grills a salmon,none,none,none,True
+negative,weigh,weighs a trout,none,none,none,True
+negative,freeze,freezes a fish,none,none,none,True
+negative,chop,chops a fish,none,none,none,True
+negative,exhibit,exhibits a salmon,none,none,none,True
+negative,unhook,unhooks a fish,none,fish,none,False
+negative,inhale,inhales air,none,none,none,True
+negative,predict,predicts the wind,none,none,none,True
+negative,test,tests a wing,none,none,none,True
+negative,photograph,photographs the sky,none,none,none,True
+negative,notice,notices a cloud,none,none,none,True
+negative,measure,measures the altitude,none,none,none,True
+negative,publish,publishes a book,none,none,none,True
+negative,sign,signs a letter,none,none,none,True
+negative,mail,mails a letter,none,none,none,True
+negative,recycle,recycles a newspaper,none,none,none,True
+negative,bind,binds a book,none,none,none,True
+negative,print,prints a page,none,none,none,True
+negative,polish,polishes a guitar,none,none,none,True
+negative,repair,repairs a guitar,none,none,none,True
+negative,borrow,borrows a guitar,none,none,none,True
+negative,assemble,assembles a guitar,none,none,none,True
+negative,tie,ties a string,none,guitar,none,False
+negative,recognize,recognizes a song,none,none,none,True

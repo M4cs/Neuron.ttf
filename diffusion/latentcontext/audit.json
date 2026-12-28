@@ -1,0 +1,32 @@
+{
+  "strong-bit9": {
+    "entries": 8294400,
+    "mismatches": 0,
+    "sha256": "130652388f67ff50bac5decdf1fc438253c7500eab5eb9b6414a003c0a3b882b"
+  },
+  "strong-edge16": {
+    "entries": 26214400,
+    "mismatches": 0,
+    "sha256": "32659cb9be243de5ae64d3a6b6e2f1af25f2600537166792e84c2b0dd6a8cb9b"
+  },
+  "strong-edge9": {
+    "entries": 8294400,
+    "mismatches": 0,
+    "sha256": "8dca538a5842a9bc251cb341649a00d0c98a672de4f0dac673e1a93d0149ff65"
+  },
+  "weak-bit9": {
+    "entries": 165888,
+    "mismatches": 0,
+    "sha256": "cbd8fe517647d06c65dfbe43b9153aa99fa4af5fb5dcb664fbfac6767198f826"
+  },
+  "weak-edge16": {
+    "entries": 524288,
+    "mismatches": 0,
+    "sha256": "7a1e01bd8d319b2c7ab0044b8300a989e3dd2d83c88cbbaa0237f8ad2e89324c"
+  },
+  "weak-edge9": {
+    "entries": 165888,
+    "mismatches": 0,
+    "sha256": "be475dbcc5edc7e11de016223cb2f4177706342ac4753b32b0c5f824df957b29"
+  }
+}

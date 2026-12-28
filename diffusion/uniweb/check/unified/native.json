@@ -1,0 +1,1064 @@
+{
+  "edition": {
+    "name": "Unified",
+    "dateUTC": "2026-12-28",
+    "conditions": 12480,
+    "contextClasses": 81,
+    "drawChars": 32,
+    "quantiles": 8,
+    "boundaryRows": 999,
+    "actors": 3467,
+    "worlds": 612
+  },
+  "pair": "unified",
+  "sources": {
+    "96": "789fe140221e863743eb4ae6fc7ad64737f4f82711b560d59d409a4d8136bd0d",
+    "192": "a26a4e2e14fcd364f3b882c872a000aa7214cc2bde3c68a5f76e720c9bd8ee45"
+  },
+  "samples": [
+    [
+      "a blue cat driving a car in the city at sunset from below",
+      25
+    ],
+    [
+      "a blue cat fishing beneath a cherry blossom tree at sunset",
+      1
+    ],
+    [
+      "a blue cat flying by the sea cliffs at night from above",
+      5
+    ],
+    [
+      "a blue cat playing guitar through the mountains in daylight from below",
+      13
+    ],
+    [
+      "a blue cat playing the piano in a quiet harbor in the moonlight",
+      29
+    ],
+    [
+      "a blue cat reading a book beside a pine forest lake in the moonlight",
+      9
+    ],
+    [
+      "a blue cat riding a motorbike by the sea cliffs in daylight",
+      17
+    ],
+    [
+      "a blue fox driving a car by the sea cliffs at night from above",
+      29
+    ],
+    [
+      "a blue fox fishing by the canal at dawn",
+      0
+    ],
+    [
+      "a blue fox fishing through the mountains in daylight from below",
+      5
+    ],
+    [
+      "a blue fox flying by the sea cliffs in daylight",
+      9
+    ],
+    [
+      "a blue fox playing guitar through the mountains at sunset from above",
+      17
+    ],
+    [
+      "a blue fox playing the piano beside a pine forest lake in the moonlight",
+      1
+    ],
+    [
+      "a blue fox reading a book beneath a cherry blossom tree by moonlight",
+      13
+    ],
+    [
+      "a blue fox riding a motorbike beneath a cherry blossom tree at night from below",
+      21
+    ],
+    [
+      "a blue owl driving a car beneath a cherry blossom tree by moonlight",
+      21
+    ],
+    [
+      "a blue owl fishing beneath a cherry blossom tree at night from below",
+      29
+    ],
+    [
+      "a blue owl flying in the city at night",
+      1
+    ],
+    [
+      "a blue owl playing guitar beneath a cherry blossom tree in daylight from above",
+      9
+    ],
+    [
+      "a blue owl playing the piano through the mountains at sunset from above",
+      25
+    ],
+    [
+      "a blue owl reading a book beside a city canal in the moonlight",
+      5
+    ],
+    [
+      "a blue owl riding a motorbike in the city at sunset from below",
+      13
+    ],
+    [
+      "a blue rabbit driving a car through the mountains in daylight from above",
+      28
+    ],
+    [
+      "a blue rabbit fishing by a cherry pond at sunset",
+      4
+    ],
+    [
+      "a blue rabbit flying through the mountains at sunset",
+      8
+    ],
+    [
+      "a blue rabbit playing guitar in the city in daylight from below",
+      16
+    ],
+    [
+      "a blue rabbit playing the piano by the sea cliffs at sunset from below",
+      0
+    ],
+    [
+      "a blue rabbit reading a book beneath a cherry blossom tree at night from above",
+      12
+    ],
+    [
+      "a blue rabbit riding a motorbike beside a city canal at sunset",
+      20
+    ],
+    [
+      "a blue robot driving a car through the mountains at sunset",
+      0
+    ],
+    [
+      "a blue robot fishing in the city in daylight from below",
+      8
+    ],
+    [
+      "a blue robot flying beside a city canal at sunset",
+      12
+    ],
+    [
+      "a blue robot playing guitar in the city at sunset from above",
+      20
+    ],
+    [
+      "a blue robot playing the piano beneath a cherry blossom tree at night from above",
+      4
+    ],
+    [
+      "a blue robot reading a book beneath a cherry blossom tree in daylight",
+      16
+    ],
+    [
+      "a blue robot riding a motorbike in a quiet harbor at sunset",
+      24
+    ],
+    [
+      "a blue toad driving a car",
+      0
+    ],
+    [
+      "a blue toad driving a car in the city at night",
+      25
+    ],
+    [
+      "a blue toad fishing in a quiet harbor at dawn",
+      3
+    ],
+    [
+      "a blue toad flying in the city at sunset from above",
+      8
+    ],
+    [
+      "a blue toad playing guitar beside a pine forest lake on a sunny day",
+      18
+    ],
+    [
+      "a blue toad playing the piano beneath a cherry blossom tree in daylight from below",
+      30
+    ],
+    [
+      "a blue toad reading a book beneath a cherry blossom tree at sunset",
+      13
+    ],
+    [
+      "a blue toad riding a motorbike by the sea cliffs in daylight from below",
+      23
+    ],
+    [
+      "a bronze owl driving a car through the mountains at sunset from below",
+      22
+    ],
+    [
+      "a bronze owl fishing in the city at night from above",
+      30
+    ],
+    [
+      "a bronze owl flying beside a city canal on a sunny day",
+      2
+    ],
+    [
+      "a bronze owl playing guitar in the city in daylight",
+      10
+    ],
+    [
+      "a bronze owl playing the piano by the sea cliffs at sunset",
+      26
+    ],
+    [
+      "a bronze owl reading a book beneath a cherry blossom tree in daylight from below",
+      6
+    ],
+    [
+      "a bronze owl riding a motorbike in a quiet harbor on a sunny day",
+      14
+    ],
+    [
+      "a bronze robot driving a car beneath a cherry blossom tree at night from below",
+      1
+    ],
+    [
+      "a bronze robot fishing beside a city canal in the moonlight",
+      9
+    ],
+    [
+      "a bronze robot flying beneath a cherry blossom tree in daylight from above",
+      13
+    ],
+    [
+      "a bronze robot playing guitar in a quiet harbor in the moonlight",
+      21
+    ],
+    [
+      "a bronze robot playing the piano in the city at night",
+      5
+    ],
+    [
+      "a bronze robot reading a book in the city at sunset from below",
+      17
+    ],
+    [
+      "a bronze robot riding a motorbike beneath a cherry blossom tree at sunset",
+      25
+    ],
+    [
+      "a cat playing the piano",
+      0
+    ],
+    [
+      "a driving in a quiet harbor in the moonlight",
+      17
+    ],
+    [
+      "a fishing in the city at sunset",
+      19
+    ],
+    [
+      "a flying in a quiet harbor at sunset",
+      20
+    ],
+    [
+      "a flying rabbit in the moonlight",
+      0
+    ],
+    [
+      "a fox driving a convertible through the mountains at sunset",
+      0
+    ],
+    [
+      "a fox playing guitar in a quiet harbor at sunset",
+      0
+    ],
+    [
+      "a golden cat driving a car in a quiet harbor on a sunny day",
+      26
+    ],
+    [
+      "a golden cat driving a convertible in the city at night",
+      0
+    ],
+    [
+      "a golden cat fishing by the sea cliffs at night from below",
+      2
+    ],
+    [
+      "a golden cat flying beside a pine forest lake on a sunny day",
+      6
+    ],
+    [
+      "a golden cat playing guitar by the sea cliffs in daylight from above",
+      14
+    ],
+    [
+      "a golden cat playing the piano beneath a cherry blossom tree at sunset from above",
+      30
+    ],
+    [
+      "a golden cat reading a book through the mountains at night",
+      10
+    ],
+    [
+      "a golden cat riding a motorbike by a cherry pond on a sunny day",
+      18
+    ],
+    [
+      "a golden fox driving a car through the mountains at night from above",
+      31
+    ],
+    [
+      "a golden fox fishing beneath a cherry blossom tree at dawn",
+      7
+    ],
+    [
+      "a golden fox fishing under cherry blossoms in the moonlight from above",
+      0
+    ],
+    [
+      "a golden fox flying through the mountains in daylight",
+      11
+    ],
+    [
+      "a golden fox playing guitar in the city at night from below",
+      19
+    ],
+    [
+      "a golden fox playing the piano by the sea cliffs in daylight from below",
+      3
+    ],
+    [
+      "a golden fox reading a book by the sea cliffs at sunset from above",
+      15
+    ],
+    [
+      "a golden fox riding a motorbike beside a city canal at dawn",
+      23
+    ],
+    [
+      "a golden owl driving a car by the sea cliffs at sunset from above",
+      23
+    ],
+    [
+      "a golden owl fishing beside a city canal at dawn",
+      31
+    ],
+    [
+      "a golden owl flying beneath a cherry blossom tree at night",
+      3
+    ],
+    [
+      "a golden owl playing guitar in a quiet harbor at dawn",
+      11
+    ],
+    [
+      "a golden owl playing the piano in the city at night from below",
+      27
+    ],
+    [
+      "a golden owl reading a book in the city in daylight from above",
+      7
+    ],
+    [
+      "a golden owl riding a motorbike beneath a cherry blossom tree at sunset from below",
+      15
+    ],
+    [
+      "a golden rabbit driving a car through the mountains in daylight",
+      31
+    ],
+    [
+      "a golden rabbit fishing in the city at night from below",
+      7
+    ],
+    [
+      "a golden rabbit flying beside a city canal at dawn",
+      11
+    ],
+    [
+      "a golden rabbit playing guitar in the city in daylight from above",
+      19
+    ],
+    [
+      "a golden rabbit playing the piano by the sea cliffs at sunset from above",
+      3
+    ],
+    [
+      "a golden rabbit reading a book beneath a cherry blossom tree at night",
+      15
+    ],
+    [
+      "a golden rabbit riding a motorbike in a quiet harbor at dawn",
+      23
+    ],
+    [
+      "a golden toad driving a car beside a city canal in the moonlight",
+      29
+    ],
+    [
+      "a golden toad fishing beneath a cherry blossom tree at sunset from below",
+      7
+    ],
+    [
+      "a golden toad flying in a quiet harbor at sunset",
+      12
+    ],
+    [
+      "a golden toad playing guitar through the mountains at night",
+      22
+    ],
+    [
+      "a golden toad playing the piano in the city in daylight",
+      2
+    ],
+    [
+      "a golden toad reading a book by the sea cliffs at night from above",
+      17
+    ],
+    [
+      "a golden toad riding a motorbike beneath a cherry blossom tree at dawn",
+      27
+    ],
+    [
+      "a green frog on a motorcycle through the mountains in daylight",
+      0
+    ],
+    [
+      "a green toad driving a car beside a city canal on a sunny day",
+      26
+    ],
+    [
+      "a green toad fishing beneath a cherry blossom tree in daylight",
+      4
+    ],
+    [
+      "a green toad flying in a quiet harbor in the moonlight",
+      9
+    ],
+    [
+      "a green toad playing guitar through the mountains at night from above",
+      19
+    ],
+    [
+      "a green toad playing the piano in the city in daylight from above",
+      31
+    ],
+    [
+      "a green toad reading a book by the sea cliffs at night from below",
+      14
+    ],
+    [
+      "a green toad reading a book in the mountains at sunset",
+      0
+    ],
+    [
+      "a green toad riding a motorbike beside a pine forest lake at sunset",
+      24
+    ],
+    [
+      "a lonely robot fishing beneath a cherry blossom tree at sunset",
+      0
+    ],
+    [
+      "a lonely silver robot fishing in a cherry grove at sunset from below",
+      999999999
+    ],
+    [
+      "a playing guitar by the sea cliffs at night from below",
+      22
+    ],
+    [
+      "a playing keys beneath a cherry blossom tree at sunset from above",
+      18
+    ],
+    [
+      "a purple cat driving a car in the city at sunset from above",
+      28
+    ],
+    [
+      "a purple cat fishing through the mountains at night from below",
+      4
+    ],
+    [
+      "a purple cat flying by the sea cliffs at night",
+      8
+    ],
+    [
+      "a purple cat playing guitar through the mountains in daylight from above",
+      16
+    ],
+    [
+      "a purple cat playing the piano in a quiet harbor at sunset",
+      0
+    ],
+    [
+      "a purple cat reading a book beside a pine forest lake at sunset",
+      12
+    ],
+    [
+      "a purple cat riding a motorbike by the sea cliffs at sunset from below",
+      20
+    ],
+    [
+      "a purple fox driving a car by the sea cliffs at night",
+      0
+    ],
+    [
+      "a purple fox fishing through the mountains in daylight from above",
+      8
+    ],
+    [
+      "a purple fox flying by the sea cliffs at sunset from below",
+      12
+    ],
+    [
+      "a purple fox playing guitar through the mountains at sunset",
+      20
+    ],
+    [
+      "a purple fox playing the piano beside a pine forest lake at sunset",
+      4
+    ],
+    [
+      "a purple fox reading a book by a cherry pond at sunset",
+      16
+    ],
+    [
+      "a purple fox riding a motorbike along the coast at sunset",
+      0
+    ],
+    [
+      "a purple fox riding a motorbike beneath a cherry blossom tree at night from above",
+      24
+    ],
+    [
+      "a purple owl driving a car by a cherry pond at sunset",
+      24
+    ],
+    [
+      "a purple owl fishing beneath a cherry blossom tree at night from above",
+      0
+    ],
+    [
+      "a purple owl flying in the city in daylight from below",
+      4
+    ],
+    [
+      "a purple owl playing guitar beneath a cherry blossom tree in daylight",
+      12
+    ],
+    [
+      "a purple owl playing the piano through the mountains at sunset",
+      28
+    ],
+    [
+      "a purple owl reading a book beside a city canal at sunset",
+      8
+    ],
+    [
+      "a purple owl riding a motorbike in the city at sunset from above",
+      16
+    ],
+    [
+      "a purple rabbit riding a motorbike beneath a cherry blossom tree in daylight",
+      24
+    ],
+    [
+      "a purple rabbit riding a motorbike through the mountains at sunset",
+      0
+    ],
+    [
+      "a purple rabbit riding a motorbike through the mountains at sunset",
+      1
+    ],
+    [
+      "a purple rabbit riding a motorbike through the mountains at sunset",
+      2
+    ],
+    [
+      "a purple rabbit riding a motorbike through the mountains at sunset",
+      3
+    ],
+    [
+      "a purple rabbit riding a motorbike through the mountains at sunset",
+      4
+    ],
+    [
+      "a purple rabbit riding a motorbike through the mountains at sunset",
+      5
+    ],
+    [
+      "a purple rabbit riding a motorbike through the mountains at sunset",
+      6
+    ],
+    [
+      "a purple rabbit riding a motorbike through the mountains at sunset",
+      7
+    ],
+    [
+      "a purple rabbit riding a motorbike through the mountains at sunset",
+      8
+    ],
+    [
+      "a purple rabbit riding a motorbike through the mountains at sunset",
+      9
+    ],
+    [
+      "a purple rabbit riding a motorbike through the mountains at sunset",
+      10
+    ],
+    [
+      "a purple rabbit riding a motorbike through the mountains at sunset",
+      11
+    ],
+    [
+      "a purple rabbit riding a motorbike through the mountains at sunset",
+      12
+    ],
+    [
+      "a purple rabbit riding a motorbike through the mountains at sunset",
+      13
+    ],
+    [
+      "a purple rabbit riding a motorbike through the mountains at sunset",
+      14
+    ],
+    [
+      "a purple rabbit riding a motorbike through the mountains at sunset",
+      15
+    ],
+    [
+      "a purple rabbit riding a motorbike through the mountains at sunset",
+      16
+    ],
+    [
+      "a purple rabbit riding a motorbike through the mountains at sunset",
+      17
+    ],
+    [
+      "a purple rabbit riding a motorbike through the mountains at sunset",
+      18
+    ],
+    [
+      "a purple rabbit riding a motorbike through the mountains at sunset",
+      19
+    ],
+    [
+      "a purple rabbit riding a motorbike through the mountains at sunset",
+      20
+    ],
+    [
+      "a purple rabbit riding a motorbike through the mountains at sunset",
+      21
+    ],
+    [
+      "a purple rabbit riding a motorbike through the mountains at sunset",
+      22
+    ],
+    [
+      "a purple rabbit riding a motorbike through the mountains at sunset",
+      23
+    ],
+    [
+      "a purple rabbit riding a motorbike through the mountains at sunset",
+      24
+    ],
+    [
+      "a purple rabbit riding a motorbike through the mountains at sunset",
+      25
+    ],
+    [
+      "a purple rabbit riding a motorbike through the mountains at sunset",
+      26
+    ],
+    [
+      "a purple rabbit riding a motorbike through the mountains at sunset",
+      27
+    ],
+    [
+      "a purple rabbit riding a motorbike through the mountains at sunset",
+      28
+    ],
+    [
+      "a purple rabbit riding a motorbike through the mountains at sunset",
+      29
+    ],
+    [
+      "a purple rabbit riding a motorbike through the mountains at sunset",
+      30
+    ],
+    [
+      "a purple rabbit riding a motorbike through the mountains at sunset",
+      31
+    ],
+    [
+      "a purple rabbit riding a motorbike through the mountains at sunset",
+      32
+    ],
+    [
+      "a purple rabbit riding a motorbike through the mountains at sunset",
+      5218
+    ],
+    [
+      "a purple rabbit riding a motorbike through the mountains at sunset",
+      999999999
+    ],
+    [
+      "a purple robot riding a motorbike through the mountains at night from below",
+      28
+    ],
+    [
+      "a purple toad driving a car beneath a cherry blossom tree at night",
+      27
+    ],
+    [
+      "a purple toad fishing in the city at sunset from below",
+      5
+    ],
+    [
+      "a purple toad flying beneath a cherry blossom tree at sunset from above",
+      10
+    ],
+    [
+      "a purple toad playing guitar by the sea cliffs at night",
+      20
+    ],
+    [
+      "a purple toad playing the piano beside a city canal at sunset",
+      0
+    ],
+    [
+      "a purple toad reading a book beside a pine forest lake at dawn",
+      15
+    ],
+    [
+      "a purple toad riding a motorbike through the mountains in daylight from below",
+      25
+    ],
+    [
+      "a purple winged fox",
+      0
+    ],
+    [
+      "a reading beneath a cherry blossom tree at sunset",
+      21
+    ],
+    [
+      "a red fox driving a car beside a pine forest lake on a sunny day",
+      30
+    ],
+    [
+      "a red fox fishing by the sea cliffs in daylight from above",
+      6
+    ],
+    [
+      "a red fox flying by a cherry pond on a sunny day",
+      10
+    ],
+    [
+      "a red fox playing guitar by the sea cliffs at sunset",
+      18
+    ],
+    [
+      "a red fox playing the piano by the sea cliffs in daylight",
+      0
+    ],
+    [
+      "a red fox playing the piano through the mountains at night",
+      2
+    ],
+    [
+      "a red fox reading a book through the mountains at sunset from below",
+      14
+    ],
+    [
+      "a red fox riding a motorbike in the city at night from above",
+      22
+    ],
+    [
+      "a red robot driving a car beside a city canal at dawn",
+      3
+    ],
+    [
+      "a red robot driving a sports car through the city at night from below",
+      0
+    ],
+    [
+      "a red robot fishing in the city in daylight from above",
+      11
+    ],
+    [
+      "a red robot flying in a quiet harbor at dawn",
+      15
+    ],
+    [
+      "a red robot playing guitar in the city at sunset",
+      23
+    ],
+    [
+      "a red robot playing the piano beneath a cherry blossom tree at night",
+      7
+    ],
+    [
+      "a red robot reading a book beneath a cherry blossom tree at sunset from below",
+      19
+    ],
+    [
+      "a red robot riding a motorbike beside a pine forest lake at dawn",
+      27
+    ],
+    [
+      "a riding beside a pine forest lake at dawn",
+      23
+    ],
+    [
+      "a robot reading a book beside a pine forest lake at dawn",
+      0
+    ],
+    [
+      "a robot riding a motorcycle in the city at night",
+      0
+    ],
+    [
+      "a rose rabbit driving a car by the sea cliffs in daylight",
+      29
+    ],
+    [
+      "a rose rabbit fishing through the mountains at sunset from above",
+      5
+    ],
+    [
+      "a rose rabbit flying beneath a cherry blossom tree at night from below",
+      9
+    ],
+    [
+      "a rose rabbit playing guitar beside a city canal in the moonlight",
+      17
+    ],
+    [
+      "a rose rabbit playing the piano beneath a cherry blossom tree by moonlight",
+      1
+    ],
+    [
+      "a rose rabbit reading a book in the city at night",
+      13
+    ],
+    [
+      "a rose rabbit riding a motorbike beneath a cherry blossom tree in daylight from above",
+      21
+    ],
+    [
+      "a rose toad driving a car in the city in daylight from below",
+      28
+    ],
+    [
+      "a rose toad driving a convertible in the city at night",
+      0
+    ],
+    [
+      "a rose toad fishing in a quiet harbor on a sunny day",
+      6
+    ],
+    [
+      "a rose toad flying in the city at sunset",
+      11
+    ],
+    [
+      "a rose toad playing guitar beside a pine forest lake in the moonlight",
+      21
+    ],
+    [
+      "a rose toad playing the piano beneath a cherry blossom tree in daylight from above",
+      1
+    ],
+    [
+      "a rose toad reading a book through the mountains at night from below",
+      16
+    ],
+    [
+      "a rose toad riding a motorbike by the sea cliffs in daylight from above",
+      26
+    ],
+    [
+      "a silver cat driving a car beneath a cherry blossom tree at sunset from below",
+      27
+    ],
+    [
+      "a silver cat fishing beside a pine forest lake at dawn",
+      3
+    ],
+    [
+      "a silver cat flying through the mountains at night from above",
+      7
+    ],
+    [
+      "a silver cat playing guitar beneath a cherry blossom tree at dawn",
+      15
+    ],
+    [
+      "a silver cat playing the piano in the city at sunset",
+      31
+    ],
+    [
+      "a silver cat reading a book by the sea cliffs in daylight from below",
+      11
+    ],
+    [
+      "a silver cat riding a motorbike through the mountains in daylight",
+      19
+    ],
+    [
+      "a silver rabbit driving a car by a cherry pond on a sunny day",
+      30
+    ],
+    [
+      "a silver rabbit fishing by the sea cliffs at sunset",
+      6
+    ],
+    [
+      "a silver rabbit flying in the city at night from above",
+      10
+    ],
+    [
+      "a silver rabbit playing guitar beneath a cherry blossom tree in daylight from below",
+      18
+    ],
+    [
+      "a silver rabbit playing the piano through the mountains at sunset from below",
+      2
+    ],
+    [
+      "a silver rabbit reading a book beside a city canal on a sunny day",
+      14
+    ],
+    [
+      "a silver rabbit riding a motorbike in the city in daylight",
+      22
+    ],
+    [
+      "a silver robot driving a car in the city at night from above",
+      2
+    ],
+    [
+      "a silver robot fishing beneath a cherry blossom tree in daylight from below",
+      10
+    ],
+    [
+      "a silver robot flying in the city in daylight",
+      14
+    ],
+    [
+      "a silver robot playing guitar beneath a cherry blossom tree at sunset from above",
+      22
+    ],
+    [
+      "a silver robot playing guitar under cherry blossoms at night",
+      0
+    ],
+    [
+      "a silver robot playing the piano beside a city canal on a sunny day",
+      6
+    ],
+    [
+      "a silver robot reading a book in a quiet harbor on a sunny day",
+      18
+    ],
+    [
+      "a silver robot riding a motorbike by the sea cliffs at night from below",
+      26
+    ],
+    [
+      "a silver robot riding a motorcycle beside a pine forest lake at dawn",
+      0
+    ],
+    [
+      "a toad fishing by the sea cliffs in daylight",
+      0
+    ],
+    [
+      "an android fishing",
+      999999999
+    ],
+    [
+      "an owl fishing beside a city canal at dawn",
+      0
+    ],
+    [
+      "an owl flying through the city at night",
+      0
+    ],
+    [
+      "driving by the canal at dawn",
+      0
+    ],
+    [
+      "fishing by the harbor at sunset",
+      0
+    ],
+    [
+      "flying by the cherry pond at sunset",
+      0
+    ],
+    [
+      "flying by the pine lake in moonlight",
+      0
+    ],
+    [
+      "the blue frog steering a car in the mountains at dusk",
+      999999999
+    ],
+    [
+      "vixen riding a motorcycle by the ocean at night from above",
+      999999999
+    ]
+  ],
+  "opening": {
+    "masked": [
+      1536,
+      1320,
+      1141,
+      967,
+      797,
+      608,
+      423,
+      212,
+      0
+    ],
+    "stages": {
+      "96": [
+        "d66fbc15aff6dc6fa8b536f3f7b718257cd1176c45ec38a4b72e3d8e878d5482",
+        "98e4e1792bca8f2e0a386d2b6f427b727b5dc85ea3c75e4fa120dbb4ca71c8c1",
+        "9f44f461981cc47e35933a81a47399b37f96026696a6487d4e459c1322bb4ca4",
+        "5bd9e47ea3444bc4e00496249545c5412b21f2dd3d30d959dc294a000331b2f3",
+        "cb804351ac77d0df4098af95c59bf244bf2b5446d0295e8a1159cb20d65646ff",
+        "83c8b58b49684cca3f76b189656246b9567a3b4854abf987ed0e702fc2be1de0",
+        "40125d6fa699e35a5e9828a5a72688858efa0086321a15668de3dca8908f4b2a",
+        "4212be67c99743e2ac80be7e311281d7dc38eee2b8630cd83cbf3ad9ebe27e56",
+        "01f8fef4beeab7b5f6f8dd9f061751309031e2d4a4b8953983d306c0f727dd8c"
+      ],
+      "192": [
+        "97f48501a191709dcd6696ef043d5d275988683dfa1f42632413297ad2449d10",
+        "9e9ba1315941219af755cbb3872164d1adeaf6b863c08a7b7860b12d221cbfa0",
+        "19d445517b7c998b199c06c9f418e753a726926862156df2789fc83aca4b3a4b",
+        "22cc5f20bda2e30cffad0148e4f5da339e7b2e3a495a27ecf481a1e3c3a65b99",
+        "e166250bf7f69c45ce73af125ebf6e98e5a21505fbd9430c3eb31616c6469fea",
+        "246d9f8475439c057f2998691cb43b9af547ed421a7d9cfed43a8c66618736ba",
+        "2ed0e41233203deb1ef499cb9180bdd593a522286ad5bbbd3551f91f7379767b",
+        "f6d932b22139138f2f5226b106acc03b7b90cc328b7911af57ccb721a6b7420a",
+        "2ea50775112dd76def6c8b42ddb1a8d9a81931201b9edfdaa5ee3dba77b3a0f9"
+      ]
+    }
+  },
+  "uniqueOpeningRasters": 35,
+  "exactLatentsPerFont": 3456000,
+  "exactDecodedSites": 69120000,
+  "medianHarfBuzzMs": {
+    "96": 8.513,
+    "192": 8.554
+  }
+}

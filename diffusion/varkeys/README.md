@@ -1,0 +1,13 @@
+# Varkeys
+
+Original articulated cat and keyboard source drawings. Six cats, six instruments, 216 poses, four color families, four lighting accents and four finishes use the shared 16-color palette plus transparent index 16. All examples are authored data for training and evaluation. They do not represent generated results.
+
+Import varkeys in the diffusion package directory and call controls(row, seed, cat, instrument), render(row, seed, cat, instrument), or geometry with the same arguments. Empty row defaults to gold at dawn. IDs can be omitted for train-pair defaults. Pass the full controls row to render to reproduce the same frame. Inputs use the Varcast motion grid. Sample indices 0–199 are available for fitting and 200–215 reserved for validation. The caller maintains that split. render_train checks design and world membership only. The default camera is profile, cx=57, cy=40, floor=55. Framing offsets are clamped to ±2 around the default. All floor positions are direct. Set facing to right for a mirrored drawing.
+
+A render yields two uint8 arrays of shape (128,192) plus anchors in 96 by 64 world coordinates. Part 0 is clear. Parts 1–14 belong to the performer. Parts 15–34 belong to the instrument, including its bench and pedal. nearGrip and farGrip locate paws on nearKey and farKey. nearPeg locates the pedal. For comparability with other probes, frontAxle and rearAxle mark the ends of the keybed, and handlebar marks its middle. Masks describe visible surfaces only.
+
+The frozen plan partitions 36 design pairs into 12 training, 4 recombinations, 8 unseen cats, 8 unseen instruments and 4 doubly held designs. All pine lake scenes are reserved. Use split_for(cat, instrument, setting) for joint membership. The ledger was frozen before drawing and checked at import. Source inspection and QA use withheld examples. No model is fit here.
+
+From diffusion run python varkeys/pilot.py with NumPy, Node 22+ and local sibling packages. This redraws pilot/keys.png and pilot/selection.json. Sixteen examples use distinct pose indices 200–215. The first 12 use training designs, then four withheld designs. Tested conditions cover contact, masks, geometry replay and erasing each pressed key. These tests apply to the visible labels of these source drawings. They do not establish that the final font preserves the action, nor cover every combination. Accent color varies with lighting without computing scene-wide illumination.
+
+Dependencies include varcast (frozen pose permutation, palette), detailstudy/draw.mjs (surface), designstudy/ink.mjs (palette symbols), caststudy/sheet.mjs (diagnostics). Keep plan.json and freeze.json alongside the module.

@@ -1,0 +1,127 @@
+{
+ "parser": "d43fef8f6e10f6abcc8bc02a4c46d85e2c05f07726d81a5e8c4462c3a73cff07",
+ "model": "95ef4558e57838d00bded0346e67f2f7c8c2efa239ad566361e99f1b0a10147d",
+ "terms": "bec81d8a7bf4b65912a3c2d10c20102c5b0e9c579945836887adf8667e12e747",
+ "counts": {
+  "strict": {
+   "n": 5577,
+   "exact": 4508,
+   "blank": 247,
+   "other_or_partial": 544,
+   "plus_modifiers": 278
+  },
+  "strict/old_exact": {
+   "n": 4291,
+   "exact": 4291
+  },
+  "all": {
+   "n": 8331,
+   "exact": 6258,
+   "blank": 295,
+   "other_or_partial": 1057,
+   "plus_modifiers": 721
+  },
+  "strict/not_declared": {
+   "n": 1207,
+   "blank": 247,
+   "other_or_partial": 465,
+   "exact": 217,
+   "plus_modifiers": 278
+  },
+  "strict/old_other": {
+   "n": 79,
+   "other_or_partial": 79
+  },
+  "extended": {
+   "n": 2754,
+   "exact": 1750,
+   "other_or_partial": 513,
+   "plus_modifiers": 443,
+   "blank": 48
+  },
+  "extended/old_exact": {
+   "n": 1537,
+   "exact": 1537
+  },
+  "extended/old_other": {
+   "n": 7,
+   "other_or_partial": 7
+  },
+  "extended/not_declared": {
+   "n": 1210,
+   "exact": 213,
+   "plus_modifiers": 443,
+   "other_or_partial": 506,
+   "blank": 48
+  }
+ },
+ "negativeKeysProducingLegacyObjects": 65,
+ "negativeKeys": 156,
+ "negativeRoutes": {
+  "friendly": "smiling-face",
+  "the dog": "dog",
+  "a cat": "cat",
+  "an apple": "red-apple",
+  "puppr": "dog",
+  "flying potato": "potato",
+  "painted moon": "crescent-moon",
+  "android studio": "robot",
+  "jaguar car": "jaguar",
+  "sodium carbonate": "cup-with-straw",
+  "sealing wax": "seal",
+  "vaulting horse": "deer",
+  "bird of prey": "t-rex",
+  "shuttlecock": "rocket",
+  "missile": "rocket",
+  "pastry dough": "croissant",
+  "joy": "smiling-face",
+  "robotic": "robot",
+  "king": "king",
+  "beaver fur": "beaver",
+  "iced coffee": "iced-tea",
+  "the crescent moon": "crescent-moon",
+  "turtleneck": "turtle",
+  "witch doctor": "woman-mage",
+  "polo neck": "turtle",
+  "long horse": "deer",
+  "tangerine trees": "tangerine",
+  "alien abduction": "alien",
+  "driver": "person",
+  "wine glass": "wine-glass",
+  "aeroplane landing": "airplane",
+  "apple pie": "red-apple",
+  "old man": "old-man",
+  "vehicle": "automobile",
+  "berry": "blueberries",
+  "fruit": "red-apple",
+  "bird feeder": "bird",
+  "bottle cap": "bottle-with-popping-cork",
+  "catalog": "open-book",
+  "fish sauce": "fish",
+  "horseback": "horse",
+  "camera lens": "camera",
+  "dragonfly": "butterfly",
+  "sea lion": "seal",
+  "chicken leg bone": "poultry-leg",
+  "fishing line": "action-fishing-rod",
+  "jaguar dealership": "jaguar",
+  "algorithm": "desktop-computer",
+  "database": "server",
+  "washing soda": "cup-with-straw",
+  "gingerbread house": "gingerbread-man",
+  "goat cheese": "goat",
+  "coffee table": "takeaway-cup",
+  "bear trap": "bear",
+  "seashell necklace": "spiral-shell",
+  "balloon ride": "hot-air-balloon",
+  "blueberry bush": "blueberries",
+  "snowboarder": "snowboarder",
+  "fishs": "fish",
+  "hous": "house",
+  "shark tank": "shark",
+  "cherry pie": "cherries",
+  "forklift operator": "forklift",
+  "ice sculpture": "ice",
+  "panda costume": "panda"
+ }
+}

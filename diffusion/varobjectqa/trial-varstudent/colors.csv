@@ -1,0 +1,37 @@
+engine,seed,text,triple,expected,received,colorOK,target,place,placeOK,colorChange,placeChange
+ultra,107,a blue wizard eating a blackberry in a forest,1,blue,blue,1,forest,forest,1,1479,4477
+ultra,107,a purple red panda eating an apple in a meadow,1,purple,purple,1,meadow,meadow,1,1408,4457
+ultra,107,a blue toad holding a crystal in the desert,1,blue,blue,1,desert,desert,1,2097,3726
+ultra,107,a red wizard drinking coffee in a city,0,red,red,1,city,city,1,1377,4195
+ultra,107,a green robot riding a bicycle in a rainbow valley,1,green,green,1,rainbow valley,rainbowvalley,1,703,4517
+ultra,107,a pink cat holding an umbrella in the forest,0,pink,pink,1,forest,forest,1,718,4294
+ultra,0,a blue wizard eating a blackberry in a forest,1,blue,blue,1,forest,forest,1,1479,4477
+ultra,0,a purple red panda eating an apple in a meadow,1,purple,purple,1,meadow,meadow,1,1408,4457
+ultra,0,a blue toad holding a crystal in the desert,1,blue,blue,1,desert,desert,1,2097,3727
+ultra,0,a red wizard drinking coffee in a city,0,red,red,1,city,city,1,1378,4196
+ultra,0,a green robot riding a bicycle in a rainbow valley,1,green,green,1,rainbow valley,rainbowvalley,1,703,4518
+ultra,0,a pink cat holding an umbrella in the forest,0,pink,pink,1,forest,forest,1,719,4294
+ultra,31,a blue wizard eating a blackberry in a forest,1,blue,blue,1,forest,forest,1,1480,4476
+ultra,31,a purple red panda eating an apple in a meadow,1,purple,purple,1,meadow,meadow,1,1407,4458
+ultra,31,a blue toad holding a crystal in the desert,1,blue,blue,1,desert,desert,1,2097,3727
+ultra,31,a red wizard drinking coffee in a city,0,red,red,1,city,city,1,1378,4194
+ultra,31,a green robot riding a bicycle in a rainbow valley,1,green,green,1,rainbow valley,rainbowvalley,1,703,4517
+ultra,31,a pink cat holding an umbrella in the forest,0,pink,pink,1,forest,forest,1,719,4295
+candidate,107,a blue wizard eating a blackberry in a forest,0,blue,blue,1,forest,forest,1,2282,15634
+candidate,107,a purple red panda eating an apple in a meadow,0,purple,red,0,meadow,meadow,1,0,16558
+candidate,107,a blue toad holding a crystal in the desert,1,blue,blue,1,desert,desert,1,0,17547
+candidate,107,a red wizard drinking coffee in a city,0,red,red,1,city,city,1,6035,7779
+candidate,107,a green robot riding a bicycle in a rainbow valley,1,green,green,1,rainbow valley,rainbow valley,1,1502,17133
+candidate,107,a pink cat holding an umbrella in the forest,0,pink,rose,0,forest,forest,1,2232,16077
+candidate,0,a blue wizard eating a blackberry in a forest,0,blue,blue,1,forest,forest,1,2267,15274
+candidate,0,a purple red panda eating an apple in a meadow,0,purple,red,0,meadow,meadow,1,0,16629
+candidate,0,a blue toad holding a crystal in the desert,1,blue,blue,1,desert,desert,1,0,17321
+candidate,0,a red wizard drinking coffee in a city,0,red,red,1,city,city,1,6017,7439
+candidate,0,a green robot riding a bicycle in a rainbow valley,1,green,green,1,rainbow valley,rainbow valley,1,1215,14687
+candidate,0,a pink cat holding an umbrella in the forest,0,pink,rose,0,forest,forest,1,2203,15802
+candidate,31,a blue wizard eating a blackberry in a forest,0,blue,blue,1,forest,forest,1,2275,15388
+candidate,31,a purple red panda eating an apple in a meadow,0,purple,red,0,meadow,meadow,1,0,16615
+candidate,31,a blue toad holding a crystal in the desert,1,blue,blue,1,desert,desert,1,0,17301
+candidate,31,a red wizard drinking coffee in a city,0,red,red,1,city,city,1,6023,7459
+candidate,31,a green robot riding a bicycle in a rainbow valley,1,green,green,1,rainbow valley,rainbow valley,1,1506,15208
+candidate,31,a pink cat holding an umbrella in the forest,0,pink,rose,0,forest,forest,1,2218,15896

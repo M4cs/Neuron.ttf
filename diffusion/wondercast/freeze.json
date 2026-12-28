@@ -1,0 +1,1018 @@
+{
+  "plan": "45af94f4594f79c5c30902c25816e49f276bdd0f5390c714df2918f9e0f625c1",
+  "groups": [
+    {
+      "actor": "red panda",
+      "subject": "red panda",
+      "design": "bracken",
+      "source": "wondercast/red panda/bracken",
+      "action": "eating",
+      "verb": "eating",
+      "object": "noodles",
+      "split": "test_action"
+    },
+    {
+      "actor": "red panda",
+      "subject": "red panda",
+      "design": "bracken",
+      "source": "wondercast/red panda/bracken",
+      "action": "pouring",
+      "verb": "pouring",
+      "object": "coffee",
+      "split": "train"
+    },
+    {
+      "actor": "red panda",
+      "subject": "red panda",
+      "design": "bracken",
+      "source": "wondercast/red panda/bracken",
+      "action": "holding",
+      "verb": "holding",
+      "object": "crystal",
+      "split": "train"
+    },
+    {
+      "actor": "red panda",
+      "subject": "red panda",
+      "design": "bracken",
+      "source": "wondercast/red panda/bracken",
+      "action": "painting",
+      "verb": "painting",
+      "object": "easel",
+      "split": "train"
+    },
+    {
+      "actor": "red panda",
+      "subject": "red panda",
+      "design": "maple",
+      "source": "wondercast/red panda/maple",
+      "action": "eating",
+      "verb": "eating",
+      "object": "noodles",
+      "split": "test_action"
+    },
+    {
+      "actor": "red panda",
+      "subject": "red panda",
+      "design": "maple",
+      "source": "wondercast/red panda/maple",
+      "action": "pouring",
+      "verb": "pouring",
+      "object": "coffee",
+      "split": "train"
+    },
+    {
+      "actor": "red panda",
+      "subject": "red panda",
+      "design": "maple",
+      "source": "wondercast/red panda/maple",
+      "action": "holding",
+      "verb": "holding",
+      "object": "crystal",
+      "split": "train"
+    },
+    {
+      "actor": "red panda",
+      "subject": "red panda",
+      "design": "maple",
+      "source": "wondercast/red panda/maple",
+      "action": "painting",
+      "verb": "painting",
+      "object": "easel",
+      "split": "train"
+    },
+    {
+      "actor": "red panda",
+      "subject": "red panda",
+      "design": "summit",
+      "source": "wondercast/red panda/summit",
+      "action": "eating",
+      "verb": "eating",
+      "object": "noodles",
+      "split": "test_both"
+    },
+    {
+      "actor": "red panda",
+      "subject": "red panda",
+      "design": "summit",
+      "source": "wondercast/red panda/summit",
+      "action": "pouring",
+      "verb": "pouring",
+      "object": "coffee",
+      "split": "test_design"
+    },
+    {
+      "actor": "red panda",
+      "subject": "red panda",
+      "design": "summit",
+      "source": "wondercast/red panda/summit",
+      "action": "holding",
+      "verb": "holding",
+      "object": "crystal",
+      "split": "test_design"
+    },
+    {
+      "actor": "red panda",
+      "subject": "red panda",
+      "design": "summit",
+      "source": "wondercast/red panda/summit",
+      "action": "painting",
+      "verb": "painting",
+      "object": "easel",
+      "split": "test_design"
+    },
+    {
+      "actor": "robot",
+      "subject": "robot",
+      "design": "harbor",
+      "source": "wondercast/robot/harbor",
+      "action": "eating",
+      "verb": "eating",
+      "object": "noodles",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "subject": "robot",
+      "design": "harbor",
+      "source": "wondercast/robot/harbor",
+      "action": "pouring",
+      "verb": "pouring",
+      "object": "coffee",
+      "split": "test_action"
+    },
+    {
+      "actor": "robot",
+      "subject": "robot",
+      "design": "harbor",
+      "source": "wondercast/robot/harbor",
+      "action": "holding",
+      "verb": "holding",
+      "object": "crystal",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "subject": "robot",
+      "design": "harbor",
+      "source": "wondercast/robot/harbor",
+      "action": "painting",
+      "verb": "painting",
+      "object": "easel",
+      "split": "test_action"
+    },
+    {
+      "actor": "robot",
+      "subject": "robot",
+      "design": "gauge",
+      "source": "wondercast/robot/gauge",
+      "action": "eating",
+      "verb": "eating",
+      "object": "noodles",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "subject": "robot",
+      "design": "gauge",
+      "source": "wondercast/robot/gauge",
+      "action": "pouring",
+      "verb": "pouring",
+      "object": "coffee",
+      "split": "test_action"
+    },
+    {
+      "actor": "robot",
+      "subject": "robot",
+      "design": "gauge",
+      "source": "wondercast/robot/gauge",
+      "action": "holding",
+      "verb": "holding",
+      "object": "crystal",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "subject": "robot",
+      "design": "gauge",
+      "source": "wondercast/robot/gauge",
+      "action": "painting",
+      "verb": "painting",
+      "object": "easel",
+      "split": "test_action"
+    },
+    {
+      "actor": "robot",
+      "subject": "robot",
+      "design": "beacon",
+      "source": "wondercast/robot/beacon",
+      "action": "eating",
+      "verb": "eating",
+      "object": "noodles",
+      "split": "test_design"
+    },
+    {
+      "actor": "robot",
+      "subject": "robot",
+      "design": "beacon",
+      "source": "wondercast/robot/beacon",
+      "action": "pouring",
+      "verb": "pouring",
+      "object": "coffee",
+      "split": "test_both"
+    },
+    {
+      "actor": "robot",
+      "subject": "robot",
+      "design": "beacon",
+      "source": "wondercast/robot/beacon",
+      "action": "holding",
+      "verb": "holding",
+      "object": "crystal",
+      "split": "test_design"
+    },
+    {
+      "actor": "robot",
+      "subject": "robot",
+      "design": "beacon",
+      "source": "wondercast/robot/beacon",
+      "action": "painting",
+      "verb": "painting",
+      "object": "easel",
+      "split": "test_both"
+    },
+    {
+      "actor": "fox",
+      "subject": "fox",
+      "design": "russet",
+      "source": "wondercast/fox/russet",
+      "action": "eating",
+      "verb": "eating",
+      "object": "noodles",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "subject": "fox",
+      "design": "russet",
+      "source": "wondercast/fox/russet",
+      "action": "pouring",
+      "verb": "pouring",
+      "object": "coffee",
+      "split": "test_action"
+    },
+    {
+      "actor": "fox",
+      "subject": "fox",
+      "design": "russet",
+      "source": "wondercast/fox/russet",
+      "action": "holding",
+      "verb": "holding",
+      "object": "crystal",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "subject": "fox",
+      "design": "russet",
+      "source": "wondercast/fox/russet",
+      "action": "painting",
+      "verb": "painting",
+      "object": "easel",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "subject": "fox",
+      "design": "brush",
+      "source": "wondercast/fox/brush",
+      "action": "eating",
+      "verb": "eating",
+      "object": "noodles",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "subject": "fox",
+      "design": "brush",
+      "source": "wondercast/fox/brush",
+      "action": "pouring",
+      "verb": "pouring",
+      "object": "coffee",
+      "split": "test_action"
+    },
+    {
+      "actor": "fox",
+      "subject": "fox",
+      "design": "brush",
+      "source": "wondercast/fox/brush",
+      "action": "holding",
+      "verb": "holding",
+      "object": "crystal",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "subject": "fox",
+      "design": "brush",
+      "source": "wondercast/fox/brush",
+      "action": "painting",
+      "verb": "painting",
+      "object": "easel",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "subject": "fox",
+      "design": "fjord",
+      "source": "wondercast/fox/fjord",
+      "action": "eating",
+      "verb": "eating",
+      "object": "noodles",
+      "split": "test_design"
+    },
+    {
+      "actor": "fox",
+      "subject": "fox",
+      "design": "fjord",
+      "source": "wondercast/fox/fjord",
+      "action": "pouring",
+      "verb": "pouring",
+      "object": "coffee",
+      "split": "test_both"
+    },
+    {
+      "actor": "fox",
+      "subject": "fox",
+      "design": "fjord",
+      "source": "wondercast/fox/fjord",
+      "action": "holding",
+      "verb": "holding",
+      "object": "crystal",
+      "split": "test_design"
+    },
+    {
+      "actor": "fox",
+      "subject": "fox",
+      "design": "fjord",
+      "source": "wondercast/fox/fjord",
+      "action": "painting",
+      "verb": "painting",
+      "object": "easel",
+      "split": "test_design"
+    },
+    {
+      "actor": "toad",
+      "subject": "toad",
+      "design": "pond",
+      "source": "wondercast/toad/pond",
+      "action": "eating",
+      "verb": "eating",
+      "object": "noodles",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "subject": "toad",
+      "design": "pond",
+      "source": "wondercast/toad/pond",
+      "action": "pouring",
+      "verb": "pouring",
+      "object": "coffee",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "subject": "toad",
+      "design": "pond",
+      "source": "wondercast/toad/pond",
+      "action": "holding",
+      "verb": "holding",
+      "object": "crystal",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "subject": "toad",
+      "design": "pond",
+      "source": "wondercast/toad/pond",
+      "action": "painting",
+      "verb": "painting",
+      "object": "easel",
+      "split": "test_action"
+    },
+    {
+      "actor": "toad",
+      "subject": "toad",
+      "design": "bark",
+      "source": "wondercast/toad/bark",
+      "action": "eating",
+      "verb": "eating",
+      "object": "noodles",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "subject": "toad",
+      "design": "bark",
+      "source": "wondercast/toad/bark",
+      "action": "pouring",
+      "verb": "pouring",
+      "object": "coffee",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "subject": "toad",
+      "design": "bark",
+      "source": "wondercast/toad/bark",
+      "action": "holding",
+      "verb": "holding",
+      "object": "crystal",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "subject": "toad",
+      "design": "bark",
+      "source": "wondercast/toad/bark",
+      "action": "painting",
+      "verb": "painting",
+      "object": "easel",
+      "split": "test_action"
+    },
+    {
+      "actor": "toad",
+      "subject": "toad",
+      "design": "crest",
+      "source": "wondercast/toad/crest",
+      "action": "eating",
+      "verb": "eating",
+      "object": "noodles",
+      "split": "test_design"
+    },
+    {
+      "actor": "toad",
+      "subject": "toad",
+      "design": "crest",
+      "source": "wondercast/toad/crest",
+      "action": "pouring",
+      "verb": "pouring",
+      "object": "coffee",
+      "split": "test_design"
+    },
+    {
+      "actor": "toad",
+      "subject": "toad",
+      "design": "crest",
+      "source": "wondercast/toad/crest",
+      "action": "holding",
+      "verb": "holding",
+      "object": "crystal",
+      "split": "test_design"
+    },
+    {
+      "actor": "toad",
+      "subject": "toad",
+      "design": "crest",
+      "source": "wondercast/toad/crest",
+      "action": "painting",
+      "verb": "painting",
+      "object": "easel",
+      "split": "test_both"
+    },
+    {
+      "actor": "wizard",
+      "subject": "wizard",
+      "design": "midnight",
+      "source": "wondercast/wizard/midnight",
+      "action": "eating",
+      "verb": "eating",
+      "object": "noodles",
+      "split": "train"
+    },
+    {
+      "actor": "wizard",
+      "subject": "wizard",
+      "design": "midnight",
+      "source": "wondercast/wizard/midnight",
+      "action": "pouring",
+      "verb": "pouring",
+      "object": "coffee",
+      "split": "train"
+    },
+    {
+      "actor": "wizard",
+      "subject": "wizard",
+      "design": "midnight",
+      "source": "wondercast/wizard/midnight",
+      "action": "holding",
+      "verb": "holding",
+      "object": "crystal",
+      "split": "test_action"
+    },
+    {
+      "actor": "wizard",
+      "subject": "wizard",
+      "design": "midnight",
+      "source": "wondercast/wizard/midnight",
+      "action": "painting",
+      "verb": "painting",
+      "object": "easel",
+      "split": "train"
+    },
+    {
+      "actor": "wizard",
+      "subject": "wizard",
+      "design": "wayfarer",
+      "source": "wondercast/wizard/wayfarer",
+      "action": "eating",
+      "verb": "eating",
+      "object": "noodles",
+      "split": "train"
+    },
+    {
+      "actor": "wizard",
+      "subject": "wizard",
+      "design": "wayfarer",
+      "source": "wondercast/wizard/wayfarer",
+      "action": "pouring",
+      "verb": "pouring",
+      "object": "coffee",
+      "split": "train"
+    },
+    {
+      "actor": "wizard",
+      "subject": "wizard",
+      "design": "wayfarer",
+      "source": "wondercast/wizard/wayfarer",
+      "action": "holding",
+      "verb": "holding",
+      "object": "crystal",
+      "split": "test_action"
+    },
+    {
+      "actor": "wizard",
+      "subject": "wizard",
+      "design": "wayfarer",
+      "source": "wondercast/wizard/wayfarer",
+      "action": "painting",
+      "verb": "painting",
+      "object": "easel",
+      "split": "train"
+    },
+    {
+      "actor": "wizard",
+      "subject": "wizard",
+      "design": "astral",
+      "source": "wondercast/wizard/astral",
+      "action": "eating",
+      "verb": "eating",
+      "object": "noodles",
+      "split": "test_design"
+    },
+    {
+      "actor": "wizard",
+      "subject": "wizard",
+      "design": "astral",
+      "source": "wondercast/wizard/astral",
+      "action": "pouring",
+      "verb": "pouring",
+      "object": "coffee",
+      "split": "test_design"
+    },
+    {
+      "actor": "wizard",
+      "subject": "wizard",
+      "design": "astral",
+      "source": "wondercast/wizard/astral",
+      "action": "holding",
+      "verb": "holding",
+      "object": "crystal",
+      "split": "test_both"
+    },
+    {
+      "actor": "wizard",
+      "subject": "wizard",
+      "design": "astral",
+      "source": "wondercast/wizard/astral",
+      "action": "painting",
+      "verb": "painting",
+      "object": "easel",
+      "split": "test_design"
+    },
+    {
+      "actor": "cat",
+      "subject": "cat",
+      "design": "tabby",
+      "source": "wondercast/cat/tabby",
+      "action": "eating",
+      "verb": "eating",
+      "object": "noodles",
+      "split": "test_action"
+    },
+    {
+      "actor": "cat",
+      "subject": "cat",
+      "design": "tabby",
+      "source": "wondercast/cat/tabby",
+      "action": "pouring",
+      "verb": "pouring",
+      "object": "coffee",
+      "split": "train"
+    },
+    {
+      "actor": "cat",
+      "subject": "cat",
+      "design": "tabby",
+      "source": "wondercast/cat/tabby",
+      "action": "holding",
+      "verb": "holding",
+      "object": "crystal",
+      "split": "train"
+    },
+    {
+      "actor": "cat",
+      "subject": "cat",
+      "design": "tabby",
+      "source": "wondercast/cat/tabby",
+      "action": "painting",
+      "verb": "painting",
+      "object": "easel",
+      "split": "train"
+    },
+    {
+      "actor": "cat",
+      "subject": "cat",
+      "design": "cloud",
+      "source": "wondercast/cat/cloud",
+      "action": "eating",
+      "verb": "eating",
+      "object": "noodles",
+      "split": "test_action"
+    },
+    {
+      "actor": "cat",
+      "subject": "cat",
+      "design": "cloud",
+      "source": "wondercast/cat/cloud",
+      "action": "pouring",
+      "verb": "pouring",
+      "object": "coffee",
+      "split": "train"
+    },
+    {
+      "actor": "cat",
+      "subject": "cat",
+      "design": "cloud",
+      "source": "wondercast/cat/cloud",
+      "action": "holding",
+      "verb": "holding",
+      "object": "crystal",
+      "split": "train"
+    },
+    {
+      "actor": "cat",
+      "subject": "cat",
+      "design": "cloud",
+      "source": "wondercast/cat/cloud",
+      "action": "painting",
+      "verb": "painting",
+      "object": "easel",
+      "split": "train"
+    },
+    {
+      "actor": "cat",
+      "subject": "cat",
+      "design": "sphinx",
+      "source": "wondercast/cat/sphinx",
+      "action": "eating",
+      "verb": "eating",
+      "object": "noodles",
+      "split": "test_both"
+    },
+    {
+      "actor": "cat",
+      "subject": "cat",
+      "design": "sphinx",
+      "source": "wondercast/cat/sphinx",
+      "action": "pouring",
+      "verb": "pouring",
+      "object": "coffee",
+      "split": "test_design"
+    },
+    {
+      "actor": "cat",
+      "subject": "cat",
+      "design": "sphinx",
+      "source": "wondercast/cat/sphinx",
+      "action": "holding",
+      "verb": "holding",
+      "object": "crystal",
+      "split": "test_design"
+    },
+    {
+      "actor": "cat",
+      "subject": "cat",
+      "design": "sphinx",
+      "source": "wondercast/cat/sphinx",
+      "action": "painting",
+      "verb": "painting",
+      "object": "easel",
+      "split": "test_design"
+    },
+    {
+      "actor": "rabbit",
+      "subject": "rabbit",
+      "design": "harespring",
+      "source": "wondercast/rabbit/harespring",
+      "action": "eating",
+      "verb": "eating",
+      "object": "noodles",
+      "split": "train"
+    },
+    {
+      "actor": "rabbit",
+      "subject": "rabbit",
+      "design": "harespring",
+      "source": "wondercast/rabbit/harespring",
+      "action": "pouring",
+      "verb": "pouring",
+      "object": "coffee",
+      "split": "train"
+    },
+    {
+      "actor": "rabbit",
+      "subject": "rabbit",
+      "design": "harespring",
+      "source": "wondercast/rabbit/harespring",
+      "action": "holding",
+      "verb": "holding",
+      "object": "crystal",
+      "split": "test_action"
+    },
+    {
+      "actor": "rabbit",
+      "subject": "rabbit",
+      "design": "harespring",
+      "source": "wondercast/rabbit/harespring",
+      "action": "painting",
+      "verb": "painting",
+      "object": "easel",
+      "split": "train"
+    },
+    {
+      "actor": "rabbit",
+      "subject": "rabbit",
+      "design": "lop",
+      "source": "wondercast/rabbit/lop",
+      "action": "eating",
+      "verb": "eating",
+      "object": "noodles",
+      "split": "train"
+    },
+    {
+      "actor": "rabbit",
+      "subject": "rabbit",
+      "design": "lop",
+      "source": "wondercast/rabbit/lop",
+      "action": "pouring",
+      "verb": "pouring",
+      "object": "coffee",
+      "split": "train"
+    },
+    {
+      "actor": "rabbit",
+      "subject": "rabbit",
+      "design": "lop",
+      "source": "wondercast/rabbit/lop",
+      "action": "holding",
+      "verb": "holding",
+      "object": "crystal",
+      "split": "test_action"
+    },
+    {
+      "actor": "rabbit",
+      "subject": "rabbit",
+      "design": "lop",
+      "source": "wondercast/rabbit/lop",
+      "action": "painting",
+      "verb": "painting",
+      "object": "easel",
+      "split": "train"
+    },
+    {
+      "actor": "rabbit",
+      "subject": "rabbit",
+      "design": "snowcap",
+      "source": "wondercast/rabbit/snowcap",
+      "action": "eating",
+      "verb": "eating",
+      "object": "noodles",
+      "split": "test_design"
+    },
+    {
+      "actor": "rabbit",
+      "subject": "rabbit",
+      "design": "snowcap",
+      "source": "wondercast/rabbit/snowcap",
+      "action": "pouring",
+      "verb": "pouring",
+      "object": "coffee",
+      "split": "test_design"
+    },
+    {
+      "actor": "rabbit",
+      "subject": "rabbit",
+      "design": "snowcap",
+      "source": "wondercast/rabbit/snowcap",
+      "action": "holding",
+      "verb": "holding",
+      "object": "crystal",
+      "split": "test_both"
+    },
+    {
+      "actor": "rabbit",
+      "subject": "rabbit",
+      "design": "snowcap",
+      "source": "wondercast/rabbit/snowcap",
+      "action": "painting",
+      "verb": "painting",
+      "object": "easel",
+      "split": "test_design"
+    }
+  ],
+  "counts": {
+    "test_action": 1024,
+    "train": 2240,
+    "calibration": 320,
+    "test_both": 512,
+    "test_design": 1280
+  },
+  "selection": "af4190796950a98bfd9c9b85d3583d4a271ca31f6154f889d695647f3d09893c",
+  "parts": [
+    "transparent",
+    "farArm",
+    "nearArm",
+    "farHand",
+    "nearHand",
+    "farFoot",
+    "nearFoot",
+    "tail",
+    "fur",
+    "eye",
+    "head",
+    "torso",
+    "coat",
+    "arm",
+    "hand",
+    "leg",
+    "foot",
+    "metal",
+    "scarf",
+    "bowl",
+    "noodles",
+    "chopsticks",
+    "pot",
+    "cup",
+    "coffee",
+    "crystal",
+    "easel",
+    "canvas",
+    "palette",
+    "brush",
+    "steam",
+    "aura",
+    "paint",
+    "beard",
+    "hat",
+    "mouth",
+    "apron",
+    "strap",
+    "boot"
+  ],
+  "roles": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "palette": [
+    [
+      23,
+      20,
+      38
+    ],
+    [
+      56,
+      50,
+      81
+    ],
+    [
+      116,
+      73,
+      151
+    ],
+    [
+      187,
+      131,
+      217
+    ],
+    [
+      119,
+      56,
+      70
+    ],
+    [
+      222,
+      87,
+      72
+    ],
+    [
+      255,
+      150,
+      84
+    ],
+    [
+      255,
+      210,
+      119
+    ],
+    [
+      255,
+      241,
+      201
+    ],
+    [
+      23,
+      75,
+      99
+    ],
+    [
+      37,
+      138,
+      150
+    ],
+    [
+      99,
+      206,
+      191
+    ],
+    [
+      182,
+      231,
+      219
+    ],
+    [
+      82,
+      132,
+      78
+    ],
+    [
+      178,
+      207,
+      95
+    ],
+    [
+      250,
+      148,
+      171
+    ]
+  ],
+  "transparent": 16
+}

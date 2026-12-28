@@ -1,0 +1,155 @@
+{
+  "awake": {
+    "changedInUnion": {
+      "max": 0.82556,
+      "mean": 0.654,
+      "median": 0.68086,
+      "min": 0.20342
+    },
+    "count": 56,
+    "eyeCellsWithTwoSamples96": {
+      "max": 38.0,
+      "mean": 28.60714,
+      "median": 28.0,
+      "min": 20.0
+    },
+    "eyeLabelArea": {
+      "max": 136.0,
+      "mean": 105.21429,
+      "median": 102.5,
+      "min": 80.0
+    },
+    "maskJaccardDistance": {
+      "max": 0.30193,
+      "mean": 0.14436,
+      "median": 0.12777,
+      "min": 0.05023
+    },
+    "pairCount": 84,
+    "sleeping": false,
+    "uniqueMasks": 56,
+    "uniqueModes": 56
+  },
+  "composites": {
+    "contactChecks": {
+      "cycling/farBar": 392,
+      "cycling/farPedal": 392,
+      "cycling/nearBar": 392,
+      "cycling/nearPedal": 392,
+      "cycling/saddle": 392,
+      "driving/door": 392,
+      "driving/farGrip": 392,
+      "driving/nearGrip": 392,
+      "driving/wheelHub": 392,
+      "riding/farGrip": 392,
+      "riding/footpeg": 392,
+      "riding/nearGrip": 392,
+      "riding/saddle": 392
+    },
+    "failures": {},
+    "furSelection": "887b69bdeaac534079b589e6b9690a5bf4c5c8afdee6b52fbf27c1f7b100e9a0",
+    "placements": {
+      "aligned": 7840,
+      "natural": 3920
+    },
+    "visible": {
+      "cycling": {
+        "max": 0.98076,
+        "mean": 0.94268,
+        "median": 0.94462,
+        "min": 0.86467
+      },
+      "dancing": {
+        "max": 0.97972,
+        "mean": 0.89515,
+        "median": 0.92586,
+        "min": 0.64649
+      },
+      "driving": {
+        "max": 0.96932,
+        "mean": 0.9113,
+        "median": 0.92308,
+        "min": 0.75193
+      },
+      "jumping": {
+        "max": 1.0,
+        "mean": 0.94408,
+        "median": 0.95641,
+        "min": 0.70791
+      },
+      "riding": {
+        "max": 0.97972,
+        "mean": 0.9494,
+        "median": 0.95045,
+        "min": 0.85815
+      },
+      "running": {
+        "max": 1.0,
+        "mean": 0.96454,
+        "median": 0.96278,
+        "min": 0.85594
+      },
+      "skateboarding": {
+        "max": 0.97972,
+        "mean": 0.94543,
+        "median": 0.94619,
+        "min": 0.87892
+      },
+      "sleeping": {
+        "max": 0.98284,
+        "mean": 0.94625,
+        "median": 0.94588,
+        "min": 0.8882
+      },
+      "snowboarding": {
+        "max": 0.97972,
+        "mean": 0.94156,
+        "median": 0.94759,
+        "min": 0.81131
+      },
+      "surfing": {
+        "max": 0.97816,
+        "mean": 0.92358,
+        "median": 0.93184,
+        "min": 0.76447
+      }
+    }
+  },
+  "metadata": {
+    "latent/detail/vardata/nouns/lexicon.json": "4372226520209c5a2c75720a7a462367867898cfd6b12fe9b0f079e0813e640b",
+    "legacyteacher/approved.jsonl": "51a3d16f5a9ac4080a4863f76fbd30c1565eadca357732bf1ad7c46c584a5427",
+    "legacyteacher/provenance.jsonl": "d8017a1512105e50f91e93717a7d088e5b59d8eef49c321cdc9a6a8d2465dc06"
+  },
+  "selection": "713a0b2218fe50f87acc90fffe09cd6d6e455051a59b210d0640f0474aee3f92",
+  "sleep": {
+    "changedInUnion": {
+      "max": 0.88618,
+      "mean": 0.70523,
+      "median": 0.73631,
+      "min": 0.20342
+    },
+    "count": 56,
+    "eyeCellsWithTwoSamples96": {
+      "max": 10.0,
+      "mean": 9.38393,
+      "median": 9.0,
+      "min": 8.0
+    },
+    "eyeLabelArea": {
+      "max": 33.0,
+      "mean": 30.55357,
+      "median": 29.0,
+      "min": 26.0
+    },
+    "maskJaccardDistance": {
+      "max": 0.30354,
+      "mean": 0.14463,
+      "median": 0.12777,
+      "min": 0.05023
+    },
+    "pairCount": 84,
+    "sleeping": true,
+    "uniqueMasks": 56,
+    "uniqueModes": 56
+  }
+}

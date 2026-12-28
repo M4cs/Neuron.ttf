@@ -1,0 +1,5 @@
+* text eol=lf
+*.png binary
+*.u8 binary
+*.bin binary
+notices/*.txt -text

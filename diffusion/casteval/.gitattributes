@@ -1,0 +1,7 @@
+* text eol=lf
+*.pt binary
+*.png binary
+*.npz binary
+*.u8 binary
+*.u16 binary
+*.csv -text

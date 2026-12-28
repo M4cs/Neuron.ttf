@@ -1,0 +1,2184 @@
+{
+  "evidence": [
+    {
+      "controls": [
+        {
+          "action": "cycling",
+          "actor": 6761,
+          "kind": "feathers",
+          "light": "daylight",
+          "setting": "rainbow valley",
+          "world": 717
+        },
+        {
+          "action": "cycling",
+          "actor": 7967,
+          "kind": "feathers",
+          "light": "daylight",
+          "setting": "rainbow valley",
+          "world": 717
+        },
+        {
+          "action": "cycling",
+          "actor": 7968,
+          "kind": "feathers",
+          "light": "daylight",
+          "setting": "rainbow valley",
+          "world": 717
+        },
+        {
+          "action": "cycling",
+          "actor": 6764,
+          "kind": "feathers",
+          "light": "daylight",
+          "setting": "rainbow valley",
+          "world": 717
+        },
+        {
+          "action": "cycling",
+          "actor": 7969,
+          "kind": "feathers",
+          "light": "daylight",
+          "setting": "rainbow valley",
+          "world": 717
+        },
+        {
+          "action": "cycling",
+          "actor": 7970,
+          "kind": "feathers",
+          "light": "daylight",
+          "setting": "rainbow valley",
+          "world": 717
+        },
+        {
+          "action": "cycling",
+          "actor": 6761,
+          "kind": "feathers",
+          "light": "daylight",
+          "setting": "rainbow valley",
+          "world": 717
+        },
+        {
+          "action": "cycling",
+          "actor": 7967,
+          "kind": "feathers",
+          "light": "daylight",
+          "setting": "rainbow valley",
+          "world": 717
+        },
+        {
+          "action": "cycling",
+          "actor": 7968,
+          "kind": "feathers",
+          "light": "daylight",
+          "setting": "rainbow valley",
+          "world": 717
+        },
+        {
+          "action": "cycling",
+          "actor": 6764,
+          "kind": "feathers",
+          "light": "daylight",
+          "setting": "rainbow valley",
+          "world": 717
+        },
+        {
+          "action": "cycling",
+          "actor": 6761,
+          "kind": "feathers",
+          "light": "daylight",
+          "setting": "rainbow valley",
+          "world": 718
+        },
+        {
+          "action": "cycling",
+          "actor": 7967,
+          "kind": "feathers",
+          "light": "daylight",
+          "setting": "rainbow valley",
+          "world": 718
+        },
+        {
+          "action": "cycling",
+          "actor": 7968,
+          "kind": "feathers",
+          "light": "daylight",
+          "setting": "rainbow valley",
+          "world": 718
+        },
+        {
+          "action": "cycling",
+          "actor": 6764,
+          "kind": "feathers",
+          "light": "daylight",
+          "setting": "rainbow valley",
+          "world": 718
+        },
+        {
+          "action": "cycling",
+          "actor": 7969,
+          "kind": "feathers",
+          "light": "daylight",
+          "setting": "rainbow valley",
+          "world": 718
+        },
+        {
+          "action": "cycling",
+          "actor": 7970,
+          "kind": "feathers",
+          "light": "daylight",
+          "setting": "rainbow valley",
+          "world": 718
+        }
+      ],
+      "frames": 288,
+      "prompt": "a pelican riding a bicycle in a rainbow valley",
+      "samples": [
+        {
+          "final": "3c54fdf1c18a7c0de47c44e2c3ee54f44f195e89611aad007dbdde58ec32a9ee",
+          "frames": "a099d9dc586d42b98757ff33b62c85c869caa73421d15ff9940f55d1482358a0",
+          "input": "eb2b81bcb6c7780a09ba40339132d0a93debd83917846241bc70615e8f0f5559",
+          "selector": 0,
+          "tape": 0
+        },
+        {
+          "final": "b37124e8389ff923793d0945a0eb49cd99fdcd81dd776064af391e8cdf93e12e",
+          "frames": "36dcd1aecdb2cdf7c05a97b2cc63b223d1995cd0ade68deef3f8fd9ae77698fb",
+          "input": "5f58b5cb50477b16dbbf88a8682e2a19a25a26ee89c17c890a2fb6fa53f6f498",
+          "selector": 1,
+          "tape": 1
+        },
+        {
+          "final": "841b30318b49e77dbc6d742832abb13be971007875dec2f32a83b5f553a0f795",
+          "frames": "d2956e5ad555b63f03f82cbc7150318e292337bfff02468f2b2917e47e8ebb79",
+          "input": "887eb2c605574eb410133c476e6ea9f9e17b63d760995debe754f937c3a261d2",
+          "selector": 2,
+          "tape": 2
+        },
+        {
+          "final": "a956701c468174a033afb843bd33a22564f69907b5a6931bf61f0f5a7460683b",
+          "frames": "90a234e60b5810098c9f7d4829dac15eb94f63ac811e48b11674722a5a8358e4",
+          "input": "8508805c52a57a90970b6325442b9ed028f3d596f83478cf14ab61f56e0d0c4f",
+          "selector": 3,
+          "tape": 3
+        },
+        {
+          "final": "803be94aec91a7dd08f9ba44863df8eb65a31441678a8be6a4cc2e9f9d87e8e6",
+          "frames": "fcf5a777d8da01d1e34a9cc105833f6ceb22fddeea3f9b7ba5f2e73730782375",
+          "input": "49b60e8bff4d7b76efc532c25bfa58cdae101688442bd8062a0d46914f7014b2",
+          "selector": 4,
+          "tape": 4
+        },
+        {
+          "final": "295c9a9419a3a036ed539394e81b2c8b8efa28ee8a7c036efc18a22c8871da3c",
+          "frames": "8de646fde46e64b0a96379d05fdfccc208f0df9b510cb73f4da9d4c50c4ac304",
+          "input": "4a87b9a2e46620f2c15876445cea2d4df1654bd673ba78e9bd7131567ce7f434",
+          "selector": 5,
+          "tape": 5
+        },
+        {
+          "final": "f633c19704bf2624bc0991f8acc71c3d4b181b230d4853e6af6b5e50ac9474cf",
+          "frames": "53e6302f51b19ee4f97e40ffb07d1fbf313c7d4df20e8e28094a33f46f5ebe16",
+          "input": "b58f171b33fc44520b527a2fa634ce824b03e2d09054ed44ab33da7553b87395",
+          "selector": 6,
+          "tape": 6
+        },
+        {
+          "final": "903fa754f11ba22a11fb3eae42504b6ee89abdf2c853b143b06a36963dce8e25",
+          "frames": "817efdc22d42c54a06f321c3cf9dfef16611b152c604a2da18eab599649ee094",
+          "input": "aefb28eea974976555edfad62790eec11910ec74acb31be22eaacaf25cd07028",
+          "selector": 7,
+          "tape": 7
+        },
+        {
+          "final": "616d178c14576e482699e0ba04b9cfa2f21db65a197ded771a4d117eefc10f5e",
+          "frames": "5c06a94a8e07f67509278aeae20c1b25cee9318200a15f86473c752217ccbac2",
+          "input": "927da4a0a9f67422f7f6827b91214043a6583d4d1687e2ae35feb1ecfd3f29db",
+          "selector": 8,
+          "tape": 8
+        },
+        {
+          "final": "67f635388908e24187864c23d66380ebfce1c5d3348e89883645554bd0e87d22",
+          "frames": "adc39626d06e906bac986a5f63a3c61621d8313f1d9cc394f128e274c8e80436",
+          "input": "649b6d5fd3bebcf9a64acb4b064be2277d3f98302af57d065ed686bdd3044e5a",
+          "selector": 9,
+          "tape": 9
+        },
+        {
+          "final": "873a9fbfcab327635064a419df1a5eb0ee099889ba7af5d720551caf8938610a",
+          "frames": "2e4c801607d3b3a457af88678aab35d113a4764d7f45c6e50825f7050ca7b291",
+          "input": "5d86d99242b49c59d21e7c49e5d90c6147411155af5a4e107de327c878b3e35a",
+          "selector": 10,
+          "tape": 10
+        },
+        {
+          "final": "9b4e6b1a245feeeb5a325ea5985eb99f07fd853c0c10185b8f00ff9661866e5e",
+          "frames": "179711d1ffd21577c083c1bfb2350b8091041aa597c612145b01073c49bb6bce",
+          "input": "21d1f9279e8ead187e4a6dd4603fc911e56cca505c2f7baf5fd85d4272822d94",
+          "selector": 11,
+          "tape": 11
+        },
+        {
+          "final": "3c9a6b3fcb4ec8408dfc81bc60acd85f26b86fc86a0e6f80012818f977374d13",
+          "frames": "28bfbe046ac91c4cd8e21b264418a8b91cc75d3e7999c8ef110bad11663012bb",
+          "input": "e650ea39ae71e23706c5042a25cb1aabdbabd90ba0b3515970ba122b667a5f29",
+          "selector": 12,
+          "tape": 12
+        },
+        {
+          "final": "b04d42e2e7872447fe57072f35aab34f9bcb45750e50f3bdc1ab673ec01c7580",
+          "frames": "010c1b032cdf80d2df1f57c28520a8589500183fe38628ceba83d7e766ec9f13",
+          "input": "c3ff68cfb065ea160b2a5273cddb25f4c9176029fa4ab285f263741231fd79a5",
+          "selector": 13,
+          "tape": 13
+        },
+        {
+          "final": "cb958a33f68f76e6dc370f18484f37e71921bb5adff819b3c13122ef29db2150",
+          "frames": "8f04ee2d97e3b4e1aa7856a8c2c369256fa879a77d6ca9c91c92dc24fdf8396a",
+          "input": "714b04f26bb849035ddf6ac6dad9f70c885ac4bcb12c314f17f5510d0a7345aa",
+          "selector": 14,
+          "tape": 14
+        },
+        {
+          "final": "6be7f43cb3a2240d4065450884a13705de64519c0e4c93f3ff8ffe556068b6b3",
+          "frames": "a6246378e4264edcdc1abec80be21d7d8a9293eb137cbcd58407f1673b001e47",
+          "input": "e5e88e9ceb30f23877d19b8fea584fb798b63540a24651326cb430773f3d5dc3",
+          "selector": 15,
+          "tape": 15
+        },
+        {
+          "final": "3c54fdf1c18a7c0de47c44e2c3ee54f44f195e89611aad007dbdde58ec32a9ee",
+          "frames": "a099d9dc586d42b98757ff33b62c85c869caa73421d15ff9940f55d1482358a0",
+          "input": "eb2b81bcb6c7780a09ba40339132d0a93debd83917846241bc70615e8f0f5559",
+          "selector": 0,
+          "tape": 0
+        },
+        {
+          "final": "e46cb3c9d0acdfe2d76e76f66e8e51604658846940598fa245db1ef86e1d7c16",
+          "frames": "ddb80f77ac4a0ba2489a2b6bd332ec8696ab9a9019e3512937c1da97b1399f67",
+          "input": "334c527ceece57824bbda23467fad8bd31554af7d96e579a813419da5d1e69aa",
+          "selector": 0,
+          "tape": 1
+        },
+        {
+          "final": "72c29af0f1531f7ef6a86d5c99f737ab23a8f86993d48b25f1e2955e87cb52ce",
+          "frames": "8473ae7c34337fc0473df13775bd21c643b2b12fab9f55a43a44f5648cc69654",
+          "input": "1f454e5be1ac0a2838abd7e0ce9637b07f1d26bb4a7804ed798660fd7198961d",
+          "selector": 0,
+          "tape": 2
+        },
+        {
+          "final": "802f9fe6171d91635deb879c8b2b2e0ef4d66a626f3e9895a235adc91f782c28",
+          "frames": "35266dd86303aeca1a2eb9148df405d8c6043d08eec792b03a3645bfa7b0b86b",
+          "input": "e6e76acbf1a8dd169bf50cf3aa748fb10c439d87b138242128494349cdbb9849",
+          "selector": 0,
+          "tape": 3
+        },
+        {
+          "final": "aa54a6c9bc81fa115bff93eacc86dbc4af08bf05f67dae707e9b3c80b876db29",
+          "frames": "5e97e8e29afa1760d8956f69484eacbfcaf9e7741bc8a997508e69554a5c492e",
+          "input": "0de0e4044c0290678c3c46687a6e75ecf9cbc1de839870ef1103a019255b1517",
+          "selector": 0,
+          "tape": 4
+        },
+        {
+          "final": "eb5a745c61644e5b763df8f5ca15f59b30031644b9d3f402d0f00c19303fe5ef",
+          "frames": "ee6010f05cb23e5c56a18560dd4f134f25214361147fd4f6aee447fe3729df3b",
+          "input": "67b4bd5cc8c68ad065df9baf4fc6f22fe36f385465bc91112d461cacf078d4bf",
+          "selector": 0,
+          "tape": 5
+        },
+        {
+          "final": "f633c19704bf2624bc0991f8acc71c3d4b181b230d4853e6af6b5e50ac9474cf",
+          "frames": "53e6302f51b19ee4f97e40ffb07d1fbf313c7d4df20e8e28094a33f46f5ebe16",
+          "input": "efe9e69b2e2f3cbb69c202a1ba41f91d46c9948d1b5682e1d66514f4851d1122",
+          "selector": 0,
+          "tape": 6
+        },
+        {
+          "final": "856969137d80c926725afbc5d976bed7f47770f457bc35fdb2c01718e205cec7",
+          "frames": "6b8e13224286a3dd3978a2e4378a38c8ad2c0a49436a62ff673271ba8779ffdc",
+          "input": "3c9b476f9235d586b9d543e23591eb22a43bb127369d37993a9fcd975aaf6439",
+          "selector": 0,
+          "tape": 7
+        },
+        {
+          "final": "9360ceb3fd0fea9dc05b811c66a5f2608358e3409b2bddb8cc3a8bc202985d5f",
+          "frames": "fb9e87dcc4e98e09a95cfbc40e79e1942817e52c65f219bf956b24e65150dd3a",
+          "input": "ef85882cfd3c685f0c96ee0496e966de60f65cf46acd1850e1b84a72ce305629",
+          "selector": 0,
+          "tape": 8
+        },
+        {
+          "final": "a1bd90bb914ee7d34d609ff89b7482501881d1b02143d112ad9a275d5e6e15a1",
+          "frames": "7014e1b6b7c1310b473f3b05f8031789c7ab09d8840983ccf0ba0c26344e91ce",
+          "input": "17ce6ab1a3fc070400febc9d277f72825b450c8de5b30e07ae8bd0b4c8adbd84",
+          "selector": 0,
+          "tape": 9
+        },
+        {
+          "final": "14d4bd627e78def8bdb3fecea935fd8beff638bc9a21801ffc2eec7d35582491",
+          "frames": "41e70db9442429628d0edb48c093d4d6814b8c07c89b4daef37dab559662c86d",
+          "input": "89fd3ce87278e047054c82ea9e82e1cfc5dc33bb389aff56a4bf807d52602888",
+          "selector": 0,
+          "tape": 10
+        },
+        {
+          "final": "57336436533810986e7b6dbc8b84d8c8d8822904dc0680eafb3219cef127cda2",
+          "frames": "20e6c66871c358da32fba7b8552c39d3cc531d0441189b9da170af7430e728b2",
+          "input": "7d24a7378bb71cc2b44f92b45938d0025f6a6e8fe3c213b073924c9594c398c0",
+          "selector": 0,
+          "tape": 11
+        },
+        {
+          "final": "4d8d9b25d83b2069dfe34aeb3857f97f7f9473264698f7a77e748e6033766221",
+          "frames": "0b37b8d7e7e1a98a8209e17ad14794b4fc1a147310a1ebe84d6ad9e72238624f",
+          "input": "3afad573e9d33d7e3b7150092d07d13243ff63f8131806e5a80b47a2d16a0f72",
+          "selector": 0,
+          "tape": 12
+        },
+        {
+          "final": "42c0d2a69f14ef75de82cfa60658ff6004348321e6bef1d030ca9580c009c33c",
+          "frames": "94ca8149b02dc94b9b950a6364eae73e339505d9909ae03d48f33b81cfbe3bf7",
+          "input": "13dbe331c55fc54dfbafeb09f71e01bede90afee786637289edf6ad3a5797bd8",
+          "selector": 0,
+          "tape": 13
+        },
+        {
+          "final": "9b61eb3a0bcc27b649c76bd712822c4f9df45b7cf1ab2f4496e6c511804b9414",
+          "frames": "c7fcbaa4fa535e3cee5a7ba517539cd71ff52f521fbcdadafb4737c89913360e",
+          "input": "ee39f0ddb5fc399c2664b5f23a93f1de31fd31e0c82a505752fe551bba5d9116",
+          "selector": 0,
+          "tape": 14
+        },
+        {
+          "final": "c998e172024b8eab43e504eca20a1c3d582e129bee5bd899f27af4f639c1b392",
+          "frames": "66031119295339a7d2a2b40dbb3dc4f030ee65455ae35418397c138ad1b01b88",
+          "input": "c3e15ff3d85196c553c6f7411f35b295552dcfe3b12315639d90c8a88cee6a2c",
+          "selector": 0,
+          "tape": 15
+        }
+      ]
+    },
+    {
+      "controls": [
+        {
+          "action": "riding",
+          "actor": 580,
+          "kind": "varcast",
+          "light": "sunset",
+          "setting": "mountains",
+          "world": 360
+        },
+        {
+          "action": "riding",
+          "actor": 581,
+          "kind": "varcast",
+          "light": "sunset",
+          "setting": "mountains",
+          "world": 360
+        },
+        {
+          "action": "riding",
+          "actor": 582,
+          "kind": "varcast",
+          "light": "sunset",
+          "setting": "mountains",
+          "world": 360
+        },
+        {
+          "action": "riding",
+          "actor": 583,
+          "kind": "varcast",
+          "light": "sunset",
+          "setting": "mountains",
+          "world": 360
+        },
+        {
+          "action": "riding",
+          "actor": 584,
+          "kind": "varcast",
+          "light": "sunset",
+          "setting": "mountains",
+          "world": 360
+        },
+        {
+          "action": "riding",
+          "actor": 585,
+          "kind": "varcast",
+          "light": "sunset",
+          "setting": "mountains",
+          "world": 360
+        },
+        {
+          "action": "riding",
+          "actor": 586,
+          "kind": "varcast",
+          "light": "sunset",
+          "setting": "mountains",
+          "world": 360
+        },
+        {
+          "action": "riding",
+          "actor": 587,
+          "kind": "varcast",
+          "light": "sunset",
+          "setting": "mountains",
+          "world": 360
+        },
+        {
+          "action": "riding",
+          "actor": 588,
+          "kind": "varcast",
+          "light": "sunset",
+          "setting": "mountains",
+          "world": 360
+        },
+        {
+          "action": "riding",
+          "actor": 589,
+          "kind": "varcast",
+          "light": "sunset",
+          "setting": "mountains",
+          "world": 360
+        },
+        {
+          "action": "riding",
+          "actor": 580,
+          "kind": "varcast",
+          "light": "sunset",
+          "setting": "mountains",
+          "world": 361
+        },
+        {
+          "action": "riding",
+          "actor": 581,
+          "kind": "varcast",
+          "light": "sunset",
+          "setting": "mountains",
+          "world": 361
+        },
+        {
+          "action": "riding",
+          "actor": 582,
+          "kind": "varcast",
+          "light": "sunset",
+          "setting": "mountains",
+          "world": 361
+        },
+        {
+          "action": "riding",
+          "actor": 583,
+          "kind": "varcast",
+          "light": "sunset",
+          "setting": "mountains",
+          "world": 361
+        },
+        {
+          "action": "riding",
+          "actor": 584,
+          "kind": "varcast",
+          "light": "sunset",
+          "setting": "mountains",
+          "world": 361
+        },
+        {
+          "action": "riding",
+          "actor": 585,
+          "kind": "varcast",
+          "light": "sunset",
+          "setting": "mountains",
+          "world": 361
+        }
+      ],
+      "frames": 288,
+      "prompt": "a robot riding a motorcycle in the mountains",
+      "samples": [
+        {
+          "final": "f9269d94e30e443c9328751de8198f10552d4c38f812a41c713c7114b1ff8a5b",
+          "frames": "9c01acf4a8a8b2d5d2c2ce47faa3699604b49ef1c33246680dcb32454387ffc5",
+          "input": "43a4154361d21be36e4624a136dff19e237c757776ac002a916a7bf639c4e86a",
+          "selector": 0,
+          "tape": 0
+        },
+        {
+          "final": "1ed9b9e4fc33ed32c019152b0e29799ad0726689c8af5ecdd4866e826e57788c",
+          "frames": "6f1c5f3bee2481522dd7ad95486b1514f786c29a38f6f0d7446358d03aeaa150",
+          "input": "f92e25caa9ed42c182505ca586093d08352f2ebf397daaab2f736c21ea8fdaa0",
+          "selector": 1,
+          "tape": 1
+        },
+        {
+          "final": "56c44703ff0d8ddbc716135e23f378faf9fb7991b1dec7e6649589fdc840107a",
+          "frames": "e33f8b3f9b0badc4b1243a399bd3752eed6f153d539e403254cf7eab8bf022e6",
+          "input": "0eb30c35580715a7154d34d06892c07cc48cb90a380409e1ce0e7ab2469fea62",
+          "selector": 2,
+          "tape": 2
+        },
+        {
+          "final": "f69da6a2fa7597989f4e7a22bd62ef99221ba9fbe09c91153613c41afa6fbacd",
+          "frames": "01d5e9e7cf491c29077dd7e9c3fd6f260ec677e8aa1806539292e203414d58bf",
+          "input": "2acdbf049a7a658dde5c5767a67ab634837a43e21f48aff02b30d9bf449660e8",
+          "selector": 3,
+          "tape": 3
+        },
+        {
+          "final": "acf424f824159831e8ab11db51cef785782094f13ba22da81a9b322a68b686e6",
+          "frames": "0e18a49cbdf9d6db27a59757ee317bc29ce64fd82af5ec0cf88353caac0f410e",
+          "input": "f0c54c247b73f120007bbd102fedc802594989eee6211040a60a11b9500871a8",
+          "selector": 4,
+          "tape": 4
+        },
+        {
+          "final": "49614dba7f6032130a37f2761ac7904afffea4359ac96bf9eadf27dad170a265",
+          "frames": "0b6c1fd3391cfcd19f73c08dbeab420578742436fab536eab51942037fa2ea5c",
+          "input": "a59bf66fd6796764dd3688c67bb3bcdfb735828192f0c2d5d86237caa84ea249",
+          "selector": 5,
+          "tape": 5
+        },
+        {
+          "final": "eb0513bc18be98ffafda89a006d225cdb43f9f8f902e397a1167124e4e0b6535",
+          "frames": "cb465c2de9805973b3d8feef80dd8e8f9f5ee80d174a5d5bbae0e6a78d63090c",
+          "input": "e09ff6f7a39660ad8dadfb4eac6c9e29b7597cdb2fffdbe582c0845b2f10674a",
+          "selector": 6,
+          "tape": 6
+        },
+        {
+          "final": "fd430fd8f9997563f92b155c081306169c07f13596d4269f197fc8466b9a1a46",
+          "frames": "c0f99fe8fd7d5b33c405ad7d1d10f9ab77e263b09883b9c86bb42f325c0bc34b",
+          "input": "874cc5f9b8a39e945b154de603622cc9bfb16a76389826c17f203de56209120b",
+          "selector": 7,
+          "tape": 7
+        },
+        {
+          "final": "91445e949ff4667ac5ccefe72587e1b444e80eba130ae581f3e2a99317d8cb69",
+          "frames": "16ee027fc55d44e1ddfdc4277f1031134cd690f52b69b3560c09026c3a5a6834",
+          "input": "cba16736a647154f6de0fc86d80cdac0c97b652ed29aab4d3ce1bc3b559656fa",
+          "selector": 8,
+          "tape": 8
+        },
+        {
+          "final": "9e3b199a601159bd4827399dbe60a6bbdfe828a6a10a756961071db987d44509",
+          "frames": "39f548c27bc37c85ea0cd85a7b3e1ef7ac3668a003fc8829e187b933b9462e01",
+          "input": "862e2229e71aab8d705383ec634ea1e43239a789bc613699ca9404950f20ae77",
+          "selector": 9,
+          "tape": 9
+        },
+        {
+          "final": "744cc17713c2f45dfe95e4409a4c45387dd385db4f36f9c34c6f81f0535449d3",
+          "frames": "3a90b285fadb7c812e5bdce0203d59d9419acf5123be700dd148c210174302a9",
+          "input": "a38031b260e65e1d0a9007bd47ca2e3769a95f008f5b1839b83ea54bc9f504bf",
+          "selector": 10,
+          "tape": 10
+        },
+        {
+          "final": "04554fc22b54d4c4b3e70f22d46da7d0e5c6456758a76182972211892614112c",
+          "frames": "79b5c900b2ab53c4a447cdf421f8c1ad115e334a6443d908c11e6f556b8c3fc8",
+          "input": "ab698da9e0b906c42ecd7df25e9b78b1c90400732c500d1b865cff8bf947e19f",
+          "selector": 11,
+          "tape": 11
+        },
+        {
+          "final": "4b421534dae8cdf75eace65599eb3078b534dbb5f5cfa8a2c3c20a688d1e5660",
+          "frames": "2b5f040c5d42533026b5cdcdf3ef61e0b6ab7e8ce6e97dbf260b2edc96807a29",
+          "input": "f9566649cf2855925c8a359f80fb57efa4c634acb4565a25054e1ae9f8ce8ca3",
+          "selector": 12,
+          "tape": 12
+        },
+        {
+          "final": "9e1368ebe5bc5851cb24f2b9f34591926cf5bba87791e7a8adf54137d0c7bd12",
+          "frames": "cbdbff430484a04bfbddf54db5e018294c6fe5bc9ef01e75a06fdff4446fb22a",
+          "input": "472eee6c2dfe92faaa1d7aa2b2b850acc4b08ccfde5333c1ebb563544b508b8b",
+          "selector": 13,
+          "tape": 13
+        },
+        {
+          "final": "ed50f655ab7dffd4a337a64176272ff1683cdb3e4446c6b24041f43be6ce4677",
+          "frames": "23997c765d9a05a6222acf1d8f795b3a7d60d4a5024556bd448120eff5204df2",
+          "input": "a71864816d8a5a889d7803dcf0dcc16d2dca901c336ad7d1629c3d1b07fb6f0e",
+          "selector": 14,
+          "tape": 14
+        },
+        {
+          "final": "1074989a0fbeea33d6490b0bf0b39cfc798c49544bcac719f5a0fb8eccefe2e6",
+          "frames": "a0c6b43bfb26665a95fe20b6f054747a7cf97c828d9d568c47237db110ed5e22",
+          "input": "008b59414d0787cb7e1a49dba1808602b93fb869b3aa39b5d4fd84af9e5b0c27",
+          "selector": 15,
+          "tape": 15
+        },
+        {
+          "final": "f9269d94e30e443c9328751de8198f10552d4c38f812a41c713c7114b1ff8a5b",
+          "frames": "9c01acf4a8a8b2d5d2c2ce47faa3699604b49ef1c33246680dcb32454387ffc5",
+          "input": "43a4154361d21be36e4624a136dff19e237c757776ac002a916a7bf639c4e86a",
+          "selector": 0,
+          "tape": 0
+        },
+        {
+          "final": "0a38bf166991b72bc1a0249a196c246202b2063b82d15cae333ca35c5e675d46",
+          "frames": "965333ebdb5c5b91be685598f1a9985b75b583755e071b1af44d433d6dd07080",
+          "input": "f221989309e15f8297fa2f2e1d9dde77be662e019c50d3fc032ba5b1cc1701f8",
+          "selector": 0,
+          "tape": 1
+        },
+        {
+          "final": "53bafd6c85b542731755b51d64ed06a7bff7bd92cd25c96d87a513ef6d238daf",
+          "frames": "8c79e041d6ff00ddc9354318bb12227a1b748b24d1e716341ab1ad34a311576a",
+          "input": "cebbac441496b40970fbf3f6146b273a9217a52cf5396fa7a01a5c34d885cb32",
+          "selector": 0,
+          "tape": 2
+        },
+        {
+          "final": "31bac3f146fbcd85c8a9b405cfaefdb5c85e4788e303cde9b5d9fec28ce1d259",
+          "frames": "cd5a9d363b27596cb66751848600ca7588fdfb7bac22bd062d422587571cf82e",
+          "input": "350cc7084e878a08dbd364e26ae4a6392bfd9920a44704ed185d3a182956ce48",
+          "selector": 0,
+          "tape": 3
+        },
+        {
+          "final": "8a306228528284e6c5e021788e4b9c3b44f27e2d7092c8b6df0684fe73344cc4",
+          "frames": "e675f781abc4a26c68f7802cb468ae1c7e391d4e0d74ea117dbcb46f24e17aca",
+          "input": "44fce5dcc7487add6eb208a50a324e073c49e27d76ba5cdcd726c6bfab683cc8",
+          "selector": 0,
+          "tape": 4
+        },
+        {
+          "final": "26166a543b079db276c6ed43bb4aab869bac1efc7fbf3d3d642723ea621b62d0",
+          "frames": "530dc716163b2fcf3b48dea7a9537c7e4fca8eeeacc3506d80ab7cd2e3867df9",
+          "input": "da339b5d7e19b4a697f9894dbddef6118b37d6c4661daea4c094b3f1e8a0040c",
+          "selector": 0,
+          "tape": 5
+        },
+        {
+          "final": "c6ea5498c0d6f3de341634daf5f877c3ca64e530fd8d8d602ae760da311d4949",
+          "frames": "485701673cc05211097aee5efa312e6550bba0e59c117852568c46406d489d13",
+          "input": "0bdd507c884607042083afb72c12b035f6c0aebb44513f60f1cc1e5e16fd9b89",
+          "selector": 0,
+          "tape": 6
+        },
+        {
+          "final": "bee3531976171470bdf605a57da8444946148d5df109babdd897338cb62e8525",
+          "frames": "439a80de216b7d86280b43fcf0b8388c6215603dead45ff6547a461ad0f095ac",
+          "input": "d21341725fa0e742c9ef4472ba563135a0b67bdb39f6729a285b537bb34a4d23",
+          "selector": 0,
+          "tape": 7
+        },
+        {
+          "final": "98d9ff4d84c5dc83c34dd1307ff90bf34f725ab2e52ac2e61ae76ba166a32a6b",
+          "frames": "a42c8c2ad1ba30513437145b20d0b763158473556f65662317a08329a11703d6",
+          "input": "726441b4b0a1d8157b7a7a87e8ce3d8db22f57a8aaa5ebf2db9143a7dad73c76",
+          "selector": 0,
+          "tape": 8
+        },
+        {
+          "final": "ea27c194fc0e4887e73c60bb76ea125bdb1ac9dc28d8a4dc05b6e7e847b7b030",
+          "frames": "336e08a4d6874ebdd65359c896ded7dc05f8b09f5c0ee634d4607fcae25b225e",
+          "input": "28385125e7eed89f40fe81bf675166b2ea28959dce950d657a933a8c940bdb25",
+          "selector": 0,
+          "tape": 9
+        },
+        {
+          "final": "aab9b8de46571d8457aaeda1b3094dc4c7ad076eaaf798b93842e5504c81d2db",
+          "frames": "2861109dda2f302286cfd7131908a51da739c42cecad3a53a56108e7a1f7c5b7",
+          "input": "b75ead58ccda6cc5bfaf9af9c4444ed3b130ec2783908db298d4e092932a2e47",
+          "selector": 0,
+          "tape": 10
+        },
+        {
+          "final": "d6ce4dd5b3f8cafa17a2476664129e73621f5347bddfa7efeb70bd3751cf00c9",
+          "frames": "4cd73be06f2d834d872c5b4a083acc3324dede7317d68647165b98dd7a592e12",
+          "input": "63e0625899f40a8bab35ca072ddfda5ec21aa8a8d98f94d9b22b5e85b13e0c93",
+          "selector": 0,
+          "tape": 11
+        },
+        {
+          "final": "260e42520e07bf044a3886f7d9cbba5f1cf1320b0ce5b8ca5a5fcc7dc5ba9ca5",
+          "frames": "eb5439f91aab7dc7d54e0b1e54a2426ff734ee6719e140d989b5dcec2c5f3be7",
+          "input": "74df943b7cdc26c3e37ddc698ea967077a01eb7a709a1d49dde4b60bb260ed5d",
+          "selector": 0,
+          "tape": 12
+        },
+        {
+          "final": "6dfb223e2b40009e116f9e4683ab6abe4d14ccc4550f53fd9e22f1d851e35e07",
+          "frames": "78586575e920ce8a98d41e6d7fc408d1700ed8fc89f2a2947d8b10dcc5c597d3",
+          "input": "b15850d8dd711d11e8a6001f0b97da4bd8005521ddfaabab370a3d48e6395ed1",
+          "selector": 0,
+          "tape": 13
+        },
+        {
+          "final": "2aa78feabc29c4797a333f3df25d1eff7cbe2ad1f3aad87f1b4feecc37018507",
+          "frames": "114c4b84e4638ed13f0381294045217a613f1d89b2b068b12e18bc915b7df482",
+          "input": "9236fa6374a4e471ef1b0f9380a9f576cacfe750e1a5c0e744728de69c2ddbb6",
+          "selector": 0,
+          "tape": 14
+        },
+        {
+          "final": "335d88c843e1abf479b54f092b197c564b9318e720f06bff74ca24979b9cb174",
+          "frames": "bfd44a4b64eda87a6b3e4c6314e6d3ee9e555e94097cb5f662d5e441ceae5f4a",
+          "input": "77cad6f8103b0a1f463754839f6100c306c1f5dac3f672ee78800076ec599643",
+          "selector": 0,
+          "tape": 15
+        }
+      ]
+    },
+    {
+      "controls": [
+        {
+          "action": "fishing",
+          "actor": 966,
+          "kind": "varfish",
+          "light": "dawn",
+          "setting": "canal",
+          "world": 357
+        },
+        {
+          "action": "fishing",
+          "actor": 967,
+          "kind": "varfish",
+          "light": "dawn",
+          "setting": "canal",
+          "world": 357
+        },
+        {
+          "action": "fishing",
+          "actor": 968,
+          "kind": "varfish",
+          "light": "dawn",
+          "setting": "canal",
+          "world": 357
+        },
+        {
+          "action": "fishing",
+          "actor": 969,
+          "kind": "varfish",
+          "light": "dawn",
+          "setting": "canal",
+          "world": 357
+        },
+        {
+          "action": "fishing",
+          "actor": 970,
+          "kind": "varfish",
+          "light": "dawn",
+          "setting": "canal",
+          "world": 357
+        },
+        {
+          "action": "fishing",
+          "actor": 971,
+          "kind": "varfish",
+          "light": "dawn",
+          "setting": "canal",
+          "world": 357
+        },
+        {
+          "action": "fishing",
+          "actor": 972,
+          "kind": "varfish",
+          "light": "dawn",
+          "setting": "canal",
+          "world": 357
+        },
+        {
+          "action": "fishing",
+          "actor": 973,
+          "kind": "varfish",
+          "light": "dawn",
+          "setting": "canal",
+          "world": 357
+        },
+        {
+          "action": "fishing",
+          "actor": 974,
+          "kind": "varfish",
+          "light": "dawn",
+          "setting": "canal",
+          "world": 357
+        },
+        {
+          "action": "fishing",
+          "actor": 975,
+          "kind": "varfish",
+          "light": "dawn",
+          "setting": "canal",
+          "world": 357
+        },
+        {
+          "action": "fishing",
+          "actor": 966,
+          "kind": "varfish",
+          "light": "dawn",
+          "setting": "canal",
+          "world": 358
+        },
+        {
+          "action": "fishing",
+          "actor": 967,
+          "kind": "varfish",
+          "light": "dawn",
+          "setting": "canal",
+          "world": 358
+        },
+        {
+          "action": "fishing",
+          "actor": 968,
+          "kind": "varfish",
+          "light": "dawn",
+          "setting": "canal",
+          "world": 358
+        },
+        {
+          "action": "fishing",
+          "actor": 969,
+          "kind": "varfish",
+          "light": "dawn",
+          "setting": "canal",
+          "world": 358
+        },
+        {
+          "action": "fishing",
+          "actor": 970,
+          "kind": "varfish",
+          "light": "dawn",
+          "setting": "canal",
+          "world": 358
+        },
+        {
+          "action": "fishing",
+          "actor": 971,
+          "kind": "varfish",
+          "light": "dawn",
+          "setting": "canal",
+          "world": 358
+        }
+      ],
+      "frames": 288,
+      "prompt": "a fox fishing beside a city canal at dawn",
+      "samples": [
+        {
+          "final": "61260015001d2bb2ff70ce6ca9c055ea3e3e1684982babddab1ce11e1ef106c3",
+          "frames": "301a14a6f4f98f91da6d69b9f1278d0479364f88ecfc5ec7b73ec769df33ce5a",
+          "input": "e510532926824681d5125ea013ede1c9a752aa75f01f8cc977eee9bddc5cac3a",
+          "selector": 0,
+          "tape": 0
+        },
+        {
+          "final": "c8d2a2b39dfa69adf21593d22d88c57f5486bf68a3ea52e9acc51844969e0f9f",
+          "frames": "d25e4c0eb3cb43c2191ec4d311ac294aeef70abe350f1d477987218d8c0700f7",
+          "input": "65ac7ccc88ea9b800493cb139326e9ddea9b85b4e6a96950c33a2cd44447f4cf",
+          "selector": 1,
+          "tape": 1
+        },
+        {
+          "final": "e13e64d2f13507b11d1a83cd1b9aa3594d2ba1795bc72626f74b331d6392a1f9",
+          "frames": "602cf7e4170571b3e4aed1fb89b1614855c1eec4fd7c7fbcf3435c7280935716",
+          "input": "1ff24df34ddd31379669249e576d470b6634795688c4fd249517591e63b2b9e5",
+          "selector": 2,
+          "tape": 2
+        },
+        {
+          "final": "0f9fbfe0c9fa77543364701fa2e27da62b34007076fbcec5e8ad5bb5272e1862",
+          "frames": "16ddbb30b4b72ef639a542b46b56ce3082c49846a7f2e19369d7b8789cf1d9f8",
+          "input": "ac0c61cd9f828deb19b89294596cb40a7279622f16225b830494788636108e8f",
+          "selector": 3,
+          "tape": 3
+        },
+        {
+          "final": "b7fe61c20d5fc9d6513c5a9ff4615bc3357f1fba93eff950e32eadab704756a9",
+          "frames": "4dcab1b8ace1be529801579bafe9407828985818a4b8214f4a28a714508ced7f",
+          "input": "cf99f2c823344b2215fe6a66c0e3fd3207e98a29158056555cf9e6521a3d8ef1",
+          "selector": 4,
+          "tape": 4
+        },
+        {
+          "final": "e9fa62a356af4ff70412bbf7b3440db2b5b67bd3181d78d227ffb86f44bbf9f6",
+          "frames": "1ab668ca2a79829567afc83cf4d3179fab8db969596b74b9945e290432eebfb4",
+          "input": "e58ddf943555c30e73f6deb8d37af3721b1ffeec7f86f3f29cf3f266cc902b04",
+          "selector": 5,
+          "tape": 5
+        },
+        {
+          "final": "74747f90313ccfbaf39a83045bd85d27a9199b9d82e7aa654fe79ef66c392250",
+          "frames": "271536f1d93e55e732d43796ade8dd19cb498bc7a9d4a2c1becc9e7db28b040a",
+          "input": "b89a407d6434ac9bcec3ddd30aefde267db589bbb63102160ec66d1bab4c9562",
+          "selector": 6,
+          "tape": 6
+        },
+        {
+          "final": "d84cd12e567346265640fa3e60bbcbcb55bdfdc1e93ce5af4c373d13af00161f",
+          "frames": "1d14998039ec76a225e53ab81726e6bc43f99c7f05ca6fa425d06a2ff5893cb5",
+          "input": "61c030f9539ec9eaaad7ed70b7bf36e2b352f63e4188a842f058ee7d547d5ea5",
+          "selector": 7,
+          "tape": 7
+        },
+        {
+          "final": "0997beeb36be6d3ab537791d6c4572962297eff7215a3af628d356e1606523db",
+          "frames": "387d5bb71c6a9752924826fa123761ba08cc6dd2c4e1b83f89122477bec13708",
+          "input": "207ca60623e1db19f194f64492b217a73abb1a243ddcadf1dd07d5c01f06dfff",
+          "selector": 8,
+          "tape": 8
+        },
+        {
+          "final": "c8a0736af1abd0c5db4af51ef4303f9ce64a81976af3a947b7cadfb89938d1b1",
+          "frames": "7a56876d58a8f3a6a053bd253e44fb6dcc61585d92a7d17bee1a19a1d91f8567",
+          "input": "f6e63d7fd39d9351b9ac5bd6b6fefdd8496c578526fab15ce9e4b24ba28e7c97",
+          "selector": 9,
+          "tape": 9
+        },
+        {
+          "final": "8c8865a381f2c50281b5fb15c8c70d5d444f5dbda518bef39faaca56d6195518",
+          "frames": "48bd4583c00a30ddd97e6edfeb12403ddf6f0744906222b97edac74ccce3df2a",
+          "input": "2e82be9e6c26700cdb47aaeab2c6745ecbfeee96e670293708f85f277c24b5c2",
+          "selector": 10,
+          "tape": 10
+        },
+        {
+          "final": "7e0db37d9a9d2dd80559d8de643bbcf28b3967ab94e46ce07c1554bfb5a55ca1",
+          "frames": "b620f37cffe43ea9662124c67f37f4c8433c67c6ab6a8fdf5dff4c5f0557dd20",
+          "input": "ea9037023cad36da919c903da4678f2b721cc9808b1dd44c2f55cd6ddfceb416",
+          "selector": 11,
+          "tape": 11
+        },
+        {
+          "final": "75c310ee00973cc7d6df55244189395c8dde2f8c4727e33794396cd8d15aaf12",
+          "frames": "9acf2558a22362ce6bb6736f4608978ebb9bd91afbb115b5de494f2008976abb",
+          "input": "b134265c46f3fe29decb240d049042bd4f22c1ca2f703c1aa03c64cef708b9aa",
+          "selector": 12,
+          "tape": 12
+        },
+        {
+          "final": "491b3b31cb69293f9ffc2d1c211a0ba0eb017074f6a11bcebf1906480f4d7295",
+          "frames": "874cf3eddff09e6ce1ed329d6e3a47fb2d6de48827ca6166b7d0a4b11fffa91d",
+          "input": "72bdd0f691cae0a3eed04330f742f36a04dc91d3f6551e8f054ee1d3203c808d",
+          "selector": 13,
+          "tape": 13
+        },
+        {
+          "final": "993a099b7d49c39d6ebae9f6ff50272cdbfcc253df4edfd8e08bb41551eb8de1",
+          "frames": "d631b44946de047573ae093fc2265f865a2d379b00c0833e6be6d8c02d327248",
+          "input": "00988e66bc11ee77cff1b406bcc1ccf3168129a0d90935a030eaa063287c9608",
+          "selector": 14,
+          "tape": 14
+        },
+        {
+          "final": "9a47708648dc6f88cf858a3c6df8004ffaf97d5091644e0d567c9eec131671ea",
+          "frames": "54e5a0712228efb39b6915a9bd86a67880f5435b3b714a5cf3351ca1b3783a1b",
+          "input": "d23ff47a7521b3f21ff6984a4b53fad10b88ccd5d8a642af865c57299dfc9778",
+          "selector": 15,
+          "tape": 15
+        },
+        {
+          "final": "61260015001d2bb2ff70ce6ca9c055ea3e3e1684982babddab1ce11e1ef106c3",
+          "frames": "301a14a6f4f98f91da6d69b9f1278d0479364f88ecfc5ec7b73ec769df33ce5a",
+          "input": "e510532926824681d5125ea013ede1c9a752aa75f01f8cc977eee9bddc5cac3a",
+          "selector": 0,
+          "tape": 0
+        },
+        {
+          "final": "50b05606cf0de4998f7092c09bbf688bf69bb5c2ebbe0bf48570ee668911faf4",
+          "frames": "197b38c9d0dd4add7a430dfbfad574ab3548f871103a1732447b4565c3958b48",
+          "input": "e30e6d273b934981a7246916fc67f30d597c3a77b26df1315d7061e7c48daba5",
+          "selector": 0,
+          "tape": 1
+        },
+        {
+          "final": "72f1b667015394f9bdae211f7b3428e40a60cfa3d00bdfe48359825276f54bed",
+          "frames": "260771a6158327f80288c3c8ec762ac70741cec9c13c511e3fdc5fccf5d39bcf",
+          "input": "b2b5457d0a93b5ddebacf14a914cc63d9187fc34d426cde62f49d13c9658856b",
+          "selector": 0,
+          "tape": 2
+        },
+        {
+          "final": "fcabf19c57028ebee7da10679c329444c082e6e0bdf56832a8974428a54f15c3",
+          "frames": "4cf1778b718ca0968143a8710d18a57926c004b34d2c2f08bd58cb2c16ce2eef",
+          "input": "7c38fc02057bf221513c3f441ec2cff32c239459ec0ec7611cc79b26aff7b091",
+          "selector": 0,
+          "tape": 3
+        },
+        {
+          "final": "694064b73f65df43eef1e281731ceffff535803a8e8f565b6e0da44f1f5567f0",
+          "frames": "3011e97ead3c2040f8e16bee49cbf3e47bfdd01e826677f449f96120201c89dd",
+          "input": "25370906a5f7005d0f597b63eebd08e91c513c0b5d80be4f4a1888d18bb46361",
+          "selector": 0,
+          "tape": 4
+        },
+        {
+          "final": "7ac728a418aa2a4b7bdcb23da7d470efdc323f13abf1b5e31ac204e50e214af0",
+          "frames": "ed82ae1527409ea1fdb363a42b390fbafc9115a9f130a1a260738f649f13d0ea",
+          "input": "3a580f4e9f592a00c8ddce5d17c8d399095be9e5fb6d0749a0a8c1802f63f6e3",
+          "selector": 0,
+          "tape": 5
+        },
+        {
+          "final": "15b8afe53ee9706bc4cab57e9a24636ce2717d747d95df5cb386b48f805984fb",
+          "frames": "83f77919af89db160bfb73dc49f8f26e84365f6cb138ff2a0df81fa06560e31a",
+          "input": "66f5bfbed03aa04f847f394b08c2369e4a6419a60f1e4cf1ac5b15db2076014d",
+          "selector": 0,
+          "tape": 6
+        },
+        {
+          "final": "c44cc7f9ae64f3c3391a183954850c34c08329d71b6590a8a187d7d4826ed204",
+          "frames": "3d6f47a57edc4e1de03b2c77d8459c69825df88d0d07506786267356dd7fa329",
+          "input": "7e5f687fb371ddb291f5d572c13c78123660e504f5388f80f5dd882e71b13ac5",
+          "selector": 0,
+          "tape": 7
+        },
+        {
+          "final": "f41fb52d1ea5ebc769f2a9e5bda2c6f255ed51c48c7c36831d62904e94e0bc02",
+          "frames": "9e0492bf79d64976c6cefe6cf96ac4ba7c7471703c5f2f93047e63d30886ae91",
+          "input": "5ae3b695e707878e922783baf3a436631bcf55779f999b427eb5c4af0823b4a0",
+          "selector": 0,
+          "tape": 8
+        },
+        {
+          "final": "8113a96efb17f12df2c85d3fbbb212872757f47e2a8f624ee384df9a6774f602",
+          "frames": "86a4a25d80f261229a0acfeb2f292b2a78bb7bb06ff862b727dc4cb9e3ee7d2c",
+          "input": "f83233291b7ea0737e62777d10fce0c2864181e53c603e7dfd3d51f0ffbb7ba5",
+          "selector": 0,
+          "tape": 9
+        },
+        {
+          "final": "8b38c87f97703836b547454f6b4922af64be48133c96bd201b8f72727ba77902",
+          "frames": "fa6bdf24a6c34cb8f7d653d15117e9d126adfdf38f472d2dc8be290ad66066fc",
+          "input": "6f709ee007148149decd807de2f6f966040b9bf2675a6c091c2ef1f4fc2bce6c",
+          "selector": 0,
+          "tape": 10
+        },
+        {
+          "final": "c60f63a6dec82ce13e25b9bdc4b2be01cdd3d92d73d79a6faf517a7882e7b29d",
+          "frames": "60e7f8d5cdf7c73b87ee533c554477b9f350ded4388462b267d661ee309743c9",
+          "input": "12370444ad0964f75a3f50b22a6c8e528d398701a973f46b69f397778e0be59f",
+          "selector": 0,
+          "tape": 11
+        },
+        {
+          "final": "8cc5a4c3a3edca56878e2d8a94ddf9c1b78b8992357cd40fe04e1a805458e3c5",
+          "frames": "3f15333d9f9eaaef4654e8e17c4bd7a5c01f2651c49c424768bbb6fd1439be56",
+          "input": "e3b9b69e0e981f26826af38dfc2eeb7dacce857fe62ff8d859fb1ce5932972f4",
+          "selector": 0,
+          "tape": 12
+        },
+        {
+          "final": "50cf17bb752f3d8e22ae0e90735c078f219da53447ab345cb55073e6e7248aa2",
+          "frames": "b5d650c7ca1c86da1584f06bb10a83911d87f46999e510c1f4073d8c675cd7b5",
+          "input": "1f9d8a1ea7a88c1878e485eeee275abd2d8b90b8790370a451ccf52d3b62dc5a",
+          "selector": 0,
+          "tape": 13
+        },
+        {
+          "final": "bbba867fa8da2c139a5fbf0fdb9e1ade0e3f3fbef98bf88a6417e76b4804a16e",
+          "frames": "a67ab847c1aa2e03ae7ef3a76abae61ac1aee87ec121ac157cbcf47c882f1dd0",
+          "input": "b48c6314529a0ada767e5f056c42ed064cd5a632c25b8001aa42ef349e61ee62",
+          "selector": 0,
+          "tape": 14
+        },
+        {
+          "final": "4f688e979fc414199876f361fa3d2ddfab336b1076f575b66aa89f763d9d9ab3",
+          "frames": "d009bda5d3cd428ad7156777bd36bb069b4c743c99bcd50428bb22b286afadc0",
+          "input": "6b2bb8f64b0c1eb9f882a4a9aa51b1736688c37d5f06288d26f30ec4d56bf95b",
+          "selector": 0,
+          "tape": 15
+        }
+      ]
+    },
+    {
+      "controls": [
+        {
+          "action": "driving",
+          "actor": 3058,
+          "kind": "cast",
+          "light": "sunset",
+          "setting": "city",
+          "world": 81
+        },
+        {
+          "action": "driving",
+          "actor": 3059,
+          "kind": "cast",
+          "light": "sunset",
+          "setting": "city",
+          "world": 81
+        },
+        {
+          "action": "driving",
+          "actor": 3060,
+          "kind": "cast",
+          "light": "sunset",
+          "setting": "city",
+          "world": 81
+        },
+        {
+          "action": "driving",
+          "actor": 3061,
+          "kind": "cast",
+          "light": "sunset",
+          "setting": "city",
+          "world": 81
+        },
+        {
+          "action": "driving",
+          "actor": 3062,
+          "kind": "cast",
+          "light": "sunset",
+          "setting": "city",
+          "world": 81
+        },
+        {
+          "action": "driving",
+          "actor": 3063,
+          "kind": "cast",
+          "light": "sunset",
+          "setting": "city",
+          "world": 81
+        },
+        {
+          "action": "driving",
+          "actor": 3064,
+          "kind": "cast",
+          "light": "sunset",
+          "setting": "city",
+          "world": 81
+        },
+        {
+          "action": "driving",
+          "actor": 3065,
+          "kind": "cast",
+          "light": "sunset",
+          "setting": "city",
+          "world": 81
+        },
+        {
+          "action": "driving",
+          "actor": 3066,
+          "kind": "cast",
+          "light": "sunset",
+          "setting": "city",
+          "world": 81
+        },
+        {
+          "action": "driving",
+          "actor": 3067,
+          "kind": "cast",
+          "light": "sunset",
+          "setting": "city",
+          "world": 81
+        },
+        {
+          "action": "driving",
+          "actor": 3058,
+          "kind": "cast",
+          "light": "sunset",
+          "setting": "city",
+          "world": 82
+        },
+        {
+          "action": "driving",
+          "actor": 3059,
+          "kind": "cast",
+          "light": "sunset",
+          "setting": "city",
+          "world": 82
+        },
+        {
+          "action": "driving",
+          "actor": 3060,
+          "kind": "cast",
+          "light": "sunset",
+          "setting": "city",
+          "world": 82
+        },
+        {
+          "action": "driving",
+          "actor": 3061,
+          "kind": "cast",
+          "light": "sunset",
+          "setting": "city",
+          "world": 82
+        },
+        {
+          "action": "driving",
+          "actor": 3062,
+          "kind": "cast",
+          "light": "sunset",
+          "setting": "city",
+          "world": 82
+        },
+        {
+          "action": "driving",
+          "actor": 3063,
+          "kind": "cast",
+          "light": "sunset",
+          "setting": "city",
+          "world": 82
+        }
+      ],
+      "frames": 288,
+      "prompt": "an owl driving a car in a city",
+      "samples": [
+        {
+          "final": "6d8646d4c4af6f266bda7da4fc34191ec90e3b125b98b328ae64e06680b568c9",
+          "frames": "291548573ba012e25032705e11bd556134a7da4cdfecf012d9dcbd1eb6c8e9bd",
+          "input": "db403f6e3d1978c0e10d09c915ef992c553f5467b822a8e18b8b3725469ec0c5",
+          "selector": 0,
+          "tape": 0
+        },
+        {
+          "final": "337808ad83babdc33cf34e269ef22ae4078f8f77f6def70f78ff697888790eb7",
+          "frames": "6a83001eda61e1adddf7664fd207f661bdd237deadf1b350810cc48852415b44",
+          "input": "0c46235d0eece5bf7b9b8d282515afb9da6e61ff8c8be4cb5d5ee263be7114af",
+          "selector": 1,
+          "tape": 1
+        },
+        {
+          "final": "32e5991a6e7a0b5ab6317e503fbfc20038a5b656e2bfc187b7b6ba4240cb10a7",
+          "frames": "3388dc8fd78d76e129f4a64aa610583767dec2391b9fda667e7ea419a367b5fd",
+          "input": "4276e4f70a7c47624d5f927127693391b485a36c1830cf38cbf0f534fdb6fede",
+          "selector": 2,
+          "tape": 2
+        },
+        {
+          "final": "5e96f699ea77cad3ef7e870aba98fe0260a13341272f56b67e0a99c9ac01ce4f",
+          "frames": "907b9be612558795c84d130da1a8a7665d9bfacbd2fad917672cf7a527760fad",
+          "input": "ece5cf0c8a0abd54bfd5b02ac9d7e4b4e29f05624710401c403d5ef13effc883",
+          "selector": 3,
+          "tape": 3
+        },
+        {
+          "final": "df1c3cc24d0770a96055c8417ccc39a125c24b85618597971dc51c8f2d1b32e8",
+          "frames": "ee64489e60f86d8bca709bf0036a615662d09b787c9a7325bea7fe5d1b923a2d",
+          "input": "36ea473f2bc73e621697c30909b58c145f865fa05b6dd20a0a669d82593008c8",
+          "selector": 4,
+          "tape": 4
+        },
+        {
+          "final": "83da14bae01caff4e8ec3a50c33b45a93d4502c9d4b7304fcaed5f349a88cdc0",
+          "frames": "0e6af21468762ed7a5cf8d9b3e24353ccb7f1611ad629a2fe3fc5914c68e794c",
+          "input": "5fe0ebab2c521de955db9aada4c79a3602e737c7944271ba8a841751cfbbda9c",
+          "selector": 5,
+          "tape": 5
+        },
+        {
+          "final": "3fdbaa3d284bd8e027cb7359c50e8987afed903b02057879495d567f8c1ee58b",
+          "frames": "b0899b284af31379a39ae6d2f1d519f847a5d8d1f9374d92f561ff7ce582ac89",
+          "input": "5d0b76b2a1e1e64a388f7d65886e5e72d40f9c6c40059091283dd2ca00387b34",
+          "selector": 6,
+          "tape": 6
+        },
+        {
+          "final": "5906e6b5a6df26da19fe55c709e6108a51480b05222e05fe78058b14b137656a",
+          "frames": "a5ad97396b1c3121af8f2c1173fdd4d916cfcce24def715dde03564ed10b9d50",
+          "input": "df77540e4fdfb0e79053191fd2ce826ce5c4640438ed3bd2082d9b836d7bc779",
+          "selector": 7,
+          "tape": 7
+        },
+        {
+          "final": "5c7e92b5dc7838a259d4a95752c773f493405327c2e1ef9480d23601863ddd48",
+          "frames": "31f783be8915e05803ef0f222b88debc904f446cdf1da1d6d725843a8b94c06a",
+          "input": "7c4d174e8ade6d6eb73068c726c20abac850f2455b8b8e49782f72dd0dc6d67b",
+          "selector": 8,
+          "tape": 8
+        },
+        {
+          "final": "908426c21e53f9f08acbb9b2d0ab0d9a4245af84394b0bfed699340a33fa57d0",
+          "frames": "6d0e5d873022da8e206f841520ac0889cd97188d223a0716cc893ea4c40f6a9c",
+          "input": "2dbfcc793e9ff3760e2d3712e730b37189d57d1d9faa2a55b4bb84eab5857bb2",
+          "selector": 9,
+          "tape": 9
+        },
+        {
+          "final": "50ded08e21773a3eae1546704a3c31db96036cfb9f56c5e418189a2cddaff271",
+          "frames": "a46c3c29e77a8f743c5841670a9f710c0e5f441c4aee491d394985f70f983778",
+          "input": "dad06d53bbbcb28319d7513b434e77ebe8d9fe78f867f6e898c2eef0f116797f",
+          "selector": 10,
+          "tape": 10
+        },
+        {
+          "final": "99d19f85abbfba5290dfd5b2f944fe7c613bddeca8bb55cc538c56c22be4c2f6",
+          "frames": "9ea84fb1ce5bc71b3384932b9df3c40436032b2a665c2d4f99ea5e96a97a656b",
+          "input": "4b2196c74df840b08161765061f912518fa0a898ab300665397f3e8165c6fd31",
+          "selector": 11,
+          "tape": 11
+        },
+        {
+          "final": "8a5ab1b35ebf9219470e77a9d965efe56489a02d67e0ca522034388f2fe40410",
+          "frames": "0e778c8792c25af2111b2bcbe8623c910e64aba173da1250ada75606efdaee51",
+          "input": "392079e9fedf099ddfda9ce5ddefbfd54d707f1dbdb067933b3356417f06b64e",
+          "selector": 12,
+          "tape": 12
+        },
+        {
+          "final": "6043f51a57a57dced0a6b93ea12d3a2d1881cb86ed91cef7b796e83df38dd4fa",
+          "frames": "7fc68bb6c68d3190ab91096e672ae16238ce49bf8ec90c8582dcd4ae6aa2041a",
+          "input": "aa62bf609ae47fb44a066a9984336990ddca7c0919dc0b210d9c1287a0cf5a50",
+          "selector": 13,
+          "tape": 13
+        },
+        {
+          "final": "190b20bf2db86ee8c4a82d63b9b28e8e46f9f9a77a0025cf694a26f6733bdd12",
+          "frames": "99a3a3b51db2b78806c0b46b413da5e92e7dc401b77c3ae846ca4a0742cb598b",
+          "input": "1b032331a6a6f87f2da5540493ff7ca383a55aad426515fcf85d107f8bb46a8e",
+          "selector": 14,
+          "tape": 14
+        },
+        {
+          "final": "efd5c9f4e339cc6222bda0a6ac03ab0bbb9eefb0f2c611fe84e760c143df8afe",
+          "frames": "393ac16c54f39239b89c28c7b79d9b58886ef1ee8e2b8262fbc9750d4e46c59a",
+          "input": "6c2562286b5c2724d6d86a2e9ade3a1e3f903b856d4a45b456bce4d2f76d591d",
+          "selector": 15,
+          "tape": 15
+        },
+        {
+          "final": "6d8646d4c4af6f266bda7da4fc34191ec90e3b125b98b328ae64e06680b568c9",
+          "frames": "291548573ba012e25032705e11bd556134a7da4cdfecf012d9dcbd1eb6c8e9bd",
+          "input": "db403f6e3d1978c0e10d09c915ef992c553f5467b822a8e18b8b3725469ec0c5",
+          "selector": 0,
+          "tape": 0
+        },
+        {
+          "final": "d4354c5c02af64dd1e4cf9f71c3fa699d6f4396f9861763fbd4ef753974c624c",
+          "frames": "7c23819b9440509969ad9e5898c872101a243be22972fdeff5e5df3262155443",
+          "input": "d3e4d7e8da31697efb0d9ee86e25879bd48a9943f1509ae5a2f60dd9a0e73578",
+          "selector": 0,
+          "tape": 1
+        },
+        {
+          "final": "9a19203384d52d4b7221374dc5dd61ac04e6e58499dd8ea2da7fe0e01f242922",
+          "frames": "6b6b362bc694ef94dde176d9502188870f00d5d840aab56bb275d9109659f42f",
+          "input": "25b18dbe4df2c0e94601c1087e9080791a669cce126481445d35bd701c855193",
+          "selector": 0,
+          "tape": 2
+        },
+        {
+          "final": "c41aafc2cdb2723663a99b500aff7a7781d27b763bee1101ffe8ef1d1db1f35a",
+          "frames": "79bc0746f967f8ffead00284336eab9587ad448f3cd3b4ca861b5fe4383810ab",
+          "input": "b7c79210fef599e1bd8ec3410a246af93839eb39ae931b09096e03a71e1c6dbc",
+          "selector": 0,
+          "tape": 3
+        },
+        {
+          "final": "df333e39f12743834da6ac8de88b96890f6661764e1d585cbcbdfa618c11e91d",
+          "frames": "2425566b54d608617a8ae83c520160e095564500da5e0cbf7059851285d9002e",
+          "input": "4981e4e23d134666cb42fde41037bd4326604446a7301856a2772641d812298a",
+          "selector": 0,
+          "tape": 4
+        },
+        {
+          "final": "d16e378558ae1dea0ae869fb3c8a76d55b6a45000ea928ddc19612ada2b044eb",
+          "frames": "b619f64ed1595f7b3a601630eabef6be228b39b81446a832d8ca370fd82ca617",
+          "input": "3868eacfa3dfdf68c879fbdce4e2a235cb00d2424e9a7697d6af38e46dd10199",
+          "selector": 0,
+          "tape": 5
+        },
+        {
+          "final": "79baadb14c1414127c61a2c0b2c72518c3e0ceeb053d90c4807161168f599eda",
+          "frames": "d817fcec52797a61248cd6585acd2254e29257f8276083e11238bd61ea4e3cea",
+          "input": "d9e4b49fe232e3c9c77150f38bf96c3d7cbfc655878bdf3890b07a62641ce46e",
+          "selector": 0,
+          "tape": 6
+        },
+        {
+          "final": "5eafadf00ee822eb622fb7f56648d78b3142f8cae74e07f9cb3e5227605d51d4",
+          "frames": "e32920571cf5d33309007d7aa5176f194ffd1fdb965bf1379191218d07a96efb",
+          "input": "bc7a38357ae21ef2ebde286e9a7f2c38fbd067b32f393abe383acc0c076da8d5",
+          "selector": 0,
+          "tape": 7
+        },
+        {
+          "final": "495e403f0dca627b0e933b604fcc765325058f3255945234c35d38c9f8e974a4",
+          "frames": "3c4bb39fbe236478e0cbbdffc268167e291e8d1f1d17fcdde982b5d35cabc605",
+          "input": "6e4f4b8d7c129d2df4a04b1587cdc096663c84223e3719c448f60aed6402d098",
+          "selector": 0,
+          "tape": 8
+        },
+        {
+          "final": "504539afdba41e0cbb3983604cd04f962354767ef0c9bb4f45efbd82a62beb00",
+          "frames": "e74936fb05950cc7d92de6cfcabb25980138d1bac1221934430f6b18df050f43",
+          "input": "b9d189fda3dce2f13892de6d8a52cb3625f81f38caf5b09bbc2771220e2e247b",
+          "selector": 0,
+          "tape": 9
+        },
+        {
+          "final": "279ef816c9331159ff42517745c81bdede1c8d066375ac7bf8e6910d171d212c",
+          "frames": "d0223cb442803bd55b2ee44e329fd1dd3f43a01a407bf5765446340cdcd192c5",
+          "input": "4c0f1275a677aa480ef4632ca7491260eaf9011ae39cbf404234ee3fc4662946",
+          "selector": 0,
+          "tape": 10
+        },
+        {
+          "final": "500dabe9769a1031948e3e3be64ef8cac795e567ba011d40bd1d527efbb01982",
+          "frames": "5e55be6e9be748940a23ebbd2fb9e6139c319f419de374480cff13ad87765347",
+          "input": "86db96520dc7c6908305cc97e15fd0511f43c0be6cc135e1e734eac536e3036c",
+          "selector": 0,
+          "tape": 11
+        },
+        {
+          "final": "e4af821e198f7087180b7397e461836281b9fa077fa38703a64d15ff5c5bddcf",
+          "frames": "2873806f0cb41b7348ef869de8d9937982a6fbf26372ec5e1d98e09cb8d855a5",
+          "input": "531a07337f251ef548bec9791b68b4e37b858152756373fdb99db71ac8c03e7b",
+          "selector": 0,
+          "tape": 12
+        },
+        {
+          "final": "7428bc580a275c4a58e3343912f5ac27d8e83c87d9e93c1066c31a65ac5da62a",
+          "frames": "9cc7ec945a9551f9fc8a7e3f17bb9daf743b8058e34978968c6e5f999a07302f",
+          "input": "a758a87243ce57cc586c0384236a06b23f8d38e9c778627318f75c8466ca183f",
+          "selector": 0,
+          "tape": 13
+        },
+        {
+          "final": "dc20a9174ea6727bfe03ccd5d33d0a6e078bd6dbde0db2d3a103312db830e41f",
+          "frames": "e968fb6590f5181276e159f56e3e86e5198ee964ed5944060ed0dfe0da07574e",
+          "input": "20f8ed578e0315ff405c3d17cc20fcf0140eb2962556a68841f890b7790badbc",
+          "selector": 0,
+          "tape": 14
+        },
+        {
+          "final": "9da697af99965a9f751032abd3c8d713dc9dc87740804bc8c565904c92d68b4e",
+          "frames": "ea91b4bc6bf7c2e53ca03818ab2e3ef682c4389df42c352c8640a6337fcb6cd2",
+          "input": "7eec095b8eaca361bb325576deb50e5b772d81014d6919850bdd3926f3379b89",
+          "selector": 0,
+          "tape": 15
+        }
+      ]
+    },
+    {
+      "controls": [
+        {
+          "action": "running",
+          "actor": 7283,
+          "kind": "mammals",
+          "light": "daylight",
+          "setting": "forest",
+          "world": 687
+        },
+        {
+          "action": "running",
+          "actor": 7284,
+          "kind": "mammals",
+          "light": "daylight",
+          "setting": "forest",
+          "world": 687
+        },
+        {
+          "action": "running",
+          "actor": 7285,
+          "kind": "mammals",
+          "light": "daylight",
+          "setting": "forest",
+          "world": 687
+        },
+        {
+          "action": "running",
+          "actor": 7286,
+          "kind": "mammals",
+          "light": "daylight",
+          "setting": "forest",
+          "world": 687
+        },
+        {
+          "action": "running",
+          "actor": 7287,
+          "kind": "mammals",
+          "light": "daylight",
+          "setting": "forest",
+          "world": 687
+        },
+        {
+          "action": "running",
+          "actor": 7288,
+          "kind": "mammals",
+          "light": "daylight",
+          "setting": "forest",
+          "world": 687
+        },
+        {
+          "action": "running",
+          "actor": 7283,
+          "kind": "mammals",
+          "light": "daylight",
+          "setting": "forest",
+          "world": 687
+        },
+        {
+          "action": "running",
+          "actor": 7284,
+          "kind": "mammals",
+          "light": "daylight",
+          "setting": "forest",
+          "world": 687
+        },
+        {
+          "action": "running",
+          "actor": 7285,
+          "kind": "mammals",
+          "light": "daylight",
+          "setting": "forest",
+          "world": 687
+        },
+        {
+          "action": "running",
+          "actor": 7286,
+          "kind": "mammals",
+          "light": "daylight",
+          "setting": "forest",
+          "world": 687
+        },
+        {
+          "action": "running",
+          "actor": 7283,
+          "kind": "mammals",
+          "light": "daylight",
+          "setting": "forest",
+          "world": 688
+        },
+        {
+          "action": "running",
+          "actor": 7284,
+          "kind": "mammals",
+          "light": "daylight",
+          "setting": "forest",
+          "world": 688
+        },
+        {
+          "action": "running",
+          "actor": 7285,
+          "kind": "mammals",
+          "light": "daylight",
+          "setting": "forest",
+          "world": 688
+        },
+        {
+          "action": "running",
+          "actor": 7286,
+          "kind": "mammals",
+          "light": "daylight",
+          "setting": "forest",
+          "world": 688
+        },
+        {
+          "action": "running",
+          "actor": 7287,
+          "kind": "mammals",
+          "light": "daylight",
+          "setting": "forest",
+          "world": 688
+        },
+        {
+          "action": "running",
+          "actor": 7288,
+          "kind": "mammals",
+          "light": "daylight",
+          "setting": "forest",
+          "world": 688
+        }
+      ],
+      "frames": 288,
+      "prompt": "a raccoon running in a forest",
+      "samples": [
+        {
+          "final": "4ca30d538cb6c30c9bcc7b500e4eb5a218e0176eda0add2c8daa8906004e24a3",
+          "frames": "4f146039d9cfe65f7f125316aa98771c8a3af9765be2159910b603ad631d9bcf",
+          "input": "83c9ea0a74dd94775c18fc45d27fbb91124ca8e49375d94c05a7b4855363f544",
+          "selector": 0,
+          "tape": 0
+        },
+        {
+          "final": "5e681d44a1fcf1108a90a521fd504852f0dd9865cd4355ff90d76f3daa5b3308",
+          "frames": "584f28086297c646f232dbd42827292abcb0af0cf9efed0deb733fccde28154c",
+          "input": "2e256ad05797aa87535b56ebd527340eef5a1b9a904dd6c9fa5becc298fda07a",
+          "selector": 1,
+          "tape": 1
+        },
+        {
+          "final": "7e63684649f2ec781f12d0b7f725e1692179920f9588f50322e0c21aa030b1db",
+          "frames": "4835741a206a8537a023ffd47ed32c43abbadb7624012fae3f053e4467942e0b",
+          "input": "fb4b8a2f6bb91f4a4f36ef6726b47239c5486dd3a4df5efc7907b174489bdad5",
+          "selector": 2,
+          "tape": 2
+        },
+        {
+          "final": "cad4fc27db27b50a35edc59a53cdc94d64061e960f4c4329dc97cbf41681a68a",
+          "frames": "3de21f1cb4c5abce275c9b05be2f4fb7a07ff4c7ad3b59d154bb6184afffd6f7",
+          "input": "76d4415446557cb29dd36106c774806183b167d0e116b358a0afccf6ab4416b3",
+          "selector": 3,
+          "tape": 3
+        },
+        {
+          "final": "85dcea7d316e946bbcf03e42aa181ffff2827ca7927f29bbc2bb08797f9f4041",
+          "frames": "05ddfa5c624894ca802114d415c51b3cb86094f8b319dfb2ede14b09f37e6782",
+          "input": "57c995460674513f34f995c7e1e82f3631a1214eb61476ad504c245e556e8b27",
+          "selector": 4,
+          "tape": 4
+        },
+        {
+          "final": "537c41f61e687da02d3f0c3a6ecc4b67467af91772025ef772cfaaad89891573",
+          "frames": "7cf2a5718ca67c17438d5277964ffc379fb70df6e7828e38f0193be1ca52fd1a",
+          "input": "51875a5857d6f32715c685418b77f54573f5e93d2c0a0f8f69b4060faf03cd4f",
+          "selector": 5,
+          "tape": 5
+        },
+        {
+          "final": "199c3add60dfbaf2ccba77f0953a03368ba70fb8b19695f65e6caa06c2ff1d78",
+          "frames": "45f7b28afe2afac77f96e7b4ad460bef7f7e3d240b254596eda723099b9ccb65",
+          "input": "f95e87ec86e64744e2da49e13588b585f118a88834be1ef2ccfe4ba29b35eb77",
+          "selector": 6,
+          "tape": 6
+        },
+        {
+          "final": "b6cd7a7dd6855d40320ca70805bfaabfc1e254e8c0526438af8c71d050dd9a40",
+          "frames": "0c15119df72c1386311eefb80d6be4a028f3ce70887b91539b546fdd068b6814",
+          "input": "6d13d210e6c47e866333456e4e6bde672921c82baf5107660cb04199fb68189f",
+          "selector": 7,
+          "tape": 7
+        },
+        {
+          "final": "aa2b3dd9b21198feb584b0645bd99fc635e4beaf43ba9740a6ef015668954fbc",
+          "frames": "96814c43c0c66d0918ef9c8359966b59192f49a7c1387532ff646e9683c17df0",
+          "input": "bb6be9c8683efa6254078f21a76c0efdcf9ad30421786e7a436374a5acf7c3ea",
+          "selector": 8,
+          "tape": 8
+        },
+        {
+          "final": "0d91a4b631ee7444a229666fdbf09229de16f9e12d48cafa54d8ef59ea25085d",
+          "frames": "7e3f8d5c38deff752f80c9d0638e39254225fd4693edf63932335dec7f0f6acb",
+          "input": "0e7dee1188209770a56c08f74ff3ad1ca2dbacfcb8175e22836d43f9d2633509",
+          "selector": 9,
+          "tape": 9
+        },
+        {
+          "final": "7e4af9975c87b2039ca30722e39612335097317630f84683c3eb4c16289af3ca",
+          "frames": "157ae62cdc3b89d771457b77874c63894dd1abc0a3c837c95809e45c1e2b452d",
+          "input": "0b79d122dd14b4558d3ec97a3a9fb07d5cb19ff3dd7d74402bd62a3ad5000ed1",
+          "selector": 10,
+          "tape": 10
+        },
+        {
+          "final": "ba8a7d617de405f886b87edd3deb77389a17041a1dedd2e60e9c6af25f67f7ee",
+          "frames": "9ac961572653d1edfa5edecbf3b01a1a2214af93cc339e9bfe0f2aaf1665d0d3",
+          "input": "c1f383a7ebf5ec6ce3e4d04fb6bd7cdc034d15a9b3144f84a4b267812df277b9",
+          "selector": 11,
+          "tape": 11
+        },
+        {
+          "final": "9e234b95f9fe3b51342f84fa38da089236d4f6803be27f52d6905064f5508073",
+          "frames": "b03a0a32f8af354ba5ac80b5f0b5a79d4c6d6c19ae12c2463821a9d379cdd69d",
+          "input": "11ad59df9ef25dc7a19a7d3071816f3614627d6fb65f376a31a8f33db1a326a0",
+          "selector": 12,
+          "tape": 12
+        },
+        {
+          "final": "a934903a9b2030478b802e5d1cb724c595c3fc89884dff1ad3a27da027ab949f",
+          "frames": "61784095fae92d4070896d6eef34b21a1fc20190ee3029476d48b8bed4782ae2",
+          "input": "dc7022d5a845e03691a8705d99bc4816473096051654bd2b21390072db100a4a",
+          "selector": 13,
+          "tape": 13
+        },
+        {
+          "final": "798a3bfee1811ba576e3782f22082942524533624e678d7f7f66dfd6508beaa3",
+          "frames": "c83aff76b9c25da3ecc49f49aa6dad2d4c83fc0729d45dd09c276dab2af79b3f",
+          "input": "8b3404f9d45a8a78bc398cb958fee7c0fbcebd77472b524f938e3d2c2c338c01",
+          "selector": 14,
+          "tape": 14
+        },
+        {
+          "final": "3e1d90d2d9bbaa71596a611ff2228db11d3af3283d92be688695785523db24f8",
+          "frames": "78e322934f7c16afad1fd151fec6389af2ca0db5d4e58ecc799d2f93cf4a0046",
+          "input": "1dd8a5bd87cb573643f65df6ec2973df191a61b6af548e161987e553b9d83b4d",
+          "selector": 15,
+          "tape": 15
+        },
+        {
+          "final": "4ca30d538cb6c30c9bcc7b500e4eb5a218e0176eda0add2c8daa8906004e24a3",
+          "frames": "4f146039d9cfe65f7f125316aa98771c8a3af9765be2159910b603ad631d9bcf",
+          "input": "83c9ea0a74dd94775c18fc45d27fbb91124ca8e49375d94c05a7b4855363f544",
+          "selector": 0,
+          "tape": 0
+        },
+        {
+          "final": "c3b060415c2bf4604053190cf955f1acebbb9451a27f2455f0e73da34f041928",
+          "frames": "f270520f2d613b2cbab7759ece8b96e527564f0a906b322ea932d0c812744626",
+          "input": "aa3996ea4290e50e679e9a70622de4c20117bf52dafa0e1d94d622bea4b80846",
+          "selector": 0,
+          "tape": 1
+        },
+        {
+          "final": "e2ea4c3dab7650690624f7ff3e1c6c41964df49a32f9f266b762c0f97b3a1fd1",
+          "frames": "c13fb2dfc5812f8d4657bae46159a5b771c9def46ee32e2c44752c2a03bd553c",
+          "input": "69283caf5b9f086eb7659d71c50b4b0d6d18090c43ded67efbf363e48540cd95",
+          "selector": 0,
+          "tape": 2
+        },
+        {
+          "final": "733a2c003f8bdd61aac33798571270056c78d23e149ca0f781bbdfce9470b449",
+          "frames": "c2c0588b26cd8ea540ce6ecac5e5937b1219fc71fdb4e1373e8d6ed16262dadc",
+          "input": "e73446dfe3db17c78ba8983ba3650f537c7d7bd532b30646c595a5e6395e6379",
+          "selector": 0,
+          "tape": 3
+        },
+        {
+          "final": "6c446a2d6f88e7c2506dcc97d08ad6e960476dce81195e4f4fe7e897fe7f98c1",
+          "frames": "39d3c5376ea2c89f18f79237af8102ed2580bd01bcc7104dafbed8ec3f30f201",
+          "input": "6f698f1316353f0c730c25b01bd7a5433c6a591f8064042a627123cdde49820b",
+          "selector": 0,
+          "tape": 4
+        },
+        {
+          "final": "b528e3135863422832e1f0537aaa995ac8f5bad5323d2d79e1f286cf106aa27e",
+          "frames": "5f9a6dec5785867ab969cadad4dd3e76795e6d083a41cf23154383865c78a5dd",
+          "input": "20f307bc285a061b1e0c734a903e762f3d48b06db1518b5a0e49f3bf9c582931",
+          "selector": 0,
+          "tape": 5
+        },
+        {
+          "final": "199c3add60dfbaf2ccba77f0953a03368ba70fb8b19695f65e6caa06c2ff1d78",
+          "frames": "45f7b28afe2afac77f96e7b4ad460bef7f7e3d240b254596eda723099b9ccb65",
+          "input": "824a90752dd27b4bb73915181d6a7db31fbd405d379d93d27294053e8cf0ffc6",
+          "selector": 0,
+          "tape": 6
+        },
+        {
+          "final": "6972e843bfb7e8ac74cf6d9e0dbb14a89368bc530a0c1816753d0ae22aee7d70",
+          "frames": "d01cb88757a8927186d97e3b352ed2c68eb43df1113d902e01e3bb333b1a4a59",
+          "input": "c778ba4306bbf4ac3ea7eaa997638036352e2fc77699f0390af8641fb2b5d41d",
+          "selector": 0,
+          "tape": 7
+        },
+        {
+          "final": "3f253776f1789ad3eabf330625cdc0266fde6c936fb55330c55dda1e038254ac",
+          "frames": "e5b42684eea3ab3565681fccd8c8fc4670aedf00fe69db8291a1841a2a616419",
+          "input": "35150768e3bd7c0eb34c6a25289ede355a27264bbdf879090b005349f0950cd1",
+          "selector": 0,
+          "tape": 8
+        },
+        {
+          "final": "057940ad76373a6dad7d41bc4cdfe60a4c57af6a955358c4edd2d056433c2c1d",
+          "frames": "a26badeeab57e5e0eab11b91de6999e6e6be01e87a994f5917e7ce8ab81ae076",
+          "input": "09022294531fb0f166f7b0b825fbb53b2baa7e3276b754bba8084d8b6520ad26",
+          "selector": 0,
+          "tape": 9
+        },
+        {
+          "final": "41445290fbaa95d5ca7a7fd116608ca12a7e1fc072d1fb034cdb8f68535d09e6",
+          "frames": "54f476a33445bb25b703437b62aff5d2ddb03043a23f987eae4b7010dfbb7e30",
+          "input": "fe4a0cf4c4cdda644f91ff47d49337d3984f14355cea42bdaf7847d44de90b62",
+          "selector": 0,
+          "tape": 10
+        },
+        {
+          "final": "cfe58c962fb8080fcf2549b7fbe3583730c6bb3ca66287c1b0b7aa53cc3de1e3",
+          "frames": "b45b1d900b21d027897fe0d45003bfc0b3b9b9892acdd9f8e75eb5eae877f370",
+          "input": "45212f7ffb4cddd4b0849f29246c872a272b7d6f294a3594295436aa88725677",
+          "selector": 0,
+          "tape": 11
+        },
+        {
+          "final": "0744af89cc3a986859c7face60eba070646d5370db8686e1e17f00bd8c0727dd",
+          "frames": "344b11b4d5700ace2a754a789c2567cecf81a8650290cf7790955f571120e5a3",
+          "input": "9f0ffce78fb4f3511841b70c74a5d965ff4b36d46fc73abb09b0c46ed058aec1",
+          "selector": 0,
+          "tape": 12
+        },
+        {
+          "final": "5834fcde9a2249ccfd1d3c5ee0911d88e97d86c402597cd7a25920d7501c5a00",
+          "frames": "10346f647ab8173e7455b8f2d29c27bfd5906da73d01dc2cfc32d0aad58967d1",
+          "input": "516c4a4a8af7fcff5ecbff8de76f6e35a3c65dc37371ac9d54390a95bf9a8ec0",
+          "selector": 0,
+          "tape": 13
+        },
+        {
+          "final": "f50a0961639ddf0f4dc187953cb528a9a4ad390613ccfa5940e1ecb6cf2a27db",
+          "frames": "da28cbebe57438d080bc5352de7c4142bb3936f59f0609a078082784cd9b7458",
+          "input": "6e67cb0f509c5a0a4ac5641f5a940d691b7247792f3eb93e4e39d95239fc290f",
+          "selector": 0,
+          "tape": 14
+        },
+        {
+          "final": "db9bc459b698caf7170462ef584293a87c2c05be9f4fba8a3001c42ade80d282",
+          "frames": "a91d4b1f622aaed1cc7d85dfdecdfcfb8cec37636b9faa6d4be34665e453d372",
+          "input": "20fa6356c8e1867c109e0f4fc7b928888f9d4e9d9ce9e9b1217783aaf37b1ea7",
+          "selector": 0,
+          "tape": 15
+        }
+      ]
+    },
+    {
+      "controls": [
+        {
+          "action": "approaching",
+          "actor": 5684,
+          "kind": "relation",
+          "light": "moonlight",
+          "setting": "deep space",
+          "world": 612
+        },
+        {
+          "action": "approaching",
+          "actor": 5684,
+          "kind": "relation",
+          "light": "moonlight",
+          "setting": "deep space",
+          "world": 612
+        },
+        {
+          "action": "approaching",
+          "actor": 5684,
+          "kind": "relation",
+          "light": "moonlight",
+          "setting": "deep space",
+          "world": 612
+        },
+        {
+          "action": "approaching",
+          "actor": 5684,
+          "kind": "relation",
+          "light": "moonlight",
+          "setting": "deep space",
+          "world": 612
+        },
+        {
+          "action": "approaching",
+          "actor": 5684,
+          "kind": "relation",
+          "light": "moonlight",
+          "setting": "deep space",
+          "world": 612
+        },
+        {
+          "action": "approaching",
+          "actor": 5684,
+          "kind": "relation",
+          "light": "moonlight",
+          "setting": "deep space",
+          "world": 612
+        },
+        {
+          "action": "approaching",
+          "actor": 5684,
+          "kind": "relation",
+          "light": "moonlight",
+          "setting": "deep space",
+          "world": 612
+        },
+        {
+          "action": "approaching",
+          "actor": 5684,
+          "kind": "relation",
+          "light": "moonlight",
+          "setting": "deep space",
+          "world": 612
+        },
+        {
+          "action": "approaching",
+          "actor": 5684,
+          "kind": "relation",
+          "light": "moonlight",
+          "setting": "deep space",
+          "world": 612
+        },
+        {
+          "action": "approaching",
+          "actor": 5684,
+          "kind": "relation",
+          "light": "moonlight",
+          "setting": "deep space",
+          "world": 612
+        },
+        {
+          "action": "approaching",
+          "actor": 5684,
+          "kind": "relation",
+          "light": "moonlight",
+          "setting": "deep space",
+          "world": 613
+        },
+        {
+          "action": "approaching",
+          "actor": 5684,
+          "kind": "relation",
+          "light": "moonlight",
+          "setting": "deep space",
+          "world": 613
+        },
+        {
+          "action": "approaching",
+          "actor": 5684,
+          "kind": "relation",
+          "light": "moonlight",
+          "setting": "deep space",
+          "world": 613
+        },
+        {
+          "action": "approaching",
+          "actor": 5684,
+          "kind": "relation",
+          "light": "moonlight",
+          "setting": "deep space",
+          "world": 613
+        },
+        {
+          "action": "approaching",
+          "actor": 5684,
+          "kind": "relation",
+          "light": "moonlight",
+          "setting": "deep space",
+          "world": 613
+        },
+        {
+          "action": "approaching",
+          "actor": 5684,
+          "kind": "relation",
+          "light": "moonlight",
+          "setting": "deep space",
+          "world": 613
+        }
+      ],
+      "frames": 288,
+      "prompt": "a spaceship approaching a planet",
+      "samples": [
+        {
+          "final": "7a508ec2eb66ff78e095a0dc4098cad4d4692625ec8372d6c8a4fc1a1396d873",
+          "frames": "0365c735e9c9b778d9823b0fde515204869883af3fbf41b69632149d6de4bce7",
+          "input": "30a259e3949af1998210db6a39a87fe6890eed33099982c353e27c0a09be6433",
+          "selector": 0,
+          "tape": 0
+        },
+        {
+          "final": "aea5b2fa05df3692d6918d05415ff63d1b9b15c6fe4bd5d85d17b15fe4d9f12d",
+          "frames": "8eb962e7f1365d27066d1b3853d0ea8c454f15385f2771b43df5433357cee01a",
+          "input": "25c0e2a50fd9b5506a3e6b77396ba1f7e65b439e5b56ccd3dc3f6894b7bdbdde",
+          "selector": 1,
+          "tape": 1
+        },
+        {
+          "final": "e254b158946b4f93da77f7cb9618a9ac04616346b0ed7dfb9aad0bd3f38e050d",
+          "frames": "e8bc1837de71a4ea1c6a18fbe46ba8a86014a65bc5d34a401cb4f68c1bf419ce",
+          "input": "8dd6115fe7614328cc62c5a516e5967eb21515b6b549a5d3231c698e1149606e",
+          "selector": 2,
+          "tape": 2
+        },
+        {
+          "final": "ef374d881c4430a3288288094fd6bfeb0864d958a7052e02bb7543d738eeb8a8",
+          "frames": "37e7ea420f1a158e9269b3d4a8b4df3eaebaebd04e357ca11128366aa5c3aa8f",
+          "input": "8b4a8f5623efdc1623833155478f70fc9a9d77480a2af5d6818bfad75d5aac01",
+          "selector": 3,
+          "tape": 3
+        },
+        {
+          "final": "ff9737ccbc744da4d7e3fd7eaeba7c2a3d0ec86c80e4dfc247af970b2369c92a",
+          "frames": "b57591087671385a95ea6c233f379f617b2edcb1fa0b0e1678d69a8a305c1de6",
+          "input": "550b733a366774dc1cfa2b6433fba1be4c555c846ff5b831d48ee02bacad4961",
+          "selector": 4,
+          "tape": 4
+        },
+        {
+          "final": "13913f44e8aa47ba07f52738a1ca57a39b3bc7876b9ae3dc9c4a507825b0dc92",
+          "frames": "5e8a58918836d8ac66f35f19c0fb3b7823a07180bc83029f4c66fc0af2b1b26f",
+          "input": "1ba50988218da5c94fd9f60433bc3e4f9bd91f67e8ad01af350bf0e05736b309",
+          "selector": 5,
+          "tape": 5
+        },
+        {
+          "final": "65c2d063f999190396c47a399073ef37e5f4b9d27960da71cf1fbcd85da1fad7",
+          "frames": "2780bd396769dca7e982911a97a517bff554f27f6adb1aa27eb8e8d0dea8386a",
+          "input": "bdb3f42eba61c2b386def704d6d66a6e84cd77ae989156f931132b4c7522f747",
+          "selector": 6,
+          "tape": 6
+        },
+        {
+          "final": "d516eee88f64028cb669e6eb75e4ce1b6b2fb9873b95600b1cbd614dc0647d86",
+          "frames": "8e91f4548b614be8b6a0ff582534c79029ba06ef06568dc13322b72091cede60",
+          "input": "2f2b27ebe42bbf4423eb8ccdea137b20f4a2298998b1a69b29f67d6ba28a0abb",
+          "selector": 7,
+          "tape": 7
+        },
+        {
+          "final": "c50dab1fb7095982fedaa2a5c9453acdec932fc20fe86c1dcba62c5453d8d3b8",
+          "frames": "a4b5243baee6e0a09eb53ddb4aa21ed2b54b7bc487008657ec33af7296ba856a",
+          "input": "9b536681b8a38771bb1b9254656bdb97ed98eb4a47c2134809a3471f9c403aab",
+          "selector": 8,
+          "tape": 8
+        },
+        {
+          "final": "7ed16a3e29fee557dd520b449d9e163336c9bffeca58439b85c386d619c4e7c2",
+          "frames": "1783f551711faaaa0b722c40b32957a46ecb26960982502c85dd5ce3cdfd3609",
+          "input": "f046ff77cfa8c66a919b8ef3e08d8f53ac3d4a6127e236d99d0feae545f54a1b",
+          "selector": 9,
+          "tape": 9
+        },
+        {
+          "final": "bba52cb386ac8c728819d1b18caea997663ea1cc3437f221b0d639f9a830c2a7",
+          "frames": "379ebbdfcef9fc95c15bb6007f2221455ae7501c2a1e999c41e8af3c7158940e",
+          "input": "5f3fa1cffea4c92ef892cd7d8a51d6156d04291d209f47e7b9950c0d35f50af3",
+          "selector": 10,
+          "tape": 10
+        },
+        {
+          "final": "6923e6c5d12e45002577303779cec6b87d99c91fff56f27f9301463371b3face",
+          "frames": "a029d76272698c373ae83cba684580485eee33f7c9bedbaf7dc114460bda15d8",
+          "input": "4e5a5ea15457416c4bb3114b0615469dd65268f4f3450463e9cd1411765247ad",
+          "selector": 11,
+          "tape": 11
+        },
+        {
+          "final": "40ce65645e0b5f202ee681863c65ef9b6c4e9dfc83874e86af2eaddb5a729d08",
+          "frames": "d4d8f55727462c20a67b6678130abf1fb6df6f6aa6ed4962419dd65027e32535",
+          "input": "120cdeca8f84e6bd5b522d9d1adc8142db57f4fbf68175b5986608effa1f27de",
+          "selector": 12,
+          "tape": 12
+        },
+        {
+          "final": "d2c06435142873116bea574927dd699bc9bf3e5c4da7d3397e99df718524e080",
+          "frames": "e6d3b64360dcfe20d4f5c49f1e619ec52ed8ccde1e912bf4af9b6b76ec3a24a0",
+          "input": "fce144277bfc71d557da4ba2f4d68bb5ef45bfbce6faf0b1319bf2d9781c593f",
+          "selector": 13,
+          "tape": 13
+        },
+        {
+          "final": "5d03e15191eb739afee103ed38734a085f0800c00fafe1c818286a91bf584a46",
+          "frames": "de916a898a9111ec432621212cf6f500dc0071b9f231cd81c55bca56c69d73a1",
+          "input": "282a1d598375f2355ab0f8999f67a52e01352e068798af39c504142d7b8a7685",
+          "selector": 14,
+          "tape": 14
+        },
+        {
+          "final": "f85ca4ed0c6140507bfa50f8a76a4c33d166538cea3f7dcd7b84563dd267def0",
+          "frames": "27ab14d60c31fbe2d432df40d1ef2ae5ff3f65027852a902f6232088e4269007",
+          "input": "ab9ce63d5c3ffbe250364ef16f15dd296e2d75b95b139d5e659875a1556f3ee9",
+          "selector": 15,
+          "tape": 15
+        },
+        {
+          "final": "7a508ec2eb66ff78e095a0dc4098cad4d4692625ec8372d6c8a4fc1a1396d873",
+          "frames": "0365c735e9c9b778d9823b0fde515204869883af3fbf41b69632149d6de4bce7",
+          "input": "30a259e3949af1998210db6a39a87fe6890eed33099982c353e27c0a09be6433",
+          "selector": 0,
+          "tape": 0
+        },
+        {
+          "final": "aea5b2fa05df3692d6918d05415ff63d1b9b15c6fe4bd5d85d17b15fe4d9f12d",
+          "frames": "8eb962e7f1365d27066d1b3853d0ea8c454f15385f2771b43df5433357cee01a",
+          "input": "6a71a8eddb5639217f86c5c1bcb6489b3c692a7920b6ac5a36a4b4ab678e88c6",
+          "selector": 0,
+          "tape": 1
+        },
+        {
+          "final": "e254b158946b4f93da77f7cb9618a9ac04616346b0ed7dfb9aad0bd3f38e050d",
+          "frames": "e8bc1837de71a4ea1c6a18fbe46ba8a86014a65bc5d34a401cb4f68c1bf419ce",
+          "input": "e947448261dc39cdeba90cfd8be9efb4fe4ee5f670bd64ffb39d841064e04f46",
+          "selector": 0,
+          "tape": 2
+        },
+        {
+          "final": "ef374d881c4430a3288288094fd6bfeb0864d958a7052e02bb7543d738eeb8a8",
+          "frames": "37e7ea420f1a158e9269b3d4a8b4df3eaebaebd04e357ca11128366aa5c3aa8f",
+          "input": "f9d4d06e3d8d82714aa071f2cdc871ad8fed9a6211b16275ab9b37873f8a5a4a",
+          "selector": 0,
+          "tape": 3
+        },
+        {
+          "final": "ff9737ccbc744da4d7e3fd7eaeba7c2a3d0ec86c80e4dfc247af970b2369c92a",
+          "frames": "b57591087671385a95ea6c233f379f617b2edcb1fa0b0e1678d69a8a305c1de6",
+          "input": "bc80e7e0f80b680219ef4c1156165bbda5bbc75f21431f7ef63ca23f5ae869ef",
+          "selector": 0,
+          "tape": 4
+        },
+        {
+          "final": "13913f44e8aa47ba07f52738a1ca57a39b3bc7876b9ae3dc9c4a507825b0dc92",
+          "frames": "5e8a58918836d8ac66f35f19c0fb3b7823a07180bc83029f4c66fc0af2b1b26f",
+          "input": "93dc4448f91128af31e28fc45cd105df282c0a5d384ce86518c81c42a5ec54b1",
+          "selector": 0,
+          "tape": 5
+        },
+        {
+          "final": "65c2d063f999190396c47a399073ef37e5f4b9d27960da71cf1fbcd85da1fad7",
+          "frames": "2780bd396769dca7e982911a97a517bff554f27f6adb1aa27eb8e8d0dea8386a",
+          "input": "74645cb1f4ca59fdfd12e17910998142958d79652564fcda9833bb81a674a12d",
+          "selector": 0,
+          "tape": 6
+        },
+        {
+          "final": "d516eee88f64028cb669e6eb75e4ce1b6b2fb9873b95600b1cbd614dc0647d86",
+          "frames": "8e91f4548b614be8b6a0ff582534c79029ba06ef06568dc13322b72091cede60",
+          "input": "abd3fa62df4d4404e9f1d40f558cad74674471e68475e1cffa347a748be9df9a",
+          "selector": 0,
+          "tape": 7
+        },
+        {
+          "final": "c50dab1fb7095982fedaa2a5c9453acdec932fc20fe86c1dcba62c5453d8d3b8",
+          "frames": "a4b5243baee6e0a09eb53ddb4aa21ed2b54b7bc487008657ec33af7296ba856a",
+          "input": "b7d665c820879558c015822bb140128b4521b6df57de10c0b825cc079a1b992a",
+          "selector": 0,
+          "tape": 8
+        },
+        {
+          "final": "7ed16a3e29fee557dd520b449d9e163336c9bffeca58439b85c386d619c4e7c2",
+          "frames": "1783f551711faaaa0b722c40b32957a46ecb26960982502c85dd5ce3cdfd3609",
+          "input": "65342772467fe13f1d197b5997ca39d610a1c06383abf469f4e8726735c73df0",
+          "selector": 0,
+          "tape": 9
+        },
+        {
+          "final": "908224fda383af4a97628543601ee1cf68ce733785739d4d38828d1afacfa689",
+          "frames": "52e879207025a7e0c8b9781c31104f18598a2d12408aaf393a3cb9ec4f6a83f7",
+          "input": "18d9f015beba8cc597c8f4088f5ac4b3a19ec455ac7e2dae04dceb8c4d769ad0",
+          "selector": 0,
+          "tape": 10
+        },
+        {
+          "final": "4b1ca97b0909b90cebbe6e428b955c2226e03750b9487a6d12874f2aa3f6858d",
+          "frames": "c20ea2c2f0ca672db6d7ee4926773ae0e46564185e1210a67ae7f774cbd167bf",
+          "input": "9bec85bfd629c228e5f70a243d5ba25f9a559302217095d2cd80753ae82a4c9c",
+          "selector": 0,
+          "tape": 11
+        },
+        {
+          "final": "f61acebf37b58ecc6629c3560d3af5d7a67fbeac13e77632546976bb6e948d34",
+          "frames": "ed0bae21e3c77eb60d37374c93e9ef6a5623380e1d1b2f6f86227000a9ac28f4",
+          "input": "c3536209fa24351db85eebed9042f6e0e1931b18e42ad68526ea7b0f46aab145",
+          "selector": 0,
+          "tape": 12
+        },
+        {
+          "final": "f0dc60e693f1b23d9c04b015490ef1f0af76d2dacf07960162957d0b3375a0b9",
+          "frames": "44b2c03b0c104c08b143de72d3a2eebbecc06f2e8f83dcd05365f3f14324557f",
+          "input": "7900aa753ccbdaa3315cad769df61343a1566364735c3ac476b850c64f5535da",
+          "selector": 0,
+          "tape": 13
+        },
+        {
+          "final": "674e3a8fd8d429040388c8ddc76e32bdd67aba85506a9a604f529132611c6e90",
+          "frames": "faf76739536596aceff8f2546eddf6101f670eb0bd626261b0f9fe60a34418ce",
+          "input": "99fe1e01de3e5e79074190ea3184f0c528bce47527b84805330aa2c8d511a1fe",
+          "selector": 0,
+          "tape": 14
+        },
+        {
+          "final": "fe99a97529c808182be22e1b31910bc9b7c3f1cbb1af084769247f2bd8ef8ab2",
+          "frames": "712d0e82442b370c61acca2af3b30ce1bfea5af6e29246d76fb53207eee87d55",
+          "input": "d63dd7248aa849ea9deb47599c310cf3fa5c64a1581cb14404e9a62cb19f7aba",
+          "selector": 0,
+          "tape": 15
+        }
+      ]
+    }
+  ],
+  "files": {
+    "Latent.json": "da1b4938ca26a0aa9b1da74debac2ec5fb809b1054e895ff89d210d87d4821f6",
+    "Latent.ttf": "b347a351f4ad4616a0d6502da4ee6d4b0a485513f82213985bbbae23c6bf70e5",
+    "actors.u16": "42774b3148dd1162f28ad805c6cca3b04ae3a3e3637592f128214300463e9b8b",
+    "decoder.u8": "2f9c163e1748f68f93e44e344c95d7cdf4a0c6142aa3a4f990a896f2519419c2",
+    "fusion.u16": "f3360be936f081865b3aceeabaf5ec789659a2e7f7d2effa3fcd1b2ed142efb3",
+    "independent.u16": "e97c488ef196c69600420eb73d543dd73194fc899a30f46cce080742614d494d",
+    "prior.json": "a0d80914943c2e34bcddf8e6ce059817ae420d0cdf81088244336cfad34aa915",
+    "route.u16": "bf05920de1c9aca5fb4ceafb56378d5c68b944531b755c2de69769122f1c32fc",
+    "training.npz": "18cc4ee188a171c36104c591bbab447970511775c081d11f563cc89d82146ed5",
+    "transition.u16": "2852358ec8fc2eac51a3cffd442bed519daf9a57ebb4bd253af3cc9fda936f6f",
+    "worlds.u16": "1b171508c6206422c11652dfb8933659acf25825261aec40e15f1e056f282178"
+  },
+  "finalMedianHBms": 14.755,
+  "finalP95HBms": 18.831,
+  "fontBytes": 40956120,
+  "frames": 1728,
+  "harfbuzz": "15.0.0",
+  "mismatchedPixels": 0,
+  "plan": "6ae0058a6f3fce4e941402089262ff18a3dc8288af2f03db7783aa9e76547919"
+}

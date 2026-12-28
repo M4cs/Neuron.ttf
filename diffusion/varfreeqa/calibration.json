@@ -1,0 +1,297 @@
+[
+  {
+    "text": "I want a lime green toad steering a shiny car in the city.",
+    "subjects": [
+      "toad",
+      "car"
+    ],
+    "verb": "driving",
+    "place": "city",
+    "other": [
+      "green toad",
+      "shiny paint"
+    ],
+    "type": "active",
+    "negative": false
+  },
+  {
+    "text": "Bunny on a motorbike with the mountain range behind her",
+    "subjects": [
+      "rabbit",
+      "motorcycle"
+    ],
+    "verb": "riding",
+    "place": "mountains",
+    "other": [
+      "motorbike",
+      "mountains behind"
+    ],
+    "type": "control",
+    "negative": false
+  },
+  {
+    "text": "Robot. Fishing. Canal. Sunset.",
+    "subjects": [
+      "robot"
+    ],
+    "verb": "fishing",
+    "place": "canal",
+    "other": [
+      "sunset"
+    ],
+    "type": "control",
+    "negative": false
+  },
+  {
+    "text": "red panda eating a bowl of noodles",
+    "subjects": [
+      "red panda",
+      "steaming bowl"
+    ],
+    "verb": "eating",
+    "place": null,
+    "other": [
+      "bowl",
+      "noodles"
+    ],
+    "type": "control",
+    "negative": false
+  },
+  {
+    "text": "An owl in flight above a rainy harbor",
+    "subjects": [
+      "owl"
+    ],
+    "verb": "flying",
+    "place": "rainy harbor",
+    "other": [
+      "rain",
+      "above harbor"
+    ],
+    "type": "control",
+    "negative": false
+  },
+  {
+    "text": "Wizard pouring coffee into a plain cup.",
+    "subjects": [
+      "wizard",
+      "coffee"
+    ],
+    "verb": "pouring",
+    "place": null,
+    "other": [
+      "cup",
+      "liquid enters cup"
+    ],
+    "type": "control",
+    "negative": false
+  },
+  {
+    "text": "show me a kitten reading a very big book",
+    "subjects": [
+      "cat",
+      "open book"
+    ],
+    "verb": "reading",
+    "place": null,
+    "other": [
+      "oversized book"
+    ],
+    "type": "control",
+    "negative": false
+  },
+  {
+    "text": "fox playing a guitar, tall sea cliffs",
+    "subjects": [
+      "fox",
+      "guitar"
+    ],
+    "verb": "playing guitar",
+    "place": "sea cliffs",
+    "other": [],
+    "type": "control",
+    "negative": false
+  },
+  {
+    "text": "Draw a cat playing a piano.",
+    "subjects": [
+      "cat",
+      "piano"
+    ],
+    "verb": "playing keys",
+    "place": null,
+    "other": [],
+    "type": "control",
+    "negative": false
+  },
+  {
+    "text": "a robot holding a crystal",
+    "subjects": [
+      "robot",
+      "crystal"
+    ],
+    "verb": "holding",
+    "place": null,
+    "other": [],
+    "type": "control",
+    "negative": false
+  },
+  {
+    "text": "The wizard paints a portrait of a frog.",
+    "subjects": [
+      "wizard",
+      "frog"
+    ],
+    "verb": "painting",
+    "place": null,
+    "other": [
+      "frog belongs inside portrait"
+    ],
+    "type": "control",
+    "negative": false
+  },
+  {
+    "text": "a sunflower to the left of a red mailbox",
+    "subjects": [
+      "sunflower",
+      "postbox"
+    ],
+    "verb": "left of",
+    "place": null,
+    "other": [
+      "red mailbox"
+    ],
+    "type": "relation",
+    "negative": false
+  },
+  {
+    "text": "the puppy is chasing a duck",
+    "subjects": [
+      "dog",
+      "duck"
+    ],
+    "verb": "chasing",
+    "place": null,
+    "other": [],
+    "type": "relation",
+    "negative": false
+  },
+  {
+    "text": "just a blue kitchen mug",
+    "subjects": [
+      "mug"
+    ],
+    "verb": null,
+    "place": null,
+    "other": [
+      "blue"
+    ],
+    "type": "single",
+    "negative": false
+  },
+  {
+    "text": "What would a jellyfish look like here?",
+    "subjects": [
+      "jellyfish"
+    ],
+    "verb": null,
+    "place": null,
+    "other": [],
+    "type": "single",
+    "negative": false
+  },
+  {
+    "text": "A toad dirving a car",
+    "subjects": [
+      "toad",
+      "car"
+    ],
+    "verb": "driving",
+    "place": null,
+    "other": [],
+    "type": "typo",
+    "negative": false
+  },
+  {
+    "text": "A piano is played by a robot on a pier.",
+    "subjects": [
+      "robot",
+      "piano"
+    ],
+    "verb": "playing keys",
+    "place": "harbor",
+    "other": [
+      "pier"
+    ],
+    "type": "passive",
+    "negative": false
+  },
+  {
+    "text": "Wombat on a skateboard in the desert",
+    "subjects": [
+      "wombat",
+      "skateboard"
+    ],
+    "verb": "riding",
+    "place": "desert",
+    "other": [],
+    "type": "outside",
+    "negative": false
+  },
+  {
+    "text": "Give me a clean underwater coral reef scene",
+    "subjects": [],
+    "verb": null,
+    "place": "underwater reef",
+    "other": [
+      "coral"
+    ],
+    "type": "place only",
+    "negative": false
+  },
+  {
+    "text": "  ",
+    "subjects": [],
+    "verb": null,
+    "place": null,
+    "other": [],
+    "type": "negative empty",
+    "negative": true
+  },
+  {
+    "text": "Try again please.",
+    "subjects": [],
+    "verb": null,
+    "place": null,
+    "other": [],
+    "type": "negative language",
+    "negative": true
+  },
+  {
+    "text": "wqzqpw 111",
+    "subjects": [],
+    "verb": null,
+    "place": null,
+    "other": [],
+    "type": "negative noise",
+    "negative": true
+  },
+  {
+    "text": "What time is it?",
+    "subjects": [],
+    "verb": null,
+    "place": null,
+    "other": [],
+    "type": "negative unrelated",
+    "negative": true
+  },
+  {
+    "text": "just the concept of permission",
+    "subjects": [],
+    "verb": null,
+    "place": null,
+    "other": [],
+    "type": "negative abstract",
+    "negative": true
+  }
+]

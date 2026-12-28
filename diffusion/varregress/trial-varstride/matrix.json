@@ -1,0 +1,80 @@
+{
+  "all": {
+    "n": 72,
+    "ultra_actor": 72,
+    "ultra_pose": 72,
+    "ultra_prop": 72,
+    "ultra_place": 72,
+    "ultra_all": 72,
+    "vartone_actor": 72,
+    "vartone_pose": 48,
+    "vartone_prop": 48,
+    "vartone_place": 36,
+    "vartone_all": 24
+  },
+  "bicycle": {
+    "n": 24,
+    "ultra_actor": 24,
+    "ultra_pose": 24,
+    "ultra_prop": 24,
+    "ultra_place": 24,
+    "ultra_all": 24,
+    "vartone_actor": 24,
+    "vartone_pose": 24,
+    "vartone_prop": 24,
+    "vartone_place": 12,
+    "vartone_all": 12
+  },
+  "car": {
+    "n": 24,
+    "ultra_actor": 24,
+    "ultra_pose": 24,
+    "ultra_prop": 24,
+    "ultra_place": 24,
+    "ultra_all": 24,
+    "vartone_actor": 24,
+    "vartone_pose": 12,
+    "vartone_prop": 12,
+    "vartone_place": 12,
+    "vartone_all": 6
+  },
+  "motorcycle": {
+    "n": 24,
+    "ultra_actor": 24,
+    "ultra_pose": 24,
+    "ultra_prop": 24,
+    "ultra_place": 24,
+    "ultra_all": 24,
+    "vartone_actor": 24,
+    "vartone_pose": 12,
+    "vartone_prop": 12,
+    "vartone_place": 12,
+    "vartone_all": 6
+  },
+  "city": {
+    "n": 36,
+    "ultra_actor": 36,
+    "ultra_pose": 36,
+    "ultra_prop": 36,
+    "ultra_place": 36,
+    "ultra_all": 36,
+    "vartone_actor": 36,
+    "vartone_pose": 24,
+    "vartone_prop": 24,
+    "vartone_place": 36,
+    "vartone_all": 24
+  },
+  "rainbow valley": {
+    "n": 36,
+    "ultra_actor": 36,
+    "ultra_pose": 36,
+    "ultra_prop": 36,
+    "ultra_place": 36,
+    "ultra_all": 36,
+    "vartone_actor": 36,
+    "vartone_pose": 24,
+    "vartone_prop": 24,
+    "vartone_place": 0,
+    "vartone_all": 0
+  }
+}

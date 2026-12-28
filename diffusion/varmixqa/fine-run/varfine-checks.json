@@ -1,0 +1,32 @@
+{
+  "conditions": "de32b48e44020e0760a56ac2252ebf7ff1e5daf6718d6cd08523e5bf5170434c",
+  "count": 464,
+  "files": {
+    "Latent.json": "e5dba084380ccaff5704a23d2577d29144e7dff1d087265c98bb0fd953bb9a4c",
+    "Latent.ttf": "5d8dc5e88837630a8706c867283f8b1439ce14000ea86be31871731783e07349",
+    "Selector.json": "6bd88bd6ae6bba1ec418664fd11c2066d4621bd8dfc4a23d94f85a83bba75362",
+    "Selector.ttf": "4ab2b113db3fc330fe5ea15ea38460103d423f40e61b292fd67dd6e76930ca74",
+    "actors.u16": "b4a2bd8d273fb1f951bbcbabe174ee09179fdcf2ffd1da1a50cbf94fd4b4411f",
+    "controlsPlan": "9b5f1b3a18659622200c3c1787885d6c658cffc825401d628a6066294d6e062c",
+    "decoder.u8": "7f062d7cc658a6f17c486166c87b8e62edf8e2d0035052f5c9402ef1251e48a3",
+    "fusion.u16": "6b49027fd96b768e0dd3c41aa781f5d1d9691d1fcda7c8dc50c2c11324d23363",
+    "independent.u16": "642d2bb60008b635d0aea6df76758828badb70ccbfc66103a91cc65058e3a04c",
+    "prior.json": "7b78c926585a98d0f7a698e0d5880f3e64e810a5c1370cda53578cdf9ab97eda",
+    "route.u16": "0f7ed0e11627512b68d3c0bc567978fad5578667a8a44ad299fed3ca10d893df",
+    "training.npz": "c06c6eccd42934c4ac2c28ac1db9823ef1443899601d8f4f68a01a08d82abae3",
+    "transition.u16": "24403fd41332dfa1592ae9c55d936f8d2952ce77682828beac264780b61575cf",
+    "worlds.u16": "c41f4576f77c7fc10e51751e7f4bd26e89fa184acd796af5e0489e6eefd378e7"
+  },
+  "fontBytes": 76418300,
+  "independentFile": true,
+  "nativeParity": 464,
+  "panel": "1d1c2a7416d8a596826b9f2db552baccaa3e3c0651feced02ef3361e05248ace",
+  "pixels": "f5ec5cfe674a4b1ba0668652a267894a9d441de33e79bc22b5aa6d821abb5f3a",
+  "selectorChecks": 464,
+  "steps": 8,
+  "tape": "5c271736112f5a0192c18d1cd9f7e5e9b66b14a4cdd4da9637b255b4609a2321",
+  "versions": {
+    "harfbuzz": "15.0.0",
+    "uharfbuzz": "0.57.0"
+  }
+}

@@ -1,0 +1,472 @@
+{
+  "batch": 24576,
+  "channels": 2,
+  "checkpoint": "8701198498e238b511f207a04e3110013b2da262f6a325ab5de0741892b934fd",
+  "corpus": "55b2def0886e6891d253113dbd0f97403880a158cbe361268d0543e75d6fec2f",
+  "detail": [
+    [
+      "riding",
+      0,
+      "ridge"
+    ],
+    [
+      "riding",
+      1,
+      "ridge"
+    ],
+    [
+      "riding",
+      2,
+      "ridge"
+    ],
+    [
+      "riding",
+      3,
+      "ridge"
+    ],
+    [
+      "riding",
+      4,
+      "ridge"
+    ],
+    [
+      "riding",
+      5,
+      "ridge"
+    ],
+    [
+      "riding",
+      0,
+      "relay"
+    ],
+    [
+      "riding",
+      1,
+      "relay"
+    ],
+    [
+      "riding",
+      2,
+      "relay"
+    ],
+    [
+      "riding",
+      3,
+      "relay"
+    ],
+    [
+      "riding",
+      4,
+      "relay"
+    ],
+    [
+      "riding",
+      5,
+      "relay"
+    ],
+    [
+      "riding",
+      0,
+      "starling"
+    ],
+    [
+      "riding",
+      1,
+      "starling"
+    ],
+    [
+      "riding",
+      2,
+      "starling"
+    ],
+    [
+      "riding",
+      3,
+      "starling"
+    ],
+    [
+      "riding",
+      4,
+      "starling"
+    ],
+    [
+      "riding",
+      5,
+      "starling"
+    ],
+    [
+      "driving",
+      0,
+      "ridge"
+    ],
+    [
+      "driving",
+      1,
+      "ridge"
+    ],
+    [
+      "driving",
+      2,
+      "ridge"
+    ],
+    [
+      "driving",
+      3,
+      "ridge"
+    ],
+    [
+      "driving",
+      4,
+      "ridge"
+    ],
+    [
+      "driving",
+      5,
+      "ridge"
+    ],
+    [
+      "driving",
+      0,
+      "relay"
+    ],
+    [
+      "driving",
+      1,
+      "relay"
+    ],
+    [
+      "driving",
+      2,
+      "relay"
+    ],
+    [
+      "driving",
+      3,
+      "relay"
+    ],
+    [
+      "driving",
+      4,
+      "relay"
+    ],
+    [
+      "driving",
+      5,
+      "relay"
+    ],
+    [
+      "driving",
+      0,
+      "starling"
+    ],
+    [
+      "driving",
+      1,
+      "starling"
+    ],
+    [
+      "driving",
+      2,
+      "starling"
+    ],
+    [
+      "driving",
+      3,
+      "starling"
+    ],
+    [
+      "driving",
+      4,
+      "starling"
+    ],
+    [
+      "driving",
+      5,
+      "starling"
+    ]
+  ],
+  "faces": [
+    [
+      45,
+      17
+    ],
+    [
+      41,
+      20
+    ],
+    [
+      50,
+      16
+    ],
+    [
+      43,
+      18
+    ],
+    [
+      48,
+      18
+    ],
+    [
+      42,
+      16
+    ],
+    [
+      44,
+      17
+    ],
+    [
+      40,
+      20
+    ],
+    [
+      49,
+      16
+    ],
+    [
+      42,
+      18
+    ],
+    [
+      47,
+      18
+    ],
+    [
+      41,
+      16
+    ],
+    [
+      47,
+      18
+    ],
+    [
+      43,
+      21
+    ],
+    [
+      52,
+      17
+    ],
+    [
+      45,
+      19
+    ],
+    [
+      50,
+      19
+    ],
+    [
+      44,
+      17
+    ],
+    [
+      51,
+      18
+    ],
+    [
+      46,
+      20
+    ],
+    [
+      55,
+      16
+    ],
+    [
+      49,
+      17
+    ],
+    [
+      52,
+      19
+    ],
+    [
+      47,
+      18
+    ],
+    [
+      51,
+      18
+    ],
+    [
+      46,
+      20
+    ],
+    [
+      55,
+      16
+    ],
+    [
+      49,
+      17
+    ],
+    [
+      52,
+      19
+    ],
+    [
+      47,
+      18
+    ],
+    [
+      51,
+      18
+    ],
+    [
+      46,
+      20
+    ],
+    [
+      55,
+      16
+    ],
+    [
+      49,
+      17
+    ],
+    [
+      52,
+      19
+    ],
+    [
+      47,
+      18
+    ]
+  ],
+  "history": [
+    {
+      "ce": 2.813091993331909,
+      "ink": 0.06308058649301529,
+      "step": 1
+    },
+    {
+      "ce": 0.051395002752542496,
+      "ink": 0.9639168381690979,
+      "step": 1000
+    },
+    {
+      "ce": 0.011256051249802113,
+      "ink": 0.993114173412323,
+      "step": 2000
+    },
+    {
+      "ce": 0.002906057983636856,
+      "ink": 0.9983722567558289,
+      "step": 3000
+    },
+    {
+      "ce": 0.0008323646034114063,
+      "ink": 0.99976646900177,
+      "step": 4000
+    },
+    {
+      "ce": 0.00034824429894797504,
+      "ink": 0.9999574422836304,
+      "step": 5000
+    },
+    {
+      "ce": 0.0002592231903690845,
+      "ink": 0.9999787211418152,
+      "step": 6000
+    },
+    {
+      "ce": 0.00019641131802927703,
+      "ink": 1.0,
+      "step": 6500
+    }
+  ],
+  "keys": [
+    "action",
+    "gesture",
+    "design",
+    "color"
+  ],
+  "keysHash": "6a9d5018bebf5eba6cffa252f1f1add1e5cb31d1aa7d980b7e64e17ff61434ef",
+  "n": 17,
+  "params": 1874752,
+  "rowCount": 216,
+  "seconds": 41.07800000000134,
+  "seed": 432109,
+  "split": "train",
+  "steps": 6500,
+  "structures": [
+    [
+      "riding",
+      0
+    ],
+    [
+      "riding",
+      1
+    ],
+    [
+      "riding",
+      2
+    ],
+    [
+      "riding",
+      3
+    ],
+    [
+      "riding",
+      4
+    ],
+    [
+      "riding",
+      5
+    ],
+    [
+      "driving",
+      0
+    ],
+    [
+      "driving",
+      1
+    ],
+    [
+      "driving",
+      2
+    ],
+    [
+      "driving",
+      3
+    ],
+    [
+      "driving",
+      4
+    ],
+    [
+      "driving",
+      5
+    ]
+  ],
+  "trainingOnly": {
+    "fitInk": 0.999991572565938,
+    "fitMask": 1.0,
+    "unique": 216
+  },
+  "vocab": {
+    "action": [
+      "riding",
+      "driving"
+    ],
+    "color": [
+      "blue",
+      "red",
+      "golden",
+      "purple",
+      "green",
+      "silver"
+    ],
+    "design": [
+      "ridge",
+      "relay",
+      "starling"
+    ],
+    "gesture": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  }
+}

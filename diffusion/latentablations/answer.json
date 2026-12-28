@@ -1,0 +1,53 @@
+{
+  "blind": [
+    {
+      "methods": [
+        "independent",
+        "mode",
+        "full",
+        "weakFull"
+      ],
+      "prompt": "a purple winged fox",
+      "seed": 0
+    },
+    {
+      "methods": [
+        "weakFull",
+        "full",
+        "independent",
+        "mode"
+      ],
+      "prompt": "a robot reading beside a pine forest lake at dawn",
+      "seed": 1
+    },
+    {
+      "methods": [
+        "mode",
+        "independent",
+        "weakFull",
+        "full"
+      ],
+      "prompt": "a fox playing guitar in a quiet harbor at sunset",
+      "seed": 2
+    },
+    {
+      "methods": [
+        "full",
+        "weakFull",
+        "mode",
+        "independent"
+      ],
+      "prompt": "a toad flying over a city canal in the moonlight",
+      "seed": 3
+    }
+  ],
+  "blindImage": "85c029c224f4b5694a710ecfa7cc2607ba8695279ab467e05bda4c727a5e0731",
+  "chrome": "159.0.8154.113",
+  "scripts": false,
+  "steps": [
+    "cpu8",
+    "cpu32"
+  ],
+  "stepsImage": "42bd57262f19222195d6f1d1a296e24742cd91648b9d2ab389b2cd0ed5f59e09",
+  "validatedPixelCenters": 147456
+}

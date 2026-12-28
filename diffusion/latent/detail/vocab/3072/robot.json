@@ -1,0 +1,27 @@
+{
+  "book": "a19387f2be20ffbd3ab9efb6728b8f6cdc20bedd98c225b833c30a1b44c35a38",
+  "codes": 512,
+  "examples": 0,
+  "faces": 213445,
+  "ids": "a8912aab6fa409ba1522201f55113abd8873500ccb832bc3f58d8fe31fcddb22",
+  "ledger": "29d27691c6a111415d5b742ec054e0deab91b3a01d0795da8e95c21cacda4353",
+  "objective": [
+    465870578,
+    445703707,
+    439398443,
+    437201389,
+    436156905,
+    435656045,
+    435494596,
+    435471884,
+    435444879,
+    435416049,
+    435416049
+  ],
+  "scenes": 2640,
+  "seed": 6011,
+  "steps": 10,
+  "target": "c32cf6fb100e04546148a2cdec478aec67776bf97c167d1f2b627de583ad771f",
+  "torch": "2.4.0+cu124",
+  "training": 4055040
+}

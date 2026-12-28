@@ -1,0 +1,1931 @@
+{
+  "input": "2b5fe25e7a99d8f2a72d5e9c292209c31313a6b5a62c1d890a39646361b0e8c4",
+  "groups": [
+    {
+      "actor": "robot",
+      "design": "riveter",
+      "family": "robot/riveter",
+      "action": "fishing",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "riveter",
+      "family": "robot/riveter",
+      "action": "fishing",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "riveter",
+      "family": "robot/riveter",
+      "action": "fishing",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "riveter",
+      "family": "robot/riveter",
+      "action": "fishing",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "riveter",
+      "family": "robot/riveter",
+      "action": "flying",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "riveter",
+      "family": "robot/riveter",
+      "action": "flying",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "riveter",
+      "family": "robot/riveter",
+      "action": "flying",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "riveter",
+      "family": "robot/riveter",
+      "action": "flying",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "riveter",
+      "family": "robot/riveter",
+      "action": "reading",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "riveter",
+      "family": "robot/riveter",
+      "action": "reading",
+      "setting": "pine lake",
+      "split": "test_combo"
+    },
+    {
+      "actor": "robot",
+      "design": "riveter",
+      "family": "robot/riveter",
+      "action": "reading",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "riveter",
+      "family": "robot/riveter",
+      "action": "reading",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "riveter",
+      "family": "robot/riveter",
+      "action": "playing guitar",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "riveter",
+      "family": "robot/riveter",
+      "action": "playing guitar",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "riveter",
+      "family": "robot/riveter",
+      "action": "playing guitar",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "riveter",
+      "family": "robot/riveter",
+      "action": "playing guitar",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "lantern",
+      "family": "robot/lantern",
+      "action": "fishing",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "lantern",
+      "family": "robot/lantern",
+      "action": "fishing",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "lantern",
+      "family": "robot/lantern",
+      "action": "fishing",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "lantern",
+      "family": "robot/lantern",
+      "action": "fishing",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "lantern",
+      "family": "robot/lantern",
+      "action": "flying",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "lantern",
+      "family": "robot/lantern",
+      "action": "flying",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "lantern",
+      "family": "robot/lantern",
+      "action": "flying",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "lantern",
+      "family": "robot/lantern",
+      "action": "flying",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "lantern",
+      "family": "robot/lantern",
+      "action": "reading",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "lantern",
+      "family": "robot/lantern",
+      "action": "reading",
+      "setting": "pine lake",
+      "split": "test_combo"
+    },
+    {
+      "actor": "robot",
+      "design": "lantern",
+      "family": "robot/lantern",
+      "action": "reading",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "lantern",
+      "family": "robot/lantern",
+      "action": "reading",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "lantern",
+      "family": "robot/lantern",
+      "action": "playing guitar",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "lantern",
+      "family": "robot/lantern",
+      "action": "playing guitar",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "lantern",
+      "family": "robot/lantern",
+      "action": "playing guitar",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "lantern",
+      "family": "robot/lantern",
+      "action": "playing guitar",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "spindle",
+      "family": "robot/spindle",
+      "action": "fishing",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "spindle",
+      "family": "robot/spindle",
+      "action": "fishing",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "spindle",
+      "family": "robot/spindle",
+      "action": "fishing",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "spindle",
+      "family": "robot/spindle",
+      "action": "fishing",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "spindle",
+      "family": "robot/spindle",
+      "action": "flying",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "spindle",
+      "family": "robot/spindle",
+      "action": "flying",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "spindle",
+      "family": "robot/spindle",
+      "action": "flying",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "spindle",
+      "family": "robot/spindle",
+      "action": "flying",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "spindle",
+      "family": "robot/spindle",
+      "action": "reading",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "spindle",
+      "family": "robot/spindle",
+      "action": "reading",
+      "setting": "pine lake",
+      "split": "test_combo"
+    },
+    {
+      "actor": "robot",
+      "design": "spindle",
+      "family": "robot/spindle",
+      "action": "reading",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "spindle",
+      "family": "robot/spindle",
+      "action": "reading",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "spindle",
+      "family": "robot/spindle",
+      "action": "playing guitar",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "spindle",
+      "family": "robot/spindle",
+      "action": "playing guitar",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "spindle",
+      "family": "robot/spindle",
+      "action": "playing guitar",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "spindle",
+      "family": "robot/spindle",
+      "action": "playing guitar",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "courier",
+      "family": "robot/courier",
+      "action": "fishing",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "courier",
+      "family": "robot/courier",
+      "action": "fishing",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "courier",
+      "family": "robot/courier",
+      "action": "fishing",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "courier",
+      "family": "robot/courier",
+      "action": "fishing",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "courier",
+      "family": "robot/courier",
+      "action": "flying",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "courier",
+      "family": "robot/courier",
+      "action": "flying",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "courier",
+      "family": "robot/courier",
+      "action": "flying",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "courier",
+      "family": "robot/courier",
+      "action": "flying",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "courier",
+      "family": "robot/courier",
+      "action": "reading",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "courier",
+      "family": "robot/courier",
+      "action": "reading",
+      "setting": "pine lake",
+      "split": "test_combo"
+    },
+    {
+      "actor": "robot",
+      "design": "courier",
+      "family": "robot/courier",
+      "action": "reading",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "courier",
+      "family": "robot/courier",
+      "action": "reading",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "courier",
+      "family": "robot/courier",
+      "action": "playing guitar",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "courier",
+      "family": "robot/courier",
+      "action": "playing guitar",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "courier",
+      "family": "robot/courier",
+      "action": "playing guitar",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "courier",
+      "family": "robot/courier",
+      "action": "playing guitar",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "actor": "robot",
+      "design": "astrolabe",
+      "family": "robot/astrolabe",
+      "action": "fishing",
+      "setting": "cherry pond",
+      "split": "test_design"
+    },
+    {
+      "actor": "robot",
+      "design": "astrolabe",
+      "family": "robot/astrolabe",
+      "action": "fishing",
+      "setting": "pine lake",
+      "split": "test_design"
+    },
+    {
+      "actor": "robot",
+      "design": "astrolabe",
+      "family": "robot/astrolabe",
+      "action": "fishing",
+      "setting": "harbor",
+      "split": "test_design"
+    },
+    {
+      "actor": "robot",
+      "design": "astrolabe",
+      "family": "robot/astrolabe",
+      "action": "fishing",
+      "setting": "canal",
+      "split": "test_design"
+    },
+    {
+      "actor": "robot",
+      "design": "astrolabe",
+      "family": "robot/astrolabe",
+      "action": "flying",
+      "setting": "cherry pond",
+      "split": "test_design"
+    },
+    {
+      "actor": "robot",
+      "design": "astrolabe",
+      "family": "robot/astrolabe",
+      "action": "flying",
+      "setting": "pine lake",
+      "split": "test_design"
+    },
+    {
+      "actor": "robot",
+      "design": "astrolabe",
+      "family": "robot/astrolabe",
+      "action": "flying",
+      "setting": "harbor",
+      "split": "test_design"
+    },
+    {
+      "actor": "robot",
+      "design": "astrolabe",
+      "family": "robot/astrolabe",
+      "action": "flying",
+      "setting": "canal",
+      "split": "test_design"
+    },
+    {
+      "actor": "robot",
+      "design": "astrolabe",
+      "family": "robot/astrolabe",
+      "action": "reading",
+      "setting": "cherry pond",
+      "split": "test_design"
+    },
+    {
+      "actor": "robot",
+      "design": "astrolabe",
+      "family": "robot/astrolabe",
+      "action": "reading",
+      "setting": "pine lake",
+      "split": "test_both"
+    },
+    {
+      "actor": "robot",
+      "design": "astrolabe",
+      "family": "robot/astrolabe",
+      "action": "reading",
+      "setting": "harbor",
+      "split": "test_design"
+    },
+    {
+      "actor": "robot",
+      "design": "astrolabe",
+      "family": "robot/astrolabe",
+      "action": "reading",
+      "setting": "canal",
+      "split": "test_design"
+    },
+    {
+      "actor": "robot",
+      "design": "astrolabe",
+      "family": "robot/astrolabe",
+      "action": "playing guitar",
+      "setting": "cherry pond",
+      "split": "test_design"
+    },
+    {
+      "actor": "robot",
+      "design": "astrolabe",
+      "family": "robot/astrolabe",
+      "action": "playing guitar",
+      "setting": "pine lake",
+      "split": "test_design"
+    },
+    {
+      "actor": "robot",
+      "design": "astrolabe",
+      "family": "robot/astrolabe",
+      "action": "playing guitar",
+      "setting": "harbor",
+      "split": "test_design"
+    },
+    {
+      "actor": "robot",
+      "design": "astrolabe",
+      "family": "robot/astrolabe",
+      "action": "playing guitar",
+      "setting": "canal",
+      "split": "test_design"
+    },
+    {
+      "actor": "fox",
+      "design": "ember",
+      "family": "fox/ember",
+      "action": "fishing",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "ember",
+      "family": "fox/ember",
+      "action": "fishing",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "ember",
+      "family": "fox/ember",
+      "action": "fishing",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "ember",
+      "family": "fox/ember",
+      "action": "fishing",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "ember",
+      "family": "fox/ember",
+      "action": "flying",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "ember",
+      "family": "fox/ember",
+      "action": "flying",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "ember",
+      "family": "fox/ember",
+      "action": "flying",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "ember",
+      "family": "fox/ember",
+      "action": "flying",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "ember",
+      "family": "fox/ember",
+      "action": "reading",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "ember",
+      "family": "fox/ember",
+      "action": "reading",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "ember",
+      "family": "fox/ember",
+      "action": "reading",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "ember",
+      "family": "fox/ember",
+      "action": "reading",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "ember",
+      "family": "fox/ember",
+      "action": "playing guitar",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "ember",
+      "family": "fox/ember",
+      "action": "playing guitar",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "ember",
+      "family": "fox/ember",
+      "action": "playing guitar",
+      "setting": "harbor",
+      "split": "test_combo"
+    },
+    {
+      "actor": "fox",
+      "design": "ember",
+      "family": "fox/ember",
+      "action": "playing guitar",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "fennec",
+      "family": "fox/fennec",
+      "action": "fishing",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "fennec",
+      "family": "fox/fennec",
+      "action": "fishing",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "fennec",
+      "family": "fox/fennec",
+      "action": "fishing",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "fennec",
+      "family": "fox/fennec",
+      "action": "fishing",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "fennec",
+      "family": "fox/fennec",
+      "action": "flying",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "fennec",
+      "family": "fox/fennec",
+      "action": "flying",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "fennec",
+      "family": "fox/fennec",
+      "action": "flying",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "fennec",
+      "family": "fox/fennec",
+      "action": "flying",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "fennec",
+      "family": "fox/fennec",
+      "action": "reading",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "fennec",
+      "family": "fox/fennec",
+      "action": "reading",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "fennec",
+      "family": "fox/fennec",
+      "action": "reading",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "fennec",
+      "family": "fox/fennec",
+      "action": "reading",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "fennec",
+      "family": "fox/fennec",
+      "action": "playing guitar",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "fennec",
+      "family": "fox/fennec",
+      "action": "playing guitar",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "fennec",
+      "family": "fox/fennec",
+      "action": "playing guitar",
+      "setting": "harbor",
+      "split": "test_combo"
+    },
+    {
+      "actor": "fox",
+      "design": "fennec",
+      "family": "fox/fennec",
+      "action": "playing guitar",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "silver",
+      "family": "fox/silver",
+      "action": "fishing",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "silver",
+      "family": "fox/silver",
+      "action": "fishing",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "silver",
+      "family": "fox/silver",
+      "action": "fishing",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "silver",
+      "family": "fox/silver",
+      "action": "fishing",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "silver",
+      "family": "fox/silver",
+      "action": "flying",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "silver",
+      "family": "fox/silver",
+      "action": "flying",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "silver",
+      "family": "fox/silver",
+      "action": "flying",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "silver",
+      "family": "fox/silver",
+      "action": "flying",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "silver",
+      "family": "fox/silver",
+      "action": "reading",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "silver",
+      "family": "fox/silver",
+      "action": "reading",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "silver",
+      "family": "fox/silver",
+      "action": "reading",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "silver",
+      "family": "fox/silver",
+      "action": "reading",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "silver",
+      "family": "fox/silver",
+      "action": "playing guitar",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "silver",
+      "family": "fox/silver",
+      "action": "playing guitar",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "silver",
+      "family": "fox/silver",
+      "action": "playing guitar",
+      "setting": "harbor",
+      "split": "test_combo"
+    },
+    {
+      "actor": "fox",
+      "design": "silver",
+      "family": "fox/silver",
+      "action": "playing guitar",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "bristle",
+      "family": "fox/bristle",
+      "action": "fishing",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "bristle",
+      "family": "fox/bristle",
+      "action": "fishing",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "bristle",
+      "family": "fox/bristle",
+      "action": "fishing",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "bristle",
+      "family": "fox/bristle",
+      "action": "fishing",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "bristle",
+      "family": "fox/bristle",
+      "action": "flying",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "bristle",
+      "family": "fox/bristle",
+      "action": "flying",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "bristle",
+      "family": "fox/bristle",
+      "action": "flying",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "bristle",
+      "family": "fox/bristle",
+      "action": "flying",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "bristle",
+      "family": "fox/bristle",
+      "action": "reading",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "bristle",
+      "family": "fox/bristle",
+      "action": "reading",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "bristle",
+      "family": "fox/bristle",
+      "action": "reading",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "bristle",
+      "family": "fox/bristle",
+      "action": "reading",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "bristle",
+      "family": "fox/bristle",
+      "action": "playing guitar",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "bristle",
+      "family": "fox/bristle",
+      "action": "playing guitar",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "bristle",
+      "family": "fox/bristle",
+      "action": "playing guitar",
+      "setting": "harbor",
+      "split": "test_combo"
+    },
+    {
+      "actor": "fox",
+      "design": "bristle",
+      "family": "fox/bristle",
+      "action": "playing guitar",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "actor": "fox",
+      "design": "arctic",
+      "family": "fox/arctic",
+      "action": "fishing",
+      "setting": "cherry pond",
+      "split": "test_design"
+    },
+    {
+      "actor": "fox",
+      "design": "arctic",
+      "family": "fox/arctic",
+      "action": "fishing",
+      "setting": "pine lake",
+      "split": "test_design"
+    },
+    {
+      "actor": "fox",
+      "design": "arctic",
+      "family": "fox/arctic",
+      "action": "fishing",
+      "setting": "harbor",
+      "split": "test_design"
+    },
+    {
+      "actor": "fox",
+      "design": "arctic",
+      "family": "fox/arctic",
+      "action": "fishing",
+      "setting": "canal",
+      "split": "test_design"
+    },
+    {
+      "actor": "fox",
+      "design": "arctic",
+      "family": "fox/arctic",
+      "action": "flying",
+      "setting": "cherry pond",
+      "split": "test_design"
+    },
+    {
+      "actor": "fox",
+      "design": "arctic",
+      "family": "fox/arctic",
+      "action": "flying",
+      "setting": "pine lake",
+      "split": "test_design"
+    },
+    {
+      "actor": "fox",
+      "design": "arctic",
+      "family": "fox/arctic",
+      "action": "flying",
+      "setting": "harbor",
+      "split": "test_design"
+    },
+    {
+      "actor": "fox",
+      "design": "arctic",
+      "family": "fox/arctic",
+      "action": "flying",
+      "setting": "canal",
+      "split": "test_design"
+    },
+    {
+      "actor": "fox",
+      "design": "arctic",
+      "family": "fox/arctic",
+      "action": "reading",
+      "setting": "cherry pond",
+      "split": "test_design"
+    },
+    {
+      "actor": "fox",
+      "design": "arctic",
+      "family": "fox/arctic",
+      "action": "reading",
+      "setting": "pine lake",
+      "split": "test_design"
+    },
+    {
+      "actor": "fox",
+      "design": "arctic",
+      "family": "fox/arctic",
+      "action": "reading",
+      "setting": "harbor",
+      "split": "test_design"
+    },
+    {
+      "actor": "fox",
+      "design": "arctic",
+      "family": "fox/arctic",
+      "action": "reading",
+      "setting": "canal",
+      "split": "test_design"
+    },
+    {
+      "actor": "fox",
+      "design": "arctic",
+      "family": "fox/arctic",
+      "action": "playing guitar",
+      "setting": "cherry pond",
+      "split": "test_design"
+    },
+    {
+      "actor": "fox",
+      "design": "arctic",
+      "family": "fox/arctic",
+      "action": "playing guitar",
+      "setting": "pine lake",
+      "split": "test_design"
+    },
+    {
+      "actor": "fox",
+      "design": "arctic",
+      "family": "fox/arctic",
+      "action": "playing guitar",
+      "setting": "harbor",
+      "split": "test_both"
+    },
+    {
+      "actor": "fox",
+      "design": "arctic",
+      "family": "fox/arctic",
+      "action": "playing guitar",
+      "setting": "canal",
+      "split": "test_design"
+    },
+    {
+      "actor": "toad",
+      "design": "reed",
+      "family": "toad/reed",
+      "action": "fishing",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "reed",
+      "family": "toad/reed",
+      "action": "fishing",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "reed",
+      "family": "toad/reed",
+      "action": "fishing",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "reed",
+      "family": "toad/reed",
+      "action": "fishing",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "reed",
+      "family": "toad/reed",
+      "action": "flying",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "reed",
+      "family": "toad/reed",
+      "action": "flying",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "reed",
+      "family": "toad/reed",
+      "action": "flying",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "reed",
+      "family": "toad/reed",
+      "action": "flying",
+      "setting": "canal",
+      "split": "test_combo"
+    },
+    {
+      "actor": "toad",
+      "design": "reed",
+      "family": "toad/reed",
+      "action": "reading",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "reed",
+      "family": "toad/reed",
+      "action": "reading",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "reed",
+      "family": "toad/reed",
+      "action": "reading",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "reed",
+      "family": "toad/reed",
+      "action": "reading",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "reed",
+      "family": "toad/reed",
+      "action": "playing guitar",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "reed",
+      "family": "toad/reed",
+      "action": "playing guitar",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "reed",
+      "family": "toad/reed",
+      "action": "playing guitar",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "reed",
+      "family": "toad/reed",
+      "action": "playing guitar",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "pebble",
+      "family": "toad/pebble",
+      "action": "fishing",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "pebble",
+      "family": "toad/pebble",
+      "action": "fishing",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "pebble",
+      "family": "toad/pebble",
+      "action": "fishing",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "pebble",
+      "family": "toad/pebble",
+      "action": "fishing",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "pebble",
+      "family": "toad/pebble",
+      "action": "flying",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "pebble",
+      "family": "toad/pebble",
+      "action": "flying",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "pebble",
+      "family": "toad/pebble",
+      "action": "flying",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "pebble",
+      "family": "toad/pebble",
+      "action": "flying",
+      "setting": "canal",
+      "split": "test_combo"
+    },
+    {
+      "actor": "toad",
+      "design": "pebble",
+      "family": "toad/pebble",
+      "action": "reading",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "pebble",
+      "family": "toad/pebble",
+      "action": "reading",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "pebble",
+      "family": "toad/pebble",
+      "action": "reading",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "pebble",
+      "family": "toad/pebble",
+      "action": "reading",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "pebble",
+      "family": "toad/pebble",
+      "action": "playing guitar",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "pebble",
+      "family": "toad/pebble",
+      "action": "playing guitar",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "pebble",
+      "family": "toad/pebble",
+      "action": "playing guitar",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "pebble",
+      "family": "toad/pebble",
+      "action": "playing guitar",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "bull",
+      "family": "toad/bull",
+      "action": "fishing",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "bull",
+      "family": "toad/bull",
+      "action": "fishing",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "bull",
+      "family": "toad/bull",
+      "action": "fishing",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "bull",
+      "family": "toad/bull",
+      "action": "fishing",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "bull",
+      "family": "toad/bull",
+      "action": "flying",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "bull",
+      "family": "toad/bull",
+      "action": "flying",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "bull",
+      "family": "toad/bull",
+      "action": "flying",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "bull",
+      "family": "toad/bull",
+      "action": "flying",
+      "setting": "canal",
+      "split": "test_combo"
+    },
+    {
+      "actor": "toad",
+      "design": "bull",
+      "family": "toad/bull",
+      "action": "reading",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "bull",
+      "family": "toad/bull",
+      "action": "reading",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "bull",
+      "family": "toad/bull",
+      "action": "reading",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "bull",
+      "family": "toad/bull",
+      "action": "reading",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "bull",
+      "family": "toad/bull",
+      "action": "playing guitar",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "bull",
+      "family": "toad/bull",
+      "action": "playing guitar",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "bull",
+      "family": "toad/bull",
+      "action": "playing guitar",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "bull",
+      "family": "toad/bull",
+      "action": "playing guitar",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "tree",
+      "family": "toad/tree",
+      "action": "fishing",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "tree",
+      "family": "toad/tree",
+      "action": "fishing",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "tree",
+      "family": "toad/tree",
+      "action": "fishing",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "tree",
+      "family": "toad/tree",
+      "action": "fishing",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "tree",
+      "family": "toad/tree",
+      "action": "flying",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "tree",
+      "family": "toad/tree",
+      "action": "flying",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "tree",
+      "family": "toad/tree",
+      "action": "flying",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "tree",
+      "family": "toad/tree",
+      "action": "flying",
+      "setting": "canal",
+      "split": "test_combo"
+    },
+    {
+      "actor": "toad",
+      "design": "tree",
+      "family": "toad/tree",
+      "action": "reading",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "tree",
+      "family": "toad/tree",
+      "action": "reading",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "tree",
+      "family": "toad/tree",
+      "action": "reading",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "tree",
+      "family": "toad/tree",
+      "action": "reading",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "tree",
+      "family": "toad/tree",
+      "action": "playing guitar",
+      "setting": "cherry pond",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "tree",
+      "family": "toad/tree",
+      "action": "playing guitar",
+      "setting": "pine lake",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "tree",
+      "family": "toad/tree",
+      "action": "playing guitar",
+      "setting": "harbor",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "tree",
+      "family": "toad/tree",
+      "action": "playing guitar",
+      "setting": "canal",
+      "split": "train"
+    },
+    {
+      "actor": "toad",
+      "design": "horned",
+      "family": "toad/horned",
+      "action": "fishing",
+      "setting": "cherry pond",
+      "split": "test_design"
+    },
+    {
+      "actor": "toad",
+      "design": "horned",
+      "family": "toad/horned",
+      "action": "fishing",
+      "setting": "pine lake",
+      "split": "test_design"
+    },
+    {
+      "actor": "toad",
+      "design": "horned",
+      "family": "toad/horned",
+      "action": "fishing",
+      "setting": "harbor",
+      "split": "test_design"
+    },
+    {
+      "actor": "toad",
+      "design": "horned",
+      "family": "toad/horned",
+      "action": "fishing",
+      "setting": "canal",
+      "split": "test_design"
+    },
+    {
+      "actor": "toad",
+      "design": "horned",
+      "family": "toad/horned",
+      "action": "flying",
+      "setting": "cherry pond",
+      "split": "test_design"
+    },
+    {
+      "actor": "toad",
+      "design": "horned",
+      "family": "toad/horned",
+      "action": "flying",
+      "setting": "pine lake",
+      "split": "test_design"
+    },
+    {
+      "actor": "toad",
+      "design": "horned",
+      "family": "toad/horned",
+      "action": "flying",
+      "setting": "harbor",
+      "split": "test_design"
+    },
+    {
+      "actor": "toad",
+      "design": "horned",
+      "family": "toad/horned",
+      "action": "flying",
+      "setting": "canal",
+      "split": "test_both"
+    },
+    {
+      "actor": "toad",
+      "design": "horned",
+      "family": "toad/horned",
+      "action": "reading",
+      "setting": "cherry pond",
+      "split": "test_design"
+    },
+    {
+      "actor": "toad",
+      "design": "horned",
+      "family": "toad/horned",
+      "action": "reading",
+      "setting": "pine lake",
+      "split": "test_design"
+    },
+    {
+      "actor": "toad",
+      "design": "horned",
+      "family": "toad/horned",
+      "action": "reading",
+      "setting": "harbor",
+      "split": "test_design"
+    },
+    {
+      "actor": "toad",
+      "design": "horned",
+      "family": "toad/horned",
+      "action": "reading",
+      "setting": "canal",
+      "split": "test_design"
+    },
+    {
+      "actor": "toad",
+      "design": "horned",
+      "family": "toad/horned",
+      "action": "playing guitar",
+      "setting": "cherry pond",
+      "split": "test_design"
+    },
+    {
+      "actor": "toad",
+      "design": "horned",
+      "family": "toad/horned",
+      "action": "playing guitar",
+      "setting": "pine lake",
+      "split": "test_design"
+    },
+    {
+      "actor": "toad",
+      "design": "horned",
+      "family": "toad/horned",
+      "action": "playing guitar",
+      "setting": "harbor",
+      "split": "test_design"
+    },
+    {
+      "actor": "toad",
+      "design": "horned",
+      "family": "toad/horned",
+      "action": "playing guitar",
+      "setting": "canal",
+      "split": "test_design"
+    }
+  ],
+  "counts": {
+    "train": 8640,
+    "test_design": 2160,
+    "test_combo": 576,
+    "test_both": 144
+  }
+}

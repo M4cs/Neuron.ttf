@@ -1,0 +1,140 @@
+{
+  "selection": "af4190796950a98bfd9c9b85d3583d4a271ca31f6154f889d695647f3d09893c",
+  "hashes": {
+    "idx.u8": "409094940ac0c8f7130a1d86480a0e3b9b8eb15810c598de55affcd3fb803c89",
+    "parts.u8": "d49f88cf733bed7c9a4d5e3c94cd6391c449c64b27d05f041d2b8ae01774e94e",
+    "masks.u8": "0e36531e33aee4ba9846f8102c103dbe41b7bb5766f4b3e6ba0d4a53d611e488",
+    "rows.jsonl": "6b5dfb76757fe7877500051d2d85b7df40474e7ea36206996c5407e93b883a2a",
+    "palette.json": "a53a1da1e1aea9e4a2f7dfd4f6cbdbaf08cda6fce0f3c840bb0d5e569cc1b051"
+  },
+  "rawRedraws": 168,
+  "canonical": 672,
+  "bodyRelativeMotion": {
+    "eating": {
+      "uniqueWristStates": 8,
+      "meanPairwiseTravel": 3.30956
+    },
+    "pouring": {
+      "uniqueWristStates": 8,
+      "meanPairwiseTravel": 2.34379
+    },
+    "holding": {
+      "uniqueWristStates": 8,
+      "meanPairwiseTravel": 3.04193
+    },
+    "painting": {
+      "uniqueWristStates": 8,
+      "meanPairwiseTravel": 3.90286
+    }
+  },
+  "connectedParts": {
+    "mouth-lift": {
+      "n": 168,
+      "connected": 168,
+      "interrupted": 168
+    },
+    "lift-rim": {
+      "n": 168,
+      "connected": 168,
+      "interrupted": 168
+    },
+    "spout-cupLip": {
+      "n": 168,
+      "connected": 168,
+      "interrupted": 168
+    },
+    "gemTip-gemCenter": {
+      "n": 168,
+      "connected": 168,
+      "interrupted": 168
+    },
+    "brushTip-nearGrip": {
+      "n": 168,
+      "connected": 168,
+      "interrupted": 168
+    }
+  },
+  "painting": {
+    "red panda / train": {
+      "wizard": 56,
+      "landscape": 56
+    },
+    "red panda / calibration": {
+      "landscape": 8,
+      "wizard": 8
+    },
+    "red panda / test_design": {
+      "wizard": 32,
+      "landscape": 32
+    },
+    "robot / test_action": {
+      "wizard": 64,
+      "landscape": 64
+    },
+    "robot / test_both": {
+      "wizard": 32,
+      "landscape": 32
+    },
+    "fox / train": {
+      "wizard": 56,
+      "landscape": 56
+    },
+    "fox / calibration": {
+      "landscape": 8,
+      "wizard": 8
+    },
+    "fox / test_design": {
+      "wizard": 32,
+      "landscape": 32
+    },
+    "toad / test_action": {
+      "wizard": 64,
+      "landscape": 64
+    },
+    "toad / test_both": {
+      "wizard": 32,
+      "landscape": 32
+    },
+    "wizard / train": {
+      "wizard": 56,
+      "landscape": 56
+    },
+    "wizard / calibration": {
+      "landscape": 8,
+      "wizard": 8
+    },
+    "wizard / test_design": {
+      "wizard": 32,
+      "landscape": 32
+    },
+    "cat / train": {
+      "wizard": 56,
+      "landscape": 56
+    },
+    "cat / calibration": {
+      "landscape": 8,
+      "wizard": 8
+    },
+    "cat / test_design": {
+      "wizard": 32,
+      "landscape": 32
+    },
+    "rabbit / train": {
+      "wizard": 56,
+      "landscape": 56
+    },
+    "rabbit / calibration": {
+      "landscape": 8,
+      "wizard": 8
+    },
+    "rabbit / test_design": {
+      "wizard": 32,
+      "landscape": 32
+    }
+  },
+  "counterpartPairs": {
+    "n": 560,
+    "min": 2201,
+    "max": 2205
+  }
+}

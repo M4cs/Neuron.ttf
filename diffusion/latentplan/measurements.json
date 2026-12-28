@@ -1,0 +1,751 @@
+{
+  "diversity": {
+    "captions": [
+      "a blue robot fishing beneath a cherry blossom tree at sunset",
+      "a purple fox flying beside a pine forest lake in the moonlight",
+      "a blue robot reading beside a pine forest lake at dawn",
+      "a blue fox playing guitar in a quiet harbor at sunset",
+      "a blue toad flying beside a city canal in the moonlight",
+      "a blue toad fishing beside a pine forest lake on a sunny day",
+      "a blue fox reading beneath a cherry blossom tree on a sunny day",
+      "a blue robot flying in a quiet harbor at dawn",
+      "a blue toad playing guitar beneath a cherry blossom tree on a sunny day",
+      "a blue fox fishing beside a city canal at dawn",
+      "a blue robot playing guitar beside a pine forest lake in the moonlight",
+      "a blue toad reading in a quiet harbor on a sunny day"
+    ],
+    "localSeed": 0,
+    "models": {
+      "A": {
+        "byPrompt": [
+          {
+            "actorBanks": 6,
+            "mode8": 0.3736111111111111,
+            "pixel": 0.484009693287037,
+            "shifts": 6,
+            "silhouette": 0.4374193513763357,
+            "unique": 10,
+            "worlds": 3
+          },
+          {
+            "actorBanks": 8,
+            "mode8": 0.2659722222222222,
+            "pixel": 0.36588179976851853,
+            "shifts": 5,
+            "silhouette": 0.34849800896328786,
+            "unique": 10,
+            "worlds": 3
+          },
+          {
+            "actorBanks": 6,
+            "mode8": 0.28726851851851853,
+            "pixel": 0.35069082754629627,
+            "shifts": 6,
+            "silhouette": 0.34510680728756826,
+            "unique": 10,
+            "worlds": 3
+          },
+          {
+            "actorBanks": 8,
+            "mode8": 0.3085648148148148,
+            "pixel": 0.47673972800925923,
+            "shifts": 7,
+            "silhouette": 0.43925614522295975,
+            "unique": 10,
+            "worlds": 3
+          },
+          {
+            "actorBanks": 5,
+            "mode8": 0.2914351851851852,
+            "pixel": 0.373216869212963,
+            "shifts": 4,
+            "silhouette": 0.3644002095111739,
+            "unique": 9,
+            "worlds": 3
+          },
+          {
+            "actorBanks": 5,
+            "mode8": 0.3002314814814815,
+            "pixel": 0.410033275462963,
+            "shifts": 5,
+            "silhouette": 0.4710694001919081,
+            "unique": 10,
+            "worlds": 2
+          },
+          {
+            "actorBanks": 6,
+            "mode8": 0.45578703703703705,
+            "pixel": 0.5249204282407407,
+            "shifts": 5,
+            "silhouette": 0.478340707698955,
+            "unique": 10,
+            "worlds": 3
+          },
+          {
+            "actorBanks": 5,
+            "mode8": 0.3189814814814815,
+            "pixel": 0.4350043402777778,
+            "shifts": 7,
+            "silhouette": 0.32655856753654255,
+            "unique": 9,
+            "worlds": 3
+          },
+          {
+            "actorBanks": 6,
+            "mode8": 0.4689814814814815,
+            "pixel": 0.48808232060185186,
+            "shifts": 5,
+            "silhouette": 0.4922181244289978,
+            "unique": 9,
+            "worlds": 2
+          },
+          {
+            "actorBanks": 8,
+            "mode8": 0.2916666666666667,
+            "pixel": 0.4368561921296296,
+            "shifts": 7,
+            "silhouette": 0.4265763489183356,
+            "unique": 10,
+            "worlds": 3
+          },
+          {
+            "actorBanks": 6,
+            "mode8": 0.22870370370370371,
+            "pixel": 0.34519675925925924,
+            "shifts": 5,
+            "silhouette": 0.4420239492947583,
+            "unique": 10,
+            "worlds": 3
+          },
+          {
+            "actorBanks": 6,
+            "mode8": 0.35208333333333336,
+            "pixel": 0.4333912037037037,
+            "shifts": 5,
+            "silhouette": 0.32238605519386254,
+            "unique": 10,
+            "worlds": 3
+          }
+        ],
+        "mean": {
+          "actorBanks": 6.25,
+          "mode8": 0.32860725308641975,
+          "pixel": 0.427001953125,
+          "shifts": 5.583333333333333,
+          "silhouette": 0.4078211396353905,
+          "unique": 9.75,
+          "worlds": 2.8333333333333335
+        }
+      },
+      "F": {
+        "byPrompt": [
+          {
+            "actorBanks": 4,
+            "mode8": 0.04421296296296296,
+            "pixel": 0.09481336805555556,
+            "shifts": 1,
+            "silhouette": 0.1801970122835448,
+            "unique": 4,
+            "worlds": 1
+          },
+          {
+            "actorBanks": 5,
+            "mode8": 0.0712962962962963,
+            "pixel": 0.13142722800925927,
+            "shifts": 1,
+            "silhouette": 0.15322504600537712,
+            "unique": 5,
+            "worlds": 1
+          },
+          {
+            "actorBanks": 5,
+            "mode8": 0.041435185185185186,
+            "pixel": 0.05914713541666667,
+            "shifts": 1,
+            "silhouette": 0.08509032332777655,
+            "unique": 5,
+            "worlds": 1
+          },
+          {
+            "actorBanks": 5,
+            "mode8": 0.052314814814814814,
+            "pixel": 0.09303747106481482,
+            "shifts": 1,
+            "silhouette": 0.1621226161945727,
+            "unique": 5,
+            "worlds": 1
+          },
+          {
+            "actorBanks": 4,
+            "mode8": 0.07592592592592592,
+            "pixel": 0.10557002314814815,
+            "shifts": 1,
+            "silhouette": 0.15885357697824332,
+            "unique": 4,
+            "worlds": 1
+          },
+          {
+            "actorBanks": 4,
+            "mode8": 0.04236111111111111,
+            "pixel": 0.09477358217592592,
+            "shifts": 1,
+            "silhouette": 0.1728582398563402,
+            "unique": 4,
+            "worlds": 1
+          },
+          {
+            "actorBanks": 5,
+            "mode8": 0.047453703703703706,
+            "pixel": 0.09440827546296296,
+            "shifts": 1,
+            "silhouette": 0.13686454217978195,
+            "unique": 5,
+            "worlds": 1
+          },
+          {
+            "actorBanks": 4,
+            "mode8": 0.058333333333333334,
+            "pixel": 0.09297598379629629,
+            "shifts": 1,
+            "silhouette": 0.12195707346161855,
+            "unique": 4,
+            "worlds": 1
+          },
+          {
+            "actorBanks": 4,
+            "mode8": 0.04027777777777778,
+            "pixel": 0.06541521990740741,
+            "shifts": 1,
+            "silhouette": 0.12081426446786991,
+            "unique": 4,
+            "worlds": 1
+          },
+          {
+            "actorBanks": 5,
+            "mode8": 0.0525462962962963,
+            "pixel": 0.11821831597222222,
+            "shifts": 1,
+            "silhouette": 0.16508361620004652,
+            "unique": 5,
+            "worlds": 1
+          },
+          {
+            "actorBanks": 4,
+            "mode8": 0.03148148148148148,
+            "pixel": 0.0564525462962963,
+            "shifts": 1,
+            "silhouette": 0.09174454300488777,
+            "unique": 4,
+            "worlds": 1
+          },
+          {
+            "actorBanks": 6,
+            "mode8": 0.06111111111111111,
+            "pixel": 0.07572699652777778,
+            "shifts": 1,
+            "silhouette": 0.11556456405273674,
+            "unique": 6,
+            "worlds": 1
+          }
+        ],
+        "mean": {
+          "actorBanks": 4.583333333333333,
+          "mode8": 0.051562500000000004,
+          "pixel": 0.09016384548611112,
+          "shifts": 1.0,
+          "silhouette": 0.13869795150106634,
+          "unique": 4.583333333333333,
+          "worlds": 1.0
+        }
+      },
+      "H": {
+        "byPrompt": [
+          {
+            "actorBanks": 4,
+            "mode8": 0.06342592592592593,
+            "pixel": 0.11120515046296296,
+            "shifts": 1,
+            "silhouette": 0.2158266173135428,
+            "unique": 9,
+            "worlds": 1
+          },
+          {
+            "actorBanks": 5,
+            "mode8": 0.0824074074074074,
+            "pixel": 0.14320746527777778,
+            "shifts": 1,
+            "silhouette": 0.1585946311311207,
+            "unique": 9,
+            "worlds": 1
+          },
+          {
+            "actorBanks": 5,
+            "mode8": 0.05115740740740741,
+            "pixel": 0.07786096643518518,
+            "shifts": 1,
+            "silhouette": 0.11537648969333925,
+            "unique": 8,
+            "worlds": 1
+          },
+          {
+            "actorBanks": 5,
+            "mode8": 0.05810185185185185,
+            "pixel": 0.10834418402777778,
+            "shifts": 1,
+            "silhouette": 0.1744931663960535,
+            "unique": 9,
+            "worlds": 1
+          },
+          {
+            "actorBanks": 4,
+            "mode8": 0.09004629629629629,
+            "pixel": 0.1194118923611111,
+            "shifts": 1,
+            "silhouette": 0.1692125137898136,
+            "unique": 9,
+            "worlds": 1
+          },
+          {
+            "actorBanks": 4,
+            "mode8": 0.04537037037037037,
+            "pixel": 0.11194299768518519,
+            "shifts": 1,
+            "silhouette": 0.2037138875438893,
+            "unique": 9,
+            "worlds": 1
+          },
+          {
+            "actorBanks": 5,
+            "mode8": 0.06226851851851852,
+            "pixel": 0.10887225115740741,
+            "shifts": 1,
+            "silhouette": 0.15220448637682893,
+            "unique": 9,
+            "worlds": 1
+          },
+          {
+            "actorBanks": 4,
+            "mode8": 0.056018518518518516,
+            "pixel": 0.11396846064814815,
+            "shifts": 1,
+            "silhouette": 0.1378668055663681,
+            "unique": 8,
+            "worlds": 1
+          },
+          {
+            "actorBanks": 4,
+            "mode8": 0.052314814814814814,
+            "pixel": 0.0796947337962963,
+            "shifts": 1,
+            "silhouette": 0.13257437613939527,
+            "unique": 7,
+            "worlds": 1
+          },
+          {
+            "actorBanks": 5,
+            "mode8": 0.0724537037037037,
+            "pixel": 0.13822699652777778,
+            "shifts": 1,
+            "silhouette": 0.19873546876515968,
+            "unique": 10,
+            "worlds": 1
+          },
+          {
+            "actorBanks": 4,
+            "mode8": 0.03611111111111111,
+            "pixel": 0.07067780671296296,
+            "shifts": 1,
+            "silhouette": 0.11468035071886917,
+            "unique": 8,
+            "worlds": 1
+          },
+          {
+            "actorBanks": 6,
+            "mode8": 0.06365740740740741,
+            "pixel": 0.08795572916666666,
+            "shifts": 1,
+            "silhouette": 0.12820738206295657,
+            "unique": 10,
+            "worlds": 1
+          }
+        ],
+        "mean": {
+          "actorBanks": 4.583333333333333,
+          "mode8": 0.06111111111111111,
+          "pixel": 0.1059473861882716,
+          "shifts": 1.0,
+          "silhouette": 0.15845718129144473,
+          "unique": 8.75,
+          "worlds": 1.0
+        }
+      },
+      "M": {
+        "byPrompt": [
+          {
+            "actorBanks": 6,
+            "mode8": 0.3784722222222222,
+            "pixel": 0.487181712962963,
+            "shifts": 6,
+            "silhouette": 0.4366191412345568,
+            "unique": 10,
+            "worlds": 3
+          },
+          {
+            "actorBanks": 8,
+            "mode8": 0.2743055555555556,
+            "pixel": 0.36790364583333335,
+            "shifts": 5,
+            "silhouette": 0.35735126968257624,
+            "unique": 10,
+            "worlds": 3
+          },
+          {
+            "actorBanks": 6,
+            "mode8": 0.2875,
+            "pixel": 0.3543836805555556,
+            "shifts": 6,
+            "silhouette": 0.35577303799747306,
+            "unique": 10,
+            "worlds": 3
+          },
+          {
+            "actorBanks": 8,
+            "mode8": 0.3141203703703704,
+            "pixel": 0.4791341145833333,
+            "shifts": 7,
+            "silhouette": 0.4449961776752873,
+            "unique": 10,
+            "worlds": 3
+          },
+          {
+            "actorBanks": 5,
+            "mode8": 0.29421296296296295,
+            "pixel": 0.37720630787037035,
+            "shifts": 4,
+            "silhouette": 0.3668825439589346,
+            "unique": 10,
+            "worlds": 3
+          },
+          {
+            "actorBanks": 5,
+            "mode8": 0.2988425925925926,
+            "pixel": 0.4112160011574074,
+            "shifts": 5,
+            "silhouette": 0.475275615755657,
+            "unique": 10,
+            "worlds": 2
+          },
+          {
+            "actorBanks": 6,
+            "mode8": 0.45231481481481484,
+            "pixel": 0.528931568287037,
+            "shifts": 5,
+            "silhouette": 0.475770435318146,
+            "unique": 10,
+            "worlds": 3
+          },
+          {
+            "actorBanks": 5,
+            "mode8": 0.32013888888888886,
+            "pixel": 0.43612196180555557,
+            "shifts": 7,
+            "silhouette": 0.33548957259660284,
+            "unique": 9,
+            "worlds": 3
+          },
+          {
+            "actorBanks": 6,
+            "mode8": 0.46782407407407406,
+            "pixel": 0.4925419560185185,
+            "shifts": 5,
+            "silhouette": 0.5065636827808562,
+            "unique": 9,
+            "worlds": 2
+          },
+          {
+            "actorBanks": 8,
+            "mode8": 0.2953703703703704,
+            "pixel": 0.44019458912037035,
+            "shifts": 7,
+            "silhouette": 0.4276006167654782,
+            "unique": 10,
+            "worlds": 3
+          },
+          {
+            "actorBanks": 6,
+            "mode8": 0.2375,
+            "pixel": 0.34675925925925927,
+            "shifts": 5,
+            "silhouette": 0.45547641285655094,
+            "unique": 10,
+            "worlds": 3
+          },
+          {
+            "actorBanks": 6,
+            "mode8": 0.35439814814814813,
+            "pixel": 0.43511646412037036,
+            "shifts": 5,
+            "silhouette": 0.3209741698297681,
+            "unique": 10,
+            "worlds": 3
+          }
+        ],
+        "mean": {
+          "actorBanks": 6.25,
+          "mode8": 0.33125,
+          "pixel": 0.4297242717978395,
+          "shifts": 5.583333333333333,
+          "silhouette": 0.41323105637099067,
+          "unique": 9.833333333333334,
+          "worlds": 2.8333333333333335
+        }
+      },
+      "legacy": {
+        "byPrompt": [
+          {
+            "actorBanks": 10,
+            "mode8": 0.07106481481481482,
+            "pixel": 0.1281937210648148,
+            "shifts": 1,
+            "silhouette": 0.21798323321334578,
+            "unique": 10,
+            "worlds": 1
+          },
+          {
+            "actorBanks": 10,
+            "mode8": 0.08055555555555556,
+            "pixel": 0.13853804976851852,
+            "shifts": 1,
+            "silhouette": 0.16178737036181667,
+            "unique": 10,
+            "worlds": 1
+          },
+          {
+            "actorBanks": 10,
+            "mode8": 0.05555555555555555,
+            "pixel": 0.09200303819444444,
+            "shifts": 1,
+            "silhouette": 0.14178219788480673,
+            "unique": 10,
+            "worlds": 1
+          },
+          {
+            "actorBanks": 10,
+            "mode8": 0.049074074074074076,
+            "pixel": 0.09381510416666666,
+            "shifts": 1,
+            "silhouette": 0.17997094506898625,
+            "unique": 10,
+            "worlds": 1
+          },
+          {
+            "actorBanks": 10,
+            "mode8": 0.09027777777777778,
+            "pixel": 0.12582103587962962,
+            "shifts": 1,
+            "silhouette": 0.1675042480612663,
+            "unique": 10,
+            "worlds": 1
+          },
+          {
+            "actorBanks": 10,
+            "mode8": 0.05023148148148148,
+            "pixel": 0.12047164351851852,
+            "shifts": 1,
+            "silhouette": 0.19762629495729966,
+            "unique": 10,
+            "worlds": 1
+          },
+          {
+            "actorBanks": 10,
+            "mode8": 0.050694444444444445,
+            "pixel": 0.09639756944444444,
+            "shifts": 1,
+            "silhouette": 0.1459184436953913,
+            "unique": 10,
+            "worlds": 1
+          },
+          {
+            "actorBanks": 10,
+            "mode8": 0.10231481481481482,
+            "pixel": 0.14506293402777778,
+            "shifts": 1,
+            "silhouette": 0.17124423784764908,
+            "unique": 10,
+            "worlds": 1
+          },
+          {
+            "actorBanks": 10,
+            "mode8": 0.04236111111111111,
+            "pixel": 0.08003472222222222,
+            "shifts": 1,
+            "silhouette": 0.13891015775993942,
+            "unique": 10,
+            "worlds": 1
+          },
+          {
+            "actorBanks": 10,
+            "mode8": 0.07314814814814814,
+            "pixel": 0.13619068287037037,
+            "shifts": 1,
+            "silhouette": 0.19287677436197193,
+            "unique": 10,
+            "worlds": 1
+          },
+          {
+            "actorBanks": 10,
+            "mode8": 0.050694444444444445,
+            "pixel": 0.0804832175925926,
+            "shifts": 1,
+            "silhouette": 0.13861800817932168,
+            "unique": 10,
+            "worlds": 1
+          },
+          {
+            "actorBanks": 10,
+            "mode8": 0.06550925925925925,
+            "pixel": 0.08138744212962963,
+            "shifts": 1,
+            "silhouette": 0.11122837583882961,
+            "unique": 10,
+            "worlds": 1
+          }
+        ],
+        "mean": {
+          "actorBanks": 10.0,
+          "mode8": 0.06512345679012345,
+          "pixel": 0.10986659673996914,
+          "shifts": 1.0,
+          "silhouette": 0.16378752393588536,
+          "unique": 10.0,
+          "worlds": 1.0
+        }
+      }
+    },
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  "labels": {
+    "A": {
+      "action": 1.0,
+      "actor": 0.9545043687857788,
+      "all": 0.9487797529376318,
+      "color": 0.994576679722808,
+      "gridEdges": 0.30614672333578324,
+      "gridExcess": 0.13737973629819958,
+      "insideEdges": 0.16876698703758364,
+      "isolated": 13.827626918536009,
+      "light": 0.9996987044290448,
+      "setting": 1.0,
+      "unique": 0.9787485242030697
+    },
+    "F": {
+      "action": 1.0,
+      "actor": 1.0,
+      "all": 0.9873455860198855,
+      "color": 0.9936727930099427,
+      "gridEdges": 0.3022634820177639,
+      "gridExcess": 0.12579448758889727,
+      "insideEdges": 0.1764689944288666,
+      "isolated": 14.348288075560802,
+      "light": 1.0,
+      "setting": 0.9936727930099427,
+      "unique": 0.9846517119244392
+    },
+    "H": {
+      "action": 1.0,
+      "actor": 1.0,
+      "all": 0.994576679722808,
+      "color": 0.994576679722808,
+      "gridEdges": 0.30235540279431056,
+      "gridExcess": 0.1258539331465341,
+      "insideEdges": 0.1765014696477765,
+      "isolated": 14.417945690672964,
+      "light": 1.0,
+      "setting": 1.0,
+      "unique": 0.9881936245572609
+    },
+    "M": {
+      "action": 0.9975896354323591,
+      "actor": 0.9768002410364568,
+      "all": 0.9701717384754444,
+      "color": 0.9957818620066285,
+      "gridEdges": 0.3061940785733058,
+      "gridExcess": 0.1375445019425502,
+      "insideEdges": 0.1686495766307556,
+      "isolated": 13.949232585596222,
+      "light": 1.0,
+      "setting": 1.0,
+      "unique": 0.9834710743801653
+    },
+    "legacy": {
+      "action": 1.0,
+      "actor": 0.9882494727327509,
+      "all": 0.9665561916239831,
+      "color": 0.9846339258812895,
+      "gridEdges": 0.313185546248795,
+      "gridExcess": 0.15060902771524523,
+      "insideEdges": 0.16257651853354982,
+      "isolated": 13.766233766233766,
+      "light": 1.0,
+      "setting": 0.9936727930099427,
+      "unique": 0.9669421487603306
+    }
+  },
+  "movements": {
+    "A-M": {
+      "bothHandsUnchanged": 0.9588859416445623,
+      "bothHandsWithinOne": 0.9761273209549072,
+      "changedPixels": 0.041324740274093726,
+      "exactEyeMovement": 0.6949602122015915,
+      "fractionChanged": 1.0,
+      "meanHandDisplacement": 0.10941644562334217,
+      "meanObservedManhattan": 2.547745358090186,
+      "meanRequestedManhattan": 1.7851458885941645,
+      "movementMeanAbsoluteError": 0.5523872679045093,
+      "movesInRequestedDirection": 0.9376657824933687,
+      "nonzeroOffsets": 754,
+      "pairs": 847,
+      "shuffled95": [
+        0.05172413793103448,
+        0.08488063660477453
+      ],
+      "shuffledExact": 0.06859416445623341,
+      "unchangedAtZero": 93,
+      "withinOne": 0.8938992042440318
+    },
+    "F-H": {
+      "bothHandsUnchanged": 0.9489528795811518,
+      "bothHandsWithinOne": 0.9633507853403142,
+      "changedPixels": 0.04133837634980367,
+      "exactEyeMovement": 0.7054973821989529,
+      "fractionChanged": 1.0,
+      "meanHandDisplacement": 0.16786649214659685,
+      "meanObservedManhattan": 2.4908376963350785,
+      "meanRequestedManhattan": 1.794502617801047,
+      "movementMeanAbsoluteError": 0.5170157068062827,
+      "movesInRequestedDirection": 0.9384816753926701,
+      "nonzeroOffsets": 764,
+      "pairs": 847,
+      "shuffled95": [
+        0.0549738219895288,
+        0.09031413612565445
+      ],
+      "shuffledExact": 0.07070157068062828,
+      "unchangedAtZero": 83,
+      "withinOne": 0.8926701570680629
+    }
+  },
+  "observer": "38a8dcf70e9c6ad0276d9ef6f10472bc601c711b71c6e7fec4c54525e7cb3f09",
+  "probe": "344aaefc0d350aea9fd7344d7ba2dae2c7343207cbf87cbc27c441461ab70649"
+}

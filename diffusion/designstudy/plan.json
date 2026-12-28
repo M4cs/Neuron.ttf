@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "width": 96,
+  "height": 64,
+  "palette": [
+    "171426",
+    "383251",
+    "744997",
+    "bb83d9",
+    "773846",
+    "de5748",
+    "ff9654",
+    "ffd277",
+    "fff1c9",
+    "174b63",
+    "258a96",
+    "63cebf",
+    "b6e7db",
+    "52844e",
+    "b2cf5f",
+    "fa94ab"
+  ],
+  "masks": [
+    "environment",
+    "actor",
+    "interactive prop",
+    "foreground"
+  ],
+  "actors": {
+    "robot": {
+      "train": [
+        "riveter",
+        "lantern",
+        "spindle",
+        "courier"
+      ],
+      "test": [
+        "astrolabe"
+      ]
+    },
+    "fox": {
+      "train": [
+        "ember",
+        "fennec",
+        "silver",
+        "bristle"
+      ],
+      "test": [
+        "arctic"
+      ]
+    },
+    "toad": {
+      "train": [
+        "reed",
+        "pebble",
+        "bull",
+        "tree"
+      ],
+      "test": [
+        "horned"
+      ]
+    }
+  },
+  "actions": [
+    "fishing",
+    "flying",
+    "reading",
+    "playing guitar"
+  ],
+  "settings": [
+    "cherry pond",
+    "pine lake",
+    "harbor",
+    "canal"
+  ],
+  "lights": [
+    "sunset",
+    "moonlight",
+    "daylight",
+    "dawn"
+  ],
+  "heldOut": [
+    [
+      "robot",
+      "reading",
+      "pine lake"
+    ],
+    [
+      "fox",
+      "playing guitar",
+      "harbor"
+    ],
+    [
+      "toad",
+      "flying",
+      "canal"
+    ]
+  ],
+  "variants": 12,
+  "seed": 271826,
+  "expected": {
+    "train": 8640,
+    "test_design": 2160,
+    "test_combo": 576,
+    "test_both": 144
+  }
+}

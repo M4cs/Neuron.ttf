@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "name": "Varkeys",
+  "actor": "cat",
+  "action": "playing keys",
+  "object": "piano",
+  "width": 192,
+  "height": 128,
+  "transparent": 16,
+  "defaultColor": "golden",
+  "colors": [
+    "blue",
+    "golden",
+    "silver",
+    "purple"
+  ],
+  "lights": [
+    "daylight",
+    "sunset",
+    "moonlight",
+    "dawn"
+  ],
+  "cats": {
+    "train": [
+      "marmalade",
+      "lynx",
+      "cloudcoat",
+      "domino"
+    ],
+    "test": [
+      "sable",
+      "curl"
+    ]
+  },
+  "instruments": {
+    "train": [
+      "upright",
+      "synth",
+      "grand",
+      "organ"
+    ],
+    "test": [
+      "toy",
+      "celesta"
+    ]
+  },
+  "heldPairs": [
+    [
+      "marmalade",
+      "synth"
+    ],
+    [
+      "lynx",
+      "grand"
+    ],
+    [
+      "cloudcoat",
+      "organ"
+    ],
+    [
+      "domino",
+      "upright"
+    ]
+  ],
+  "trainingWorlds": [
+    "mountains",
+    "cherry grove",
+    "city",
+    "sea cliffs",
+    "cherry pond",
+    "harbor",
+    "canal"
+  ],
+  "reservedWorlds": [
+    "pine lake"
+  ],
+  "parts": [
+    "clear",
+    "head",
+    "eye",
+    "torso",
+    "neck",
+    "farArm",
+    "nearArm",
+    "farHand",
+    "nearHand",
+    "farLeg",
+    "nearLeg",
+    "farFoot",
+    "nearFoot",
+    "tail",
+    "ear",
+    "leftSupport",
+    "rightSupport",
+    "leftEnd",
+    "rightEnd",
+    "frame",
+    "ornament",
+    "cabinet",
+    "seat",
+    "controls",
+    "lamp",
+    "score",
+    "equipment",
+    "bench",
+    "pedal",
+    "bar",
+    "trim",
+    "farKey",
+    "nearKey",
+    "whiteKey",
+    "blackKey"
+  ],
+  "base": "45c86a3c24133a0b1267e04f2de34a1e8a7d5a7c63c78c09042b4710bcd45047",
+  "generator": "Original cat anatomy, articulated playing poses and instrument drawings. Native 192 by 128 sample grid."
+}

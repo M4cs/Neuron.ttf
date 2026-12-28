@@ -1,0 +1,81 @@
+{
+  "Latent.ttf": {
+    "bytes": 40506104,
+    "glyphs": 52061,
+    "hash": "8763741e071f80ec0b641d2cc0dfd9f73cf9101c0cd8d9afb593d381d21bb685",
+    "sameGSUB": false,
+    "shaGSUB": "20db3696881ca114b41aab951d701d98737938f06cfc11b62b76c3ffc87a5583",
+    "tables": {
+      "COLR": 207696,
+      "CPAL": 82,
+      "GDEF": 22,
+      "GPOS": 486,
+      "GSUB": 39305194,
+      "OS/2": 96,
+      "STAT": 28,
+      "cmap": 524,
+      "fvar": 36,
+      "glyf": 464680,
+      "gvar": 104144,
+      "head": 54,
+      "hhea": 36,
+      "hmtx": 208244,
+      "loca": 208248,
+      "maxp": 32,
+      "name": 6158,
+      "post": 32
+    }
+  },
+  "LatentTrace.ttf": {
+    "bytes": 40505496,
+    "glyphs": 52061,
+    "hash": "fb35df2d7b93155345bd98dd93b13f79ac2948d3e50ca6215a146e5a5abc22c0",
+    "sameGSUB": false,
+    "shaGSUB": "f9c9eff2d14942c902aff740160129d6dc2eaef1f1f8b69a49328a83f2f230c2",
+    "tables": {
+      "COLR": 207696,
+      "CPAL": 82,
+      "GDEF": 22,
+      "GSUB": 39305092,
+      "OS/2": 96,
+      "STAT": 28,
+      "cmap": 524,
+      "fvar": 36,
+      "glyf": 464680,
+      "gvar": 104144,
+      "head": 54,
+      "hhea": 36,
+      "hmtx": 208244,
+      "loca": 208248,
+      "maxp": 32,
+      "name": 6158,
+      "post": 32
+    }
+  },
+  "Selector.ttf": {
+    "bytes": 3056436,
+    "glyphs": 52061,
+    "hash": "3afdcd1fdc59a7118e78a075a3630eeda36e35ca9a16ef0b3eec82d83f0aaee7",
+    "sameGSUB": false,
+    "shaGSUB": "ca7a22f46d1796440cf44b973c3feea2b1f18d60cad2d3562687346b08294f91",
+    "tables": {
+      "COLR": 207696,
+      "CPAL": 82,
+      "GDEF": 22,
+      "GSUB": 1856030,
+      "OS/2": 96,
+      "STAT": 28,
+      "cmap": 524,
+      "fvar": 36,
+      "glyf": 464680,
+      "gvar": 104144,
+      "head": 54,
+      "hhea": 36,
+      "hmtx": 208244,
+      "loca": 208248,
+      "maxp": 32,
+      "name": 6158,
+      "post": 32
+    }
+  }
+}

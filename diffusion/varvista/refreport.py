@@ -1,0 +1,94 @@
+"""Assemble the local, script-free paired continuation review."""
+from report import escape,table,HTMLParser
+from metrics import read,BASE
+from refdata import REF,child,TARGETS
+import re
+OUT=child('paired')
+def interval(z):return f"{z['mean']:+.6f} [{z['lo']:+.6f}, {z['hi']:+.6f}]" if z['lo'] is not None else f"{z['mean']:+.6f}"
+def numeric(x):return f'{x:.6f}'
+def fig(key,title):
+    return f'<figure><a href="{key}.png"><img alt="{escape(title)}" src="{key}.png"></a><figcaption>{escape(title)}</figcaption></figure>'
+class Check(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.files=set()
+    def handle_starttag(self,tag,attrs):
+        assert tag not in ('script','form','object','frame','video','audio','link','iframe')
+        for key,value in attrs:
+            if key in ('src','href'):
+                assert re.fullmatch('[a-zA-Z0-9_.-]+',value)
+                assert (OUT/value).is_file()
+                self.files.add(value)
+def main():
+    meta=read(child('focus1')/'provenance.json')
+    other=read(child('control1')/'provenance.json')
+    assert meta['data']==other['data']
+    focus=read(child('focus1')/'frozen.json')
+    control=read(child('control1')/'frozen.json')
+    assert focus['draws']==control['draws']
+    assert focus['streamHash']==control['streamHash']
+    labels=meta['classes'];data=meta['data']
+    comparison=read(OUT/'comparison.json')
+    held=comparison['held'];copies=comparison['copies']
+    primary=held['target']['midVelocity']
+    nc=data['selected']+len(data['flowers']['trainIds'])
+    stats=[]
+    for k in TARGETS:
+        v=data['coverage'][k]
+        drops=focus['draws'][k]
+        stats.append([k,v['n'],v['nGroups'],data['framing']['rejected'].get(k,0),
+                    f"{v['maxGroup']*100:.2f}%",drops['conditional'],f"{drops['drops']/drops['total']*100:.2f}%"])
+    coverage=table(['Label','Images','Groups','Excluded','Largest group','Conditioned draws','Dropped labels'],stats)
+    rows=[]
+    def scores(scope,key):
+        v=held[scope][key]
+        return [scope,held[scope]['n'],numeric(v['base']),numeric(v['focus']),numeric(v['control']),
+                interval(v['focusMinusControl']),interval(v['focusMinusBase'])]
+    for scope in ('target','flowers','otherNew','all')+tuple(labels):
+        if scope in held:rows.append(scores(scope,'midVelocity'))
+    headers=['Cohort','Held','Base','Focus','Control','Focus minus control','Focus minus base']
+    main_table=table(headers,rows)
+    geometry_table=table(headers,[scores(scope,'midGeometry') for scope in ('target','flowers','otherNew')+TARGETS])
+    near=table(['Images','Samples','Median','99th percentile','Max','Above held 99th','Above 0.95'],
+       [[name,z['n'],f"{z['p50']:.3f}",f"{z['p99']:.3f}",f"{z['peak']:.3f}",z['aboveHeld99'],z['above095']]
+       for name,z in ((k,copies[k] if k=='allHeld' else copies[k]['all']) for k in ('allHeld','base','focus1','control1'))])
+    head="""<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Vista · Paired refinement</title>
+<style>
+:root{color:#232529;background:#f6f4ea;font:17px/1.54 'Segoe UI',sans-serif}
+body{max-width:1250px;padding:clamp(16px,4vw,56px);margin:auto}h1{font-size:clamp(46px,7vw,93px);letter-spacing:-.065em;line-height:1.05;margin:.45em 0}
+h2{font-size:clamp(24px,3.2vw,38px);line-height:1.16;letter-spacing:-.03em;margin:1.2em 0 .4em}
+header,th,small{font:600 13px/1.45 Consolas,monospace;text-transform:uppercase;letter-spacing:.03em}header,a,small{color:#a43a1d}
+p{max-width:78ch;margin:.85em 0}.lead{font-size:clamp(19px,2.4vw,25px);line-height:1.4}
+section{margin:38px 0;padding:24px 0;border-top:1px solid #d0d1c6}
+img{width:100%;display:block;image-rendering:pixelated}figure{margin:24px 0}figcaption,footer{color:#434b4f;font-size:15px}
+.scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+td,th{padding:10px 14px;white-space:nowrap;text-align:right;border-bottom:1px solid #d0d1c6}
+td:first-child,th:first-child{text-align:left}tbody tr:hover{background:#efebdc}summary{cursor:pointer;font-weight:600}
+</style><body><header>Glyphs / Private research · PyTorch · 96 × 64</header>"""
+    page=head+f"""<h1>Do shape cues help?</h1>
+<p class="lead">Two continuations each took {focus['step']:,} updates from the same Vista checkpoint. Both saw the same {nc:,} training photos, augmentations and noise schedule.</p>
+<p>In every triplet, Base is the frozen original. Focus adds coarse brightness, edge and intermediate visual feature matching. Control uses the updated training set with the standard denoising and retention objective. Each output starts from a category and noise. All outputs here are generated by the offline diffusion teacher.</p>
+{fig('targets-17','First three paired seeds at guidance 1.7. Every triplet shares a seed, in the order Base, Focus, Control.')}
+<details><summary>Stronger guidance</summary>{fig('targets-25','The same three paired seeds at guidance 2.5.')}</details>
+<section><small>01 / Training</small><h2>A narrower framing distribution</h2>
+<p>The four target categories occupy half of each batch. The remaining examples replay the flowers and other categories. The framing filter removes low-scoring target crops before the source-group cap. This affects both continuations. A target label can remain ambiguous even after filtering.</p>{coverage}
+<p>The conditioning branch drops labels at random. Unlabeled examples retain their image input during training. The frozen classifier contributes local feature comparisons only in Focus, on labeled target estimates under moderate noise.</p></section>
+<section><small>02 / Denoising</small><h2>Reused held photographs</h2>
+<p>The primary comparison averages velocity error at noise times 0.3, 0.5 and 0.7 on {held['target']['n']} target photos. Focus minus Control is {interval(primary['focusMinusControl'])}. Negative values favor Focus. Brackets report approximate 95% intervals from 2,000 bootstrap draws over held source groups.</p>
+{main_table}<p>These are the same held photos used to evaluate Vista. The two continuations used a locked test sequence. Reuse limits the strength of generalization claims. Some source photographers remain unknown.</p>
+<details><summary>Coarse shape error</summary><p>This diagnostic is part of the Focus training objective and needs an independent visual comparison.</p>{geometry_table}</details></section>
+<section><small>03 / Retention</small><h2>Examples outside the target set</h2>
+{fig('retention-17','Preselected replay categories and the first three matched seeds at guidance 1.7.')}
+<details><summary>Stronger guidance</summary>{fig('retention-25','The same examples at guidance 2.5.')}</details></section>
+<section><small>04 / Source resemblance</small><h2>Closest training views</h2>
+<p>Each search compares twelve crop and reflection variants over {copies['bank']:,} distinct exposed training crops. The search uses a 24 × 16 grid, removes channel offsets, and normalizes contrast. The samples span all three guidance values for each of the four target classes. The natural comparison pools all held classes.</p>{near}
+<p>Similarity flags are for inspection. They can miss altered copies and cannot establish originality. The low-resolution classifier contributed to one training objective, so an independent visual test is needed for class recognition.</p></section>
+<footer><a href="protocol.json">Locked protocol</a> · <a href="comparison.json">Numerical comparisons</a> · <a href="generated.json">Matched run hashes</a> · Local research only</footer></body></html>"""
+    reader=Check();reader.feed(page)
+    assert 'https:' not in page and 'http:' not in page
+    (OUT/'report.html').write_bytes(page.encode())
+    print(OUT/'report.html',len(reader.files),'verified local links')
+if __name__=='__main__':main()

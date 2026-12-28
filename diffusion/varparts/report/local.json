@@ -1,0 +1,1283 @@
+{
+  "parts": {
+    "red panda/eating": {
+      "nearArm": {
+        "n": 38088,
+        "errors": 2500,
+        "accuracy": 0.9343625288804873,
+        "kept": 0.9175855912623399,
+        "keptAccuracy": 0.9640046925520044
+      },
+      "tail": {
+        "n": 88884,
+        "errors": 2187,
+        "accuracy": 0.9753948967193196,
+        "kept": 0.9421268169749336,
+        "keptAccuracy": 0.9788273226653929
+      },
+      "farArm": {
+        "n": 6432,
+        "errors": 1840,
+        "accuracy": 0.7139303482587065,
+        "kept": 0.6940298507462687,
+        "keptAccuracy": 0.9502688172043011
+      },
+      "coat": {
+        "n": 18040,
+        "errors": 1502,
+        "accuracy": 0.9167405764966741,
+        "kept": 0.8945121951219512,
+        "keptAccuracy": 0.9979550102249489
+      },
+      "mouth": {
+        "n": 1568,
+        "errors": 1176,
+        "accuracy": 0.25,
+        "kept": 0.40625,
+        "keptAccuracy": 0.6153846153846154
+      },
+      "fur": {
+        "n": 89328,
+        "errors": 590,
+        "accuracy": 0.9933951280673473,
+        "kept": 0.9524785061794734,
+        "keptAccuracy": 0.9944642290469307
+      },
+      "nearHand": {
+        "n": 7728,
+        "errors": 504,
+        "accuracy": 0.9347826086956522,
+        "kept": 0.9483695652173914,
+        "keptAccuracy": 0.9355983080911447
+      },
+      "leg": {
+        "n": 19312,
+        "errors": 176,
+        "accuracy": 0.9908864954432477,
+        "kept": 0.9969449047224523,
+        "keptAccuracy": 0.9930919856645718
+      },
+      "apron": {
+        "n": 22228,
+        "errors": 56,
+        "accuracy": 0.9974806550296923,
+        "kept": 0.9955011696958791,
+        "keptAccuracy": 0.9984634851771511
+      },
+      "torso": {
+        "n": 72,
+        "errors": 50,
+        "accuracy": 0.3055555555555556,
+        "kept": 0.5277777777777778,
+        "keptAccuracy": 0.1842105263157895
+      },
+      "scarf": {
+        "n": 16104,
+        "errors": 13,
+        "accuracy": 0.9991927471435668,
+        "kept": 0.9959016393442623,
+        "keptAccuracy": 0.9998752961715924
+      },
+      "farHand": {
+        "n": 10304,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 0.999417701863354,
+        "keptAccuracy": 1.0
+      },
+      "farFoot": {
+        "n": 11776,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "nearFoot": {
+        "n": 12544,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "eye": {
+        "n": 10976,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "bowl": {
+        "n": 36136,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "noodles": {
+        "n": 49352,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "chopsticks": {
+        "n": 12992,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 0.7041256157635468,
+        "keptAccuracy": 1.0
+      },
+      "steam": {
+        "n": 2352,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      }
+    },
+    "all": {
+      "nearArm": {
+        "n": 408064,
+        "errors": 73198,
+        "accuracy": 0.8206212750941029,
+        "kept": 0.8933966240589711,
+        "keptAccuracy": 0.8559590523448621
+      },
+      "coat": {
+        "n": 240176,
+        "errors": 36961,
+        "accuracy": 0.8461086869628939,
+        "kept": 0.7725126573845846,
+        "keptAccuracy": 0.9406000894690604
+      },
+      "farArm": {
+        "n": 126460,
+        "errors": 22307,
+        "accuracy": 0.8236043017554958,
+        "kept": 0.8516368812272656,
+        "keptAccuracy": 0.8973147133651507
+      },
+      "beard": {
+        "n": 48364,
+        "errors": 10649,
+        "accuracy": 0.7798155652965015,
+        "kept": 0.7800636837317013,
+        "keptAccuracy": 0.8840088000636149
+      },
+      "crystal": {
+        "n": 151616,
+        "errors": 8572,
+        "accuracy": 0.9434624314056564,
+        "kept": 0.9988391726466863,
+        "keptAccuracy": 0.9445060750132066
+      },
+      "fur": {
+        "n": 352604,
+        "errors": 5270,
+        "accuracy": 0.9850540549738517,
+        "kept": 0.9811658404328936,
+        "keptAccuracy": 0.9857383593043186
+      },
+      "leg": {
+        "n": 151496,
+        "errors": 4070,
+        "accuracy": 0.9731346042139727,
+        "kept": 0.9748838253155199,
+        "keptAccuracy": 0.9844607999133326
+      },
+      "nearHand": {
+        "n": 72464,
+        "errors": 4024,
+        "accuracy": 0.9444689776992714,
+        "kept": 0.9520727533671892,
+        "keptAccuracy": 0.9545158064095317
+      },
+      "aura": {
+        "n": 24328,
+        "errors": 2648,
+        "accuracy": 0.8911542255836896,
+        "kept": 0.9731996053929628,
+        "keptAccuracy": 0.8881567832404123
+      },
+      "mouth": {
+        "n": 3136,
+        "errors": 2352,
+        "accuracy": 0.25,
+        "kept": 0.37723214285714285,
+        "keptAccuracy": 0.6627218934911243
+      },
+      "tail": {
+        "n": 259992,
+        "errors": 2187,
+        "accuracy": 0.9915882027139297,
+        "kept": 0.9801532354841688,
+        "keptAccuracy": 0.9930424750423809
+      },
+      "torso": {
+        "n": 3716,
+        "errors": 1215,
+        "accuracy": 0.6730355220667384,
+        "kept": 0.7252421959095802,
+        "keptAccuracy": 0.6708719851576994
+      },
+      "head": {
+        "n": 78536,
+        "errors": 1078,
+        "accuracy": 0.9862738107364776,
+        "kept": 0.9618009575226648,
+        "keptAccuracy": 0.9889589070112265
+      },
+      "scarf": {
+        "n": 128852,
+        "errors": 981,
+        "accuracy": 0.9923866140998976,
+        "kept": 0.9710831030950238,
+        "keptAccuracy": 0.9961558748781228
+      },
+      "farHand": {
+        "n": 80640,
+        "errors": 960,
+        "accuracy": 0.9880952380952381,
+        "kept": 0.993452380952381,
+        "keptAccuracy": 0.9927102057120032
+      },
+      "eye": {
+        "n": 124156,
+        "errors": 920,
+        "accuracy": 0.9925899674602919,
+        "kept": 0.9998711298688746,
+        "keptAccuracy": 0.9925890124053488
+      },
+      "metal": {
+        "n": 108724,
+        "errors": 616,
+        "accuracy": 0.9943342776203966,
+        "kept": 0.9969463963798242,
+        "keptAccuracy": 0.9970846556941472
+      },
+      "apron": {
+        "n": 85228,
+        "errors": 432,
+        "accuracy": 0.9949312432533909,
+        "kept": 0.9539118599521285,
+        "keptAccuracy": 0.9958425584255842
+      },
+      "hat": {
+        "n": 76280,
+        "errors": 376,
+        "accuracy": 0.995070791819612,
+        "kept": 0.9969979024646041,
+        "keptAccuracy": 0.9980670865603345
+      },
+      "farFoot": {
+        "n": 90944,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "nearFoot": {
+        "n": 99560,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "bowl": {
+        "n": 72416,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "noodles": {
+        "n": 100224,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "chopsticks": {
+        "n": 26000,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 0.7021923076923077,
+        "keptAccuracy": 1.0
+      },
+      "steam": {
+        "n": 8848,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "pot": {
+        "n": 177360,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 0.9976544880469103,
+        "keptAccuracy": 1.0
+      },
+      "cup": {
+        "n": 79856,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "coffee": {
+        "n": 30272,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "easel": {
+        "n": 297984,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "canvas": {
+        "n": 64432,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "palette": {
+        "n": 62464,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 0.9806608606557377,
+        "keptAccuracy": 1.0
+      },
+      "brush": {
+        "n": 27088,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 0.9857501476668635,
+        "keptAccuracy": 1.0
+      },
+      "paint": {
+        "n": 278688,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      }
+    },
+    "robot/pouring": {
+      "nearArm": {
+        "n": 61288,
+        "errors": 31197,
+        "accuracy": 0.49097702649784625,
+        "kept": 0.8613268502806423,
+        "keptAccuracy": 0.5029835761238137
+      },
+      "farArm": {
+        "n": 39928,
+        "errors": 10940,
+        "accuracy": 0.7260068122620718,
+        "kept": 0.8553396113003406,
+        "keptAccuracy": 0.7803642539236355
+      },
+      "coat": {
+        "n": 30464,
+        "errors": 8865,
+        "accuracy": 0.7090007878151261,
+        "kept": 0.5292804621848739,
+        "keptAccuracy": 0.855494914413297
+      },
+      "leg": {
+        "n": 25384,
+        "errors": 722,
+        "accuracy": 0.9715568862275449,
+        "kept": 0.9832177749763631,
+        "keptAccuracy": 0.9842134786441221
+      },
+      "nearHand": {
+        "n": 10304,
+        "errors": 448,
+        "accuracy": 0.9565217391304348,
+        "kept": 0.9891304347826086,
+        "keptAccuracy": 0.956828885400314
+      },
+      "metal": {
+        "n": 54284,
+        "errors": 92,
+        "accuracy": 0.9983052096381991,
+        "kept": 0.9997789403875912,
+        "keptAccuracy": 0.9983048349056604
+      },
+      "eye": {
+        "n": 31068,
+        "errors": 48,
+        "accuracy": 0.9984550019312476,
+        "kept": 1.0,
+        "keptAccuracy": 0.9984550019312476
+      },
+      "torso": {
+        "n": 448,
+        "errors": 8,
+        "accuracy": 0.9821428571428571,
+        "kept": 0.8571428571428571,
+        "keptAccuracy": 1.0
+      },
+      "scarf": {
+        "n": 15412,
+        "errors": 2,
+        "accuracy": 0.9998702309888399,
+        "kept": 0.988450558006748,
+        "keptAccuracy": 1.0
+      },
+      "farHand": {
+        "n": 10304,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "farFoot": {
+        "n": 11776,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "nearFoot": {
+        "n": 12544,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "tail": {
+        "n": 12360,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "pot": {
+        "n": 88680,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "cup": {
+        "n": 39928,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "coffee": {
+        "n": 15136,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "steam": {
+        "n": 2072,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      }
+    },
+    "robot/painting": {
+      "nearArm": {
+        "n": 45392,
+        "errors": 24910,
+        "accuracy": 0.4512248854423687,
+        "kept": 0.9038817412759957,
+        "keptAccuracy": 0.4806843939652441
+      },
+      "coat": {
+        "n": 35760,
+        "errors": 7430,
+        "accuracy": 0.7922259507829977,
+        "kept": 0.5062080536912752,
+        "keptAccuracy": 0.9126063418406806
+      },
+      "farArm": {
+        "n": 9636,
+        "errors": 5548,
+        "accuracy": 0.4242424242424242,
+        "kept": 0.5957866334578663,
+        "keptAccuracy": 0.4903326946524995
+      },
+      "metal": {
+        "n": 54440,
+        "errors": 524,
+        "accuracy": 0.9903747244673035,
+        "kept": 0.994121969140338,
+        "keptAccuracy": 0.9958610495195861
+      },
+      "eye": {
+        "n": 35564,
+        "errors": 60,
+        "accuracy": 0.998312900686087,
+        "kept": 1.0,
+        "keptAccuracy": 0.998312900686087
+      },
+      "leg": {
+        "n": 21448,
+        "errors": 44,
+        "accuracy": 0.9979485266691533,
+        "kept": 0.9947780678851175,
+        "keptAccuracy": 0.9992500937382827
+      },
+      "scarf": {
+        "n": 14752,
+        "errors": 33,
+        "accuracy": 0.9977630151843818,
+        "kept": 0.9320770065075922,
+        "keptAccuracy": 1.0
+      },
+      "farHand": {
+        "n": 10304,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "nearHand": {
+        "n": 8792,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 0.9629208371246588,
+        "keptAccuracy": 1.0
+      },
+      "farFoot": {
+        "n": 11776,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "nearFoot": {
+        "n": 12544,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "tail": {
+        "n": 12276,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "torso": {
+        "n": 448,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 0.875,
+        "keptAccuracy": 1.0
+      },
+      "easel": {
+        "n": 148992,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "canvas": {
+        "n": 32216,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "palette": {
+        "n": 31232,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 0.9997438524590164,
+        "keptAccuracy": 1.0
+      },
+      "brush": {
+        "n": 13544,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 0.9914353219137626,
+        "keptAccuracy": 1.0
+      },
+      "paint": {
+        "n": 139344,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      }
+    },
+    "fox/pouring": {
+      "coat": {
+        "n": 18960,
+        "errors": 6753,
+        "accuracy": 0.6438291139240506,
+        "kept": 0.6223628691983122,
+        "keptAccuracy": 0.9088983050847458
+      },
+      "nearArm": {
+        "n": 58224,
+        "errors": 6609,
+        "accuracy": 0.8864901071723,
+        "kept": 0.8506629568562792,
+        "keptAccuracy": 0.9905509903288983
+      },
+      "farArm": {
+        "n": 39520,
+        "errors": 2715,
+        "accuracy": 0.9313006072874493,
+        "kept": 0.8901568825910932,
+        "keptAccuracy": 0.9939736774780409
+      },
+      "nearHand": {
+        "n": 10304,
+        "errors": 504,
+        "accuracy": 0.9510869565217391,
+        "kept": 0.9107142857142857,
+        "keptAccuracy": 0.9633418584825234
+      },
+      "leg": {
+        "n": 19816,
+        "errors": 192,
+        "accuracy": 0.9903108599111828,
+        "kept": 0.9989907145740815,
+        "keptAccuracy": 0.9913113760355627
+      },
+      "apron": {
+        "n": 18224,
+        "errors": 74,
+        "accuracy": 0.9959394205443372,
+        "kept": 0.8216637401229149,
+        "keptAccuracy": 0.9991986109256044
+      },
+      "scarf": {
+        "n": 15532,
+        "errors": 2,
+        "accuracy": 0.9998712335822817,
+        "kept": 0.9925959309812001,
+        "keptAccuracy": 0.9998702730751767
+      },
+      "farHand": {
+        "n": 10304,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "farFoot": {
+        "n": 11776,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "nearFoot": {
+        "n": 12544,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "tail": {
+        "n": 67464,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "fur": {
+        "n": 86412,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 0.9961116511595611,
+        "keptAccuracy": 1.0
+      },
+      "eye": {
+        "n": 14096,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "pot": {
+        "n": 88680,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 0.9953089760938205,
+        "keptAccuracy": 1.0
+      },
+      "cup": {
+        "n": 39928,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "coffee": {
+        "n": 15136,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "steam": {
+        "n": 2072,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "torso": {
+        "n": 8,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      }
+    },
+    "toad/painting": {
+      "coat": {
+        "n": 27200,
+        "errors": 9880,
+        "accuracy": 0.6367647058823529,
+        "kept": 0.7202205882352941,
+        "keptAccuracy": 0.738335885655947
+      },
+      "torso": {
+        "n": 1548,
+        "errors": 757,
+        "accuracy": 0.5109819121447028,
+        "kept": 0.7409560723514211,
+        "keptAccuracy": 0.5623365300784655
+      },
+      "head": {
+        "n": 68448,
+        "errors": 574,
+        "accuracy": 0.99161407199626,
+        "kept": 0.9561711079943899,
+        "keptAccuracy": 0.994957829116245
+      },
+      "nearHand": {
+        "n": 8792,
+        "errors": 392,
+        "accuracy": 0.9554140127388535,
+        "kept": 0.9483621474067334,
+        "keptAccuracy": 0.9625809546653874
+      },
+      "farHand": {
+        "n": 10304,
+        "errors": 376,
+        "accuracy": 0.9635093167701864,
+        "kept": 0.9510869565217391,
+        "keptAccuracy": 1.0
+      },
+      "farArm": {
+        "n": 4024,
+        "errors": 344,
+        "accuracy": 0.9145129224652088,
+        "kept": 0.8747514910536779,
+        "keptAccuracy": 0.9784090909090909
+      },
+      "leg": {
+        "n": 22960,
+        "errors": 280,
+        "accuracy": 0.9878048780487805,
+        "kept": 0.9818815331010453,
+        "keptAccuracy": 0.9879347054648687
+      },
+      "scarf": {
+        "n": 15768,
+        "errors": 59,
+        "accuracy": 0.9962582445459158,
+        "kept": 0.9642313546423136,
+        "keptAccuracy": 0.996119442252039
+      },
+      "nearArm": {
+        "n": 42280,
+        "errors": 8,
+        "accuracy": 0.9998107852412488,
+        "kept": 0.9140728476821192,
+        "keptAccuracy": 1.0
+      },
+      "farFoot": {
+        "n": 9608,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "nearFoot": {
+        "n": 10584,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "eye": {
+        "n": 21896,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "easel": {
+        "n": 148992,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "canvas": {
+        "n": 32216,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "palette": {
+        "n": 31232,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 0.961577868852459,
+        "keptAccuracy": 1.0
+      },
+      "brush": {
+        "n": 13544,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 0.9800649734199646,
+        "keptAccuracy": 1.0
+      },
+      "paint": {
+        "n": 139344,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "apron": {
+        "n": 21920,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 0.98257299270073,
+        "keptAccuracy": 1.0
+      }
+    },
+    "wizard/holding": {
+      "beard": {
+        "n": 48364,
+        "errors": 10649,
+        "accuracy": 0.7798155652965015,
+        "kept": 0.7800636837317013,
+        "keptAccuracy": 0.8840088000636149
+      },
+      "crystal": {
+        "n": 75808,
+        "errors": 8572,
+        "accuracy": 0.8869248628113128,
+        "kept": 0.9976783452933727,
+        "keptAccuracy": 0.8888830124814893
+      },
+      "nearArm": {
+        "n": 62760,
+        "errors": 4062,
+        "accuracy": 0.9352772466539196,
+        "kept": 0.8092415551306564,
+        "keptAccuracy": 0.9913365361896511
+      },
+      "aura": {
+        "n": 11568,
+        "errors": 2496,
+        "accuracy": 0.7842323651452282,
+        "kept": 0.9934301521438451,
+        "keptAccuracy": 0.7828054298642534
+      },
+      "coat": {
+        "n": 66064,
+        "errors": 1581,
+        "accuracy": 0.9760686606926616,
+        "kept": 0.9549830467425526,
+        "keptAccuracy": 0.9967982247582818
+      },
+      "nearHand": {
+        "n": 9408,
+        "errors": 1168,
+        "accuracy": 0.8758503401360545,
+        "kept": 0.966624149659864,
+        "keptAccuracy": 0.8992742467561029
+      },
+      "eye": {
+        "n": 9660,
+        "errors": 812,
+        "accuracy": 0.9159420289855073,
+        "kept": 0.998343685300207,
+        "keptAccuracy": 0.9158025715470759
+      },
+      "farHand": {
+        "n": 9408,
+        "errors": 584,
+        "accuracy": 0.9379251700680272,
+        "kept": 1.0,
+        "keptAccuracy": 0.9379251700680272
+      },
+      "farArm": {
+        "n": 8584,
+        "errors": 582,
+        "accuracy": 0.9321994408201305,
+        "kept": 0.8327120223671948,
+        "keptAccuracy": 0.9997202014549524
+      },
+      "head": {
+        "n": 10088,
+        "errors": 504,
+        "accuracy": 0.9500396510705789,
+        "kept": 1.0,
+        "keptAccuracy": 0.9500396510705789
+      },
+      "scarf": {
+        "n": 16408,
+        "errors": 432,
+        "accuracy": 0.9736713798147245,
+        "kept": 0.9489273525109703,
+        "keptAccuracy": 0.9998715478484265
+      },
+      "hat": {
+        "n": 76280,
+        "errors": 376,
+        "accuracy": 0.995070791819612,
+        "kept": 0.9969979024646041,
+        "keptAccuracy": 0.9980670865603345
+      },
+      "farFoot": {
+        "n": 8808,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "nearFoot": {
+        "n": 11024,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "tail": {
+        "n": 23784,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 0.9993272788429196,
+        "keptAccuracy": 1.0
+      },
+      "leg": {
+        "n": 232,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      }
+    },
+    "cat/eating": {
+      "nearArm": {
+        "n": 37272,
+        "errors": 3613,
+        "accuracy": 0.9030639622236531,
+        "kept": 0.9400890749087787,
+        "keptAccuracy": 0.9200319643825452
+      },
+      "mouth": {
+        "n": 1568,
+        "errors": 1176,
+        "accuracy": 0.25,
+        "kept": 0.3482142857142857,
+        "keptAccuracy": 0.717948717948718
+      },
+      "nearHand": {
+        "n": 7728,
+        "errors": 504,
+        "accuracy": 0.9347826086956522,
+        "kept": 0.9606625258799172,
+        "keptAccuracy": 0.9364224137931034
+      },
+      "farArm": {
+        "n": 4960,
+        "errors": 312,
+        "accuracy": 0.9370967741935484,
+        "kept": 0.9108870967741935,
+        "keptAccuracy": 0.9734395750332006
+      },
+      "apron": {
+        "n": 22856,
+        "errors": 302,
+        "accuracy": 0.9867868393419671,
+        "kept": 0.9914245712285614,
+        "keptAccuracy": 0.9871138570167697
+      },
+      "leg": {
+        "n": 19312,
+        "errors": 176,
+        "accuracy": 0.9908864954432477,
+        "kept": 0.9984465617232808,
+        "keptAccuracy": 0.9924281713515195
+      },
+      "torso": {
+        "n": 160,
+        "errors": 112,
+        "accuracy": 0.30000000000000004,
+        "kept": 0.9125,
+        "keptAccuracy": 0.3287671232876712
+      },
+      "coat": {
+        "n": 18096,
+        "errors": 68,
+        "accuracy": 0.9962422634836428,
+        "kept": 0.9598253757736517,
+        "keptAccuracy": 0.9965455696931315
+      },
+      "fur": {
+        "n": 76752,
+        "errors": 64,
+        "accuracy": 0.999166145507609,
+        "kept": 0.9779810298102981,
+        "keptAccuracy": 0.9993871732700967
+      },
+      "farHand": {
+        "n": 10304,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 0.9982531055900621,
+        "keptAccuracy": 1.0
+      },
+      "farFoot": {
+        "n": 11776,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "nearFoot": {
+        "n": 12544,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "tail": {
+        "n": 47144,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "eye": {
+        "n": 448,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "scarf": {
+        "n": 16796,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 0.9695165515598952,
+        "keptAccuracy": 1.0
+      },
+      "bowl": {
+        "n": 36280,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "noodles": {
+        "n": 50872,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "chopsticks": {
+        "n": 13008,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 0.7002613776137762,
+        "keptAccuracy": 1.0
+      },
+      "steam": {
+        "n": 2352,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      }
+    },
+    "rabbit/holding": {
+      "fur": {
+        "n": 100112,
+        "errors": 4616,
+        "accuracy": 0.9538916413616749,
+        "kept": 0.9963041393639124,
+        "keptAccuracy": 0.9557157466262959
+      },
+      "leg": {
+        "n": 23032,
+        "errors": 2480,
+        "accuracy": 0.8923237235151094,
+        "kept": 0.8809482459187218,
+        "keptAccuracy": 0.9427304090685067
+      },
+      "coat": {
+        "n": 25592,
+        "errors": 882,
+        "accuracy": 0.9655361050328227,
+        "kept": 0.9114957799312285,
+        "keptAccuracy": 0.9737214386762121
+      },
+      "nearHand": {
+        "n": 9408,
+        "errors": 504,
+        "accuracy": 0.9464285714285714,
+        "kept": 0.9315476190476191,
+        "keptAccuracy": 0.9792332268370607
+      },
+      "scarf": {
+        "n": 18080,
+        "errors": 440,
+        "accuracy": 0.9756637168141593,
+        "kept": 0.9750553097345133,
+        "keptAccuracy": 0.9764025185773442
+      },
+      "nearArm": {
+        "n": 62760,
+        "errors": 299,
+        "accuracy": 0.9952358189929892,
+        "kept": 0.9845920968769917,
+        "keptAccuracy": 1.0
+      },
+      "torso": {
+        "n": 1032,
+        "errors": 288,
+        "accuracy": 0.7209302325581395,
+        "kept": 0.562015503875969,
+        "keptAccuracy": 0.5586206896551724
+      },
+      "aura": {
+        "n": 12760,
+        "errors": 152,
+        "accuracy": 0.9880877742946709,
+        "kept": 0.954858934169279,
+        "keptAccuracy": 0.9875246224556796
+      },
+      "farArm": {
+        "n": 13376,
+        "errors": 26,
+        "accuracy": 0.9980562200956937,
+        "kept": 0.9700956937799043,
+        "keptAccuracy": 1.0
+      },
+      "farHand": {
+        "n": 9408,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "farFoot": {
+        "n": 13648,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "nearFoot": {
+        "n": 15232,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "tail": {
+        "n": 8080,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "eye": {
+        "n": 448,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      },
+      "crystal": {
+        "n": 75808,
+        "errors": 0,
+        "accuracy": 1.0,
+        "kept": 1.0,
+        "keptAccuracy": 1.0
+      }
+    }
+  },
+  "worst": [
+    {
+      "row": 3468,
+      "ink": 0.8103247509380256,
+      "pixelCount": 7729
+    },
+    {
+      "row": 3480,
+      "ink": 0.8312067079839591,
+      "pixelCount": 8229
+    },
+    {
+      "row": 3212,
+      "ink": 0.8367872313039001,
+      "pixelCount": 7769
+    },
+    {
+      "row": 1115,
+      "ink": 0.8514462563980478,
+      "pixelCount": 8401
+    },
+    {
+      "row": 1111,
+      "ink": 0.8518064911206369,
+      "pixelCount": 8165
+    },
+    {
+      "row": 3213,
+      "ink": 0.8530055348178659,
+      "pixelCount": 7769
+    },
+    {
+      "row": 3214,
+      "ink": 0.8557085854035268,
+      "pixelCount": 7769
+    },
+    {
+      "row": 1099,
+      "ink": 0.8559029841873736,
+      "pixelCount": 8411
+    }
+  ],
+  "matchedChanges": {
+    "n": 112,
+    "min": 2201,
+    "max": 2205,
+    "mean": 2202.714285714286,
+    "offCanvasChanges": 0,
+    "offCanvasCases": 0
+  }
+}

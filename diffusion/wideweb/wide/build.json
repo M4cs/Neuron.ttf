@@ -1,0 +1,293 @@
+{
+  "edition": {
+    "name": "Wide",
+    "dateUTC": "2026-12-28",
+    "conditions": 12288,
+    "contextClasses": 81,
+    "drawChars": 32,
+    "quantiles": 16,
+    "boundaryRows": 2348
+  },
+  "pair": "wide",
+  "first": "a blue toad driving a car",
+  "seed": 0,
+  "lineDigest": "eb2e9922c25deee13c9d25053be006d5dd11710130895bf1f857c3af2751b5a1",
+  "cases": [
+    {
+      "action": "driving",
+      "actor": "toad",
+      "color": "blue",
+      "heldAction": true,
+      "light": "sunset",
+      "prompt": "a blue toad driving a car",
+      "setting": "cherry pond",
+      "subject": 61,
+      "world": 0
+    },
+    {
+      "action": "playing keys",
+      "actor": "cat",
+      "color": null,
+      "heldAction": true,
+      "light": "dawn",
+      "prompt": "a cat playing the piano",
+      "setting": "harbor",
+      "subject": 125,
+      "world": 27
+    },
+    {
+      "action": "reading",
+      "actor": "robot",
+      "color": null,
+      "heldAction": true,
+      "light": "dawn",
+      "prompt": "a robot reading a book beside a pine forest lake at dawn",
+      "setting": "pine lake",
+      "subject": 20,
+      "world": 71
+    },
+    {
+      "action": "playing guitar",
+      "actor": "fox",
+      "color": null,
+      "heldAction": true,
+      "light": "sunset",
+      "prompt": "a fox playing guitar in a quiet harbor at sunset",
+      "setting": "harbor",
+      "subject": 55,
+      "world": 88
+    },
+    {
+      "action": "fishing",
+      "actor": "owl",
+      "color": null,
+      "heldAction": true,
+      "light": "dawn",
+      "prompt": "an owl fishing beside a city canal at dawn",
+      "setting": "canal",
+      "subject": 160,
+      "world": 47
+    },
+    {
+      "action": "flying",
+      "actor": "rabbit",
+      "color": null,
+      "heldAction": true,
+      "light": "moonlight",
+      "prompt": "a flying rabbit in the moonlight",
+      "setting": "cherry pond",
+      "subject": 105,
+      "world": 49
+    },
+    {
+      "action": "flying",
+      "actor": "fox",
+      "color": "purple",
+      "heldAction": false,
+      "light": "moonlight",
+      "prompt": "a purple winged fox",
+      "setting": "pine lake",
+      "subject": 49,
+      "world": 53
+    },
+    {
+      "action": "fishing",
+      "actor": "robot",
+      "color": null,
+      "heldAction": false,
+      "light": "sunset",
+      "prompt": "a lonely robot fishing beneath a cherry blossom tree at sunset",
+      "setting": "cherry pond",
+      "subject": 10,
+      "world": 32
+    },
+    {
+      "action": "driving",
+      "actor": "rabbit",
+      "color": "rose",
+      "heldAction": false,
+      "light": "sunset",
+      "prompt": "a rose rabbit driving a car by a lake at sunset",
+      "setting": "pine lake",
+      "subject": 92,
+      "world": 4
+    },
+    {
+      "action": "playing keys",
+      "actor": "owl",
+      "color": "golden",
+      "heldAction": false,
+      "light": "dawn",
+      "prompt": "a golden owl playing the keyboard at sunrise",
+      "setting": "cherry pond",
+      "subject": 158,
+      "world": 19
+    },
+    {
+      "action": "reading",
+      "actor": "cat",
+      "color": "blue",
+      "heldAction": false,
+      "light": "daylight",
+      "prompt": "a blue cat reading by the water",
+      "setting": "pine lake",
+      "subject": 141,
+      "world": 70
+    },
+    {
+      "action": "playing guitar",
+      "actor": "toad",
+      "color": "green",
+      "heldAction": false,
+      "light": "dawn",
+      "prompt": "a green toad playing a guitar by the canal",
+      "setting": "canal",
+      "subject": 87,
+      "world": 95
+    }
+  ],
+  "held": {
+    "toad": "driving",
+    "cat": "playing keys",
+    "robot": "reading",
+    "fox": "playing guitar",
+    "owl": "fishing",
+    "rabbit": "flying"
+  },
+  "colors": {
+    "robot": [
+      null,
+      "blue",
+      "bronze",
+      "silver",
+      "red"
+    ],
+    "fox": [
+      null,
+      "blue",
+      "red",
+      "golden",
+      "purple"
+    ],
+    "toad": [
+      null,
+      "blue",
+      "green",
+      "purple",
+      "rose"
+    ],
+    "rabbit": [
+      null,
+      "blue",
+      "rose",
+      "silver",
+      "golden"
+    ],
+    "cat": [
+      null,
+      "blue",
+      "golden",
+      "silver",
+      "purple"
+    ],
+    "owl": [
+      null,
+      "blue",
+      "bronze",
+      "golden",
+      "purple"
+    ]
+  },
+  "combinations": 2880,
+  "spellings": 1995000,
+  "models": {
+    "96": {
+      "source": "f589e6d4c4757abb3ac2e21a1c1153b714fa4beed7fc3233bde66b4b25ecb7ca",
+      "bytes": 63484036,
+      "woff2": "313e69482adc5ed23a38a2fc46dca0c0028786efbbb9f8fb196917dc196b8efd",
+      "webBytes": 8969112,
+      "tables": {
+        "COLR": "5cd18ffbab3ac52de540c636473e2fbc70b2e0330ae17d87e4d4c3f63c7884d7",
+        "CPAL": "68176a0078f6fbf57c412fd1184873c0ecfe29b032a5e5ead39c4cb9844b545a",
+        "GDEF": "f9c8ed657b7b8eec2d8be76e7eab28ccf562886c96a2988e2e8e54ef7ff46c41",
+        "GPOS": "8dacb89d4c53b2ac3fed706c419a2e701f690080be9291e2d7c0d04e8b763239",
+        "GSUB": "96ef1fc84e49b38a48580e1bc5f9b2d7df8d83084e52478a06e1f3531a3f1ea6",
+        "OS/2": "5c8d1e68dc1f1350079363e1a4f84ba856bc573657d680a7893c1524bbf41763",
+        "STAT": "f46ef6af21e78b5538e4f892d1b160dab81c893ceb9a20e924a50a3ac9f3a0b5",
+        "cmap": "2a8c3d603a6ca623ee1352a3610ae52fcbe3908ace22e7e69671c036ac346831",
+        "fvar": "bd13ecd0ac167c6f6d57b7cbdc473816f0414691cbf8a18d70d5038b8e8c54bb",
+        "glyf": "52c95b4d0bf2e0360321b2fa4825c5719574ce7c98c12ed5715bc6795d535769",
+        "gvar": "e2e1b6d5e04cff9ac9ad5340760619a6149e0fbda1b903011ce6d1513cce59c0",
+        "hhea": "8c253d7ab445c27418d754852d4cc66895ba1328587973bead451e439b6c6c84",
+        "hmtx": "f13ee5d9507d7019e290e016cbc223c562cab618a58a2b2463b22de9fd5030bd",
+        "loca": "c63eaee7dc5fd996f31f4b46d3046e901c1ff9162607c9b9fcbbf309b997d578",
+        "maxp": "895481eddd019af77b9159cabd5136acb4f0188c6dbc7472c0d88c8887159903",
+        "name": "4605cffb73d7825050abe8e0b32faaf647a61eac32bead1290913499934527b5",
+        "post": "33bd603d6750d7680829e674d48c9609703681c38fe662ef65cdbb1fa4d29732"
+      },
+      "axes": {
+        "PLAY": [
+          0,
+          8,
+          8
+        ]
+      },
+      "raw": "Neuron-Wide-96.ttf",
+      "web": "Neuron-Wide-96.woff2",
+      "size": "9.0"
+    },
+    "192": {
+      "source": "4b33c826119dfc58026de14afa1dca4bd18bc61e2e42567ce0179605cc4be913",
+      "bytes": 63627852,
+      "woff2": "7453f74a11b6c71dec6926878d8727f95864f5d9e297bc6765b084e4024e1ea3",
+      "webBytes": 9008120,
+      "tables": {
+        "COLR": "3f1455b05c02ab79a579ea35572246e5ce84f166b829e6bf239fd10a9c358b4c",
+        "CPAL": "68176a0078f6fbf57c412fd1184873c0ecfe29b032a5e5ead39c4cb9844b545a",
+        "GDEF": "f9c8ed657b7b8eec2d8be76e7eab28ccf562886c96a2988e2e8e54ef7ff46c41",
+        "GPOS": "8dacb89d4c53b2ac3fed706c419a2e701f690080be9291e2d7c0d04e8b763239",
+        "GSUB": "96ef1fc84e49b38a48580e1bc5f9b2d7df8d83084e52478a06e1f3531a3f1ea6",
+        "OS/2": "5c8d1e68dc1f1350079363e1a4f84ba856bc573657d680a7893c1524bbf41763",
+        "STAT": "f46ef6af21e78b5538e4f892d1b160dab81c893ceb9a20e924a50a3ac9f3a0b5",
+        "cmap": "2a8c3d603a6ca623ee1352a3610ae52fcbe3908ace22e7e69671c036ac346831",
+        "fvar": "bd13ecd0ac167c6f6d57b7cbdc473816f0414691cbf8a18d70d5038b8e8c54bb",
+        "glyf": "dc9bf6f41191d7ba5852c84a75266a013f59246591f6b008273254257876d157",
+        "gvar": "3bc6da26b8fad64bb0f842b1ff2f572f06cc7a2af36ad4fff2014142b77f274c",
+        "hhea": "279c400f571882290efad6ffa22007d23f10f53155a5599d56c80f71399330cf",
+        "hmtx": "585760f184007bc17146e9e5710970ba3a1d2f8114995281cd0fa4ee0c09a991",
+        "loca": "66e5c5d8a84fe2623b27e2f630794f996b3379bf15fee27ce1a4ba1d79f437a5",
+        "maxp": "1036a65ac3894eb36dc9e231030ad8fd82351ca6a4eb09a4a18424f2bf86ffde",
+        "name": "4605cffb73d7825050abe8e0b32faaf647a61eac32bead1290913499934527b5",
+        "post": "33bd603d6750d7680829e674d48c9609703681c38fe662ef65cdbb1fa4d29732"
+      },
+      "axes": {
+        "PLAY": [
+          0,
+          8,
+          8
+        ]
+      },
+      "raw": "Neuron-Wide-192.ttf",
+      "web": "Neuron-Wide-192.woff2",
+      "size": "9.0"
+    }
+  },
+  "seeds": [
+    {
+      "value": 0,
+      "digest": "e64857802c611c4669fb39dab46b3df3aed8e1086ae30216b3660893122232bf"
+    },
+    {
+      "value": 1,
+      "digest": "562943e360bf18663c7c993373d832f2ffc884610860c227352c56f1aa83cbbc"
+    },
+    {
+      "value": 5218,
+      "digest": "6654e1da8c827f3aa1023cb47d88b2041107123ebc0c6f2b9957e4a12fa74642"
+    },
+    {
+      "value": 999999999,
+      "digest": "c481c50f0b97a1d2c2058d2a3a20ea83838a25e12dd4cef97140ca6f45240d1b"
+    }
+  ]
+}

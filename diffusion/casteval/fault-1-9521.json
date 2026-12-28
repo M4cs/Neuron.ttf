@@ -1,0 +1,33 @@
+{
+  "batch": 32,
+  "calibration": 297,
+  "checkpoint": "92cac06ae8a4169f96e2f96969e2ba838af0195c9c955ff0d7aaad9d73c5b55c",
+  "classes": [
+    "clean",
+    "offset",
+    "front"
+  ],
+  "confusion": [
+    [
+      297,
+      0,
+      0
+    ],
+    [
+      0,
+      297,
+      0
+    ],
+    [
+      0,
+      0,
+      297
+    ]
+  ],
+  "controls": "430cfb9d4e87d6e6cb6ae754d9935c79512b25833611af099e4c80aedd423fdf",
+  "peak_reserved_bytes": 448790528,
+  "scale": 1,
+  "seed": 9521,
+  "steps": 1500,
+  "train": 1469
+}

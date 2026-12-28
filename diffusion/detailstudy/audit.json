@@ -1,0 +1,263 @@
+{
+  "source": "e6510f52d2015487b538fedc4992d5a5810ff60590aadff5c9de45999fb33283",
+  "reference": "ce608c8fb1de5495b2795f48657ef90415324ca8db81dccc316674f034669b06",
+  "all": {
+    "n": 11520,
+    "mixed": 9508224,
+    "different": 14834992,
+    "irreducible": 14051880,
+    "shifts": 3754908,
+    "noLocal": 650610,
+    "nonuniformCellRate": 0.13433702,
+    "nearestColorError": 0.05239908,
+    "oracleConstantError": 0.04963303,
+    "nearestLayerError": 0.01326281,
+    "noLocalSourceRate": 0.00229804,
+    "noLocalAmongErrors": 0.04385644
+  },
+  "latentSplit": {
+    "train": {
+      "n": 8201,
+      "mixed": 6742668,
+      "different": 10545717,
+      "irreducible": 9979602,
+      "shifts": 2684502,
+      "noLocal": 470744,
+      "nonuniformCellRate": 0.13381776,
+      "nearestColorError": 0.05232366,
+      "oracleConstantError": 0.04951482,
+      "nearestLayerError": 0.01331943,
+      "noLocalSourceRate": 0.00233564,
+      "noLocalAmongErrors": 0.04463841
+    },
+    "test_combo": {
+      "n": 576,
+      "mixed": 424428,
+      "different": 653311,
+      "irreducible": 622675,
+      "shifts": 169150,
+      "noLocal": 29479,
+      "nonuniformCellRate": 0.11993069,
+      "nearestColorError": 0.04615155,
+      "oracleConstantError": 0.04398734,
+      "nearestLayerError": 0.01194919,
+      "noLocalSourceRate": 0.00208247,
+      "noLocalAmongErrors": 0.04512246
+    },
+    "test_design": {
+      "n": 2160,
+      "mixed": 1848257,
+      "different": 2883531,
+      "irreducible": 2732062,
+      "shifts": 721658,
+      "noLocal": 121147,
+      "nonuniformCellRate": 0.13926994,
+      "nearestColorError": 0.05431999,
+      "oracleConstantError": 0.05146661,
+      "nearestLayerError": 0.0135946,
+      "noLocalSourceRate": 0.00228217,
+      "noLocalAmongErrors": 0.04201342
+    },
+    "test_both": {
+      "n": 144,
+      "mixed": 110046,
+      "different": 169252,
+      "irreducible": 161398,
+      "shifts": 43591,
+      "noLocal": 7382,
+      "nonuniformCellRate": 0.12438287,
+      "nearestColorError": 0.04782557,
+      "oracleConstantError": 0.04560626,
+      "nearestLayerError": 0.01231752,
+      "noLocalSourceRate": 0.00208593,
+      "noLocalAmongErrors": 0.04361544
+    },
+    "test_color": {
+      "n": 439,
+      "mixed": 382825,
+      "different": 583181,
+      "irreducible": 556143,
+      "shifts": 136007,
+      "noLocal": 21858,
+      "nonuniformCellRate": 0.14193339,
+      "nearestColorError": 0.05405398,
+      "oracleConstantError": 0.05154787,
+      "nearestLayerError": 0.01260624,
+      "noLocalSourceRate": 0.00202598,
+      "noLocalAmongErrors": 0.03748064
+    }
+  },
+  "action": {
+    "fishing": {
+      "n": 2880,
+      "mixed": 2398213,
+      "different": 3764568,
+      "irreducible": 3577933,
+      "shifts": 1014134,
+      "noLocal": 156605,
+      "nonuniformCellRate": 0.13553269,
+      "nearestColorError": 0.05318773,
+      "oracleConstantError": 0.05055086,
+      "nearestLayerError": 0.0143282,
+      "noLocalSourceRate": 0.0022126,
+      "noLocalAmongErrors": 0.04159973
+    },
+    "flying": {
+      "n": 2880,
+      "mixed": 2502390,
+      "different": 3826350,
+      "irreducible": 3629028,
+      "shifts": 871299,
+      "noLocal": 163381,
+      "nonuniformCellRate": 0.14142015,
+      "nearestColorError": 0.05406062,
+      "oracleConstantError": 0.05127275,
+      "nearestLayerError": 0.01231016,
+      "noLocalSourceRate": 0.00230833,
+      "noLocalAmongErrors": 0.04269892
+    },
+    "reading": {
+      "n": 2880,
+      "mixed": 2197771,
+      "different": 3472370,
+      "irreducible": 3297450,
+      "shifts": 849295,
+      "noLocal": 149211,
+      "nonuniformCellRate": 0.1242049,
+      "nearestColorError": 0.04905941,
+      "oracleConstantError": 0.04658805,
+      "nearestLayerError": 0.01199927,
+      "noLocalSourceRate": 0.00210813,
+      "noLocalAmongErrors": 0.04297094
+    },
+    "playing guitar": {
+      "n": 2880,
+      "mixed": 2409850,
+      "different": 3771704,
+      "irreducible": 3547469,
+      "shifts": 1020180,
+      "noLocal": 181413,
+      "nonuniformCellRate": 0.13619034,
+      "nearestColorError": 0.05328855,
+      "oracleConstantError": 0.05012045,
+      "nearestLayerError": 0.01441362,
+      "noLocalSourceRate": 0.0025631,
+      "noLocalAmongErrors": 0.04809842
+    }
+  },
+  "regionsByNativeMask": {
+    "environment": {
+      "cells": 45056228,
+      "mixed": 3312623,
+      "different": 5409077,
+      "irreducible": 5082272,
+      "noLocal": 239693,
+      "highCount": 180160349,
+      "lowCount": 180224912,
+      "intersection": 178611982,
+      "nonuniformCellRate": 0.07352198,
+      "nearestColorError": 0.03001293,
+      "oracleConstantError": 0.02819961,
+      "nearestMaskIoU": 0.98260857,
+      "noLocalSourceRate": 0.00132997
+    },
+    "actor": {
+      "cells": 10163360,
+      "mixed": 3127489,
+      "different": 4687005,
+      "irreducible": 4512559,
+      "noLocal": 202094,
+      "highCount": 40680865,
+      "lowCount": 40653440,
+      "intersection": 39947232,
+      "nonuniformCellRate": 0.30772195,
+      "nearestColorError": 0.11529172,
+      "oracleConstantError": 0.11100067,
+      "nearestMaskIoU": 0.96521037,
+      "noLocalSourceRate": 0.00497114
+    },
+    "interactive prop": {
+      "cells": 3151036,
+      "mixed": 1151959,
+      "different": 1708333,
+      "irreducible": 1634988,
+      "noLocal": 81150,
+      "highCount": 12602869,
+      "lowCount": 12604144,
+      "intersection": 12095387,
+      "nonuniformCellRate": 0.36558103,
+      "nearestColorError": 0.13553741,
+      "oracleConstantError": 0.12971829,
+      "nearestMaskIoU": 0.92249329,
+      "noLocalSourceRate": 0.00643836
+    },
+    "foreground": {
+      "cells": 12408256,
+      "mixed": 1916153,
+      "different": 3030577,
+      "irreducible": 2822061,
+      "noLocal": 127673,
+      "highCount": 49671437,
+      "lowCount": 49633024,
+      "intersection": 48706011,
+      "nonuniformCellRate": 0.15442565,
+      "nearestColorError": 0.06105969,
+      "oracleConstantError": 0.05685853,
+      "nearestMaskIoU": 0.96259887,
+      "noLocalSourceRate": 0.00257234
+    }
+  },
+  "nonuniformRange": {
+    "minMixed": 371,
+    "minId": 2846,
+    "maxMixed": 1305,
+    "maxId": 9988
+  },
+  "contactCount": 20160,
+  "hiddenAnchors": 0,
+  "contacts": {
+    "fishing nearGrip": {
+      "n": 2880,
+      "min": 2.75,
+      "max": 2.75,
+      "mean": 2.75
+    },
+    "fishing farGrip": {
+      "n": 2880,
+      "min": 2.25,
+      "max": 2.75,
+      "mean": 2.41666667
+    },
+    "flying wingRoot": {
+      "n": 2880,
+      "min": 1.25,
+      "max": 1.25,
+      "mean": 1.25
+    },
+    "reading nearGrip": {
+      "n": 2880,
+      "min": 2.75,
+      "max": 2.75,
+      "mean": 2.75
+    },
+    "reading farGrip": {
+      "n": 2880,
+      "min": 2.25,
+      "max": 2.75,
+      "mean": 2.41666667
+    },
+    "playing guitar nearGrip": {
+      "n": 2880,
+      "min": 2.75,
+      "max": 2.75,
+      "mean": 2.75
+    },
+    "playing guitar farGrip": {
+      "n": 2880,
+      "min": 2.25,
+      "max": 2.75,
+      "mean": 2.41666667
+    }
+  },
+  "issues": {}
+}

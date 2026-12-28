@@ -1,0 +1,903 @@
+{
+  "actionInventory": [
+    "driving",
+    "riding",
+    "fishing",
+    "playing keys",
+    "playing guitar",
+    "reading",
+    "flying",
+    "eating",
+    "holding",
+    "pouring",
+    "painting"
+  ],
+  "actors": [
+    "robot",
+    "fox",
+    "toad",
+    "cat",
+    "owl",
+    "rabbit",
+    "red panda",
+    "wizard"
+  ],
+  "approximateCases": 115,
+  "calibration": {
+    "distinctPlaces": 8,
+    "distinctSubjects": 25,
+    "distinctVerbs": 13,
+    "leadSubjects": {
+      "-": 1,
+      "cat": 2,
+      "dog": 1,
+      "fox": 1,
+      "jellyfish": 1,
+      "mug": 1,
+      "owl": 1,
+      "rabbit": 1,
+      "red panda": 1,
+      "robot": 3,
+      "sunflower": 1,
+      "toad": 2,
+      "wizard": 2,
+      "wombat": 1
+    },
+    "longest": 58,
+    "n": 24,
+    "negative": 5,
+    "outsideSlots": 0,
+    "positive": 19,
+    "subjectSlots": {
+      "0": 1,
+      "1": 4,
+      "2": 14
+    },
+    "types": {
+      "active": 1,
+      "control": 10,
+      "negative abstract": 1,
+      "negative empty": 1,
+      "negative language": 1,
+      "negative noise": 1,
+      "negative unrelated": 1,
+      "outside": 1,
+      "passive": 1,
+      "place only": 1,
+      "relation": 2,
+      "single": 2,
+      "typo": 1
+    },
+    "verbs": {
+      "-": 3,
+      "chasing": 1,
+      "driving": 2,
+      "eating": 1,
+      "fishing": 1,
+      "flying": 1,
+      "holding": 1,
+      "left of": 1,
+      "painting": 1,
+      "playing guitar": 1,
+      "playing keys": 2,
+      "pouring": 1,
+      "reading": 1,
+      "riding": 2
+    },
+    "worlds": {
+      "-": 11,
+      "canal": 1,
+      "city": 1,
+      "desert": 1,
+      "harbor": 1,
+      "mountains": 1,
+      "rainy harbor": 1,
+      "sea cliffs": 1,
+      "underwater reef": 1
+    }
+  },
+  "canonicalInput": "11b1320b396d0bb0eff4f3765cf34bb288e0540154ef5b5f54be6fdb07fa14e9",
+  "held": {
+    "distinctPlaces": 38,
+    "distinctSubjects": 108,
+    "distinctVerbs": 53,
+    "leadSubjects": {
+      "-": 13,
+      "aardvark": 1,
+      "astronaut": 1,
+      "axolotl": 1,
+      "bass": 1,
+      "bear": 1,
+      "bicycle": 1,
+      "bird": 1,
+      "bulldozer": 1,
+      "cactus flower": 1,
+      "calico cat": 1,
+      "capybara": 1,
+      "cassette tape": 1,
+      "cat": 12,
+      "chaise longue": 1,
+      "corgi": 1,
+      "cow": 2,
+      "daffodil": 1,
+      "dog": 3,
+      "donut": 1,
+      "dragon": 1,
+      "fire engine": 1,
+      "fox": 15,
+      "frog": 2,
+      "grizzly": 1,
+      "heron": 1,
+      "hot air balloon": 1,
+      "hummingbird": 1,
+      "jeans": 1,
+      "kiwi bird": 1,
+      "lemon": 1,
+      "lighthouse": 1,
+      "moth": 1,
+      "motorcycle": 1,
+      "mouse": 1,
+      "mug": 1,
+      "mushroom": 1,
+      "octopus": 1,
+      "otter": 1,
+      "owl": 11,
+      "pangolin": 1,
+      "penguin": 3,
+      "piano": 1,
+      "pickup": 1,
+      "pig": 1,
+      "platypus": 1,
+      "rabbit": 9,
+      "red panda": 9,
+      "retro computer": 1,
+      "robot": 20,
+      "sax": 1,
+      "snake": 1,
+      "spaceship": 1,
+      "submarine": 2,
+      "toad": 11,
+      "train": 1,
+      "turntable": 1,
+      "whale": 3,
+      "wizard": 10,
+      "zeppelin": 1
+    },
+    "longest": 148,
+    "n": 200,
+    "negative": 30,
+    "outsideSlots": 15,
+    "positive": 170,
+    "subjectSlots": {
+      "0": 13,
+      "1": 37,
+      "2": 120
+    },
+    "types": {
+      "actor first": 20,
+      "colloquial": 16,
+      "distractor": 10,
+      "fragment": 8,
+      "indirect": 8,
+      "inversion": 2,
+      "negation": 6,
+      "negative abstract": 5,
+      "negative empty": 1,
+      "negative language": 6,
+      "negative noise": 5,
+      "negative partial": 5,
+      "negative unrelated": 8,
+      "nested": 6,
+      "new action": 10,
+      "occlusion": 8,
+      "outside": 12,
+      "passive": 10,
+      "place only": 12,
+      "relation": 10,
+      "single": 16,
+      "spelling": 4,
+      "typo": 12
+    },
+    "verbs": {
+      "-": 28,
+      "above": 1,
+      "baking": 1,
+      "balancing": 1,
+      "behind": 2,
+      "beside": 2,
+      "breaching": 1,
+      "chasing": 2,
+      "conducting": 1,
+      "dancing": 1,
+      "docking": 1,
+      "doing a kickflip": 1,
+      "dreaming of": 2,
+      "driving": 10,
+      "eating": 6,
+      "emerging from": 1,
+      "facing": 1,
+      "fishing": 8,
+      "floating above": 1,
+      "flying": 8,
+      "high fiving": 1,
+      "holding": 7,
+      "hovering": 2,
+      "hugging": 3,
+      "inside": 2,
+      "juggling": 1,
+      "jumping over": 2,
+      "knitting": 1,
+      "on top of": 3,
+      "paddling": 1,
+      "painting": 6,
+      "perched on": 1,
+      "photographing": 1,
+      "piloting": 1,
+      "playing guitar": 7,
+      "playing keys": 6,
+      "playing music": 1,
+      "playing tag": 1,
+      "pouring": 6,
+      "pushing": 1,
+      "reading": 9,
+      "reflected in": 1,
+      "repairing": 1,
+      "riding": 14,
+      "right of": 2,
+      "sleeping under": 1,
+      "surfing": 1,
+      "swimming": 1,
+      "swimming past": 2,
+      "towing": 1,
+      "under": 1,
+      "watching": 1,
+      "watering": 1,
+      "wrapped around": 1
+    },
+    "worlds": {
+      "-": 48,
+      "airport": 1,
+      "apartment": 1,
+      "autumn village": 4,
+      "bar": 1,
+      "canal": 6,
+      "cherry grove": 3,
+      "cherry pond": 3,
+      "city": 8,
+      "deep space": 8,
+      "desert": 1,
+      "fireplace": 1,
+      "floating citadel": 3,
+      "forest": 7,
+      "harbor": 3,
+      "jazz club": 1,
+      "kitchen": 2,
+      "lavender field": 1,
+      "library": 1,
+      "mountains": 8,
+      "ocean": 2,
+      "pine lake": 3,
+      "pine mountain lake": 5,
+      "pond": 1,
+      "puddle": 1,
+      "rainforest": 1,
+      "rainy harbor": 8,
+      "room": 1,
+      "sea cliffs": 6,
+      "shopfront": 1,
+      "shore": 1,
+      "snow": 5,
+      "station": 2,
+      "theater": 1,
+      "tokyo": 11,
+      "train": 1,
+      "underwater reef": 7,
+      "valley": 1,
+      "village": 1
+    }
+  },
+  "labels": {
+    "acoustic guitar": {
+      "id": 804,
+      "name": "acoustic-guitar"
+    },
+    "axolotl": {
+      "id": 572,
+      "name": "axolotl"
+    },
+    "bass": {
+      "id": 732,
+      "name": "bass"
+    },
+    "bathtub": {
+      "id": 317,
+      "name": "bathtub"
+    },
+    "bear": {
+      "id": 61,
+      "name": "bear"
+    },
+    "bicycle": {
+      "id": 454,
+      "name": "bicycle"
+    },
+    "bird": {
+      "id": 64,
+      "name": "bird"
+    },
+    "bowl with spoon": {
+      "id": 203,
+      "name": "bowl-with-spoon"
+    },
+    "bulldozer": {
+      "id": 1030,
+      "name": "bulldozer"
+    },
+    "butterfly": {
+      "id": 72,
+      "name": "butterfly"
+    },
+    "cactus": {
+      "id": 73,
+      "name": "cactus"
+    },
+    "cactus flower": {
+      "id": 883,
+      "name": "cactus-flower"
+    },
+    "cake": {
+      "id": 201,
+      "name": "birthday-cake"
+    },
+    "calico cat": {
+      "id": 582,
+      "name": "calico-cat"
+    },
+    "canoe": {
+      "id": 459,
+      "name": "canoe"
+    },
+    "capybara": {
+      "id": 571,
+      "name": "capybara"
+    },
+    "car": {
+      "id": 450,
+      "name": "automobile"
+    },
+    "cassette tape": {
+      "id": 569,
+      "name": "cassette-tape"
+    },
+    "cat": {
+      "id": 75,
+      "name": "cat"
+    },
+    "chair": {
+      "id": 332,
+      "name": "chair"
+    },
+    "coffee": {
+      "id": 1090,
+      "name": "takeaway-cup"
+    },
+    "coffee to go": {
+      "id": 629,
+      "name": "coffee-to-go"
+    },
+    "convertible": {
+      "id": 550,
+      "name": "convertible"
+    },
+    "coral": {
+      "id": 80,
+      "name": "coral"
+    },
+    "corgi": {
+      "id": 576,
+      "name": "corgi"
+    },
+    "couch and lamp": {
+      "id": 339,
+      "name": "couch-and-lamp"
+    },
+    "cow": {
+      "id": 81,
+      "name": "cow"
+    },
+    "crane bird": {
+      "id": 774,
+      "name": "crane-bird"
+    },
+    "crescent moon": {
+      "id": 468,
+      "name": "crescent-moon"
+    },
+    "crystal": {
+      "id": 356,
+      "name": "gem-stone"
+    },
+    "crystal ball": {
+      "id": 14,
+      "name": "crystal-ball"
+    },
+    "crystal cluster": {
+      "id": 647,
+      "name": "crystal-cluster"
+    },
+    "cup": {
+      "id": 248,
+      "name": "hot-beverage"
+    },
+    "daffodil": {
+      "id": 848,
+      "name": "daffodil"
+    },
+    "dog": {
+      "id": 87,
+      "name": "dog"
+    },
+    "donut": {
+      "id": 230,
+      "name": "doughnut"
+    },
+    "dragon": {
+      "id": 91,
+      "name": "dragon"
+    },
+    "duck": {
+      "id": 92,
+      "name": "duck"
+    },
+    "electric guitar": {
+      "id": 609,
+      "name": "electric-guitar"
+    },
+    "emerald": {
+      "id": 1075,
+      "name": "emerald"
+    },
+    "fern": {
+      "id": 867,
+      "name": "fern"
+    },
+    "fire engine": {
+      "id": 475,
+      "name": "fire-engine"
+    },
+    "first quarter moon": {
+      "id": 476,
+      "name": "first-quarter-moon"
+    },
+    "fish": {
+      "id": 100,
+      "name": "fish"
+    },
+    "fishing pole": {
+      "id": 18,
+      "name": "fishing-pole"
+    },
+    "fox": {
+      "id": 104,
+      "name": "fox"
+    },
+    "frog": {
+      "id": 105,
+      "name": "frog"
+    },
+    "full moon": {
+      "id": 480,
+      "name": "full-moon"
+    },
+    "gramophone": {
+      "id": 816,
+      "name": "gramophone"
+    },
+    "grizzly": {
+      "id": 686,
+      "name": "grizzly"
+    },
+    "guitar": {
+      "id": 362,
+      "name": "guitar"
+    },
+    "heron": {
+      "id": 775,
+      "name": "heron"
+    },
+    "hot air balloon": {
+      "id": 561,
+      "name": "hot-air-balloon"
+    },
+    "hummingbird": {
+      "id": 602,
+      "name": "hummingbird"
+    },
+    "jeans": {
+      "id": 369,
+      "name": "jeans"
+    },
+    "jellyfish": {
+      "id": 120,
+      "name": "jellyfish"
+    },
+    "kayak": {
+      "id": 1048,
+      "name": "kayak"
+    },
+    "kiwi bird": {
+      "id": 777,
+      "name": "kiwi-bird"
+    },
+    "lantern": {
+      "id": 407,
+      "name": "red-paper-lantern"
+    },
+    "latte": {
+      "id": 628,
+      "name": "latte"
+    },
+    "lavender flower": {
+      "id": 860,
+      "name": "lavender-flower"
+    },
+    "lemon": {
+      "id": 256,
+      "name": "lemon"
+    },
+    "lighthouse": {
+      "id": 559,
+      "name": "lighthouse"
+    },
+    "luggage": {
+      "id": 493,
+      "name": "luggage"
+    },
+    "manta ray": {
+      "id": 588,
+      "name": "manta-ray"
+    },
+    "motorcycle": {
+      "id": 500,
+      "name": "motorcycle"
+    },
+    "mouse": {
+      "id": 136,
+      "name": "mouse"
+    },
+    "mug": {
+      "id": 665,
+      "name": "coffee-mug"
+    },
+    "mushroom": {
+      "id": 265,
+      "name": "mushroom"
+    },
+    "musical keyboard": {
+      "id": 388,
+      "name": "musical-keyboard"
+    },
+    "octopus": {
+      "id": 138,
+      "name": "octopus"
+    },
+    "offroad truck": {
+      "id": 631,
+      "name": "offroad-truck"
+    },
+    "open book": {
+      "id": 394,
+      "name": "open-book"
+    },
+    "orange slice": {
+      "id": 908,
+      "name": "orange-slice"
+    },
+    "otter": {
+      "id": 140,
+      "name": "otter"
+    },
+    "owl": {
+      "id": 141,
+      "name": "owl"
+    },
+    "penguin": {
+      "id": 147,
+      "name": "penguin"
+    },
+    "piano": {
+      "id": 608,
+      "name": "grand-piano"
+    },
+    "pickup": {
+      "id": 508,
+      "name": "pickup-truck"
+    },
+    "pig": {
+      "id": 149,
+      "name": "pig"
+    },
+    "pizza": {
+      "id": 277,
+      "name": "pizza"
+    },
+    "planet": {
+      "id": 515,
+      "name": "ringed-planet"
+    },
+    "postbox": {
+      "id": 403,
+      "name": "postbox"
+    },
+    "rabbit": {
+      "id": 153,
+      "name": "rabbit"
+    },
+    "racing car": {
+      "id": 512,
+      "name": "racing-car"
+    },
+    "red panda": {
+      "id": 570,
+      "name": "red-panda"
+    },
+    "retro computer": {
+      "id": 567,
+      "name": "retro-computer"
+    },
+    "roadster": {
+      "id": 630,
+      "name": "roadster"
+    },
+    "robot": {
+      "id": 443,
+      "name": "robot"
+    },
+    "rock": {
+      "id": 516,
+      "name": "rock"
+    },
+    "rowboat": {
+      "id": 1049,
+      "name": "rowboat"
+    },
+    "ruby": {
+      "id": 1074,
+      "name": "ruby"
+    },
+    "satellite": {
+      "id": 521,
+      "name": "satellite"
+    },
+    "sax": {
+      "id": 412,
+      "name": "saxophone"
+    },
+    "scarf": {
+      "id": 413,
+      "name": "scarf"
+    },
+    "scooter": {
+      "id": 499,
+      "name": "motor-scooter"
+    },
+    "skateboard": {
+      "id": 524,
+      "name": "skateboard"
+    },
+    "snake": {
+      "id": 170,
+      "name": "snake"
+    },
+    "snowman": {
+      "id": 528,
+      "name": "snowman"
+    },
+    "spaceship": {
+      "id": 564,
+      "name": "space-shuttle"
+    },
+    "spellbook": {
+      "id": 558,
+      "name": "spellbook"
+    },
+    "steaming bowl": {
+      "id": 296,
+      "name": "steaming-bowl"
+    },
+    "submarine": {
+      "id": 562,
+      "name": "submarine"
+    },
+    "sunflower": {
+      "id": 175,
+      "name": "sunflower"
+    },
+    "surfboard": {
+      "id": 1050,
+      "name": "surfboard"
+    },
+    "tabby cat": {
+      "id": 718,
+      "name": "tabby-cat"
+    },
+    "tangerine": {
+      "id": 302,
+      "name": "tangerine"
+    },
+    "teacup": {
+      "id": 303,
+      "name": "teacup-without-handle"
+    },
+    "teapot": {
+      "id": 304,
+      "name": "teapot"
+    },
+    "toad": {
+      "id": 551,
+      "name": "toad"
+    },
+    "train": {
+      "id": 539,
+      "name": "train"
+    },
+    "turntable": {
+      "id": 606,
+      "name": "turntable"
+    },
+    "tuxedo cat": {
+      "id": 719,
+      "name": "tuxedo-cat"
+    },
+    "ufo": {
+      "id": 477,
+      "name": "flying-saucer"
+    },
+    "umbrella": {
+      "id": 543,
+      "name": "umbrella"
+    },
+    "whale": {
+      "id": 186,
+      "name": "whale"
+    },
+    "window": {
+      "id": 440,
+      "name": "window"
+    },
+    "wizard": {
+      "id": 442,
+      "name": "person-mage"
+    },
+    "wombat": {
+      "id": 683,
+      "name": "wombat"
+    },
+    "zeppelin": {
+      "id": 566,
+      "name": "zeppelin"
+    }
+  },
+  "outsideSubjects": [
+    "aardvark",
+    "astronaut",
+    "chaise longue",
+    "didgeridoo",
+    "escalator",
+    "hot tub",
+    "moth",
+    "orange",
+    "pangolin",
+    "penny farthing",
+    "platypus",
+    "snow globe",
+    "snow pile",
+    "space station",
+    "tunnel"
+  ],
+  "pairedRows": [
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      10,
+      11
+    ],
+    [
+      12,
+      13
+    ],
+    [
+      14,
+      15
+    ],
+    [
+      16,
+      17
+    ],
+    [
+      18,
+      19
+    ],
+    [
+      20,
+      21
+    ],
+    [
+      22,
+      23
+    ],
+    [
+      24,
+      25
+    ],
+    [
+      26,
+      27
+    ],
+    [
+      28,
+      29
+    ],
+    [
+      30,
+      31
+    ],
+    [
+      32,
+      33
+    ],
+    [
+      34,
+      35
+    ],
+    [
+      36,
+      37
+    ],
+    [
+      38,
+      39
+    ]
+  ],
+  "schema": 1,
+  "sha256": {
+    "acceptable.json": "8a191b6ca70d5e40c4e9e49bc0470009ef373c8263a9fc32734047c2647c4e35",
+    "calibration.json": "f9e3911ae4bfae2ca64bd318f69e737e10ba18f9eb815678ff5b46d963e319e4",
+    "held.json": "cd045b66a0aba70015bf4d071932becef7b301f74126ed22c411b78e73985bbd"
+  },
+  "worldInventory": [
+    "mountains",
+    "sea cliffs",
+    "cherry grove",
+    "cherry pond",
+    "pine lake",
+    "city",
+    "canal",
+    "harbor",
+    "deep space",
+    "autumn village",
+    "tokyo",
+    "underwater reef",
+    "floating citadel",
+    "pine mountain lake",
+    "rainy harbor"
+  ]
+}

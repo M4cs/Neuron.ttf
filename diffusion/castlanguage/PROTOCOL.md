@@ -1,0 +1,11 @@
+# Cast vocabulary transfer
+
+The six positive action outputs match the native Cast order. The seventh output abstains. The goal is to admit previously unsupported ways of expressing those actions while keeping existing exact inputs and rejecting mismatched objects.
+
+The supervised resource is fit.psv. The development set supplies 30 positive and 30 same-domain control families to select global thresholds. The reserved test has 60 intended approximations, ten per action, and 60 other actions often mentioning a valid target noun. Each held family has one main label. Match verb roots and inflections against all supervised verb and noun families before fitting. A separate stress panel covers 36 familiar-root phrases, 24 conflicts, 12 negation or mixed clauses and 12 malformed strings. Generate 10,000 synthetic nonce words with seed 625647 and valid object suffixes. Record each accidental positive and its root.
+
+The development and reserved panels are small and authored here. Some wording appeared in a previous four-action study, which informed the training strategy. A held family can occur in unlabeled Princeton WordNet. Do not call this an unseen dictionary or independent human study. Several target actions approximate a related verb, e.g. traveling in a car, driving, or playing the ivories. Report positives, abstentions, wrong actions and false acceptances for every panel, plus noun-only and verb-only comparisons.
+
+Freeze the supervised data, panels, compiler hooks and source font before learning. Freeze the learned model before opening the score report. Do not alter scores by changing labels afterward. If further tuning is justified, preserve the first model and test changes on a fresh panel.
+
+The candidate must run through stock GSUB, preserving both selector fields of all 1,995,000 original spellings at one scheduled seed each. Check learned decisions for at least three actor and place variants. Compare the selector to a separate numerical implementation. For full font inference, validate all nine PLAY settings and byte-level trace IDs against the numerical sampler on actual accepted cases. Check that all rejected full lines emit no color glyphs. Browser verification uses a script-free page. Do not change stable sources or the published model.

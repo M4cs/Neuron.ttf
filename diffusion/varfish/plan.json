@@ -1,0 +1,143 @@
+{
+  "version": 1,
+  "name": "Varfish",
+  "actor": "fox",
+  "action": "fishing",
+  "object": "fishing rod",
+  "width": 192,
+  "height": 128,
+  "transparent": 16,
+  "defaultColor": "blue",
+  "colors": [
+    "blue",
+    "golden",
+    "red",
+    "purple"
+  ],
+  "lights": [
+    "daylight",
+    "sunset",
+    "moonlight",
+    "dawn"
+  ],
+  "foxes": {
+    "train": [
+      "fern",
+      "dune",
+      "spur",
+      "brook"
+    ],
+    "test": [
+      "frost",
+      "kit"
+    ]
+  },
+  "props": {
+    "train": [
+      "jetty",
+      "skiff",
+      "creel",
+      "stool"
+    ],
+    "test": [
+      "raft",
+      "lantern"
+    ]
+  },
+  "heldPairs": [
+    [
+      "fern",
+      "skiff"
+    ],
+    [
+      "dune",
+      "creel"
+    ],
+    [
+      "spur",
+      "stool"
+    ],
+    [
+      "brook",
+      "jetty"
+    ]
+  ],
+  "trainingWorlds": [
+    "mountains",
+    "cherry grove",
+    "city",
+    "sea cliffs",
+    "cherry pond",
+    "pine lake",
+    "harbor"
+  ],
+  "reservedWorlds": [
+    "canal"
+  ],
+  "parts": [
+    "clear",
+    "head",
+    "eye",
+    "torso",
+    "neck",
+    "farArm",
+    "nearArm",
+    "farHand",
+    "nearHand",
+    "farLeg",
+    "nearLeg",
+    "farFoot",
+    "nearFoot",
+    "tail",
+    "ear",
+    "frontSupport",
+    "rearSupport",
+    "rod",
+    "reel",
+    "line",
+    "float",
+    "ripple",
+    "seat",
+    "lash",
+    "pail",
+    "reed",
+    "cargo",
+    "wood",
+    "peg",
+    "gear",
+    "trim",
+    "farGrip",
+    "nearGrip",
+    "rodTip",
+    "flag"
+  ],
+  "poseTrainStop": 200,
+  "pose": {
+    "lean": [
+      -10,
+      -8,
+      -6,
+      -4
+    ],
+    "bend": [
+      -2,
+      0,
+      2
+    ],
+    "reach": [
+      -2,
+      0,
+      2
+    ],
+    "pitch": [
+      -2,
+      0,
+      2
+    ],
+    "gesture": [
+      "tucked",
+      "upright"
+    ]
+  },
+  "generator": "Original profile fishing rig, layered fox portraits and handcrafted fishing equipment on the Unified 16-color grid. No external assets."
+}

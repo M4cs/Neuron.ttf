@@ -1,0 +1,145 @@
+{
+  "bodyAttached": 3080,
+  "bodyPortraitOverlap": {
+    "count": 3080,
+    "max": 899.0,
+    "mean": 375.192208,
+    "min": 128.0
+  },
+  "contacts": {
+    "foot": {
+      "count": 3080,
+      "max": 25.0,
+      "mean": 25.0,
+      "min": 25.0
+    },
+    "hand": {
+      "count": 3080,
+      "max": 25.0,
+      "mean": 25.0,
+      "min": 25.0
+    },
+    "saddleBack": {
+      "count": 3080,
+      "max": 25.0,
+      "mean": 22.857143,
+      "min": 18.0
+    }
+  },
+  "coveredMountEyeCenters": 0,
+  "headOcclusionPct": {
+    "count": 120,
+    "max": 17.936439,
+    "mean": 11.690975,
+    "min": 3.733766
+  },
+  "mountOcclusionPct": {
+    "all": {
+      "count": 3080,
+      "max": 32.504537,
+      "mean": 18.241635,
+      "min": 13.41499
+    },
+    "byType": {
+      "bear": {
+        "count": 280,
+        "max": 24.482759,
+        "mean": 18.824386,
+        "min": 16.229221
+      },
+      "bird": {
+        "count": 280,
+        "max": 22.196007,
+        "mean": 16.254501,
+        "min": 13.70662
+      },
+      "cat": {
+        "count": 280,
+        "max": 22.649728,
+        "mean": 17.269449,
+        "min": 14.917127
+      },
+      "dog": {
+        "count": 280,
+        "max": 22.722323,
+        "mean": 17.520954,
+        "min": 14.996054
+      },
+      "fox": {
+        "count": 280,
+        "max": 22.903811,
+        "mean": 17.568959,
+        "min": 14.917127
+      },
+      "pelican": {
+        "count": 280,
+        "max": 21.941924,
+        "mean": 16.050482,
+        "min": 13.41499
+      },
+      "rabbit": {
+        "count": 280,
+        "max": 25.607985,
+        "mean": 19.67926,
+        "min": 17.000789
+      },
+      "red panda": {
+        "count": 280,
+        "max": 22.940109,
+        "mean": 17.368583,
+        "min": 14.901342
+      },
+      "robot": {
+        "count": 280,
+        "max": 21.651543,
+        "mean": 16.325614,
+        "min": 13.983669
+      },
+      "toad": {
+        "count": 280,
+        "max": 25.245009,
+        "mean": 18.878343,
+        "min": 15.937591
+      },
+      "wizard": {
+        "count": 280,
+        "max": 32.504537,
+        "mean": 24.91746,
+        "min": 21.055701
+      }
+    },
+    "held": {
+      "count": 154,
+      "max": 30.688828,
+      "mean": 18.702078,
+      "min": 14.544139
+    },
+    "pose4": {
+      "count": 616,
+      "max": 32.504537,
+      "mean": 18.96471,
+      "min": 14.362788
+    }
+  },
+  "mountRows": "ec6a0f16631fee7daaf768619c562f733bd37257ed827e512b2de96e2972f540",
+  "mountSource": "d07d9286530ed5174ca088997e58a7adcf4dea294b11435ea63144fc4d87eeea",
+  "mounts": 56,
+  "mouthAndEyeCaveat": "5x5 around mount eye, and rider head area including any hat or beard.",
+  "overlapEyeWindow": 0,
+  "pairs": 3080,
+  "pairsIncludingPortraitVariants": 6720,
+  "portraits": {
+    "bear": "8195b70899c1b277aa22cb75babb280de908f395da805dd9a14d1db529f41250",
+    "bird": "2350752ae51828519b16515de3f0569d60b884a19a390539618a416e2a5d3a23",
+    "cat": "9acbe628266fcb8036776ee898c692c437612da8a8ab766d7cb1e6b1a043b6f1",
+    "dog": "9a3be8a84318873ca21730d140fff81eb8406c47e895a9c8855810d410708024",
+    "fox": "65dbb0dcd9a3688e48f6c2b2e08fb9c6e1a15fd0714a79de2c25931cdc4a0b63",
+    "pelican": "d5d6bfcf2df278edaf6061f4b961ccfe9b9777b5fee663afc4d2e5f1e3031d21",
+    "rabbit": "18da77492363953be461cdbdb12e860dadb8d9ab61ca07d537ff2fd5cd443688",
+    "red panda": "1f3d62a9c0a48595be0542ac120ea1fdb47ea7aba472a9c5b73f2fa259dbfc22",
+    "robot": "83fe02bdfc2f73b37ef9cdda8e57af41ac20a86487e4d8ba7cbea798e0408a6d",
+    "toad": "2efac2e5f910807cb5609319ef89f04e50d6de36481fcaedf700b868d7bc6505",
+    "wizard": "c64720b0a318e7ee4ccffaba97f457ed315b1383b1caba964e0f18f0cb0c49a3"
+  },
+  "riders": 55
+}

@@ -1,0 +1,36 @@
+{
+  "ablations": {
+    "replication.psv": {
+      "negative": {
+        "joint": 22,
+        "lastNoun": 0,
+        "n": 24,
+        "verbAlone": 22
+      },
+      "root": {
+        "joint": 15,
+        "lastNoun": 23,
+        "n": 24,
+        "verbAlone": 12
+      }
+    },
+    "test.psv": {
+      "negative": {
+        "joint": 40,
+        "lastNoun": 9,
+        "n": 40,
+        "verbAlone": 34
+      },
+      "root": {
+        "joint": 17,
+        "lastNoun": 34,
+        "n": 40,
+        "verbAlone": 15
+      }
+    }
+  },
+  "switch": {
+    "the purple fox practices a poem by the canal at dawn": "the purple fox reading by the canal at dawn",
+    "the purple fox practices a song by the canal at dawn": "the purple fox playing guitar by the canal at dawn"
+  }
+}

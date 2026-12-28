@@ -1,0 +1,19 @@
+{
+  "entries": 81638656,
+  "mismatches": 0,
+  "models": {
+    "bit9": 8792064,
+    "edge16": 27787264,
+    "edge9": 8792064,
+    "factor-bit9": 8792064,
+    "factor-edge9": 8792064,
+    "posterior-bit9": 8792064,
+    "posterior-edge9": 8792064,
+    "review0-edge9": 274752,
+    "review25-edge9": 274752,
+    "review50-edge9": 274752,
+    "review75-edge9": 274752
+  },
+  "support": "4794d74a7a265d20e8d2425c0fabe4bb76e1e03791d4beede22c5eea627247c6",
+  "training": "f97df986d263e08a9c225f34408afeb16db591b03877a83ce3f3ac986c220bfc"
+}

@@ -1,0 +1,698 @@
+{
+  "transfer": [
+    {
+      "id": 8424,
+      "split": "test_transfer",
+      "caption": "a pelican riding a bicycle in a rainbow valley in daylight",
+      "source": "varmix/pelican/cycling/0/0/varvalley/87",
+      "sha256": "8d42e3f403e48c86c30c54774ea414aa719d413630bf5b129e6d86845e72375f"
+    },
+    {
+      "id": 8892,
+      "split": "test_transfer",
+      "caption": "a tiger riding a motorcycle in the desert at sunset",
+      "source": "varmix/tiger/riding/0/0/varweather/89",
+      "sha256": "f4966ac58581f45e883dfae1071f64fdb2599cf3cc0a836341258db613036400"
+    },
+    {
+      "id": 8928,
+      "split": "test_transfer",
+      "caption": "a dog driving a car in the desert in daylight",
+      "source": "varmix/dog/driving/0/0/varweather/87",
+      "sha256": "b275d6148b7aa263a4fb8db2a63280c5ad8fbf880cb5d92d2cdf1007ae94f3ba"
+    },
+    {
+      "id": 8676,
+      "split": "test_transfer",
+      "caption": "an owl driving a car at the beach at sunset",
+      "source": "varmix/owl/driving/0/0/varweather/265",
+      "sha256": "2adfa3155fe7167d2554e41955ccf3d9e1be3cd8f4615c185b477981a3abfdf7"
+    },
+    {
+      "id": 8856,
+      "split": "test_transfer",
+      "caption": "a cow jumping in a rainbow valley in daylight",
+      "source": "varmix/cow/jumping/0/0/varvalley/100",
+      "sha256": "e9851a2b05739baad4571aba757ba8b0a7a93e8ce7247a7707f2c93034f5107e"
+    },
+    {
+      "id": 8964,
+      "split": "test_transfer",
+      "caption": "an elephant surfing at the beach at sunset",
+      "source": "varmix/elephant/surfing/0/0/varweather/300",
+      "sha256": "95db0bfbdb4c811760f57d902cad346b5681c36bbc5009ad7f2f155ac30d03dd"
+    },
+    {
+      "id": 9072,
+      "split": "test_transfer",
+      "caption": "a deer snowboarding in the snowy mountains in daylight",
+      "source": "varmix/deer/snowboarding/0/0/varweather/7",
+      "sha256": "2859bcd2a04dea85e79b89f424fd9c1ee9770ef37b8274dce24608fd948d5ed2"
+    },
+    {
+      "id": 9036,
+      "split": "test_transfer",
+      "caption": "a horse sleeping in a forest at sunset",
+      "source": "varmix/horse/sleeping/0/0/varweather/170",
+      "sha256": "84f6450a472be0559ee9271f70c3c3177ae6cb1725fb047f8ad4f00645cb53be"
+    },
+    {
+      "id": 8532,
+      "split": "test_transfer",
+      "caption": "an eagle riding a motorcycle in a valley at sunset",
+      "source": "varmix/eagle/riding/0/0/varvalley/8",
+      "sha256": "e15e1b942bb8cfb9bb28a865a7af5bac2bd027f8829aa764976039f8004d55f9"
+    },
+    {
+      "id": 8604,
+      "split": "test_transfer",
+      "caption": "a toucan skateboarding in a workshop at sunset",
+      "source": "varmix/toucan/skateboarding/0/0/varweather/333",
+      "sha256": "55f4b23e9124d31db9c963ce21181bc2c165e2ce134de0f96d9e2ad5fc810041"
+    },
+    {
+      "id": 8568,
+      "split": "test_transfer",
+      "caption": "a parrot dancing in a forest in daylight",
+      "source": "varmix/parrot/dancing/0/0/varweather/145",
+      "sha256": "15f3217a468e17e99050066086993714c8a620c83f4f499475831da633493d09"
+    },
+    {
+      "id": 8460,
+      "split": "test_transfer",
+      "caption": "a duck running in the desert at sunset",
+      "source": "varmix/duck/running/0/0/varweather/110",
+      "sha256": "795d88136d610a3e5c464773c154eb4095bbc3526f3e0cb16e44cf0b4348397d"
+    },
+    {
+      "id": 9324,
+      "split": "test_transfer",
+      "caption": "a rhinoceros riding a motorcycle in the desert at sunset",
+      "source": "varmix/rhinoceros/riding/0/0/varweather/89",
+      "sha256": "b35ef1af58e4e464caa5ac2b5682400efd795e7a0cbdb73300450976190065ab"
+    },
+    {
+      "id": 9000,
+      "split": "test_transfer",
+      "caption": "a giraffe riding a bicycle in the desert in daylight",
+      "source": "varmix/giraffe/cycling/0/0/varweather/101",
+      "sha256": "7575524ac9ab0d3456615b5c8f266cba07b2e12d4a43bbc32f430a4a306f5758"
+    },
+    {
+      "id": 8640,
+      "split": "test_transfer",
+      "caption": "a puffin jumping in a rainbow valley in daylight",
+      "source": "varmix/puffin/jumping/0/0/varvalley/97",
+      "sha256": "a7ef6dc43051f88cf3822e5d92dc5efac3fca5016c7ff2ddade3755746feed50"
+    },
+    {
+      "id": 9108,
+      "split": "test_transfer",
+      "caption": "a ewe dancing in a forest at sunset",
+      "source": "varmix/ewe/dancing/0/0/varweather/156",
+      "sha256": "d3e10fbc685e6408a1b27c21ead6468f963f3f2dc07ddb91a22d28296c3b620d"
+    }
+  ],
+  "train": [
+    {
+      "id": 96,
+      "split": "train",
+      "caption": "a pelican riding a motorcycle in a rainbow valley in daylight",
+      "source": "varmix/pelican/riding/0/0/varvalley/70",
+      "sha256": "bef77da37907dfc6075b94b12efc63391351ebff09d67dd88fdce2daf897920d"
+    },
+    {
+      "id": 4308,
+      "split": "train",
+      "caption": "a tiger driving a car at the beach at sunset",
+      "source": "varmix/tiger/driving/0/0/varweather/267",
+      "sha256": "198f9bc9121e457795817b147c4b9df0e5a449985a84849ff064a54c7456f9cc"
+    },
+    {
+      "id": 4596,
+      "split": "train",
+      "caption": "a dog jumping in a forest in daylight",
+      "source": "varmix/dog/jumping/0/0/varweather/146",
+      "sha256": "f57c1b220ff8948d7fd3438c40a7cc0bad0d0336872b0fb362ddea38f417c7f9"
+    },
+    {
+      "id": 2328,
+      "split": "train",
+      "caption": "an owl jumping in the desert at sunset",
+      "source": "varmix/owl/jumping/0/0/varweather/74",
+      "sha256": "3008194025f8f182e1319c33d1aca2f1cb1ec826dceb32e1c01f4173c7506e41"
+    },
+    {
+      "id": 3912,
+      "split": "train",
+      "caption": "a cow surfing at the beach in daylight",
+      "source": "varmix/cow/surfing/0/0/varweather/293",
+      "sha256": "06a685c88bac38bd594a5c80b4e5f889de28cd0c12ea65c061703cb4af51394d"
+    },
+    {
+      "id": 4860,
+      "split": "train",
+      "caption": "an elephant snowboarding in the snowy mountains at sunset",
+      "source": "varmix/elephant/snowboarding/0/0/varweather/10",
+      "sha256": "533b0fc0b9dba5dc8012803543b666c87266ea11ee7bcd9dee5296bf30cd546c"
+    },
+    {
+      "id": 5892,
+      "split": "train",
+      "caption": "a deer sleeping in a workshop in daylight",
+      "source": "varmix/deer/sleeping/0/0/varweather/325",
+      "sha256": "2c700e364a78294f15a911a88fb24b9dd4901934ca9c8e71f595aa10c80f2eb6"
+    },
+    {
+      "id": 5604,
+      "split": "train",
+      "caption": "a horse riding a motorcycle in a forest at sunset",
+      "source": "varmix/horse/riding/0/0/varweather/175",
+      "sha256": "3ad2ba7f7e37d88f463e9e80c1e5ca0703f28281a294c076a3e81d7942c33438"
+    },
+    {
+      "id": 984,
+      "split": "train",
+      "caption": "an eagle skateboarding in a rainbow valley at sunset",
+      "source": "varmix/eagle/skateboarding/0/0/varvalley/88",
+      "sha256": "a9392eeb277a4963c5b4794e963bd86a8854338581071159af9c3e6728887664"
+    },
+    {
+      "id": 1644,
+      "split": "train",
+      "caption": "a toucan dancing in a meadow at sunset",
+      "source": "varmix/toucan/dancing/0/0/varweather/239",
+      "sha256": "1a8bf62a56a3ff69aeb84e778e991aa882686e901434f7b8a0b423d6017e7e6c"
+    },
+    {
+      "id": 1332,
+      "split": "train",
+      "caption": "a parrot running in a valley in daylight",
+      "source": "varmix/parrot/running/0/0/varvalley/34",
+      "sha256": "ec51de37002d140bb64399eeac2a2681ce30364c7ebc1b807c448d2a09b07735"
+    },
+    {
+      "id": 420,
+      "split": "train",
+      "caption": "a duck riding a motorcycle in the desert at sunset",
+      "source": "varmix/duck/riding/0/0/varweather/90",
+      "sha256": "03a6ee68fde08e290ea7ab347df76afe7a1e3f01347713a1cfbab15c77f080a2"
+    },
+    {
+      "id": 8184,
+      "split": "train",
+      "caption": "a rhinoceros riding a bicycle in a meadow at sunset",
+      "source": "varmix/rhinoceros/cycling/0/0/varweather/237",
+      "sha256": "a14dde9a18407318dc5af096c49d66b8e070c6a586e3b5985d35f5c8d1413544"
+    },
+    {
+      "id": 5244,
+      "split": "train",
+      "caption": "a giraffe jumping in the snowy mountains in daylight",
+      "source": "varmix/giraffe/jumping/0/0/varweather/7",
+      "sha256": "52cb24dce1782175297eccc869e7d19a0813c5fffcc6509b91e7e1b3820cf579"
+    },
+    {
+      "id": 1980,
+      "split": "train",
+      "caption": "a puffin dancing in a workshop in daylight",
+      "source": "varmix/puffin/dancing/0/0/varweather/325",
+      "sha256": "1a3209babd12f21467b0c9e964140cb69365473f856e524cfe475880454484f4"
+    },
+    {
+      "id": 6228,
+      "split": "train",
+      "caption": "a ewe riding a bicycle in a meadow at sunset",
+      "source": "varmix/ewe/cycling/0/0/varweather/237",
+      "sha256": "c6dc34673c1abc44cf24ae3eb02a5db4a6f77280cf889972e8ee4bbecfc1cea9"
+    }
+  ],
+  "pelican": [
+    {
+      "id": 8424,
+      "split": "test_transfer",
+      "caption": "a pelican riding a bicycle in a rainbow valley in daylight",
+      "source": "varmix/pelican/cycling/0/0/varvalley/87",
+      "sha256": "8d42e3f403e48c86c30c54774ea414aa719d413630bf5b129e6d86845e72375f"
+    },
+    {
+      "id": 8430,
+      "split": "test_transfer",
+      "caption": "a pelican riding a bicycle in a rainbow valley at sunset",
+      "source": "varmix/pelican/cycling/0/3/varvalley/93",
+      "sha256": "d5887cd7468d70303fe48f2066f292ec586cfba1dc16c977b290493589009b47"
+    },
+    {
+      "id": 8435,
+      "split": "test_transfer",
+      "caption": "a pelican riding a bicycle in a rainbow valley in daylight",
+      "source": "varmix/pelican/cycling/0/5/varvalley/66",
+      "sha256": "5b72347844323112d86676564820492b0a86642514ac2cd1e10bd71ac0a68aeb"
+    },
+    {
+      "id": 8438,
+      "split": "test_transfer",
+      "caption": "a pelican riding a bicycle in a rainbow valley in daylight",
+      "source": "varmix/pelican/cycling/1/1/varvalley/83",
+      "sha256": "c29c071f0d0467e8ef82e2f8178858a3ec0db9b765939fc9096583c205ec1259"
+    },
+    {
+      "id": 8443,
+      "split": "test_transfer",
+      "caption": "a pelican riding a bicycle in a rainbow valley at sunset",
+      "source": "varmix/pelican/cycling/1/3/varvalley/73",
+      "sha256": "f13c8f59ca53d408da648e459eb32627553597a1d45d29ac154c4e77fd7c135e"
+    },
+    {
+      "id": 8444,
+      "split": "test_transfer",
+      "caption": "a pelican riding a bicycle in a rainbow valley at sunset",
+      "source": "varmix/pelican/cycling/1/4/varvalley/95",
+      "sha256": "59adcde88e2ef8111dbd101b4fddac720b258981d72677e7b28f61cba43ed4f9"
+    },
+    {
+      "id": 8451,
+      "split": "test_transfer",
+      "caption": "a pelican riding a bicycle in a rainbow valley in daylight",
+      "source": "varmix/pelican/cycling/2/1/varvalley/71",
+      "sha256": "f78f85f30243068fe9e3bdb63df248cbb1a27807fa482beca37a4f781971d08c"
+    },
+    {
+      "id": 8452,
+      "split": "test_transfer",
+      "caption": "a pelican riding a bicycle in a rainbow valley in daylight",
+      "source": "varmix/pelican/cycling/2/2/varvalley/86",
+      "sha256": "a5fa4929c633c34f9cbaeca55e4582404e086f9d60a59f332a8dd99b7454bac6"
+    },
+    {
+      "id": 8458,
+      "split": "test_transfer",
+      "caption": "a pelican riding a bicycle in a rainbow valley at sunset",
+      "source": "varmix/pelican/cycling/2/5/varvalley/94",
+      "sha256": "04dc4e4104ef4e7dbefb59ad5c6fbfb3c011d0a399bd5f1110b9d5df861641fa"
+    }
+  ],
+  "all-held": [
+    {
+      "id": 8424,
+      "split": "test_transfer",
+      "caption": "a pelican riding a bicycle in a rainbow valley in daylight",
+      "source": "varmix/pelican/cycling/0/0/varvalley/87",
+      "sha256": "8d42e3f403e48c86c30c54774ea414aa719d413630bf5b129e6d86845e72375f"
+    },
+    {
+      "id": 8425,
+      "split": "test_transfer",
+      "caption": "a pelican riding a bicycle in a valley at sunset",
+      "source": "varmix/pelican/cycling/0/0/varvalley/43",
+      "sha256": "b4807917dd97ab4eb8eb49543dad1e230e2c7322a05e801623923e49848c0072"
+    },
+    {
+      "id": 8460,
+      "split": "test_transfer",
+      "caption": "a duck running in the desert at sunset",
+      "source": "varmix/duck/running/0/0/varweather/110",
+      "sha256": "795d88136d610a3e5c464773c154eb4095bbc3526f3e0cb16e44cf0b4348397d"
+    },
+    {
+      "id": 8461,
+      "split": "test_transfer",
+      "caption": "a duck running in a valley in daylight",
+      "source": "varmix/duck/running/0/0/varvalley/2",
+      "sha256": "101a05b158ec5e48affdd0e4dfb4f51b77565c5ba1de4b9964a811000a17b570"
+    },
+    {
+      "id": 8496,
+      "split": "test_transfer",
+      "caption": "a seagull surfing at the beach in daylight",
+      "source": "varmix/seagull/surfing/0/0/varweather/277",
+      "sha256": "52b893f7d9bcf4db2dbac9dc20c3b1d9b8d8db9432359781495d5991e35a712f"
+    },
+    {
+      "id": 8497,
+      "split": "test_transfer",
+      "caption": "a seagull surfing at the beach at sunset",
+      "source": "varmix/seagull/surfing/0/0/varweather/303",
+      "sha256": "525b9f050d47ea8ef4808bdfb2120c0ea9a7a2396852def3205de4d30dc99548"
+    },
+    {
+      "id": 8532,
+      "split": "test_transfer",
+      "caption": "an eagle riding a motorcycle in a valley at sunset",
+      "source": "varmix/eagle/riding/0/0/varvalley/8",
+      "sha256": "e15e1b942bb8cfb9bb28a865a7af5bac2bd027f8829aa764976039f8004d55f9"
+    },
+    {
+      "id": 8533,
+      "split": "test_transfer",
+      "caption": "an eagle riding a motorcycle in a forest in daylight",
+      "source": "varmix/eagle/riding/0/0/varweather/147",
+      "sha256": "a055640da388c461f6a303be0de3df69f76ff2fcf1f8834a814aa340175e4424"
+    },
+    {
+      "id": 8568,
+      "split": "test_transfer",
+      "caption": "a parrot dancing in a forest in daylight",
+      "source": "varmix/parrot/dancing/0/0/varweather/145",
+      "sha256": "15f3217a468e17e99050066086993714c8a620c83f4f499475831da633493d09"
+    },
+    {
+      "id": 8569,
+      "split": "test_transfer",
+      "caption": "a parrot dancing in the snowy mountains at sunset",
+      "source": "varmix/parrot/dancing/0/0/varweather/44",
+      "sha256": "ada74bd4b946ef9a09d926083dd12a8b5bb2d300f0db4116643d4e8f5eac6d34"
+    },
+    {
+      "id": 8604,
+      "split": "test_transfer",
+      "caption": "a toucan skateboarding in a workshop at sunset",
+      "source": "varmix/toucan/skateboarding/0/0/varweather/333",
+      "sha256": "55f4b23e9124d31db9c963ce21181bc2c165e2ce134de0f96d9e2ad5fc810041"
+    },
+    {
+      "id": 8605,
+      "split": "test_transfer",
+      "caption": "a toucan skateboarding in a meadow in daylight",
+      "source": "varmix/toucan/skateboarding/0/0/varweather/212",
+      "sha256": "8727a795c6b1d54b7a2259eba59f48fb14d8fdbe68068bc8e7c64d2297ab823b"
+    },
+    {
+      "id": 8640,
+      "split": "test_transfer",
+      "caption": "a puffin jumping in a rainbow valley in daylight",
+      "source": "varmix/puffin/jumping/0/0/varvalley/97",
+      "sha256": "a7ef6dc43051f88cf3822e5d92dc5efac3fca5016c7ff2ddade3755746feed50"
+    },
+    {
+      "id": 8641,
+      "split": "test_transfer",
+      "caption": "a puffin jumping in a meadow at sunset",
+      "source": "varmix/puffin/jumping/0/0/varweather/201",
+      "sha256": "0ba83ecba1e19c47f8499c8bc8c74903978b42b01d04c27b72545ba262bf1b02"
+    },
+    {
+      "id": 8676,
+      "split": "test_transfer",
+      "caption": "an owl driving a car at the beach at sunset",
+      "source": "varmix/owl/driving/0/0/varweather/265",
+      "sha256": "2adfa3155fe7167d2554e41955ccf3d9e1be3cd8f4615c185b477981a3abfdf7"
+    },
+    {
+      "id": 8677,
+      "split": "test_transfer",
+      "caption": "an owl driving a car in a valley in daylight",
+      "source": "varmix/owl/driving/0/0/varvalley/16",
+      "sha256": "8a2fd002abfe9fd51e74ebd844d6a96224f1082743397d34cfe6aedc9f35d1ce"
+    },
+    {
+      "id": 8712,
+      "split": "test_transfer",
+      "caption": "a cardinal sleeping in a forest in daylight",
+      "source": "varmix/cardinal/sleeping/0/0/varweather/161",
+      "sha256": "405b3119cba4f5328cf03931912369bae3bddd995d9854ccb0550e04ffefe340"
+    },
+    {
+      "id": 8713,
+      "split": "test_transfer",
+      "caption": "a cardinal sleeping in a rainbow valley at sunset",
+      "source": "varmix/cardinal/sleeping/0/0/varvalley/78",
+      "sha256": "0aa6c09a394d17ea6224235b0d389a17fd51be221dcd6652c20f9d01162a3950"
+    },
+    {
+      "id": 8748,
+      "split": "test_transfer",
+      "caption": "a raven snowboarding in the snowy mountains at sunset",
+      "source": "varmix/raven/snowboarding/0/0/varweather/12",
+      "sha256": "f020759dd7798401b4fbcbaa87bebcf7727ad40143c3cd83de5e35b66c931690"
+    },
+    {
+      "id": 8749,
+      "split": "test_transfer",
+      "caption": "a raven snowboarding in the snowy mountains in daylight",
+      "source": "varmix/raven/snowboarding/0/0/varweather/22",
+      "sha256": "c12c062e6b37ac6a2109bfb34adc96aa77d86327fd5f00111a5796890ecc903f"
+    },
+    {
+      "id": 8784,
+      "split": "test_transfer",
+      "caption": "a kingfisher skateboarding in a valley in daylight",
+      "source": "varmix/kingfisher/skateboarding/0/0/varvalley/33",
+      "sha256": "c8bddeb08a70b34e12832c4c9fe31c788cadbc76e3ec0a96cb6592080045ea6a"
+    },
+    {
+      "id": 8785,
+      "split": "test_transfer",
+      "caption": "a kingfisher skateboarding in a forest at sunset",
+      "source": "varmix/kingfisher/skateboarding/0/0/varweather/140",
+      "sha256": "7f89fd5ef62ebce8c2afd516002815d34b2dd251814889ff009bb0d818ccf0de"
+    },
+    {
+      "id": 8820,
+      "split": "test_transfer",
+      "caption": "a penguin running in a forest at sunset",
+      "source": "varmix/penguin/running/0/0/varweather/140",
+      "sha256": "a1ea4e8f7c5beccff6abf2a53e40899c94af3e2ececd50c54cac71806b2a9af8"
+    },
+    {
+      "id": 8821,
+      "split": "test_transfer",
+      "caption": "a penguin running in the desert in daylight",
+      "source": "varmix/penguin/running/0/0/varweather/87",
+      "sha256": "9608be96aacef28baed5a758edf8a50fa826537abd37beeb267156c64d47b18c"
+    },
+    {
+      "id": 8856,
+      "split": "test_transfer",
+      "caption": "a cow jumping in a rainbow valley in daylight",
+      "source": "varmix/cow/jumping/0/0/varvalley/100",
+      "sha256": "e9851a2b05739baad4571aba757ba8b0a7a93e8ce7247a7707f2c93034f5107e"
+    },
+    {
+      "id": 8857,
+      "split": "test_transfer",
+      "caption": "a cow jumping in a meadow at sunset",
+      "source": "varmix/cow/jumping/0/0/varweather/207",
+      "sha256": "0d609e0feb1c32de667fef352cacfadaee3da0b4c3675a260ff626059995eb68"
+    },
+    {
+      "id": 8892,
+      "split": "test_transfer",
+      "caption": "a tiger riding a motorcycle in the desert at sunset",
+      "source": "varmix/tiger/riding/0/0/varweather/89",
+      "sha256": "f4966ac58581f45e883dfae1071f64fdb2599cf3cc0a836341258db613036400"
+    },
+    {
+      "id": 8893,
+      "split": "test_transfer",
+      "caption": "a tiger riding a motorcycle in a valley in daylight",
+      "source": "varmix/tiger/riding/0/0/varvalley/35",
+      "sha256": "4980521808d916f376b1ddbf3ce0f9f3328da38dafb020543393271b4bb4f02c"
+    },
+    {
+      "id": 8928,
+      "split": "test_transfer",
+      "caption": "a dog driving a car in the desert in daylight",
+      "source": "varmix/dog/driving/0/0/varweather/87",
+      "sha256": "b275d6148b7aa263a4fb8db2a63280c5ad8fbf880cb5d92d2cdf1007ae94f3ba"
+    },
+    {
+      "id": 8929,
+      "split": "test_transfer",
+      "caption": "a dog driving a car in a rainbow valley at sunset",
+      "source": "varmix/dog/driving/0/0/varvalley/107",
+      "sha256": "37508c038a13a809fdca57b545e6acbcfefa10b01ee94a027f3b0e62665c3088"
+    },
+    {
+      "id": 8964,
+      "split": "test_transfer",
+      "caption": "an elephant surfing at the beach at sunset",
+      "source": "varmix/elephant/surfing/0/0/varweather/300",
+      "sha256": "95db0bfbdb4c811760f57d902cad346b5681c36bbc5009ad7f2f155ac30d03dd"
+    },
+    {
+      "id": 8965,
+      "split": "test_transfer",
+      "caption": "an elephant surfing at the beach in daylight",
+      "source": "varmix/elephant/surfing/0/0/varweather/260",
+      "sha256": "146a3310b1196e1389f82d03a70f57ebca3cc390ac10cfc8945f6f945a0fa3af"
+    },
+    {
+      "id": 9000,
+      "split": "test_transfer",
+      "caption": "a giraffe riding a bicycle in the desert in daylight",
+      "source": "varmix/giraffe/cycling/0/0/varweather/101",
+      "sha256": "7575524ac9ab0d3456615b5c8f266cba07b2e12d4a43bbc32f430a4a306f5758"
+    },
+    {
+      "id": 9001,
+      "split": "test_transfer",
+      "caption": "a giraffe riding a bicycle at the beach at sunset",
+      "source": "varmix/giraffe/cycling/0/0/varweather/265",
+      "sha256": "e258b9579047f88b00fd321c7e54a63c269931becf831f01de1c4fdae6ca8ff3"
+    },
+    {
+      "id": 9036,
+      "split": "test_transfer",
+      "caption": "a horse sleeping in a forest at sunset",
+      "source": "varmix/horse/sleeping/0/0/varweather/170",
+      "sha256": "84f6450a472be0559ee9271f70c3c3177ae6cb1725fb047f8ad4f00645cb53be"
+    },
+    {
+      "id": 9037,
+      "split": "test_transfer",
+      "caption": "a horse sleeping in a workshop in daylight",
+      "source": "varmix/horse/sleeping/0/0/varweather/324",
+      "sha256": "e77825e6bb34fe51db707d7116fb0b1ed51cbe9f5d30417ec76253cfcfe82cae"
+    },
+    {
+      "id": 9072,
+      "split": "test_transfer",
+      "caption": "a deer snowboarding in the snowy mountains in daylight",
+      "source": "varmix/deer/snowboarding/0/0/varweather/7",
+      "sha256": "2859bcd2a04dea85e79b89f424fd9c1ee9770ef37b8274dce24608fd948d5ed2"
+    },
+    {
+      "id": 9073,
+      "split": "test_transfer",
+      "caption": "a deer snowboarding in the snowy mountains at sunset",
+      "source": "varmix/deer/snowboarding/0/0/varweather/30",
+      "sha256": "fdc19c9ac3ec57d0d0cbd0090a28f8cadf6fa90d96a67b7961ee102281dfd688"
+    },
+    {
+      "id": 9108,
+      "split": "test_transfer",
+      "caption": "a ewe dancing in a forest at sunset",
+      "source": "varmix/ewe/dancing/0/0/varweather/156",
+      "sha256": "d3e10fbc685e6408a1b27c21ead6468f963f3f2dc07ddb91a22d28296c3b620d"
+    },
+    {
+      "id": 9109,
+      "split": "test_transfer",
+      "caption": "a ewe dancing in a workshop in daylight",
+      "source": "varmix/ewe/dancing/0/0/varweather/353",
+      "sha256": "499e4c3501219307ad3ba732c447e356b96bc1a0c9996b47681244f47d6baf79"
+    },
+    {
+      "id": 9144,
+      "split": "test_transfer",
+      "caption": "a pig skateboarding in a workshop in daylight",
+      "source": "varmix/pig/skateboarding/0/0/varweather/323",
+      "sha256": "333f6107c3830574d0ce483cd6d525cf26f90e10d79853ebb823265121dc5383"
+    },
+    {
+      "id": 9145,
+      "split": "test_transfer",
+      "caption": "a pig skateboarding in the desert at sunset",
+      "source": "varmix/pig/skateboarding/0/0/varweather/94",
+      "sha256": "505d9b66f8a37218319a71f7355bdc04b086660b9b50b22482453d33f7405bd8"
+    },
+    {
+      "id": 9180,
+      "split": "test_transfer",
+      "caption": "a goat running in a meadow at sunset",
+      "source": "varmix/goat/running/0/0/varweather/217",
+      "sha256": "38f502bd46d9cf80f10d3452dd8cf64ccc1cd1cc80a3389a9c0f477b4ec1df61"
+    },
+    {
+      "id": 9181,
+      "split": "test_transfer",
+      "caption": "a goat running in a rainbow valley in daylight",
+      "source": "varmix/goat/running/0/0/varvalley/98",
+      "sha256": "8c188b38218742d4fdc7b36ba936807007b23990022c3645e07fa7e55352208f"
+    },
+    {
+      "id": 9216,
+      "split": "test_transfer",
+      "caption": "a mouse riding a bicycle in the desert in daylight",
+      "source": "varmix/mouse/cycling/0/0/varweather/99",
+      "sha256": "06d40375c28c447861518ff74a6f73ae75268e966c5c1460d7b9a9b54b447771"
+    },
+    {
+      "id": 9217,
+      "split": "test_transfer",
+      "caption": "a mouse riding a bicycle at the beach at sunset",
+      "source": "varmix/mouse/cycling/0/0/varweather/271",
+      "sha256": "32b318080f58608ac69459191c64814d18ff3ba5ad47754588b202ae0753450d"
+    },
+    {
+      "id": 9252,
+      "split": "test_transfer",
+      "caption": "a monkey dancing in a meadow at sunset",
+      "source": "varmix/monkey/dancing/0/0/varweather/237",
+      "sha256": "d24cdad92ce2374f5511805542554cb3b1978121916dfdc5f39ccb9d5fab14a8"
+    },
+    {
+      "id": 9253,
+      "split": "test_transfer",
+      "caption": "a monkey dancing in the desert in daylight",
+      "source": "varmix/monkey/dancing/0/0/varweather/64",
+      "sha256": "b98b910a50ce363016d5322c939aa7d8eacd772c32b826d8ae94d08e1fd0f0db"
+    },
+    {
+      "id": 9288,
+      "split": "test_transfer",
+      "caption": "a zebra driving a car in a valley in daylight",
+      "source": "varmix/zebra/driving/0/0/varvalley/35",
+      "sha256": "50d9f6295c788888e24c6666838846a8be2ea79e5bd4b2b75f9b9e7459b578e7"
+    },
+    {
+      "id": 9289,
+      "split": "test_transfer",
+      "caption": "a zebra driving a car in a rainbow valley at sunset",
+      "source": "varmix/zebra/driving/0/0/varvalley/78",
+      "sha256": "6aff8f91009c8e5acd19c0dbb4361410584f4664b488943be7dc09a6cc074294"
+    },
+    {
+      "id": 9324,
+      "split": "test_transfer",
+      "caption": "a rhinoceros riding a motorcycle in the desert at sunset",
+      "source": "varmix/rhinoceros/riding/0/0/varweather/89",
+      "sha256": "b35ef1af58e4e464caa5ac2b5682400efd795e7a0cbdb73300450976190065ab"
+    },
+    {
+      "id": 9325,
+      "split": "test_transfer",
+      "caption": "a rhinoceros riding a motorcycle in a valley in daylight",
+      "source": "varmix/rhinoceros/riding/0/0/varvalley/38",
+      "sha256": "54f9239f2d06d30d2a7abd4addee3493c51ca771fb3a90371286b4e1651186a2"
+    }
+  ],
+  "edge": [
+    {
+      "id": 4582,
+      "split": "train",
+      "caption": "a dog dancing in a rainbow valley at sunset",
+      "source": "varmix/dog/dancing/0/5/varvalley/77",
+      "sha256": "1a383543e62c41aba91cf8752d1f11d454a9ffb1555350f0e23cd0450e12e62a"
+    },
+    {
+      "id": 6529,
+      "split": "train",
+      "caption": "a pig jumping in a rainbow valley at sunset",
+      "source": "varmix/pig/jumping/0/0/varvalley/109",
+      "sha256": "1e9f9b90274cbe912bfc2d2cefdfbea7580547adde46cc91ea0a207387807d1e"
+    },
+    {
+      "id": 6636,
+      "split": "train",
+      "caption": "a pig jumping in a rainbow valley at sunset",
+      "source": "varmix/pig/jumping/1/0/varvalley/106",
+      "sha256": "f77efc55ad95005532a9ad2630050497476f8c048e66c0b8b0646bc4bf33ebdc"
+    },
+    {
+      "id": 8856,
+      "split": "test_transfer",
+      "caption": "a cow jumping in a rainbow valley in daylight",
+      "source": "varmix/cow/jumping/0/0/varvalley/100",
+      "sha256": "e9851a2b05739baad4571aba757ba8b0a7a93e8ce7247a7707f2c93034f5107e"
+    },
+    {
+      "id": 8881,
+      "split": "test_transfer",
+      "caption": "a cow jumping in a rainbow valley at sunset",
+      "source": "varmix/cow/jumping/2/0/varvalley/108",
+      "sha256": "4d88aca07087cdc47e71f30aa46852eb484d1b7493d976c5a1c9e7b938d286b6"
+    }
+  ]
+}

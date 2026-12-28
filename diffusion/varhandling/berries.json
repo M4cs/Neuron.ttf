@@ -1,0 +1,547 @@
+{
+  "objects": "3f0ce04e88dc329169ed3359fbbbe0f6e93514699804c908461f083b05914b6f",
+  "pilot": true,
+  "results": {
+    "all": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 792,
+        "nonzero": 792
+      },
+      "lipGap": {
+        "high": 4.24264,
+        "low": 0.0,
+        "mean": 0.31918,
+        "n": 792,
+        "nonzero": 157
+      },
+      "minContact": {
+        "high": 124.0,
+        "low": 8.0,
+        "mean": 69.49242,
+        "n": 792,
+        "nonzero": 792
+      },
+      "occludedFraction": {
+        "high": 0.251,
+        "low": 0.12081,
+        "mean": 0.17808,
+        "n": 792,
+        "nonzero": 792
+      }
+    },
+    "bear actor": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 72,
+        "nonzero": 72
+      },
+      "lipGap": {
+        "high": 3.0,
+        "low": 0.0,
+        "mean": 0.46925,
+        "n": 72,
+        "nonzero": 16
+      },
+      "minContact": {
+        "high": 101.0,
+        "low": 18.0,
+        "mean": 70.08333,
+        "n": 72,
+        "nonzero": 72
+      },
+      "occludedFraction": {
+        "high": 0.21614,
+        "low": 0.1566,
+        "mean": 0.18246,
+        "n": 72,
+        "nonzero": 72
+      }
+    },
+    "bird actor": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 72,
+        "nonzero": 72
+      },
+      "lipGap": {
+        "high": 2.23607,
+        "low": 0.0,
+        "mean": 0.24029,
+        "n": 72,
+        "nonzero": 14
+      },
+      "minContact": {
+        "high": 85.0,
+        "low": 12.0,
+        "mean": 60.33333,
+        "n": 72,
+        "nonzero": 72
+      },
+      "occludedFraction": {
+        "high": 0.18227,
+        "low": 0.12896,
+        "mean": 0.1549,
+        "n": 72,
+        "nonzero": 72
+      }
+    },
+    "blackberry": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "lipGap": {
+        "high": 3.16228,
+        "low": 0.0,
+        "mean": 0.3587,
+        "n": 198,
+        "nonzero": 43
+      },
+      "minContact": {
+        "high": 123.0,
+        "low": 58.0,
+        "mean": 83.36364,
+        "n": 198,
+        "nonzero": 198
+      },
+      "occludedFraction": {
+        "high": 0.24058,
+        "low": 0.14784,
+        "mean": 0.18869,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "blueberries": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "lipGap": {
+        "high": 3.60555,
+        "low": 0.0,
+        "mean": 0.31403,
+        "n": 198,
+        "nonzero": 42
+      },
+      "minContact": {
+        "high": 124.0,
+        "low": 8.0,
+        "mean": 50.30303,
+        "n": 198,
+        "nonzero": 198
+      },
+      "occludedFraction": {
+        "high": 0.251,
+        "low": 0.12368,
+        "mean": 0.17871,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "cat actor": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 72,
+        "nonzero": 72
+      },
+      "lipGap": {
+        "high": 0.0,
+        "low": 0.0,
+        "mean": 0.0,
+        "n": 72,
+        "nonzero": 0
+      },
+      "minContact": {
+        "high": 101.0,
+        "low": 18.0,
+        "mean": 70.08333,
+        "n": 72,
+        "nonzero": 72
+      },
+      "occludedFraction": {
+        "high": 0.21614,
+        "low": 0.1566,
+        "mean": 0.18246,
+        "n": 72,
+        "nonzero": 72
+      }
+    },
+    "dog actor": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 72,
+        "nonzero": 72
+      },
+      "lipGap": {
+        "high": 4.24264,
+        "low": 0.0,
+        "mean": 1.34799,
+        "n": 72,
+        "nonzero": 47
+      },
+      "minContact": {
+        "high": 101.0,
+        "low": 18.0,
+        "mean": 70.08333,
+        "n": 72,
+        "nonzero": 72
+      },
+      "occludedFraction": {
+        "high": 0.21614,
+        "low": 0.1566,
+        "mean": 0.18246,
+        "n": 72,
+        "nonzero": 72
+      }
+    },
+    "fox actor": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 72,
+        "nonzero": 72
+      },
+      "lipGap": {
+        "high": 1.0,
+        "low": 0.0,
+        "mean": 0.08333,
+        "n": 72,
+        "nonzero": 6
+      },
+      "minContact": {
+        "high": 101.0,
+        "low": 18.0,
+        "mean": 70.08333,
+        "n": 72,
+        "nonzero": 72
+      },
+      "occludedFraction": {
+        "high": 0.21614,
+        "low": 0.1566,
+        "mean": 0.18246,
+        "n": 72,
+        "nonzero": 72
+      }
+    },
+    "pelican actor": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 72,
+        "nonzero": 72
+      },
+      "lipGap": {
+        "high": 2.82843,
+        "low": 0.0,
+        "mean": 0.5248,
+        "n": 72,
+        "nonzero": 26
+      },
+      "minContact": {
+        "high": 85.0,
+        "low": 12.0,
+        "mean": 60.33333,
+        "n": 72,
+        "nonzero": 72
+      },
+      "occludedFraction": {
+        "high": 0.18227,
+        "low": 0.12896,
+        "mean": 0.1549,
+        "n": 72,
+        "nonzero": 72
+      }
+    },
+    "rabbit actor": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 72,
+        "nonzero": 72
+      },
+      "lipGap": {
+        "high": 0.0,
+        "low": 0.0,
+        "mean": 0.0,
+        "n": 72,
+        "nonzero": 0
+      },
+      "minContact": {
+        "high": 101.0,
+        "low": 18.0,
+        "mean": 70.08333,
+        "n": 72,
+        "nonzero": 72
+      },
+      "occludedFraction": {
+        "high": 0.21614,
+        "low": 0.1566,
+        "mean": 0.18246,
+        "n": 72,
+        "nonzero": 72
+      }
+    },
+    "raspberry": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "lipGap": {
+        "high": 4.24264,
+        "low": 0.0,
+        "mean": 0.53206,
+        "n": 198,
+        "nonzero": 59
+      },
+      "minContact": {
+        "high": 123.0,
+        "low": 59.0,
+        "mean": 82.81818,
+        "n": 198,
+        "nonzero": 198
+      },
+      "occludedFraction": {
+        "high": 0.24565,
+        "low": 0.13542,
+        "mean": 0.18566,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "red panda actor": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 72,
+        "nonzero": 72
+      },
+      "lipGap": {
+        "high": 2.0,
+        "low": 0.0,
+        "mean": 0.22896,
+        "n": 72,
+        "nonzero": 13
+      },
+      "minContact": {
+        "high": 101.0,
+        "low": 18.0,
+        "mean": 70.08333,
+        "n": 72,
+        "nonzero": 72
+      },
+      "occludedFraction": {
+        "high": 0.21614,
+        "low": 0.1566,
+        "mean": 0.18246,
+        "n": 72,
+        "nonzero": 72
+      }
+    },
+    "robot actor": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 72,
+        "nonzero": 72
+      },
+      "lipGap": {
+        "high": 2.23607,
+        "low": 0.0,
+        "mean": 0.11439,
+        "n": 72,
+        "nonzero": 7
+      },
+      "minContact": {
+        "high": 81.0,
+        "low": 8.0,
+        "mean": 53.58333,
+        "n": 72,
+        "nonzero": 72
+      },
+      "occludedFraction": {
+        "high": 0.17629,
+        "low": 0.12081,
+        "mean": 0.14457,
+        "n": 72,
+        "nonzero": 72
+      }
+    },
+    "strawberry": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 198,
+        "nonzero": 198
+      },
+      "lipGap": {
+        "high": 1.41421,
+        "low": 0.0,
+        "mean": 0.07193,
+        "n": 198,
+        "nonzero": 13
+      },
+      "minContact": {
+        "high": 98.0,
+        "low": 29.0,
+        "mean": 61.48485,
+        "n": 198,
+        "nonzero": 198
+      },
+      "occludedFraction": {
+        "high": 0.217,
+        "low": 0.12081,
+        "mean": 0.15926,
+        "n": 198,
+        "nonzero": 198
+      }
+    },
+    "test": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 132,
+        "nonzero": 132
+      },
+      "lipGap": {
+        "high": 4.24264,
+        "low": 0.0,
+        "mean": 0.18143,
+        "n": 132,
+        "nonzero": 13
+      },
+      "minContact": {
+        "high": 124.0,
+        "low": 8.0,
+        "mean": 69.49242,
+        "n": 132,
+        "nonzero": 132
+      },
+      "occludedFraction": {
+        "high": 0.251,
+        "low": 0.12081,
+        "mean": 0.17808,
+        "n": 132,
+        "nonzero": 132
+      }
+    },
+    "toad actor": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 72,
+        "nonzero": 72
+      },
+      "lipGap": {
+        "high": 1.41421,
+        "low": 0.0,
+        "mean": 0.23472,
+        "n": 72,
+        "nonzero": 14
+      },
+      "minContact": {
+        "high": 124.0,
+        "low": 51.0,
+        "mean": 99.58333,
+        "n": 72,
+        "nonzero": 72
+      },
+      "occludedFraction": {
+        "high": 0.251,
+        "low": 0.19873,
+        "mean": 0.22724,
+        "n": 72,
+        "nonzero": 72
+      }
+    },
+    "train": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 660,
+        "nonzero": 660
+      },
+      "lipGap": {
+        "high": 4.24264,
+        "low": 0.0,
+        "mean": 0.34673,
+        "n": 660,
+        "nonzero": 144
+      },
+      "minContact": {
+        "high": 124.0,
+        "low": 8.0,
+        "mean": 69.49242,
+        "n": 660,
+        "nonzero": 660
+      },
+      "occludedFraction": {
+        "high": 0.251,
+        "low": 0.12081,
+        "mean": 0.17808,
+        "n": 660,
+        "nonzero": 660
+      }
+    },
+    "wizard actor": {
+      "bothHands": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 72,
+        "nonzero": 72
+      },
+      "lipGap": {
+        "high": 2.82843,
+        "low": 0.0,
+        "mean": 0.26726,
+        "n": 72,
+        "nonzero": 14
+      },
+      "minContact": {
+        "high": 101.0,
+        "low": 18.0,
+        "mean": 70.08333,
+        "n": 72,
+        "nonzero": 72
+      },
+      "occludedFraction": {
+        "high": 0.21614,
+        "low": 0.1566,
+        "mean": 0.18246,
+        "n": 72,
+        "nonzero": 72
+      }
+    }
+  },
+  "rows": "360e0c073d78998c5029d7429d960fa5c6717c06a0bb251f0d8d5952eafd7fd1"
+}

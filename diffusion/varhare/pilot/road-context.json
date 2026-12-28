@@ -1,0 +1,598 @@
+[
+  {
+    "meta": {
+      "rabbit": "courier",
+      "bike": "dart",
+      "actor": "rabbit",
+      "rabbitKey": "varhare/riders/courier",
+      "bikeKey": "varcast/bikes/dart",
+      "split": "train",
+      "view": "profile",
+      "facing": "left",
+      "cx": 52,
+      "cy": 38,
+      "floor": 60,
+      "color": "purple",
+      "paint": 1,
+      "light": "sunset",
+      "lean": -8,
+      "bend": 0,
+      "reach": 0,
+      "pitch": -2,
+      "gesture": "upright"
+    },
+    "controls": {
+      "hip": [
+        55,
+        34
+      ],
+      "seat": [
+        55,
+        35
+      ],
+      "neck": [
+        45,
+        23
+      ],
+      "face": [
+        44,
+        17
+      ],
+      "eye": [
+        40,
+        16
+      ],
+      "nearShoulder": [
+        50,
+        24
+      ],
+      "farShoulder": [
+        41,
+        24
+      ],
+      "nearElbow": [
+        46,
+        33
+      ],
+      "farElbow": [
+        32,
+        28
+      ],
+      "nearGrip": [
+        35,
+        30
+      ],
+      "farGrip": [
+        25,
+        26
+      ],
+      "nearKnee": [
+        45,
+        36
+      ],
+      "farKnee": [
+        39,
+        36
+      ],
+      "nearFoot": [
+        54,
+        48
+      ],
+      "farFoot": [
+        44,
+        46
+      ],
+      "nearPeg": [
+        54,
+        50
+      ],
+      "farPeg": [
+        44,
+        48
+      ],
+      "handlebar": [
+        30,
+        28
+      ],
+      "frontAxle": [
+        18,
+        49.5
+      ],
+      "rearAxle": [
+        75,
+        49
+      ],
+      "frontContact": [
+        18,
+        60
+      ],
+      "rearContact": [
+        75,
+        60
+      ],
+      "nose": [
+        34,
+        19
+      ],
+      "nearEar": [
+        56,
+        3.25
+      ],
+      "farEar": [
+        44,
+        3.25
+      ],
+      "tail": [
+        63,
+        31
+      ]
+    },
+    "source": "6e19c8cacab429abdd6ef1a0a7b281ad4d5072569cd801d8bb24f8ee33240260",
+    "parts": "d38d6a26269b9a75b1f50147325f33babc59a79f7cae744077613bb1a939e6d4",
+    "worlds": [
+      {
+        "setting": "city",
+        "role": "familiar reference",
+        "ink": 11174,
+        "coincident": 619,
+        "visible": 0.9446035439412923,
+        "digest": "e8a893c79a97cace344daeef2bed9327631e358ae890390114a2417df9010edc"
+      },
+      {
+        "setting": "mountains",
+        "role": "held reference",
+        "ink": 11174,
+        "coincident": 720,
+        "visible": 0.9355647037766243,
+        "digest": "1e189b7437eab7dd9f89632e9efaefce3503e49502ea101c6b528d731b847992"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "rabbit": "willow",
+      "bike": "scrambler",
+      "actor": "rabbit",
+      "rabbitKey": "varhare/riders/willow",
+      "bikeKey": "varcast/bikes/scrambler",
+      "split": "train",
+      "view": "profile",
+      "facing": "left",
+      "cx": 52,
+      "cy": 38,
+      "floor": 60,
+      "color": "rose",
+      "paint": 3,
+      "light": "daylight",
+      "lean": -6,
+      "bend": -2,
+      "reach": 2,
+      "pitch": 0,
+      "gesture": "tucked"
+    },
+    "controls": {
+      "hip": [
+        51,
+        33
+      ],
+      "seat": [
+        51,
+        34
+      ],
+      "neck": [
+        44,
+        26
+      ],
+      "face": [
+        43,
+        17
+      ],
+      "eye": [
+        39,
+        17
+      ],
+      "nearShoulder": [
+        50,
+        27
+      ],
+      "farShoulder": [
+        39,
+        27
+      ],
+      "nearElbow": [
+        44,
+        28
+      ],
+      "farElbow": [
+        31,
+        28
+      ],
+      "nearGrip": [
+        34,
+        26
+      ],
+      "farGrip": [
+        24,
+        22
+      ],
+      "nearKnee": [
+        40,
+        38
+      ],
+      "farKnee": [
+        33,
+        35
+      ],
+      "nearFoot": [
+        49,
+        46
+      ],
+      "farFoot": [
+        39,
+        44
+      ],
+      "nearPeg": [
+        49,
+        48
+      ],
+      "farPeg": [
+        39,
+        46
+      ],
+      "handlebar": [
+        29,
+        24
+      ],
+      "frontAxle": [
+        18,
+        48
+      ],
+      "rearAxle": [
+        74,
+        49
+      ],
+      "frontContact": [
+        18,
+        60
+      ],
+      "rearContact": [
+        74,
+        60
+      ],
+      "nose": [
+        32,
+        19
+      ],
+      "nearEar": [
+        59,
+        26
+      ],
+      "farEar": [
+        34,
+        21
+      ],
+      "tail": [
+        59,
+        30
+      ]
+    },
+    "source": "10abfcbdf9741b68e9a148dcad21f5538c3885db950107d687c15ab2ea82ac9c",
+    "parts": "a7fa6a103b3be04087e2d2e6e8475bec1967033b836445991943f01fbd53a92a",
+    "worlds": [
+      {
+        "setting": "sea cliffs",
+        "role": "familiar reference",
+        "ink": 10659,
+        "coincident": 671,
+        "visible": 0.9370485036119711,
+        "digest": "6aa4e996dfd4c7d9f08e31e7bdd5aee280fa1b7318700df0aff5cca779560307"
+      },
+      {
+        "setting": "mountains",
+        "role": "held reference",
+        "ink": 10659,
+        "coincident": 799,
+        "visible": 0.9250398724082934,
+        "digest": "a1a92912ad18dff10d28aaaa3c11eb55adc14abfe786f382540df6629e7414dd"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "rabbit": "angora",
+      "bike": "cruiser",
+      "actor": "rabbit",
+      "rabbitKey": "varhare/riders/angora",
+      "bikeKey": "varcast/bikes/cruiser",
+      "split": "train",
+      "view": "profile",
+      "facing": "left",
+      "cx": 52,
+      "cy": 38,
+      "floor": 60,
+      "color": "silver",
+      "paint": 0,
+      "light": "moonlight",
+      "lean": -4,
+      "bend": 2,
+      "reach": 2,
+      "pitch": 0,
+      "gesture": "upright"
+    },
+    "controls": {
+      "hip": [
+        55,
+        38
+      ],
+      "seat": [
+        54,
+        39
+      ],
+      "neck": [
+        54,
+        28
+      ],
+      "face": [
+        53,
+        20
+      ],
+      "eye": [
+        49,
+        19
+      ],
+      "nearShoulder": [
+        61,
+        29
+      ],
+      "farShoulder": [
+        48,
+        29
+      ],
+      "nearElbow": [
+        55,
+        34
+      ],
+      "farElbow": [
+        36,
+        32
+      ],
+      "nearGrip": [
+        35,
+        25
+      ],
+      "farGrip": [
+        25,
+        21
+      ],
+      "nearKnee": [
+        42,
+        41
+      ],
+      "farKnee": [
+        41,
+        40
+      ],
+      "nearFoot": [
+        39,
+        49
+      ],
+      "farFoot": [
+        29,
+        47
+      ],
+      "nearPeg": [
+        39,
+        51
+      ],
+      "farPeg": [
+        29,
+        49
+      ],
+      "handlebar": [
+        30,
+        23
+      ],
+      "frontAxle": [
+        14,
+        51
+      ],
+      "rearAxle": [
+        73,
+        48
+      ],
+      "frontContact": [
+        14,
+        60
+      ],
+      "rearContact": [
+        73,
+        60
+      ],
+      "nose": [
+        42,
+        22
+      ],
+      "nearEar": [
+        68,
+        9
+      ],
+      "farEar": [
+        51,
+        6
+      ],
+      "tail": [
+        63,
+        33
+      ]
+    },
+    "source": "d25a9ac8361c43adfc117bee685257b285b147bbcf4f2d82b6b9664c0b90ba8d",
+    "parts": "2660868f3e5a5f6c2eb56c1e8b7ac4bfaf37af76dc014c849177eb460567e45a",
+    "worlds": [
+      {
+        "setting": "cherry grove",
+        "role": "familiar reference",
+        "ink": 10561,
+        "coincident": 1476,
+        "visible": 0.8602405075276962,
+        "digest": "57380d3e4a6b7a0a62db571fdfac5997fb694ea81aa7e5e10bcf1c9fb097a51f"
+      },
+      {
+        "setting": "mountains",
+        "role": "held reference",
+        "ink": 10561,
+        "coincident": 1584,
+        "visible": 0.8500142032004545,
+        "digest": "1974d2f72844f302fd9104656426da4c4134de080af03da34f9524de4c59b6ec"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "rabbit": "jack",
+      "bike": "scooter",
+      "actor": "rabbit",
+      "rabbitKey": "varhare/riders/jack",
+      "bikeKey": "varcast/bikes/scooter",
+      "split": "train",
+      "view": "profile",
+      "facing": "left",
+      "cx": 52,
+      "cy": 38,
+      "floor": 60,
+      "color": "golden",
+      "paint": 2,
+      "light": "daylight",
+      "lean": -10,
+      "bend": 2,
+      "reach": -2,
+      "pitch": 2,
+      "gesture": "tucked"
+    },
+    "controls": {
+      "hip": [
+        53,
+        35
+      ],
+      "seat": [
+        54,
+        36
+      ],
+      "neck": [
+        42,
+        26
+      ],
+      "face": [
+        39,
+        20
+      ],
+      "eye": [
+        34,
+        19
+      ],
+      "nearShoulder": [
+        46,
+        27
+      ],
+      "farShoulder": [
+        39,
+        27
+      ],
+      "nearElbow": [
+        44,
+        34
+      ],
+      "farElbow": [
+        29,
+        30
+      ],
+      "nearGrip": [
+        31,
+        29
+      ],
+      "farGrip": [
+        21,
+        25
+      ],
+      "nearKnee": [
+        38,
+        41
+      ],
+      "farKnee": [
+        39,
+        37
+      ],
+      "nearFoot": [
+        39,
+        49
+      ],
+      "farFoot": [
+        34,
+        47
+      ],
+      "nearPeg": [
+        39,
+        51
+      ],
+      "farPeg": [
+        34,
+        49
+      ],
+      "handlebar": [
+        26,
+        27
+      ],
+      "frontAxle": [
+        21,
+        52
+      ],
+      "rearAxle": [
+        73,
+        52
+      ],
+      "frontContact": [
+        21,
+        60
+      ],
+      "rearContact": [
+        73,
+        60
+      ],
+      "nose": [
+        26,
+        22
+      ],
+      "nearEar": [
+        64,
+        9
+      ],
+      "farEar": [
+        51,
+        7
+      ],
+      "tail": [
+        61,
+        32
+      ]
+    },
+    "source": "8c86b66cb29b038b5b7625dac559e31d65dfcfef29440fac2415d8e8bcd479de",
+    "parts": "4de5080c5d5ef61acc4575b0c2c5247d1d3768ee1b49f6d8e4c0976d2c1ed480",
+    "worlds": [
+      {
+        "setting": "city",
+        "role": "familiar reference",
+        "ink": 10654,
+        "coincident": 541,
+        "visible": 0.9492209498779801,
+        "digest": "8989f539e797c447bb0dfc3314120fe518109358599b496855e778b64fbd4b8b"
+      },
+      {
+        "setting": "mountains",
+        "role": "held reference",
+        "ink": 10654,
+        "coincident": 559,
+        "visible": 0.9475314435892622,
+        "digest": "ad6fffdad6c54631b686b7f809520dabbf3254b723a9df16d7e922358fd94b95"
+      }
+    ]
+  }
+]

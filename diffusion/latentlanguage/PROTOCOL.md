@@ -1,0 +1,9 @@
+# Predicate experiment
+
+The target is a previously unrecognized way to request one of four visual actions. Preserve the 192 × 128 context decoder, sampler, all 331,650 existing UI spellings, settings, colors, articles, seeds and PLAY. The frozen reference TTF is the PairPos model with SHA-256 `1367c17d39a9042f0043a764d4cae8dc1fedd64a39094d2c94b9709f83ffb59c`.
+
+The primary panel contains 40 verb families with one predicate each and ten per visual class. Their verb lemmas are absent from verb supervision. The unlabeled Princeton WordNet graph can contain all these words. Object cues intentionally include familiar nouns, sometimes polysemous. Success means selecting the nearest declared visual action, even when the request is more specific than the resulting pose. A tuning request mapped to guitar playing is an approximation. Report noun-free and object-guided outcomes separately. A secondary panel contains 24 inflections or wrappers around familiar verbs. Forty negative controls include unsupported actions with relevant objects, negation and incompatible cues. Ten explicit malformed cases and seeded synthetic nonce words test abstention. Report every error.
+
+Fit no prompt strings. Fit separate semantic emissions from the verb and object supervision in fit.psv. Use a shared morphology and short phrase parser in GSUB. The code may contain a finite WordNet-derived vocabulary. The browser must pass the complete unmodified input to the font. Validate using numerical code, native HarfBuzz and browser screenshots with page scripts disabled. Check canonical spelling preservation independently through the selector. Freeze input files before running the first fit and label any later model choices influenced by the panel as exploratory.
+
+The spelling test evaluates recognition of existing phrases. It does not establish interpretation of arbitrary English or visual fidelity. A genuinely new concept, action or scene remains outside this model.
