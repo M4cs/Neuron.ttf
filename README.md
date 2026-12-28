@@ -2,6 +2,8 @@
 
 A line of text becomes a little scene, one denoising step at a time. The text engine does the sampling. Change the words, seed or noise and shape the line again. No network, custom renderer or font installation is required.
 
+Try [Harbor 85](https://glyphs.maxbridgland.com/neuron/harbor/) or [Trail](https://glyphs.maxbridgland.com/neuron/trail/) in your browser. The `research/latent` branch contains the [Harbor source](https://github.com/M4cs/Neuron.ttf/tree/research/latent/diffusion/varphoto), [training notes](https://github.com/M4cs/Neuron.ttf/blob/research/latent/diffusion/varphoto/WIDE-TRAINING.md) and [Trail proof builder](https://github.com/M4cs/Neuron.ttf/tree/research/latent/diffusion/varplain). The [Glyphs repository](https://github.com/M4cs/Glyphs) hosts the website, editors and game engine.
+
 Start or resume model research with the [nine research goals and current checkpoints](RESEARCH.md).
 
 ## Try it
@@ -87,4 +89,4 @@ The longest check shapes all subject and scene labels with the real font. The br
 
 ## Provenance
 
-The indexed training sources include Microsoft Fluent Emoji Flat under the [MIT license](diffusion/atlas/data/Fluent-LICENSE.txt), original artwork and procedurally sampled settings. Vocabulary generation uses [Princeton WordNet 3.0](diffusion/atlas/data/WordNet-LICENSE.txt). Details and other sources are in [the vocabulary notes](diffusion/expand/SOURCES.md) and [lab typeface notices](diffusion/web/licenses.txt). Third-party rights remain with their respective holders. This private research repository does not grant a new public license.
+The indexed training sources include Microsoft Fluent Emoji Flat under the [MIT license](diffusion/atlas/data/Fluent-LICENSE.txt), original artwork and procedurally sampled settings. Vocabulary generation uses [Princeton WordNet 3.0](diffusion/atlas/data/WordNet-LICENSE.txt). Details and other sources are in [the vocabulary notes](diffusion/expand/SOURCES.md) and [lab typeface notices](diffusion/web/licenses.txt). Third-party rights remain with their respective holders. This research repository does not grant a new public license.
