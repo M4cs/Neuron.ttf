@@ -1,0 +1,219 @@
+{
+  "nonceMatches": 0,
+  "scores": {
+    "conflict": {
+      "baseline": {
+        "abstain": 24,
+        "correct": 24,
+        "total": 24,
+        "wrong": 0
+      },
+      "joint": {
+        "abstain": 23,
+        "correct": 23,
+        "total": 24,
+        "wrong": 1
+      },
+      "noun": {
+        "abstain": 6,
+        "correct": 6,
+        "total": 24,
+        "wrong": 18
+      },
+      "verb": {
+        "abstain": 19,
+        "correct": 19,
+        "total": 24,
+        "wrong": 5
+      }
+    },
+    "deny": {
+      "baseline": {
+        "abstain": 12,
+        "correct": 12,
+        "total": 12,
+        "wrong": 0
+      },
+      "joint": {
+        "abstain": 12,
+        "correct": 12,
+        "total": 12,
+        "wrong": 0
+      },
+      "noun": {
+        "abstain": 1,
+        "correct": 1,
+        "total": 12,
+        "wrong": 11
+      },
+      "verb": {
+        "abstain": 10,
+        "correct": 10,
+        "total": 12,
+        "wrong": 2
+      }
+    },
+    "devControl": {
+      "baseline": {
+        "abstain": 30,
+        "correct": 30,
+        "total": 30,
+        "wrong": 0
+      },
+      "joint": {
+        "abstain": 29,
+        "correct": 29,
+        "total": 30,
+        "wrong": 1
+      },
+      "noun": {
+        "abstain": 0,
+        "correct": 0,
+        "total": 30,
+        "wrong": 30
+      },
+      "verb": {
+        "abstain": 29,
+        "correct": 29,
+        "total": 30,
+        "wrong": 1
+      }
+    },
+    "devIntended": {
+      "baseline": {
+        "abstain": 30,
+        "correct": 0,
+        "total": 30,
+        "wrong": 0
+      },
+      "joint": {
+        "abstain": 18,
+        "correct": 12,
+        "total": 30,
+        "wrong": 0
+      },
+      "noun": {
+        "abstain": 4,
+        "correct": 26,
+        "total": 30,
+        "wrong": 0
+      },
+      "verb": {
+        "abstain": 19,
+        "correct": 8,
+        "total": 30,
+        "wrong": 3
+      }
+    },
+    "form": {
+      "baseline": {
+        "abstain": 36,
+        "correct": 0,
+        "total": 36,
+        "wrong": 0
+      },
+      "joint": {
+        "abstain": 0,
+        "correct": 36,
+        "total": 36,
+        "wrong": 0
+      },
+      "noun": {
+        "abstain": 5,
+        "correct": 30,
+        "total": 36,
+        "wrong": 1
+      },
+      "verb": {
+        "abstain": 12,
+        "correct": 24,
+        "total": 36,
+        "wrong": 0
+      }
+    },
+    "testControl": {
+      "baseline": {
+        "abstain": 60,
+        "correct": 60,
+        "total": 60,
+        "wrong": 0
+      },
+      "joint": {
+        "abstain": 56,
+        "correct": 56,
+        "total": 60,
+        "wrong": 4
+      },
+      "noun": {
+        "abstain": 1,
+        "correct": 1,
+        "total": 60,
+        "wrong": 59
+      },
+      "verb": {
+        "abstain": 55,
+        "correct": 55,
+        "total": 60,
+        "wrong": 5
+      }
+    },
+    "testIntended": {
+      "baseline": {
+        "abstain": 60,
+        "correct": 0,
+        "total": 60,
+        "wrong": 0
+      },
+      "joint": {
+        "abstain": 31,
+        "correct": 29,
+        "total": 60,
+        "wrong": 0
+      },
+      "noun": {
+        "abstain": 2,
+        "correct": 58,
+        "total": 60,
+        "wrong": 0
+      },
+      "verb": {
+        "abstain": 38,
+        "correct": 20,
+        "total": 60,
+        "wrong": 2
+      }
+    },
+    "unknown": {
+      "baseline": {
+        "abstain": 12,
+        "correct": 12,
+        "total": 12,
+        "wrong": 0
+      },
+      "joint": {
+        "abstain": 12,
+        "correct": 12,
+        "total": 12,
+        "wrong": 0
+      },
+      "noun": {
+        "abstain": 3,
+        "correct": 3,
+        "total": 12,
+        "wrong": 9
+      },
+      "verb": {
+        "abstain": 10,
+        "correct": 10,
+        "total": 12,
+        "wrong": 2
+      }
+    }
+  },
+  "selectorAgreement": 792,
+  "trace": {
+    "bytes": 11238,
+    "digest": "31804863ae28ecdf476c4f5e44952fc6ce05a596766a2779dbfbbff5e49cee96",
+    "format": "For each examples.json line, one uint8 layout digit, a uint16LE length, then that many uint16LE native glyph IDs"
+  }
+}

@@ -1,0 +1,375 @@
+{
+  "inputs": {
+    "calibration-coarse.u16": "4e44cd47071aa8a9bce1fce7c82c3cca74c58b6b3506ecd5e631b3393ae194cd",
+    "calibration-fine.u16": "279f24f2d35b693bef773e0118e380f9ec170e20f48ab19ff754ed01b8edc752",
+    "calibration.jsonl": "0de08ba6a1269f2f1533ced089adde6d1e5f2713817f52fbc9213aa4a0e3fb72"
+  },
+  "results": {
+    "childGivenEncodedParent": {
+      "models": {
+        "binary": {
+          "ce": 1.096682423375278,
+          "meanConfidenceOnSupport": 0.7526856517737364,
+          "modeAccuracy": 0.6758838794849537,
+          "q16": {
+            "binary": {
+              "drawAccuracy": 0.6698582401982061,
+              "nonzero": 0.721839283130787
+            }
+          }
+        },
+        "blank": {
+          "ce": 1.1516584032446566,
+          "meanConfidenceOnSupport": 0.7501603686550394,
+          "modeAccuracy": 0.6723845305266204,
+          "q16": {
+            "blank": {
+              "drawAccuracy": 0.6672853823061342,
+              "nonzero": 0.7111395941840277
+            }
+          }
+        },
+        "edge": {
+          "ce": 1.0280246141328773,
+          "meanConfidenceOnSupport": 0.76004646579441,
+          "modeAccuracy": 0.6821718569155093,
+          "q16": {
+            "edge": {
+              "drawAccuracy": 0.6752775404188368,
+              "nonzero": 0.7357494212962963
+            },
+            "edgeCold": {
+              "drawAccuracy": 0.6803521050347222,
+              "nonzero": 0.7127133969907408
+            },
+            "edgeMode": {
+              "drawAccuracy": 0.6821718569155093,
+              "nonzero": 0.6821718569155093
+            },
+            "edgeWarm": {
+              "drawAccuracy": 0.631585693359375,
+              "nonzero": 0.7824657298900463
+            }
+          }
+        },
+        "marginal": {
+          "ce": 1.1513582527509536,
+          "meanConfidenceOnSupport": 0.7487039845736434,
+          "modeAccuracy": 0.6724310980902778,
+          "q16": {
+            "independent": {
+              "drawAccuracy": 0.6673470956307871,
+              "nonzero": 0.7113615813078704
+            },
+            "mode": {
+              "drawAccuracy": 0.6724310980902778,
+              "nonzero": 0.6724310980902778
+            }
+          }
+        },
+        "net": {
+          "ce": 1.1359653658019315,
+          "meanConfidenceOnSupport": 0.7510496013891265,
+          "modeAccuracy": 0.6741278754340277,
+          "q16": {
+            "net": {
+              "drawAccuracy": 0.66871908682364,
+              "nonzero": 0.7143459743923611
+            },
+            "netCold": {
+              "drawAccuracy": 0.672810137713397,
+              "nonzero": 0.6963293004918981
+            },
+            "netMode": {
+              "drawAccuracy": 0.6741278754340277,
+              "nonzero": 0.6741278754340277
+            },
+            "netWarm": {
+              "drawAccuracy": 0.6214142128273293,
+              "nonzero": 0.7580046477141203
+            }
+          }
+        }
+      },
+      "retained": 0.8963062427662037,
+      "sites": 2211840,
+      "stage": "fine",
+      "valid": 1982486
+    },
+    "geometry": {
+      "models": {
+        "binary": {
+          "ce": 2.1742650915131794,
+          "meanConfidenceOnSupport": 0.477364006048836,
+          "modeAccuracy": 0.40967701099537035,
+          "q16": {
+            "binary": {
+              "drawAccuracy": 0.39129356101707174,
+              "nonzero": 0.5512821903935186
+            }
+          }
+        },
+        "blank": {
+          "ce": 2.229691265787018,
+          "meanConfidenceOnSupport": 0.4678572081127558,
+          "modeAccuracy": 0.4030906394675926,
+          "q16": {
+            "blank": {
+              "drawAccuracy": 0.3850177906177662,
+              "nonzero": 0.5398600260416667
+            }
+          }
+        },
+        "edge": {
+          "ce": 2.0762881092512773,
+          "meanConfidenceOnSupport": 0.49441038463931236,
+          "modeAccuracy": 0.42301793981481484,
+          "q16": {
+            "edge": {
+              "drawAccuracy": 0.40418610749421297,
+              "nonzero": 0.571384910300926
+            },
+            "edgeCold": {
+              "drawAccuracy": 0.41847590693721065,
+              "nonzero": 0.5113082320601852
+            },
+            "edgeMode": {
+              "drawAccuracy": 0.42301793981481484,
+              "nonzero": 0.42301793981481484
+            },
+            "edgeWarm": {
+              "drawAccuracy": 0.35036609790943285,
+              "nonzero": 0.6300962094907407
+            }
+          }
+        },
+        "marginal": {
+          "ce": 2.2293705248151077,
+          "meanConfidenceOnSupport": 0.4678415422097869,
+          "modeAccuracy": 0.4031846788194444,
+          "q16": {
+            "independent": {
+              "drawAccuracy": 0.3851029007523148,
+              "nonzero": 0.5401331018518518
+            },
+            "mode": {
+              "drawAccuracy": 0.4031846788194444,
+              "nonzero": 0.4031846788194444
+            }
+          }
+        },
+        "net": {
+          "ce": 2.2110782889899627,
+          "meanConfidenceOnSupport": 0.4719366845309052,
+          "modeAccuracy": 0.4069010416666667,
+          "q16": {
+            "net": {
+              "drawAccuracy": 0.3888675265842014,
+              "nonzero": 0.5434443721064814
+            },
+            "netCold": {
+              "drawAccuracy": 0.40276161476417827,
+              "nonzero": 0.4891619646990741
+            },
+            "netMode": {
+              "drawAccuracy": 0.4069010416666667,
+              "nonzero": 0.4069010416666667
+            },
+            "netWarm": {
+              "drawAccuracy": 0.3310614691840278,
+              "nonzero": 0.5994086371527778
+            }
+          }
+        }
+      },
+      "retained": 0.8572084780092593,
+      "sites": 552960,
+      "stage": "coarse",
+      "valid": 474002
+    },
+    "publicSlot": {
+      "models": {
+        "binary": {
+          "ce": 2.56735741425458,
+          "meanConfidenceOnSupport": 0.4714581591171577,
+          "modeAccuracy": 0.28709129050925924,
+          "q16": {
+            "binary": {
+              "drawAccuracy": 0.27397336606626155,
+              "nonzero": 0.38400245949074074
+            }
+          }
+        },
+        "blank": {
+          "ce": 2.6181727217068014,
+          "meanConfidenceOnSupport": 0.46240666832998845,
+          "modeAccuracy": 0.2823404947916667,
+          "q16": {
+            "blank": {
+              "drawAccuracy": 0.26931231463396993,
+              "nonzero": 0.3742892795138889
+            }
+          }
+        },
+        "edge": {
+          "ce": 2.454094640296137,
+          "meanConfidenceOnSupport": 0.48541549279301116,
+          "modeAccuracy": 0.2975929542824074,
+          "q16": {
+            "edge": {
+              "drawAccuracy": 0.2840263084129051,
+              "nonzero": 0.4041630497685185
+            },
+            "edgeCold": {
+              "drawAccuracy": 0.2944144920066551,
+              "nonzero": 0.3580584490740741
+            },
+            "edgeMode": {
+              "drawAccuracy": 0.2975929542824074,
+              "nonzero": 0.2975929542824074
+            },
+            "edgeWarm": {
+              "drawAccuracy": 0.24514510543258103,
+              "nonzero": 0.45721028645833334
+            }
+          }
+        },
+        "marginal": {
+          "ce": 2.6180332546955722,
+          "meanConfidenceOnSupport": 0.46244880075160466,
+          "modeAccuracy": 0.28250868055555556,
+          "q16": {
+            "independent": {
+              "drawAccuracy": 0.2693701850043403,
+              "nonzero": 0.37441948784722223
+            },
+            "mode": {
+              "drawAccuracy": 0.28250868055555556,
+              "nonzero": 0.28250868055555556
+            }
+          }
+        },
+        "net": {
+          "ce": 2.600718187040615,
+          "meanConfidenceOnSupport": 0.4658303647978598,
+          "modeAccuracy": 0.28513274016203705,
+          "q16": {
+            "net": {
+              "drawAccuracy": 0.27220176414207176,
+              "nonzero": 0.3773509837962963
+            },
+            "netCold": {
+              "drawAccuracy": 0.2822677047164352,
+              "nonzero": 0.33851815682870373
+            },
+            "netMode": {
+              "drawAccuracy": 0.28513274016203705,
+              "nonzero": 0.28513274016203705
+            },
+            "netWarm": {
+              "drawAccuracy": 0.23027468080873842,
+              "nonzero": 0.4263599537037037
+            }
+          }
+        }
+      },
+      "retained": 0.6947319878472222,
+      "sites": 552960,
+      "stage": "coarse",
+      "valid": 384159
+    },
+    "styleSlot": {
+      "models": {
+        "binary": {
+          "ce": 2.5342537206130613,
+          "meanConfidenceOnSupport": 0.5615525015563333,
+          "modeAccuracy": 0.24544994212962962,
+          "q16": {
+            "binary": {
+              "drawAccuracy": 0.2353767677589699,
+              "nonzero": 0.3161060474537037
+            }
+          }
+        },
+        "blank": {
+          "ce": 2.534434404831634,
+          "meanConfidenceOnSupport": 0.5609816385862595,
+          "modeAccuracy": 0.2450557002314815,
+          "q16": {
+            "blank": {
+              "drawAccuracy": 0.2348666720920139,
+              "nonzero": 0.31523618344907406
+            }
+          }
+        },
+        "edge": {
+          "ce": 2.5055603289200525,
+          "meanConfidenceOnSupport": 0.5651253486373897,
+          "modeAccuracy": 0.2477412471064815,
+          "q16": {
+            "edge": {
+              "drawAccuracy": 0.2378204345703125,
+              "nonzero": 0.32060546875
+            },
+            "edgeCold": {
+              "drawAccuracy": 0.24638276276765048,
+              "nonzero": 0.2854636863425926
+            },
+            "edgeMode": {
+              "drawAccuracy": 0.2477412471064815,
+              "nonzero": 0.2477412471064815
+            },
+            "edgeWarm": {
+              "drawAccuracy": 0.2190494113498264,
+              "nonzero": 0.34856047453703703
+            }
+          }
+        },
+        "marginal": {
+          "ce": 2.5321945445078335,
+          "meanConfidenceOnSupport": 0.5588266487197147,
+          "modeAccuracy": 0.24519314236111112,
+          "q16": {
+            "independent": {
+              "drawAccuracy": 0.2346824363425926,
+              "nonzero": 0.3154712818287037
+            },
+            "mode": {
+              "drawAccuracy": 0.24519314236111112,
+              "nonzero": 0.24519314236111112
+            }
+          }
+        },
+        "net": {
+          "ce": 2.532738558697622,
+          "meanConfidenceOnSupport": 0.5615867888474578,
+          "modeAccuracy": 0.24558919270833332,
+          "q16": {
+            "net": {
+              "drawAccuracy": 0.23533449526186342,
+              "nonzero": 0.31513671875
+            },
+            "netCold": {
+              "drawAccuracy": 0.24392180266203703,
+              "nonzero": 0.28275282118055556
+            },
+            "netMode": {
+              "drawAccuracy": 0.24558919270833332,
+              "nonzero": 0.24558919270833332
+            },
+            "netWarm": {
+              "drawAccuracy": 0.21617533365885416,
+              "nonzero": 0.3417353877314815
+            }
+          }
+        }
+      },
+      "retained": 0.5495298032407407,
+      "sites": 552960,
+      "stage": "style",
+      "valid": 303868
+    }
+  },
+  "rows": 1440,
+  "slots": "70a18087d8ba75dfe49fb9da4832e99e6af1319e6d37014edcee4d8c2ffceb11"
+}

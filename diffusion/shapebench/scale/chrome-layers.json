@@ -1,0 +1,83 @@
+{
+  "version": "159.0.8154.113",
+  "rows": [
+    {
+      "name": "layers-96-1024",
+      "input": 769,
+      "output": 1153,
+      "cellScale": 3,
+      "cells": 6144,
+      "same": 6144,
+      "blank": 0,
+      "firstFailure": null,
+      "loadMs": 53.1,
+      "screenMs": 417.3,
+      "notes": []
+    },
+    {
+      "name": "layers-384-1024",
+      "input": 12289,
+      "output": 18433,
+      "cellScale": 3,
+      "cells": 98304,
+      "same": 98304,
+      "blank": 0,
+      "firstFailure": null,
+      "loadMs": 27.8,
+      "screenMs": 761.3,
+      "notes": []
+    },
+    {
+      "name": "layers-576-1024",
+      "input": 27649,
+      "output": 41473,
+      "cellScale": 3,
+      "cells": 221184,
+      "same": 221184,
+      "blank": 0,
+      "firstFailure": null,
+      "loadMs": 46.0,
+      "screenMs": 1357.6,
+      "notes": []
+    },
+    {
+      "name": "layers-768-1024",
+      "input": 49153,
+      "output": 73729,
+      "cellScale": 3,
+      "cells": 393216,
+      "same": 393216,
+      "blank": 0,
+      "firstFailure": null,
+      "loadMs": 62.9,
+      "screenMs": 1256.3,
+      "notes": []
+    },
+    {
+      "name": "layers-1152-1024",
+      "input": 110593,
+      "output": 165889,
+      "cellScale": 3,
+      "cells": 884736,
+      "same": 884736,
+      "blank": 0,
+      "firstFailure": null,
+      "loadMs": 61.4,
+      "screenMs": 3508.0,
+      "notes": []
+    },
+    {
+      "name": "compact-96-1024-p64401",
+      "input": 769,
+      "output": 6913,
+      "cellScale": 3,
+      "cells": 6144,
+      "same": 6144,
+      "blank": 0,
+      "firstFailure": null,
+      "loadMs": 52.6,
+      "screenMs": 40.0,
+      "notes": []
+    }
+  ]
+}

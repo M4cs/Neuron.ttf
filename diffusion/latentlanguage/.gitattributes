@@ -1,0 +1,4 @@
+* -text whitespace=cr-at-eol
+*.png binary
+*.npz binary
+*LICENSE.txt -whitespace

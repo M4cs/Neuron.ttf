@@ -1,0 +1,8 @@
+{
+  "candidate": "341cebe8f00235ade2411c8858932edd4dff725751e0d526809ce8cf1458ce13",
+  "format": "uint8 seed, two uint16LE relative selector IDs",
+  "n": 1995000,
+  "reference": "25d9e7f3ec8871c1132bfdc09a82ecf53530da331608a6eb244bc75cf4174911",
+  "seed": "row index modulo 32",
+  "transcript": "115de7d513d229a0ed8811b3ef6f613a40ad0185d9708ce0df8fab80903af738"
+}

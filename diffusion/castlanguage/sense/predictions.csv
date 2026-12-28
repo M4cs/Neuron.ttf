@@ -1,0 +1,265 @@
+track,truth,root,phrase,baseline,noun,verb,joint
+devIntended,drive,pilot,pilots a car,none,drive,drive,drive
+devIntended,drive,accelerate,accelerates the sedan,none,drive,none,drive
+devIntended,drive,zoom,zooms in a convertible,none,drive,fly,none
+devIntended,drive,roll,rolls down the highway,none,drive,none,drive
+devIntended,drive,shift,shifts the car,none,drive,none,none
+devIntended,keys,practice,practices the piano,none,keys,read,keys
+devIntended,keys,tickle,tickles the ivories,none,keys,none,none
+devIntended,keys,pound,pounds the piano,none,keys,none,none
+devIntended,keys,strike,strikes the keys,none,keys,none,none
+devIntended,keys,rehearse,rehearses at the keyboard,none,keys,none,keys
+devIntended,fish,cast,casts a line,none,fish,none,none
+devIntended,fish,wait,waits for a bite,none,none,none,none
+devIntended,fish,haul,hauls in a trout,none,fish,none,none
+devIntended,fish,land,lands a salmon,none,fish,none,none
+devIntended,fish,trawl,trawls for cod,none,none,fish,none
+devIntended,fly,hover,hovers,none,none,fly,fly
+devIntended,fly,float,floats through the air,none,fly,none,none
+devIntended,fly,sail,sails through the clouds,none,fly,none,fly
+devIntended,fly,swoop,swoops,none,none,none,none
+devIntended,fly,drift,drifts across the sky,none,fly,none,none
+devIntended,read,peruse,peruses a book,none,read,read,read
+devIntended,read,study,studies a chapter,none,read,read,read
+devIntended,read,browse,browses a magazine,none,read,none,none
+devIntended,read,leaf,leafs through a novel,none,read,read,read
+devIntended,read,flip,flips through a book,none,read,read,read
+devIntended,guitar,pick,picks the strings,none,guitar,guitar,guitar
+devIntended,guitar,finger,fingers the guitar,none,guitar,read,none
+devIntended,guitar,shred,shreds on the guitar,none,guitar,none,none
+devIntended,guitar,jam,jams on a guitar,none,guitar,none,none
+devIntended,guitar,tune,tunes the guitar,none,guitar,none,none
+devControl,none,wash,washes a car,none,drive,none,none
+devControl,none,rent,rents a car,none,drive,none,none
+devControl,none,fix,fixes a sedan,none,drive,none,none
+devControl,none,exit,exits a cab,none,drive,none,none
+devControl,none,open,opens the car,none,drive,none,none
+devControl,none,transport,transports a piano,none,keys,none,none
+devControl,none,move,moves a piano,none,keys,none,none
+devControl,none,decorate,decorates a keyboard,none,keys,none,none
+devControl,none,lift,lifts a piano,none,keys,none,none
+devControl,none,purchase,purchases a keyboard,none,keys,none,none
+devControl,none,see,sees a fish,none,fish,none,none
+devControl,none,weigh,weighs a trout,none,fish,none,none
+devControl,none,freeze,freezes a fish,none,fish,none,none
+devControl,none,chop,chops a fish,none,fish,none,none
+devControl,none,exhibit,exhibits a salmon,none,fish,none,none
+devControl,none,inhale,inhales air,none,fly,none,none
+devControl,none,predict,predicts the wind,none,fly,none,none
+devControl,none,test,tests a wing,none,fly,read,none
+devControl,none,photograph,photographs the sky,none,fly,none,none
+devControl,none,notice,notices a cloud,none,fly,none,none
+devControl,none,publish,publishes a book,none,read,none,none
+devControl,none,sign,signs a letter,none,read,none,none
+devControl,none,mail,mails a letter,none,read,none,none
+devControl,none,recycle,recycles a newspaper,none,read,none,none
+devControl,none,bind,binds a book,none,read,none,none
+devControl,none,polish,polishes a guitar,none,guitar,none,none
+devControl,none,repair,repairs a guitar,none,guitar,none,none
+devControl,none,borrow,borrows a guitar,none,guitar,none,none
+devControl,none,assemble,assembles a guitar,none,guitar,none,none
+devControl,none,tie,ties a string,none,guitar,none,guitar
+testIntended,drive,operate,operates a vehicle,none,drive,drive,drive
+testIntended,drive,speed,speeds in a convertible,none,drive,none,drive
+testIntended,drive,control,controls the vehicle,none,drive,none,drive
+testIntended,drive,whiz,whizzes down the highway,none,drive,none,none
+testIntended,drive,handle,handles a car,none,drive,none,none
+testIntended,drive,travel,travels in a car,none,drive,none,none
+testIntended,drive,guide,guides a sedan,none,drive,drive,drive
+testIntended,drive,swerve,swerves in a car,none,drive,none,none
+testIntended,drive,roar,roars down the highway,none,drive,none,drive
+testIntended,drive,command,commands a car,none,drive,none,drive
+testIntended,keys,bang,bangs on the piano,none,keys,none,none
+testIntended,keys,hammer,hammers the keys,none,keys,none,none
+testIntended,keys,tinkle,tinkles the ivories,none,keys,none,none
+testIntended,keys,drum,drums on the keyboard,none,keys,none,keys
+testIntended,keys,peck,pecks at the keys,none,keys,none,none
+testIntended,keys,arpeggiate,arpeggiates on the piano,none,keys,none,none
+testIntended,keys,trill,trills on the piano,none,keys,none,none
+testIntended,keys,noodle,noodles on a keyboard,none,keys,none,none
+testIntended,keys,depress,depresses the keys,none,keys,none,none
+testIntended,keys,punch,punches the keys,none,keys,none,none
+testIntended,fish,troll,trolls for trout,none,fish,fish,fish
+testIntended,fish,snag,snags a fish,none,fish,fish,fish
+testIntended,fish,spear,spears a fish,none,fish,none,none
+testIntended,fish,dangle,dangles the bait,none,fish,none,none
+testIntended,fish,seine,seines for fish,none,fish,fish,fish
+testIntended,fish,harpoon,harpoons a fish,none,fish,fish,fish
+testIntended,fish,spin,spins for bass,none,fish,fish,fish
+testIntended,fish,dip,dips a line,none,fish,none,none
+testIntended,fish,snatch,snatches a trout,none,fish,none,fish
+testIntended,fish,nab,nabs a salmon,none,fish,none,fish
+testIntended,fly,ascend,ascends into the sky,none,fly,fly,fly
+testIntended,fly,flutter,flutters,none,none,fly,fly
+testIntended,fly,hang,hangs in midair,none,fly,none,none
+testIntended,fly,levitate,levitates,none,none,fly,fly
+testIntended,fly,flit,flits through the sky,none,fly,fly,fly
+testIntended,fly,circle,circles in the air,none,fly,none,none
+testIntended,fly,coast,coasts through the air,none,fly,fly,fly
+testIntended,fly,leap,leaps into flight,none,fly,none,none
+testIntended,fly,descend,descends through the sky,none,fly,none,none
+testIntended,fly,sweep,sweeps across the sky,none,fly,none,none
+testIntended,read,decipher,deciphers a letter,none,read,read,read
+testIntended,read,pore,pores over a manual,none,read,none,none
+testIntended,read,scan,scans a page,none,read,read,read
+testIntended,read,consult,consults the manual,none,read,none,read
+testIntended,read,proofread,proofreads a book,none,read,read,read
+testIntended,read,inspect,inspects a page,none,read,read,read
+testIntended,read,devour,devours a novel,none,read,none,none
+testIntended,read,absorb,absorbs a story,none,read,none,none
+testIntended,read,translate,translates a letter,none,read,read,read
+testIntended,read,check,checks a manual,none,read,read,read
+testIntended,guitar,fret,frets a guitar,none,guitar,none,none
+testIntended,guitar,rock,rocks on the guitar,none,guitar,none,none
+testIntended,guitar,thrum,thrums a guitar,none,guitar,guitar,guitar
+testIntended,guitar,twang,twangs the strings,none,guitar,guitar,guitar
+testIntended,guitar,bend,bends a string,none,guitar,none,none
+testIntended,guitar,fiddle,fiddles with a guitar,none,guitar,none,guitar
+testIntended,guitar,solo,solos on the guitar,none,guitar,fly,none
+testIntended,guitar,riff,riffs on a guitar,none,guitar,read,none
+testIntended,guitar,vamp,vamps on the guitar,none,guitar,none,none
+testIntended,guitar,wail,wails on the guitar,none,guitar,none,none
+testControl,none,wax,waxes a car,none,drive,fly,none
+testControl,none,restore,restores a car,none,drive,none,none
+testControl,none,refuel,refuels a vehicle,none,drive,drive,drive
+testControl,none,tow,tows a sedan,none,drive,none,none
+testControl,none,lease,leases a convertible,none,drive,none,none
+testControl,none,lock,locks a car,none,drive,none,drive
+testControl,none,damage,damages a vehicle,none,drive,none,none
+testControl,none,advertise,advertises a car,none,drive,none,none
+testControl,none,dismantle,dismantles a sedan,none,drive,none,none
+testControl,none,abandon,abandons the car,none,drive,none,none
+testControl,none,dust,dusts the keys,none,keys,none,none
+testControl,none,replace,replaces the keyboard,none,keys,none,none
+testControl,none,unplug,unplugs a keyboard,none,keys,none,none
+testControl,none,hoist,hoists a piano,none,keys,fly,none
+testControl,none,pack,packs a keyboard,none,keys,none,none
+testControl,none,manufacture,manufactures a piano,none,keys,none,none
+testControl,none,resell,resells a piano,none,keys,none,none
+testControl,none,varnish,varnishes the piano,none,keys,none,none
+testControl,none,scrub,scrubs the keys,none,keys,none,none
+testControl,none,unload,unloads the piano,none,keys,none,none
+testControl,none,unhook,unhooks a fish,none,fish,fish,fish
+testControl,none,grill,grills a salmon,none,fish,none,none
+testControl,none,smoke,smokes a trout,none,fish,none,none
+testControl,none,release,releases a fish,none,fish,none,none
+testControl,none,rescue,rescues a fish,none,fish,none,none
+testControl,none,raise,raises trout,none,fish,none,none
+testControl,none,scale,scales a fish,none,fish,none,none
+testControl,none,gut,guts a fish,none,fish,none,none
+testControl,none,season,seasons the salmon,none,fish,none,none
+testControl,none,fillet,fillets a fish,none,fish,none,none
+testControl,none,sketch,sketches the clouds,none,fly,none,none
+testControl,none,measure,measures the altitude,none,fly,none,none
+testControl,none,watch,watches the sky,none,fly,none,none
+testControl,none,breathe,breathes the air,none,fly,none,none
+testControl,none,clip,clips a wing,none,fly,none,none
+testControl,none,feel,feels a breeze,none,fly,none,none
+testControl,none,count,counts the clouds,none,fly,none,none
+testControl,none,describe,describes a cloud,none,fly,none,none
+testControl,none,flavor,flavors the air,none,fly,none,none
+testControl,none,forecast,forecasts the wind,none,fly,none,none
+testControl,none,print,prints a page,none,read,none,none
+testControl,none,crumple,crumples a page,none,read,none,none
+testControl,none,author,authors a novel,none,read,none,none
+testControl,none,stack,stacks the books,none,read,none,none
+testControl,none,close,closes a book,none,read,none,none
+testControl,none,exchange,exchanges a letter,none,read,none,none
+testControl,none,seal,seals a letter,none,read,none,none
+testControl,none,discard,discards a paper,none,none,none,none
+testControl,none,order,orders a book,none,read,none,read
+testControl,none,return,returns the book,none,read,none,none
+testControl,none,store,stores a guitar,none,guitar,none,none
+testControl,none,lend,lends a guitar,none,guitar,none,none
+testControl,none,snap,snaps a string,none,guitar,none,none
+testControl,none,donate,donates a guitar,none,guitar,none,none
+testControl,none,trade,trades a guitar,none,guitar,none,none
+testControl,none,wrap,wraps a guitar,none,guitar,none,none
+testControl,none,display,displays a guitar,none,guitar,none,none
+testControl,none,unpack,unpacks a guitar,none,guitar,none,none
+testControl,none,find,finds a guitar,none,guitar,none,none
+testControl,none,mount,mounts a guitar,none,guitar,fly,none
+form,drive,,drives a sedan,none,drive,none,drive
+form,drive,,was carefully steering the convertible,none,drive,drive,drive
+form,drive,,steered a coupe,none,drive,drive,drive
+form,drive,,motoring in a car,none,drive,drive,drive
+form,drive,,races down the road,none,drive,none,drive
+form,drive,,drove a vehicle,none,drive,none,drive
+form,keys,,plays the piano,none,keys,none,keys
+form,keys,,is playing the keys,none,keys,none,keys
+form,keys,,performed on a piano,none,keys,none,keys
+form,keys,,plays an electric keyboard,none,keys,none,keys
+form,keys,,presses the keys,none,keys,none,keys
+form,keys,,gently taps the keyboard,none,keys,none,keys
+form,fish,,fishes,none,fish,fish,fish
+form,fish,,is fishing,none,none,fish,fish
+form,fish,,quietly fished,none,none,fish,fish
+form,fish,,was angling,none,none,fish,fish
+form,fish,,caught a salmon,none,fish,fish,fish
+form,fish,,reels in a fish,none,fish,fish,fish
+form,fly,,flies,none,fish,fly,fly
+form,fly,,flew,none,none,fly,fly
+form,fly,,soars,none,none,fly,fly
+form,fly,,is gliding,none,fly,fly,fly
+form,fly,,flaps its wings,none,fly,fly,fly
+form,fly,,is flying through the sky,none,fly,fly,fly
+form,read,,reads,none,read,read,read
+form,read,,is reading a book,none,read,read,read
+form,read,,rereads a novel,none,read,read,read
+form,read,,skims the newspaper,none,read,read,read
+form,read,,quietly reads a chapter,none,read,read,read
+form,read,,was reading a story,none,read,read,read
+form,guitar,,strums the guitar,none,guitar,guitar,guitar
+form,guitar,,is strumming a guitar,none,guitar,guitar,guitar
+form,guitar,,plays an acoustic guitar,none,guitar,none,guitar
+form,guitar,,played a guitar,none,guitar,none,guitar
+form,guitar,,plucks the strings,none,guitar,guitar,guitar
+form,guitar,,improvises on a guitar,none,guitar,none,guitar
+conflict,none,,drives a piano,none,keys,none,none
+conflict,none,,plays the violin,none,none,none,none
+conflict,none,,plays a computer,none,none,none,none
+conflict,none,,plays,none,read,none,none
+conflict,none,,plays tennis,none,none,none,none
+conflict,none,,drives a boat,none,none,none,none
+conflict,none,,rides a bicycle,none,none,none,none
+conflict,none,,steers a ship,none,drive,drive,drive
+conflict,none,,strums a fish,none,fish,guitar,none
+conflict,none,,feeds a trout,none,fish,none,none
+conflict,none,,eats a fish,none,fish,none,none
+conflict,none,,flies a kite,none,none,fly,none
+conflict,none,,burns the book,none,read,none,none
+conflict,none,,writes a novel,none,read,none,none
+conflict,none,,reads a guitar,none,guitar,read,none
+conflict,none,,catches a book,none,read,fish,none
+conflict,none,,holds a guitar,none,guitar,none,none
+conflict,none,,breaks a guitar,none,guitar,none,none
+conflict,none,,sells a keyboard,none,keys,none,none
+conflict,none,,tastes a salmon,none,fish,none,none
+conflict,none,,draws a car,none,drive,none,none
+conflict,none,,steals a car,none,drive,none,none
+conflict,none,,carries a piano,none,keys,none,none
+conflict,none,,throws a book,none,read,none,none
+deny,none,,does not read,none,read,none,none
+deny,none,,never flies,none,fish,none,none
+deny,none,,is not fishing,none,none,none,none
+deny,none,,will not drive a car,none,drive,none,none
+deny,none,,is not playing guitar,none,guitar,none,none
+deny,none,,does not play piano,none,keys,none,none
+deny,none,,does not drive a car,none,drive,none,none
+deny,none,,has no book,none,read,none,none
+deny,none,,reads and flies,none,fish,read,none
+deny,none,,reads a book and drives a car,none,drive,read,none
+deny,none,,plays a piano or a guitar,none,guitar,none,none
+deny,none,,drives without a car,none,drive,none,none
+unknown,none,,blibbles the piano,none,keys,none,none
+unknown,none,,glorps a car,none,drive,none,none
+unknown,none,,zzzzing in the sky,none,fly,none,none
+unknown,none,,qwerty the guitar,none,guitar,none,none
+unknown,none,,flibbers a book,none,read,none,none
+unknown,none,,gluups a fish,none,fish,none,none
+unknown,none,,readdd,none,none,none,none
+unknown,none,,fishesxyz,none,none,none,none
+unknown,none,,unrelated nonsense,none,read,none,none
+unknown,none,,book book book,none,read,read,none
+unknown,none,,is flies the book,none,read,fly,none
+unknown,none,,zorped,none,none,none,none

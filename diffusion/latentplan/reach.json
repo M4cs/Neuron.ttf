@@ -1,0 +1,228 @@
+{
+  "cases": {
+    "a blue robot fishing beneath a cherry blossom tree at sunset": {
+      "A": {
+        "collisionProbability": 0.007443985497957328,
+        "distinctFields": 324,
+        "entropyEffective": 196.05567310423007,
+        "expectedDistinctInTen": 9.675979693353826,
+        "newRelativeToLegacy": 302,
+        "routes": 324
+      },
+      "F": {
+        "collisionProbability": 0.17261505126953125,
+        "distinctFields": 10,
+        "entropyEffective": 7.4316154267976735,
+        "expectedDistinctInTen": 5.441183062793982,
+        "newRelativeToLegacy": 0,
+        "routes": 10
+      },
+      "H": {
+        "collisionProbability": 0.021965263411402702,
+        "distinctFields": 90,
+        "entropyEffective": 61.89235765287632,
+        "expectedDistinctInTen": 9.09197374138404,
+        "newRelativeToLegacy": 80,
+        "routes": 90
+      },
+      "M": {
+        "collisionProbability": 0.0009906799697816382,
+        "distinctFields": 2898,
+        "entropyEffective": 1606.4273672735778,
+        "expectedDistinctInTen": 9.955657236147252,
+        "newRelativeToLegacy": 2876,
+        "routes": 2898
+      },
+      "legacy": {
+        "collisionProbability": 0.03125,
+        "distinctFields": 32,
+        "entropyEffective": 32.0,
+        "expectedDistinctInTen": 8.704762986491886,
+        "newRelativeToLegacy": 0,
+        "routes": 32
+      },
+      "legacyFixed": {
+        "collisionProbability": 0.10000000000000003,
+        "distinctFields": 10,
+        "entropyEffective": 9.999999999999998,
+        "expectedDistinctInTen": 6.513215598999999,
+        "newRelativeToLegacy": 0,
+        "routes": 10
+      }
+    },
+    "a lonely robot fishing beneath a cherry blossom tree at sunset": {
+      "A": {
+        "collisionProbability": 0.0013920633587076736,
+        "distinctFields": 2022,
+        "entropyEffective": 1135.3074779619403,
+        "expectedDistinctInTen": 9.937799247540198,
+        "newRelativeToLegacy": 2000,
+        "routes": 2022
+      },
+      "F": {
+        "collisionProbability": 0.026185154914855957,
+        "distinctFields": 63,
+        "entropyEffective": 48.899053137615454,
+        "expectedDistinctInTen": 8.933174657372398,
+        "newRelativeToLegacy": 53,
+        "routes": 63
+      },
+      "H": {
+        "collisionProbability": 0.0033358267974108458,
+        "distinctFields": 567,
+        "entropyEffective": 406.31736194151006,
+        "expectedDistinctInTen": 9.852007883768438,
+        "newRelativeToLegacy": 557,
+        "routes": 567
+      },
+      "M": {
+        "collisionProbability": 0.00017983517273556515,
+        "distinctFields": 18072,
+        "entropyEffective": 9346.098654647682,
+        "expectedDistinctInTen": 9.991915642181858,
+        "newRelativeToLegacy": 18050,
+        "routes": 18072
+      },
+      "legacy": {
+        "collisionProbability": 0.03125,
+        "distinctFields": 32,
+        "entropyEffective": 32.0,
+        "expectedDistinctInTen": 8.704762986491886,
+        "newRelativeToLegacy": 0,
+        "routes": 32
+      },
+      "legacyFixed": {
+        "collisionProbability": 0.10000000000000003,
+        "distinctFields": 10,
+        "entropyEffective": 9.999999999999998,
+        "expectedDistinctInTen": 6.513215598999999,
+        "newRelativeToLegacy": 0,
+        "routes": 10
+      }
+    },
+    "a purple winged fox": {
+      "A": {
+        "collisionProbability": 0.004985927604138851,
+        "distinctFields": 333,
+        "entropyEffective": 248.88890258161754,
+        "expectedDistinctInTen": 9.77968852282997,
+        "newRelativeToLegacy": 311,
+        "routes": 333
+      },
+      "F": {
+        "collisionProbability": 0.1072998046875,
+        "distinctFields": 10,
+        "entropyEffective": 9.648871116248685,
+        "expectedDistinctInTen": 6.376007553526505,
+        "newRelativeToLegacy": 0,
+        "routes": 10
+      },
+      "H": {
+        "collisionProbability": 0.014698266983032227,
+        "distinctFields": 85,
+        "entropyEffective": 75.1637508134542,
+        "expectedDistinctInTen": 9.368189650220698,
+        "newRelativeToLegacy": 80,
+        "routes": 85
+      },
+      "M": {
+        "collisionProbability": 0.0006907797828716866,
+        "distinctFields": 2871,
+        "entropyEffective": 1933.9921442034706,
+        "expectedDistinctInTen": 9.969002577104407,
+        "newRelativeToLegacy": 2860,
+        "routes": 2871
+      },
+      "legacy": {
+        "collisionProbability": 0.03125,
+        "distinctFields": 32,
+        "entropyEffective": 32.0,
+        "expectedDistinctInTen": 8.704762986491886,
+        "newRelativeToLegacy": 0,
+        "routes": 32
+      },
+      "legacyFixed": {
+        "collisionProbability": 0.10000000000000003,
+        "distinctFields": 10,
+        "entropyEffective": 9.999999999999998,
+        "expectedDistinctInTen": 6.513215598999999,
+        "newRelativeToLegacy": 0,
+        "routes": 10
+      }
+    }
+  },
+  "modes": {
+    "A": {
+      "actorSelections": 10408,
+      "distinctForeground": 10408,
+      "distinctForegroundWorldPairs": 506880,
+      "explicit": {
+        "captions": 1536,
+        "max": 375,
+        "median": 327.0,
+        "min": 305
+      },
+      "selectedForegroundWithDistinctWorld": 506880,
+      "unspecified": {
+        "captions": 192,
+        "max": 2346,
+        "median": 1650.0,
+        "min": 1332
+      }
+    },
+    "F": {
+      "actorSelections": 960,
+      "distinctForeground": 960,
+      "distinctForegroundWorldPairs": 15360,
+      "explicit": {
+        "captions": 1536,
+        "max": 10,
+        "median": 10.0,
+        "min": 10
+      },
+      "selectedForegroundWithDistinctWorld": 15360,
+      "unspecified": {
+        "captions": 192,
+        "max": 63,
+        "median": 50.0,
+        "min": 40
+      }
+    },
+    "H": {
+      "actorSelections": 8568,
+      "distinctForeground": 8568,
+      "distinctForegroundWorldPairs": 137088,
+      "explicit": {
+        "captions": 1536,
+        "max": 90,
+        "median": 90.0,
+        "min": 85
+      },
+      "selectedForegroundWithDistinctWorld": 137088,
+      "unspecified": {
+        "captions": 192,
+        "max": 567,
+        "median": 450.0,
+        "min": 340
+      }
+    },
+    "M": {
+      "actorSelections": 92968,
+      "distinctForeground": 92968,
+      "distinctForegroundWorldPairs": 4527688,
+      "explicit": {
+        "captions": 1536,
+        "max": 3354,
+        "median": 2922.0,
+        "min": 2728
+      },
+      "selectedForegroundWithDistinctWorld": 4527688,
+      "unspecified": {
+        "captions": 192,
+        "max": 20988,
+        "median": 14715.0,
+        "min": 11484
+      }
+    }
+  }
+}

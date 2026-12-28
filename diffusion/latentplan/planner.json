@@ -1,0 +1,47 @@
+{
+  "alpha": 8,
+  "decisions": "518b911dc22054b902babe18822a1e5563ff3e6e36ce5aa6af6ee0563dabf88e",
+  "dynamic": {
+    "camera": 1.0,
+    "design": 1.0,
+    "head": 1.0,
+    "shift": 1.0,
+    "slot": 1.0,
+    "tint": 0.1111111111111111
+  },
+  "factors": "5434b2fdb43e24097e3adbca5309b29c479c8663d64c1b9e2045376f7353b718",
+  "heads": "3094d7eef5962e0fde405d57ebc7b1aec8357274e83b5e89cd4f0214fb7527b7",
+  "planner": "ed7af888847bb2655c6f4f5315f8ca108a4fc50c69869d01c9fc476692dfa30f",
+  "quantiles": 32,
+  "routes": 379,
+  "selection": "ec6cc789c6a2775bd9d16d98d663689aee0a924132a4d87c6b2677286c7a0212",
+  "shapes": {
+    "camera": [
+      64,
+      7,
+      4
+    ],
+    "design": [
+      108,
+      4
+    ],
+    "head": [
+      1728,
+      9
+    ],
+    "shift": [
+      1728,
+      7
+    ],
+    "slot": [
+      2,
+      432,
+      16
+    ],
+    "tint": [
+      1728,
+      8
+    ]
+  },
+  "training": 8201
+}

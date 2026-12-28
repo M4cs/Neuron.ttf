@@ -1,0 +1,33 @@
+{
+  "bank": "33a75e79eb7bd96be0ecc83f9653ecccd52fdaec435d14284bd7b5e9f859f41a",
+  "codec": "1bd4d699d708122faa9525ffe5f40bf122135533c916adfa82e3f7f854e3698e",
+  "device": "cuda",
+  "geometry": "8d939a979bb374a832d905d6b6a3fb447b4c824daf9d2c1aa5aef86b10653b7d",
+  "mapping": "6e9b945144410a17ee62f55e7ebc67186f008a871f36532e4a8d1e12b2bbfc30",
+  "plan": "1ee77b82ab60089f853ab45690bd32d6e1cae94172a791aa8019229bf463e402",
+  "scales": {
+    "1": {
+      "actor_exact": 0.9317643707831165,
+      "exact": 0.9633538987901475,
+      "gear_exact": 0.9477646596531337,
+      "replay": "ff3ab83af77d9edf0cca0f43738cf5974835e53af0e8edeb1684ae78a8884997",
+      "replayed": "a61591713b1584f86376f66eff35e6efe07bfc8be26217eae7d2671c7660674f",
+      "roles": "cf12a48a002f73f926148daa4b8c8c0e4f0cf486c216330256d29185c168b06c"
+    },
+    "2": {
+      "actor_exact": 0.9506633076230478,
+      "exact": 0.9762513902452257,
+      "gear_exact": 0.9714263690251428,
+      "replay": "17a90325d0d9a32bfd7901997a5edaae1d97da2adf8ccabafb0fcfc7fbd32d23",
+      "replayed": "422f2a707bcb2632abbc150ed7e9314a9cf4b65f782090613d498cc28bb4b58d",
+      "roles": "27ac396c834c5019b578ec9ca2a721487d693c3c2c94bd9244a2a910b5ef90bb"
+    }
+  },
+  "sha256": "3cdf53110f34e8b5b7ed4f940a415d85b486bc1cf210daa573202ff1861ccbdd",
+  "shape": [
+    384,
+    32,
+    48
+  ],
+  "version": 1
+}

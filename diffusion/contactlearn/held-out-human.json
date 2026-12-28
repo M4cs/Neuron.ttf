@@ -1,0 +1,372 @@
+{
+  "split": [
+    "bear",
+    "panda",
+    "pig",
+    "toad"
+  ],
+  "measured": [
+    [
+      13.5,
+      39.5,
+      71.5,
+      18.978947368421075,
+      38.73157894736843,
+      35.17894736842106,
+      43.27894736842106,
+      56.21052631578948,
+      67.15263157894736
+    ],
+    [
+      13.14,
+      37.5,
+      71.5,
+      18.544964028776974,
+      37.33812949640287,
+      30.78237410071941,
+      42.29136690647482,
+      56.42266187050359,
+      69.3884892086331
+    ],
+    [
+      11.5,
+      38.5,
+      69.5,
+      16.33098591549293,
+      38.577464788732385,
+      28.30985915492954,
+      42.570422535211264,
+      55.6901408450704,
+      67.95422535211267
+    ],
+    [
+      7.5,
+      36.5,
+      64.5,
+      11.936538461538454,
+      35.769230769230774,
+      24.08653846153846,
+      41.06538461538463,
+      51.190384615384616,
+      64.43076923076924
+    ]
+  ],
+  "models": {
+    "working": {
+      "fixed": {
+        "summary": {
+          "alpha_rmse": 2.553658232882852,
+          "alpha_mae": 2.247777777777778,
+          "palm_hip_distance": 5.084217299762643,
+          "palm_distance": 4.096727779001631,
+          "hip_distance": 7.059196341284667
+        },
+        "actors": {
+          "bear": {
+            "alpha_rmse": 2.881132750486503,
+            "alpha_mae": 2.5555555555555554,
+            "palm_hip_distance": 7.0737107887963475,
+            "palm_distance": 6.611540473963258,
+            "hip_distance": 7.998051418462528
+          },
+          "panda": {
+            "alpha_rmse": 2.781628885969381,
+            "alpha_mae": 2.602222222222222,
+            "palm_hip_distance": 5.683957012671275,
+            "palm_distance": 4.345047711521827,
+            "hip_distance": 8.36177561497017
+          },
+          "pig": {
+            "alpha_rmse": 1.2564647642109599,
+            "alpha_mae": 1.0555555555555554,
+            "palm_hip_distance": 3.7594417686879322,
+            "palm_distance": 1.9078970440410783,
+            "hip_distance": 7.46253121798164
+          },
+          "toad": {
+            "alpha_rmse": 2.909912815290622,
+            "alpha_mae": 2.777777777777778,
+            "palm_hip_distance": 3.8197596288950173,
+            "palm_distance": 3.5224258864803595,
+            "hip_distance": 4.414427113724332
+          }
+        }
+      },
+      "predicted": {
+        "summary": {
+          "alpha_rmse": 2.5307823552315813,
+          "alpha_mae": 2.2258269079603497,
+          "palm_hip_distance": 3.324162139325583,
+          "palm_distance": 3.463367081437306,
+          "hip_distance": 3.0457522551021365
+        },
+        "actors": {
+          "bear": {
+            "alpha_rmse": 3.174201441068037,
+            "alpha_mae": 2.8852009360490167,
+            "palm_hip_distance": 3.630933572668068,
+            "palm_distance": 5.083687314997604,
+            "hip_distance": 0.7254260880089941
+          },
+          "panda": {
+            "alpha_rmse": 2.2593290063577354,
+            "alpha_mae": 2.1807335427178676,
+            "palm_hip_distance": 2.8310054680442747,
+            "palm_distance": 2.7136866264667585,
+            "hip_distance": 3.065643151199306
+          },
+          "pig": {
+            "alpha_rmse": 0.8535879285083472,
+            "alpha_mae": 0.8395064480212996,
+            "palm_hip_distance": 2.2165533299412163,
+            "palm_distance": 1.0804178233909032,
+            "hip_distance": 4.488824343041843
+          },
+          "toad": {
+            "alpha_rmse": 3.1162000287309928,
+            "alpha_mae": 2.997866705053214,
+            "palm_hip_distance": 4.618156186648774,
+            "palm_distance": 4.975676560893959,
+            "hip_distance": 3.9031154381584034
+          }
+        }
+      },
+      "continuous": {
+        "summary": {
+          "alpha_rmse": 2.1743495084903066,
+          "alpha_mae": 1.945188286163417,
+          "palm_hip_distance": 2.586852131013548,
+          "palm_distance": 2.731500706087668,
+          "hip_distance": 2.297554980865309
+        },
+        "actors": {
+          "bear": {
+            "alpha_rmse": 3.0504033182345363,
+            "alpha_mae": 2.8245982630125854,
+            "palm_hip_distance": 3.104902717189095,
+            "palm_distance": 4.392075412892248,
+            "hip_distance": 0.5305573257827896
+          },
+          "panda": {
+            "alpha_rmse": 2.226617362001593,
+            "alpha_mae": 2.1996630412572142,
+            "palm_hip_distance": 2.5591973628848916,
+            "palm_distance": 2.398480915827391,
+            "hip_distance": 2.880630256999894
+          },
+          "pig": {
+            "alpha_rmse": 0.9780914253640967,
+            "alpha_mae": 0.9606866181837285,
+            "palm_hip_distance": 2.1854928052076583,
+            "palm_distance": 0.9797887276419015,
+            "hip_distance": 4.5969009603391715
+          },
+          "toad": {
+            "alpha_rmse": 1.921388826670484,
+            "alpha_mae": 1.7958052222001388,
+            "palm_hip_distance": 2.4978156387725474,
+            "palm_distance": 3.1556577679891307,
+            "hip_distance": 1.1821313803393811
+          }
+        }
+      },
+      "eight_bins": {
+        "summary": {
+          "alpha_rmse": 3.366974610619693,
+          "alpha_mae": 2.8558997245131725,
+          "palm_hip_distance": 4.1128608513587865,
+          "palm_distance": 4.261825955628589,
+          "hip_distance": 3.8149306428191814
+        },
+        "actors": {
+          "bear": {
+            "alpha_rmse": 4.749285233696526,
+            "alpha_mae": 4.6190913287514315,
+            "palm_hip_distance": 6.112315596797756,
+            "palm_distance": 7.608251310508384,
+            "hip_distance": 3.120444169376497
+          },
+          "panda": {
+            "alpha_rmse": 4.027430220475537,
+            "alpha_mae": 3.9475139954180976,
+            "palm_hip_distance": 4.865451804029523,
+            "palm_distance": 5.356060555951517,
+            "hip_distance": 3.884234300185535
+          },
+          "pig": {
+            "alpha_rmse": 0.9286675456940859,
+            "alpha_mae": 0.8477351660939293,
+            "palm_hip_distance": 2.6161895994600584,
+            "palm_distance": 1.0338753370390779,
+            "hip_distance": 5.7808181243020185
+          },
+          "toad": {
+            "alpha_rmse": 2.38908859023636,
+            "alpha_mae": 2.0092584077892326,
+            "palm_hip_distance": 2.857486405147809,
+            "palm_distance": 3.049116619015375,
+            "hip_distance": 2.4742259774126767
+          }
+        }
+      }
+    },
+    "standing": {
+      "fixed": {
+        "summary": {
+          "alpha_rmse": 2.553658232882852,
+          "alpha_mae": 2.247777777777778,
+          "palm_hip_distance": 5.084217299762643,
+          "palm_distance": 4.096727779001631,
+          "hip_distance": 7.059196341284667
+        },
+        "actors": {
+          "bear": {
+            "alpha_rmse": 2.881132750486503,
+            "alpha_mae": 2.5555555555555554,
+            "palm_hip_distance": 7.0737107887963475,
+            "palm_distance": 6.611540473963258,
+            "hip_distance": 7.998051418462528
+          },
+          "panda": {
+            "alpha_rmse": 2.781628885969381,
+            "alpha_mae": 2.602222222222222,
+            "palm_hip_distance": 5.683957012671275,
+            "palm_distance": 4.345047711521827,
+            "hip_distance": 8.36177561497017
+          },
+          "pig": {
+            "alpha_rmse": 1.2564647642109599,
+            "alpha_mae": 1.0555555555555554,
+            "palm_hip_distance": 3.7594417686879322,
+            "palm_distance": 1.9078970440410783,
+            "hip_distance": 7.46253121798164
+          },
+          "toad": {
+            "alpha_rmse": 2.909912815290622,
+            "alpha_mae": 2.777777777777778,
+            "palm_hip_distance": 3.8197596288950173,
+            "palm_distance": 3.5224258864803595,
+            "hip_distance": 4.414427113724332
+          }
+        }
+      },
+      "predicted": {
+        "summary": {
+          "alpha_rmse": 2.1404878776841736,
+          "alpha_mae": 1.7683993601520342,
+          "palm_hip_distance": 3.486798214553231,
+          "palm_distance": 3.0995785098137043,
+          "hip_distance": 4.261237624032287
+        },
+        "actors": {
+          "bear": {
+            "alpha_rmse": 2.3575194840342855,
+            "alpha_mae": 2.3047889889450133,
+            "palm_hip_distance": 4.262020155604529,
+            "palm_distance": 4.364473874035102,
+            "hip_distance": 4.057112718743382
+          },
+          "panda": {
+            "alpha_rmse": 2.2995943164990105,
+            "alpha_mae": 1.9003078133331794,
+            "palm_hip_distance": 3.67804568721904,
+            "palm_distance": 3.2758762040370932,
+            "hip_distance": 4.482384653582934
+          },
+          "pig": {
+            "alpha_rmse": 0.916581475069269,
+            "alpha_mae": 0.7999575184198449,
+            "palm_hip_distance": 2.799325261433287,
+            "palm_distance": 1.6045165395127081,
+            "hip_distance": 5.188942705274445
+          },
+          "toad": {
+            "alpha_rmse": 2.576936103114627,
+            "alpha_mae": 2.0685431199100996,
+            "palm_hip_distance": 3.2078017539560704,
+            "palm_distance": 3.1534474216699135,
+            "hip_distance": 3.3165104185283836
+          }
+        }
+      },
+      "continuous": {
+        "summary": {
+          "alpha_rmse": 1.9761822719580096,
+          "alpha_mae": 1.667821415930972,
+          "palm_hip_distance": 3.269479134753326,
+          "palm_distance": 2.7580330664198787,
+          "hip_distance": 4.2923712714202225
+        },
+        "actors": {
+          "bear": {
+            "alpha_rmse": 2.157716124148859,
+            "alpha_mae": 2.117713922842778,
+            "palm_hip_distance": 4.096050551721635,
+            "palm_distance": 4.108555248313044,
+            "hip_distance": 4.071041158538815
+          },
+          "panda": {
+            "alpha_rmse": 2.130507022016073,
+            "alpha_mae": 1.846870385813391,
+            "palm_hip_distance": 3.3785161345322443,
+            "palm_distance": 2.737587017986375,
+            "hip_distance": 4.660374367623983
+          },
+          "pig": {
+            "alpha_rmse": 1.0726471480787612,
+            "alpha_mae": 0.9149579842724064,
+            "palm_hip_distance": 2.7287286662524757,
+            "palm_distance": 1.2989809642745702,
+            "hip_distance": 5.5882240702082875
+          },
+          "toad": {
+            "alpha_rmse": 2.2969141343226593,
+            "alpha_mae": 1.7917433707953137,
+            "palm_hip_distance": 2.874621186506951,
+            "palm_distance": 2.8870090351055255,
+            "hip_distance": 2.8498454893098017
+          }
+        }
+      },
+      "eight_bins": {
+        "summary": {
+          "alpha_rmse": 2.267452777625757,
+          "alpha_mae": 1.8541081162657502,
+          "palm_hip_distance": 3.6613255030269247,
+          "palm_distance": 2.9255846289111345,
+          "hip_distance": 5.132807251258504
+        },
+        "actors": {
+          "bear": {
+            "alpha_rmse": 1.901022434923738,
+            "alpha_mae": 1.4532829324169512,
+            "palm_hip_distance": 3.6176981917093567,
+            "palm_distance": 2.9402116638954565,
+            "hip_distance": 4.972671247337157
+          },
+          "panda": {
+            "alpha_rmse": 2.9153238691825156,
+            "alpha_mae": 2.5007161993127163,
+            "palm_hip_distance": 4.959324814504002,
+            "palm_distance": 4.157022115501437,
+            "hip_distance": 6.563930212509131
+          },
+          "pig": {
+            "alpha_rmse": 1.799297456863042,
+            "alpha_mae": 1.6697321993127165,
+            "palm_hip_distance": 3.4068622170374034,
+            "palm_distance": 2.2773181289349385,
+            "hip_distance": 5.6659503932423325
+          },
+          "toad": {
+            "alpha_rmse": 2.283615006183955,
+            "alpha_mae": 1.7927011340206178,
+            "palm_hip_distance": 2.6614167888569358,
+            "palm_distance": 2.3277866073127056,
+            "hip_distance": 3.3286771519453966
+          }
+        }
+      }
+    }
+  }
+}

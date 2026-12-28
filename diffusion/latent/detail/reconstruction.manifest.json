@@ -1,0 +1,79 @@
+{
+  "zoom": 2,
+  "width": 1152,
+  "height": 1160,
+  "panels": [
+    {
+      "label": "Original 3095   /   unseen design",
+      "font": "Direct.ttf",
+      "step": null,
+      "sha256": "659df63d9ca8650e7d991d0fbe427b705691389ff0f3173e1db06b2f4fd4990f"
+    },
+    {
+      "label": "Nearest   /   96 x 64 doubled",
+      "font": "Decode.ttf",
+      "step": null,
+      "sha256": "3139fd623252e448eeb7464cc0e74c05507f5ac542a5e1368f66222a26302373"
+    },
+    {
+      "label": "Learned   /   local 4 x 4 patches",
+      "font": "Decode.ttf",
+      "step": null,
+      "sha256": "3139fd623252e448eeb7464cc0e74c05507f5ac542a5e1368f66222a26302373"
+    },
+    {
+      "label": "Original 4952   /   unseen color",
+      "font": "Direct.ttf",
+      "step": null,
+      "sha256": "53a6c6ac8556f3108e1b3919cca950530186086511a6e312aa43ec5b059ab01b"
+    },
+    {
+      "label": "Nearest   /   96 x 64 doubled",
+      "font": "Decode.ttf",
+      "step": null,
+      "sha256": "a5d105e6ea4c6284520e33f23d1339d056ac56f2e0ee8868090223a48c04a5e8"
+    },
+    {
+      "label": "Learned   /   local 4 x 4 patches",
+      "font": "Decode.ttf",
+      "step": null,
+      "sha256": "a5d105e6ea4c6284520e33f23d1339d056ac56f2e0ee8868090223a48c04a5e8"
+    },
+    {
+      "label": "Original 11142   /   unseen design",
+      "font": "Direct.ttf",
+      "step": null,
+      "sha256": "66509f7b728a32753127564aea5b632ac39d8f311e44535ae07e89761e24f6a9"
+    },
+    {
+      "label": "Nearest   /   96 x 64 doubled",
+      "font": "Decode.ttf",
+      "step": null,
+      "sha256": "6a73cc3011a170d86ec8c4d35712ad456a9eb65ca4a77848e1c34093a7f4cf49"
+    },
+    {
+      "label": "Learned   /   local 4 x 4 patches",
+      "font": "Decode.ttf",
+      "step": null,
+      "sha256": "6a73cc3011a170d86ec8c4d35712ad456a9eb65ca4a77848e1c34093a7f4cf49"
+    },
+    {
+      "label": "Original 1238   /   unseen combo",
+      "font": "Direct.ttf",
+      "step": null,
+      "sha256": "211910322010d22376dd9edcb76c19607453a4baf66b65ea0230af4d1b996f5d"
+    },
+    {
+      "label": "Nearest   /   96 x 64 doubled",
+      "font": "Decode.ttf",
+      "step": null,
+      "sha256": "019bca98cef18ca2d809bc04066e90f6702f6d3167d7359b3f93f7e8fedf3c48"
+    },
+    {
+      "label": "Learned   /   local 4 x 4 patches",
+      "font": "Decode.ttf",
+      "step": null,
+      "sha256": "019bca98cef18ca2d809bc04066e90f6702f6d3167d7359b3f93f7e8fedf3c48"
+    }
+  ]
+}

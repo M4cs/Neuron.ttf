@@ -1,0 +1,151 @@
+{
+  "zoom": 3,
+  "width": 1152,
+  "height": 1356,
+  "panels": [
+    {
+      "label": "Baseline / 0 / red",
+      "font": "Latent.ttf",
+      "step": 8,
+      "sha256": "7a7a964036ed31d7723977f1b5351658877a5c87ca5e0190dfd4efba567ae0f3"
+    },
+    {
+      "label": "Transfer / 0 / red",
+      "font": "Latent.ttf",
+      "step": 8,
+      "sha256": "7a7a964036ed31d7723977f1b5351658877a5c87ca5e0190dfd4efba567ae0f3"
+    },
+    {
+      "label": "Baseline / 1 / golden",
+      "font": "Latent.ttf",
+      "step": 8,
+      "sha256": "bc12404caf6f5b82572432d39c37624e8bdf237ea1d61d3df73eb6188ec4a09c"
+    },
+    {
+      "label": "Transfer / 1 / golden",
+      "font": "Latent.ttf",
+      "step": 8,
+      "sha256": "bc12404caf6f5b82572432d39c37624e8bdf237ea1d61d3df73eb6188ec4a09c"
+    },
+    {
+      "label": "Baseline / 5 / red",
+      "font": "Latent.ttf",
+      "step": 8,
+      "sha256": "f59412c5c1cf8569ea181f259bb44112d9565fb2c3506145644e5f7ffb5c513c"
+    },
+    {
+      "label": "Transfer / 5 / green",
+      "font": "Latent.ttf",
+      "step": 8,
+      "sha256": "f59412c5c1cf8569ea181f259bb44112d9565fb2c3506145644e5f7ffb5c513c"
+    },
+    {
+      "label": "Baseline / 11 / bronze",
+      "font": "Latent.ttf",
+      "step": 8,
+      "sha256": "73a22418b13670d54aa3e9c149f483bfec11ca88b11dd403d545dff6005ef404"
+    },
+    {
+      "label": "Transfer / 11 / green",
+      "font": "Latent.ttf",
+      "step": 8,
+      "sha256": "73a22418b13670d54aa3e9c149f483bfec11ca88b11dd403d545dff6005ef404"
+    },
+    {
+      "label": "Baseline / 0 / red",
+      "font": "Latent.ttf",
+      "step": 8,
+      "sha256": "130b525d233e9b716eea0680e768f522e66893c7c105d30411571dbef24854cb"
+    },
+    {
+      "label": "Transfer / 0 / red",
+      "font": "Latent.ttf",
+      "step": 8,
+      "sha256": "130b525d233e9b716eea0680e768f522e66893c7c105d30411571dbef24854cb"
+    },
+    {
+      "label": "Baseline / 1 / red",
+      "font": "Latent.ttf",
+      "step": 8,
+      "sha256": "b6ee02a0f879ca7a573c6a69a08f5b86bac869e29ed20dfc7cea338136867aab"
+    },
+    {
+      "label": "Transfer / 1 / red",
+      "font": "Latent.ttf",
+      "step": 8,
+      "sha256": "b6ee02a0f879ca7a573c6a69a08f5b86bac869e29ed20dfc7cea338136867aab"
+    },
+    {
+      "label": "Baseline / 5 / rose",
+      "font": "Latent.ttf",
+      "step": 8,
+      "sha256": "24c75913738067281e0870fcf39db183e7f8b2ad038174f030349203bbac4cae"
+    },
+    {
+      "label": "Transfer / 5 / silver",
+      "font": "Latent.ttf",
+      "step": 8,
+      "sha256": "24c75913738067281e0870fcf39db183e7f8b2ad038174f030349203bbac4cae"
+    },
+    {
+      "label": "Baseline / 11 / rose",
+      "font": "Latent.ttf",
+      "step": 8,
+      "sha256": "e08ccb6311f872885d4b4c67ac36d8aa3f0ba46e8e66f7e88921ccec642f7a22"
+    },
+    {
+      "label": "Transfer / 11 / rose",
+      "font": "Latent.ttf",
+      "step": 8,
+      "sha256": "e08ccb6311f872885d4b4c67ac36d8aa3f0ba46e8e66f7e88921ccec642f7a22"
+    },
+    {
+      "label": "Baseline / 0 / green",
+      "font": "Latent.ttf",
+      "step": 8,
+      "sha256": "86efb2bdf5f51326bca4221470b46817e6d0abe2642fb776e21ecb04069a81ba"
+    },
+    {
+      "label": "Transfer / 0 / green",
+      "font": "Latent.ttf",
+      "step": 8,
+      "sha256": "86efb2bdf5f51326bca4221470b46817e6d0abe2642fb776e21ecb04069a81ba"
+    },
+    {
+      "label": "Baseline / 1 / blue",
+      "font": "Latent.ttf",
+      "step": 8,
+      "sha256": "a1ff2ef553f5625b29b3cba3135b7f93ba3e14f373891f61e492f808b9fa6c61"
+    },
+    {
+      "label": "Transfer / 1 / blue",
+      "font": "Latent.ttf",
+      "step": 8,
+      "sha256": "a1ff2ef553f5625b29b3cba3135b7f93ba3e14f373891f61e492f808b9fa6c61"
+    },
+    {
+      "label": "Baseline / 5 / purple",
+      "font": "Latent.ttf",
+      "step": 8,
+      "sha256": "5214e9816d25caa8f230179366ba4e4bc857ee2608c933e526b0ff303067516e"
+    },
+    {
+      "label": "Transfer / 5 / golden",
+      "font": "Latent.ttf",
+      "step": 8,
+      "sha256": "5214e9816d25caa8f230179366ba4e4bc857ee2608c933e526b0ff303067516e"
+    },
+    {
+      "label": "Baseline / 11 / green",
+      "font": "Latent.ttf",
+      "step": 8,
+      "sha256": "4a7c039d2d94c83801ee1c5bcbda119bd2a326f6430ca649159e80946e2dafab"
+    },
+    {
+      "label": "Transfer / 11 / green",
+      "font": "Latent.ttf",
+      "step": 8,
+      "sha256": "4a7c039d2d94c83801ee1c5bcbda119bd2a326f6430ca649159e80946e2dafab"
+    }
+  ]
+}

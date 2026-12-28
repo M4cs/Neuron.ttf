@@ -1,0 +1,7 @@
+# Transfer experiment
+
+The target is a seated pose held out for a toad, panda, bear and pig. Each sheet supplies three training characters and one test character. Record the split before fitting. The generated sheets share an artist and reference pose. This is a small within-style experiment. Artist priors have seen every pose. The target sheets are available for evaluation. Do not fit or tune on the four test pairs, infer their contact offsets by hand or bake a seated subject entry for them.
+
+Learn one inverse coordinate map from working to seated on the twelve training pairs. Compare the predicted alpha mask with the identity (working) and a fitted global affine baseline using mean foreground intersection over union. Include the scores for each held-out actor. Compare premultiplied appearance as a secondary measure. Freeze map and selection procedure before evaluating the four seated targets. Any post-evaluation changes must be labeled as development after holdout. Train the font only on standing and working. At runtime ask OpenType to transport coordinates into the working actor's learned spatial features in response to a seating verb. The same field should work for the other twelve as well. The browser must never receive a training sheet.
+
+Limitations include the same style and framing of the reference sheet, examples in closely related poses, artist-selected class and verb families, and the finite set of actor codes. An improvement over identity is insufficient evidence of broad semantic grounding.

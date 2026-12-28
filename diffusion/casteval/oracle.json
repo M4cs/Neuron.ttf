@@ -1,0 +1,205 @@
+{
+  "1": {
+    "geometry": [
+      {
+        "action": "driving",
+        "failures": [],
+        "n": 1968,
+        "pass_count": 1968
+      },
+      {
+        "action": "playing keys",
+        "failures": [],
+        "n": 1968,
+        "pass_count": 1968
+      },
+      {
+        "action": "fishing",
+        "failures": [],
+        "n": 1968,
+        "pass_count": 1968
+      },
+      {
+        "action": "flying",
+        "failures": [],
+        "n": 1968,
+        "pass_count": 1968
+      },
+      {
+        "action": "reading",
+        "failures": [],
+        "n": 1968,
+        "pass_count": 1968
+      },
+      {
+        "action": "playing guitar",
+        "failures": [],
+        "n": 1968,
+        "pass_count": 1968
+      }
+    ],
+    "unseen_designs": {
+      "arctic": {
+        "actor": "fox",
+        "actor_accuracy": 0.9375,
+        "classified_as": {
+          "cat": 71,
+          "fox": 1080,
+          "robot": 1
+        },
+        "color_accuracy": 1.0,
+        "n": 1152
+      },
+      "astrolabe": {
+        "actor": "robot",
+        "actor_accuracy": 0.9921875,
+        "classified_as": {
+          "fox": 9,
+          "robot": 1143
+        },
+        "color_accuracy": 0.7369791666666666,
+        "n": 1152
+      },
+      "eagle": {
+        "actor": "owl",
+        "actor_accuracy": 1.0,
+        "classified_as": {
+          "owl": 1152
+        },
+        "color_accuracy": 1.0,
+        "n": 1152
+      },
+      "horned": {
+        "actor": "toad",
+        "actor_accuracy": 1.0,
+        "classified_as": {
+          "toad": 1152
+        },
+        "color_accuracy": 1.0,
+        "n": 1152
+      },
+      "snowcap": {
+        "actor": "rabbit",
+        "actor_accuracy": 0.28125,
+        "classified_as": {
+          "cat": 804,
+          "rabbit": 324,
+          "robot": 24
+        },
+        "color_accuracy": 0.7630208333333334,
+        "n": 1152
+      },
+      "sphinx": {
+        "actor": "cat",
+        "actor_accuracy": 1.0,
+        "classified_as": {
+          "cat": 1152
+        },
+        "color_accuracy": 0.7526041666666666,
+        "n": 1152
+      }
+    }
+  },
+  "2": {
+    "geometry": [
+      {
+        "action": "driving",
+        "failures": [],
+        "n": 1968,
+        "pass_count": 1968
+      },
+      {
+        "action": "playing keys",
+        "failures": [],
+        "n": 1968,
+        "pass_count": 1968
+      },
+      {
+        "action": "fishing",
+        "failures": [],
+        "n": 1968,
+        "pass_count": 1968
+      },
+      {
+        "action": "flying",
+        "failures": [],
+        "n": 1968,
+        "pass_count": 1968
+      },
+      {
+        "action": "reading",
+        "failures": [],
+        "n": 1968,
+        "pass_count": 1968
+      },
+      {
+        "action": "playing guitar",
+        "failures": [],
+        "n": 1968,
+        "pass_count": 1968
+      }
+    ],
+    "unseen_designs": {
+      "arctic": {
+        "actor": "fox",
+        "actor_accuracy": 0.6657986111111112,
+        "classified_as": {
+          "cat": 382,
+          "fox": 767,
+          "robot": 3
+        },
+        "color_accuracy": 1.0,
+        "n": 1152
+      },
+      "astrolabe": {
+        "actor": "robot",
+        "actor_accuracy": 0.9670138888888888,
+        "classified_as": {
+          "cat": 1,
+          "fox": 37,
+          "robot": 1114
+        },
+        "color_accuracy": 0.734375,
+        "n": 1152
+      },
+      "eagle": {
+        "actor": "owl",
+        "actor_accuracy": 1.0,
+        "classified_as": {
+          "owl": 1152
+        },
+        "color_accuracy": 1.0,
+        "n": 1152
+      },
+      "horned": {
+        "actor": "toad",
+        "actor_accuracy": 1.0,
+        "classified_as": {
+          "toad": 1152
+        },
+        "color_accuracy": 1.0,
+        "n": 1152
+      },
+      "snowcap": {
+        "actor": "rabbit",
+        "actor_accuracy": 0.20225694444444445,
+        "classified_as": {
+          "cat": 914,
+          "rabbit": 233,
+          "robot": 5
+        },
+        "color_accuracy": 0.7699652777777778,
+        "n": 1152
+      },
+      "sphinx": {
+        "actor": "cat",
+        "actor_accuracy": 1.0,
+        "classified_as": {
+          "cat": 1152
+        },
+        "color_accuracy": 0.8315972222222222,
+        "n": 1152
+      }
+    }
+  }
+}

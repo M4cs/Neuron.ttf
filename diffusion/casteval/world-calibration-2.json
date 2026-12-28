@@ -1,0 +1,56 @@
+{
+  "full": {
+    "calibration": {
+      "light": 1.0,
+      "n": 1440,
+      "setting": 1.0
+    },
+    "test_action": {
+      "light": 1.0,
+      "n": 3456,
+      "setting": 1.0
+    },
+    "test_both": {
+      "light": 1.0,
+      "n": 1152,
+      "setting": 1.0
+    },
+    "test_design": {
+      "light": 1.0,
+      "n": 5760,
+      "setting": 1.0
+    },
+    "train": {
+      "light": 1.0,
+      "n": 15840,
+      "setting": 0.9999368686868687
+    }
+  },
+  "outer": {
+    "calibration": {
+      "light": 1.0,
+      "n": 1440,
+      "setting": 1.0
+    },
+    "test_action": {
+      "light": 1.0,
+      "n": 3456,
+      "setting": 1.0
+    },
+    "test_both": {
+      "light": 1.0,
+      "n": 1152,
+      "setting": 1.0
+    },
+    "test_design": {
+      "light": 1.0,
+      "n": 5760,
+      "setting": 1.0
+    },
+    "train": {
+      "light": 1.0,
+      "n": 15840,
+      "setting": 0.9998737373737374
+    }
+  }
+}

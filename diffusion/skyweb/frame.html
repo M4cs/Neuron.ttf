@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f5ee">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; font-src 'self' data:; style-src 'unsafe-inline'; script-src @@CSP@@; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Neuron.ttf @@NAME@@@@TITLE@@ · Glyph Arcade</title>
+<meta name="description" content="Watch two scales of latent diffusion paint a landscape from one line of text in a color font.">
+<link rel="icon" href="@@ICON@@">
+@@PRELOAD@@
+<style>@@FONTS@@
+@@CSS@@</style>
+</head>
+<body class="@@BODY@@">
+<a class="skip" href="#work">Skip to the font</a>
+<header class="mast">
+  <div class="path"><a class="brand" href="@@HOME@@" aria-label="Glyph Arcade home">@@MARK@@<span>Glyph Arcade</span></a>@@LAB@@</div>
+  <nav aria-label="Lab resources">
+    <a class="info" href="#inside">How it works</a>
+    @@OTHER@@
+    @@DOWNLOAD@@
+  </nav>
+</header>
+<main>
+  <div class="intro">
+    <div class="name"><h1>Neuron<em>.ttf</em></h1><span>@@NAME@@</span></div>
+    <p>@@SUBTITLE@@</p>
+
+    <small class="spec">192 × 128 <i></i> 16 passes <i></i> One font</small>
+  </div>
+  @@WORK@@
+  <section class="inside" id="inside" aria-labelledby="why">
+    <div class="subhead"><h2 id="why">How the font paints a sky</h2><a href="#work">Back to the scene [icon:arrow]</a></div>
+    <div class="explain">
+      <article><small>00 / A blank grid</small>
+        <h3>Choose a view</h3>
+        <p>The font matches a short caption and a layout letter. The first word or two describe the framing. “Flying” asks for a background for a flying character. This study draws only landscapes.</p>
+      </article>
+      <article><small>01 — 08 / Coarse</small>
+        <h3>Build the big shapes</h3>
+        <p>The font starts with 384 hidden tiles on a 24 × 16 grid. Over eight passes it picks one of 4,096 codes for each tile. As each code arrives, the font draws a preview of its four smaller tiles.</p>
+      </article>
+      <article><small>09 — 16 / Fine</small>
+        <h3>Refine the edges</h3>
+        <p>Another eight passes replace previews with 1,536 smaller tiles. Each choice depends on the larger tile, nearby tiles and a random draw. Each of the 12,288 final codes paints four by four pixels.</p>
+      </article>
+    </div>
+    <details>
+      <summary>Why does the picture look complete by step 8? [icon:plus]</summary>
+      <div class="answer">
+        <p>Each coarse tile already has a preview. The font uses a middle probability value and assumes no visible fine neighbors for that preview. At step 8 the whole grid has one.</p>
+        <p>Compare steps 8 and 16. The fine passes often change just a few glints or edges along the water. They may leave some tiles identical. Both views come from the same text.</p>
+      </div>
+    </details>
+    <details>
+      <summary>Which parts are learned? [icon:plus]</summary>
+      <div class="answer">
+        <p>We designed the training scenes, the vocabulary and the order of the two stages. The model learned spatial patterns and which tile codes are likely to fit together. The compiler turns those choices into OpenType substitutions.</p>
+        <p>The font recognizes @@COUNT@@ exact captions with eight layout choices each. It draws from a fixed palette. Familiar arrangements can repeat and small details can break apart. @@CLIENT@@</p>
+      </div>
+    </details>
+    <details>
+      <summary>What’s in the text? [icon:plus]</summary>
+      <div class="answer">
+        <p>The lowercase caption ends at <code>|</code>. The next letter chooses a layout. Then 1,920 pairs of characters from <code>A–Z</code> and <code>2–7</code> supply reveal times and random draws. A period closes the line.</p>
+        <p>Each of 16 groups contains 24 sequences of one coarse pair followed by two fine pairs, then 48 fine pairs. The font works out their positions. The text carries no pixel colors.</p>
+      </div>
+    </details>
+  </section>
+</main>
+<footer><a href="@@HOME@@">[icon:back] Glyph Arcade</a><span>Neuron.ttf · @@NAME@@</span></footer>
+@@EXTRAS@@
+</body>
+</html>

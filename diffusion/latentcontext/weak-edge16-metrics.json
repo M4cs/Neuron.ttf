@@ -1,0 +1,207 @@
+{
+  "checkpoint": "7f2ea00262f34b2773cebb1978f9dfed886cd846ba65fff1fb1206bb78346c8b",
+  "conditional": {
+    "all": {
+      "drawCoverage": 0.331732308300693,
+      "drawNllWithFloor": 8.345976896835106,
+      "floatNllRetained": 1.8633704549067889,
+      "floatNllWithFloor": 7.273854832499133,
+      "medianDrawHit": 0.27102419309279896,
+      "retained": 0.47852896360600466
+    },
+    "test_both": {
+      "drawCoverage": 0.36197916666666663,
+      "drawNllWithFloor": 7.969398418765021,
+      "floatNllRetained": 1.7538746683654884,
+      "floatNllWithFloor": 6.899127794654273,
+      "medianDrawHit": 0.3033944589120369,
+      "retained": 0.5093270760995371
+    },
+    "test_color": {
+      "drawCoverage": 0.3240496867881548,
+      "drawNllWithFloor": 8.442725877117251,
+      "floatNllRetained": 1.9305401792101216,
+      "floatNllWithFloor": 7.338233123665016,
+      "medianDrawHit": 0.26249288154897493,
+      "retained": 0.47539537063401666
+    },
+    "test_combo": {
+      "drawCoverage": 0.3464400679976854,
+      "drawNllWithFloor": 8.15166257967087,
+      "floatNllRetained": 1.7598306154039998,
+      "floatNllWithFloor": 7.119262386785326,
+      "medianDrawHit": 0.2905296043113425,
+      "retained": 0.4885717321325229
+    },
+    "test_design": {
+      "drawCoverage": 0.32735520351080283,
+      "drawNllWithFloor": 8.403235945531794,
+      "floatNllRetained": 1.8859611275903867,
+      "floatNllWithFloor": 7.3269769956282955,
+      "medianDrawHit": 0.26539864245756156,
+      "retained": 0.4744345582561733
+    }
+  },
+  "diversity": {
+    "all": {
+      "mode8": 0.1602237654320988,
+      "pixel": 0.26454415027006173,
+      "silhouette": 0.21306089465916597,
+      "unique": 10.0
+    },
+    "local": {
+      "mode8": 0.10420524691358024,
+      "pixel": 0.17150698061342592,
+      "silhouette": 0.08709193700159479,
+      "unique": 10.0
+    },
+    "order": {
+      "mode8": 0.09579475308641976,
+      "pixel": 0.1421724295910494,
+      "silhouette": 0.0834509327744253,
+      "unique": 10.0
+    },
+    "roll": {
+      "mode8": 0.10123456790123457,
+      "pixel": 0.14780424141589507,
+      "silhouette": 0.07941623920333911,
+      "unique": 10.0
+    },
+    "root": {
+      "mode8": 0.08423996913580246,
+      "pixel": 0.13217773437500002,
+      "silhouette": 0.18890207565550546,
+      "unique": 10.0
+    }
+  },
+  "free": {
+    "all": {
+      "actionTop1": 0.9981922265742693,
+      "actorTop1": 0.9340162699608315,
+      "agreement": 0.38535576023777235,
+      "allTop1": 0.8345887315456463,
+      "colorTop1": 0.904489304007231,
+      "edgeF1": 0.3310137409243729,
+      "gridEdges": 0.33321159546447804,
+      "gridExcess": 0.2133050794769818,
+      "insideEdges": 0.11990651598749623,
+      "isolated": 6.119313046098222,
+      "lightTop1": 1.0,
+      "mae": 54.56026341327604,
+      "probeContourF1": 0.10900492790620699,
+      "probeGearIoU": 0.19443317632326876,
+      "probePersonIoU": 0.46500725367487555,
+      "settingTop1": 0.9936727930099427,
+      "ssim8": 0.11014134390481775
+    },
+    "test_both": {
+      "actionTop1": 1.0,
+      "actorTop1": 0.9722222222222222,
+      "agreement": 0.41941550925925924,
+      "allTop1": 0.8055555555555556,
+      "colorTop1": 0.8402777777777778,
+      "edgeF1": 0.3413524571962179,
+      "gridEdges": 0.32856898231557746,
+      "gridExcess": 0.2083918899399987,
+      "insideEdges": 0.12017709237557872,
+      "isolated": 4.298611111111111,
+      "lightTop1": 1.0,
+      "mae": 51.21298594533661,
+      "probeContourF1": 0.11230294155767624,
+      "probeGearIoU": 0.2618038593639959,
+      "probePersonIoU": 0.49760952062574837,
+      "settingTop1": 0.9930555555555556,
+      "ssim8": 0.12927076896374207
+    },
+    "test_color": {
+      "actionTop1": 1.0,
+      "actorTop1": 0.806378132118451,
+      "agreement": 0.38864740532460135,
+      "allTop1": 0.806378132118451,
+      "colorTop1": 1.0,
+      "edgeF1": 0.32535955501723346,
+      "gridEdges": 0.3362552408801747,
+      "gridExcess": 0.2136992423987776,
+      "insideEdges": 0.1225559984813971,
+      "isolated": 7.136674259681094,
+      "lightTop1": 1.0,
+      "mae": 54.92043536743072,
+      "probeContourF1": 0.10329685797823913,
+      "probeGearIoU": 0.23982900346707908,
+      "probePersonIoU": 0.49624243002903334,
+      "settingTop1": 1.0,
+      "ssim8": 0.10539236550765338
+    },
+    "test_combo": {
+      "actionTop1": 1.0,
+      "actorTop1": 0.9548611111111112,
+      "agreement": 0.40137792516637727,
+      "allTop1": 0.8020833333333334,
+      "colorTop1": 0.8819444444444444,
+      "edgeF1": 0.3352157858579401,
+      "gridEdges": 0.3307280775012154,
+      "gridExcess": 0.21245211721475707,
+      "insideEdges": 0.11827596028645833,
+      "isolated": 4.439236111111111,
+      "lightTop1": 1.0,
+      "mae": 52.853806954843016,
+      "probeContourF1": 0.10211147474307547,
+      "probeGearIoU": 0.22047003372155838,
+      "probePersonIoU": 0.471441896910711,
+      "settingTop1": 0.9652777777777778,
+      "ssim8": 0.11389451282935727
+    },
+    "test_design": {
+      "actionTop1": 0.9972222222222222,
+      "actorTop1": 0.9518518518518518,
+      "agreement": 0.37814353660300926,
+      "allTop1": 0.850925925925926,
+      "colorTop1": 0.8953703703703704,
+      "edgeF1": 0.33035310878935154,
+      "gridEdges": 0.33356478171576975,
+      "gridExcess": 0.21377997208517563,
+      "insideEdges": 0.11978480963059415,
+      "isolated": 6.481944444444444,
+      "lightTop1": 1.0,
+      "mae": 55.16526868529771,
+      "probeContourF1": 0.11178342686663759,
+      "probeGearIoU": 0.1737723539457631,
+      "probePersonIoU": 0.4547696039692078,
+      "settingTop1": 1.0,
+      "ssim8": 0.10883038974154705
+    }
+  },
+  "inputs": {
+    "captions": 847,
+    "captionsAndNoise": "b65fecf097298223c1daff6ba22e82706ad80bea9b6b43331cf871234d1596ea",
+    "clusters": 48,
+    "fields": "678e1681bb0818fed36087981f981051e57a53dfc0488f5e7d56f6bcb19d908a",
+    "rows": 3319,
+    "selection": "ec6cc789c6a2775bd9d16d98d663689aee0a924132a4d87c6b2677286c7a0212",
+    "split": {
+      "test_both": 144,
+      "test_color": 439,
+      "test_combo": 576,
+      "test_design": 2160
+    },
+    "stepsTable": "e94c969e6176bf6a885fb2b6ffcfb368e03e5cf3b49a85f2ca84f691b7273224"
+  },
+  "name": "weak-edge16",
+  "native": {
+    "bytes": 19571468,
+    "choices": 524288,
+    "finalFrames": 847,
+    "finalTokens": 1300992,
+    "font": "9c8512d6393bf3b27340c6eef3efe6696cbc2a5d9e1c52f6d4a0a03c055512dd",
+    "glyphs": 36010,
+    "lookups": 3467,
+    "medianMs": 8.8401,
+    "outputs": "b42fdecb0ccc79e5c6b1650656760f7e24ad0cb95dff03de4b83ec9905572dcd",
+    "p95Ms": 11.317409999999999,
+    "passes": 95,
+    "shaper": "15.0.0",
+    "trace": "2bcb73fa4cee4616794627811467f009114b430f8a586c7c40dd7b01036eea3f",
+    "traceFrames": 45,
+    "transition": "7a1e01bd8d319b2c7ab0044b8300a989e3dd2d83c88cbbaa0237f8ad2e89324c"
+  }
+}

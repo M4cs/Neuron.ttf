@@ -1,0 +1,41 @@
+[
+  {
+    "agreement": 1.0,
+    "bytes": 63627852,
+    "edgeF1": 1.0,
+    "glyphs": 62060,
+    "hash": "4b33c826119dfc58026de14afa1dca4bd18bc61e2e42567ce0179605cc4be913",
+    "label": "Wide 12288",
+    "medianMs": 7.54759999927046,
+    "p95": 9.69542500024545,
+    "rgbMAE": 0.0,
+    "verified": 384
+  },
+  {
+    "agreement": 0.9664806789822048,
+    "bytes": 63300516,
+    "edgeF1": 0.8604130830756881,
+    "glyphs": 60371,
+    "hash": "264fa67e7333f2f9a1f840482b1c33792a9bbdf272034850bc986afd0fbf9ca0",
+    "label": "6 x 512",
+    "medianMs": 7.682899999963411,
+    "p95": 9.39827500087631,
+    "rgbMAE": 2.5846184271353265,
+    "verified": 384
+  },
+  {
+    "agreement": 0.9864495595296224,
+    "bytes": 63105664,
+    "edgeF1": 0.9388225597445748,
+    "glyphs": 60694,
+    "hash": "9831431bc9f7ea70ecc8ed851764582f35c07cb23b04b03e9902d709bba24ccc",
+    "label": "Shared 3072",
+    "losses": 0,
+    "medianMs": 7.006649999311776,
+    "p95": 7.863575001010759,
+    "rgbMAE": 1.0459098462705259,
+    "ties": 0,
+    "verified": 384,
+    "wins": 384
+  }
+]

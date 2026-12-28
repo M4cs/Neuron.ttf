@@ -1,0 +1,103 @@
+{
+  "zoom": 2,
+  "width": 1536,
+  "height": 1160,
+  "panels": [
+    {
+      "label": "Original 3095   /   unseen design",
+      "font": "Direct.ttf",
+      "step": null,
+      "sha256": "659df63d9ca8650e7d991d0fbe427b705691389ff0f3173e1db06b2f4fd4990f"
+    },
+    {
+      "label": "96 input   /   spatial decoder",
+      "font": "Decode.ttf",
+      "step": null,
+      "sha256": "3139fd623252e448eeb7464cc0e74c05507f5ac542a5e1368f66222a26302373"
+    },
+    {
+      "label": "192 input   /   2,048 codes",
+      "font": "Decode.ttf",
+      "step": null,
+      "sha256": "f0c9fe1923ffbe0eda3c7886af20f6204397905104099023c6d6a7f5faa8f3a0"
+    },
+    {
+      "label": "192 input   /   12,288 codes",
+      "font": "Decode.ttf",
+      "step": null,
+      "sha256": "3a7c1f455b678daf309716c498bdf18cf9a2f6fea193b56d5e5e644e197f6df3"
+    },
+    {
+      "label": "Original 4952   /   unseen color",
+      "font": "Direct.ttf",
+      "step": null,
+      "sha256": "53a6c6ac8556f3108e1b3919cca950530186086511a6e312aa43ec5b059ab01b"
+    },
+    {
+      "label": "96 input   /   spatial decoder",
+      "font": "Decode.ttf",
+      "step": null,
+      "sha256": "a5d105e6ea4c6284520e33f23d1339d056ac56f2e0ee8868090223a48c04a5e8"
+    },
+    {
+      "label": "192 input   /   2,048 codes",
+      "font": "Decode.ttf",
+      "step": null,
+      "sha256": "8475860df0100d8900c9d0a8ce085ba1ce58345e52267daa61a8b7af98c6c371"
+    },
+    {
+      "label": "192 input   /   12,288 codes",
+      "font": "Decode.ttf",
+      "step": null,
+      "sha256": "6093b8deb5557e0f21fbff16ec72352d2f5aee343d33958468a0ca3a28c806c0"
+    },
+    {
+      "label": "Original 11142   /   unseen design",
+      "font": "Direct.ttf",
+      "step": null,
+      "sha256": "66509f7b728a32753127564aea5b632ac39d8f311e44535ae07e89761e24f6a9"
+    },
+    {
+      "label": "96 input   /   spatial decoder",
+      "font": "Decode.ttf",
+      "step": null,
+      "sha256": "6a73cc3011a170d86ec8c4d35712ad456a9eb65ca4a77848e1c34093a7f4cf49"
+    },
+    {
+      "label": "192 input   /   2,048 codes",
+      "font": "Decode.ttf",
+      "step": null,
+      "sha256": "33f061c6cc04ec1c288f48275bcfcec003021ced32597f61020af3fb17b0a80d"
+    },
+    {
+      "label": "192 input   /   12,288 codes",
+      "font": "Decode.ttf",
+      "step": null,
+      "sha256": "0c6efc37d61d30b9cf1a1fafe09a393a008d771b599c854515eb57d4d8b94de4"
+    },
+    {
+      "label": "Original 1238   /   unseen combo",
+      "font": "Direct.ttf",
+      "step": null,
+      "sha256": "211910322010d22376dd9edcb76c19607453a4baf66b65ea0230af4d1b996f5d"
+    },
+    {
+      "label": "96 input   /   spatial decoder",
+      "font": "Decode.ttf",
+      "step": null,
+      "sha256": "019bca98cef18ca2d809bc04066e90f6702f6d3167d7359b3f93f7e8fedf3c48"
+    },
+    {
+      "label": "192 input   /   2,048 codes",
+      "font": "Decode.ttf",
+      "step": null,
+      "sha256": "c6ed2d6486fc68ced452689c7a83eb025499e4f4611b1ddfa869a95a0efacd13"
+    },
+    {
+      "label": "192 input   /   12,288 codes",
+      "font": "Decode.ttf",
+      "step": null,
+      "sha256": "f97be883e012ec5f26833fedf2df7826e001ef5b8fdf02ae1e6b704240f8a69f"
+    }
+  ]
+}

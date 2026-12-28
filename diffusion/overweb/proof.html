@@ -1,0 +1,25 @@
+<div class="workspace" id="work" tabindex="-1">
+  <section class="viewer proofpane" aria-label="Script-free font player">
+    <div class="stage">
+      <pre id="art" contenteditable="plaintext-only" aria-label="Editable text rendered with Neuron Overland" dir="ltr" spellcheck="false" translate="no" autocapitalize="off" autocorrect="off">@@LINE@@</pre>
+    </div>
+    <div class="transport">
+      <span class="pass">Step</span>
+      <div class="steps" role="radiogroup" aria-label="Reverse step">@@STEPS@@</div>
+      <label class="reveal"><input id="raw" type="checkbox" aria-label="Reveal source text"><span class="toText">[icon:text] Text</span><span class="toArt">[icon:art] Image</span></label>
+    </div>
+  </section>
+  <aside class="panel proof-info">
+    <div><small class="tag">No JavaScript</small><h2>One line of type</h2></div>
+    <p class="description">Switch resolution to render the same text with either font. The first letter after the bar picks the pose and backdrop.</p>
+    <div class="phrase"><small>Starting prompt · Seed @@SEED@@</small><p>@@OPENING@@</p></div>
+    <ol>
+      <li>Choose a number to change the font’s <code>PLAY</code> setting from a fully masked grid to the final scene.</li>
+      <li>Choose <strong>Text</strong> to remove the font. You can edit the words before <code>|</code> or paste a full line from the lab.</li>
+      <li>Try A–J for ten poses. Compare A, K and U to change the backdrop. Leave the remaining 3,072 characters and final period intact.</li>
+      <li>Choose <strong>Image</strong> to apply the font again.</li>
+    </ol>
+    <details class="proof-prompts"><summary>Prompt guide [icon:plus]</summary><div>@@LIST@@@@GRAMMAR@@</div></details>
+    <p class="small">Reload this page to restore the original line.</p>
+  </aside>
+</div>

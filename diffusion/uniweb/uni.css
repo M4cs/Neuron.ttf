@@ -1,0 +1,158 @@
+/* One text element, two decoder fonts. Switching the radio changes CSS only. */
+:root{--columns:192;--rows:128;--face:Unified192}
+:root:has(#lo:checked){--columns:96;--rows:64;--face:Unified96}
+#art{font-family:var(--face)}
+.viewer{border-start-start-radius:0;border-start-end-radius:0}
+@supports (-moz-appearance:none){
+ @container (width <= 960px){body:has(#hi:checked) #art{--cell:4px}}
+}
+body:has(#lo:checked) .highFile,body:has(#hi:checked) .lowFile{display:none}
+.offline .share #share{display:none}
+.res,.resChoice,.res label{display:flex;align-items:center}
+.res{margin-left:auto;gap:14px}
+.resChoice{padding:4px;gap:3px;background:#eae6db;border-radius:10px}
+.res label{font:600 13px/1 var(--mono);cursor:pointer;justify-content:center;position:relative;letter-spacing:-.03em;padding:0 14px;min-height:34px;white-space:nowrap;border-radius:7px}
+.res label:has(:checked){color:#fff;background:var(--night)}
+.res label:not(:has(:checked)):hover{background:#ddd7c8}
+.res label:has(:focus-visible){outline:3px solid #ae3916;outline-offset:2px}
+.res input{position:absolute;appearance:none;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.composed .example:first-child{grid-column:auto}
+.composed .example small{display:none}
+.composed .panel textarea{min-height:4.4em}
+.composed #readout{min-height:20px}
+#readout.held{display:flex;align-items:center;gap:7px;color:#a53713;font-size:13px;font-weight:650}
+#readout.held:before{content:"";width:7px;height:7px;background:var(--accent)}
+#readout.held a{font:500 11px/1.2 var(--mono);margin-left:auto;color:#585750}
+.heldTag{font:500 11px/1.25 var(--mono);border-radius:4px;color:#8e2e0a;background:#ffe4cf;padding:4px 6px;margin-left:auto;white-space:nowrap}
+.canonical .heldTag+svg{margin-left:0}
+.editor .panel{align-self:stretch}
+.sampleNote{font:500 12px/1.4 var(--mono)}
+.proof-info .phrase p{overflow-wrap:anywhere}
+.proof-info .heldTag{display:inline-flex;margin:10px 0 0}
+@media(max-width:1120px){.res small{display:none}.intro{gap:20px}.intro p{font-size:15px}}
+@media(max-width:960px){.intro p{display:none}}
+@media(max-width:850px){.composed .example{min-height:41px}}
+@media(max-width:625px){
+ .intro{gap:12px;padding:15px 0}
+ .intro h1{font-size:clamp(33px,9.8vw,48px);line-height:round(nearest,.98em,1px)}
+ .name{gap:6px}
+ .name>span{font-size:11px}
+ .resChoice{padding:3px;gap:1px}
+ .res label{padding:0 9px;font-size:12px;min-height:32px}
+ .heldTag{display:none}
+}
+@media(max-width:412px){
+ .res label{font-size:11px;padding:0 7px}
+ .name>span{font-size:10px}
+ .composed .example{font-size:14px;padding-inline:6px}
+ #readout.held a{font-size:10px}
+}
+@media(max-width:369px){
+ .intro h1{font-size:31px;line-height:32px}
+ .intro{gap:5px}
+ .res label{padding:0 5px;font-size:10px}
+ .resChoice{padding:2px}
+ #readout.held{font-size:12px;gap:5px}
+ #readout.held a{font-size:9px}
+ .name{gap:4px}
+ .name>span{font-size:9px}
+}
+/* Pose and backdrop controls change the seed in the one font input. */
+.composed #mix{grid-template-columns:repeat(3,minmax(0,1fr))}
+.composed #mix .selector{grid-column:auto;min-width:0}
+.routes,.route,.route>div,.variant,#initial{display:flex;align-items:center}
+.routes{padding:12px 2cqw 15px;border-top:1px solid #32394a;gap:clamp(12px,2.25cqw,24px)}
+.route{gap:9px;min-width:0;flex:1}
+.route>div{flex:1;gap:4px}
+.route-world{flex:0 0 30%}
+.route>span{font:500 12px/1 var(--mono);color:#dbe6f1;letter-spacing:-.025em}
+.variant,#initial{flex:1 0 0;justify-content:center;border:1px solid #44516a;font:500 13px/1 var(--mono);color:#c3cfe6;height:33px;border-radius:6px}
+.variant:hover,#initial:hover{background:#2e4058}
+.variant[aria-pressed=true]{background:#ffc49c;border-color:#ffc49c;color:#26150c}
+.route-world .variant[aria-pressed=true]{background:#9fe2da;border-color:#9fe2da;color:#124141}
+#initial{flex:0 0 34px;background:none;border:none;color:#dddbe5}
+#initial:hover{color:white}
+#initial svg{width:17px;height:17px}
+.routes button:focus-visible{outline-color:#ffa37b}
+.viewer:fullscreen .stage,.viewer:fullscreen .transport,.viewer:fullscreen .routes{max-width:min(100%,calc((100dvh - 151px)*1.5))}
+.viewer:fullscreen .routes{width:100%;background:var(--night)}
+.composed .panel textarea{min-height:4.5em}
+.letter-link,.letter-link span+span{display:flex;align-items:center;gap:10px}
+.letter-link{justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:26px;margin-bottom:30px;font-size:16px;letter-spacing:-.03em}
+.letter-link span:first-child{font-weight:700;font-size:clamp(24px,2.6vw,36px);line-height:1.08;letter-spacing:-.06em}
+.letter-link em{font-style:normal;color:var(--accent)}
+.letter-link svg{transform:rotate(-40deg)}
+@media(max-width:680px){.letter-link{flex-direction:column;align-items:flex-start}}
+#readout.held{font-size:13px}
+.composed .example{min-height:37px}
+@container(width < 620px){
+ .routes{gap:8px;padding:11px 10px 12px}
+ .route{gap:6px}
+ .route>span{font-size:11px}
+ .route>div{gap:3px}
+ #initial{display:none}
+ .route-world{flex-basis:31%}
+}
+@container(width < 475px){
+ .routes{display:grid;grid-template-columns:1fr 34px;gap:7px;padding:9px}
+ .route:first-child{grid-column:1/-1}
+ .route>span{width:52px;font-size:10px}
+ .route>div{gap:3px}
+ .variant{height:31px;font-size:12px}
+ #initial{display:flex}
+}
+@container(width < 335px){
+ .routes{padding:8px}
+ .route>span{width:48px}
+ .route>div{gap:2px}
+ .variant{font-size:11px}
+}
+@media(max-height:819px) and (min-width:761px){
+ :root{--wrap:clamp(884px,calc(150svh - 438px + var(--side) + var(--gutter)),1320px)}
+ .routes{padding-block:9px 11px}
+}
+@media(max-width:1300px){
+ .selector select{font-size:13px;padding-left:7px;padding-right:15px}
+ .selector svg{right:4px;width:12px}
+ .selector small{left:7px}
+}
+@media(max-width:1070px){
+ .selector select{font-size:12px}
+ .composed .panel textarea{font-size:17px}
+}
+@media(max-width:960px){
+ .intro h1{line-height:round(nearest,.98em,1px)}
+ .composed .selector select{font-size:12px}
+ .composed .selector svg{right:3px;width:11px}
+ .composed .example{font-size:13px}
+}
+@media(max-width:850px) and (min-width:421px){
+ .composed .selector select{font-size:15px}
+}
+@media(max-width:490px){
+ .intro .name{gap:6px}
+ .intro h1{font-size:clamp(26px,8.1vw,39px)}
+ .intro .name>span{font-size:9px}
+ .intro{gap:6px}
+ .res label{font-size:11px;padding:0 7px}
+ .composed .selector select{font-size:12px}
+}
+@media(max-width:365px){
+ .intro h1{font-size:26px}
+ .res label{font-size:10px;padding:0 5px}
+ .intro .name>span{font-size:8px}
+ .intro .name{gap:4px}
+ .composed .selector select{font-size:11px}
+ .composed .example{font-size:12px}
+}
+#readout.held a{text-underline-offset:3px;text-decoration:underline}
+.selector:has(select:disabled) select{background:#ece9df;color:#625e54;opacity:1;cursor:default}
+.selector:has(select:disabled) svg{visibility:hidden}
+#transfer{scroll-margin-top:14px}
+#readout.held a:focus-visible{outline:2px solid var(--detail)}
+@media(max-width:560px){.proof-info h2{font-size:29px}}
+@media(max-width:380px){#readout.held a{font-size:10px}}
+.subhead .allScenes{gap:4px;color:var(--detail);font-size:14px;white-space:nowrap}
+.subhead .allScenes svg{width:14px;height:14px;transform:rotate(-40deg)}
+.allScenes:hover{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:380px){.subhead .allScenes{font-size:12px}.samples h3{font-size:16px}}

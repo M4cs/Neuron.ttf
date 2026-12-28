@@ -1,0 +1,270 @@
+{
+  "1": {
+    "0": {
+      "driving": 32,
+      "hip_within_two": 1.0,
+      "keys": 0,
+      "n": 32,
+      "neck_within_two": 1.0,
+      "reach_within_two": 1.0,
+      "steering_mae": 0.0,
+      "steering_sign": 1.0,
+      "steering_within_one": 1.0
+    },
+    "1": {
+      "driving": 0,
+      "hip_within_two": 1.0,
+      "key_span_mae": 0.0,
+      "key_span_within_two": 1.0,
+      "keys": 32,
+      "n": 32,
+      "neck_within_two": 1.0,
+      "reach_within_two": 1.0
+    },
+    "10": {
+      "driving": 0,
+      "hip_within_two": 1.0,
+      "keys": 0,
+      "n": 32,
+      "neck_within_two": 1.0,
+      "reach_within_two": 1.0
+    },
+    "11": {
+      "driving": 0,
+      "hip_within_two": 1.0,
+      "keys": 0,
+      "n": 32,
+      "neck_within_two": 1.0,
+      "reach_within_two": 1.0
+    },
+    "2": {
+      "driving": 0,
+      "hip_within_two": 1.0,
+      "keys": 0,
+      "n": 32,
+      "neck_within_two": 1.0,
+      "reach_within_two": 1.0
+    },
+    "3": {
+      "driving": 0,
+      "hip_within_two": 1.0,
+      "keys": 0,
+      "n": 32,
+      "neck_within_two": 1.0,
+      "reach_within_two": 1.0
+    },
+    "4": {
+      "driving": 0,
+      "hip_within_two": 1.0,
+      "keys": 0,
+      "n": 32,
+      "neck_within_two": 1.0,
+      "reach_within_two": 1.0
+    },
+    "5": {
+      "driving": 0,
+      "hip_within_two": 1.0,
+      "keys": 0,
+      "n": 32,
+      "neck_within_two": 0.875,
+      "reach_within_two": 1.0
+    },
+    "6": {
+      "driving": 0,
+      "hip_within_two": 1.0,
+      "keys": 0,
+      "n": 32,
+      "neck_within_two": 1.0,
+      "reach_within_two": 1.0
+    },
+    "7": {
+      "driving": 0,
+      "hip_within_two": 1.0,
+      "keys": 0,
+      "n": 32,
+      "neck_within_two": 1.0,
+      "reach_within_two": 1.0
+    },
+    "8": {
+      "driving": 32,
+      "hip_within_two": 1.0,
+      "keys": 0,
+      "n": 32,
+      "neck_within_two": 1.0,
+      "reach_within_two": 1.0,
+      "steering_mae": 0.0,
+      "steering_sign": 1.0,
+      "steering_within_one": 1.0
+    },
+    "9": {
+      "driving": 0,
+      "hip_within_two": 1.0,
+      "key_span_mae": 0.0,
+      "key_span_within_two": 1.0,
+      "keys": 32,
+      "n": 32,
+      "neck_within_two": 1.0,
+      "reach_within_two": 1.0
+    },
+    "held": {
+      "driving": 32,
+      "hip_within_two": 1.0,
+      "key_span_mae": 0.0,
+      "key_span_within_two": 1.0,
+      "keys": 32,
+      "n": 192,
+      "neck_within_two": 0.9791666666666666,
+      "reach_within_two": 1.0,
+      "steering_mae": 0.0,
+      "steering_sign": 1.0,
+      "steering_within_one": 1.0
+    },
+    "seen": {
+      "driving": 32,
+      "hip_within_two": 1.0,
+      "key_span_mae": 0.0,
+      "key_span_within_two": 1.0,
+      "keys": 32,
+      "n": 192,
+      "neck_within_two": 1.0,
+      "reach_within_two": 1.0,
+      "steering_mae": 0.0,
+      "steering_sign": 1.0,
+      "steering_within_one": 1.0
+    }
+  },
+  "2": {
+    "0": {
+      "driving": 32,
+      "hip_within_two": 1.0,
+      "keys": 0,
+      "n": 32,
+      "neck_within_two": 1.0,
+      "reach_within_two": 1.0,
+      "steering_mae": 0.0,
+      "steering_sign": 1.0,
+      "steering_within_one": 1.0
+    },
+    "1": {
+      "driving": 0,
+      "hip_within_two": 1.0,
+      "key_span_mae": 0.0,
+      "key_span_within_two": 1.0,
+      "keys": 32,
+      "n": 32,
+      "neck_within_two": 1.0,
+      "reach_within_two": 1.0
+    },
+    "10": {
+      "driving": 0,
+      "hip_within_two": 1.0,
+      "keys": 0,
+      "n": 32,
+      "neck_within_two": 1.0,
+      "reach_within_two": 1.0
+    },
+    "11": {
+      "driving": 0,
+      "hip_within_two": 1.0,
+      "keys": 0,
+      "n": 32,
+      "neck_within_two": 1.0,
+      "reach_within_two": 1.0
+    },
+    "2": {
+      "driving": 0,
+      "hip_within_two": 1.0,
+      "keys": 0,
+      "n": 32,
+      "neck_within_two": 1.0,
+      "reach_within_two": 1.0
+    },
+    "3": {
+      "driving": 0,
+      "hip_within_two": 1.0,
+      "keys": 0,
+      "n": 32,
+      "neck_within_two": 1.0,
+      "reach_within_two": 1.0
+    },
+    "4": {
+      "driving": 0,
+      "hip_within_two": 1.0,
+      "keys": 0,
+      "n": 32,
+      "neck_within_two": 1.0,
+      "reach_within_two": 1.0
+    },
+    "5": {
+      "driving": 0,
+      "hip_within_two": 1.0,
+      "keys": 0,
+      "n": 32,
+      "neck_within_two": 0.9375,
+      "reach_within_two": 1.0
+    },
+    "6": {
+      "driving": 0,
+      "hip_within_two": 1.0,
+      "keys": 0,
+      "n": 32,
+      "neck_within_two": 1.0,
+      "reach_within_two": 1.0
+    },
+    "7": {
+      "driving": 0,
+      "hip_within_two": 1.0,
+      "keys": 0,
+      "n": 32,
+      "neck_within_two": 1.0,
+      "reach_within_two": 1.0
+    },
+    "8": {
+      "driving": 32,
+      "hip_within_two": 1.0,
+      "keys": 0,
+      "n": 32,
+      "neck_within_two": 1.0,
+      "reach_within_two": 1.0,
+      "steering_mae": 0.0,
+      "steering_sign": 1.0,
+      "steering_within_one": 1.0
+    },
+    "9": {
+      "driving": 0,
+      "hip_within_two": 1.0,
+      "key_span_mae": 0.0,
+      "key_span_within_two": 1.0,
+      "keys": 32,
+      "n": 32,
+      "neck_within_two": 1.0,
+      "reach_within_two": 1.0
+    },
+    "held": {
+      "driving": 32,
+      "hip_within_two": 1.0,
+      "key_span_mae": 0.0,
+      "key_span_within_two": 1.0,
+      "keys": 32,
+      "n": 192,
+      "neck_within_two": 0.9895833333333334,
+      "reach_within_two": 1.0,
+      "steering_mae": 0.0,
+      "steering_sign": 1.0,
+      "steering_within_one": 1.0
+    },
+    "seen": {
+      "driving": 32,
+      "hip_within_two": 1.0,
+      "key_span_mae": 0.0,
+      "key_span_within_two": 1.0,
+      "keys": 32,
+      "n": 192,
+      "neck_within_two": 1.0,
+      "reach_within_two": 1.0,
+      "steering_mae": 0.0,
+      "steering_sign": 1.0,
+      "steering_within_one": 1.0
+    }
+  }
+}

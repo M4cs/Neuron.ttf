@@ -1,0 +1,121 @@
+{
+  "cases": 104,
+  "prompts": 96,
+  "parentsExact": 359424,
+  "childrenExact": 1437696,
+  "pixelsExact": 43450368,
+  "medianMs": 7.350100000621751,
+  "p95Ms": 12.769205000586219,
+  "font": "e73f91bb0ead202499f82e5a76ee0dc89d84aba29b3094be827799772584a690",
+  "version": "15.0.0",
+  "controlChanges": {
+    "layout": [
+      0,
+      571,
+      1247,
+      1753,
+      2144,
+      2545,
+      3246,
+      4197,
+      5002,
+      4993,
+      4993,
+      4989,
+      4987,
+      4984,
+      4972,
+      4962,
+      4959
+    ],
+    "coarse": [
+      0,
+      5537,
+      9642,
+      12214,
+      14647,
+      14179,
+      13712,
+      10373,
+      6051,
+      6055,
+      6020,
+      6019,
+      6014,
+      6012,
+      5997,
+      6006,
+      6012
+    ],
+    "fine": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      98,
+      156,
+      195,
+      268,
+      340,
+      329,
+      357,
+      394
+    ]
+  },
+  "previewVsFull": 311,
+  "controlInputs": [
+    {
+      "prompt": "flying by the cherry pond at sunset",
+      "layout": 0,
+      "coarse": 0,
+      "fine": 0
+    },
+    {
+      "prompt": "flying by the cherry pond at sunset",
+      "layout": 1,
+      "coarse": 0,
+      "fine": 0
+    },
+    {
+      "prompt": "flying by the cherry pond at sunset",
+      "layout": 0,
+      "coarse": 42,
+      "fine": 0
+    },
+    {
+      "prompt": "flying by the cherry pond at sunset",
+      "layout": 0,
+      "coarse": 0,
+      "fine": 42
+    },
+    {
+      "prompt": "flying by the cherry pond at sunset",
+      "layout": 7,
+      "coarse": 999999999,
+      "fine": 999999999
+    },
+    {
+      "prompt": "flying by the cherry pond at sunset",
+      "layout": 4,
+      "coarse": 143,
+      "fine": 75429
+    },
+    {
+      "prompt": "flying by the cherry pond at sunset",
+      "layout": 3,
+      "coarse": 0,
+      "fine": 999999999
+    },
+    {
+      "prompt": "flying by the cherry pond at sunset",
+      "layout": 7,
+      "coarse": 123456789,
+      "fine": 999999999
+    }
+  ]
+}

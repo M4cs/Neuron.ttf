@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f5ee">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; font-src 'self' data:; style-src 'unsafe-inline'; script-src @@CSP@@; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>@@TITLE@@ · Glyph Arcade</title>
+<meta name="description" content="Watch a font turn a prompt and random characters into a @@GEOMETRY@@ pixel scene. Advance all eight steps and switch back to the underlying text.">
+<link rel="icon" href="@@ICON@@">
+@@PRELOAD@@
+<style>@@FONTS@@
+@@CSS@@</style>
+</head>
+<body class="@@BODY@@" data-structural="@@STRUCTURAL@@">
+<a class="skip" href="#work">Skip to the font</a>
+<header class="mast">
+  <div class="path"><a class="brand" href="@@HOME@@" aria-label="Glyph Arcade home">@@MARK@@<span>Glyph Arcade</span></a>@@LAB@@</div>
+  <nav aria-label="Lab resources">
+    <a class="info" href="#inside">How it works</a>
+    @@OTHER@@
+    @@DOWNLOAD@@
+  </nav>
+</header>
+<main>
+  <div class="intro">
+    <div class="name"><h1>Neuron<em>.ttf</em></h1><span>Latent</span></div>
+    <p>@@SUBTITLE@@</p>
+    <span class="spec">@@GEOMETRY@@ px<i></i>8 steps<i></i>@@SIZE@@ MB</span>
+  </div>
+  @@WORK@@
+  <section class="inside" id="inside" aria-labelledby="why">
+    <div class="subhead">
+      <h2 id="why">How the font draws it</h2>
+      <a href="#work">Back to the scene [icon:arrow]</a>
+    </div>
+    <div class="explain">
+      <article><small>01</small>
+        <h3>Read the prompt</h3>
+        <p>@@WORDS@@</p>
+      </article>
+      <article><small>02</small>
+        <h3>Choose a layout</h3>
+        <p>@@DRAW@@</p>
+      </article>
+      <article><small>03</small>
+        <h3>Fill the gaps</h3>
+        <p>@@MASKS@@</p>
+      </article>
+    </div>
+    <details>
+      <summary>What’s in the text? [icon:plus]</summary>
+      <div class="answer">
+        <p>The line begins with a lowercase phrase followed by a vertical bar <code>|</code>. The next 3,073 characters come from <code>A–Z</code> and <code>2–7</code>. A period <code>.</code> ends the line. The seed reproduces these characters.</p>
+        <p>@@TAPE@@ The other 3,072 characters form 1,536 pairs in reading order. One character sets a step and the other supplies a random draw for a learned probability table.</p>
+      </div>
+    </details>
+    <details>
+      <summary>What runs where? [icon:plus]</summary>
+      <div class="answer">
+        <p>@@CLIENT@@ OpenType substitutions inside the font match the phrase and apply the learned tables. The browser positions and paints the resulting color glyphs.</p>
+        <p>@@DECODER@@ The model learned from a small collection of authored pixel scenes. The model can repeat layouts, lose fine details and break connections between objects. It only accepts its own list of phrases.</p>
+      </div>
+    </details>
+    @@STUDY@@
+  </section>
+</main>
+<footer><a href="@@HOME@@">[icon:back] Glyph Arcade</a><span>Neuron.ttf · Latent</span></footer>
+@@EXTRAS@@
+</body>
+</html>

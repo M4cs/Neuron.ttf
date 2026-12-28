@@ -1,0 +1,606 @@
+{
+  "arms": {
+    "both": {
+      "inputs": "bd3222b183064ab3e5dec13c0d49cfd7c010f587cc3357e218b7fb86e64981c8",
+      "models": {
+        "binary": {
+          "child": 0.2684742115162037,
+          "coarse": 0.38085575810185185,
+          "distinctCoarse": 10.0,
+          "distinctPixels": 10.0,
+          "halfChanged8x8": 0.12827690972222222,
+          "largeAreaFraction": 0.5640907982957896,
+          "largestConnected": 630.3513888888889,
+          "visible": 0.1500089857313368
+        },
+        "edge": {
+          "child": 0.2828161168981482,
+          "coarse": 0.38353587962962965,
+          "distinctCoarse": 10.0,
+          "distinctPixels": 10.0,
+          "halfChanged8x8": 0.1285083912037037,
+          "largeAreaFraction": 0.5721633366869014,
+          "largestConnected": 663.4,
+          "visible": 0.1545320298936632
+        },
+        "edgeCold": {
+          "child": 0.18917824074074074,
+          "coarse": 0.2292281539351852,
+          "distinctCoarse": 10.0,
+          "distinctPixels": 10.0,
+          "halfChanged8x8": 0.08853804976851852,
+          "largeAreaFraction": 0.5028182938982263,
+          "largestConnected": 385.16805555555555,
+          "visible": 0.10043329309534144
+        },
+        "edgeMode": {
+          "child": 0.10337818287037037,
+          "coarse": 0.10581235532407407,
+          "distinctCoarse": 10.0,
+          "distinctPixels": 10.0,
+          "halfChanged8x8": 0.0392650462962963,
+          "largeAreaFraction": 0.30168709917220005,
+          "largestConnected": 150.03472222222223,
+          "visible": 0.04933884232132523
+        },
+        "edgeWarm": {
+          "child": 0.4394992404513889,
+          "coarse": 0.5406467013888889,
+          "distinctCoarse": 10.0,
+          "distinctPixels": 10.0,
+          "halfChanged8x8": 0.18502242476851852,
+          "largeAreaFraction": 0.6152633588524147,
+          "largestConnected": 1221.5527777777777,
+          "visible": 0.2338595920138889
+        },
+        "independent": {
+          "child": 0.25993200231481484,
+          "coarse": 0.3773075810185185,
+          "distinctCoarse": 10.0,
+          "distinctPixels": 10.0,
+          "halfChanged8x8": 0.12811414930555556,
+          "largeAreaFraction": 0.5586031350042705,
+          "largestConnected": 597.0555555555555,
+          "visible": 0.1471562138310185
+        },
+        "mode": {
+          "child": 0.0,
+          "coarse": 0.0,
+          "distinctCoarse": 1.0,
+          "distinctPixels": 1.0,
+          "halfChanged8x8": 0.0,
+          "largeAreaFraction": 0.0,
+          "largestConnected": 0.0,
+          "visible": 0.0
+        },
+        "net": {
+          "child": 0.2643654152199074,
+          "coarse": 0.3786566840277778,
+          "distinctCoarse": 10.0,
+          "distinctPixels": 10.0,
+          "halfChanged8x8": 0.12747757523148148,
+          "largeAreaFraction": 0.561240818552932,
+          "largestConnected": 617.4986111111111,
+          "visible": 0.1483644273546007
+        },
+        "netMode": {
+          "child": 0.037608506944444446,
+          "coarse": 0.040093315972222224,
+          "distinctCoarse": 10.0,
+          "distinctPixels": 10.0,
+          "halfChanged8x8": 0.013302951388888888,
+          "largeAreaFraction": 0.13715828149248585,
+          "largestConnected": 67.6,
+          "visible": 0.017042598017939815
+        }
+      }
+    },
+    "child": {
+      "inputs": "43b8ab63f0d42fbbb82771aea16e8273e9db3f270fb510235a7ddb4b2a5eed6b",
+      "models": {
+        "binary": {
+          "child": 0.0702808521412037,
+          "coarse": 0.0,
+          "distinctCoarse": 1.0,
+          "distinctPixels": 10.0,
+          "halfChanged8x8": 0.00010127314814814815,
+          "largeAreaFraction": 0.0,
+          "largestConnected": 19.925,
+          "visible": 0.01843634711371528
+        },
+        "edge": {
+          "child": 0.0958423755787037,
+          "coarse": 0.0,
+          "distinctCoarse": 1.0,
+          "distinctPixels": 10.0,
+          "halfChanged8x8": 0.0002025462962962963,
+          "largeAreaFraction": 0.0,
+          "largestConnected": 24.781944444444445,
+          "visible": 0.02643653021918403
+        },
+        "edgeCold": {
+          "child": 0.0604663990162037,
+          "coarse": 0.0,
+          "distinctCoarse": 1.0,
+          "distinctPixels": 10.0,
+          "halfChanged8x8": 7.595486111111111e-05,
+          "largeAreaFraction": 0.0,
+          "largestConnected": 20.95277777777778,
+          "visible": 0.016068239565248842
+        },
+        "edgeMode": {
+          "child": 0.04050383391203704,
+          "coarse": 0.0,
+          "distinctCoarse": 1.0,
+          "distinctPixels": 10.0,
+          "halfChanged8x8": 1.4467592592592593e-05,
+          "largeAreaFraction": 0.0,
+          "largestConnected": 17.75138888888889,
+          "visible": 0.010742470070167823
+        },
+        "edgeWarm": {
+          "child": 0.2655002170138889,
+          "coarse": 0.0,
+          "distinctCoarse": 1.0,
+          "distinctPixels": 10.0,
+          "halfChanged8x8": 0.005240885416666666,
+          "largeAreaFraction": 0.007341345619744854,
+          "largestConnected": 51.625,
+          "visible": 0.08597180401837384
+        },
+        "independent": {
+          "child": 0.054746274594907406,
+          "coarse": 0.0,
+          "distinctCoarse": 1.0,
+          "distinctPixels": 10.0,
+          "halfChanged8x8": 5.787037037037037e-05,
+          "largeAreaFraction": 0.0,
+          "largestConnected": 17.06388888888889,
+          "visible": 0.013731101707175926
+        },
+        "mode": {
+          "child": 0.0,
+          "coarse": 0.0,
+          "distinctCoarse": 1.0,
+          "distinctPixels": 1.0,
+          "halfChanged8x8": 0.0,
+          "largeAreaFraction": 0.0,
+          "largestConnected": 0.0,
+          "visible": 0.0
+        },
+        "net": {
+          "child": 0.0629810474537037,
+          "coarse": 0.0,
+          "distinctCoarse": 1.0,
+          "distinctPixels": 10.0,
+          "halfChanged8x8": 5.425347222222222e-05,
+          "largeAreaFraction": 0.0,
+          "largestConnected": 16.99861111111111,
+          "visible": 0.015642462836371527
+        },
+        "netMode": {
+          "child": 0.013965747974537037,
+          "coarse": 0.0,
+          "distinctCoarse": 1.0,
+          "distinctPixels": 9.9375,
+          "halfChanged8x8": 0.0,
+          "largeAreaFraction": 0.0,
+          "largestConnected": 10.359722222222222,
+          "visible": 0.003234241626880787
+        }
+      }
+    },
+    "order": {
+      "inputs": "cf4666a24ab8985ea294469d79e52fb857898a4f2f932da1917327af937f6d55",
+      "models": {
+        "binary": {
+          "child": 0.0926513671875,
+          "coarse": 0.09324001736111111,
+          "distinctCoarse": 10.0,
+          "distinctPixels": 10.0,
+          "halfChanged8x8": 0.037272135416666664,
+          "largeAreaFraction": 0.2531460748116544,
+          "largestConnected": 132.9625,
+          "visible": 0.04722114845558449
+        },
+        "edge": {
+          "child": 0.17210828993055555,
+          "coarse": 0.1765335648148148,
+          "distinctCoarse": 10.0,
+          "distinctPixels": 10.0,
+          "halfChanged8x8": 0.06918764467592593,
+          "largeAreaFraction": 0.3673514771146053,
+          "largestConnected": 250.88472222222222,
+          "visible": 0.0879304673936632
+        },
+        "edgeCold": {
+          "child": 0.122900390625,
+          "coarse": 0.1219871238425926,
+          "distinctCoarse": 10.0,
+          "distinctPixels": 10.0,
+          "halfChanged8x8": 0.051671006944444445,
+          "largeAreaFraction": 0.3636671327020337,
+          "largestConnected": 204.43333333333334,
+          "visible": 0.061279522931134256
+        },
+        "edgeMode": {
+          "child": 0.10337818287037037,
+          "coarse": 0.10581235532407407,
+          "distinctCoarse": 10.0,
+          "distinctPixels": 10.0,
+          "halfChanged8x8": 0.0392650462962963,
+          "largeAreaFraction": 0.30168709917220005,
+          "largestConnected": 150.03472222222223,
+          "visible": 0.04933884232132523
+        },
+        "edgeWarm": {
+          "child": 0.28754249855324077,
+          "coarse": 0.23725766782407406,
+          "distinctCoarse": 10.0,
+          "distinctPixels": 10.0,
+          "halfChanged8x8": 0.10297309027777778,
+          "largeAreaFraction": 0.4002392125381851,
+          "largestConnected": 310.15277777777777,
+          "visible": 0.14685318558304397
+        },
+        "independent": {
+          "child": 0.0,
+          "coarse": 0.0,
+          "distinctCoarse": 1.0,
+          "distinctPixels": 1.0,
+          "halfChanged8x8": 0.0,
+          "largeAreaFraction": 0.0,
+          "largestConnected": 0.0,
+          "visible": 0.0
+        },
+        "mode": {
+          "child": 0.0,
+          "coarse": 0.0,
+          "distinctCoarse": 1.0,
+          "distinctPixels": 1.0,
+          "halfChanged8x8": 0.0,
+          "largeAreaFraction": 0.0,
+          "largestConnected": 0.0,
+          "visible": 0.0
+        },
+        "net": {
+          "child": 0.07629304108796296,
+          "coarse": 0.08200593171296296,
+          "distinctCoarse": 10.0,
+          "distinctPixels": 10.0,
+          "halfChanged8x8": 0.027846498842592594,
+          "largeAreaFraction": 0.1683003788811298,
+          "largestConnected": 88.39305555555555,
+          "visible": 0.03764806676793982
+        },
+        "netMode": {
+          "child": 0.037608506944444446,
+          "coarse": 0.040093315972222224,
+          "distinctCoarse": 10.0,
+          "distinctPixels": 10.0,
+          "halfChanged8x8": 0.013302951388888888,
+          "largeAreaFraction": 0.13715828149248585,
+          "largestConnected": 67.6,
+          "visible": 0.017042598017939815
+        }
+      }
+    },
+    "parent": {
+      "inputs": "b057aafe8806e13076aefefb4f8c62f6fc39cb3e2e049a2c8f9f269244c08825",
+      "models": {
+        "binary": {
+          "child": 0.24458550347222222,
+          "coarse": 0.38085575810185185,
+          "distinctCoarse": 10.0,
+          "distinctPixels": 10.0,
+          "halfChanged8x8": 0.1282081886574074,
+          "largeAreaFraction": 0.5798948862118493,
+          "largestConnected": 624.1208333333333,
+          "visible": 0.1438526294849537
+        },
+        "edge": {
+          "child": 0.25306984230324076,
+          "coarse": 0.38353587962962965,
+          "distinctCoarse": 10.0,
+          "distinctPixels": 10.0,
+          "halfChanged8x8": 0.1289568865740741,
+          "largeAreaFraction": 0.5915557766638506,
+          "largestConnected": 648.7569444444445,
+          "visible": 0.14676796242042825
+        },
+        "edgeCold": {
+          "child": 0.15737033420138888,
+          "coarse": 0.2292281539351852,
+          "distinctCoarse": 10.0,
+          "distinctPixels": 10.0,
+          "halfChanged8x8": 0.08874421296296296,
+          "largeAreaFraction": 0.5419967010375096,
+          "largestConnected": 378.2013888888889,
+          "visible": 0.09206119113498264
+        },
+        "edgeMode": {
+          "child": 0.07244646990740741,
+          "coarse": 0.10581235532407407,
+          "distinctCoarse": 10.0,
+          "distinctPixels": 10.0,
+          "halfChanged8x8": 0.03868634259259259,
+          "largeAreaFraction": 0.3560864681374636,
+          "largestConnected": 149.37083333333334,
+          "visible": 0.041154762550636576
+        },
+        "edgeWarm": {
+          "child": 0.37973723234953705,
+          "coarse": 0.5406467013888889,
+          "distinctCoarse": 10.0,
+          "distinctPixels": 10.0,
+          "halfChanged8x8": 0.18394097222222222,
+          "largeAreaFraction": 0.6364066625466837,
+          "largestConnected": 1138.8833333333334,
+          "visible": 0.21791828296802662
+        },
+        "independent": {
+          "child": 0.23939615885416668,
+          "coarse": 0.3773075810185185,
+          "distinctCoarse": 10.0,
+          "distinctPixels": 10.0,
+          "halfChanged8x8": 0.1280888310185185,
+          "largeAreaFraction": 0.57271158515988,
+          "largestConnected": 585.8138888888889,
+          "visible": 0.14187192563657408
+        },
+        "mode": {
+          "child": 0.0,
+          "coarse": 0.0,
+          "distinctCoarse": 1.0,
+          "distinctPixels": 1.0,
+          "halfChanged8x8": 0.0,
+          "largeAreaFraction": 0.0,
+          "largestConnected": 0.0,
+          "visible": 0.0
+        },
+        "net": {
+          "child": 0.24191804108796297,
+          "coarse": 0.3786566840277778,
+          "distinctCoarse": 10.0,
+          "distinctPixels": 10.0,
+          "halfChanged8x8": 0.12786458333333334,
+          "largeAreaFraction": 0.5767167042067014,
+          "largestConnected": 615.4916666666667,
+          "visible": 0.14271511501736112
+        },
+        "netMode": {
+          "child": 0.024901439525462962,
+          "coarse": 0.040093315972222224,
+          "distinctCoarse": 10.0,
+          "distinctPixels": 10.0,
+          "halfChanged8x8": 0.013274016203703705,
+          "largeAreaFraction": 0.15695852939180965,
+          "largestConnected": 66.4375,
+          "visible": 0.014160325792100694
+        }
+      }
+    },
+    "quantile": {
+      "inputs": "69b74cbf0f048591c11be047f9c1dddc073eedd35a879076a7b3455a43ec0ffc",
+      "models": {
+        "binary": {
+          "child": 0.2641312210648148,
+          "coarse": 0.37662398726851853,
+          "distinctCoarse": 10.0,
+          "distinctPixels": 10.0,
+          "halfChanged8x8": 0.12571614583333332,
+          "largeAreaFraction": 0.5562831365022863,
+          "largestConnected": 607.8472222222222,
+          "visible": 0.14758899830005787
+        },
+        "edge": {
+          "child": 0.2728126808449074,
+          "coarse": 0.37517722800925923,
+          "distinctCoarse": 10.0,
+          "distinctPixels": 10.0,
+          "halfChanged8x8": 0.12549913194444445,
+          "largeAreaFraction": 0.5663504405666995,
+          "largestConnected": 627.7152777777778,
+          "visible": 0.15010189480251737
+        },
+        "edgeCold": {
+          "child": 0.1684642650462963,
+          "coarse": 0.21115089699074074,
+          "distinctCoarse": 10.0,
+          "distinctPixels": 10.0,
+          "halfChanged8x8": 0.08569878472222223,
+          "largeAreaFraction": 0.521029822709539,
+          "largestConnected": 387.66805555555555,
+          "visible": 0.09230165834780092
+        },
+        "edgeMode": {
+          "child": 0.0,
+          "coarse": 0.0,
+          "distinctCoarse": 1.0,
+          "distinctPixels": 1.0,
+          "halfChanged8x8": 0.0,
+          "largeAreaFraction": 0.0,
+          "largestConnected": 0.0,
+          "visible": 0.0
+        },
+        "edgeWarm": {
+          "child": 0.43426378038194446,
+          "coarse": 0.5337239583333333,
+          "distinctCoarse": 10.0,
+          "distinctPixels": 10.0,
+          "halfChanged8x8": 0.1816261574074074,
+          "largeAreaFraction": 0.6113213022011982,
+          "largestConnected": 1193.3041666666666,
+          "visible": 0.23060065375434027
+        },
+        "independent": {
+          "child": 0.25993200231481484,
+          "coarse": 0.3773075810185185,
+          "distinctCoarse": 10.0,
+          "distinctPixels": 10.0,
+          "halfChanged8x8": 0.12811414930555556,
+          "largeAreaFraction": 0.5586031350042705,
+          "largestConnected": 597.0555555555555,
+          "visible": 0.1471562138310185
+        },
+        "mode": {
+          "child": 0.0,
+          "coarse": 0.0,
+          "distinctCoarse": 1.0,
+          "distinctPixels": 1.0,
+          "halfChanged8x8": 0.0,
+          "largeAreaFraction": 0.0,
+          "largestConnected": 0.0,
+          "visible": 0.0
+        },
+        "net": {
+          "child": 0.2596752025462963,
+          "coarse": 0.3732566550925926,
+          "distinctCoarse": 10.0,
+          "distinctPixels": 10.0,
+          "halfChanged8x8": 0.12660590277777778,
+          "largeAreaFraction": 0.560455648833756,
+          "largestConnected": 610.6458333333334,
+          "visible": 0.14606741446035879
+        },
+        "netMode": {
+          "child": 0.0,
+          "coarse": 0.0,
+          "distinctCoarse": 1.0,
+          "distinctPixels": 1.0,
+          "halfChanged8x8": 0.0,
+          "largeAreaFraction": 0.0,
+          "largestConnected": 0.0,
+          "visible": 0.0
+        }
+      }
+    },
+    "selector": {
+      "inputs": "f32536c5f1621753796046e1584d5dc80bb38d76c5ec7eec65e9024776c6e1bd",
+      "models": {
+        "binary": {
+          "child": 0.5331533926504629,
+          "coarse": 0.6921223958333333,
+          "distinctCoarse": 8.0,
+          "distinctPixels": 8.0,
+          "halfChanged8x8": 0.44140263310185185,
+          "largeAreaFraction": 0.9520041914933631,
+          "largestConnected": 7735.345833333334,
+          "visible": 0.40147072120949073
+        },
+        "edge": {
+          "child": 0.537012622974537,
+          "coarse": 0.6941948784722223,
+          "distinctCoarse": 8.0,
+          "distinctPixels": 8.0,
+          "halfChanged8x8": 0.43878761574074077,
+          "largeAreaFraction": 0.9535191407280887,
+          "largestConnected": 7786.297222222222,
+          "visible": 0.40194741708260995
+        },
+        "edgeCold": {
+          "child": 0.5133716724537037,
+          "coarse": 0.6662145543981481,
+          "distinctCoarse": 8.0,
+          "distinctPixels": 8.0,
+          "halfChanged8x8": 0.42960792824074073,
+          "largeAreaFraction": 0.9674995235951581,
+          "largestConnected": 7571.498611111111,
+          "visible": 0.38879694055627895
+        },
+        "edgeMode": {
+          "child": 0.5096652560763889,
+          "coarse": 0.6616500289351852,
+          "distinctCoarse": 8.0,
+          "distinctPixels": 8.0,
+          "halfChanged8x8": 0.4258499710648148,
+          "largeAreaFraction": 0.9683220013734939,
+          "largestConnected": 7440.645833333333,
+          "visible": 0.38562203866464123
+        },
+        "edgeWarm": {
+          "child": 0.5919316044560186,
+          "coarse": 0.7255497685185185,
+          "distinctCoarse": 8.0,
+          "distinctPixels": 8.0,
+          "halfChanged8x8": 0.46566116898148147,
+          "largeAreaFraction": 0.942845669888724,
+          "largestConnected": 8607.18888888889,
+          "visible": 0.4324889571578414
+        },
+        "independent": {
+          "child": 0.5287968388310185,
+          "coarse": 0.6894061053240741,
+          "distinctCoarse": 8.0,
+          "distinctPixels": 8.0,
+          "halfChanged8x8": 0.4424370659722222,
+          "largeAreaFraction": 0.9521903566906976,
+          "largestConnected": 7615.025,
+          "visible": 0.4001367639612268
+        },
+        "mode": {
+          "child": 0.5012957537615741,
+          "coarse": 0.6568974247685185,
+          "distinctCoarse": 8.0,
+          "distinctPixels": 8.0,
+          "halfChanged8x8": 0.4257342303240741,
+          "largeAreaFraction": 0.9656460857738695,
+          "largestConnected": 7244.334722222222,
+          "visible": 0.3831593266239873
+        },
+        "net": {
+          "child": 0.5314968532986111,
+          "coarse": 0.6906828703703703,
+          "distinctCoarse": 8.0,
+          "distinctPixels": 8.0,
+          "halfChanged8x8": 0.4423140914351852,
+          "largeAreaFraction": 0.9517711306133039,
+          "largestConnected": 7681.7861111111115,
+          "visible": 0.40080204716435186
+        },
+        "netMode": {
+          "child": 0.5035852502893519,
+          "coarse": 0.6581561053240741,
+          "distinctCoarse": 8.0,
+          "distinctPixels": 8.0,
+          "halfChanged8x8": 0.42714120370370373,
+          "largeAreaFraction": 0.9667069995481659,
+          "largestConnected": 7313.8125,
+          "visible": 0.38448655870225695
+        }
+      }
+    }
+  },
+  "pairs": 720,
+  "prompts": [
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63
+  ],
+  "seeds": [
+    0,
+    8,
+    16,
+    24,
+    32,
+    40,
+    48,
+    56,
+    64,
+    72
+  ],
+  "shapedPerArm": 13
+}

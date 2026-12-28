@@ -1,0 +1,30 @@
+{
+  "batch": 44,
+  "checkpoint": "2624a1d0da1b31c7df37bd6f01b7b467ba6445982788e702fe3ea7b3f4a4dbe2",
+  "count": 1728,
+  "inputs": [
+    "a11554b16b023ccc7d48f5d6438a9b725ca7ec1c7d904315a416df47c8bc4845",
+    "20ef7cfa3c5c0c5dfb1ed25285494e437585a106777d02d3b6e8c8ce6acd47df",
+    "849af8cf395ddb2f3d317af16fb4f3cd4c0fe7682135061f19b2287098d4e1cd"
+  ],
+  "loss": [
+    {
+      "loss": 0.0020313651766628027,
+      "step": 400
+    },
+    {
+      "loss": 0.0007516582845710218,
+      "step": 800
+    },
+    {
+      "loss": 0.0009657629998400807,
+      "step": 1000
+    }
+  ],
+  "peak": 473956352,
+  "protocol": "875600bb4d35911556592ab8f74fec49979c5236ab8fc721e5a7b76329eb7fcd",
+  "scale": 1,
+  "seed": 8873,
+  "steps": 1000,
+  "torch": "2.4.0+cu124"
+}

@@ -1,0 +1,349 @@
+{
+  "centers": {
+    "driving": [
+      54,
+      42
+    ],
+    "fishing": [
+      59,
+      47
+    ],
+    "flying": [
+      51,
+      37
+    ],
+    "playing guitar": [
+      58,
+      39
+    ],
+    "playing keys": [
+      56,
+      41
+    ],
+    "reading": [
+      57,
+      47
+    ]
+  },
+  "columns": [
+    "actor",
+    "design",
+    "action",
+    "color",
+    "gesture",
+    "outfit",
+    "wings",
+    "neckX",
+    "neckY",
+    "reach",
+    "setting",
+    "light",
+    "pose",
+    "hipX",
+    "hipY",
+    "sunX",
+    "sunY",
+    "horizon",
+    "carPaint",
+    "keyboardPaint",
+    "hood",
+    "steering",
+    "keySpan",
+    "posture",
+    "bounce",
+    "tailLift",
+    "eyeColor",
+    "scarf",
+    "trim"
+  ],
+  "controls": "def21ac27743b79e4ed2d87ca9751a4959d7aeb34e37a9bf69ea6f96c828b669",
+  "images": 15840,
+  "ink": "92374999946760f3074432cccb5ade05720855ce14a33f9ebda1130277a014a6",
+  "mask": "857e19aceaad4f5f2cf59a310f340708842a1d11bd72248defa5d2ebc99abd21",
+  "selection": "29d27691c6a111415d5b742ec054e0deab91b3a01d0795da8e95c21cacda4353",
+  "sky": "589932df0e4b14c561ec7335d252d060cb436bc7d86ad9d1ca54b5c26d2dddae",
+  "target": "c32cf6fb100e04546148a2cdec478aec67776bf97c167d1f2b627de583ad771f",
+  "vocab": {
+    "action": [
+      "driving",
+      "fishing",
+      "flying",
+      "playing guitar",
+      "playing keys",
+      "reading"
+    ],
+    "actor": [
+      "cat",
+      "fox",
+      "owl",
+      "rabbit",
+      "robot",
+      "toad"
+    ],
+    "bounce": [
+      -1,
+      0,
+      1
+    ],
+    "carPaint": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "none"
+    ],
+    "color": [
+      "blue",
+      "bronze",
+      "golden",
+      "green",
+      "purple",
+      "red",
+      "rose",
+      "silver"
+    ],
+    "design": [
+      "barn",
+      "bristle",
+      "bull",
+      "burrow",
+      "cloud",
+      "courier",
+      "ember",
+      "fennec",
+      "harespring",
+      "lantern",
+      "lop",
+      "pebble",
+      "reed",
+      "riveter",
+      "screech",
+      "tabby",
+      "tuxedo",
+      "velvet"
+    ],
+    "eyeColor": [
+      6,
+      7,
+      11,
+      12,
+      14
+    ],
+    "gesture": [
+      "chord",
+      "leaning",
+      "melody",
+      "raised",
+      "reaching",
+      "resting",
+      "turning left",
+      "turning right"
+    ],
+    "hipX": [
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66
+    ],
+    "hipY": [
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      45,
+      46,
+      47,
+      48
+    ],
+    "hood": [
+      "coupe",
+      "none",
+      "roadster"
+    ],
+    "horizon": [
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "keySpan": [
+      0,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "keyboardPaint": [
+      "0",
+      "1",
+      "2",
+      "none"
+    ],
+    "light": [
+      "dawn",
+      "daylight",
+      "moonlight",
+      "sunset"
+    ],
+    "neckX": [
+      -6,
+      -3,
+      -2,
+      -1,
+      0
+    ],
+    "neckY": [
+      -12
+    ],
+    "outfit": [
+      "pilot jacket",
+      "shoulder cape",
+      "silk sash",
+      "striped jersey",
+      "travel coat",
+      "work vest"
+    ],
+    "pose": [
+      "airborne",
+      "seated",
+      "standing"
+    ],
+    "posture": [
+      -1,
+      0,
+      1
+    ],
+    "reach": [
+      -25,
+      -24,
+      -23,
+      -22,
+      -21,
+      -20,
+      -19,
+      -18,
+      -17,
+      -16
+    ],
+    "scarf": [
+      3,
+      5,
+      6,
+      7,
+      11,
+      15
+    ],
+    "setting": [
+      "canal",
+      "cherry pond",
+      "harbor",
+      "pine lake"
+    ],
+    "steering": [
+      -2,
+      -1,
+      0,
+      1,
+      2
+    ],
+    "sunX": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38
+    ],
+    "sunY": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "tailLift": [
+      0,
+      3,
+      6,
+      9
+    ],
+    "trim": [
+      6,
+      7,
+      8,
+      11,
+      15
+    ],
+    "wings": [
+      "bat wings",
+      "brass wings",
+      "feather wings",
+      "none",
+      "petal wings"
+    ]
+  }
+}

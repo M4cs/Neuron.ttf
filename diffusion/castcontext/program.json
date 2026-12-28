@@ -1,0 +1,41 @@
+{
+  "banks": {
+    "cast": {
+      "actors.u16": "d7a33252447054199e564ddc01d3ef2f1a81bb65463a28949b6c04676d1f25ba",
+      "codec.json": "c413b024d6c23a668c527f76bbc485e32e0cb14bbee0391183419139d5c34fe0",
+      "decoder.u8": "02d498961bb5a2da3cf61408445eb2337cf9f16e9c45b72a5339b096f2b3cea4",
+      "fusion.u16": "ea336f7f77880bdff7134e742af66f3eacc95c377d5ab2e05b7359fa814db8da",
+      "prior.json": "88637638529d0f0832759efa05f38256cb43596e3c392ed74b3ca43bdcbc692d",
+      "worlds.u16": "b129b8a872b7cfd73b5f7956d1421d00c84bdf694521a1c1247736db8f7286b5"
+    },
+    "cast96": {
+      "actors.u16": "d7a33252447054199e564ddc01d3ef2f1a81bb65463a28949b6c04676d1f25ba",
+      "codec.json": "af9c98870077beb67716ddc443dea24fabbd17829da07630f434a4b212f6df5d",
+      "decoder.u8": "8099ed53b10b9a5ec87b427064298da069a8f4b268cc05d36ae936798a0a621a",
+      "fusion.u16": "ea336f7f77880bdff7134e742af66f3eacc95c377d5ab2e05b7359fa814db8da",
+      "prior.json": "d7e9e6d5f3e68f0be485b43affa0524080b9cc8b3626761ba3907d38b06d561b",
+      "worlds.u16": "b129b8a872b7cfd73b5f7956d1421d00c84bdf694521a1c1247736db8f7286b5"
+    }
+  },
+  "hashes": {
+    "pairs.json": "50dfad7e7d4c2dd92da1ffb8d5ad8086432c5db600091b3b25837e9e2f822301",
+    "review.u16": "ec8912d8577a7decf592484489dd830397585a645e96b59b8d32de4f5101337c",
+    "transition.u16": "685ee659175d2eb8efd27d75c9af3afd472d0d4bebbc44882e6e7a56766d9029"
+  },
+  "outputs": {
+    "review25-edge9": {
+      "Latent.ttf": "4057893cb138c5896751e5e59e14915db34ad7857d117ce2730bcf6f0ae75fb0",
+      "LatentTrace.ttf": "07ac191efff8cb38bc07b02616f39534943a489986f306a26c1e1ef4c6887d53"
+    },
+    "review25-edge996": {
+      "Latent.ttf": "2c64733c368daad7e92e498cdf0bbe39cfbd5d83f966acc71829bdb27cc04c6c",
+      "LatentTrace.ttf": "41b422ba3539e6d30090904b2f41eaa726ed8239975676fbf9bdd2ce38145e34"
+    }
+  },
+  "parts": [
+    476098,
+    17584128,
+    549504
+  ],
+  "payload": "2bf5baea00548bbd62d6a40525e5ad8bc3120109bf00a600ec75f02f20171fa1"
+}

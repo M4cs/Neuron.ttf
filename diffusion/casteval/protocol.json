@@ -1,0 +1,215 @@
+{
+  "actions": [
+    "driving",
+    "playing keys",
+    "fishing",
+    "flying",
+    "reading",
+    "playing guitar"
+  ],
+  "cases": [
+    {
+      "action": "driving",
+      "action_id": 0,
+      "actor": "toad",
+      "color": "blue",
+      "heldAction": true,
+      "id": 0,
+      "light": "sunset",
+      "pose": "seated",
+      "prompt": "a blue toad driving a car",
+      "setting": "cherry pond",
+      "subject": 61,
+      "world": 0
+    },
+    {
+      "action": "playing keys",
+      "action_id": 1,
+      "actor": "cat",
+      "color": null,
+      "heldAction": true,
+      "id": 1,
+      "light": "dawn",
+      "pose": "standing",
+      "prompt": "a cat playing the piano",
+      "setting": "harbor",
+      "subject": 125,
+      "world": 27
+    },
+    {
+      "action": "reading",
+      "action_id": 4,
+      "actor": "robot",
+      "color": null,
+      "heldAction": true,
+      "id": 2,
+      "light": "dawn",
+      "pose": "seated",
+      "prompt": "a robot reading a book beside a pine forest lake at dawn",
+      "setting": "pine lake",
+      "subject": 20,
+      "world": 71
+    },
+    {
+      "action": "playing guitar",
+      "action_id": 5,
+      "actor": "fox",
+      "color": null,
+      "heldAction": true,
+      "id": 3,
+      "light": "sunset",
+      "pose": "standing",
+      "prompt": "a fox playing guitar in a quiet harbor at sunset",
+      "setting": "harbor",
+      "subject": 55,
+      "world": 88
+    },
+    {
+      "action": "fishing",
+      "action_id": 2,
+      "actor": "owl",
+      "color": null,
+      "heldAction": true,
+      "id": 4,
+      "light": "dawn",
+      "pose": "seated",
+      "prompt": "an owl fishing beside a city canal at dawn",
+      "setting": "canal",
+      "subject": 160,
+      "world": 47
+    },
+    {
+      "action": "flying",
+      "action_id": 3,
+      "actor": "rabbit",
+      "color": null,
+      "heldAction": true,
+      "id": 5,
+      "light": "moonlight",
+      "pose": "airborne",
+      "prompt": "a flying rabbit in the moonlight",
+      "setting": "cherry pond",
+      "subject": 105,
+      "world": 49
+    },
+    {
+      "action": "flying",
+      "action_id": 3,
+      "actor": "fox",
+      "color": "purple",
+      "heldAction": false,
+      "id": 6,
+      "light": "moonlight",
+      "pose": "airborne",
+      "prompt": "a purple winged fox",
+      "setting": "pine lake",
+      "subject": 49,
+      "world": 53
+    },
+    {
+      "action": "fishing",
+      "action_id": 2,
+      "actor": "robot",
+      "color": null,
+      "heldAction": false,
+      "id": 7,
+      "light": "sunset",
+      "pose": "seated",
+      "prompt": "a lonely robot fishing beneath a cherry blossom tree at sunset",
+      "setting": "cherry pond",
+      "subject": 10,
+      "world": 32
+    },
+    {
+      "action": "driving",
+      "action_id": 0,
+      "actor": "rabbit",
+      "color": "rose",
+      "heldAction": false,
+      "id": 8,
+      "light": "sunset",
+      "pose": "seated",
+      "prompt": "a rose rabbit driving a car by a lake at sunset",
+      "setting": "pine lake",
+      "subject": 92,
+      "world": 4
+    },
+    {
+      "action": "playing keys",
+      "action_id": 1,
+      "actor": "owl",
+      "color": "golden",
+      "heldAction": false,
+      "id": 9,
+      "light": "dawn",
+      "pose": "standing",
+      "prompt": "a golden owl playing the keyboard at sunrise",
+      "setting": "cherry pond",
+      "subject": 158,
+      "world": 19
+    },
+    {
+      "action": "reading",
+      "action_id": 4,
+      "actor": "cat",
+      "color": "blue",
+      "heldAction": false,
+      "id": 10,
+      "light": "daylight",
+      "pose": "seated",
+      "prompt": "a blue cat reading by the water",
+      "setting": "pine lake",
+      "subject": 141,
+      "world": 70
+    },
+    {
+      "action": "playing guitar",
+      "action_id": 5,
+      "actor": "toad",
+      "color": "green",
+      "heldAction": false,
+      "id": 11,
+      "light": "dawn",
+      "pose": "standing",
+      "prompt": "a green toad playing a guitar by the canal",
+      "setting": "canal",
+      "subject": 87,
+      "world": 95
+    }
+  ],
+  "cast_selection": "2113ba0e15657f55280692bdd3f6a38f9b4a1168f7e7ac626f41ae53e81c24dd",
+  "held_prompt_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "high": {
+    "masks.u8": "857e19aceaad4f5f2cf59a310f340708842a1d11bd72248defa5d2ebc99abd21",
+    "palette.json": "a53a1da1e1aea9e4a2f7dfd4f6cbdbaf08cda6fce0f3c840bb0d5e569cc1b051",
+    "rows.jsonl": "2889b3c06a2d3b4ec42111c761da3c75437a15623e2220972d97970df2a28bff",
+    "scenes.u8": "c32cf6fb100e04546148a2cdec478aec67776bf97c167d1f2b627de583ad771f"
+  },
+  "model_grammar_sha256": "c8681dc6e3ddae2d0c5da4bda3397b46d309af90ef8917aaf00c6208abe8b220",
+  "native": {
+    "masks.u8": "8abfcd1ee108d1a65c0efed99944455368ee13ef641f24d05e4453738a6b20cb",
+    "palette.json": "a53a1da1e1aea9e4a2f7dfd4f6cbdbaf08cda6fce0f3c840bb0d5e569cc1b051",
+    "rows.jsonl": "29d27691c6a111415d5b742ec054e0deab91b3a01d0795da8e95c21cacda4353",
+    "scenes.u8": "921e3fe63be44038a9a60c957321680994e6043937016005890c090a74cc215a"
+  },
+  "probe_seeds": [
+    3191,
+    4109,
+    9521
+  ],
+  "scales": [
+    1,
+    2
+  ],
+  "seed_range": [
+    0,
+    31
+  ]
+}

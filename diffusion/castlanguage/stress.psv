@@ -1,0 +1,85 @@
+# Familiar verbs with unlisted phrasing and adversarial object substitutions.
+form|drive|drives a sedan
+form|drive|was carefully steering the convertible
+form|drive|steered a coupe
+form|drive|motoring in a car
+form|drive|races down the road
+form|drive|drove a vehicle
+form|keys|plays the piano
+form|keys|is playing the keys
+form|keys|performed on a piano
+form|keys|plays an electric keyboard
+form|keys|presses the keys
+form|keys|gently taps the keyboard
+form|fish|fishes
+form|fish|is fishing
+form|fish|quietly fished
+form|fish|was angling
+form|fish|caught a salmon
+form|fish|reels in a fish
+form|fly|flies
+form|fly|flew
+form|fly|soars
+form|fly|is gliding
+form|fly|flaps its wings
+form|fly|is flying through the sky
+form|read|reads
+form|read|is reading a book
+form|read|rereads a novel
+form|read|skims the newspaper
+form|read|quietly reads a chapter
+form|read|was reading a story
+form|guitar|strums the guitar
+form|guitar|is strumming a guitar
+form|guitar|plays an acoustic guitar
+form|guitar|played a guitar
+form|guitar|plucks the strings
+form|guitar|improvises on a guitar
+conflict|none|drives a piano
+conflict|none|plays the violin
+conflict|none|plays a computer
+conflict|none|plays
+conflict|none|plays tennis
+conflict|none|drives a boat
+conflict|none|rides a bicycle
+conflict|none|steers a ship
+conflict|none|strums a fish
+conflict|none|feeds a trout
+conflict|none|eats a fish
+conflict|none|flies a kite
+conflict|none|burns the book
+conflict|none|writes a novel
+conflict|none|reads a guitar
+conflict|none|catches a book
+conflict|none|holds a guitar
+conflict|none|breaks a guitar
+conflict|none|sells a keyboard
+conflict|none|tastes a salmon
+conflict|none|draws a car
+conflict|none|steals a car
+conflict|none|carries a piano
+conflict|none|throws a book
+deny|none|does not read
+deny|none|never flies
+deny|none|is not fishing
+deny|none|will not drive a car
+deny|none|is not playing guitar
+deny|none|does not play piano
+deny|none|does not drive a car
+deny|none|has no book
+deny|none|reads and flies
+deny|none|reads a book and drives a car
+deny|none|plays a piano or a guitar
+deny|none|drives without a car
+unknown|none|blibbles the piano
+unknown|none|glorps a car
+unknown|none|zzzzing in the sky
+unknown|none|qwerty the guitar
+unknown|none|flibbers a book
+unknown|none|gluups a fish
+unknown|none|readdd
+unknown|none|fishesxyz
+unknown|none|unrelated nonsense
+unknown|none|book book book
+unknown|none|is flies the book
+unknown|none|zorped

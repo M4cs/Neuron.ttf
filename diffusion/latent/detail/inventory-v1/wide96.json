@@ -1,0 +1,4216 @@
+{
+  "bytes": 63484036,
+  "hash": "f589e6d4c4757abb3ac2e21a1c1153b714fa4beed7fc3233bde66b4b25ecb7ca",
+  "model": "wide96",
+  "resolution": [
+    96,
+    64
+  ],
+  "results": [
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "legacy",
+      "id": "legacy-01",
+      "prompt": "a blue toad",
+      "route": null,
+      "runs": [
+        {
+          "line": "2656f5fa1fd474b1b3b2fe3e068c9389a815929f163357f9587fb60e783def86",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "c1b4dc491c843b17ae3922c5f3d387a10f88a3489c67e0502b4144db2ab2b16b",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "19d370dd07306bc38f5fdc111adab062015371fd2662c40163a5c391f7fb99e3",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "2574f2d63b599a77a823fe1bef06430734eff5c17766e77f6a517c61bf9c9303",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "7b0583bc34631fc818e4125539811ab7788d4af2aa7f868664100f262e5db846",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "c3d7bb562b7989e3080c1186f818c18c38be99c1d02ef3b732a9c019d7a18877",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "83c4edae6b13da4a048969d32ccf843fa9cc5684dec896755f59ab78e18acf3b",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "0409edcbdc01960ffde18b958a9ac105bea451a51aa83845424b23e7125a3681",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "4e443d351d5ca6c796a1961a733f33007692209352c3daeac678e832e0c5a00f",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "9cc94d9eaadce1e888b535cef831ec10cf2b40153f17834bd3a2075bd17eaf38",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "legacy",
+      "id": "legacy-02",
+      "prompt": "a cow jumping over the moon",
+      "route": null,
+      "runs": [
+        {
+          "line": "539a170a18b2396e34846b9c5528f5d3298b95c9966846bcd0abef0a9bc09d60",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "36e4fc84a2d8a7cdbb5834b44a19fde0b9744375ffaf760156de06edd5d15583",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "234210a815123e455b6fb2c9976aa75659d1f32d08a6a15cbe9c657534ad496f",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "f1c00edf699ed449ab8ac932f694aa1a5037df0d62eb7684f68e84cbb134362b",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "386b2739394d30c4920a4a25ad4fbeb0f707efcdbed61dbac808e9ccd6015cec",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "a0b6ef0450b8017c88fe327821d65a2a4b6bf45c53d49e33f3f8906e337d1f5e",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "7169d1442e31b334d7f6890563ba66238246f9b1b0810833f9240e164a000cf0",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "49a93a38e2e3a769d03b9ba50af5c474ac240c2d557ac78636f3b301cf5892e5",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "1f21a6bf83ae85c07353200cb982c14c763d61972313248b3bb835bc398f861b",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "8274aec1f7d2f77b89c8bbdaa99c849039f305d8871e0d5c59f48e6c7c8b70f2",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "legacy",
+      "id": "legacy-03",
+      "prompt": "a red apple",
+      "route": null,
+      "runs": [
+        {
+          "line": "7128dc7b65b667ccddccb7d3a29d97bbafdde3a07bd87c15f36776e45ee357c2",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "3aa441abfa86e79969cb3c90851dc25dc10027556df27e26812016f6374ed9a0",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "55d671fe2d5c86abe5b1996adbb2f73b83f11ad0335269b89253b46bb529ec03",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "1d06be9fdaa4a17366707b9e2b6bfea46905041b345d4f3306742b34f7fd72d1",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "4219acd739fc877f91c9e5d576c5e466b8f9f2fee5b141c679cad49f4083a3ef",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "35f42692a4095757fbd5ec04be20076b2bed80718dbd7036c8a987e20702e667",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "b22b8bf04929c651627f3289de420dfe29df915845e78b71d3b0f093424be25d",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "8c6c6f34cca602c9fd958bbe5a6756ee072e97a5f7b3efacb06c4ffb173319cc",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "69c86ff21fc46763d97488bb5f3fdc9e61eaf25e384153e2f3ad6cf4b81e57aa",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "123605ca118b6aca2e2ad05ad66d034184eb3574c1e2ca136d56105b140ccc17",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "legacy",
+      "id": "legacy-04",
+      "prompt": "a yellow submarine under the sea",
+      "route": null,
+      "runs": [
+        {
+          "line": "ebb208be3d38ad5a94e848c63ebc9a1231d8a1c4c658d14fcaffc991f03eebf7",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "58ab2d7f2854db65d8895cdfd7e752cf9b7902edbf4f758a2d9bb189912aa150",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "18e2a20cc7c408b549dda8fe898f7f4de7901df6885b9e1f632cfe867c77589b",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "19f585f8b03ae913f1a8b2b9317b383c42e5e747ba01594b827d8c6d448c349a",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "c158d3e206686760d1ea24943ca8cde12ebb51f3bde18d41df42764c08a2e3f2",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "763f394462418745aaacf5cee4b5e4819ed9651d6c06c6d12140a0d1a012405a",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "b1006546fe21f4d6e8be6fa7dd3746d3f7cd9ed31f4c7d70d8bfaa9450b3e6e5",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "1905ba53f502c16aa42edfefd6ab429a2695353ea221070dd18806e707fa1577",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "32958041f4ed56dff3f235ea98d380be5dcaa3037660779efd47ae35b460abc9",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "0c67b63585578f4cd7638f62543838b2829ac62fe17b1a0f732a3516a73017bf",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "legacy",
+      "id": "legacy-05",
+      "prompt": "a whale in space",
+      "route": null,
+      "runs": [
+        {
+          "line": "7e31585aed3973a69a9b003fd7e925663883685fa5d582d862ec5ec4156096b4",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "de0fe2202e29f82c4d86ec024ac4b8283b425c8d5e76614cf206bd8080708b64",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "d580cbd10aa8058dc2523e822a6b653b83503295e75f5ddaaeda219da85cc54e",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "93f754f79a6d518df5364645f9ab48666c064d4daba718abef3f9caef87c4979",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "db8183eba5b63b9436775d6d43542f14a50510995a882d5b5ffbb75c674be8af",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "703a98d917f7e1d9e1b5cb36729afa007c713dc3ab89a916617a3ef6d19d8db2",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "29c4b79f31ca3197b55becd19980b6a7be28a85c2040fcd794911657cff5f223",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "15bf07aadff0aeb5e576ecac29092c7907565f1332b5077db655fbcc8561bd08",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "4a324db31eaad5fe2e2898a94970a262e4887a05c6d8df3a6e7bec102915dcb0",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "3277c4a9e52f4d94d614ecf5d3a25c7be2f6021e65b67a19e14df0e7a3aceec2",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "legacy",
+      "id": "legacy-06",
+      "prompt": "a dragon flying over a castle",
+      "route": null,
+      "runs": [
+        {
+          "line": "2371d69e93d6b2e5fa238e2814f32b7d276a539c1990921a1fab419fad325b88",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "dcdb451562f18ff8098c210082422c0ea86e2ccc6e0ceacb24cefb1e11490093",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "63209399b906af96e26b31ac2c73c365e02b5ab5553d1c3a914851cccff865fb",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "89f6eaac809e5084c8f92d0238ffb1311a74f81c57cffb3e651a4e108f36c605",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "42f33eb0f0aec5c2133c6f2c0db9e904eaa8b436bb8f97222161ab77edc20e61",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "77f3170156ceb3f16d1d80185b02b4dcac7f0a2e16f9b7a82087c3baf0651d6c",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "ddf53078e8fec493bc15dafebc62c6bdb2e53df4344b768a1f63e5a756b1a726",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "b2c35d3d7a03d88b1c405bab7d662c588ced50d8ec9876ff1b8281f8293b02ef",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "f939c5dc80625fa7da49fe1a8d700f2a0e1629ac758daf2b803a10754e051964",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "7d866a520cf7a66071983f8f13329773c074a0ebb3e450df2a7aa3c11b397558",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "legacy",
+      "id": "legacy-07",
+      "prompt": "a penguin on a mountain",
+      "route": null,
+      "runs": [
+        {
+          "line": "1e3ce1007463feb3fe752f239f031fa277b738376335194563e78f4f4dbb1e27",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "b8cb3749f53dfed9551477537dd998962331f28ae6babdfe44a4574a89233465",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "7f3728598838eff6cb0bca1ae2345f7b78daafa8ce50455eca8304adb19b76df",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "fd9ff2163d7c79fed7be29ac2a3a0c7b9e87723b30cd1444a3830257cff61543",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "48741a7e730ce5ab5eac80d35fef17d8d83d3496450be3202edc45f29a1195b8",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "bbe08725c63964910467a600ac650d69fe9ba2ccdadba4aad03f58fb560cb511",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "96b62fb11fe0587bccbe08a6f74af786a6b1fca74d5d7dffb5c55ec45cbd5e3d",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "b86eceacb7841a37550ab69b38e4395a7fd85fa26d26a8d8a69329dfc654ae2d",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "8d434d1ae4969fe5362ed9e3d407e9535e2d91bf0662ea1ff2e6fa8467057b32",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "3ebc5a5598cc20b46c258ae1c781d0b1904ff0daa1ba7187a3d64a0dc5df038e",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "legacy",
+      "id": "legacy-08",
+      "prompt": "a bicycle under a tree",
+      "route": null,
+      "runs": [
+        {
+          "line": "9e829ae82868de4dac881cbd817b323c317cccd68d2e4db73a448cf1f4950d4e",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "d3d36c0071510d48e07d0dff80200814bbf9673b0089abbbc56619350642467b",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "88baf912aa249e7d83c1202be61d9302551e8e92710fd5cbd70e7ba917bf287f",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "817612b9d2b25a753b6277c4cc45bfd9134e37702b11f2bcbcc6d130168b4531",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "59354f4f646e60d8b73e4d94f34e74c9c99cac1d2a4f5f0ec4cb19eb1d9c03a4",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "e8bf2e40a7081f92a5bd9b55da469a2fc08a96a27aa593cccaa4f4f5a18eab3e",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "2d39db15f11a2ad58e82581d392307d98504e6e4d28894a5a1c58c1163717c11",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "a40d1d49aa2152f4798cb2487f645e8045df037c10adbb828389c4b05b141dec",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "5144950b203d454c425617ab2eb75952d38e2b6346373b30d3a86be2c3b8932b",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "ab073651cd801ae67312eb0c2357f969ab1954f782f45ec815ea4192fefef4d2",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 10,
+      "expect": "positive",
+      "family": "cast",
+      "id": "cast-01",
+      "prompt": "a blue toad driving a car",
+      "route": {
+        "action": "driving",
+        "actor": "toad",
+        "color": "blue",
+        "light": "sunset",
+        "setting": "cherry pond"
+      },
+      "runs": [
+        {
+          "latent": "f7a1e99b5862a9e86ef54b8be814177439cf79379074ec1f39c92f89cf944377",
+          "line": "eb2e9922c25deee13c9d25053be006d5dd11710130895bf1f857c3af2751b5a1",
+          "pixels": "e8d3636aae3c6503cbacf56eb205229db044e47e8cf9cc9ae9b4c9c253a279cb",
+          "seed": 0,
+          "valid": true
+        },
+        {
+          "latent": "1410a75bd3b6d5a1ca688df9bbf543a7a3fb0ae19ebf315c75e13517157ccfd8",
+          "line": "42e295ff3b78c28889a5c28a70024442425e8ae1e4ca1939c13de3623edd0ec6",
+          "pixels": "446af199af164ce0d4ab7fc6ba071ca1fe8fa3d3772a1e0d18fe0f7eebc35536",
+          "seed": 33,
+          "valid": true
+        },
+        {
+          "latent": "b3f80a39344d2fca0261adf1299c5c6f811c875ae3ea258dd2e28ab6c5e7400c",
+          "line": "67b1deb93f93c6bdb00df61c6c0a27f26bd728e7ea9f42ee3d75c14cc444c305",
+          "pixels": "3f0b1dec260d0520eddca4ffa66ebc1775c2f5b360c06b566458d43eced5b3f0",
+          "seed": 258,
+          "valid": true
+        },
+        {
+          "latent": "7297515af086257402162d25092c1a29e6461927a530c1c10d2f22586f1d7f48",
+          "line": "28d2e8d2ec595e1d674e890d2046be81107ee7eea8123ec68c529eaaf3d52880",
+          "pixels": "05f8bdb3fc5994c493161f00861bd52024bd9b5887510051bbf321a2845643c0",
+          "seed": 131,
+          "valid": true
+        },
+        {
+          "latent": "cf216665c2bfd1406b770a9ff8058ca6ff9aff8b74e98af5ceae635005e6881e",
+          "line": "5b821d4b57bdf11ba6563cc630aff52489e5e11499cf508d91abd24be4764189",
+          "pixels": "49517f2ba60c80450cd6765f58763afe006bd940762f41a9cd117c78406a4452",
+          "seed": 2052,
+          "valid": true
+        },
+        {
+          "latent": "6eea0f06ab49a1a13934e4cb488fd65e1fe9af8ec689bf1cedbc2a18fdb08118",
+          "line": "163a5630ac1ce99644dc4c421d379ef9add0e9880458cd5cf28a16f6ce5a72c8",
+          "pixels": "78b47f3df2524bef3eb81e1782f88d3c1328141efda40588a4f70d658f88ee99",
+          "seed": 517,
+          "valid": true
+        },
+        {
+          "latent": "b78e14f398a01de22d75222db00dc9216ae00953eeabb26179a41c7b6f84968e",
+          "line": "dc12591a42ba81d59f874111dc7cdb9ddd89473be9121aa42f90282f1664d376",
+          "pixels": "9e9176b8e18354c052c2a7130e7776f346666ebf012a3124686d4917342accfd",
+          "seed": 742,
+          "valid": true
+        },
+        {
+          "latent": "57f9391d49c7c4be5a692f9f79fdee88c62949361ea5b856a5a6b8d968bdd0f3",
+          "line": "3372c711f5e9c16716e147442a1863feaf6949724cfb331a1c54cd861572f6f5",
+          "pixels": "1a5886e850d03d758429f83f0547c3fac91d33bc9a859dcd2954c695e3687be1",
+          "seed": 999,
+          "valid": true
+        },
+        {
+          "latent": "a8d9786a3853fb99ecb9ae26cadf5977de993801f90d96b2d4956da8b7577a92",
+          "line": "5196bac305a22ebadc58cae6dae8412207a3273e173afcc9260ca9c70cc693cf",
+          "pixels": "4021c7bffae3b68910d154b152e934a5def773855bad8593ff8750e98707ef57",
+          "seed": 3400,
+          "valid": true
+        },
+        {
+          "latent": "db1a5ade9d1d6263c5b55cbb94ee3a44b4ab84a531371181796b2b469387a2fd",
+          "line": "efdd197d77a05a82f459f14c31bb6967894b9764f74878ff8ede2046cbf78c15",
+          "pixels": "93b67e0744cba35965dfa0b7aa56b25be1f80904d9275d2da33aa4c3f8efec11",
+          "seed": 9897,
+          "valid": true
+        }
+      ],
+      "valid": 10
+    },
+    {
+      "byteDistinct": 10,
+      "expect": "positive",
+      "family": "cast",
+      "id": "cast-02",
+      "prompt": "a cat playing the piano",
+      "route": {
+        "action": "playing keys",
+        "actor": "cat",
+        "color": null,
+        "light": "dawn",
+        "setting": "harbor"
+      },
+      "runs": [
+        {
+          "latent": "3fa23b88f8e000dc5a882cca3945e24edef83f648511ab36a1d446f21aa4d0b7",
+          "line": "ff711860acfdee106eeb0199351558b2808d5ba06f486dda819c1bc144498a03",
+          "pixels": "32624ddd4f2567f3a07b101c6c227127c4ace5fb5c0a68401d75d7cfbc56825e",
+          "seed": 0,
+          "valid": true
+        },
+        {
+          "latent": "0b8d679705155a1c98bed56881bcd3e5f7be4bc93c4bacbd9657768968fc1519",
+          "line": "d90379ba55af88769a3329ab861b6177e2953ecfe5ad2449f4802f32761ed0ad",
+          "pixels": "0a849557a268ae59d50062e5908bf7477a9a60fc10449c35e2c45dd8f819e0e3",
+          "seed": 33,
+          "valid": true
+        },
+        {
+          "latent": "bbd84a56dfa13e7700ff7d527271a8b46fa51af1bddf76ac7a2b7516512e80c5",
+          "line": "0c2e150ce75f203fa5a5e394f250446d5660f03a9e4544363232b777b5c3c46e",
+          "pixels": "f471c26007251e635d3d90cbcec2285f6227fef218582a8634ef4e5e5091e5f5",
+          "seed": 258,
+          "valid": true
+        },
+        {
+          "latent": "83c4dd64d3aa39569c839580cbb076aa5c9a1710b8f03776ecc0f792cbdffbee",
+          "line": "20a4a38362cb944ef52641d0d31a880557717087c418f8f4d5b8639caf408f8e",
+          "pixels": "4569737a66e3effdf170bd2d373547e010a1cc31870b0eae47da24746ed6252d",
+          "seed": 131,
+          "valid": true
+        },
+        {
+          "latent": "fa78b112ff076347ec76b910f5f4850471757ffd3761cc61f14a2467291f83e0",
+          "line": "b3970f7585c4922e393e234462e4a62503dca11788c0c459200355f29af23312",
+          "pixels": "407dd485b118f03ac2337080812f0d4c46ba01b2b4c532c02ba50933b537f9e1",
+          "seed": 2052,
+          "valid": true
+        },
+        {
+          "latent": "e84bac103a06a2a297308aee5eb13a25fa1c9d91787207e3266bc12de4082364",
+          "line": "fd909dfe6e9f56eefd77daf28a8d93b5e66a53ac796755f82e74d09a645e4877",
+          "pixels": "beb4fcc9d4b9a6faf97158640c1dd4878d30154b09c2fce026bc30d917c26549",
+          "seed": 517,
+          "valid": true
+        },
+        {
+          "latent": "8f0c4489baa4df4157a130a5673bcf72fd3b84796f419a5a40c378857499c919",
+          "line": "93f25cd1c2d2a6483f45c63f9313a63e864fcd3c52b84ac417ec6628268acf6a",
+          "pixels": "e9dcd731c5c86a4a0e083a78761784d9093e4b539d6601bf60628590a304fd5f",
+          "seed": 742,
+          "valid": true
+        },
+        {
+          "latent": "f7f13a2b1ae5250df12b8010f5d259409e1ed81d3bac2725e0b9a1abef08067d",
+          "line": "05ce0a596a15933e1660c1190d34fefb39a74f59a0bb877cbc77853c05a96b06",
+          "pixels": "b5ddf5d95d13334260a894764ab1025386291fd5c6ab000433a7ed3435f18cfa",
+          "seed": 999,
+          "valid": true
+        },
+        {
+          "latent": "55015b2a901718362bfdce419617067c54fce06a9bc6560c7443aea5441e112c",
+          "line": "39c2ba4b5f8fde588f05f6d806fd16b4847104dae6d9b313a2dd941fb84933ac",
+          "pixels": "4f8b79785a00a4eb9e2dbe40bd221ec75d1ba5746f72d627ea196947635c776e",
+          "seed": 3400,
+          "valid": true
+        },
+        {
+          "latent": "41119de85ad648c6383b550a7587890562d12308c81c403b077dabfe8a44e1e8",
+          "line": "0bc9148139982e5bd04e080bc2a149baccda4cfd48783fae279f4110fc808e50",
+          "pixels": "0404985b2dd10187df141d2c3b4bb386f265fb52dd0682c2da29fdc01f214d5c",
+          "seed": 9897,
+          "valid": true
+        }
+      ],
+      "valid": 10
+    },
+    {
+      "byteDistinct": 10,
+      "expect": "positive",
+      "family": "cast",
+      "id": "cast-03",
+      "prompt": "a robot reading a book beside a pine forest lake at dawn",
+      "route": {
+        "action": "reading",
+        "actor": "robot",
+        "color": null,
+        "light": "dawn",
+        "setting": "pine lake"
+      },
+      "runs": [
+        {
+          "latent": "0c57b96ea52e72633c7333e81c7f308bbeb5a12944b10ae9760b5c5cb081914b",
+          "line": "dcd1f9ecd69cf6fa897a1d90a2e2260f79be1017b7e081f4d1a2adf6c45c3b29",
+          "pixels": "d0a22f4fcfc6eb84e94f4d0da444bf8ed7cc4bc628040f6e12c0e8e546262cd5",
+          "seed": 0,
+          "valid": true
+        },
+        {
+          "latent": "c5160b0e575b89156ff2d0d73265f31935f990005d2a3f7b84d9a7da31fe2c37",
+          "line": "7b894892aedb13a299546d3b4ee474864bde395c86f6bc356cd33abb9a62c5a6",
+          "pixels": "28e997b665a4cc659f22d87c6f20c783da5fe6c1de0b8f2d60c5213182358899",
+          "seed": 33,
+          "valid": true
+        },
+        {
+          "latent": "6e9dcb5af12764255e9eb08a227d72aef7ea43e6b56a8f312b74cdf643ab4920",
+          "line": "44c0739c77f12f0e03bcb36804e764b235508125b585043def49b0c10a3d590e",
+          "pixels": "4ba00dbf075577c3ba6a241eaeba3893161060c232410c5a9d0ae0fd2b2a0068",
+          "seed": 258,
+          "valid": true
+        },
+        {
+          "latent": "e5a7b13c8991ce059b55c02c23704789ee14a93b83c4cbf4c9739df9dff60e6b",
+          "line": "e492b075cdfe39dd9aa12a2779078a5331820684c6eb05942964190795ca0d4a",
+          "pixels": "c6d8656410b1b4ec60b55e59bd3bd764cfa6e70aab03d4df26246ea9924aac5c",
+          "seed": 131,
+          "valid": true
+        },
+        {
+          "latent": "b641d6c84ec961c36ebf19f409392bd49b9211f83e78de90d26a77dfb245c289",
+          "line": "99d44513edaf6483f154be3983c97493b3715bd2f0d6c6373ffaa632730e9962",
+          "pixels": "3a9c6b3f71d8e6dba5c07d7278665ef9d0e9294bf593113ed61601c419c1c7f9",
+          "seed": 2052,
+          "valid": true
+        },
+        {
+          "latent": "faf4334c1728e7fc44226bc21764733e0a47725b4e4407cff8e7a2e61c368db7",
+          "line": "34a093e7e4371f81757350ef88827d6773880d82174833d57340160dfc80f3ec",
+          "pixels": "dcd1b545fed21d4a722fb39861620799511fe882925de454df739ff8e2268b98",
+          "seed": 517,
+          "valid": true
+        },
+        {
+          "latent": "0b85b31c82a990998048948746818f5201ea07c7eaa02dc98f636be834d8069d",
+          "line": "7c111d1980b4da2bfea9595e7618b08164ed90163bd0f6f2cb433fc79620a85a",
+          "pixels": "3277ed2d87db1cf343b6af830447b18a98d972b71bd3ec41066232832e9eea30",
+          "seed": 742,
+          "valid": true
+        },
+        {
+          "latent": "76fabb8fd371718431ebf1ce736ff424acf70a256d4a84aba3d676e108fd565d",
+          "line": "a3b0aa9fcd443b57da19180d35325b000b1e57cc7b90d4c503ef4ef231d1224b",
+          "pixels": "8c593cfb7b3d03e0821683a9c30d346e6db6b9b7c7694b0e30b59847c1032739",
+          "seed": 999,
+          "valid": true
+        },
+        {
+          "latent": "f838f18f158db5b3561bc0cfefa87efb49b4cd28d4bf158ec23376dc79968411",
+          "line": "0f36d6ada23b7c117ece1d3eb67c586faf086e3eb949f8b943bec66874ad06d4",
+          "pixels": "cbce8d8888854adcd563b8bde523e1efcefa03912400526568a6cbcfaee0125b",
+          "seed": 3400,
+          "valid": true
+        },
+        {
+          "latent": "35075a5453de687ccc93789794cbefd4602863c09d23fafee410b73f45827e26",
+          "line": "0efb6119fb038501cfd3f2595e5cafcc865da8e060c73cd267d0d84b5c08638b",
+          "pixels": "e7a7018861f8c92325f36b0dac85b0e11852edb8e58a8beeefa7548e4f17ec2a",
+          "seed": 9897,
+          "valid": true
+        }
+      ],
+      "valid": 10
+    },
+    {
+      "byteDistinct": 10,
+      "expect": "positive",
+      "family": "cast",
+      "id": "cast-04",
+      "prompt": "a fox playing guitar in a quiet harbor at sunset",
+      "route": {
+        "action": "playing guitar",
+        "actor": "fox",
+        "color": null,
+        "light": "sunset",
+        "setting": "harbor"
+      },
+      "runs": [
+        {
+          "latent": "c95a7480e782f8f4f2b347176f421e746e2ab7d58a543b339d73ff78a3cf7fe2",
+          "line": "130b525d233e9b716eea0680e768f522e66893c7c105d30411571dbef24854cb",
+          "pixels": "07844fb0a2aa1e6eab8b694bd69eabb16641d6794a549d171692c1bc7b42f780",
+          "seed": 0,
+          "valid": true
+        },
+        {
+          "latent": "6d336cd9d3b5cee92030cbff27382dcac3229c0c7e573e6ca75d2c3bb1d63253",
+          "line": "a409aabf4849daf91e677bf559b18f7b18c31a6bc132c321a8b0242b1dcdad9f",
+          "pixels": "77c716b5781c721298ec447497bd085633b6db67a78d2fc9a78270a325a3ef04",
+          "seed": 33,
+          "valid": true
+        },
+        {
+          "latent": "2fe43b1b947b1f322909d0af40a34de928346396d3cc11a74a22d4112b9db55b",
+          "line": "cde413bc57a793689a99f9e1a68330edc96bca38c839048dd070ade8824ee49e",
+          "pixels": "d280d063c024a78df304e56ddbceadd56c1c57f6b9a79183bff59a6261e84ec3",
+          "seed": 258,
+          "valid": true
+        },
+        {
+          "latent": "c3627198b03deec3cc82e6d3606202707215122203e95f34d90ffc56d43c4102",
+          "line": "577b48976a16e0c85733b11dc39947bfec40888ec9428fd8892a1ccd4f2bd90a",
+          "pixels": "43b1f318a3e4e9814e96c78b3548372c5dbd83b8c14e5ed1403a447320009ff5",
+          "seed": 131,
+          "valid": true
+        },
+        {
+          "latent": "4b5781d3a6f06602d98495f55e15cedaabce76b0164c5874265996780ee9e5d6",
+          "line": "e00d3b03db7f70e41cb964fee60220051d375bbc85ebd9004d168b1836fb162f",
+          "pixels": "c15feb719f70990bc8da98b8b15d526b7300d206b54d01d3a43ed69516370e0c",
+          "seed": 2052,
+          "valid": true
+        },
+        {
+          "latent": "5ac288ba81249c6d9f860b00b714a66bd99081c4fc944d8e870c83fa9b916d56",
+          "line": "835742d0066382e74e75923bc533993914391554114a237ae68039405dcc8107",
+          "pixels": "92b8fc5fd4d055cfafd80c257763afef3eb938607c481cb6220dbcc930bcb3a8",
+          "seed": 517,
+          "valid": true
+        },
+        {
+          "latent": "11edfa7914a324c99c44322f87d97602d3906a009646c242a5bb9a0529c268b4",
+          "line": "0cb37eead1bd1a21180d0ca2b90c08c79a73d73000f2f269fe0ee984bc165746",
+          "pixels": "bbf82cf94fefa9b1826c534f8c37810466dfae18729d6a4305ad4bed60b57b9a",
+          "seed": 742,
+          "valid": true
+        },
+        {
+          "latent": "ed24e4d64a7b03bd0d81ac621cfd9a2653e2d6f05fd1f085d95b4473ab76a70a",
+          "line": "08cd6dcad651bb5ccf0dc42e5526cceb0a10af3c6028f9269afc6f89c3715df4",
+          "pixels": "1c5694b1443a27f8bb9062ca0461771410ac8521e80bd69b3e03a0fd9e426928",
+          "seed": 999,
+          "valid": true
+        },
+        {
+          "latent": "b5fb09a669eb844480b1faa03b6559b3668d107f677c09986ba12c2b77108d8f",
+          "line": "d28eb0c7a3afcda77a3627994de80dd730018db047cd4a840ba833d4b70d325b",
+          "pixels": "804236523b1542a442a6797c9ab1bdb00b30b41907c4557038698ca57845f6c3",
+          "seed": 3400,
+          "valid": true
+        },
+        {
+          "latent": "d5a9feeaf3ea56d0afa667998a85b82990cb3f0c24e92530a9b00c11c64b6d1e",
+          "line": "341c8dcf2a48c542c4c525f0ad35aa840ccda1acd320ba8a330dd87aa01cec8e",
+          "pixels": "83be61ea015ddbb91aa72c335cdd8e08d079927af974355102a70de8ea0be89c",
+          "seed": 9897,
+          "valid": true
+        }
+      ],
+      "valid": 10
+    },
+    {
+      "byteDistinct": 10,
+      "expect": "positive",
+      "family": "cast",
+      "id": "cast-05",
+      "prompt": "an owl fishing beside a city canal at dawn",
+      "route": {
+        "action": "fishing",
+        "actor": "owl",
+        "color": null,
+        "light": "dawn",
+        "setting": "canal"
+      },
+      "runs": [
+        {
+          "latent": "76fac12a69c76b5bf39f0542c44d463a0445e7eb0a468a30be6534563ae122e8",
+          "line": "0d64d8b5f0d6425cef570b3d4bb12c99117f318eb2da8121c4a428bd87e60dac",
+          "pixels": "283c6af2cc9f3e16fc86c66de481fb4e158548dfbc8f8069951e0d0775b594df",
+          "seed": 0,
+          "valid": true
+        },
+        {
+          "latent": "97efbb314c0a763914db4d49e506977b044fd2db4af32da05fa7ef211e264e93",
+          "line": "dde9c0472bda5618e6fe1727caf0f010fd87fee985221d84e084abac9a39eee0",
+          "pixels": "38fbf363f347c9072bdc852de4dca7e46a1b472b2cc8806e1f376d6814eca7e4",
+          "seed": 33,
+          "valid": true
+        },
+        {
+          "latent": "eaebda19c029acbff520714bc03d6844807ef760aa02f2e204730f59cc2f0c04",
+          "line": "17d63ed3fc8ec12667da39338c72d01dc31c3d59b1235c59716fff974b32af50",
+          "pixels": "b5481c5551ea82be825610f9e40747ca80a1e5a12de4db63f74d92534efd115d",
+          "seed": 258,
+          "valid": true
+        },
+        {
+          "latent": "bea81d44305236144199113c7ca6648d68249e4ef4182bd5e0dd222a6aee7cd2",
+          "line": "1d37ad680a87a1f07e49fc8f37470f4a4bfbbfd2f27fcc8e9539d0ea8605e2e5",
+          "pixels": "9a082b17ae5af1a608f9e2ac8e29814ba238ae4a28806ce85a80756e0cba71b9",
+          "seed": 131,
+          "valid": true
+        },
+        {
+          "latent": "d3776fdf3fcd2a3e28b842ec1cfc75e34a223781719874f0b2f4643ee5fea35d",
+          "line": "49493ad8523a54f3e1ea3f395e4b6064328ad2dd7d5becce34179f233877ab49",
+          "pixels": "3f6b94e6b49f8464b2a2acadb7a7f4e80af882b83989915117e5ec0bd019c027",
+          "seed": 2052,
+          "valid": true
+        },
+        {
+          "latent": "6f00c4f06f9e9dee207af5e87469dfdbe6a595436355fde1ad2d47af3e626ddf",
+          "line": "096922fb7d09b1f75ed5174324518c4bb02f4a2c605eacae89069f1961267c5b",
+          "pixels": "cfcb7ce02308b99e65189ae32ef6765f71e8080b4c032f61da7a4453d02f96ba",
+          "seed": 517,
+          "valid": true
+        },
+        {
+          "latent": "eb91453dca763e8faae7dc37373cf1a1de6840ad570fc0697c0b88e917159f16",
+          "line": "06a3cba6fa02605fcd07f48511b9347c4b9094e1ea816af171e1688391fe0796",
+          "pixels": "7e9947fa208bda3280660d1af0d17609b00f8ddc62e18094c51f8e7daab7d013",
+          "seed": 742,
+          "valid": true
+        },
+        {
+          "latent": "f3c0e81b9c64e17556506e505c0e77c54f276711cccd0dee17a3de320b9f7e22",
+          "line": "2e46b26e1a17f2965db3383ca012a9f60e3ea94e9c430f90ac87ae08b3313e63",
+          "pixels": "a5e309d8e900199a554fd7d3a283fdeaf150d9d05c817428ef4fa26d67aced70",
+          "seed": 999,
+          "valid": true
+        },
+        {
+          "latent": "30476733dbf94a6f4bbf8cea3adee33c160b47eb9854a7d9216cb52937fcfb9c",
+          "line": "8b8224f8fe743378b56757a372adee2c65e6695871819e9c358f3beb4afccb37",
+          "pixels": "912a237ba9e45b916b6014accfb0fa274a220cde0ea30e80b8a3736197db89b1",
+          "seed": 3400,
+          "valid": true
+        },
+        {
+          "latent": "620d83bea9b3cb8c456c9a9278ace7f0f8d181e185aa7249e726345b962ce067",
+          "line": "1bf6cb412bae3e4b8ee877d62eaaa922d42e9ec963c7686ff1c83af1c681ae76",
+          "pixels": "752472214c69b6b0b2fcbf72e00bd6c60406daf4eceeeabf6b80ae7dd3fd6155",
+          "seed": 9897,
+          "valid": true
+        }
+      ],
+      "valid": 10
+    },
+    {
+      "byteDistinct": 10,
+      "expect": "positive",
+      "family": "cast",
+      "id": "cast-06",
+      "prompt": "a flying rabbit in the moonlight",
+      "route": {
+        "action": "flying",
+        "actor": "rabbit",
+        "color": null,
+        "light": "moonlight",
+        "setting": "cherry pond"
+      },
+      "runs": [
+        {
+          "latent": "18d3d64745747310ffd20cd20ef63db3d04526c327ea293554aefbc8e012f8df",
+          "line": "a4dba7e41dd4d0ea100c1fbdab2b2b7e10e2d24e373eedba7f94f4390f525a11",
+          "pixels": "d08444aab19e6573227ae1aaa1587900f56fd23562f132e2164681c83a793f8f",
+          "seed": 0,
+          "valid": true
+        },
+        {
+          "latent": "1f13364ca28b5bc3d06934734f2d9826105b327831f17973b58f4c6551315cf5",
+          "line": "d51b9f9f47000066418f334a62e4dac6a288010d13446aaa0f3e91c4ef4028eb",
+          "pixels": "e597de641c6856751e9f8e7635a837e9da967607d3d0d40fff96b2dec91353fb",
+          "seed": 33,
+          "valid": true
+        },
+        {
+          "latent": "99a9b14998e4cb45ffc28521d2f200a879600bad1b3f23c251fa7639c30e0589",
+          "line": "6239736661326f86791cd4e8d43e25f6e0abefdd6ffbe5f573ccac7b71dc4eb8",
+          "pixels": "505dc1f839a6336a5d511995d0cc75aa373970ed00cbdfb0fb4c9469b0ca5deb",
+          "seed": 258,
+          "valid": true
+        },
+        {
+          "latent": "a053d053e9cbcc34c1e89d8a7ea9c9c6e14e836aae0f81166d18763adf977df3",
+          "line": "858d548cf44d75e8687a685d89d7ebfe2ece7d956a2a11cc37f68c6c8ce7edeb",
+          "pixels": "62cb78278d2ef272272c50714fed85936862f2822a8c6957dbbc1cd5988d3124",
+          "seed": 131,
+          "valid": true
+        },
+        {
+          "latent": "45f14857b06253dd8bf17710c9d675a15bc06997eac7831866b4e36cf4dd26e7",
+          "line": "d788790ae2abcd3c265bee6f15bca7819eeb4d82a007d6fbdbeb5661f442efcb",
+          "pixels": "8561cf4ca8068f800723a24d200898dee4e40427162f92271dd661a4e1f46b91",
+          "seed": 2052,
+          "valid": true
+        },
+        {
+          "latent": "5bc2e655082350e3a3f78af7539b54172f8bb582800123811fc5b37ff32cd798",
+          "line": "71832a839d3bc166391cd918629b735de201d8bc0d0872a458d536c1781c108d",
+          "pixels": "56703e77a3c219a38dc0f272eb3fcef7b528001a98ba8f25c0b76eb3bfc7ddc3",
+          "seed": 517,
+          "valid": true
+        },
+        {
+          "latent": "748adc5afcf9201317c28218a59aacf3c0a630e2e41a2323f16842a8b553dbe9",
+          "line": "0079a251fc0085f061469d49d4c144a9b53febe7b75a080621d10e090a152b2c",
+          "pixels": "aa68104f15fbca442e3b1e7153cf0804f1496a3d76a27aee97f3aeecf3ec952f",
+          "seed": 742,
+          "valid": true
+        },
+        {
+          "latent": "0ee7a3c21d00bc0ca7a8f9b64095846a2dc712157b99883d3ced62fbe9eb4aef",
+          "line": "8ad21e4e3c1c5d55fd3365aac6a75f7c69d02f835e11b7d5d67c793aac29eb81",
+          "pixels": "7c39a43b71c24f06dde7a540b686dbbd74fa1e0e66968f57590ff814145a88d6",
+          "seed": 999,
+          "valid": true
+        },
+        {
+          "latent": "0d7968b26c03211aff6d3b2696847b8549498b08ac7172f417bd8d40bc8e200a",
+          "line": "c750fff47bf29cfdc51a15e85533839c8392dc80b0ffbeda9a84fcaad0ca646a",
+          "pixels": "9b8ad7f9cc82091dd87ef0b2e2d2458ecb8398e810ba82f1ccb7fb891d6feeaa",
+          "seed": 3400,
+          "valid": true
+        },
+        {
+          "latent": "28cb757f3d620670afb2d8917634f7ba1bece6f42eae2f19d0ae3bf2eaae629f",
+          "line": "9a95abffa947a096a3fd7d42339a6b0827fd5108cabd5049c4420a7a8e28adb7",
+          "pixels": "7d03b0e4e41ffd1963e16d0c6d3280dcad20fe6a3a32524b598ad7204a061ae6",
+          "seed": 9897,
+          "valid": true
+        }
+      ],
+      "valid": 10
+    },
+    {
+      "byteDistinct": 10,
+      "expect": "positive",
+      "family": "cast",
+      "id": "cast-07",
+      "prompt": "a purple winged fox",
+      "route": {
+        "action": "flying",
+        "actor": "fox",
+        "color": "purple",
+        "light": "moonlight",
+        "setting": "pine lake"
+      },
+      "runs": [
+        {
+          "latent": "2c8c4fd0b25b4b3270d38eb1623b2faa5a02aa54995932307e94ba4e7e9dc80d",
+          "line": "10be5b999895369292ceb72fe1c2f8beedc56ee58ea4d54e030f68712afdd371",
+          "pixels": "a0c59875d4e03335e6211e86065adef50d26a2f5f7ca4f8a871fe31d88c2eeb0",
+          "seed": 0,
+          "valid": true
+        },
+        {
+          "latent": "5a807a39c71d44bcfa7f5a57f034dacad2ec9d8739205d9c84a30063116df93c",
+          "line": "5ce6115772b5076e8aff6efd6fe8d6051604c5adc2e96d58b835317da4accf9f",
+          "pixels": "44105707c16e04430168103857dab758ebcf3a9001d5d802f8cf47380df3eadb",
+          "seed": 33,
+          "valid": true
+        },
+        {
+          "latent": "d124bf4fbb9280120a1db17d0ada9d4a8e0ebc5cf2d6c1364d41020e6cc0679b",
+          "line": "cefcc5097d2642c4ce061fab7f907c1e4cb3b3d371a112b759ab3c80fe03dc92",
+          "pixels": "8b11551f8935bc3774d76ab78905ec2bbed6a9cbccae74f542a29efc58dfb0da",
+          "seed": 258,
+          "valid": true
+        },
+        {
+          "latent": "39bb76ba553b5ba3666db3ce53fe0000be93b62e1dad74e0e1630972a6f315e3",
+          "line": "5adb0f566a2546d4b4b500f1c2584cc4bf61247600ad194348f8659e9552813e",
+          "pixels": "8fbacc091c142cf67cd4955451fd8f58f6b84fe25dae0090a2e581281e1f3e88",
+          "seed": 131,
+          "valid": true
+        },
+        {
+          "latent": "9faa20ba8eda91eb89e8ad3de45971d5e10b15875803a7bb90dff9dd694aba87",
+          "line": "fec7a5df0abe3e40450b4350da37285876f80422e5f2d63ceb5b4b64a64a7e27",
+          "pixels": "7cfadc86d0a7de6c871dfea352997d84655a5673ee9a40abdfffaeb605dfef66",
+          "seed": 2052,
+          "valid": true
+        },
+        {
+          "latent": "53dbdb7e271338841e5d074a85d0ee19204263c3af31748d24c22712434b7dc9",
+          "line": "d946aece4fca73d2d9876d7de9fecfde55b4dc8811db4c75da4ac4e3e02ba807",
+          "pixels": "df8f38347019e6ddf8137bc3434632b2902d3ddcea420cc927740c61d0ba5756",
+          "seed": 517,
+          "valid": true
+        },
+        {
+          "latent": "d4463a07e64df62d389b43d7d1aec15d2cb3579d102a301bc9f79c1ffe3d303c",
+          "line": "b29d4fe1c3244f2e3dc4bd49eecbbef19b38fa60970a67d163b7efd6233ef31b",
+          "pixels": "a8fe8279fc8087ad784e1d102f27b90008855e7f82cc952ec369e4f608795500",
+          "seed": 742,
+          "valid": true
+        },
+        {
+          "latent": "83eef3e8c7d3e10516b1102334e2e810fc57ae724b8fd72b3051937d8a51680b",
+          "line": "a4eadefe9bd467c8392c5fbc0202a47917842246f3932c9b6993f75a6af67d99",
+          "pixels": "edd92f7b64db499bfe81e1ca28880cea0e6a6978103acc88fa8cb78c53dd0dd8",
+          "seed": 999,
+          "valid": true
+        },
+        {
+          "latent": "20b8f3166b678c3ec566e0f0dc28beec5b8fff6cc606fbf13099c82d30c68573",
+          "line": "24c1e5449cbedf214bf853378b682d504b58ce84ee86eadd7ff0ddce0f07ecc6",
+          "pixels": "224bbef173c95a57ff913546effaff82577ded38dcd46e6e33460e0c80ea0def",
+          "seed": 3400,
+          "valid": true
+        },
+        {
+          "latent": "971eb3c1fa5c561458f19f73b108f1946eab9ad96333c0b6d3aa02e505d22c71",
+          "line": "bfa3e5fd2cc9b33aad63853363c99fa4d4693ac72e27023afb86ea08bc9a03b0",
+          "pixels": "62ad4726093b6969ac82511c43f6364b39d86640ce6925c5a02bedfe92f63501",
+          "seed": 9897,
+          "valid": true
+        }
+      ],
+      "valid": 10
+    },
+    {
+      "byteDistinct": 10,
+      "expect": "positive",
+      "family": "cast",
+      "id": "cast-08",
+      "prompt": "a lonely robot fishing beneath a cherry blossom tree at sunset",
+      "route": {
+        "action": "fishing",
+        "actor": "robot",
+        "color": null,
+        "light": "sunset",
+        "setting": "cherry pond"
+      },
+      "runs": [
+        {
+          "latent": "08a41c5652fc1f3cf115f1d20596f113f2eeb76a8ded0348f506893409f55387",
+          "line": "0fdc56d4df19db6cee9c8922a59a0bce226f79403727aa2cc138b195f47f7b08",
+          "pixels": "42171a8f1d96c37df281a27d25bb09aa99a7a16fac7ed2214bdc6a7e5b78030a",
+          "seed": 0,
+          "valid": true
+        },
+        {
+          "latent": "e7ed20b54326f891db89b6cd90274cce43ad166605653c54335245d5aca871d6",
+          "line": "547c099aee8e349d076f8b3ab40f5d8172fa240aa776b8258e60731baba2500d",
+          "pixels": "0700981e3e6c95636221ed330b491d4789b45895e00258d4ebb8b25ec68c8ab2",
+          "seed": 33,
+          "valid": true
+        },
+        {
+          "latent": "72a9ff520f248a0da9707f4c6aea528b858357697dc54d5b99db794194bb01e2",
+          "line": "be3545c4db26f56b11936f2b40cc4181eb02acbd51851ca0b1344769d156991b",
+          "pixels": "c88644a0794003044837bd4778b7de1d82d6b8cf64c37b46cb4953260b62fb84",
+          "seed": 258,
+          "valid": true
+        },
+        {
+          "latent": "9ba386d43de37afb4f240044b647029ab942118e298ced07912cb9da58e2494f",
+          "line": "57cbfd5b9e3d1d98dc0cfca430ea7c3fa1c0f0ae07e5dbcf8a0dcdd7085a9a64",
+          "pixels": "0d663a166c072a5932e4a586b6b1853fbc199f33b733f5e2064ea0ba6fc491f9",
+          "seed": 131,
+          "valid": true
+        },
+        {
+          "latent": "eaae242168787567e2994727f2d63501c6ff5bb94de22a66ddac5f03e850569c",
+          "line": "212121a8a28c246042da7114c4d5eccc0c2a0903edf3f3e0f2621ac94a7cca63",
+          "pixels": "df7a1f83355f1d7879aa71915b051f1370a5b1124abab4a70b9a00e57b041b29",
+          "seed": 2052,
+          "valid": true
+        },
+        {
+          "latent": "c6744cc1334d5fc159c5542c401d20a6b2b3a7a4c5e6dc143ff9e5f2ccd53f1f",
+          "line": "cac3c19a5ae0ad1802d5f23846ca4c9537073b38604c407aa5497d2d074118de",
+          "pixels": "3788b2bc39076b10ca7207ba8195cee156c9aa21aa9baa385705163900249dfd",
+          "seed": 517,
+          "valid": true
+        },
+        {
+          "latent": "696c1ab3f6db20fa181ac4c7fb8304fecc08fc6475e53c5ee54ff80b4372a723",
+          "line": "f46bf7a12d8dc83d6f7f9c2a2b4f6e7a0a44944f92fd415b9cf86a431bbd9788",
+          "pixels": "3f2005d5b4cf108e37e468decff886dc1dd481770867dfead19e95a6a939759e",
+          "seed": 742,
+          "valid": true
+        },
+        {
+          "latent": "4a55cab39786194ebbae0afd3074bc80f0b5aa690d88621f5a13c08d7d986a34",
+          "line": "2b2019ee6ec46471cc817faefef5048f2806e14f8fb9b8c1062c8892e7906932",
+          "pixels": "641b32fa52e71a926eeba8583328b618c05046540a049d9e0edc312dd8d03b6a",
+          "seed": 999,
+          "valid": true
+        },
+        {
+          "latent": "2e05e11ce36a72631233803a50649d5529edf997cd54426239b822bbfd5ce478",
+          "line": "21d9b5e251294a741a1828fedad2db7c6d14b6835055973f96eb917317750526",
+          "pixels": "fcb6f361d0513baab207d6117aa7c3333fae4f32b0a842017e840f7d1295f7d2",
+          "seed": 3400,
+          "valid": true
+        },
+        {
+          "latent": "c001ff00e0a0bf5cfc3268b81ba9446aec9df1d8e9750cb325f1279aec6b75b5",
+          "line": "443877045a1737852df9df7cbf49565f7777a025d0c193843e13237462714de9",
+          "pixels": "bdfc37c4adbc4c60fddfeccda7beae153b1bdfe763daae0fe91c630bb8c14de7",
+          "seed": 9897,
+          "valid": true
+        }
+      ],
+      "valid": 10
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "overland",
+      "id": "overland-01",
+      "prompt": "a fox driving a convertible through the mountains at sunset",
+      "route": null,
+      "runs": [
+        {
+          "line": "a34812157ea919a3b5f7cb053cf96288bc1736b35ed7efb70a86f9b84d5c76a0",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "88c836133defd6df8632f1b7df8bf6503867b9b51b420f918429dd2b3b5123b3",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "38fe01b1839f2ecd05a293cb84bae226deed151d206ceff382abe3406576feea",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "28deaeeafa763b6c2d1beee2108eb4f641274ee07527454873e8f758ae871ac1",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "7082eccbf46880ce72d797306863227a96bbee48c12c1e0a14c0532e5364620d",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "459246f57a1b412303b53dac7a7c0484d0fd3c4f1d07138bd71f9de53e89ab95",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "3b12208e1ffbddd93f9ab652a9992977b058cd43791bb0e0b568e4ccad5c2895",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "b958e54e415fc0ccf2e0d2efd688dad44f16e9ac823a081e50783da879340cab",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "4c71cc806d667b1d139e5bd02c3f6535860b306aeb24dc8c468f82c390413546",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "723c87d3c3c67cc34cd6503b46503725314e6c69b6703b2cfc324cd2d97efa00",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "overland",
+      "id": "overland-02",
+      "prompt": "a robot riding a motorcycle in the city at night",
+      "route": null,
+      "runs": [
+        {
+          "line": "00cb947ef33f302ab265ea058b2e7c486e5a42cacd1f27b85c97e24cccc65cfd",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "eaca6a12487a30599da8757e2fcd3433d7d8f4a8dd906ac9fa86e9bcbe5080d4",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "fc0fc3c7f49332d208798f04c4020dbf5784cd6b5f2ae1b88e804d697954800d",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "6a41f5f44bbedbbc4235a1f4af7b913156297c3f9d5a52e8602561613f9fbe20",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "ef2c159452587b92075ed65d1db714dff9f24d3230612a6b1af37e82adf04bfb",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "15d01a499a2f2514b6f81c4c25f480bd6757cb58d3f8f3ad5676108bf4089a58",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "7d2fb2a2fe969027f5814d6f11824bfd86d85905e1ce0a194abc36843b2bd76c",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "f9701cea8733826f9c97d70fbd0fca74762b385c32d2eb3f2de7b300acc57b4e",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "d9ca2faa17744ed3aa93668030cb703d36070fd74c3ccf78255027c3da7bf0ba",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "150a0714487779abf920a5a62401a87afa78943f987edb04539905de2f1132cc",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "overland",
+      "id": "overland-03",
+      "prompt": "a toad fishing by the sea cliffs in daylight",
+      "route": null,
+      "runs": [
+        {
+          "line": "2fdfb429700c8f6afe0353ab0be184b45afed3ace54feeebfa3543e660e676bd",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "5289eea9f5a989b4d1b4271af0a1ba008a8c12d1a71e1458d0a9fd89c088e934",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "8daa8cd8b76391d2d8638de63e76e30ebabf2fc0cb7de9180d40290d15d904a1",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "c4fffb130133325f5f1a7c927a033841c24d4a23f4fa23c67ff7bfde67bdd061",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "86f024669aae7da048829d744b49210f2b12ff8847e6a163bf7e397e2c2b7979",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "50746431ae342667ce9f9a6f5c4e985b605f377d6c0fb5c44290e7e52bcf012b",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "9cd7e285717d9a0bd594cae9f4240494dc8befe7a50762d0b4bad12578f8405d",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "30cd2837e38172c32dd789e9c2b2e8ab186458b82aa483685481a3afc6171f16",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "77657ca1f34adc316f86c4df0ab488757578d58134327b0a1623a87c6e7480e2",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "71ed1baa340356e8e41ec8664068718a13385bc103bed171634450d8111396fc",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "overland",
+      "id": "overland-04",
+      "prompt": "a red robot driving a sports car through the city at night from below",
+      "route": null,
+      "runs": [
+        {
+          "line": "b63cd7e554d203621ace2d1ae2b452a53f904d16ae94673499669a318d80789d",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "0bf9e442b56a3d3c64f24ea70ae0bf783c6f41d229b7087a9c3f3810d53ec182",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "1b4dff2e87e7151086736ad38edbfeb37cbb1872de8fab58d413ad6dfea79fb7",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "298bfa3fbb3c4d2ba818d09af3a01cb42fe7e5995d3d94fa721781b28bf49520",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "85abc0448df76bee27ae4c75b4762ad39c12e6adab7460142dc7a91c30d0387a",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "9c1200982268e80b4909d267c7538939ea98cf477986a932e03bbee10ec9ec2d",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "b2789890c198b49d45d4cd75dade1c3889639e68bacb38a4b309c2f0fbb127c0",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "4aa82e8f04c686604aa8169dccf294133ef39cddbbb1983de8cd308ac5918883",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "8c9aa2f2bb5f516041b94dbda32b7abce4812377eb581311d91464d290f36b75",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "9a9b23d985909e6dd51a6c7113db7d647736a68cafac732f5d8b5277f4a681e8",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "overland",
+      "id": "overland-05",
+      "prompt": "a purple fox riding a motorbike along the coast at sunset",
+      "route": null,
+      "runs": [
+        {
+          "line": "448af63092fb1fbaa04da02e1db9a8d6737ddca6326ff5c072c2e9086923f26b",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "16975d3c4a6981e214d6026201741dcd6aea350325ba5fcc83342801b34f9ca9",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "5a9a623aeb7350ec8781f9fde834b16337954142d3eeedb8bcde3ea8c8445b53",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "8a33be0162b0170c12db11af26881cb8ebafe3be7396b1f788531b0f32913265",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "b24972406a6cb4cb3077d751fef50455b6852721ff3df3875914a233da5fa77d",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "2bb90ce5ef445e316c165501dabe055b6ecb9e62d160fe6e1458742b1d999999",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "bb0016906b131e8b48b5b29f1fa7f8080b39e396fa4e112042c7eba38f7deba3",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "66b530050f69c5117c272accb89e4f5f95ca1676cbe677b5933e31e223b0379a",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "e4f414826c0b68ce849ba00633f2b2facc1dd7769e640fff556993a40b123956",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "c733eba2aa2112e235528fccead1d0564d1b5ab138f0ff1e59babd0760816fd1",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "overland",
+      "id": "overland-06",
+      "prompt": "a golden fox fishing under cherry blossoms in the moonlight from above",
+      "route": null,
+      "runs": [
+        {
+          "line": "865b9105077e789e1fa6d0e66b03225601304ca2baaf6ba9e64bdb755096ef3e",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "4615fd2d0090fa1d093a52ae4561130e93432ed61df408c2cc654c51436db134",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "5db2c79f6a46615123ca7725efebcbc3b3fd9d1d49e83f50ea8806a44cccc8a2",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "a45990cce3904d4e23eebf0a4aa8be07b4731a2b016697f4ffb279836305b5ee",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "dd006ee7f9aa0d822c9112dc0755e76cd51ab9a6b0d6826a5c044e26afe512f7",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "d954e1e1244ac9fbdf4cad77e1830fed82f4e7adfe1192926dfa0b39f641ab69",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "1be3dd86cad84887d5de1f996e9fedc5970139f35ab863de156fb882e6e481de",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "9f2c638d7485f0d9af60b5b7662ae658a5634dad0566c3c5dc4cd8b1b0751c15",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "e5a531f270370d80d9e3aa932ac8625385dae0dd404a58ebcf9a1a45381ae33d",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "20b2d5137432673301e9aefe107e2e646d4e7e6b95814039fbd2dac1bbf4875c",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 10,
+      "expect": "positive",
+      "family": "overland",
+      "id": "overland-07",
+      "prompt": "a rose toad driving a convertible in the city at night",
+      "route": {
+        "action": "driving",
+        "actor": "toad",
+        "color": "rose",
+        "light": "moonlight",
+        "setting": "canal"
+      },
+      "runs": [
+        {
+          "latent": "4fb3f32894ba3830e501af4669f58ceb31a3d1199c97e19d15999e31085ca417",
+          "line": "c62bbfa69e99ced68e5d8efd6385c59dc36ece0dc46ec703e4e417269d3b8e45",
+          "pixels": "1b55d39ed1d0e5b66877c2fde6609cd53633739eaccb4f4c7fd06710e4bfd9b3",
+          "seed": 0,
+          "valid": true
+        },
+        {
+          "latent": "7b92879bcbed1651634d93176f5ef4072fba26be572dc5accc71ce70cff7c3d1",
+          "line": "1797cc0152bc59b9723626fbf171f71859b1a179474631776aca37e5cb48d6c9",
+          "pixels": "bcb8f94ba24f188e7de4664033e83cf3bb5734bdc3eb68e0f775478d0d8e6603",
+          "seed": 33,
+          "valid": true
+        },
+        {
+          "latent": "aa3fcf6d7610dd62497b4d6cb08437a04997465b4d9f4691e15d12147d1d7986",
+          "line": "2c3def126c037d0c1c18933a60ee9092e2f040623ba574c263faf15ef84ca0cf",
+          "pixels": "cf58644beb0abfaa11bfb9ac17ee1f564dbaacb9d584d9280e4c1d0ba0b497a3",
+          "seed": 258,
+          "valid": true
+        },
+        {
+          "latent": "a4800c3c2818068decde160d0521e51a5a8dceeca27234a45773c98f0db53275",
+          "line": "5fa67ab7384e6a139d3fdfda5c7133d4aa25cdcec45c2b7a2a18d62154e00962",
+          "pixels": "b9c627b6981eb5d098e1c3543391fc3ed74a8d5ac4f4dd255c6e8553b0158356",
+          "seed": 131,
+          "valid": true
+        },
+        {
+          "latent": "ae34cc7c5de45e29efa79a0655b532aeec2eff033ef31e118f62744692094a64",
+          "line": "fbfa8f49e9e5179a4e24f438f42f1577894c59edb45e4e8785d7c270b8bca725",
+          "pixels": "6c0cd5fae1b9d314cfc5cee417dcfd243b02c06218df1574221720edb7905b51",
+          "seed": 2052,
+          "valid": true
+        },
+        {
+          "latent": "6d26e6a58d503f22cae0e39d123dfaf704e651874e2481c8891f9a560118b72b",
+          "line": "6d8b580bdee84efc473125e694d4d5f43e824294950c11c26b946965eafb25da",
+          "pixels": "7cbc3d33239ab2af4725085360b6ab5b1c6bfb5ef5df1017be25a171bb921dd8",
+          "seed": 517,
+          "valid": true
+        },
+        {
+          "latent": "cb2ce8006d30b23b37dd8210fdbf5a5f37e6067625b3cb9f6f36064030f2c245",
+          "line": "63d0b8825e8a42f12449f55469225f30416c1f9a0c4fbdb291516c00420d6b70",
+          "pixels": "ac31f93dde559cd1407569dae90242f2c36ebeeda3dd5f15ceaa1e358ac0cf2c",
+          "seed": 742,
+          "valid": true
+        },
+        {
+          "latent": "4b3e273f0241bd3519b5888591af5986ce7021641d09fb9da0822dfa8bb0b8d0",
+          "line": "e677d17fd37a65c9b1af7d65f2d2bc7eae997d794417cc9dd65e8941359e73c9",
+          "pixels": "1350e9d0279bc2ee1318d5e6fcaede7c055cb3b7cbf5b96e2eacf8a1e5cf33bc",
+          "seed": 999,
+          "valid": true
+        },
+        {
+          "latent": "7f9cd366a48e29835c3c142716e7f66792f130ea665fc081320a94334200aadb",
+          "line": "9c0b4afaaf2db24844cc93ccaaa15248ad059beb575fea56664d08590483d4c0",
+          "pixels": "b5e13fc6bcb9201946f1b920a8065888ba92b8859454f142a8d660d07087b45c",
+          "seed": 3400,
+          "valid": true
+        },
+        {
+          "latent": "6210afd4594c5f4ef978e5f7e0bdd0845c5facb6f6efc0f7f2df6ddaf52736c0",
+          "line": "b49c5fc2b862ec32952a772eb0f08eee90b9ce08a32995a83c49dfaa9ed348cc",
+          "pixels": "770cb897e8fc48fd08f31b70c025a5e20d88d6212dcb6b6e88c6d629278a5fb6",
+          "seed": 9897,
+          "valid": true
+        }
+      ],
+      "valid": 10
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "overland",
+      "id": "overland-08",
+      "prompt": "a green frog on a motorcycle through the mountains in daylight",
+      "route": null,
+      "runs": [
+        {
+          "line": "585d029eaa78a156cbf78a7b7c3617daf8d4100b1109c9cb828e0d563e626986",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "f38fe1b7dbfd966af6571a0cf93454e8808b7e2b556d6c229c2b482f3cb4cd46",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "0610916c4639829b82c8b9b298b0b01b9d19b48a0a9f286eb62e9b1cba4e19c7",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "30d897debef21a85a3116d7f9ca914ba8919447cbf56b253760760b0118989d2",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "043b50f5eae29012dfc96d16e846437218b97d54b5f38ec5cb0f48b917a8c301",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "82de09bab2f8b9a84f88acb0d2ffdc4ffcfd59942ccb31fbe24247a21cc291af",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "b1ca690698e57d916e793a8b9a52370af58e3e350cb74f052ca3e2bb8f890dd7",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "5f9e2b6a4b02d4873cf66786d0cd208d189440466a1fb961351ed2177ed7d422",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "8027a765490b78bb582ec13665922efa435c01f07cf6467f40fd9e5164271484",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "7dac7e8d12d1c1b197d42745a9ce40261b544269b922bbe5a5d494b7cf3b2c95",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "landscape",
+      "id": "landscape-01",
+      "prompt": "flying by the cherry pond at sunset",
+      "route": null,
+      "runs": [
+        {
+          "line": "4207c6f1abbc0c75354c432b1467486a5525bf7f6e7dca6fc50074d09236783c",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "5c577e45ac2d6e73af5de042d5347f6601045e381568c071c6367ddce19ac1bd",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "ebaff227e91057e523cadb65054814e46df385e6f10b96a84e86ffe2812b1ec7",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "42c5b0f683d070157f2feaa599d0fd7bdd3c35e1f5a75b3cbc54c921bbf0705c",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "cde9a50c735ca5ef7fe063ebdd7c1d24b096bfc0325ba027782fbdc399e0f8bc",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "d801d21e9e43d7265e853bb114c75ee36c4ab9c1c022f538eba7cd91de18a6fe",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "ce94b35b1fd9268449493bdb4444c70c1456c625338360ac49f5fedf5a269707",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "294611388f7364316f63f7ccb812558af269ee18c5bc587371b1ee62ba9c0ecd",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "f6705874ec8534594e92e58607836867e5c004c289cc3aefa280932adce8f436",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "b124fa38f385a9144ab546233c176a36ab9bec4bf13c94644aaae749652d8d58",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "landscape",
+      "id": "landscape-02",
+      "prompt": "fishing by the harbor at sunset",
+      "route": null,
+      "runs": [
+        {
+          "line": "b0fa4c5981e2dd786b6c9fd65954b00a61b9f9ea47d1da103d65208b9517d4ea",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "91733e68dcfe3714a1b3890b1ec6f5a98c719d258808eb93ada27d70f12023b2",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "a52e68a927a1705869a3db44a3999cc27ffcb1237254426356782890fc58b854",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "9cf8952c0b1fcdfdcf68293757653f518fba1a35e17ff98151ccad7490a848aa",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "8d7fa89833a076a1a490f771504ee22c1669d4f35c59fdbd1dbe69371c992344",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "2e0f3b7dcadb163606bccd677d27a6d36b82e591c216a9efec179c8365d64554",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "2877f9f90285499ac85b46323248e9ce86c4c72fa94c6ee7125aa40c223fc8ae",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "49462875bc2d857710c0d914ebaf8dd96b65af98523cb31909e680ea090c737e",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "faf615023dc5d848d0f5f721312e0791275f3ee68c32f0ba45a545077ac1c732",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "1eab81980d36790422780c79371e121e75f06c6a13eb2729eb2e854accfdbcbf",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "landscape",
+      "id": "landscape-03",
+      "prompt": "flying by the pine lake in moonlight",
+      "route": null,
+      "runs": [
+        {
+          "line": "8db61bccd407e5a6602640d79547d87df08d4e48512b5307293c26b674366a27",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "79d6a3ef0269adc23ee8f6feed5b3d1e51d08c4ccf57532d94daf2f96fe6e02f",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "b26b4ac64242a1459ece6e584716034986b57dd5567b702f0f546a62c6754189",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "41c857fb574de1c827cb19abbd3a62828b2800767bd8ae5a7d2f63ec6dcabe60",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "b5f97f115e17d4d038e3fc999a3de2de315572c7ea5c4b44cb7eae8e58b4bdaf",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "b57c61d4167998c583e0eef23bc66d719a2e6501efaf446c7c1d99bd6452fa2f",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "35c25da7ed9b79335b81625b489fc62343c54ae1c0b54b08136b627a9d65a299",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "1f2fe4120d89f396ac510ce86172e632254f83ee4fe42dd63d5a4a16e820d669",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "6e6feac8b7d51c058203262e0ead801fb07ad2b679d36bcf7ee6046edf2256f0",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "3103282e1adf26f3767316707588fc92400f35240604e45b95237743f7f61703",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "landscape",
+      "id": "landscape-04",
+      "prompt": "driving by the canal at dawn",
+      "route": null,
+      "runs": [
+        {
+          "line": "35f7af03d017e53cc22af877a1b9cc4f3b8c411093be2a2e39e1d66547c5a852",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "1991a82a92a8fe7fa96fa6e458abb89d1e49865c37bac38115df6e5033e4ebf6",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "9ac40d1ebdeca40ebf2f427f7dc4c16a82a1caae3a5878d831aba3ca812fdedc",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "5a25f48a2146f67be300ce5b31428a87a841d4f1ce3a3543f456777629513f33",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "40826e35399e286def722ad83ffc3cd22dd01fef24b8e25138fab539a0c9f2b8",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "f57a93f93a94a15b68e4e2a1833933f9a6540e0b5ed877b505dbc06fad5fe080",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "238f145620cea9c12573f6b84161dea59d30c4d07e20602e593f26505d0e4a36",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "e0c4ab732d8082b102f05ad52d2c9e29c2586063e8f82612bdb92ea4d82b3b78",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "1c6fc471a3685e6f8e89bc6f641894eeba082e537d812a6920b8f6d5ce299884",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "58f70be43fb6548a23791518ac3c044e67ae5cf59073dc75f512e1d20e560423",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "landscape",
+      "id": "landscape-05",
+      "prompt": "a mountain lake at sunrise",
+      "route": null,
+      "runs": [
+        {
+          "line": "4deeee552e87e36aa5b32bcc01b46e29abca2db68bf824dd7f47f642e2badc0a",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "25b3d86818b6806f5d3b74df91024bf07c71a44e042747399ed9de93a3d3e542",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "fa484a7d5cd59cb7695fd83fef19c7b25ea567ba14855dd7339369239edac353",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "d9b7b26f42c1650a62e9aaebb80f12588bfd88e52ef3ea728ef095e9411815b4",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "de8d7f7fb651190d5a6484001e604a561289a81e50abeaf5eb2b0a3112c29974",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "cac576a2c42b9cb093ff7e6c4ac03428188fc3c4ccfd292ebb42b193d11a7e2a",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "1b1d91300466023688ea328b20df2f874ea6248ca80818889deaff61c8e4d52e",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "3f18a97fa4e3f15d1a6e33fb55d46f5f5de94a7ff208db2b3e5792be97d92b0e",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "cdbfdbd784bec743da4479c7e891d727f0f777c8dd42cc97258e6cac72aec953",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "881c9e430fbcb9bdedcd7000d10050b79df22629ce0a0a3ddd0373967e5a96fe",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "landscape",
+      "id": "landscape-06",
+      "prompt": "a quiet city canal at dusk",
+      "route": null,
+      "runs": [
+        {
+          "line": "3d668d6f06acb251ed4a9a2aca1d9e5d84226efe48bdf1a778faa2b2f892583d",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "a0ef14df8df5f4873a8a4e03aae7781ac3ddf47ca52caa572f7c8a2b1ca8c183",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "d680e9ead8039b483a8b276cd01fe3ab708ea15574335444b9a9d9777bcf6848",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "069bda03aa5ea5c1762a37c960d3b86b2835467e21027215a673fab40463cc6e",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "468b805a35a067af4e1dd9ae1c54c475a82b297b08bbbc8fb0a4d6cfe07e870d",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "9eef8c4480128b8e1b96c1f04b4b9c3ce8cf792c2e04a2e6f91d322c4e0f7159",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "66f4d3ca203f759c4eda487bba1fca67761847561d58d03e6030c109634e1c38",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "4036bc680748a7d18ae7525fcfed42c03b0a187f9a4203503e047a9d20fff718",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "a84574ab2aa9966118abec25f784c8cebcd77e8da62fce9cc2aa9f15fb7195a6",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "9c60f7454f1cecf6c28fa2f97da593ebc23996d0b99023fb63d7983e09740816",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "landscape",
+      "id": "landscape-07",
+      "prompt": "cherry blossoms reflected in the water",
+      "route": null,
+      "runs": [
+        {
+          "line": "06d89ca703eb75ffc64ad3ded954794fe6e172efa96868afdc2b8f1515df4699",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "1192e1fbaa36af9a8c0387bf626402b1a86a3644a9bf93388eea7b072fe52a7e",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "7fc4a49a411ca613aaed2ef4668da34fe22c2e3d35401e9dc7c0e6ce3b642147",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "c82ebac3e3708b4304648a943ec385a924254fc4dfbf579a0da20ea4209538e1",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "753ec3d509bbd07d4db5414b512c52c16b511d5e6f7d021025d917ba16c7d08b",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "5f8fd09176e16fa0f29e898348b9ed29885f4b9a36afe47d74cd5d988ad567ea",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "e2629a475717defabf18068ecc69c466a719703bc1163f24ad202e8b39137901",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "e94eebf944699b29b805b09e40814c54e8175890e58525a97c067d265ae4802b",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "b355a6865745576b67d8b6dbc7965e08ddcdf5f9962ed3732984ddec4d11e84e",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "474d4b628196bac9718b2230c2112f0b390167f4b35bb0a906a2c81495231a07",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "landscape",
+      "id": "landscape-08",
+      "prompt": "a rainy harbor at night",
+      "route": null,
+      "runs": [
+        {
+          "line": "11f943c326448113dddc0402e9f9d59d0f6ea2b5c79e8131a00cd345b49fb6f0",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "768715b1c5488ce027197eeef7dfe26fb93b6d9b54589b3fbeead4dedbe5a801",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "44a0e64a464454b3579670925ba2b95eb38be9e02ef63024c4f61679e84f1e4a",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "a3a5c92ee7531fcdaa3a7e2d80ec329b99c8bceb36e9b1b203b328cf33579ce5",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "a2cb90d48a88c6582aff7731d81ad61b3e36140774529797a4a4d3ce4ce116cc",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "0654b1704087108b04959913fd5bf46edae8595d2b5fcba95bf920fb83f56be1",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "18608071c674897169bac1665d8105ec8c00644f0a14f78c520877aa03f19cc4",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "0fc43a6a92167cd79a87834b4fb6f7358fb6f0a463de1ecee262264ac8bef959",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "5d314cb0aab772c0b79e35d4d769e48477000fb934a709fc76210f09bd05cd5f",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "1c2ff88176f168d7567ef5682a0833ed9e5fb6e6914959977f7ff953b0b9d1ff",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "challenge",
+      "id": "challenge-01",
+      "prompt": "a blue toad riding a motorcycle through tokyo",
+      "route": null,
+      "runs": [
+        {
+          "line": "5dab7e00c368d5d5fcce1c5cc10a71938e5a8422eaf6cb76ed86fcd50b6decb7",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "6dfef84e2b62060087412fac7a88bf25e127e3ee68d5cfcc3536581356f0af41",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "bb76e711068fd0af31488afc9de16f1d4a26c9ff303cd6b78cdbcbfce89cc714",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "c2c07aa8bd6dc6c4ea665c3f4b0cc2cc57be3cbc2296ec103f21977ba653a3c2",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "a1546deb56bc909464c1051bc0599941bfb0ef1d19d146b46835a7bed1ad872d",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "270dbdd951d4732433458ab70df8861415d72fdf9fbba21de6eb699297f33243",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "faaa9c1d996d7b8aadf363a2918cce5d617b9574f2730a62e70cc656b6e2fa3e",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "58fbc078b958332bcc512f906f7ad37b7bb50a394b27a27220b71cca5c8381e8",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "788dcdafd320279d17a08257a8b35308f0ecae7f80f190a24602356af50602b6",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "bb179b8bfc1f31f6911b217ea716f33ae9eaca8f0c7846b28014fd1b1039c00e",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "challenge",
+      "id": "challenge-02",
+      "prompt": "a floating medieval castle",
+      "route": null,
+      "runs": [
+        {
+          "line": "e85b1613af472c2e2c075f2c91853e570c754ecd2dc92dbeac0b86b1d2da3f02",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "1ddaea0a86b729d0107a4aa9cdbd00c3a6d2c20327bc396523dcc78634f4aa6b",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "69b3bc5d40b275cdf42c4969d5115c9731cd311045a76f3678b11464385667e3",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "ee8fc35d6055e2fbb60a070b90dff6ea27a5ff550abcee449b16edb2dc991c85",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "09bb5b220c5a9ed8eb215c1c75bec1b14244b4a1a20bde60fcb8b978d2559bdb",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "2c6e609479f08dc49513904e8c8593df445622bee40142736d732bd1dbccd152",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "8f4209664e53d2e89b832c40be054b9884c48df351feb0e104f0e3f6ffd675b5",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "3a1bbff83830272e082d9a06cff9d077fda44b0bbedefc22a750d5534a194cff",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "0586a86b4c9e545009cafe5f47eb3f895927c8671c8d692295c85b30226472df",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "d5636af245fd48a696ce0a661cb7feb14dbdfdfb0bbdb1427d31759fee5c54a9",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "challenge",
+      "id": "challenge-03",
+      "prompt": "a red panda eating noodles",
+      "route": null,
+      "runs": [
+        {
+          "line": "574c5017964de40df1e7be2f2b5bf8a8e5a35373eb0c611a25ef3425dad5e61b",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "0a4e16bdcdebb16b2e22b8b75c2d5673a6342cde8fcbd97388bc266ea90f231a",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "6699ce6401247bddfaafc4d1e7872abf6562303505ffc4e68a2a81d597649287",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "9d53b686092e262bdae61bd6ef039613c53977505ff7319e58a60151269e94da",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "78b43641c15e9ebdf4664f387a0a3e521df7e879fd069d416a12f42ababfd40a",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "e46eb349ea46e5e82d93f8f46c7a05a2c5140edb730c56727b615a6beac8c7e3",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "21337d5cc788e0830f75178f6439e16aad71f57e8d43682af8c51d75cac0134d",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "6b2f3c0b4d8dcea555a8d31cdb4768d907e16b3f3aeecba0fb82c5b2dfe57aec",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "2ee74465ad879b592f122214df3ebc86f4529fecf2f7f3728992aca9986d28d0",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "f7429f6e107fa605eeec1c8425d7c9700024673b41ca952750ca1617aeb0cc11",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "challenge",
+      "id": "challenge-04",
+      "prompt": "a spaceship approaching a planet",
+      "route": null,
+      "runs": [
+        {
+          "line": "30a259e3949af1998210db6a39a87fe6890eed33099982c353e27c0a09be6433",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "64f45709132e0fb5e16b4d25a8125ef7eb8c48e902fca722991a821b0d4961ed",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "9d8328be9b91a4ab75cc17a05cace51480aea8d67984fa9ad3bf1320878081a3",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "be2ae2e4301d59297b0878efdf973e5f2de48080e72fc1d537522881f3700f6a",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "d73cf05622890bc7f96616d2258d9ba44e652e55129137b078e4a47712c99cad",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "39d6a5cdc746bdabf74e0b6227eb49069eaaa6c4595c1adea10a6f52d34b8c48",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "bfcf1591209af266bbd4d599ac8639e6c0ff215fc599d78797c8cb548c262cdf",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "4d15ff3e2ed7656f73f3628c0ec57eb3fbd77ed18ed87bd4bcf901a9284bb1b3",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "010b15a6f7eee66a00335090295b100f26aa0088252ca36299c5371298ae740f",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "f6cb6739a604e73f30b4a132bd521ae62cead45b90d48ddb9c70a1465e5aa86d",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "challenge",
+      "id": "challenge-05",
+      "prompt": "an autumn village",
+      "route": null,
+      "runs": [
+        {
+          "line": "f292838e34e3567263801c15a28745c930efe6702b945775ca0f94d8d46d8a83",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "a85ab2ef92b48f1fb264353ce123675a086cd9bca487662d7008ab8900683313",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "7d3a5d25bf844ae237d7efe596891c3e1cfd463267d29b566559103735c6d07e",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "3ba0b8c489162c0159ec622820866f6b1be801c3696167d5abaf4cd75ba5e55b",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "64634148a88e5ac50dff5cfa850814e0691e7ef5275f4da1911679f7b2d7cf7e",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "72e1bb03ba27621e46cffe52a2b983bbccbecbb81ba5173a2c8eb14707b4a9ba",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "c5bfb91363622199d0eaa1145e697c6d35eda9167b7943c445035f6f1db2532f",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "7e0cee7335adede41fd2de0eecd09da77915d97baca7703508b58611b54c8678",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "f7bbc788e4413dd50856d337586da02dd8ae08532c8e9ced646b2c5723ba1e3e",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "e8952680a8a5f3db05afb407e4f49e15670636bf46550cc0f00176282c9d20cd",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "challenge",
+      "id": "challenge-06",
+      "prompt": "a robot painting a wizard",
+      "route": null,
+      "runs": [
+        {
+          "line": "18d6d5dba666ee9b359040826f482de38f92fb42ce95b17913cbf54f7c0a28cd",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "b8e82ac1ce2341c3822e53190be1a9f28f6f93c16ba0000f2d4ade8a85d17489",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "3b0eda87ea1800dbb4a2ca30bf5a4c5f6c5325e4b93169fd1baab4b0240230e7",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "0ed9fbd71b29c22fbba170ee6915c9cda490df76ce03b506f66119ab7cbb4087",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "5eaae6e8ccfcf27127c91b35502d7c7e82a2e13a6bfb2427634840ea59206c3c",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "ca4fe2b7aaafe398f952ff63e75282bf1dec6f5d20230b43766e535411f43ad6",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "51beacbf46a437269e357499c99ae42305166b8cbe1800a3f81547724bc4ffd5",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "e96f36d75d1503e98a33b00660d723667c469a9c8ddefe7825407bedb5359b24",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "4f9248248a291ed5c6276c5346a11712e2b2f5ea54cde299630bbc1a8cd510d0",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "313c9d6f0d473fa9a03e5027474d779676cfbc651070c733bc22ff4668bc429f",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "challenge",
+      "id": "challenge-07",
+      "prompt": "a purple whale in space",
+      "route": null,
+      "runs": [
+        {
+          "line": "140e8936347e44116bcebc70950fd4a1be6a7aec9d260097a3c1721c28f91672",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "d9773e737bdd59265bf7ed795fa240b37bb734689fd1458b2c76958af6738883",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "f63b6a6d5a37a9d8b4ba835744aa81a9c0682aa4ef7fd4b74c4b810604c29eb5",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "19777038cbf0108e7e463756ca85581e7ff8e5e643b6685892ac3437cb7a5a9b",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "2867d59dae2ee4cca6620ccde7b91a8208cd0dda163ef2a930ec0a43e9aa7afd",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "27e258a1360a055e192954679a1f38e807ef093a772b25fc18603b201468c3f0",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "dd6c71e68c5bd560e7e87ec99870325cf644516b585bbe16b2012ec2c0feb8e3",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "3e526113041b0cb3dc1d0d51c946365b660ef72c9b25f169c3873288938ed534",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "9da415f18efad9bad972b6f66993fcb9aa4c1cec0c2d2ac92d955cb68c2802a8",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "24fffeb568dd5274c06589474648b0bf27a7cbcc089fa0f68b763dd13e39d1d9",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "challenge",
+      "id": "challenge-08",
+      "prompt": "a house inside a mushroom",
+      "route": null,
+      "runs": [
+        {
+          "line": "69ab4ed3f081f5c1a6028df0ce85bbc27252dda4b2043a523407bfd06fba27e3",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "c9832348584e4e57eb0e7524d22dd5b750460637ce458d0b3b3ea74a92a38bf7",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "877887d71499187672f4795b7e7dee88d5f0ab478ee6b7c0eef0e704d1e29c96",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "384143341884e567bc9e3ffc678c6a8e81f8ece4229835eb7c7124bd6e8e58c7",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "4e4caaa624ed55bb2ebe2e96511102cbff54c10215b0fcd8d13d8a45bdfec05a",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "c1fd45e4d20cf960a893cba7be055273717a907153604f75b53778febee3d0b5",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "8fad260c860cd955762d3fa8c0b4e8a903dd82948ff843b5659c88ab5c4dd7e5",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "88b1f50ef9d9cc1d3228c0cb6455f5cd40f00aaf49df39af746de05f1beab38e",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "f0e7f0230ed418f4b71d95d993339e507c2f7319888a3d2f7ad4c5616c7aa8af",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "28d0227ab5cfe0b5017a3720edbfd34f1c1cc6b69535fa23c312ea816a4c3d7c",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "interaction",
+      "id": "interaction-01",
+      "prompt": "a wizard holding a glowing crystal",
+      "route": null,
+      "runs": [
+        {
+          "line": "79401cbe05874673efa3e4175a20bed51dc1237cad3b2f98c15c4078b34b72bd",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "0f9106f3a92ff1823080d46487968103cc3ab59f939bab25f240fb4352faa99f",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "5b9a7e4b7cd8bd3f76f5fa062c51878f21a60a36eaf9f1e813623ae343e5d2c8",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "1c48469aec55edb001a6635609f51a3482d6ce3cd170eedf967240fcff3d08a3",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "2c3a5defc4677b477c4dbcf373c5683f8eb30d2f66d2bce757cfa4cb56c9c180",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "c434382c180a4b846b3ea5ec1ba951a00283997c4811aa57c16d1f5a45346d58",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "d2990374f198714dcd830d1a654d61792e64c118d5dcf78a8d19dcab2fd4aee4",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "4aa86aa37b579d2fda29136e9bbe868543cfb336e39c81af542bba4d0aea3c32",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "7577e1361c800e16d261b1549ae6f0a5185674b19b01cd17ca87b28f766a6ae6",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "10ac042b04f3243c0e8dd1c4b9ad829bf06f07c277297e31242960457dd1e043",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "interaction",
+      "id": "interaction-02",
+      "prompt": "a robot pouring coffee into a cup",
+      "route": null,
+      "runs": [
+        {
+          "line": "70922d325130bb292f6892e6aff92c33d354c3f31b45b628f55ffd6d37467302",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "781cc84f045293caa3d18fa0fa343cb00a9fb40ba7ea2289afb5db840ed20f68",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "6df3884e67f62706186a579f0505ef8470972f149f6467fad0617a4b85e80d61",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "697ae5efe4b7f6be97437400558c8dbbda7f44b7027380123d8d028ea97607b1",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "4bac9ba65f34b1883f89dc3da7fbf0d621f36e0762193715560dce483bb73856",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "d43d162f63e07c48203e9fce8dbcdf8195ec64de10f821674e9fd68d133b0c69",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "7aac6641809735586cde55072ddaae3017d5e544e0c2d2728b1e5b1512051e82",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "c3ab14081729bbfed5c5ebcbc9ef9d2f28d9f2bb5c28ab6fb57f3d51453903a1",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "a38459eab8343791b40d22fa82edc9cb991f8feea7d1fd2de6c746bc95dd0788",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "df1427dca71c85357c27b6f612e292b9766dd155c3a94fd06cdcf3f92830061b",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "interaction",
+      "id": "interaction-03",
+      "prompt": "a dog behind a window",
+      "route": null,
+      "runs": [
+        {
+          "line": "4cade7de9ef7b1d9200c1ebc3c2cc198f01526c4a781995027d2483fdbe83800",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "e16ede8b83050a2aa031870a233e31f1fcedb19f6b27c5e79b7c53a3ae8b367b",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "a2c763314656dfb8907a26e953a9559fd4e62dc1655d03965920a60986f8eae2",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "65f5cb38e03c5cc201fb5bf27290e89e015f3b5fd6a068e354af4520c0681053",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "663771ba0a575e0a9764f43aff87258c9b650b30436801d64de523f4295e1805",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "8629da3ee3ac4dfee4772586dfe46516d455019bdad7d3291c92ed2e88009927",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "eff4142413c28c9dff5436e7fbb452c530403848a70cc0999c55c01259da2061",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "adf6052f435aee9ae1579003afef45c879ca491919e2c4da674e7f448d08336a",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "2136bbaeb8ecd27ad6d98d8bba66672b343091e4a2ee8378d9eaddd67a2958d9",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "df42a29c82f53678aa80bb67b706158f7ad18af7a3104d8d1d49abfecb60bf74",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "interaction",
+      "id": "interaction-04",
+      "prompt": "two frogs hugging",
+      "route": null,
+      "runs": [
+        {
+          "line": "3d94710ace45031917c58e5b142cbdbb49d6809d8edfef75fa1aa277f85574bb",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "c71fc4bd65a60784c308de4caa6e0ebb0bb8e45493fc8f7f352131a3f8def48a",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "f0bb14701a6a2b154ed802b75b110f763e6e093bf0cef9a342cd8aaaff4ab88a",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "05a0747451789833d4603066cf1458fa5b1f0917d88583a656990c28c8ca48d6",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "bf9d5b3e5f5cc372121ac22727c4f4fb929dde98a814d549dc94ab20765b0253",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "e652ef0ee2f5f04cf9d85af85f054b71aae8800119b34bb34dc5b16438d4229d",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "4f4c222cb25ae28654500ce1c1b3c520b49239f42ab612ab0df13fad7b13f8ca",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "c2bd1052c96b4fbd4180645a0d36a5617112cd8c95dfa621c39b57e6c96d1245",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "7e84054b883ab5d6fc5ddb23472b77190d8cd2b9c63884e45e676dddb125a6f1",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "6f3c50449b93f5d215dc6f2c03ae941da9d6c4deac799a8a85fd6b1c14074a42",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "interaction",
+      "id": "interaction-05",
+      "prompt": "a rabbit looking at its reflection",
+      "route": null,
+      "runs": [
+        {
+          "line": "59144e9bd14468e9dd76fee3f7f48de64cb56f73ab0fc6bdc382ff4f110a362c",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "2f03c72943de3d63a77568fb8d5c92aab61b54645b39c367c07e42cb92f90770",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "e22dc2517e0f20cc1f793f61bbfe9c5aa8a724ec9d769f7c05be263088dc238c",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "61e093d2ddf936ad1cc4194e838ab6559b4b4e1a0c6ba1562fe0be585d125838",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "23d0bac2d31794bcfb9ae4c098e00181e07fd00747815a9062e71945e4915e4a",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "962d5b13bc14e1fff1dbc9d1164d0b75f8a5daf62ff4883d1211320ec88106af",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "8d7371cbb14a9e047bb8bf990f24a8b5b81a2333ff90abb00b2ff903f3ae3510",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "5e3ebae32b791aab89a854fcc6a101b2e66f3ee4398b66eb841e6d55db1f5799",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "ae4b0a336e143a7472cb291819d6e11d9096edc8f092848ca557dd725147bd5a",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "65454852617bd6d508fe1981b6ce6ca37364274cc6df07bf51980f60eb9d24bd",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "interaction",
+      "id": "interaction-06",
+      "prompt": "a bird dreaming of a toad driving a car",
+      "route": null,
+      "runs": [
+        {
+          "line": "84c9e1fb5d7526d19eb7a063a692787313995f3ce9d548f88dd9b97fc65fdaa4",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "f8dfd764f1fdd75ec45464eed8058974d36ec27fa657af774f19bef6886a331d",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "bab914cb23ad50e2b65071df43e0f701227b720db8ba86afcb8584558cf8c800",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "478420a5231c15a75c12c531e542457bd4c2a58e60d26aec3151de8b56363130",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "d297970e9a5e0a4c91581ec9ecdbeb19287acda26fac4201d99c3f9d2bad01ed",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "0c11e20ce0dbd33bed5b8adf424a30a8126614fcfdaa7ca65770efedd627e9a8",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "aeaca95bd738daac9e078dcebb74c2297771e5399f2a8193b3111eea68ea6167",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "b05e018ddf07255349f9e2b4e69701677ef72705e5b9197815267ada523bee44",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "bc47d320b5339dee0a29cde0615c6056ff5cca64b0fe2516243ec29183211b36",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "3e3eaa7b614b7e170c193787d07e45bca619c54956d7b464b3ad78fcd3f30326",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "interaction",
+      "id": "interaction-07",
+      "prompt": "a fox touching the handlebars of a bicycle",
+      "route": null,
+      "runs": [
+        {
+          "line": "7e1370be042101b3187b1fc1296e50747990ced3c14c909d84f117ab3312155d",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "1fc1756c62cfa6edd71e08bdf7d116949d6c947a4eb9285cb7e0711eda009de7",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "af5487636c4492d8f1660c21a3457778032002cff15072a6b00f3395f650c82f",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "4a75b9f6a8d8216c2a115d23234d73a7f1cda2bb19e401d2299866af146e5a25",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "227c1f6c5a186d053c0b181d576153895cb6b3466178409847d18fe89540e29b",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "7f81cd33b1eed12d1bb4c0ca379c59cd5087942f1b8fdf24b600be6f8f75c60a",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "dda4fa7f81eaadd2ec46ce75decccc99635eef35e64ceddb1efa7c065035f84c",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "a6ab34a4b4a2e1c65798cb74d776b3abd784763b2405cffaf62ab012182720a6",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "a147a224dc9c3d67ed90171caaa55a46575d08e9f877b06ed982ca934e74958f",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "6d98979ff5ec23673dc3b87ed9f8bec2d60025b786790b26e4e34e278a0060c2",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "interaction",
+      "id": "interaction-08",
+      "prompt": "a cow leaping over the moon",
+      "route": null,
+      "runs": [
+        {
+          "line": "97849b753bfa46d410e9e1e6958a77845a3572fca415c2ab294c44fcf2d5661a",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "f68e90c05fca3e9458c227df740ec280e80a2748af990dde77d155b84e2da21d",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "932b3a041eb2bf7bc2abcf11382dc463541c3862e649e3b7a1794f66bb5e0f58",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "8f57afc54cfbb90c6abe4e72fdc23e4d3e7e5b0d747076db7ff240f5c16f9936",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "57ebeb3cb9e3477116c036a8aacfa50b65fcc4f868e26aa4d984ff1416e301c0",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "5f057a0691c41f80b0fc24407695c823596ff814fea168d00fdc9b33ac43cd4b",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "26a81fd8bb8e071d8893f2a6f62b6081704b67782a6a0f0b4a3afede0a8fceb6",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "84d62fd131f1674c33d7d76b0d4b64e4cb3f12131417075a541c499534ba0fe6",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "3133e6bce69588bd911a49a431d330cd5efa2377beb182c3b8a91e5108193b38",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "f88543bbf82a7da0a86e6b251960bc903825ab526e57ca5891c510013c99a459",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "transfer",
+      "id": "transfer-01",
+      "prompt": "a silver robot playing guitar under cherry blossoms at night",
+      "route": null,
+      "runs": [
+        {
+          "line": "3587c710aea5359d9b7c694135acd1177ca7b11de2706ecf853bfa7c4a5340e7",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "4dc00f102d0c31cc2339a32d4998560d3c3beba30a946507916ec9eee1836713",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "198b23d57829c66b1f8f073684ed61ba66536b2f2f6d1f7f990f31e034ff5fad",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "939c7425998f6d916676bb145c154729896bf00a2618b14237c64288ac368ce6",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "90400d61ecf7cae1c23f898418df26ed12c113e61c0ec2ad3565aab32bbe1ba3",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "120229b9497768ee890cbe4382d74fa263bd8e35732a43d2629d06153074be59",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "d38ec2e19e04c4f6947a78b6ec0eca16b83bac826c33a5bb37c9d8548c8690a2",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "9fb0493598a73325b013228207804c5cb32ee0ce562eba084d1d81fe5505f620",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "2457c6c8e9b9d7b6ff3a476cdfd985089c3bc28cd465998de20f86308ca9a129",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "8519a19e819d0d3bc4348271a81b7b8bb070e1a03b64b5b9e3f4fa5acef4252a",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "transfer",
+      "id": "transfer-02",
+      "prompt": "a green toad reading a book in the mountains at sunset",
+      "route": null,
+      "runs": [
+        {
+          "line": "c35f95442f06dc6e2fc1bfc9777558ebe91ba31aaf259e3d9ea3493240dc87f4",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "b654d0adea8382ecfd75f57f29774e58316762e287fbe593c12eaac5d6ba7e19",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "26176f4f91bb42c44da990a223e77830200391a1c7043121f7185e073ad1b6a3",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "714758cca3ec007b149c7891929d50009b51ead267a517a5abe312226d0ec4fa",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "17caaa440a4a6eccbc38a616b9a28894cf02a99a06fc4f274f56ad4c0d6e04ed",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "ef83e2b40bb2d19c865ce3876833370f98456f12fea2f08c1a44920e23d61a23",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "813c4d2840a993c7c79013f470a48f567002cfa709e3057cfe36049c20d651c5",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "59ad54403e2729efaf64cf56a9534825b3cfb4af95bf12e1836a9d1b715def1f",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "06674b6b923be554cc75fd8366040a971cc193bd92f13ca6a51ad8614a724ebf",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "ed512f856cb12621eb44241657d1dc47b304e3a6fbcd343d3b5440a8d0046fa8",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 10,
+      "expect": "positive",
+      "family": "transfer",
+      "id": "transfer-03",
+      "prompt": "a blue fox fishing by the canal at dawn",
+      "route": {
+        "action": "fishing",
+        "actor": "fox",
+        "color": "blue",
+        "light": "dawn",
+        "setting": "canal"
+      },
+      "runs": [
+        {
+          "latent": "d06cca8121c10185a1b6111baf13e58fc5a3fb749a8c14cccc711a6c7c55bf72",
+          "line": "df5449b85ca8ce0751cdee034ba5003182150347d8e1dd4afa6666b05b6a2e70",
+          "pixels": "2597afa0df8c7eec42f35fa49179efca0aeadd3594290833294f552b454a353d",
+          "seed": 0,
+          "valid": true
+        },
+        {
+          "latent": "26ea643b035d86d918428f01188695c1b5bc590cd847cc3b3708421a51e927ff",
+          "line": "7e71cdd11e90bdad2f31a0801e0473cf959355e8b19c6410e85c021818559d88",
+          "pixels": "29655bb72887435a8761dc76ba9ef8a72552f0b64d313e5f1920bdf1b9bd8285",
+          "seed": 33,
+          "valid": true
+        },
+        {
+          "latent": "0db5b9f6e124c205a365bb69cfa5c282dbaaa619788474d5fb5069e6dce0805a",
+          "line": "1b25a3d39d9ac73704d68ea471d49d1820a6d4dee5f31249c8627cd9e8813e54",
+          "pixels": "997e1fc2d2c1aa83a4342ce3bd387133b7ba8becc5832bca17d33646a27430aa",
+          "seed": 258,
+          "valid": true
+        },
+        {
+          "latent": "4f89f3208c7755e1786f60205868f8590d1dd26b5eea5b1dd1185300038c9659",
+          "line": "9e99db1e36e20b5ae1ec21bdbc052447a6060f3967eecf4b08cb237ef04fb869",
+          "pixels": "15b0f6423476bdd6aac7458fa508c03317ee871dbb8da8b7bed08dd0bcce8f23",
+          "seed": 131,
+          "valid": true
+        },
+        {
+          "latent": "d58a0578da05845a9e87cd58cd9aded27f31b19dac4d7219e6a3cb0b7b7b904b",
+          "line": "1f19bae2e0bbb02ae103e83723c760d83693f158af4cd46a4358d8f39402216f",
+          "pixels": "2d2438eef337f3a98106ddac4917cc8aa13fafcf7c1ef6aa1a6d3d582a49048e",
+          "seed": 2052,
+          "valid": true
+        },
+        {
+          "latent": "24e2a2de00d7f3c3dbcb6b474301a0ad156ed64e8d0e51182b1e36e2188a7d40",
+          "line": "3cc043468276e30e18ee3e248f5d4ff32a01091e64e1b81cfc6e018eedecd642",
+          "pixels": "fbbe38507e1fb808bb41256bc0978d8d7a0d009f3f854420216850e7ebd04f28",
+          "seed": 517,
+          "valid": true
+        },
+        {
+          "latent": "b4b0f464c8a7c55196247f00a23adba0e3e45e4fabd64d959f3fccbc9816a24b",
+          "line": "5ca2aefc657d8bb690347a5632d010084f6f6ff78c9e130eeeceee27f29bea61",
+          "pixels": "f1b9657fe4510be46a9c88fa5b3dd95c25158facd8eea67a4c33266c68c6467a",
+          "seed": 742,
+          "valid": true
+        },
+        {
+          "latent": "02409d87eb60630593c051186f8a9a7329ef7f00198d12d743268f4d85924663",
+          "line": "6e161375737ea2a4e26208e6c4ad6ddd8831bc56a96172c8ab9b132b9d0e36d1",
+          "pixels": "1e1ecef0c5f9251bb1120a5f8d0b08b33977d0f41add34ceb5d3188d269ea5a4",
+          "seed": 999,
+          "valid": true
+        },
+        {
+          "latent": "5a75042688d32c9e4c74a9d1e01e28b3b20496c22c3cac7d6f2d8d2a75a1b197",
+          "line": "0a07cfa0b875f62254fa6e4928ca1a1493c5e76f76d3ffba5851a0fb2f948b1e",
+          "pixels": "acafa393a61e91572ddbf65c1c37994fc9e3bc5111a71e845b7020053da41d0e",
+          "seed": 3400,
+          "valid": true
+        },
+        {
+          "latent": "00566a537ce569539819489a2a5df1b1c43b558e61191ab80a7d9093fbd53775",
+          "line": "f686b3fb7b29d1c51595067e6e71ac548197755025952111067abce1b611b178",
+          "pixels": "9a8c47a7dc8bfbce383d32cd002d768034b4758511288aac2491d1b1cb9f3c41",
+          "seed": 9897,
+          "valid": true
+        }
+      ],
+      "valid": 10
+    },
+    {
+      "byteDistinct": 10,
+      "expect": "positive",
+      "family": "transfer",
+      "id": "transfer-04",
+      "prompt": "a golden cat driving a convertible in the city at night",
+      "route": {
+        "action": "driving",
+        "actor": "cat",
+        "color": "golden",
+        "light": "moonlight",
+        "setting": "canal"
+      },
+      "runs": [
+        {
+          "latent": "c44db10079242e5d8cd85807eb407eb96f88a0837f056fb7a3a424a34435f1d7",
+          "line": "f86dd0b11fa6411e9b75a7971576f379667444aadf842ab8dde8bcc2a92917a3",
+          "pixels": "e98a035c3a8edc3a4bb8bc2a2ead62827ae914a4c648b403a7eebcc15ec87088",
+          "seed": 0,
+          "valid": true
+        },
+        {
+          "latent": "bb075bf1978dafb23c3085fcd8632231ce7df0a68640eb4077ccd01e7d5505ab",
+          "line": "15d9907842cf5cde342d40c00e5fd1f1ac9e50f272716c872f9d4300ac9aed31",
+          "pixels": "18450c0a05d2ce89ee19c6991f656cbfe41a8e98932353c68ed27a822d0265b9",
+          "seed": 33,
+          "valid": true
+        },
+        {
+          "latent": "a2f975ef71fe4b8f41b655432aa7bc38e2c51b0e62d79c6afa3b597da6e47f2a",
+          "line": "677a79a1c7f059563f91976130030615044d210bace3d775dd30c2fdba97ac33",
+          "pixels": "9566565bd3adfbdefc6d4fda0f5589d1408c49c4ecc1f1041bc9c342cbeee28d",
+          "seed": 258,
+          "valid": true
+        },
+        {
+          "latent": "7eb47becc2fab63557ca8b08090aee645b7615ae9a158569fb4357a82b7823cc",
+          "line": "acf6c88b2b32a0d5cae2c0c198b9402e31d9f0740d744caef278efef99cdeaba",
+          "pixels": "bbb1431c2ee510482e39b84e7a8620a07df46cf38d08c33f426ff92cf68b595a",
+          "seed": 131,
+          "valid": true
+        },
+        {
+          "latent": "fa41010f90db8005e2e26fdc3a34e937fec25523e87c29d95c4b3b2d85fa8de0",
+          "line": "981134b774235a42105f28a727443a1d860f43729851a3653dd1656b98315341",
+          "pixels": "4b53e2704073bacc9fcff2a41dff4d47e7d55e32b95d6a7567a6d6843703941b",
+          "seed": 2052,
+          "valid": true
+        },
+        {
+          "latent": "365ffefe603425ad2bb264daa49bd3daf20e76592558103e2afb09e93ec3d443",
+          "line": "f39b4c38a5fc44ad3507626467b40398828d3353e14de9d7b4eab0a57857e6b1",
+          "pixels": "0cc086f9f2f7fa422d52aee984bc6c55720ea460202b1c89c6f5883f1f386ca2",
+          "seed": 517,
+          "valid": true
+        },
+        {
+          "latent": "3b43883b7fdc736ccc69d702d88050fa73cb4d8bd7e9f19994d5482fc2281d0e",
+          "line": "1d243a0fc568b15fcfde62319025d2f6975bf67f026602bf650578dc75a0f9d1",
+          "pixels": "44270749a0d721906b2a17595129a41162ecc47f0b0af888e2c896d2f923d5fa",
+          "seed": 742,
+          "valid": true
+        },
+        {
+          "latent": "97e1fa6d4fd771ea4d468dab588b43fc7d4097088cde2e83fd0dc6301e865ee3",
+          "line": "fd76aef8f7039211a053b7f473bc3b8cac88f8533112b73ce4bdb7f644879f3a",
+          "pixels": "1029a5b5f28daced8cbf5ab241c89b5ba2a6fa0fea770e844b2cc9ac877c866b",
+          "seed": 999,
+          "valid": true
+        },
+        {
+          "latent": "a4c3cdd33729b53221b7ef79a2b909da946cfe7b4f91c561d3cf4ec82d1e77d9",
+          "line": "b3f00b939d0d7ead95c82432250737ea49b1c19a5cd5211c9cd7ecc80ed744c9",
+          "pixels": "f4dc4736ba95deafd29fdd071cd6d690b54ad2b7cedab89c30d9d014c147baa2",
+          "seed": 3400,
+          "valid": true
+        },
+        {
+          "latent": "59a02dd50d71efd52c56d627e8043225db51b503cadd873c9e2758407d18f922",
+          "line": "30958e06c24381e11faef7a5060581695319e5d3b07ef215b8a6aad1033b3ac9",
+          "pixels": "788f2289585d79886617c295a519ea09dfd2e8195e5ab3bfd09e273ad8b16334",
+          "seed": 9897,
+          "valid": true
+        }
+      ],
+      "valid": 10
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "transfer",
+      "id": "transfer-05",
+      "prompt": "a purple rabbit riding a motorbike through the mountains at sunset",
+      "route": null,
+      "runs": [
+        {
+          "line": "dde669048a90ef61da441ca14222351573c11cba59f845b7c52769f2085cf273",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "568ea7806dcfea68c77ed545a6574a7d04aa7934cc6e8d839e84c358755b7b78",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "3bd84af6094eb542683b3b45d699d82ba0656616cc56f16eed1c8de9f0f68e39",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "dde36e0d66cdf1a939e64c916ca197f5be16db56204832683cc3c60c17488797",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "285bcf4e1ba639e956e27e7b368d315dfcb0665b3e84b6da76f17740ef006b54",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "07f132f061b12f4541dec86c25c1a7c65c4fd8b73a7832abb845031282c2e8f6",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "7617f135cd325098ae1d30f85548763f845172662b897e50fe36c126039406d3",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "cc3b47514f330bf84fc6dd0a5daee78e603df4d7573fae2fa1edf0ef356ac951",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "7bb54d116bd967b4ca009b45ec1611e648a6bafb11329d1d4e9544596afb4cbd",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "439c1174d3926b5d3eedae244cf5e552ad2f1b035cdb9a1ef9ea514122e17c06",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "transfer",
+      "id": "transfer-06",
+      "prompt": "a red fox playing the piano by the sea cliffs in daylight",
+      "route": null,
+      "runs": [
+        {
+          "line": "7aafc8ee19af0c347a23d8d51293c50b0a0e0b214246c4baa2e80bd16d09957a",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "575ff69140cbf81f1f987b31f20df5023008628fd02268edac0bae95ef394890",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "26035a4183f6707bf98ec647187cc408f0aa993ee2080e3280fa21ef01d71a9d",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "ca038641a4273c3006bab8782a2c4624fa606a1d9ba2d9b9483a2e29f6c25255",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "86dcda804e602650c049cb1cffc5f0b82c9b220092e811398573150d9aa77f57",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "63edb1e806e70859b5928b415fcd2bc02eda5b07808fe4267ad706d521e34ff1",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "bc52ade1f9db20d6758ed4c3cba43e42eeb7c8d27f2c549a4cb5e744120796ad",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "a1aeb76940ad6d3baef1116525e84d422dbbf9101ccb2fa8c4388c1969adff06",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "5b8df89054c2c7078d9accc8a7593b46ab37fc7220a7c829ccabad3132c4ead6",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "a94d7d400a2fb0a50fd1a79b1f87ed55acef3918531df256c9dbab625d5dec7b",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "transfer",
+      "id": "transfer-07",
+      "prompt": "a silver robot riding a motorcycle beside a pine forest lake at dawn",
+      "route": null,
+      "runs": [
+        {
+          "line": "d745f0302cf17c324abb4f128329af2c56572f0b3b504617aec24e47333238cd",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "8ad85c5de580c4f27d55600130496d9a578ff38b4dcd74b9a17e7abb46614267",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "75684d0d120f245534462f13b871ae90fb59abcc40358fbf0b46e98484d7cc06",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "bd047b66aaa3ebd68a01cce405831896f4fee9bffd111b835f917ffa747a393c",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "237a99502f8b20d95e196883b0f742b9a2e830f91392f134b4a4b1ed5ecce27a",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "9b68e08ef1c5e98c5b65cd8f8971719d65b997d5613827aa6f26dcc0789e2d80",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "81e7835b691594b7accc751da9328120235f7fae4ae77bb6124fe352cb283a89",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "076bae08185b0e82a86cd52f914a0c2eae7e85473e6ac4b74fddc579c6e0540a",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "587481c3afebb0876281bae80c6e466f8d1193067985e4e6cde15f2dcacf851c",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "a4d4a7a1b385c4d678d58f8cb3aa9b016ab742c591cebd070cf2983779774659",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "positive",
+      "family": "transfer",
+      "id": "transfer-08",
+      "prompt": "an owl flying through the city at night",
+      "route": null,
+      "runs": [
+        {
+          "line": "3fc91310a328f946030f1a2bd16f440bbabf230c9803c216c7b7c292faf8f9b9",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "50dc85bda778307eb20b4718dd401e114d8c76ccfd900617ef23f591f0de9ebd",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "a93c0e0a6c077dd99c223a38bd917675f0c2b4f5ab099582e1dea42e7cd73596",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "c1a4d31cf63c2f20d74f9b9a1821fa51e50191cecb9199bb05f65fb84c06fb2d",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "1cc3cc37678dcd45d95b66256efa512b3ab3ff4bf1a31902e5d5a48d90d4f48b",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "07dbc3c4a6d8faeae77c75694e225a37bd844128e33014d32591f3b3a3ca3d97",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "3e8fc4ef5e3a07d23644166e62a1551f05e5c6d6236c9f89c3056bcd8f7e0265",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "c77dac200cc5a2601106cbf1404e24b12ce348314d98cd7f1df6c98aefbaa818",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "02ecf0bc1680621c7a6a6fb6147d7d7a5cd8f68cfa40310f0a4a7430a972bcd8",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "83a2a9d3a91ea864e3b965ef751939a3759ffe8fc97870bfeaaed1347b9b8d40",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "control",
+      "family": "negative",
+      "id": "negative-01",
+      "prompt": "a rabbit is not driving a car",
+      "route": null,
+      "runs": [
+        {
+          "line": "de7b6f09c8989ea945ffdc4b6a35d0fe84257c06e615faaf789494280c5e21c5",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "015ffc08f5810d755cc4932240cfdebb0109bca814213045178f8439b083c370",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "6b59bbe7f8311788cef962f5e9822635624749538560d59a79aa49acc5733301",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "aa0a612fa6cc07e5310466c3f926d29fa36f8302361417445dfa8bcac4744451",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "32ce743126a6ac78ce1519a8a09579e8c952e0a3af524295996a9ab42150fe54",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "cd9dc00db08b790316c123a7466c228589edc6454e9d253a1a0f6e2aeced8cc7",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "8e8ee312a3fc8fc7823c1d8f187e9015a262a34c0adc453b87e7c045cf838191",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "8a90dbda06f97d2a295cf53c1e43e34ef884f494a0f91770a1df8bef9499d4fc",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "e09c661f25e04a5117c82bd901ed188762024dc4d9e99ef2830d06ba9e793c44",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "cd9827cc5640cce1f15e9bb42c6991ccbbde9ae577858ea4f4dd16149b1dc209",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "control",
+      "family": "negative",
+      "id": "negative-02",
+      "prompt": "a fox locks a car",
+      "route": null,
+      "runs": [
+        {
+          "line": "50acb99d0adc280a0065e6e33dfcc3defb45a15143e597773801b14e2e94d1a8",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "5c990844741efbc83c18c28322ebbd430a9e65315c721a27e2f23dc8b2d7ec82",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "932e58b060e38a5d4130417d2b19d819495f1bab55dbcf66566690f4614d4eff",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "c8a2e9f620387b9193ebb2f660df7227a2f9da167b9f674d7b94ae2291b79843",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "390c0641033b2e89b17fc691d62011a02dcb3c9c8f1c2c45e55d838ee4f42e77",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "727ef75127bb3526790ec0778776ef07d69a57eef1249bfb3bb58d9a96cb2caa",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "55444296c003ff03e68db410b70f239b6c11bb0de77bbd125ebbaef9527b12c1",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "13b8d665d8816af1737f65b37ad00e9a0f008b256105ede7227e9323bb1b06f9",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "e1b15d94ac67e287f50bee86292a9b1326dd6a68ea084aef166ef3294ff55a08",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "305d40374609485fe3d11db715281bb7a305700830df898dd6a6dae2735f17cd",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "control",
+      "family": "negative",
+      "id": "negative-03",
+      "prompt": "a cat orders a book",
+      "route": null,
+      "runs": [
+        {
+          "line": "8670594292e20e8515017183a2077c86f79ea7c19cd6f370191a8cf30e376389",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "d850e3528b3c5e4cc8dc6d1ea76e5d426d4854593a73b3d0e224ba109928180d",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "2aed64cabb8b719746712799db7609588acf806052160e4e65dfc7030c0962da",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "08f088a7214a3c743d858e002ede0197c7e2a46bbd0351e93d92833e2aaeb259",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "8d45e594c93c5f72401fe7f3bb027f8a6ba8d472a087550026144ca5c6ba255a",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "fa8beeae60ea60558899f785e05a54346f83f283358d69eaf1a3ec51e8a2c26d",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "c37e06531377572d171fbf7c0bf8efe649596edb426ce785f76ad10db439a1fb",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "8a80b743e1d4340336159763a7cc15f07907f980cc7460747f84135bf1e4bb8e",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "b611144125acc5c41e4c46c8be659b6cf1baa4f4db1e1576f1aa153c1b3848b4",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "94f197debdf28155426403f0a91aba4eb20c3bdf997fd8fd2444ec60aae30a19",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "control",
+      "family": "negative",
+      "id": "negative-04",
+      "prompt": "a robot repairs a motorcycle",
+      "route": null,
+      "runs": [
+        {
+          "line": "017376f00d3803818daa8f4d5d5995b1634c3c0053bc5610ec2a123d64b7cfeb",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "6f86462fa22a31a77f583be6e86e92bc45aeac48d2110c63e89fb017199b7727",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "2a49ccaef57f49fc154fa8ea2fccd38e7b7a68036ab081c515cc139be3715f63",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "cfff448d19f9d0927d52bac204098894457f92e133a7fde710d07614bb08ef85",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "bbfbe2cccdee10d3abbbd417a09b4f198e55f3d8d6d323360b44118e1a36d4e6",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "72b1a32f41e62c8f9642e7b973c3e9c8fb11b8449aab3dbe75df0e2211e94cfe",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "5817fc2bfe421aaed36953b4b278b3d72228f0248325212bb8c53e7f145c7d20",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "c1d6e1f1e4f046b35b6463b2dc13d55d0f6549554d813b29f6537a261961ab7e",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "81c1b6236d535d17e8fdd3b725ecc85bfa4778eb52a04075492e5fc2c5e00c2f",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "c9f3e3f23818abdd9acb2c02cef9e98445a7ca24b6329ef65504092ac99ec54b",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "control",
+      "family": "negative",
+      "id": "negative-05",
+      "prompt": "a purple whale is not in space",
+      "route": null,
+      "runs": [
+        {
+          "line": "fc8281a91c6da34b6780fa3cc6f96f5a0eb92e53e407a0a5e9d3bb34130faa38",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "d07d72218f1c60729c7a8d58034cfcf349e50c22f70ea4ea734764a52c6465f3",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "1c65bc7dee1114ac87650d156bfa40d2576fb1dbdd506e388df9850ba5fac91d",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "f23b7922ebee8f35517a6b8537c00744c0abf4ab5d3398e2cdd67aaef5da3769",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "2eda6d9af5f296b9d6c64803eb93dab040794ba1860222b03855e38b9826c9da",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "05b2e4c35303c8a57ba11713bf5a3ce7c884422233d799d6b3458983375c92f0",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "d08b03cd8db9316526d3a250d41291757cba1bd28e4618c257a8f5744e737c57",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "58a323ec148730f3aa77c633af222aa3acdb92deeca2f0a5fa21b9be7acd88e8",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "fbc33c23bbe31444d283f16d744ea1bebd1e28004bc308076fae6d117c39ea65",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "92a5b482badcefc2b7cb3184e0ba96622b05aa971b6d24db5fe12faaa0b3c9b4",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "control",
+      "family": "negative",
+      "id": "negative-06",
+      "prompt": "a toad flurbs a motorbike",
+      "route": null,
+      "runs": [
+        {
+          "line": "d0a2137673a8f3e4ddb53d72cc31ca8b5d5710d131eedde9028dc39b1972ac2b",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "ccb65847c078e0412608cf887db66c6b7fa81c15d00728307b2be20e9001507c",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "674b984ee33c4a5b8d0f86ed67d0d15ced2896df42e2e7cb144ce17fd07f39d2",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "a4541d32a488bfe2bb087d6f61c4c3a0842e4aa751232e783a6acb3842b189d2",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "30393797f03690ca696373fa393c02b0291e6e5a3408a4a8b2a2c4612d2118a9",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "15a4191692a44be7989c28d9ef49992aef3816a0cec50261591e3ce949ee54e0",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "9b8c3a0b4676d2f110c4db69e8e46da4b8bde26e8dcc4c01c5c10bb3add64949",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "8b85f90fda1c78d9b763493a571fa6a03deb74fac671640253491f2b73997ac9",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "64c9afc58c8d0a6fd293d24994b5ddd9c478ab39a3ee2f15f082d1aeb31f0e18",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "ea72df956af3d530b0b31a65a663d0a9a4c6e0b5167fdeb060032fe2cc1a41ef",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "control",
+      "family": "negative",
+      "id": "negative-07",
+      "prompt": "florpt drindle xuvix",
+      "route": null,
+      "runs": [
+        {
+          "line": "09ceca1f8e19b8d8f61ba3c67636f9697d4dbe6813829466d0f5a98c2e567bbd",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "626ace7260d49ba7c63e36f7c078da84398f1f50520c6dd2bfb108020cf23991",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "0614646b533e4e3bf788d60783bf8ce603de43d8a9af4c19a3fd334d34b0240c",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "b68799ed50235bddae7c0e1dd239e7a29792414e78e85d2bd5f2a194100c0ea3",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "95fba4a41b9fa5aebb91cc7c192d44e4e2c4266027edf8b53e324fc818894bd7",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "99161844f1f11038989e6ba6e43fca5b64ee98e51d33d3e52b6fb3cbc4c6ef29",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "6d434c76023d09da49e9f9a5ff80c06d325f97c532d7489bb8fe38990e67a58f",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "9cf0b74bda26ee0b7bd3f6725eb067d09947d50ab81386adeb0b83573b7b9c09",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "123014ca4689f738325bf1ce53184ff3cff06af25815e77b0cc32cd3ab2bf7d5",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "2f66ccbe5ad204a8f5ad35593626cd433e10b1543bf3e8d6592d51a9d06c6c60",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    },
+    {
+      "byteDistinct": 0,
+      "expect": "control",
+      "family": "negative",
+      "id": "negative-08",
+      "prompt": "a robot riding a guitar",
+      "route": null,
+      "runs": [
+        {
+          "line": "a34e041fbe1590626420a6f5ef4266bfcb4d584a5761e163291060e58cf89f75",
+          "seed": 0,
+          "valid": false
+        },
+        {
+          "line": "1114cd7d1fa317167e6a2407cbefb05f16411783c71fa76bd4e9da668d84e649",
+          "seed": 33,
+          "valid": false
+        },
+        {
+          "line": "24c98408cafc8c8ac458ba354f549c0817900c85d3fec5cf3e1aad176179c184",
+          "seed": 258,
+          "valid": false
+        },
+        {
+          "line": "8651f3dfdbb5a59443713be3ffa9fcf7a5e56ec66ac2571da35385f283047a1e",
+          "seed": 131,
+          "valid": false
+        },
+        {
+          "line": "3fbffbd7d6c00840bcd7483649ff5c002dc1360610610bbb08ca35ebb7f8f74f",
+          "seed": 2052,
+          "valid": false
+        },
+        {
+          "line": "b74e323334ca49e0c5eeb55979d580becb1abf7f3650a7b500655c5ce949002e",
+          "seed": 517,
+          "valid": false
+        },
+        {
+          "line": "f141b9a7153683a5fe9bc2ecc635a47ce6b587db8a77e98656f809e36c04d316",
+          "seed": 742,
+          "valid": false
+        },
+        {
+          "line": "ec90c851bb273559b3c124c397260cf17dfa0961c8aa59ac2bac147b4d8a7892",
+          "seed": 999,
+          "valid": false
+        },
+        {
+          "line": "7e5888e4b9d6919ed0a7af3d65e1d6b0a16462e82b1da501481b4cfaee35546b",
+          "seed": 3400,
+          "valid": false
+        },
+        {
+          "line": "2dfd0f99b03acc390944d1869e66ce22faa7d70354ce4e14ca9bd103cd51f79d",
+          "seed": 9897,
+          "valid": false
+        }
+      ],
+      "valid": 0
+    }
+  ],
+  "score": {
+    "acceptedControls": [],
+    "families": {
+      "cast": 8,
+      "overland": 1,
+      "transfer": 2
+    },
+    "medianMs": 11.696649999976216,
+    "positives": 56,
+    "routed": 11,
+    "total": 64,
+    "unexpected": []
+  },
+  "shaper": "15.0.0",
+  "suite": "c36e1ca3b65a3ae57ef8512b442eb0e5aa7ae2daa0114921d01dc531571f8c97"
+}

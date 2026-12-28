@@ -1,0 +1,115 @@
+track,root,predicate,expected,actual,baseline,correct
+root,cast,casts a line,fish,none,none,False
+root,wait,waits for a bite,fish,none,none,False
+root,haul,hauls in a trout,fish,none,none,False
+root,land,lands a salmon,fish,none,none,False
+root,troll,trolls for trout,fish,none,none,False
+root,snag,snags a fish,fish,none,none,False
+root,trawl,trawls for cod,fish,none,none,False
+root,go,goes fishing,fish,none,none,False
+root,spear,spears a fish,fish,none,none,False
+root,dangle,dangles the bait,fish,none,none,False
+root,hover,hovers,fly,none,none,False
+root,float,floats through the air,fly,none,none,False
+root,sail,sails through the clouds,fly,fly,none,True
+root,swoop,swoops,fly,none,none,False
+root,drift,drifts across the sky,fly,none,none,False
+root,take,takes flight,fly,none,none,False
+root,ascend,ascends into the sky,fly,fly,none,True
+root,flutter,flutters,fly,fly,none,True
+root,hang,hangs in midair,fly,none,none,False
+root,zoom,zooms through the air,fly,fly,none,True
+root,peruse,peruses a book,read,read,none,True
+root,study,studies a chapter,read,read,none,True
+root,browse,browses a magazine,read,none,none,False
+root,leaf,leafs through a novel,read,read,none,True
+root,flip,flips through a book,read,none,none,False
+root,look,looks through a newspaper,read,none,none,False
+root,decipher,deciphers a letter,read,read,none,True
+root,pore,pores over a manual,read,read,none,True
+root,scan,scans a page,read,read,none,True
+root,consult,consults the manual,read,none,none,False
+root,pick,picks the strings,guitar,none,none,False
+root,finger,fingers a chord,guitar,none,none,False
+root,shred,shreds on the guitar,guitar,none,none,False
+root,jam,jams on a guitar,guitar,none,none,False
+root,practice,practices a song,guitar,guitar,none,True
+root,tune,tunes the guitar,guitar,none,none,False
+root,strike,strikes a chord,guitar,none,none,False
+root,fret,frets a chord,guitar,none,none,False
+root,rock,rocks on guitar,guitar,none,none,False
+root,render,renders a melody,guitar,none,none,False
+form,fish,fishes,fish,fish,none,True
+form,fish,is fishing,fish,fish,none,True
+form,fish,quietly fished,fish,fish,none,True
+form,angle,was angling,fish,fish,none,True
+form,catch,caught a salmon,fish,fish,none,True
+form,reel,reels in a fish,fish,fish,none,True
+form,fly,flies,fly,none,none,False
+form,fly,flew,fly,fly,none,True
+form,soar,soars,fly,fly,none,True
+form,glide,is gliding,fly,fly,none,True
+form,flap,flaps its wings,fly,fly,none,True
+form,fly,is flying through the sky,fly,fly,none,True
+form,read,reads,read,read,none,True
+form,read,is reading a book,read,read,none,True
+form,reread,rereads a novel,read,read,none,True
+form,skim,skims the newspaper,read,read,none,True
+form,read,quietly reads a chapter,read,read,none,True
+form,read,was reading a story,read,read,none,True
+form,strum,strums the guitar,guitar,guitar,none,True
+form,strum,is strumming a guitar,guitar,guitar,none,True
+form,play,plays an acoustic guitar,guitar,none,none,False
+form,play,played a chord,guitar,none,none,False
+form,pluck,plucks the strings,guitar,guitar,none,True
+form,improvise,improvises a solo,guitar,guitar,none,True
+negative,eat,eats a fish,none,none,none,True
+negative,burn,burns the book,none,none,none,True
+negative,break,breaks a guitar,none,none,none,True
+negative,lose,loses a wing,none,none,none,True
+negative,play,plays the violin,none,none,none,True
+negative,play,plays a piano,none,none,none,True
+negative,play,plays tennis,none,none,none,True
+negative,play,plays,none,none,none,True
+negative,throw,throws a book,none,none,none,True
+negative,bite,bites a salmon,none,none,none,True
+negative,write,writes a novel,none,none,none,True
+negative,kill,kills a fish,none,none,none,True
+negative,pick,picks a flower,none,none,none,True
+negative,store,stores a guitar,none,none,none,True
+negative,pour,pours water,none,none,none,True
+negative,hire,hires a pilot,none,none,none,True
+negative,watch,watches a bird,none,none,none,True
+negative,admire,admires a guitar,none,none,none,True
+negative,hug,hugs a book,none,none,none,True
+negative,send,sends a letter,none,none,none,True
+negative,release,releases a trout,none,none,none,True
+negative,breathe,breathes the air,none,none,none,True
+negative,drop,drops a book,none,none,none,True
+negative,pull,pulls a string,none,none,none,True
+negative,lift,lifts a guitar,none,none,none,True
+negative,carry,carries a fishing rod,none,none,none,True
+negative,follow,follows the clouds,none,none,none,True
+negative,see,sees a fish,none,none,none,True
+negative,destroy,destroys the guitar,none,none,none,True
+negative,cook,cooks salmon,none,none,none,True
+negative,draw,draws a fish,none,none,none,True
+negative,paint,paints the sky,none,none,none,True
+negative,deny,does not read,none,none,none,True
+negative,deny,never flies,none,none,none,True
+negative,deny,is not fishing,none,none,none,True
+negative,deny,does not play guitar,none,none,none,True
+negative,mixed,reads and flies,none,none,none,True
+negative,mixed,strums a fish,none,none,none,True
+negative,mixed,reads a guitar,none,none,none,True
+negative,mixed,catches a book,none,none,none,True
+nonce,unknown,zorped,none,none,none,True
+nonce,unknown,flibbers a book,none,none,none,True
+nonce,unknown,qwerty the guitar,none,none,none,True
+nonce,unknown,gluups a fish,none,none,none,True
+nonce,unknown,zzzzing in the sky,none,none,none,True
+nonce,unknown,book book book,none,none,none,True
+nonce,unknown,is flies the book,none,none,none,True
+nonce,unknown,readdd,none,none,none,True
+nonce,unknown,fishesxyz,none,none,none,True
+nonce,unknown,unrelated nonsense,none,none,none,True

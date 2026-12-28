@@ -1,0 +1,110 @@
+{
+  "block": 4,
+  "boost": 1.52,
+  "codes": 15800,
+  "context": "c261308cc557067e7e37927ba499e4f1c79c9edf5464706e1ee3d159c2e9dc70",
+  "depth": 9,
+  "distinctPatches": 12537,
+  "estimatedLayers": 40106,
+  "featureCount": 12,
+  "height": 128,
+  "latentCodes": 2048,
+  "latentHeight": 32,
+  "latentWidth": 48,
+  "leaves": 15800,
+  "method": "greedy Brier and modal gain, categorical neighborhood decisions",
+  "minSupport": 23,
+  "palette": [
+    [
+      23,
+      20,
+      38
+    ],
+    [
+      56,
+      50,
+      81
+    ],
+    [
+      116,
+      73,
+      151
+    ],
+    [
+      187,
+      131,
+      217
+    ],
+    [
+      119,
+      56,
+      70
+    ],
+    [
+      222,
+      87,
+      72
+    ],
+    [
+      255,
+      150,
+      84
+    ],
+    [
+      255,
+      210,
+      119
+    ],
+    [
+      255,
+      241,
+      201
+    ],
+    [
+      23,
+      75,
+      99
+    ],
+    [
+      37,
+      138,
+      150
+    ],
+    [
+      99,
+      206,
+      191
+    ],
+    [
+      182,
+      231,
+      219
+    ],
+    [
+      82,
+      132,
+      78
+    ],
+    [
+      178,
+      207,
+      95
+    ],
+    [
+      250,
+      148,
+      171
+    ]
+  ],
+  "projection": "dae8fc3a83d2fd254595643adbdbb32ff40ad536a1d04b7d966a23943bb5e7ad",
+  "smoothing": 0.0,
+  "source": {
+    "codes": "97d6ccd1bc03f4512ee19e4d2de12cab3d3af4ac44ebc1c99bca6be7efd0b13e",
+    "decoder": "13ac09a0d131e2c4ccaa4f8623863cdba93081c1c7da65e7f31f716742274ba8",
+    "ledger": "ec6cc789c6a2775bd9d16d98d663689aee0a924132a4d87c6b2677286c7a0212",
+    "targets": "e6510f52d2015487b538fedc4992d5a5810ff60590aadff5c9de45999fb33283"
+  },
+  "trainIDsSHA256": "24514f1d11db6458489c0feb273326cd95bbd8427427368281b4b2a112a06305",
+  "trainRows": 8201,
+  "width": 192
+}

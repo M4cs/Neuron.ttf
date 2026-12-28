@@ -1,0 +1,20 @@
+{
+  "selection": "76b6a82255333c0864ccb61d457e8afe842bffe856bb139389fad370ce9af1db",
+  "n": 3888,
+  "native": {
+    "scenes.u8": "d194815e72090744fbe8d02e73e9b3c4673bfc899794ca84be39f436964b9f0d",
+    "masks.u8": "2ad552a5ce91f1f28fba4c6b48686c76f08bce9533c905c1b613ee84a07c41b2",
+    "parts.u8": "9f8931e18bbb20728081c2c39d1d78959dd6be0ff40bf03f6f53c49c49dac6de",
+    "rows.jsonl": "950326b8314fa75917dc9e03e2f40c729a4f9dbe669b5b0f24f4d1afa2510a17",
+    "palette.json": "a53a1da1e1aea9e4a2f7dfd4f6cbdbaf08cda6fce0f3c840bb0d5e569cc1b051"
+  },
+  "high": {
+    "scenes.u8": "f293b62d88a3deb74f12e81d8a1a3e7db745eee14096666ffa8f6beaa2915f30",
+    "masks.u8": "71fd0231c6cf32866eae0dc718232cc2af003e54fff8a81ff71e389bc236e29d",
+    "parts.u8": "3070705a43205ccb3a81ba229e78e63b4ba019aad3d40dd8c840ee36b78511ec",
+    "rows.jsonl": "01b2212788d31b2bfdc433ff17f45d80faaf925f379b1cf925c4933aa3680bf0",
+    "palette.json": "a53a1da1e1aea9e4a2f7dfd4f6cbdbaf08cda6fce0f3c840bb0d5e569cc1b051"
+  },
+  "mixedCellRate": 0.16485532909754372,
+  "nearestError": 0.06484048683783972
+}

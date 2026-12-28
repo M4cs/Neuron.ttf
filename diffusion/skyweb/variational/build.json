@@ -1,0 +1,640 @@
+{
+  "name": "Sky V",
+  "model": "sky-v",
+  "first": "flying by the cherry pond at sunset",
+  "prompts": [
+    "driving by the cherry pond at sunset",
+    "driving by the cherry pond in moonlight",
+    "driving by the cherry pond in daylight",
+    "driving by the cherry pond at dawn",
+    "driving by the pine lake at sunset",
+    "driving by the pine lake in moonlight",
+    "driving by the pine lake in daylight",
+    "driving by the pine lake at dawn",
+    "driving by the harbor at sunset",
+    "driving by the harbor in moonlight",
+    "driving by the harbor in daylight",
+    "driving by the harbor at dawn",
+    "driving by the canal at sunset",
+    "driving by the canal in moonlight",
+    "driving by the canal in daylight",
+    "driving by the canal at dawn",
+    "playing keys by the cherry pond at sunset",
+    "playing keys by the cherry pond in moonlight",
+    "playing keys by the cherry pond in daylight",
+    "playing keys by the cherry pond at dawn",
+    "playing keys by the pine lake at sunset",
+    "playing keys by the pine lake in moonlight",
+    "playing keys by the pine lake in daylight",
+    "playing keys by the pine lake at dawn",
+    "playing keys by the harbor at sunset",
+    "playing keys by the harbor in moonlight",
+    "playing keys by the harbor in daylight",
+    "playing keys by the harbor at dawn",
+    "playing keys by the canal at sunset",
+    "playing keys by the canal in moonlight",
+    "playing keys by the canal in daylight",
+    "playing keys by the canal at dawn",
+    "fishing by the cherry pond at sunset",
+    "fishing by the cherry pond in moonlight",
+    "fishing by the cherry pond in daylight",
+    "fishing by the cherry pond at dawn",
+    "fishing by the pine lake at sunset",
+    "fishing by the pine lake in moonlight",
+    "fishing by the pine lake in daylight",
+    "fishing by the pine lake at dawn",
+    "fishing by the harbor at sunset",
+    "fishing by the harbor in moonlight",
+    "fishing by the harbor in daylight",
+    "fishing by the harbor at dawn",
+    "fishing by the canal at sunset",
+    "fishing by the canal in moonlight",
+    "fishing by the canal in daylight",
+    "fishing by the canal at dawn",
+    "flying by the cherry pond at sunset",
+    "flying by the cherry pond in moonlight",
+    "flying by the cherry pond in daylight",
+    "flying by the cherry pond at dawn",
+    "flying by the pine lake at sunset",
+    "flying by the pine lake in moonlight",
+    "flying by the pine lake in daylight",
+    "flying by the pine lake at dawn",
+    "flying by the harbor at sunset",
+    "flying by the harbor in moonlight",
+    "flying by the harbor in daylight",
+    "flying by the harbor at dawn",
+    "flying by the canal at sunset",
+    "flying by the canal in moonlight",
+    "flying by the canal in daylight",
+    "flying by the canal at dawn",
+    "reading by the cherry pond at sunset",
+    "reading by the cherry pond in moonlight",
+    "reading by the cherry pond in daylight",
+    "reading by the cherry pond at dawn",
+    "reading by the pine lake at sunset",
+    "reading by the pine lake in moonlight",
+    "reading by the pine lake in daylight",
+    "reading by the pine lake at dawn",
+    "reading by the harbor at sunset",
+    "reading by the harbor in moonlight",
+    "reading by the harbor in daylight",
+    "reading by the harbor at dawn",
+    "reading by the canal at sunset",
+    "reading by the canal in moonlight",
+    "reading by the canal in daylight",
+    "reading by the canal at dawn",
+    "playing guitar by the cherry pond at sunset",
+    "playing guitar by the cherry pond in moonlight",
+    "playing guitar by the cherry pond in daylight",
+    "playing guitar by the cherry pond at dawn",
+    "playing guitar by the pine lake at sunset",
+    "playing guitar by the pine lake in moonlight",
+    "playing guitar by the pine lake in daylight",
+    "playing guitar by the pine lake at dawn",
+    "playing guitar by the harbor at sunset",
+    "playing guitar by the harbor in moonlight",
+    "playing guitar by the harbor in daylight",
+    "playing guitar by the harbor at dawn",
+    "playing guitar by the canal at sunset",
+    "playing guitar by the canal in moonlight",
+    "playing guitar by the canal in daylight",
+    "playing guitar by the canal at dawn"
+  ],
+  "phrases": [
+    [
+      "driving",
+      "cherry pond",
+      "sunset"
+    ],
+    [
+      "driving",
+      "cherry pond",
+      "moonlight"
+    ],
+    [
+      "driving",
+      "cherry pond",
+      "daylight"
+    ],
+    [
+      "driving",
+      "cherry pond",
+      "dawn"
+    ],
+    [
+      "driving",
+      "pine lake",
+      "sunset"
+    ],
+    [
+      "driving",
+      "pine lake",
+      "moonlight"
+    ],
+    [
+      "driving",
+      "pine lake",
+      "daylight"
+    ],
+    [
+      "driving",
+      "pine lake",
+      "dawn"
+    ],
+    [
+      "driving",
+      "harbor",
+      "sunset"
+    ],
+    [
+      "driving",
+      "harbor",
+      "moonlight"
+    ],
+    [
+      "driving",
+      "harbor",
+      "daylight"
+    ],
+    [
+      "driving",
+      "harbor",
+      "dawn"
+    ],
+    [
+      "driving",
+      "canal",
+      "sunset"
+    ],
+    [
+      "driving",
+      "canal",
+      "moonlight"
+    ],
+    [
+      "driving",
+      "canal",
+      "daylight"
+    ],
+    [
+      "driving",
+      "canal",
+      "dawn"
+    ],
+    [
+      "playing keys",
+      "cherry pond",
+      "sunset"
+    ],
+    [
+      "playing keys",
+      "cherry pond",
+      "moonlight"
+    ],
+    [
+      "playing keys",
+      "cherry pond",
+      "daylight"
+    ],
+    [
+      "playing keys",
+      "cherry pond",
+      "dawn"
+    ],
+    [
+      "playing keys",
+      "pine lake",
+      "sunset"
+    ],
+    [
+      "playing keys",
+      "pine lake",
+      "moonlight"
+    ],
+    [
+      "playing keys",
+      "pine lake",
+      "daylight"
+    ],
+    [
+      "playing keys",
+      "pine lake",
+      "dawn"
+    ],
+    [
+      "playing keys",
+      "harbor",
+      "sunset"
+    ],
+    [
+      "playing keys",
+      "harbor",
+      "moonlight"
+    ],
+    [
+      "playing keys",
+      "harbor",
+      "daylight"
+    ],
+    [
+      "playing keys",
+      "harbor",
+      "dawn"
+    ],
+    [
+      "playing keys",
+      "canal",
+      "sunset"
+    ],
+    [
+      "playing keys",
+      "canal",
+      "moonlight"
+    ],
+    [
+      "playing keys",
+      "canal",
+      "daylight"
+    ],
+    [
+      "playing keys",
+      "canal",
+      "dawn"
+    ],
+    [
+      "fishing",
+      "cherry pond",
+      "sunset"
+    ],
+    [
+      "fishing",
+      "cherry pond",
+      "moonlight"
+    ],
+    [
+      "fishing",
+      "cherry pond",
+      "daylight"
+    ],
+    [
+      "fishing",
+      "cherry pond",
+      "dawn"
+    ],
+    [
+      "fishing",
+      "pine lake",
+      "sunset"
+    ],
+    [
+      "fishing",
+      "pine lake",
+      "moonlight"
+    ],
+    [
+      "fishing",
+      "pine lake",
+      "daylight"
+    ],
+    [
+      "fishing",
+      "pine lake",
+      "dawn"
+    ],
+    [
+      "fishing",
+      "harbor",
+      "sunset"
+    ],
+    [
+      "fishing",
+      "harbor",
+      "moonlight"
+    ],
+    [
+      "fishing",
+      "harbor",
+      "daylight"
+    ],
+    [
+      "fishing",
+      "harbor",
+      "dawn"
+    ],
+    [
+      "fishing",
+      "canal",
+      "sunset"
+    ],
+    [
+      "fishing",
+      "canal",
+      "moonlight"
+    ],
+    [
+      "fishing",
+      "canal",
+      "daylight"
+    ],
+    [
+      "fishing",
+      "canal",
+      "dawn"
+    ],
+    [
+      "flying",
+      "cherry pond",
+      "sunset"
+    ],
+    [
+      "flying",
+      "cherry pond",
+      "moonlight"
+    ],
+    [
+      "flying",
+      "cherry pond",
+      "daylight"
+    ],
+    [
+      "flying",
+      "cherry pond",
+      "dawn"
+    ],
+    [
+      "flying",
+      "pine lake",
+      "sunset"
+    ],
+    [
+      "flying",
+      "pine lake",
+      "moonlight"
+    ],
+    [
+      "flying",
+      "pine lake",
+      "daylight"
+    ],
+    [
+      "flying",
+      "pine lake",
+      "dawn"
+    ],
+    [
+      "flying",
+      "harbor",
+      "sunset"
+    ],
+    [
+      "flying",
+      "harbor",
+      "moonlight"
+    ],
+    [
+      "flying",
+      "harbor",
+      "daylight"
+    ],
+    [
+      "flying",
+      "harbor",
+      "dawn"
+    ],
+    [
+      "flying",
+      "canal",
+      "sunset"
+    ],
+    [
+      "flying",
+      "canal",
+      "moonlight"
+    ],
+    [
+      "flying",
+      "canal",
+      "daylight"
+    ],
+    [
+      "flying",
+      "canal",
+      "dawn"
+    ],
+    [
+      "reading",
+      "cherry pond",
+      "sunset"
+    ],
+    [
+      "reading",
+      "cherry pond",
+      "moonlight"
+    ],
+    [
+      "reading",
+      "cherry pond",
+      "daylight"
+    ],
+    [
+      "reading",
+      "cherry pond",
+      "dawn"
+    ],
+    [
+      "reading",
+      "pine lake",
+      "sunset"
+    ],
+    [
+      "reading",
+      "pine lake",
+      "moonlight"
+    ],
+    [
+      "reading",
+      "pine lake",
+      "daylight"
+    ],
+    [
+      "reading",
+      "pine lake",
+      "dawn"
+    ],
+    [
+      "reading",
+      "harbor",
+      "sunset"
+    ],
+    [
+      "reading",
+      "harbor",
+      "moonlight"
+    ],
+    [
+      "reading",
+      "harbor",
+      "daylight"
+    ],
+    [
+      "reading",
+      "harbor",
+      "dawn"
+    ],
+    [
+      "reading",
+      "canal",
+      "sunset"
+    ],
+    [
+      "reading",
+      "canal",
+      "moonlight"
+    ],
+    [
+      "reading",
+      "canal",
+      "daylight"
+    ],
+    [
+      "reading",
+      "canal",
+      "dawn"
+    ],
+    [
+      "playing guitar",
+      "cherry pond",
+      "sunset"
+    ],
+    [
+      "playing guitar",
+      "cherry pond",
+      "moonlight"
+    ],
+    [
+      "playing guitar",
+      "cherry pond",
+      "daylight"
+    ],
+    [
+      "playing guitar",
+      "cherry pond",
+      "dawn"
+    ],
+    [
+      "playing guitar",
+      "pine lake",
+      "sunset"
+    ],
+    [
+      "playing guitar",
+      "pine lake",
+      "moonlight"
+    ],
+    [
+      "playing guitar",
+      "pine lake",
+      "daylight"
+    ],
+    [
+      "playing guitar",
+      "pine lake",
+      "dawn"
+    ],
+    [
+      "playing guitar",
+      "harbor",
+      "sunset"
+    ],
+    [
+      "playing guitar",
+      "harbor",
+      "moonlight"
+    ],
+    [
+      "playing guitar",
+      "harbor",
+      "daylight"
+    ],
+    [
+      "playing guitar",
+      "harbor",
+      "dawn"
+    ],
+    [
+      "playing guitar",
+      "canal",
+      "sunset"
+    ],
+    [
+      "playing guitar",
+      "canal",
+      "moonlight"
+    ],
+    [
+      "playing guitar",
+      "canal",
+      "daylight"
+    ],
+    [
+      "playing guitar",
+      "canal",
+      "dawn"
+    ]
+  ],
+  "axes": [
+    [
+      "driving",
+      "playing keys",
+      "fishing",
+      "flying",
+      "reading",
+      "playing guitar"
+    ],
+    [
+      "cherry pond",
+      "pine lake",
+      "harbor",
+      "canal"
+    ],
+    [
+      "sunset",
+      "moonlight",
+      "daylight",
+      "dawn"
+    ]
+  ],
+  "lineDigest": "b4e1b66a4fcfd4ac7a5daced7c4afbec24a7241154a27d9bfdae897cb685501d",
+  "transport": {
+    "source": "94987d378d16a4423ef7b4b81851701f232e0171fd287e7ed1b5f15cd677e3c6",
+    "bytes": 23550460,
+    "woff2": "4ccc3db46493f7a101e5d98db5d163f75b58bed6312a743dc85ddd1b455041c0",
+    "webBytes": 1319980,
+    "tables": {
+      "COLR": "f118a8c2373fcc6536d5655077d28e3ef81eddf8bcb87da69868705427edf4c4",
+      "CPAL": "68176a0078f6fbf57c412fd1184873c0ecfe29b032a5e5ead39c4cb9844b545a",
+      "GDEF": "4996d3696bc4e750165b957566a193fddf27e8794014239674a5756f5e88633a",
+      "GPOS": "1ceb4ec6781c29782eeef2fb11c6d22822ca57aef692464fc533ce0b1c5de7cf",
+      "GSUB": "253ce74c087f7e592c9339ecda5e4d87884d0d9105b4ac3cdf63db7680ef24cf",
+      "OS/2": "5c8d1e68dc1f1350079363e1a4f84ba856bc573657d680a7893c1524bbf41763",
+      "STAT": "f46ef6af21e78b5538e4f892d1b160dab81c893ceb9a20e924a50a3ac9f3a0b5",
+      "cmap": "6b69a273b0404364bcecf710101f0ede93a2801852e06cd1249e5d4bb684f1cd",
+      "fvar": "aeb0414d95d4e06dd36556c63428a7c9267f16dcbf15f324df7c2be00e555777",
+      "glyf": "dc9bf6f41191d7ba5852c84a75266a013f59246591f6b008273254257876d157",
+      "gvar": "ead29420181ec688935596af2e89c36f6f2f3a5a0ca14a996bf509fc0891cf3b",
+      "hhea": "8c69a4dcb80cece9889ed3ed11eb39914dc8b4ed6dd2f0062afd6e3fe051fb48",
+      "hmtx": "925a075a160cde1358cc7a16bd7bb29983683eecd84d770f461f7af2e1b556fa",
+      "loca": "f903f64f851e6e95477be85873b502809e58ebb77581c70d4e5097b5abc09345",
+      "maxp": "4ddd6492f3850da1ed55f11d5099e888ebaa0bddb566820e1a3ca4f0a46382a5",
+      "name": "cde3e047cd3e0c141e9e5bbac81fde23e1992ecf232770aef0dd4ae848ee43c1",
+      "post": "33bd603d6750d7680829e674d48c9609703681c38fe662ef65cdbb1fa4d29732"
+    },
+    "axes": {
+      "PLAY": [
+        0,
+        16,
+        16
+      ]
+    }
+  }
+}

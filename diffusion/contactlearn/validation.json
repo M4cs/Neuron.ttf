@@ -1,0 +1,94 @@
+{
+  "working": {
+    "actor": {
+      "mean": {
+        "alpha_rmse": 2.4336936976074264,
+        "alpha_mae": 1.7575757575757587,
+        "palm_hip_distance": 3.5461187895580926
+      },
+      "learned": {
+        "alpha_rmse": 1.4754368302081542,
+        "alpha_mae": 1.1288965802187076,
+        "palm_hip_distance": 2.1163496979515135
+      },
+      "aligned": {
+        "alpha_rmse": 1.3639642932163225,
+        "alpha_mae": 1.029858429064941,
+        "palm_hip_distance": 2.0352113060913677
+      },
+      "eight_bins": {
+        "alpha_rmse": 1.7370815122847563,
+        "alpha_mae": 1.3475394769863582,
+        "palm_hip_distance": 2.5552855910293273
+      }
+    },
+    "sheet": {
+      "mean": {
+        "alpha_rmse": 2.3770161466251913,
+        "alpha_mae": 1.7469135802469136,
+        "palm_hip_distance": 3.5637733892983516
+      },
+      "learned": {
+        "alpha_rmse": 1.7656349732722771,
+        "alpha_mae": 1.3723717473424666,
+        "palm_hip_distance": 2.716706774771383
+      },
+      "aligned": {
+        "alpha_rmse": 1.67985354117081,
+        "alpha_mae": 1.292912946597117,
+        "palm_hip_distance": 2.6738312803277235
+      },
+      "eight_bins": {
+        "alpha_rmse": 2.0182842493175936,
+        "alpha_mae": 1.5316200470917667,
+        "palm_hip_distance": 3.2046335776687926
+      }
+    }
+  },
+  "standing": {
+    "actor": {
+      "mean": {
+        "alpha_rmse": 2.4336936976074264,
+        "alpha_mae": 1.7575757575757587,
+        "palm_hip_distance": 3.5461187895580926
+      },
+      "learned": {
+        "alpha_rmse": 1.6836569623512634,
+        "alpha_mae": 1.3202079284672177,
+        "palm_hip_distance": 2.5478997709311098
+      },
+      "aligned": {
+        "alpha_rmse": 1.6114087706903122,
+        "alpha_mae": 1.2884156214587115,
+        "palm_hip_distance": 2.4633064660445005
+      },
+      "eight_bins": {
+        "alpha_rmse": 1.8751751177908633,
+        "alpha_mae": 1.3380051548127332,
+        "palm_hip_distance": 2.8575566666880396
+      }
+    },
+    "sheet": {
+      "mean": {
+        "alpha_rmse": 2.3770161466251913,
+        "alpha_mae": 1.7469135802469136,
+        "palm_hip_distance": 3.5637733892983516
+      },
+      "learned": {
+        "alpha_rmse": 1.7904849899649138,
+        "alpha_mae": 1.3539291678624685,
+        "palm_hip_distance": 3.098238834377295
+      },
+      "aligned": {
+        "alpha_rmse": 1.8956770241142233,
+        "alpha_mae": 1.3848418229011916,
+        "palm_hip_distance": 3.115702906510757
+      },
+      "eight_bins": {
+        "alpha_rmse": 1.9137983039073037,
+        "alpha_mae": 1.413951046519028,
+        "palm_hip_distance": 3.185121466183959
+      }
+    }
+  }
+}

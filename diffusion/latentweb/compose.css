@@ -1,0 +1,52 @@
+.composed .panel{gap:15px;padding:clamp(15px,1.2vw,20px)}
+.composed .panel textarea{resize:vertical;font-size:clamp(17px,1.31vw,20px);min-height:4.9em;padding:9px 11px;margin:7px 0}
+#mix{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:7px;margin:13px 0 0}
+.selector{grid-column:span 2;display:flex;position:relative;flex-direction:column;gap:1px;isolation:isolate}
+.selector:nth-last-child(-n+2){grid-column:span 3}
+.selector small{position:absolute;top:5px;left:10px;font-size:11px;letter-spacing:-.01em;pointer-events:none}
+.selector select{width:100%;min-width:0;appearance:none;line-height:1.1;height:46px;padding:15px 22px 0 10px;color:var(--ink);font:650 15px/1.1 Grotesk,system-ui,sans-serif;text-overflow:ellipsis;letter-spacing:-.022em;border:1px solid #cecabf;border-radius:8px;background:var(--card);cursor:pointer}
+.selector svg{position:absolute;width:14px;height:14px;right:8px;top:16px;pointer-events:none}
+.selector select:hover{border-color:var(--shade)}
+.selector select:focus-visible{outline:2px solid var(--detail);outline-offset:2px}
+.composed .seedrow{margin-top:11px}
+.composed .samples{padding-top:14px}
+.composed .choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin:11px 0 0}
+.composed .example{min-height:40px;padding:6px 10px;gap:6px;justify-content:space-between;line-height:1.15;border:1px solid var(--line);font-size:clamp(14px,1.04vw,16px)}
+.composed .example:first-child{grid-column:1/-1}
+.composed .example small{display:none}
+.composed .example[aria-pressed=true]{border-color:#f6d2bd}
+.composed .example svg{height:14px;width:14px}
+.composed .share{padding-top:14px}
+.guideTabs{display:flex;gap:2px;background:#eae6db;padding:3px;border-radius:8px}
+.guideTabs button{flex:1;min-height:35px;border-radius:6px;font-size:14px;font-weight:650;letter-spacing:-.022em}
+.guideTabs [aria-pressed=true]{background:var(--card);color:var(--detail);box-shadow:0 1px 2px #2420121a}
+.guideTabs button:hover{color:var(--detail)}
+.proof-prompts h3{margin:20px 0 9px}
+@media(max-width:1130px){
+ .composed .example{font-size:14px;padding:6px 8px}
+ .composed .example svg{display:none}
+ .selector select{font-size:14px;padding-left:8px}
+ .selector small{left:8px}
+ .selector svg{right:5px}
+}
+@media(min-width:851px) and (max-height:819px){
+ .composed .panel{gap:12px;padding:12px 15px 14px}
+ .composed .panel textarea{margin:6px 0;min-height:4.7em;font-size:17px}
+ .composed .panel .subhead h2{font-size:24px}
+ .composed .samples,.composed .share{padding-top:10px}
+ .composed .choices{margin-top:7px}
+ .composed .example{min-height:34px}
+ .composed .selector select{height:43px}
+ .composed #mix{margin-top:9px}
+}
+@media(max-width:850px){
+ .selector select{font-size:16px;padding-right:20px}
+ .composed .example{min-height:44px;justify-content:center;text-align:center;font-size:15px}
+}
+@media(max-width:370px){
+ .composed .panel{padding:12px}
+ .selector select{padding-right:15px;padding-left:6px;font-size:15px}
+ .selector small{left:6px}
+ .selector svg{right:3px;width:12px}
+ #mix{gap:5px}
+}

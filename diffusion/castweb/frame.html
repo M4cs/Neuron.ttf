@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f5ee">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; font-src 'self' data:; style-src 'unsafe-inline'; script-src @@CSP@@; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Neuron.ttf Cast@@TITLE@@ · Glyph Arcade</title>
+<meta name="description" content="Type a scene, replay eight steps of latent diffusion and switch between two color fonts without changing a character.">
+<link rel="icon" href="@@ICON@@">
+@@PRELOAD@@
+<style>@@FONTS@@
+@@CSS@@</style>
+</head>
+<body class="@@BODY@@ composed" data-structural="true">
+<a class="skip" href="#work">Skip to the font</a>
+<header class="mast">
+  <div class="path"><a class="brand" href="@@HOME@@" aria-label="Glyph Arcade home">@@MARK@@<span>Glyph Arcade</span></a>@@LAB@@</div>
+  <nav aria-label="Lab resources">
+    <a class="info" href="#inside">How it works</a>
+    @@OTHER@@
+    @@DOWNLOAD@@
+  </nav>
+</header>
+<main>
+  <div class="intro">
+    <div class="name"><h1>Neuron<em>.ttf</em></h1><span>Cast</span></div>
+    <p>@@SUBTITLE@@</p>
+    <div class="res" role="radiogroup" aria-label="Font resolution">
+      <small>Resolution</small>
+      <div class="resChoice">
+        <label><input type="radio" name="resolution" value="96" id="lo" aria-label="96 by 64" data-size="@@LOW@@">96 × 64</label>
+        <label><input type="radio" name="resolution" value="192" id="hi" aria-label="192 by 128" data-size="@@HIGH@@" checked>192 × 128</label>
+      </div>
+    </div>
+  </div>
+  @@WORK@@
+  <section class="inside" id="inside" aria-labelledby="why">
+    <div class="subhead">
+      <h2 id="why">How the font draws it</h2>
+      <a href="#work">Back to the scene [icon:arrow]</a>
+    </div>
+    <div class="explain">
+      <article><small>01</small>
+        <h3>Read the sentence</h3>
+        <p>The font matches a character, action and color with a place and light. Its grammar covers 2,880 combinations. The prompt guide lists the wording it recognizes.</p>
+      </article>
+      <article><small>02</small>
+        <h3>Reveal the scene</h3>
+        <p>All 1,536 tiles start hidden. Over eight steps the font picks a code for each tile from learned probabilities. The prompt, random characters and visible neighbors guide each choice.</p>
+      </article>
+      <article><small>03</small>
+        <h3>Switch the font</h3>
+        <p>Both files share the same 48 × 32 grid and 12,288 codes. One paints each code as 2 × 2 pixels, the other as 4 × 4. The text stays exactly the same.</p>
+      </article>
+    </div>
+    <details>
+      <summary>What does “Unseen in training” mean? [icon:plus]</summary>
+      <div class="answer">
+        <p>We left out every training example of a toad driving, a cat playing piano, a robot reading, a fox playing guitar, an owl fishing and a rabbit flying.</p>
+        <p>Each character appeared in other poses. Other characters demonstrated each action. The grammar recognizes the six missing pairs, so you can see how well the model combines them. Watch the hands, feet and props.</p>
+      </div>
+    </details>
+    <details>
+      <summary>What was learned? [icon:plus]</summary>
+      <div class="answer">
+        <p>We drew characters and scenery in code, defined the vocabulary and designed the poses. The model trained on 15,840 examples. It learned spatial patterns, local pixel blocks and how neighboring tiles affect a draw.</p>
+        <p>The compiler turns the learned choices into OpenType substitutions. The browser places and paints the resulting color glyphs. You may see familiar layouts, distorted features or misplaced props. Cast only understands its own vocabulary.</p>
+      </div>
+    </details>
+    <details>
+      <summary>What’s in the text? [icon:plus]</summary>
+      <div class="answer">
+        <p>Choose <b>Text</b> to see the input. A lowercase prompt ends with <code>|</code>. The following 3,073 characters use <code>A–Z</code> and <code>2–7</code>. A period <code>.</code> closes the line.</p>
+        <p>The first character helps pick a foreground variation and sky. Each remaining pair supplies a reveal time and a random draw. @@CLIENT@@</p>
+      </div>
+    </details>
+  </section>
+</main>
+<footer><a href="@@HOME@@">[icon:back] Glyph Arcade</a><span>Neuron.ttf · Cast</span></footer>
+@@EXTRAS@@
+</body>
+</html>

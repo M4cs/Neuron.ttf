@@ -1,0 +1,157 @@
+{
+  "allowed": {
+    "calibration": "3a61e2401d829622b678034158315af8ff67c9cb488bd477e94724360e2c91c7",
+    "train": "e860def66997f4080a3fc1fb8c786b6ddd4e0ef24f0ca537dfa23178a6165371"
+  },
+  "anchors": [
+    "eye",
+    "hip",
+    "nearGrip",
+    "farGrip",
+    "nearFoot",
+    "farFoot",
+    "neck",
+    "nearElbow",
+    "farElbow",
+    "item0",
+    "item1"
+  ],
+  "category_to_role": [
+    0,
+    1,
+    2,
+    3,
+    1,
+    1,
+    2,
+    1
+  ],
+  "fields": [
+    "actor",
+    "design",
+    "color",
+    "action",
+    "pose",
+    "facing",
+    "gesture",
+    "object",
+    "bodyPaint",
+    "setting",
+    "light",
+    "view"
+  ],
+  "seeds": [
+    5981,
+    7127,
+    8873
+  ],
+  "source": "76b6a82255333c0864ccb61d457e8afe842bffe856bb139389fad370ce9af1db",
+  "source_part_to_category": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    1,
+    7,
+    1,
+    1,
+    1,
+    1,
+    4,
+    1,
+    5,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    6,
+    6,
+    2,
+    2
+  ],
+  "vocab": {
+    "action": [
+      "driving",
+      "fishing",
+      "riding"
+    ],
+    "actor": [
+      "fox",
+      "robot",
+      "toad"
+    ],
+    "bodyPaint": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "none"
+    ],
+    "color": [
+      "blue",
+      "bronze",
+      "golden",
+      "green",
+      "purple",
+      "red",
+      "rose",
+      "silver"
+    ],
+    "design": [
+      "arc",
+      "bark",
+      "brush",
+      "dune",
+      "gauge",
+      "glass",
+      "harbor",
+      "pond",
+      "russet"
+    ],
+    "facing": [
+      "left",
+      "right"
+    ],
+    "gesture": [
+      "lifting",
+      "steering left",
+      "steering right",
+      "tucked",
+      "upright",
+      "waiting"
+    ],
+    "light": [
+      "daylight",
+      "moonlight",
+      "sunset"
+    ],
+    "object": [
+      "convertible",
+      "fishing rod",
+      "motorbike"
+    ],
+    "pose": [
+      "riding",
+      "seated"
+    ],
+    "setting": [
+      "cherry grove",
+      "city",
+      "mountains",
+      "sea cliffs"
+    ],
+    "view": [
+      "high side",
+      "low side",
+      "profile"
+    ]
+  }
+}

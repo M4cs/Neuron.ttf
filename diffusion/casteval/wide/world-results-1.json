@@ -1,0 +1,482 @@
+{
+  "full": {
+    "0": {
+      "light": 1.0,
+      "light_votes": {
+        "dawn": 0,
+        "daylight": 0,
+        "moonlight": 0,
+        "sunset": 32
+      },
+      "n": 32,
+      "setting": 1.0,
+      "setting_votes": {
+        "canal": 0,
+        "cherry pond": 32,
+        "harbor": 0,
+        "pine lake": 0
+      }
+    },
+    "1": {
+      "light": 1.0,
+      "light_votes": {
+        "dawn": 32,
+        "daylight": 0,
+        "moonlight": 0,
+        "sunset": 0
+      },
+      "n": 32,
+      "setting": 1.0,
+      "setting_votes": {
+        "canal": 0,
+        "cherry pond": 0,
+        "harbor": 32,
+        "pine lake": 0
+      }
+    },
+    "10": {
+      "light": 1.0,
+      "light_votes": {
+        "dawn": 0,
+        "daylight": 32,
+        "moonlight": 0,
+        "sunset": 0
+      },
+      "n": 32,
+      "setting": 1.0,
+      "setting_votes": {
+        "canal": 0,
+        "cherry pond": 0,
+        "harbor": 0,
+        "pine lake": 32
+      }
+    },
+    "11": {
+      "light": 1.0,
+      "light_votes": {
+        "dawn": 32,
+        "daylight": 0,
+        "moonlight": 0,
+        "sunset": 0
+      },
+      "n": 32,
+      "setting": 1.0,
+      "setting_votes": {
+        "canal": 32,
+        "cherry pond": 0,
+        "harbor": 0,
+        "pine lake": 0
+      }
+    },
+    "2": {
+      "light": 1.0,
+      "light_votes": {
+        "dawn": 32,
+        "daylight": 0,
+        "moonlight": 0,
+        "sunset": 0
+      },
+      "n": 32,
+      "setting": 1.0,
+      "setting_votes": {
+        "canal": 0,
+        "cherry pond": 0,
+        "harbor": 0,
+        "pine lake": 32
+      }
+    },
+    "3": {
+      "light": 1.0,
+      "light_votes": {
+        "dawn": 0,
+        "daylight": 0,
+        "moonlight": 0,
+        "sunset": 32
+      },
+      "n": 32,
+      "setting": 1.0,
+      "setting_votes": {
+        "canal": 0,
+        "cherry pond": 0,
+        "harbor": 32,
+        "pine lake": 0
+      }
+    },
+    "4": {
+      "light": 1.0,
+      "light_votes": {
+        "dawn": 32,
+        "daylight": 0,
+        "moonlight": 0,
+        "sunset": 0
+      },
+      "n": 32,
+      "setting": 1.0,
+      "setting_votes": {
+        "canal": 32,
+        "cherry pond": 0,
+        "harbor": 0,
+        "pine lake": 0
+      }
+    },
+    "5": {
+      "light": 1.0,
+      "light_votes": {
+        "dawn": 0,
+        "daylight": 0,
+        "moonlight": 32,
+        "sunset": 0
+      },
+      "n": 32,
+      "setting": 1.0,
+      "setting_votes": {
+        "canal": 0,
+        "cherry pond": 32,
+        "harbor": 0,
+        "pine lake": 0
+      }
+    },
+    "6": {
+      "light": 1.0,
+      "light_votes": {
+        "dawn": 0,
+        "daylight": 0,
+        "moonlight": 32,
+        "sunset": 0
+      },
+      "n": 32,
+      "setting": 1.0,
+      "setting_votes": {
+        "canal": 0,
+        "cherry pond": 0,
+        "harbor": 0,
+        "pine lake": 32
+      }
+    },
+    "7": {
+      "light": 1.0,
+      "light_votes": {
+        "dawn": 0,
+        "daylight": 0,
+        "moonlight": 0,
+        "sunset": 32
+      },
+      "n": 32,
+      "setting": 1.0,
+      "setting_votes": {
+        "canal": 0,
+        "cherry pond": 32,
+        "harbor": 0,
+        "pine lake": 0
+      }
+    },
+    "8": {
+      "light": 1.0,
+      "light_votes": {
+        "dawn": 0,
+        "daylight": 0,
+        "moonlight": 0,
+        "sunset": 32
+      },
+      "n": 32,
+      "setting": 1.0,
+      "setting_votes": {
+        "canal": 0,
+        "cherry pond": 0,
+        "harbor": 0,
+        "pine lake": 32
+      }
+    },
+    "9": {
+      "light": 1.0,
+      "light_votes": {
+        "dawn": 32,
+        "daylight": 0,
+        "moonlight": 0,
+        "sunset": 0
+      },
+      "n": 32,
+      "setting": 1.0,
+      "setting_votes": {
+        "canal": 0,
+        "cherry pond": 32,
+        "harbor": 0,
+        "pine lake": 0
+      }
+    },
+    "held": {
+      "light": 1.0,
+      "light_votes": {
+        "dawn": 96,
+        "daylight": 0,
+        "moonlight": 32,
+        "sunset": 64
+      },
+      "n": 192,
+      "setting": 1.0,
+      "setting_votes": {
+        "canal": 32,
+        "cherry pond": 64,
+        "harbor": 64,
+        "pine lake": 32
+      }
+    },
+    "seen": {
+      "light": 1.0,
+      "light_votes": {
+        "dawn": 64,
+        "daylight": 32,
+        "moonlight": 32,
+        "sunset": 64
+      },
+      "n": 192,
+      "setting": 1.0,
+      "setting_votes": {
+        "canal": 32,
+        "cherry pond": 64,
+        "harbor": 0,
+        "pine lake": 96
+      }
+    }
+  },
+  "outer": {
+    "0": {
+      "light": 1.0,
+      "light_votes": {
+        "dawn": 0,
+        "daylight": 0,
+        "moonlight": 0,
+        "sunset": 32
+      },
+      "n": 32,
+      "setting": 1.0,
+      "setting_votes": {
+        "canal": 0,
+        "cherry pond": 32,
+        "harbor": 0,
+        "pine lake": 0
+      }
+    },
+    "1": {
+      "light": 1.0,
+      "light_votes": {
+        "dawn": 32,
+        "daylight": 0,
+        "moonlight": 0,
+        "sunset": 0
+      },
+      "n": 32,
+      "setting": 1.0,
+      "setting_votes": {
+        "canal": 0,
+        "cherry pond": 0,
+        "harbor": 32,
+        "pine lake": 0
+      }
+    },
+    "10": {
+      "light": 1.0,
+      "light_votes": {
+        "dawn": 0,
+        "daylight": 32,
+        "moonlight": 0,
+        "sunset": 0
+      },
+      "n": 32,
+      "setting": 1.0,
+      "setting_votes": {
+        "canal": 0,
+        "cherry pond": 0,
+        "harbor": 0,
+        "pine lake": 32
+      }
+    },
+    "11": {
+      "light": 1.0,
+      "light_votes": {
+        "dawn": 32,
+        "daylight": 0,
+        "moonlight": 0,
+        "sunset": 0
+      },
+      "n": 32,
+      "setting": 1.0,
+      "setting_votes": {
+        "canal": 32,
+        "cherry pond": 0,
+        "harbor": 0,
+        "pine lake": 0
+      }
+    },
+    "2": {
+      "light": 1.0,
+      "light_votes": {
+        "dawn": 32,
+        "daylight": 0,
+        "moonlight": 0,
+        "sunset": 0
+      },
+      "n": 32,
+      "setting": 1.0,
+      "setting_votes": {
+        "canal": 0,
+        "cherry pond": 0,
+        "harbor": 0,
+        "pine lake": 32
+      }
+    },
+    "3": {
+      "light": 1.0,
+      "light_votes": {
+        "dawn": 0,
+        "daylight": 0,
+        "moonlight": 0,
+        "sunset": 32
+      },
+      "n": 32,
+      "setting": 1.0,
+      "setting_votes": {
+        "canal": 0,
+        "cherry pond": 0,
+        "harbor": 32,
+        "pine lake": 0
+      }
+    },
+    "4": {
+      "light": 1.0,
+      "light_votes": {
+        "dawn": 32,
+        "daylight": 0,
+        "moonlight": 0,
+        "sunset": 0
+      },
+      "n": 32,
+      "setting": 1.0,
+      "setting_votes": {
+        "canal": 32,
+        "cherry pond": 0,
+        "harbor": 0,
+        "pine lake": 0
+      }
+    },
+    "5": {
+      "light": 1.0,
+      "light_votes": {
+        "dawn": 0,
+        "daylight": 0,
+        "moonlight": 32,
+        "sunset": 0
+      },
+      "n": 32,
+      "setting": 1.0,
+      "setting_votes": {
+        "canal": 0,
+        "cherry pond": 32,
+        "harbor": 0,
+        "pine lake": 0
+      }
+    },
+    "6": {
+      "light": 1.0,
+      "light_votes": {
+        "dawn": 0,
+        "daylight": 0,
+        "moonlight": 32,
+        "sunset": 0
+      },
+      "n": 32,
+      "setting": 1.0,
+      "setting_votes": {
+        "canal": 0,
+        "cherry pond": 0,
+        "harbor": 0,
+        "pine lake": 32
+      }
+    },
+    "7": {
+      "light": 1.0,
+      "light_votes": {
+        "dawn": 0,
+        "daylight": 0,
+        "moonlight": 0,
+        "sunset": 32
+      },
+      "n": 32,
+      "setting": 1.0,
+      "setting_votes": {
+        "canal": 0,
+        "cherry pond": 32,
+        "harbor": 0,
+        "pine lake": 0
+      }
+    },
+    "8": {
+      "light": 1.0,
+      "light_votes": {
+        "dawn": 0,
+        "daylight": 0,
+        "moonlight": 0,
+        "sunset": 32
+      },
+      "n": 32,
+      "setting": 1.0,
+      "setting_votes": {
+        "canal": 0,
+        "cherry pond": 0,
+        "harbor": 0,
+        "pine lake": 32
+      }
+    },
+    "9": {
+      "light": 1.0,
+      "light_votes": {
+        "dawn": 32,
+        "daylight": 0,
+        "moonlight": 0,
+        "sunset": 0
+      },
+      "n": 32,
+      "setting": 1.0,
+      "setting_votes": {
+        "canal": 0,
+        "cherry pond": 32,
+        "harbor": 0,
+        "pine lake": 0
+      }
+    },
+    "held": {
+      "light": 1.0,
+      "light_votes": {
+        "dawn": 96,
+        "daylight": 0,
+        "moonlight": 32,
+        "sunset": 64
+      },
+      "n": 192,
+      "setting": 1.0,
+      "setting_votes": {
+        "canal": 32,
+        "cherry pond": 64,
+        "harbor": 64,
+        "pine lake": 32
+      }
+    },
+    "seen": {
+      "light": 1.0,
+      "light_votes": {
+        "dawn": 64,
+        "daylight": 32,
+        "moonlight": 32,
+        "sunset": 64
+      },
+      "n": 192,
+      "setting": 1.0,
+      "setting_votes": {
+        "canal": 32,
+        "cherry pond": 64,
+        "harbor": 0,
+        "pine lake": 96
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+<div class="workspace" id="work" tabindex="-1">
+  <section class="viewer proofpane" aria-label="Script-free landscape player">
+    <div class="stage">
+      <pre id="art" contenteditable="plaintext-only" aria-label="Editable text rendered with Neuron @@NAME@@" dir="ltr" spellcheck="false" translate="no" autocapitalize="off" autocorrect="off">@@LINE@@</pre>
+    </div>
+    <div class="transport">
+      <div class="tools">
+        <span class="proofTitle">Adjust <code>PLAY</code> to step through the font.</span>
+        <label class="reveal"><input id="raw" type="checkbox" aria-label="Reveal source text"><span class="toText">[icon:text] Text</span><span class="toArt">[icon:art] Image</span></label>
+      </div>
+      @@STEPS@@
+    </div>
+  </section>
+  <aside class="panel proof-info">
+    <div><small class="tag">No JavaScript</small><h2>One line of type</h2></div>
+    <p class="description">This whole landscape is editable text. The action sets the framing. No foreground characters appear.</p>
+    <div class="phrase"><small>Starting caption · Layout A · Seeds 0</small><p>@@OPENING@@</p></div>
+    <ol>
+      <li>Choose <strong>0</strong> for the hidden grid, <strong>8</strong> for the coarse preview or <strong>16</strong> for the fine result.</li>
+      <li>Choose <strong>Text</strong> to edit the caption before <code>|</code>. Use exact words from the guide. You can also paste a full line from the editor.</li>
+      <li>Try changing the letter just after <code>|</code> to any of <code>A–H</code> for a new layout. Keep the next 3,840 characters and final period.</li>
+      <li>Choose <strong>Image</strong> to put the font back.</li>
+    </ol>
+    <details class="proof-prompts"><summary>All @@COUNT@@ captions [icon:plus]</summary><div>@@LIST@@</div></details>
+    <p class="small">Reload this page to restore the original line.</p>
+  </aside>
+</div>

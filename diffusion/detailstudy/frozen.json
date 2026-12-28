@@ -1,0 +1,118 @@
+{
+  "shape": [
+    11520,
+    128,
+    192
+  ],
+  "dtype": "uint8",
+  "palette": [
+    [
+      23,
+      20,
+      38
+    ],
+    [
+      56,
+      50,
+      81
+    ],
+    [
+      116,
+      73,
+      151
+    ],
+    [
+      187,
+      131,
+      217
+    ],
+    [
+      119,
+      56,
+      70
+    ],
+    [
+      222,
+      87,
+      72
+    ],
+    [
+      255,
+      150,
+      84
+    ],
+    [
+      255,
+      210,
+      119
+    ],
+    [
+      255,
+      241,
+      201
+    ],
+    [
+      23,
+      75,
+      99
+    ],
+    [
+      37,
+      138,
+      150
+    ],
+    [
+      99,
+      206,
+      191
+    ],
+    [
+      182,
+      231,
+      219
+    ],
+    [
+      82,
+      132,
+      78
+    ],
+    [
+      178,
+      207,
+      95
+    ],
+    [
+      250,
+      148,
+      171
+    ]
+  ],
+  "segmentation": [
+    "environment",
+    "actor",
+    "interactive prop",
+    "foreground"
+  ],
+  "split": {
+    "train": 8640,
+    "test_combo": 576,
+    "test_design": 2160,
+    "test_both": 144
+  },
+  "plan": "2b5fe25e7a99d8f2a72d5e9c292209c31313a6b5a62c1d890a39646361b0e8c4",
+  "uniqueImages": 11520,
+  "uniqueSeeds": 11520,
+  "coordinates": "anchors, sun center and horizon use 2*x + 0.5. Sun radius doubles. actorBounds are inclusive visible mask bounds.",
+  "reference": {
+    "scenes.u8": "ce608c8fb1de5495b2795f48657ef90415324ca8db81dccc316674f034669b06",
+    "masks.u8": "d4d139e3cf7618d941ec4b2d5afd6ba6df612937e4a9b40bc7ee91dd8d5dc15f",
+    "rows.jsonl": "b91d9db4fbf25b15269298ed38e58eeeabf4b6d1c66e6a36198a1380fa36a4d1",
+    "palette.json": "a53a1da1e1aea9e4a2f7dfd4f6cbdbaf08cda6fce0f3c840bb0d5e569cc1b051"
+  },
+  "hashes": {
+    "scenes.u8": "e6510f52d2015487b538fedc4992d5a5810ff60590aadff5c9de45999fb33283",
+    "masks.u8": "6beecf102ccbd57d761f63f9c2bf173d09ccd9bac03d58ff40012329ba886dd3",
+    "rows.jsonl": "8403186e050b5aa01345c08eced187bd887e0297662403aefdeaa7e72cca51c3",
+    "palette.json": "a53a1da1e1aea9e4a2f7dfd4f6cbdbaf08cda6fce0f3c840bb0d5e569cc1b051"
+  }
+}

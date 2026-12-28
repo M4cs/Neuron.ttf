@@ -1,0 +1,262 @@
+{
+  "edition": {
+    "name": "Wide",
+    "dateUTC": "2026-12-28",
+    "conditions": 12288,
+    "contextClasses": 81,
+    "drawChars": 32,
+    "quantiles": 16,
+    "boundaryRows": 2348
+  },
+  "pair": "wide",
+  "sources": {
+    "96": "f589e6d4c4757abb3ac2e21a1c1153b714fa4beed7fc3233bde66b4b25ecb7ca",
+    "192": "4b33c826119dfc58026de14afa1dca4bd18bc61e2e42567ce0179605cc4be913"
+  },
+  "samples": [
+    [
+      "a blue cat reading by the water",
+      0
+    ],
+    [
+      "a blue toad driving a car",
+      0
+    ],
+    [
+      "a blue toad driving a car",
+      1
+    ],
+    [
+      "a blue toad driving a car",
+      2
+    ],
+    [
+      "a blue toad driving a car",
+      3
+    ],
+    [
+      "a blue toad driving a car",
+      4
+    ],
+    [
+      "a blue toad driving a car",
+      5
+    ],
+    [
+      "a blue toad driving a car",
+      6
+    ],
+    [
+      "a blue toad driving a car",
+      7
+    ],
+    [
+      "a blue toad driving a car",
+      8
+    ],
+    [
+      "a blue toad driving a car",
+      9
+    ],
+    [
+      "a blue toad driving a car",
+      10
+    ],
+    [
+      "a blue toad driving a car",
+      11
+    ],
+    [
+      "a blue toad driving a car",
+      12
+    ],
+    [
+      "a blue toad driving a car",
+      13
+    ],
+    [
+      "a blue toad driving a car",
+      14
+    ],
+    [
+      "a blue toad driving a car",
+      15
+    ],
+    [
+      "a blue toad driving a car",
+      16
+    ],
+    [
+      "a blue toad driving a car",
+      17
+    ],
+    [
+      "a blue toad driving a car",
+      18
+    ],
+    [
+      "a blue toad driving a car",
+      19
+    ],
+    [
+      "a blue toad driving a car",
+      20
+    ],
+    [
+      "a blue toad driving a car",
+      21
+    ],
+    [
+      "a blue toad driving a car",
+      22
+    ],
+    [
+      "a blue toad driving a car",
+      23
+    ],
+    [
+      "a blue toad driving a car",
+      24
+    ],
+    [
+      "a blue toad driving a car",
+      25
+    ],
+    [
+      "a blue toad driving a car",
+      26
+    ],
+    [
+      "a blue toad driving a car",
+      27
+    ],
+    [
+      "a blue toad driving a car",
+      28
+    ],
+    [
+      "a blue toad driving a car",
+      29
+    ],
+    [
+      "a blue toad driving a car",
+      30
+    ],
+    [
+      "a blue toad driving a car",
+      31
+    ],
+    [
+      "a blue toad driving a car",
+      32
+    ],
+    [
+      "a blue toad driving a car",
+      5218
+    ],
+    [
+      "a blue toad driving a car",
+      999999999
+    ],
+    [
+      "a cat playing the piano",
+      0
+    ],
+    [
+      "a flying rabbit in the moonlight",
+      0
+    ],
+    [
+      "a fox playing guitar in a quiet harbor at sunset",
+      0
+    ],
+    [
+      "a golden owl playing the keyboard at sunrise",
+      0
+    ],
+    [
+      "a green toad playing a guitar by the canal",
+      0
+    ],
+    [
+      "a lonely robot fishing beneath a cherry blossom tree at sunset",
+      0
+    ],
+    [
+      "a purple winged fox",
+      0
+    ],
+    [
+      "a robot reading a book beside a pine forest lake at dawn",
+      0
+    ],
+    [
+      "a rose rabbit driving a car by a lake at sunset",
+      0
+    ],
+    [
+      "an owl fishing",
+      999999999
+    ],
+    [
+      "an owl fishing beside a city canal at dawn",
+      0
+    ],
+    [
+      "fox strumming a guitar above the lighthouse at sunrise",
+      999999999
+    ],
+    [
+      "the blue frog steering a car by the canal at dusk",
+      999999999
+    ],
+    [
+      "the purple winged fox",
+      999999999
+    ]
+  ],
+  "opening": {
+    "masked": [
+      1536,
+      1320,
+      1141,
+      967,
+      797,
+      608,
+      423,
+      212,
+      0
+    ],
+    "stages": {
+      "96": [
+        "d66fbc15aff6dc6fa8b536f3f7b718257cd1176c45ec38a4b72e3d8e878d5482",
+        "91a55bc1c3faadda0d200d6c4c76e77bd3164a18e1a251e60a42a8dbbad0328c",
+        "0ba885925848b190b841403ff2b2347213ed4238a979d2961abecea8a2563019",
+        "4dc520e3cec2f3805c1b625e37ebda6960db7135640fef599552fa5b254bcd10",
+        "5c3bb59b614bff3bb42775bc438ae359d1d6c121999f362b2d48df6effc704e8",
+        "cf196a3aa2a4338b628a7892b7fa35218fc28a91089e4def2162f02fe0b85ba4",
+        "7c0e5131e0db771230a97d93d4d7bd464e96506b3702e743717c29c9617d8066",
+        "1c8f548136492aa2bb4b5d43213c27db91f625f84b3e0520c370cdf128583176",
+        "e8d3636aae3c6503cbacf56eb205229db044e47e8cf9cc9ae9b4c9c253a279cb"
+      ],
+      "192": [
+        "97f48501a191709dcd6696ef043d5d275988683dfa1f42632413297ad2449d10",
+        "be9585aa112e08f8a2f8f2468b0c59e5a364b976f91397e6a9ec6eabe6d2b278",
+        "960dae58ac34e35bf7b36c72cbe5909038b0f91aab7903dbbbd33caf0c68045f",
+        "ec0612fb793be04dad1f3c5845ae5f1c42aa9387a78d7d3a6a267220d674cc2c",
+        "a42de3510d51f14db02917e05afcfd14f595ac273839ff9be906fb7e50522917",
+        "d7730fd33e658f610cb986e3ec4343ce4f49b0cad0dadf2e06912c51098dd0c8",
+        "6b976a2092f54e6d83e79e386c135d19495a4c731f0f41ce098dc980571bbc5a",
+        "019058a7fe5508c772b8dd3f8540324e7e6d6f72c6d177e5daed8c696257a0b6",
+        "dbf56240ca0c297c9163b8bdfbd8175232500e9ce6aa1ae2e8cdb57c02d16d12"
+      ]
+    }
+  },
+  "uniqueOpeningRasters": 35,
+  "exactLatentsPerFont": 691200,
+  "exactDecodedSites": 13824000,
+  "medianHarfBuzzMs": {
+    "96": 7.49,
+    "192": 7.316
+  }
+}

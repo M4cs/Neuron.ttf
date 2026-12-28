@@ -1,0 +1,212 @@
+{
+  "all": {
+    "alphaValues": [
+      0,
+      255
+    ],
+    "atLeast10": 308,
+    "atLeast3": 5439,
+    "atLeast5": 3656,
+    "distinctCaptions": 32518,
+    "distinctSubjects": 6135,
+    "empty": 0,
+    "fillPercentiles": [
+      0.28515625,
+      0.53125,
+      0.625,
+      0.69921875,
+      0.84765625
+    ],
+    "meanVisible": 0.6080017370697589,
+    "n": 32598,
+    "opaque": 0,
+    "quartiles": [
+      1.0,
+      4.0,
+      5.0,
+      7.0,
+      17.0
+    ],
+    "singletonSubjects": 213,
+    "top": [
+      [
+        "pallet",
+        17
+      ],
+      [
+        "pheasant",
+        15
+      ],
+      [
+        "carnival mask",
+        14
+      ],
+      [
+        "camping pillow",
+        14
+      ],
+      [
+        "milk churn",
+        14
+      ],
+      [
+        "mahjong tile",
+        14
+      ],
+      [
+        "spork",
+        14
+      ],
+      [
+        "platform shoe",
+        14
+      ]
+    ],
+    "top10share": 0.004417448923246825
+  },
+  "duplicates": {
+    "exactRGBAExcess": 0,
+    "near": 68,
+    "nearCrossSplit": 8,
+    "sameOrMirroredMaskExcess": 2096,
+    "sameOrMirroredVisibleExcess": 0,
+    "similarShapePairs": 14931,
+    "withinSubjectPairs": 88093
+  },
+  "format": "uint8 RGBA, native 16x16, upstream Parquet order within sampled groups",
+  "keywordHits": 7,
+  "labels": "d78aac5dc139bbd7665ae04bb3c8ad02845979a7d83401347bfd26d28b4e96f2",
+  "manifest": "bd90329f541cf79cc4091c207f9f6fbff1129734e85135bc4664a2fdb5950089",
+  "pixels": "172acd077c18390df6a22dee65ea26703958c2ae85353ed259fddceba63e68c6",
+  "train": {
+    "alphaValues": [
+      0,
+      255
+    ],
+    "atLeast10": 207,
+    "atLeast3": 5281,
+    "atLeast5": 3382,
+    "distinctCaptions": 30489,
+    "distinctSubjects": 6120,
+    "empty": 0,
+    "fillPercentiles": [
+      0.28515625,
+      0.53125,
+      0.625,
+      0.69921875,
+      0.84375
+    ],
+    "meanVisible": 0.6080719363747954,
+    "n": 30550,
+    "opaque": 0,
+    "quartiles": [
+      1.0,
+      3.0,
+      5.0,
+      6.0,
+      16.0
+    ],
+    "singletonSubjects": 257,
+    "top": [
+      [
+        "pallet",
+        16
+      ],
+      [
+        "milk churn",
+        14
+      ],
+      [
+        "warning beacon light",
+        14
+      ],
+      [
+        "chicken tenders",
+        14
+      ],
+      [
+        "deadbolt lock",
+        14
+      ],
+      [
+        "comic book",
+        14
+      ],
+      [
+        "bowman",
+        14
+      ],
+      [
+        "pheasant",
+        13
+      ]
+    ],
+    "top10share": 0.004549918166939443
+  },
+  "validation": {
+    "alphaValues": [
+      0,
+      255
+    ],
+    "atLeast10": 0,
+    "atLeast3": 46,
+    "atLeast5": 0,
+    "distinctCaptions": 2046,
+    "distinctSubjects": 1631,
+    "empty": 0,
+    "fillPercentiles": [
+      0.2890625,
+      0.5234375,
+      0.62109375,
+      0.703125,
+      0.859375
+    ],
+    "meanVisible": 0.6069545745849609,
+    "n": 2048,
+    "opaque": 0,
+    "quartiles": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      4.0
+    ],
+    "singletonSubjects": 1267,
+    "top": [
+      [
+        "potato wedges",
+        4
+      ],
+      [
+        "hexagonal gem",
+        4
+      ],
+      [
+        "pair of pliers",
+        4
+      ],
+      [
+        "seed pouch",
+        4
+      ],
+      [
+        "hourglass amulet",
+        4
+      ],
+      [
+        "boombox",
+        4
+      ],
+      [
+        "trapdoor",
+        4
+      ],
+      [
+        "shoulder bag",
+        3
+      ]
+    ],
+    "top10share": 0.01806640625,
+    "unseenSubjectRows": 19
+  }
+}

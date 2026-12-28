@@ -1,0 +1,1386 @@
+{
+  "peak": 316669952,
+  "scales": {
+    "1": {
+      "controls": {
+        "calibration": [
+          {
+            "count": 240,
+            "hits": [
+              240,
+              0,
+              0
+            ],
+            "mean_attached": 0.9995070099830627,
+            "unanimous": 240
+          },
+          {
+            "count": 240,
+            "hits": [
+              0,
+              240,
+              0
+            ],
+            "mean_attached": 0.0006120542529970407,
+            "unanimous": 240
+          },
+          {
+            "count": 240,
+            "hits": [
+              0,
+              0,
+              240
+            ],
+            "mean_attached": 0.0006680605583824217,
+            "unanimous": 240
+          }
+        ],
+        "harespring": [
+          {
+            "count": 192,
+            "hits": [
+              192,
+              0,
+              0
+            ],
+            "mean_attached": 0.9999228119850159,
+            "unanimous": 192
+          },
+          {
+            "count": 192,
+            "hits": [
+              0,
+              192,
+              0
+            ],
+            "mean_attached": 0.004186476115137339,
+            "unanimous": 191
+          },
+          {
+            "count": 192,
+            "hits": [
+              1,
+              0,
+              191
+            ],
+            "mean_attached": 0.02541278302669525,
+            "unanimous": 188
+          }
+        ],
+        "lop": [
+          {
+            "count": 192,
+            "hits": [
+              192,
+              0,
+              0
+            ],
+            "mean_attached": 0.9994685053825378,
+            "unanimous": 192
+          },
+          {
+            "count": 192,
+            "hits": [
+              0,
+              192,
+              0
+            ],
+            "mean_attached": 0.004932747688144445,
+            "unanimous": 191
+          },
+          {
+            "count": 192,
+            "hits": [
+              0,
+              0,
+              192
+            ],
+            "mean_attached": 0.0039156400598585606,
+            "unanimous": 192
+          }
+        ],
+        "test_action": [
+          {
+            "count": 576,
+            "hits": [
+              576,
+              0,
+              0
+            ],
+            "mean_attached": 0.9997772574424744,
+            "unanimous": 576
+          },
+          {
+            "count": 576,
+            "hits": [
+              0,
+              576,
+              0
+            ],
+            "mean_attached": 0.003690006909891963,
+            "unanimous": 574
+          },
+          {
+            "count": 576,
+            "hits": [
+              1,
+              0,
+              575
+            ],
+            "mean_attached": 0.011975028552114964,
+            "unanimous": 572
+          }
+        ],
+        "velvet": [
+          {
+            "count": 192,
+            "hits": [
+              192,
+              0,
+              0
+            ],
+            "mean_attached": 0.9999402165412903,
+            "unanimous": 192
+          },
+          {
+            "count": 192,
+            "hits": [
+              0,
+              192,
+              0
+            ],
+            "mean_attached": 0.0019507971592247486,
+            "unanimous": 192
+          },
+          {
+            "count": 192,
+            "hits": [
+              0,
+              0,
+              192
+            ],
+            "mean_attached": 0.0065966639667749405,
+            "unanimous": 192
+          }
+        ]
+      },
+      "new": {
+        "authored/fixed/all": {
+          "count": 30,
+          "hits": [
+            30,
+            0,
+            0
+          ],
+          "mean_attached": 0.9976348280906677,
+          "unanimous": 30
+        },
+        "authored/fixed/harespring": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9999527931213379,
+          "unanimous": 10
+        },
+        "authored/fixed/lop": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9929598569869995,
+          "unanimous": 10
+        },
+        "authored/fixed/velvet": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.999991774559021,
+          "unanimous": 10
+        },
+        "authored/varied/all": {
+          "count": 30,
+          "hits": [
+            30,
+            0,
+            0
+          ],
+          "mean_attached": 0.998598039150238,
+          "unanimous": 30
+        },
+        "authored/varied/harespring": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9999588131904602,
+          "unanimous": 10
+        },
+        "authored/varied/lop": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9958423376083374,
+          "unanimous": 10
+        },
+        "authored/varied/velvet": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9999931454658508,
+          "unanimous": 10
+        },
+        "hybrid/fixed/all": {
+          "count": 30,
+          "hits": [
+            30,
+            0,
+            0
+          ],
+          "mean_attached": 0.9973065853118896,
+          "unanimous": 30
+        },
+        "hybrid/fixed/harespring": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9999581575393677,
+          "unanimous": 10
+        },
+        "hybrid/fixed/lop": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9919724464416504,
+          "unanimous": 10
+        },
+        "hybrid/fixed/velvet": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.999988853931427,
+          "unanimous": 10
+        },
+        "hybrid/varied/all": {
+          "count": 30,
+          "hits": [
+            30,
+            0,
+            0
+          ],
+          "mean_attached": 0.9989476799964905,
+          "unanimous": 30
+        },
+        "hybrid/varied/harespring": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9998903274536133,
+          "unanimous": 10
+        },
+        "hybrid/varied/lop": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9969695806503296,
+          "unanimous": 10
+        },
+        "hybrid/varied/velvet": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9999831318855286,
+          "unanimous": 10
+        },
+        "learned/fixed/all": {
+          "count": 30,
+          "hits": [
+            30,
+            0,
+            0
+          ],
+          "mean_attached": 0.9973164796829224,
+          "unanimous": 30
+        },
+        "learned/fixed/harespring": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9999585151672363,
+          "unanimous": 10
+        },
+        "learned/fixed/lop": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9920021891593933,
+          "unanimous": 10
+        },
+        "learned/fixed/velvet": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9999887347221375,
+          "unanimous": 10
+        },
+        "learned/varied/all": {
+          "count": 30,
+          "hits": [
+            30,
+            0,
+            0
+          ],
+          "mean_attached": 0.9989537596702576,
+          "unanimous": 30
+        },
+        "learned/varied/harespring": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9998905062675476,
+          "unanimous": 10
+        },
+        "learned/varied/lop": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9969877004623413,
+          "unanimous": 10
+        },
+        "learned/varied/velvet": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9999829530715942,
+          "unanimous": 10
+        },
+        "noise/fixed/all": {
+          "count": 30,
+          "hits": [
+            30,
+            0,
+            0
+          ],
+          "mean_attached": 0.9897887706756592,
+          "unanimous": 30
+        },
+        "noise/fixed/harespring": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9997962117195129,
+          "unanimous": 10
+        },
+        "noise/fixed/lop": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9695936441421509,
+          "unanimous": 10
+        },
+        "noise/fixed/velvet": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9999767541885376,
+          "unanimous": 10
+        },
+        "noise/varied/all": {
+          "count": 30,
+          "hits": [
+            30,
+            0,
+            0
+          ],
+          "mean_attached": 0.9950060248374939,
+          "unanimous": 30
+        },
+        "noise/varied/harespring": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9997631311416626,
+          "unanimous": 10
+        },
+        "noise/varied/lop": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9852771759033203,
+          "unanimous": 10
+        },
+        "noise/varied/velvet": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9999778866767883,
+          "unanimous": 10
+        },
+        "projected/fixed/all": {
+          "count": 30,
+          "hits": [
+            30,
+            0,
+            0
+          ],
+          "mean_attached": 0.9969271421432495,
+          "unanimous": 30
+        },
+        "projected/fixed/harespring": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.999957263469696,
+          "unanimous": 10
+        },
+        "projected/fixed/lop": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.990838348865509,
+          "unanimous": 10
+        },
+        "projected/fixed/velvet": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9999856948852539,
+          "unanimous": 10
+        },
+        "projected/varied/all": {
+          "count": 30,
+          "hits": [
+            30,
+            0,
+            0
+          ],
+          "mean_attached": 0.998784601688385,
+          "unanimous": 30
+        },
+        "projected/varied/harespring": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9998576045036316,
+          "unanimous": 10
+        },
+        "projected/varied/lop": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.996512770652771,
+          "unanimous": 10
+        },
+        "projected/varied/velvet": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9999833106994629,
+          "unanimous": 10
+        },
+        "stretch/fixed/all": {
+          "count": 30,
+          "hits": [
+            30,
+            0,
+            0
+          ],
+          "mean_attached": 0.9974372982978821,
+          "unanimous": 30
+        },
+        "stretch/fixed/harespring": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.999950110912323,
+          "unanimous": 10
+        },
+        "stretch/fixed/lop": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9923823475837708,
+          "unanimous": 10
+        },
+        "stretch/fixed/velvet": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9999793767929077,
+          "unanimous": 10
+        },
+        "stretch/varied/all": {
+          "count": 30,
+          "hits": [
+            30,
+            0,
+            0
+          ],
+          "mean_attached": 0.9989280104637146,
+          "unanimous": 30
+        },
+        "stretch/varied/harespring": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9999192357063293,
+          "unanimous": 10
+        },
+        "stretch/varied/lop": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9968835115432739,
+          "unanimous": 10
+        },
+        "stretch/varied/velvet": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9999814033508301,
+          "unanimous": 10
+        }
+      },
+      "wide": {
+        "all": {
+          "count": 32,
+          "hits": [
+            32,
+            0,
+            0
+          ],
+          "mean_attached": 0.9991601705551147,
+          "unanimous": 32
+        },
+        "harespring": {
+          "count": 12,
+          "hits": [
+            12,
+            0,
+            0
+          ],
+          "mean_attached": 0.9999459385871887,
+          "unanimous": 12
+        },
+        "lop": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9973819851875305,
+          "unanimous": 10
+        },
+        "velvet": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.999995231628418,
+          "unanimous": 10
+        }
+      }
+    },
+    "2": {
+      "controls": {
+        "calibration": [
+          {
+            "count": 240,
+            "hits": [
+              240,
+              0,
+              0
+            ],
+            "mean_attached": 0.999617874622345,
+            "unanimous": 240
+          },
+          {
+            "count": 240,
+            "hits": [
+              0,
+              240,
+              0
+            ],
+            "mean_attached": 0.00030875945230945945,
+            "unanimous": 240
+          },
+          {
+            "count": 240,
+            "hits": [
+              0,
+              0,
+              240
+            ],
+            "mean_attached": 0.00037121641798876226,
+            "unanimous": 240
+          }
+        ],
+        "harespring": [
+          {
+            "count": 192,
+            "hits": [
+              192,
+              0,
+              0
+            ],
+            "mean_attached": 0.999932587146759,
+            "unanimous": 192
+          },
+          {
+            "count": 192,
+            "hits": [
+              0,
+              192,
+              0
+            ],
+            "mean_attached": 0.004591414704918861,
+            "unanimous": 191
+          },
+          {
+            "count": 192,
+            "hits": [
+              0,
+              0,
+              192
+            ],
+            "mean_attached": 0.008359468542039394,
+            "unanimous": 192
+          }
+        ],
+        "lop": [
+          {
+            "count": 192,
+            "hits": [
+              192,
+              0,
+              0
+            ],
+            "mean_attached": 0.9997544884681702,
+            "unanimous": 192
+          },
+          {
+            "count": 192,
+            "hits": [
+              0,
+              192,
+              0
+            ],
+            "mean_attached": 0.007478151470422745,
+            "unanimous": 192
+          },
+          {
+            "count": 192,
+            "hits": [
+              0,
+              0,
+              192
+            ],
+            "mean_attached": 0.004090816713869572,
+            "unanimous": 192
+          }
+        ],
+        "test_action": [
+          {
+            "count": 576,
+            "hits": [
+              576,
+              0,
+              0
+            ],
+            "mean_attached": 0.999882161617279,
+            "unanimous": 576
+          },
+          {
+            "count": 576,
+            "hits": [
+              0,
+              576,
+              0
+            ],
+            "mean_attached": 0.004444459453225136,
+            "unanimous": 575
+          },
+          {
+            "count": 576,
+            "hits": [
+              0,
+              0,
+              576
+            ],
+            "mean_attached": 0.006495777051895857,
+            "unanimous": 575
+          }
+        ],
+        "velvet": [
+          {
+            "count": 192,
+            "hits": [
+              192,
+              0,
+              0
+            ],
+            "mean_attached": 0.9999592304229736,
+            "unanimous": 192
+          },
+          {
+            "count": 192,
+            "hits": [
+              0,
+              192,
+              0
+            ],
+            "mean_attached": 0.0012638134649023414,
+            "unanimous": 192
+          },
+          {
+            "count": 192,
+            "hits": [
+              0,
+              0,
+              192
+            ],
+            "mean_attached": 0.007037047296762466,
+            "unanimous": 191
+          }
+        ]
+      },
+      "new": {
+        "authored/fixed/all": {
+          "count": 30,
+          "hits": [
+            30,
+            0,
+            0
+          ],
+          "mean_attached": 0.9984591603279114,
+          "unanimous": 30
+        },
+        "authored/fixed/harespring": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.999933123588562,
+          "unanimous": 10
+        },
+        "authored/fixed/lop": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9954813122749329,
+          "unanimous": 10
+        },
+        "authored/fixed/velvet": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9999628067016602,
+          "unanimous": 10
+        },
+        "authored/varied/all": {
+          "count": 30,
+          "hits": [
+            30,
+            0,
+            0
+          ],
+          "mean_attached": 0.9986059665679932,
+          "unanimous": 30
+        },
+        "authored/varied/harespring": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9999296069145203,
+          "unanimous": 10
+        },
+        "authored/varied/lop": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9959222078323364,
+          "unanimous": 10
+        },
+        "authored/varied/velvet": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9999663233757019,
+          "unanimous": 10
+        },
+        "hybrid/fixed/all": {
+          "count": 30,
+          "hits": [
+            30,
+            0,
+            0
+          ],
+          "mean_attached": 0.9980694651603699,
+          "unanimous": 30
+        },
+        "hybrid/fixed/harespring": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9999224543571472,
+          "unanimous": 10
+        },
+        "hybrid/fixed/lop": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9943281412124634,
+          "unanimous": 10
+        },
+        "hybrid/fixed/velvet": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9999577403068542,
+          "unanimous": 10
+        },
+        "hybrid/varied/all": {
+          "count": 30,
+          "hits": [
+            30,
+            0,
+            0
+          ],
+          "mean_attached": 0.9983871579170227,
+          "unanimous": 30
+        },
+        "hybrid/varied/harespring": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9999111294746399,
+          "unanimous": 10
+        },
+        "hybrid/varied/lop": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9952909350395203,
+          "unanimous": 10
+        },
+        "hybrid/varied/velvet": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9999592900276184,
+          "unanimous": 10
+        },
+        "learned/fixed/all": {
+          "count": 30,
+          "hits": [
+            30,
+            0,
+            0
+          ],
+          "mean_attached": 0.9980686902999878,
+          "unanimous": 30
+        },
+        "learned/fixed/harespring": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9999226331710815,
+          "unanimous": 10
+        },
+        "learned/fixed/lop": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9943259358406067,
+          "unanimous": 10
+        },
+        "learned/fixed/velvet": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9999574422836304,
+          "unanimous": 10
+        },
+        "learned/varied/all": {
+          "count": 30,
+          "hits": [
+            30,
+            0,
+            0
+          ],
+          "mean_attached": 0.9983714818954468,
+          "unanimous": 30
+        },
+        "learned/varied/harespring": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9999104738235474,
+          "unanimous": 10
+        },
+        "learned/varied/lop": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.995245099067688,
+          "unanimous": 10
+        },
+        "learned/varied/velvet": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9999591112136841,
+          "unanimous": 10
+        },
+        "noise/fixed/all": {
+          "count": 30,
+          "hits": [
+            30,
+            0,
+            0
+          ],
+          "mean_attached": 0.9940186738967896,
+          "unanimous": 30
+        },
+        "noise/fixed/harespring": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9997872114181519,
+          "unanimous": 10
+        },
+        "noise/fixed/lop": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9823800921440125,
+          "unanimous": 10
+        },
+        "noise/fixed/velvet": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9998885989189148,
+          "unanimous": 10
+        },
+        "noise/varied/all": {
+          "count": 30,
+          "hits": [
+            30,
+            0,
+            0
+          ],
+          "mean_attached": 0.9956414103507996,
+          "unanimous": 30
+        },
+        "noise/varied/harespring": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.999805748462677,
+          "unanimous": 10
+        },
+        "noise/varied/lop": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9872434735298157,
+          "unanimous": 10
+        },
+        "noise/varied/velvet": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9998750686645508,
+          "unanimous": 10
+        },
+        "projected/fixed/all": {
+          "count": 30,
+          "hits": [
+            30,
+            0,
+            0
+          ],
+          "mean_attached": 0.9978926181793213,
+          "unanimous": 30
+        },
+        "projected/fixed/harespring": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9999228715896606,
+          "unanimous": 10
+        },
+        "projected/fixed/lop": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9937968254089355,
+          "unanimous": 10
+        },
+        "projected/fixed/velvet": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9999586343765259,
+          "unanimous": 10
+        },
+        "projected/varied/all": {
+          "count": 30,
+          "hits": [
+            30,
+            0,
+            0
+          ],
+          "mean_attached": 0.9982234835624695,
+          "unanimous": 30
+        },
+        "projected/varied/harespring": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9999018907546997,
+          "unanimous": 10
+        },
+        "projected/varied/lop": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9948083162307739,
+          "unanimous": 10
+        },
+        "projected/varied/velvet": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9999600648880005,
+          "unanimous": 10
+        },
+        "stretch/fixed/all": {
+          "count": 30,
+          "hits": [
+            30,
+            0,
+            0
+          ],
+          "mean_attached": 0.9982608556747437,
+          "unanimous": 30
+        },
+        "stretch/fixed/harespring": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9999018907546997,
+          "unanimous": 10
+        },
+        "stretch/fixed/lop": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9949337840080261,
+          "unanimous": 10
+        },
+        "stretch/fixed/velvet": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9999469518661499,
+          "unanimous": 10
+        },
+        "stretch/varied/all": {
+          "count": 30,
+          "hits": [
+            30,
+            0,
+            0
+          ],
+          "mean_attached": 0.998512327671051,
+          "unanimous": 30
+        },
+        "stretch/varied/harespring": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9998883008956909,
+          "unanimous": 10
+        },
+        "stretch/varied/lop": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9956935048103333,
+          "unanimous": 10
+        },
+        "stretch/varied/velvet": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9999552965164185,
+          "unanimous": 10
+        }
+      },
+      "wide": {
+        "all": {
+          "count": 32,
+          "hits": [
+            32,
+            0,
+            0
+          ],
+          "mean_attached": 0.9997054934501648,
+          "unanimous": 32
+        },
+        "harespring": {
+          "count": 12,
+          "hits": [
+            12,
+            0,
+            0
+          ],
+          "mean_attached": 0.9999051690101624,
+          "unanimous": 12
+        },
+        "lop": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.9991843104362488,
+          "unanimous": 10
+        },
+        "velvet": {
+          "count": 10,
+          "hits": [
+            10,
+            0,
+            0
+          ],
+          "mean_attached": 0.999987006187439,
+          "unanimous": 10
+        }
+      }
+    }
+  },
+  "seeds": [
+    3191,
+    4109,
+    9521
+  ]
+}

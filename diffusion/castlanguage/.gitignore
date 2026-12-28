@@ -1,0 +1,11 @@
+*.ttf
+*.woff2
+*.u8
+*.bin
+*.html
+release/
+repeat/
+**/browser/
+**/Latent.json
+**/Selector.json
+**/codec.json

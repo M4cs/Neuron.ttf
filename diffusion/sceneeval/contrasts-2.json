@@ -1,0 +1,5192 @@
+{
+  "frozen": "87d3010646999ac7d9f69a3c1c8e2bab379cf4ea26ad4ef511a1b0ef0e63e410",
+  "groups": {
+    "additive": {
+      "action/driving": {
+        "action": 0.002315,
+        "actor": 1.0,
+        "actor_light": 1.0,
+        "boss_center_ink": 0.115741,
+        "boss_evidence": 0.048611,
+        "both_center_ink": 1.0,
+        "both_evidence": 1.0,
+        "color": 1.0,
+        "contact": 0.171296,
+        "controlled_contact": 0.113426,
+        "controlled_occlusion": 0.0,
+        "endpoint_changed_r0": 0.782407,
+        "endpoint_changed_r2": 0.466736,
+        "far_center_ink": 1.0,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.017199,
+        "far_evidence": 1.0,
+        "gear_light": 1.0,
+        "gesture": 0.009259,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.012928,
+        "hip_changed_r0": 0.803241,
+        "hip_changed_r2": 0.90919,
+        "ink_difference": 0.067365,
+        "light": 1.0,
+        "local_contact": 0.048611,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 1.0,
+        "local_span": 1.0,
+        "n": 432,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.008657,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.002315,
+        "ordered_endpoint_pck2": 0.268519,
+        "ordered_far_pck2": 1.0,
+        "ordered_hip_pck2": 0.810185,
+        "ordered_near_pck2": 0.997685,
+        "ordered_pair_pck2": 0.997685,
+        "paired_touch": 0.976852,
+        "view": 0.826389
+      },
+      "action/fishing": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 0.993056,
+        "both_center_ink": 1.0,
+        "both_evidence": 1.0,
+        "color": 1.0,
+        "contact": 1.0,
+        "controlled_contact": 1.0,
+        "controlled_occlusion": 1.0,
+        "endpoint_changed_r0": 0.0,
+        "endpoint_changed_r2": 0.0,
+        "far_center_ink": 1.0,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.021551,
+        "far_evidence": 1.0,
+        "gear_light": 1.0,
+        "gesture": 0.861111,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.010775,
+        "hip_changed_r0": 0.0,
+        "hip_changed_r2": 0.0,
+        "ink_difference": 0.004427,
+        "light": 1.0,
+        "local_contact": 0.967593,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 1.0,
+        "local_span": 1.0,
+        "n": 432,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.0,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.0,
+        "ordered_endpoint_pck2": 1.0,
+        "ordered_far_pck2": 1.0,
+        "ordered_hip_pck2": 0.993056,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 1.0,
+        "paired_touch": 0.967593,
+        "view": 0.75
+      },
+      "action/riding": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 1.0,
+        "boss_center_ink": 0.175926,
+        "boss_evidence": 0.00463,
+        "both_center_ink": 1.0,
+        "both_evidence": 1.0,
+        "color": 1.0,
+        "contact": 0.224537,
+        "controlled_contact": 0.166667,
+        "controlled_occlusion": 0.0,
+        "endpoint_changed_r0": 0.906829,
+        "endpoint_changed_r2": 0.392662,
+        "far_center_ink": 1.0,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.012153,
+        "far_evidence": 1.0,
+        "gear_light": 1.0,
+        "gesture": 0.766204,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.009699,
+        "hip_changed_r0": 0.0,
+        "hip_changed_r2": 0.0,
+        "ink_difference": 0.021091,
+        "light": 1.0,
+        "local_contact": 0.00463,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 1.0,
+        "local_span": 1.0,
+        "n": 432,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.007245,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.030093,
+        "ordered_endpoint_pck2": 0.349537,
+        "ordered_far_pck2": 0.969907,
+        "ordered_hip_pck2": 1.0,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 0.969907,
+        "paired_touch": 0.974537,
+        "view": 0.80787
+      },
+      "all": {
+        "action": 0.667438,
+        "actor": 1.0,
+        "actor_light": 0.997685,
+        "boss_center_ink": 0.145833,
+        "boss_evidence": 0.02662,
+        "both_center_ink": 1.0,
+        "both_evidence": 1.0,
+        "color": 1.0,
+        "contact": 0.465278,
+        "controlled_contact": 0.426698,
+        "controlled_occlusion": 0.333333,
+        "endpoint_changed_r0": 0.563079,
+        "endpoint_changed_r2": 0.286466,
+        "far_center_ink": 1.0,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.016968,
+        "far_evidence": 1.0,
+        "gear_light": 1.0,
+        "gesture": 0.545525,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.011134,
+        "hip_changed_r0": 0.267747,
+        "hip_changed_r2": 0.303063,
+        "ink_difference": 0.030961,
+        "light": 1.0,
+        "local_contact": 0.340278,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 1.0,
+        "local_span": 1.0,
+        "n": 1296,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.005301,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.010802,
+        "ordered_endpoint_pck2": 0.539352,
+        "ordered_far_pck2": 0.989969,
+        "ordered_hip_pck2": 0.934414,
+        "ordered_near_pck2": 0.999228,
+        "ordered_pair_pck2": 0.989198,
+        "paired_touch": 0.972994,
+        "view": 0.794753
+      },
+      "held": {
+        "action": 0.666667,
+        "actor": 1.0,
+        "actor_light": 1.0,
+        "boss_center_ink": 0.145833,
+        "boss_evidence": 0.024306,
+        "both_center_ink": 1.0,
+        "both_evidence": 1.0,
+        "color": 1.0,
+        "contact": 0.407407,
+        "controlled_contact": 0.391204,
+        "controlled_occlusion": 0.333333,
+        "endpoint_changed_r0": 0.539352,
+        "endpoint_changed_r2": 0.267407,
+        "far_center_ink": 1.0,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.018519,
+        "far_evidence": 1.0,
+        "gear_light": 1.0,
+        "gesture": 0.488426,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.010775,
+        "hip_changed_r0": 0.24537,
+        "hip_changed_r2": 0.292593,
+        "ink_difference": 0.035995,
+        "light": 1.0,
+        "local_contact": 0.324074,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 1.0,
+        "local_span": 1.0,
+        "n": 432,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.003032,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.032407,
+        "ordered_endpoint_pck2": 0.488426,
+        "ordered_far_pck2": 0.969907,
+        "ordered_hip_pck2": 0.921296,
+        "ordered_near_pck2": 0.997685,
+        "ordered_pair_pck2": 0.967593,
+        "paired_touch": 0.960648,
+        "view": 0.798611
+      },
+      "pair/fox/driving": {
+        "action": 0.0,
+        "actor": 1.0,
+        "actor_light": 1.0,
+        "boss_center_ink": 0.076389,
+        "boss_evidence": 0.048611,
+        "both_center_ink": 1.0,
+        "both_evidence": 1.0,
+        "color": 1.0,
+        "contact": 0.152778,
+        "controlled_contact": 0.118056,
+        "controlled_occlusion": 0.0,
+        "endpoint_changed_r0": 0.758681,
+        "endpoint_changed_r2": 0.469861,
+        "far_center_ink": 1.0,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.014792,
+        "far_evidence": 1.0,
+        "gear_light": 1.0,
+        "gesture": 0.006944,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.009792,
+        "hip_changed_r0": 0.736111,
+        "hip_changed_r2": 0.877778,
+        "ink_difference": 0.08389,
+        "light": 1.0,
+        "local_contact": 0.048611,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 1.0,
+        "local_span": 1.0,
+        "n": 144,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.004792,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.006944,
+        "ordered_endpoint_pck2": 0.263889,
+        "ordered_far_pck2": 1.0,
+        "ordered_hip_pck2": 0.770833,
+        "ordered_near_pck2": 0.993056,
+        "ordered_pair_pck2": 0.993056,
+        "paired_touch": 0.972222,
+        "view": 0.805556
+      },
+      "pair/fox/fishing": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 1.0,
+        "both_center_ink": 1.0,
+        "both_evidence": 1.0,
+        "color": 1.0,
+        "contact": 1.0,
+        "controlled_contact": 1.0,
+        "controlled_occlusion": 1.0,
+        "endpoint_changed_r0": 0.0,
+        "endpoint_changed_r2": 0.0,
+        "far_center_ink": 1.0,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.024306,
+        "far_evidence": 1.0,
+        "gear_light": 1.0,
+        "gesture": 0.916667,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.012153,
+        "hip_changed_r0": 0.0,
+        "hip_changed_r2": 0.0,
+        "ink_difference": 0.00458,
+        "light": 1.0,
+        "local_contact": 0.979167,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 1.0,
+        "local_span": 1.0,
+        "n": 144,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.0,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.0,
+        "ordered_endpoint_pck2": 1.0,
+        "ordered_far_pck2": 1.0,
+        "ordered_hip_pck2": 1.0,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 1.0,
+        "paired_touch": 0.979167,
+        "view": 0.722222
+      },
+      "pair/fox/riding": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 1.0,
+        "boss_center_ink": 0.180556,
+        "boss_evidence": 0.0,
+        "both_center_ink": 1.0,
+        "both_evidence": 1.0,
+        "color": 1.0,
+        "contact": 0.229167,
+        "controlled_contact": 0.173611,
+        "controlled_occlusion": 0.0,
+        "endpoint_changed_r0": 0.96875,
+        "endpoint_changed_r2": 0.420208,
+        "far_center_ink": 1.0,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.011042,
+        "far_evidence": 1.0,
+        "gear_light": 1.0,
+        "gesture": 0.763889,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.008438,
+        "hip_changed_r0": 0.0,
+        "hip_changed_r2": 0.0,
+        "ink_difference": 0.021726,
+        "light": 1.0,
+        "local_contact": 0.0,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 1.0,
+        "local_span": 1.0,
+        "n": 144,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.005833,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.0,
+        "ordered_endpoint_pck2": 0.361111,
+        "ordered_far_pck2": 1.0,
+        "ordered_hip_pck2": 1.0,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 1.0,
+        "paired_touch": 0.993056,
+        "view": 0.791667
+      },
+      "pair/robot/driving": {
+        "action": 0.006944,
+        "actor": 1.0,
+        "actor_light": 1.0,
+        "boss_center_ink": 0.194444,
+        "boss_evidence": 0.0625,
+        "both_center_ink": 1.0,
+        "both_evidence": 1.0,
+        "color": 1.0,
+        "contact": 0.194444,
+        "controlled_contact": 0.090278,
+        "controlled_occlusion": 0.0,
+        "endpoint_changed_r0": 0.822917,
+        "endpoint_changed_r2": 0.440903,
+        "far_center_ink": 1.0,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.012361,
+        "far_evidence": 1.0,
+        "gear_light": 1.0,
+        "gesture": 0.020833,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.009514,
+        "hip_changed_r0": 0.861111,
+        "hip_changed_r2": 0.935972,
+        "ink_difference": 0.056974,
+        "light": 1.0,
+        "local_contact": 0.0625,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 1.0,
+        "local_span": 1.0,
+        "n": 144,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.006667,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.0,
+        "ordered_endpoint_pck2": 0.284722,
+        "ordered_far_pck2": 1.0,
+        "ordered_hip_pck2": 0.8125,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 1.0,
+        "paired_touch": 0.986111,
+        "view": 0.833333
+      },
+      "pair/robot/fishing": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 0.979167,
+        "both_center_ink": 1.0,
+        "both_evidence": 1.0,
+        "color": 1.0,
+        "contact": 1.0,
+        "controlled_contact": 1.0,
+        "controlled_occlusion": 1.0,
+        "endpoint_changed_r0": 0.0,
+        "endpoint_changed_r2": 0.0,
+        "far_center_ink": 1.0,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.007639,
+        "far_evidence": 1.0,
+        "gear_light": 1.0,
+        "gesture": 0.895833,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.003819,
+        "hip_changed_r0": 0.0,
+        "hip_changed_r2": 0.0,
+        "ink_difference": 0.004007,
+        "light": 1.0,
+        "local_contact": 1.0,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 1.0,
+        "local_span": 1.0,
+        "n": 144,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.0,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.0,
+        "ordered_endpoint_pck2": 1.0,
+        "ordered_far_pck2": 1.0,
+        "ordered_hip_pck2": 0.986111,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 1.0,
+        "paired_touch": 1.0,
+        "view": 0.763889
+      },
+      "pair/robot/riding": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 1.0,
+        "boss_center_ink": 0.215278,
+        "boss_evidence": 0.0,
+        "both_center_ink": 1.0,
+        "both_evidence": 1.0,
+        "color": 1.0,
+        "contact": 0.069444,
+        "controlled_contact": 0.055556,
+        "controlled_occlusion": 0.0,
+        "endpoint_changed_r0": 0.859375,
+        "endpoint_changed_r2": 0.332361,
+        "far_center_ink": 1.0,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.008056,
+        "far_evidence": 1.0,
+        "gear_light": 1.0,
+        "gesture": 0.6875,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.006181,
+        "hip_changed_r0": 0.0,
+        "hip_changed_r2": 0.0,
+        "ink_difference": 0.019398,
+        "light": 1.0,
+        "local_contact": 0.0,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 1.0,
+        "local_span": 1.0,
+        "n": 144,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.004306,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.090278,
+        "ordered_endpoint_pck2": 0.201389,
+        "ordered_far_pck2": 0.909722,
+        "ordered_hip_pck2": 1.0,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 0.909722,
+        "paired_touch": 0.986111,
+        "view": 0.826389
+      },
+      "pair/toad/driving": {
+        "action": 0.0,
+        "actor": 1.0,
+        "actor_light": 1.0,
+        "boss_center_ink": 0.076389,
+        "boss_evidence": 0.034722,
+        "both_center_ink": 1.0,
+        "both_evidence": 1.0,
+        "color": 1.0,
+        "contact": 0.166667,
+        "controlled_contact": 0.131944,
+        "controlled_occlusion": 0.0,
+        "endpoint_changed_r0": 0.765625,
+        "endpoint_changed_r2": 0.489444,
+        "far_center_ink": 1.0,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.024444,
+        "far_evidence": 1.0,
+        "gear_light": 1.0,
+        "gesture": 0.0,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.019479,
+        "hip_changed_r0": 0.8125,
+        "hip_changed_r2": 0.913819,
+        "ink_difference": 0.06123,
+        "light": 1.0,
+        "local_contact": 0.034722,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 1.0,
+        "local_span": 1.0,
+        "n": 144,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.014514,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.0,
+        "ordered_endpoint_pck2": 0.256944,
+        "ordered_far_pck2": 1.0,
+        "ordered_hip_pck2": 0.847222,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 1.0,
+        "paired_touch": 0.972222,
+        "view": 0.840278
+      },
+      "pair/toad/fishing": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 1.0,
+        "both_center_ink": 1.0,
+        "both_evidence": 1.0,
+        "color": 1.0,
+        "contact": 1.0,
+        "controlled_contact": 1.0,
+        "controlled_occlusion": 1.0,
+        "endpoint_changed_r0": 0.0,
+        "endpoint_changed_r2": 0.0,
+        "far_center_ink": 1.0,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.032708,
+        "far_evidence": 1.0,
+        "gear_light": 1.0,
+        "gesture": 0.770833,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.016354,
+        "hip_changed_r0": 0.0,
+        "hip_changed_r2": 0.0,
+        "ink_difference": 0.004696,
+        "light": 1.0,
+        "local_contact": 0.923611,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 1.0,
+        "local_span": 1.0,
+        "n": 144,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.0,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.0,
+        "ordered_endpoint_pck2": 1.0,
+        "ordered_far_pck2": 1.0,
+        "ordered_hip_pck2": 0.993056,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 1.0,
+        "paired_touch": 0.923611,
+        "view": 0.763889
+      },
+      "pair/toad/riding": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 1.0,
+        "boss_center_ink": 0.131944,
+        "boss_evidence": 0.013889,
+        "both_center_ink": 1.0,
+        "both_evidence": 1.0,
+        "color": 1.0,
+        "contact": 0.375,
+        "controlled_contact": 0.270833,
+        "controlled_occlusion": 0.0,
+        "endpoint_changed_r0": 0.892361,
+        "endpoint_changed_r2": 0.425417,
+        "far_center_ink": 1.0,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.017361,
+        "far_evidence": 1.0,
+        "gear_light": 1.0,
+        "gesture": 0.847222,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.014479,
+        "hip_changed_r0": 0.0,
+        "hip_changed_r2": 0.0,
+        "ink_difference": 0.022149,
+        "light": 1.0,
+        "local_contact": 0.013889,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 1.0,
+        "local_span": 1.0,
+        "n": 144,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.011597,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.0,
+        "ordered_endpoint_pck2": 0.486111,
+        "ordered_far_pck2": 1.0,
+        "ordered_hip_pck2": 1.0,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 1.0,
+        "paired_touch": 0.944444,
+        "view": 0.805556
+      },
+      "seen": {
+        "action": 0.667824,
+        "actor": 1.0,
+        "actor_light": 0.996528,
+        "boss_center_ink": 0.145833,
+        "boss_evidence": 0.027778,
+        "both_center_ink": 1.0,
+        "both_evidence": 1.0,
+        "color": 1.0,
+        "contact": 0.494213,
+        "controlled_contact": 0.444444,
+        "controlled_occlusion": 0.333333,
+        "endpoint_changed_r0": 0.574942,
+        "endpoint_changed_r2": 0.295995,
+        "far_center_ink": 1.0,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.016192,
+        "far_evidence": 1.0,
+        "gear_light": 1.0,
+        "gesture": 0.574074,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.011314,
+        "hip_changed_r0": 0.278935,
+        "hip_changed_r2": 0.308299,
+        "ink_difference": 0.028444,
+        "light": 1.0,
+        "local_contact": 0.34838,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 1.0,
+        "local_span": 1.0,
+        "n": 864,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.006435,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.0,
+        "ordered_endpoint_pck2": 0.564815,
+        "ordered_far_pck2": 1.0,
+        "ordered_hip_pck2": 0.940972,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 1.0,
+        "paired_touch": 0.979167,
+        "view": 0.792824
+      }
+    },
+    "balanced": {
+      "action/driving": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 1.0,
+        "boss_center_ink": 0.928241,
+        "boss_evidence": 0.983796,
+        "both_center_ink": 0.868056,
+        "both_evidence": 0.840278,
+        "color": 1.0,
+        "contact": 0.914352,
+        "controlled_contact": 0.9375,
+        "controlled_occlusion": 1.0,
+        "endpoint_changed_r0": 0.103009,
+        "endpoint_changed_r2": 0.113287,
+        "far_center_ink": 0.916667,
+        "far_changed_r0": 0.03588,
+        "far_changed_r2": 0.103634,
+        "far_evidence": 0.884259,
+        "gear_light": 1.0,
+        "gesture": 0.993056,
+        "hand_changed_r0": 0.026042,
+        "hand_changed_r2": 0.10169,
+        "hip_changed_r0": 0.046296,
+        "hip_changed_r2": 0.044514,
+        "ink_difference": 0.073053,
+        "light": 1.0,
+        "local_contact": 0.814815,
+        "local_pair_exact": 0.976852,
+        "local_pair_pck2": 0.993056,
+        "local_peak_pck2": 0.840278,
+        "local_span": 0.993056,
+        "n": 432,
+        "near_center_ink": 0.912037,
+        "near_changed_r0": 0.016204,
+        "near_changed_r2": 0.099745,
+        "near_evidence": 0.907407,
+        "object": 1.0,
+        "ordered_collapse": 0.032407,
+        "ordered_endpoint_pck2": 0.997685,
+        "ordered_far_pck2": 0.958333,
+        "ordered_hip_pck2": 1.0,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 0.958333,
+        "paired_touch": 0.831019,
+        "view": 0.796296
+      },
+      "action/fishing": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 0.99537,
+        "both_center_ink": 0.858796,
+        "both_evidence": 0.800926,
+        "color": 1.0,
+        "contact": 0.923611,
+        "controlled_contact": 0.928241,
+        "controlled_occlusion": 0.953704,
+        "endpoint_changed_r0": 0.300347,
+        "endpoint_changed_r2": 0.130579,
+        "far_center_ink": 0.900463,
+        "far_changed_r0": 0.045718,
+        "far_changed_r2": 0.09713,
+        "far_evidence": 0.865741,
+        "gear_light": 1.0,
+        "gesture": 0.909722,
+        "hand_changed_r0": 0.041088,
+        "hand_changed_r2": 0.091412,
+        "hip_changed_r0": 0.006944,
+        "hip_changed_r2": 0.06294,
+        "ink_difference": 0.085775,
+        "light": 1.0,
+        "local_contact": 0.798611,
+        "local_pair_exact": 0.939815,
+        "local_pair_pck2": 0.976852,
+        "local_peak_pck2": 0.800926,
+        "local_span": 0.976852,
+        "n": 432,
+        "near_center_ink": 0.9375,
+        "near_changed_r0": 0.036458,
+        "near_changed_r2": 0.085694,
+        "near_evidence": 0.898148,
+        "object": 1.0,
+        "ordered_collapse": 0.020833,
+        "ordered_endpoint_pck2": 0.990741,
+        "ordered_far_pck2": 0.969907,
+        "ordered_hip_pck2": 0.986111,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 0.969907,
+        "paired_touch": 0.798611,
+        "view": 0.74537
+      },
+      "action/riding": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 1.0,
+        "boss_center_ink": 0.888889,
+        "boss_evidence": 0.62037,
+        "both_center_ink": 0.752315,
+        "both_evidence": 0.689815,
+        "color": 1.0,
+        "contact": 0.671296,
+        "controlled_contact": 0.706019,
+        "controlled_occlusion": 1.0,
+        "endpoint_changed_r0": 0.066551,
+        "endpoint_changed_r2": 0.103426,
+        "far_center_ink": 0.833333,
+        "far_changed_r0": 0.126736,
+        "far_changed_r2": 0.14537,
+        "far_evidence": 0.787037,
+        "gear_light": 1.0,
+        "gesture": 0.900463,
+        "hand_changed_r0": 0.083044,
+        "hand_changed_r2": 0.124433,
+        "hip_changed_r0": 0.002315,
+        "hip_changed_r2": 0.065463,
+        "ink_difference": 0.078415,
+        "light": 1.0,
+        "local_contact": 0.43287,
+        "local_pair_exact": 0.925926,
+        "local_pair_pck2": 0.956019,
+        "local_peak_pck2": 0.689815,
+        "local_span": 0.956019,
+        "n": 432,
+        "near_center_ink": 0.912037,
+        "near_changed_r0": 0.039352,
+        "near_changed_r2": 0.103495,
+        "near_evidence": 0.893519,
+        "object": 1.0,
+        "ordered_collapse": 0.143519,
+        "ordered_endpoint_pck2": 0.863426,
+        "ordered_far_pck2": 0.828704,
+        "ordered_hip_pck2": 1.0,
+        "ordered_near_pck2": 0.986111,
+        "ordered_pair_pck2": 0.814815,
+        "paired_touch": 0.668981,
+        "view": 0.819444
+      },
+      "all": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 0.998457,
+        "boss_center_ink": 0.908565,
+        "boss_evidence": 0.802083,
+        "both_center_ink": 0.826389,
+        "both_evidence": 0.777006,
+        "color": 1.0,
+        "contact": 0.83642,
+        "controlled_contact": 0.857253,
+        "controlled_occlusion": 0.984568,
+        "endpoint_changed_r0": 0.156636,
+        "endpoint_changed_r2": 0.115764,
+        "far_center_ink": 0.883488,
+        "far_changed_r0": 0.069444,
+        "far_changed_r2": 0.115378,
+        "far_evidence": 0.845679,
+        "gear_light": 1.0,
+        "gesture": 0.934414,
+        "hand_changed_r0": 0.050058,
+        "hand_changed_r2": 0.105845,
+        "hip_changed_r0": 0.018519,
+        "hip_changed_r2": 0.057639,
+        "ink_difference": 0.079081,
+        "light": 1.0,
+        "local_contact": 0.682099,
+        "local_pair_exact": 0.947531,
+        "local_pair_pck2": 0.975309,
+        "local_peak_pck2": 0.777006,
+        "local_span": 0.975309,
+        "n": 1296,
+        "near_center_ink": 0.920525,
+        "near_changed_r0": 0.030671,
+        "near_changed_r2": 0.096312,
+        "near_evidence": 0.899691,
+        "object": 1.0,
+        "ordered_collapse": 0.065586,
+        "ordered_endpoint_pck2": 0.950617,
+        "ordered_far_pck2": 0.918981,
+        "ordered_hip_pck2": 0.99537,
+        "ordered_near_pck2": 0.99537,
+        "ordered_pair_pck2": 0.914352,
+        "paired_touch": 0.766204,
+        "view": 0.787037
+      },
+      "held": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 1.0,
+        "boss_center_ink": 0.809028,
+        "boss_evidence": 0.506944,
+        "both_center_ink": 0.763889,
+        "both_evidence": 0.652778,
+        "color": 1.0,
+        "contact": 0.618056,
+        "controlled_contact": 0.636574,
+        "controlled_occlusion": 0.974537,
+        "endpoint_changed_r0": 0.178241,
+        "endpoint_changed_r2": 0.113634,
+        "far_center_ink": 0.8125,
+        "far_changed_r0": 0.127894,
+        "far_changed_r2": 0.171782,
+        "far_evidence": 0.722222,
+        "gear_light": 1.0,
+        "gesture": 0.891204,
+        "hand_changed_r0": 0.083044,
+        "hand_changed_r2": 0.142697,
+        "hip_changed_r0": 0.025463,
+        "hip_changed_r2": 0.067269,
+        "ink_difference": 0.081012,
+        "light": 1.0,
+        "local_contact": 0.44213,
+        "local_pair_exact": 0.886574,
+        "local_pair_pck2": 0.930556,
+        "local_peak_pck2": 0.652778,
+        "local_span": 0.930556,
+        "n": 432,
+        "near_center_ink": 0.918981,
+        "near_changed_r0": 0.038194,
+        "near_changed_r2": 0.113611,
+        "near_evidence": 0.884259,
+        "object": 1.0,
+        "ordered_collapse": 0.157407,
+        "ordered_endpoint_pck2": 0.861111,
+        "ordered_far_pck2": 0.787037,
+        "ordered_hip_pck2": 0.99537,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 0.787037,
+        "paired_touch": 0.643519,
+        "view": 0.782407
+      },
+      "pair/fox/driving": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 1.0,
+        "boss_center_ink": 0.9375,
+        "boss_evidence": 0.979167,
+        "both_center_ink": 0.763889,
+        "both_evidence": 0.722222,
+        "color": 1.0,
+        "contact": 0.784722,
+        "controlled_contact": 0.833333,
+        "controlled_occlusion": 1.0,
+        "endpoint_changed_r0": 0.086806,
+        "endpoint_changed_r2": 0.107083,
+        "far_center_ink": 0.826389,
+        "far_changed_r0": 0.055556,
+        "far_changed_r2": 0.152083,
+        "far_evidence": 0.777778,
+        "gear_light": 1.0,
+        "gesture": 0.986111,
+        "hand_changed_r0": 0.041667,
+        "hand_changed_r2": 0.139097,
+        "hip_changed_r0": 0.048611,
+        "hip_changed_r2": 0.043333,
+        "ink_difference": 0.074058,
+        "light": 1.0,
+        "local_contact": 0.680556,
+        "local_pair_exact": 0.958333,
+        "local_pair_pck2": 0.979167,
+        "local_peak_pck2": 0.722222,
+        "local_span": 0.979167,
+        "n": 144,
+        "near_center_ink": 0.854167,
+        "near_changed_r0": 0.027778,
+        "near_changed_r2": 0.126111,
+        "near_evidence": 0.861111,
+        "object": 1.0,
+        "ordered_collapse": 0.076389,
+        "ordered_endpoint_pck2": 1.0,
+        "ordered_far_pck2": 0.895833,
+        "ordered_hip_pck2": 1.0,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 0.895833,
+        "paired_touch": 0.701389,
+        "view": 0.763889
+      },
+      "pair/fox/fishing": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 1.0,
+        "both_center_ink": 0.840278,
+        "both_evidence": 0.826389,
+        "color": 1.0,
+        "contact": 0.9375,
+        "controlled_contact": 0.944444,
+        "controlled_occlusion": 1.0,
+        "endpoint_changed_r0": 0.267361,
+        "endpoint_changed_r2": 0.132639,
+        "far_center_ink": 0.888889,
+        "far_changed_r0": 0.032986,
+        "far_changed_r2": 0.075139,
+        "far_evidence": 0.875,
+        "gear_light": 1.0,
+        "gesture": 0.909722,
+        "hand_changed_r0": 0.032986,
+        "hand_changed_r2": 0.074792,
+        "hip_changed_r0": 0.0,
+        "hip_changed_r2": 0.057986,
+        "ink_difference": 0.085437,
+        "light": 1.0,
+        "local_contact": 0.826389,
+        "local_pair_exact": 0.979167,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 0.826389,
+        "local_span": 1.0,
+        "n": 144,
+        "near_center_ink": 0.902778,
+        "near_changed_r0": 0.032986,
+        "near_changed_r2": 0.074444,
+        "near_evidence": 0.895833,
+        "object": 1.0,
+        "ordered_collapse": 0.013889,
+        "ordered_endpoint_pck2": 0.993056,
+        "ordered_far_pck2": 0.986111,
+        "ordered_hip_pck2": 1.0,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 0.986111,
+        "paired_touch": 0.826389,
+        "view": 0.708333
+      },
+      "pair/fox/riding": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 1.0,
+        "boss_center_ink": 0.993056,
+        "boss_evidence": 0.895833,
+        "both_center_ink": 0.729167,
+        "both_evidence": 0.743056,
+        "color": 1.0,
+        "contact": 0.826389,
+        "controlled_contact": 0.930556,
+        "controlled_occlusion": 1.0,
+        "endpoint_changed_r0": 0.024306,
+        "endpoint_changed_r2": 0.102639,
+        "far_center_ink": 0.819444,
+        "far_changed_r0": 0.067708,
+        "far_changed_r2": 0.122153,
+        "far_evidence": 0.833333,
+        "gear_light": 1.0,
+        "gesture": 0.958333,
+        "hand_changed_r0": 0.045139,
+        "hand_changed_r2": 0.119375,
+        "hip_changed_r0": 0.0,
+        "hip_changed_r2": 0.049236,
+        "ink_difference": 0.078718,
+        "light": 1.0,
+        "local_contact": 0.638889,
+        "local_pair_exact": 0.979167,
+        "local_pair_pck2": 0.993056,
+        "local_peak_pck2": 0.743056,
+        "local_span": 0.993056,
+        "n": 144,
+        "near_center_ink": 0.888889,
+        "near_changed_r0": 0.022569,
+        "near_changed_r2": 0.116597,
+        "near_evidence": 0.888889,
+        "object": 1.0,
+        "ordered_collapse": 0.083333,
+        "ordered_endpoint_pck2": 1.0,
+        "ordered_far_pck2": 0.944444,
+        "ordered_hip_pck2": 1.0,
+        "ordered_near_pck2": 0.958333,
+        "ordered_pair_pck2": 0.902778,
+        "paired_touch": 0.701389,
+        "view": 0.8125
+      },
+      "pair/robot/driving": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 1.0,
+        "boss_center_ink": 0.875,
+        "boss_evidence": 0.986111,
+        "both_center_ink": 0.986111,
+        "both_evidence": 0.958333,
+        "color": 1.0,
+        "contact": 1.0,
+        "controlled_contact": 1.0,
+        "controlled_occlusion": 1.0,
+        "endpoint_changed_r0": 0.107639,
+        "endpoint_changed_r2": 0.117778,
+        "far_center_ink": 0.986111,
+        "far_changed_r0": 0.048611,
+        "far_changed_r2": 0.076944,
+        "far_evidence": 0.958333,
+        "gear_light": 1.0,
+        "gesture": 1.0,
+        "hand_changed_r0": 0.032986,
+        "hand_changed_r2": 0.073785,
+        "hip_changed_r0": 0.048611,
+        "hip_changed_r2": 0.045139,
+        "ink_difference": 0.069512,
+        "light": 1.0,
+        "local_contact": 0.944444,
+        "local_pair_exact": 0.972222,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 0.958333,
+        "local_span": 1.0,
+        "n": 144,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.017361,
+        "near_changed_r2": 0.070625,
+        "near_evidence": 0.986111,
+        "object": 1.0,
+        "ordered_collapse": 0.0,
+        "ordered_endpoint_pck2": 1.0,
+        "ordered_far_pck2": 1.0,
+        "ordered_hip_pck2": 1.0,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 1.0,
+        "paired_touch": 0.958333,
+        "view": 0.8125
+      },
+      "pair/robot/fishing": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 0.986111,
+        "both_center_ink": 1.0,
+        "both_evidence": 0.944444,
+        "color": 1.0,
+        "contact": 0.986111,
+        "controlled_contact": 0.986111,
+        "controlled_occlusion": 0.9375,
+        "endpoint_changed_r0": 0.34375,
+        "endpoint_changed_r2": 0.129514,
+        "far_center_ink": 1.0,
+        "far_changed_r0": 0.024306,
+        "far_changed_r2": 0.057431,
+        "far_evidence": 0.979167,
+        "gear_light": 1.0,
+        "gesture": 0.9375,
+        "hand_changed_r0": 0.038194,
+        "hand_changed_r2": 0.056736,
+        "hip_changed_r0": 0.0,
+        "hip_changed_r2": 0.054931,
+        "ink_difference": 0.07958,
+        "light": 1.0,
+        "local_contact": 0.944444,
+        "local_pair_exact": 0.944444,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 0.944444,
+        "local_span": 1.0,
+        "n": 144,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.052083,
+        "near_changed_r2": 0.056042,
+        "near_evidence": 0.958333,
+        "object": 1.0,
+        "ordered_collapse": 0.0,
+        "ordered_endpoint_pck2": 0.986111,
+        "ordered_far_pck2": 1.0,
+        "ordered_hip_pck2": 0.972222,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 1.0,
+        "paired_touch": 0.944444,
+        "view": 0.770833
+      },
+      "pair/robot/riding": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 1.0,
+        "boss_center_ink": 0.680556,
+        "boss_evidence": 0.034722,
+        "both_center_ink": 0.791667,
+        "both_evidence": 0.604167,
+        "color": 1.0,
+        "contact": 0.222222,
+        "controlled_contact": 0.222222,
+        "controlled_occlusion": 1.0,
+        "endpoint_changed_r0": 0.157986,
+        "endpoint_changed_r2": 0.104236,
+        "far_center_ink": 0.798611,
+        "far_changed_r0": 0.248264,
+        "far_changed_r2": 0.204444,
+        "far_evidence": 0.645833,
+        "gear_light": 1.0,
+        "gesture": 0.805556,
+        "hand_changed_r0": 0.155382,
+        "hand_changed_r2": 0.146285,
+        "hip_changed_r0": 0.006944,
+        "hip_changed_r2": 0.082569,
+        "ink_difference": 0.07667,
+        "light": 1.0,
+        "local_contact": 0.020833,
+        "local_pair_exact": 0.805556,
+        "local_pair_pck2": 0.881944,
+        "local_peak_pck2": 0.604167,
+        "local_span": 0.881944,
+        "n": 144,
+        "near_center_ink": 0.993056,
+        "near_changed_r0": 0.0625,
+        "near_changed_r2": 0.088125,
+        "near_evidence": 0.951389,
+        "object": 1.0,
+        "ordered_collapse": 0.347222,
+        "ordered_endpoint_pck2": 0.590278,
+        "ordered_far_pck2": 0.541667,
+        "ordered_hip_pck2": 1.0,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 0.541667,
+        "paired_touch": 0.604167,
+        "view": 0.826389
+      },
+      "pair/toad/driving": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 1.0,
+        "boss_center_ink": 0.972222,
+        "boss_evidence": 0.986111,
+        "both_center_ink": 0.854167,
+        "both_evidence": 0.840278,
+        "color": 1.0,
+        "contact": 0.958333,
+        "controlled_contact": 0.979167,
+        "controlled_occlusion": 1.0,
+        "endpoint_changed_r0": 0.114583,
+        "endpoint_changed_r2": 0.115,
+        "far_center_ink": 0.9375,
+        "far_changed_r0": 0.003472,
+        "far_changed_r2": 0.081875,
+        "far_evidence": 0.916667,
+        "gear_light": 1.0,
+        "gesture": 0.993056,
+        "hand_changed_r0": 0.003472,
+        "hand_changed_r2": 0.092188,
+        "hip_changed_r0": 0.041667,
+        "hip_changed_r2": 0.045069,
+        "ink_difference": 0.075588,
+        "light": 1.0,
+        "local_contact": 0.819444,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 0.840278,
+        "local_span": 1.0,
+        "n": 144,
+        "near_center_ink": 0.881944,
+        "near_changed_r0": 0.003472,
+        "near_changed_r2": 0.1025,
+        "near_evidence": 0.875,
+        "object": 1.0,
+        "ordered_collapse": 0.020833,
+        "ordered_endpoint_pck2": 0.993056,
+        "ordered_far_pck2": 0.979167,
+        "ordered_hip_pck2": 1.0,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 0.979167,
+        "paired_touch": 0.833333,
+        "view": 0.8125
+      },
+      "pair/toad/fishing": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 1.0,
+        "both_center_ink": 0.736111,
+        "both_evidence": 0.631944,
+        "color": 1.0,
+        "contact": 0.847222,
+        "controlled_contact": 0.854167,
+        "controlled_occlusion": 0.923611,
+        "endpoint_changed_r0": 0.289931,
+        "endpoint_changed_r2": 0.129583,
+        "far_center_ink": 0.8125,
+        "far_changed_r0": 0.079861,
+        "far_changed_r2": 0.158819,
+        "far_evidence": 0.743056,
+        "gear_light": 1.0,
+        "gesture": 0.881944,
+        "hand_changed_r0": 0.052083,
+        "hand_changed_r2": 0.142708,
+        "hip_changed_r0": 0.020833,
+        "hip_changed_r2": 0.075903,
+        "ink_difference": 0.092307,
+        "light": 1.0,
+        "local_contact": 0.625,
+        "local_pair_exact": 0.895833,
+        "local_pair_pck2": 0.930556,
+        "local_peak_pck2": 0.631944,
+        "local_span": 0.930556,
+        "n": 144,
+        "near_center_ink": 0.909722,
+        "near_changed_r0": 0.024306,
+        "near_changed_r2": 0.126597,
+        "near_evidence": 0.840278,
+        "object": 1.0,
+        "ordered_collapse": 0.048611,
+        "ordered_endpoint_pck2": 0.993056,
+        "ordered_far_pck2": 0.923611,
+        "ordered_hip_pck2": 0.986111,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 0.923611,
+        "paired_touch": 0.625,
+        "view": 0.756944
+      },
+      "pair/toad/riding": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 1.0,
+        "boss_center_ink": 0.993056,
+        "boss_evidence": 0.930556,
+        "both_center_ink": 0.736111,
+        "both_evidence": 0.722222,
+        "color": 1.0,
+        "contact": 0.965278,
+        "controlled_contact": 0.965278,
+        "controlled_occlusion": 1.0,
+        "endpoint_changed_r0": 0.017361,
+        "endpoint_changed_r2": 0.103403,
+        "far_center_ink": 0.881944,
+        "far_changed_r0": 0.064236,
+        "far_changed_r2": 0.109514,
+        "far_evidence": 0.881944,
+        "gear_light": 1.0,
+        "gesture": 0.9375,
+        "hand_changed_r0": 0.048611,
+        "hand_changed_r2": 0.107639,
+        "hip_changed_r0": 0.0,
+        "hip_changed_r2": 0.064583,
+        "ink_difference": 0.079857,
+        "light": 1.0,
+        "local_contact": 0.638889,
+        "local_pair_exact": 0.993056,
+        "local_pair_pck2": 0.993056,
+        "local_peak_pck2": 0.722222,
+        "local_span": 0.993056,
+        "n": 144,
+        "near_center_ink": 0.854167,
+        "near_changed_r0": 0.032986,
+        "near_changed_r2": 0.105764,
+        "near_evidence": 0.840278,
+        "object": 1.0,
+        "ordered_collapse": 0.0,
+        "ordered_endpoint_pck2": 1.0,
+        "ordered_far_pck2": 1.0,
+        "ordered_hip_pck2": 1.0,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 1.0,
+        "paired_touch": 0.701389,
+        "view": 0.819444
+      },
+      "seen": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 0.997685,
+        "boss_center_ink": 0.958333,
+        "boss_evidence": 0.949653,
+        "both_center_ink": 0.857639,
+        "both_evidence": 0.83912,
+        "color": 1.0,
+        "contact": 0.945602,
+        "controlled_contact": 0.967593,
+        "controlled_occlusion": 0.989583,
+        "endpoint_changed_r0": 0.145833,
+        "endpoint_changed_r2": 0.116829,
+        "far_center_ink": 0.918981,
+        "far_changed_r0": 0.04022,
+        "far_changed_r2": 0.087176,
+        "far_evidence": 0.907407,
+        "gear_light": 1.0,
+        "gesture": 0.956019,
+        "hand_changed_r0": 0.033565,
+        "hand_changed_r2": 0.087419,
+        "hip_changed_r0": 0.015046,
+        "hip_changed_r2": 0.052824,
+        "ink_difference": 0.078115,
+        "light": 1.0,
+        "local_contact": 0.802083,
+        "local_pair_exact": 0.978009,
+        "local_pair_pck2": 0.997685,
+        "local_peak_pck2": 0.83912,
+        "local_span": 0.997685,
+        "n": 864,
+        "near_center_ink": 0.921296,
+        "near_changed_r0": 0.02691,
+        "near_changed_r2": 0.087662,
+        "near_evidence": 0.907407,
+        "object": 1.0,
+        "ordered_collapse": 0.019676,
+        "ordered_endpoint_pck2": 0.99537,
+        "ordered_far_pck2": 0.984954,
+        "ordered_hip_pck2": 0.99537,
+        "ordered_near_pck2": 0.993056,
+        "ordered_pair_pck2": 0.978009,
+        "paired_touch": 0.827546,
+        "view": 0.789352
+      }
+    },
+    "quantized": {
+      "action/driving": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 1.0,
+        "boss_center_ink": 0.993056,
+        "boss_evidence": 1.0,
+        "both_center_ink": 0.997685,
+        "both_evidence": 0.979167,
+        "color": 1.0,
+        "contact": 0.974537,
+        "controlled_contact": 0.983796,
+        "controlled_occlusion": 1.0,
+        "endpoint_changed_r0": 0.0,
+        "endpoint_changed_r2": 0.06919,
+        "far_center_ink": 0.997685,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.050556,
+        "far_evidence": 0.979167,
+        "gear_light": 1.0,
+        "gesture": 0.997685,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.049144,
+        "hip_changed_r0": 0.0,
+        "hip_changed_r2": 0.017222,
+        "ink_difference": 0.021864,
+        "light": 1.0,
+        "local_contact": 0.979167,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 0.979167,
+        "local_span": 1.0,
+        "n": 432,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.047731,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.020833,
+        "ordered_endpoint_pck2": 1.0,
+        "ordered_far_pck2": 0.979167,
+        "ordered_hip_pck2": 1.0,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 0.979167,
+        "paired_touch": 0.979167,
+        "view": 0.821759
+      },
+      "action/fishing": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 0.993056,
+        "both_center_ink": 1.0,
+        "both_evidence": 1.0,
+        "color": 1.0,
+        "contact": 0.997685,
+        "controlled_contact": 1.0,
+        "controlled_occlusion": 0.976852,
+        "endpoint_changed_r0": 0.103588,
+        "endpoint_changed_r2": 0.038287,
+        "far_center_ink": 1.0,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.049167,
+        "far_evidence": 1.0,
+        "gear_light": 1.0,
+        "gesture": 0.949074,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.045602,
+        "hip_changed_r0": 0.0,
+        "hip_changed_r2": 0.036898,
+        "ink_difference": 0.024688,
+        "light": 1.0,
+        "local_contact": 1.0,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 1.0,
+        "local_span": 1.0,
+        "n": 432,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.042037,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.0,
+        "ordered_endpoint_pck2": 0.997685,
+        "ordered_far_pck2": 1.0,
+        "ordered_hip_pck2": 0.988426,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 1.0,
+        "paired_touch": 1.0,
+        "view": 0.747685
+      },
+      "action/riding": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 1.0,
+        "boss_center_ink": 0.965278,
+        "boss_evidence": 0.726852,
+        "both_center_ink": 0.962963,
+        "both_evidence": 0.951389,
+        "color": 1.0,
+        "contact": 0.849537,
+        "controlled_contact": 0.856481,
+        "controlled_occlusion": 1.0,
+        "endpoint_changed_r0": 0.034722,
+        "endpoint_changed_r2": 0.053889,
+        "far_center_ink": 0.962963,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.090949,
+        "far_evidence": 0.951389,
+        "gear_light": 1.0,
+        "gesture": 0.93287,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.069306,
+        "hip_changed_r0": 0.001157,
+        "hip_changed_r2": 0.031597,
+        "ink_difference": 0.024912,
+        "light": 1.0,
+        "local_contact": 0.726852,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 0.951389,
+        "local_span": 1.0,
+        "n": 432,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.047662,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.076389,
+        "ordered_endpoint_pck2": 0.962963,
+        "ordered_far_pck2": 0.921296,
+        "ordered_hip_pck2": 1.0,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 0.921296,
+        "paired_touch": 0.951389,
+        "view": 0.803241
+      },
+      "all": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 0.997685,
+        "boss_center_ink": 0.979167,
+        "boss_evidence": 0.863426,
+        "both_center_ink": 0.986883,
+        "both_evidence": 0.976852,
+        "color": 1.0,
+        "contact": 0.940586,
+        "controlled_contact": 0.946759,
+        "controlled_occlusion": 0.992284,
+        "endpoint_changed_r0": 0.046103,
+        "endpoint_changed_r2": 0.053789,
+        "far_center_ink": 0.986883,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.063557,
+        "far_evidence": 0.976852,
+        "gear_light": 1.0,
+        "gesture": 0.959877,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.054684,
+        "hip_changed_r0": 0.000386,
+        "hip_changed_r2": 0.028573,
+        "ink_difference": 0.023821,
+        "light": 1.0,
+        "local_contact": 0.902006,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 0.976852,
+        "local_span": 1.0,
+        "n": 1296,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.04581,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.032407,
+        "ordered_endpoint_pck2": 0.986883,
+        "ordered_far_pck2": 0.966821,
+        "ordered_hip_pck2": 0.996142,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 0.966821,
+        "paired_touch": 0.976852,
+        "view": 0.790895
+      },
+      "held": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 1.0,
+        "boss_center_ink": 0.944444,
+        "boss_evidence": 0.590278,
+        "both_center_ink": 0.960648,
+        "both_evidence": 0.930556,
+        "color": 1.0,
+        "contact": 0.824074,
+        "controlled_contact": 0.840278,
+        "controlled_occlusion": 0.983796,
+        "endpoint_changed_r0": 0.067708,
+        "endpoint_changed_r2": 0.057894,
+        "far_center_ink": 0.960648,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.114005,
+        "far_evidence": 0.930556,
+        "gear_light": 1.0,
+        "gesture": 0.935185,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.087882,
+        "hip_changed_r0": 0.001157,
+        "hip_changed_r2": 0.037917,
+        "ink_difference": 0.025401,
+        "light": 1.0,
+        "local_contact": 0.706019,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 0.930556,
+        "local_span": 1.0,
+        "n": 432,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.061759,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.097222,
+        "ordered_endpoint_pck2": 0.962963,
+        "ordered_far_pck2": 0.900463,
+        "ordered_hip_pck2": 0.997685,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 0.900463,
+        "paired_touch": 0.930556,
+        "view": 0.798611
+      },
+      "pair/fox/driving": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 1.0,
+        "boss_center_ink": 0.993056,
+        "boss_evidence": 1.0,
+        "both_center_ink": 0.993056,
+        "both_evidence": 0.9375,
+        "color": 1.0,
+        "contact": 0.923611,
+        "controlled_contact": 0.951389,
+        "controlled_occlusion": 1.0,
+        "endpoint_changed_r0": 0.0,
+        "endpoint_changed_r2": 0.067292,
+        "far_center_ink": 0.993056,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.095069,
+        "far_evidence": 0.9375,
+        "gear_light": 1.0,
+        "gesture": 0.993056,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.083264,
+        "hip_changed_r0": 0.0,
+        "hip_changed_r2": 0.016111,
+        "ink_difference": 0.022638,
+        "light": 1.0,
+        "local_contact": 0.9375,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 0.9375,
+        "local_span": 1.0,
+        "n": 144,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.071458,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.0625,
+        "ordered_endpoint_pck2": 1.0,
+        "ordered_far_pck2": 0.9375,
+        "ordered_hip_pck2": 1.0,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 0.9375,
+        "paired_touch": 0.9375,
+        "view": 0.819444
+      },
+      "pair/fox/fishing": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 1.0,
+        "both_center_ink": 1.0,
+        "both_evidence": 1.0,
+        "color": 1.0,
+        "contact": 0.993056,
+        "controlled_contact": 1.0,
+        "controlled_occlusion": 0.993056,
+        "endpoint_changed_r0": 0.09375,
+        "endpoint_changed_r2": 0.041042,
+        "far_center_ink": 1.0,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.035278,
+        "far_evidence": 1.0,
+        "gear_light": 1.0,
+        "gesture": 0.951389,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.034861,
+        "hip_changed_r0": 0.0,
+        "hip_changed_r2": 0.0325,
+        "ink_difference": 0.024297,
+        "light": 1.0,
+        "local_contact": 1.0,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 1.0,
+        "local_span": 1.0,
+        "n": 144,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.034444,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.0,
+        "ordered_endpoint_pck2": 0.993056,
+        "ordered_far_pck2": 1.0,
+        "ordered_hip_pck2": 1.0,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 1.0,
+        "paired_touch": 1.0,
+        "view": 0.722222
+      },
+      "pair/fox/riding": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 1.0,
+        "boss_center_ink": 1.0,
+        "boss_evidence": 1.0,
+        "both_center_ink": 1.0,
+        "both_evidence": 1.0,
+        "color": 1.0,
+        "contact": 1.0,
+        "controlled_contact": 1.0,
+        "controlled_occlusion": 1.0,
+        "endpoint_changed_r0": 0.0,
+        "endpoint_changed_r2": 0.053333,
+        "far_center_ink": 1.0,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.063403,
+        "far_evidence": 1.0,
+        "gear_light": 1.0,
+        "gesture": 0.944444,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.062847,
+        "hip_changed_r0": 0.0,
+        "hip_changed_r2": 0.0175,
+        "ink_difference": 0.024946,
+        "light": 1.0,
+        "local_contact": 1.0,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 1.0,
+        "local_span": 1.0,
+        "n": 144,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.062292,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.0,
+        "ordered_endpoint_pck2": 1.0,
+        "ordered_far_pck2": 1.0,
+        "ordered_hip_pck2": 1.0,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 1.0,
+        "paired_touch": 1.0,
+        "view": 0.791667
+      },
+      "pair/robot/driving": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 1.0,
+        "boss_center_ink": 0.986111,
+        "boss_evidence": 1.0,
+        "both_center_ink": 1.0,
+        "both_evidence": 1.0,
+        "color": 1.0,
+        "contact": 1.0,
+        "controlled_contact": 1.0,
+        "controlled_occlusion": 1.0,
+        "endpoint_changed_r0": 0.0,
+        "endpoint_changed_r2": 0.069444,
+        "far_center_ink": 1.0,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.028056,
+        "far_evidence": 1.0,
+        "gear_light": 1.0,
+        "gesture": 1.0,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.028299,
+        "hip_changed_r0": 0.0,
+        "hip_changed_r2": 0.018056,
+        "ink_difference": 0.01963,
+        "light": 1.0,
+        "local_contact": 1.0,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 1.0,
+        "local_span": 1.0,
+        "n": 144,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.028542,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.0,
+        "ordered_endpoint_pck2": 1.0,
+        "ordered_far_pck2": 1.0,
+        "ordered_hip_pck2": 1.0,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 1.0,
+        "paired_touch": 1.0,
+        "view": 0.8125
+      },
+      "pair/robot/fishing": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 0.979167,
+        "both_center_ink": 1.0,
+        "both_evidence": 1.0,
+        "color": 1.0,
+        "contact": 1.0,
+        "controlled_contact": 1.0,
+        "controlled_occlusion": 0.986111,
+        "endpoint_changed_r0": 0.118056,
+        "endpoint_changed_r2": 0.036528,
+        "far_center_ink": 1.0,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.025833,
+        "far_evidence": 1.0,
+        "gear_light": 1.0,
+        "gesture": 0.979167,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.021042,
+        "hip_changed_r0": 0.0,
+        "hip_changed_r2": 0.032014,
+        "ink_difference": 0.020602,
+        "light": 1.0,
+        "local_contact": 1.0,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 1.0,
+        "local_span": 1.0,
+        "n": 144,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.01625,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.0,
+        "ordered_endpoint_pck2": 1.0,
+        "ordered_far_pck2": 1.0,
+        "ordered_hip_pck2": 0.972222,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 1.0,
+        "paired_touch": 1.0,
+        "view": 0.756944
+      },
+      "pair/robot/riding": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 1.0,
+        "boss_center_ink": 0.895833,
+        "boss_evidence": 0.180556,
+        "both_center_ink": 0.888889,
+        "both_evidence": 0.854167,
+        "color": 1.0,
+        "contact": 0.548611,
+        "controlled_contact": 0.569444,
+        "controlled_occlusion": 1.0,
+        "endpoint_changed_r0": 0.104167,
+        "endpoint_changed_r2": 0.069097,
+        "far_center_ink": 0.888889,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.160556,
+        "far_evidence": 0.854167,
+        "gear_light": 1.0,
+        "gesture": 0.895833,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.099479,
+        "hip_changed_r0": 0.003472,
+        "hip_changed_r2": 0.051458,
+        "ink_difference": 0.0244,
+        "light": 1.0,
+        "local_contact": 0.180556,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 0.854167,
+        "local_span": 1.0,
+        "n": 144,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.038403,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.229167,
+        "ordered_endpoint_pck2": 0.888889,
+        "ordered_far_pck2": 0.763889,
+        "ordered_hip_pck2": 1.0,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 0.763889,
+        "paired_touch": 0.854167,
+        "view": 0.8125
+      },
+      "pair/toad/driving": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 1.0,
+        "boss_center_ink": 1.0,
+        "boss_evidence": 1.0,
+        "both_center_ink": 1.0,
+        "both_evidence": 1.0,
+        "color": 1.0,
+        "contact": 1.0,
+        "controlled_contact": 1.0,
+        "controlled_occlusion": 1.0,
+        "endpoint_changed_r0": 0.0,
+        "endpoint_changed_r2": 0.070833,
+        "far_center_ink": 1.0,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.028542,
+        "far_evidence": 1.0,
+        "gear_light": 1.0,
+        "gesture": 1.0,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.035868,
+        "hip_changed_r0": 0.0,
+        "hip_changed_r2": 0.0175,
+        "ink_difference": 0.023323,
+        "light": 1.0,
+        "local_contact": 1.0,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 1.0,
+        "local_span": 1.0,
+        "n": 144,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.043194,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.0,
+        "ordered_endpoint_pck2": 1.0,
+        "ordered_far_pck2": 1.0,
+        "ordered_hip_pck2": 1.0,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 1.0,
+        "paired_touch": 1.0,
+        "view": 0.833333
+      },
+      "pair/toad/fishing": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 1.0,
+        "both_center_ink": 1.0,
+        "both_evidence": 1.0,
+        "color": 1.0,
+        "contact": 1.0,
+        "controlled_contact": 1.0,
+        "controlled_occlusion": 0.951389,
+        "endpoint_changed_r0": 0.098958,
+        "endpoint_changed_r2": 0.037292,
+        "far_center_ink": 1.0,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.086389,
+        "far_evidence": 1.0,
+        "gear_light": 1.0,
+        "gesture": 0.916667,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.080903,
+        "hip_changed_r0": 0.0,
+        "hip_changed_r2": 0.046181,
+        "ink_difference": 0.029164,
+        "light": 1.0,
+        "local_contact": 1.0,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 1.0,
+        "local_span": 1.0,
+        "n": 144,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.075417,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.0,
+        "ordered_endpoint_pck2": 1.0,
+        "ordered_far_pck2": 1.0,
+        "ordered_hip_pck2": 0.993056,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 1.0,
+        "paired_touch": 1.0,
+        "view": 0.763889
+      },
+      "pair/toad/riding": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 1.0,
+        "boss_center_ink": 1.0,
+        "boss_evidence": 1.0,
+        "both_center_ink": 1.0,
+        "both_evidence": 1.0,
+        "color": 1.0,
+        "contact": 1.0,
+        "controlled_contact": 1.0,
+        "controlled_occlusion": 1.0,
+        "endpoint_changed_r0": 0.0,
+        "endpoint_changed_r2": 0.039236,
+        "far_center_ink": 1.0,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.048889,
+        "far_evidence": 1.0,
+        "gear_light": 1.0,
+        "gesture": 0.958333,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.04559,
+        "hip_changed_r0": 0.0,
+        "hip_changed_r2": 0.025833,
+        "ink_difference": 0.025389,
+        "light": 1.0,
+        "local_contact": 1.0,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 1.0,
+        "local_span": 1.0,
+        "n": 144,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.042292,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.0,
+        "ordered_endpoint_pck2": 1.0,
+        "ordered_far_pck2": 1.0,
+        "ordered_hip_pck2": 1.0,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 1.0,
+        "paired_touch": 1.0,
+        "view": 0.805556
+      },
+      "seen": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 0.996528,
+        "boss_center_ink": 0.996528,
+        "boss_evidence": 1.0,
+        "both_center_ink": 1.0,
+        "both_evidence": 1.0,
+        "color": 1.0,
+        "contact": 0.998843,
+        "controlled_contact": 1.0,
+        "controlled_occlusion": 0.996528,
+        "endpoint_changed_r0": 0.035301,
+        "endpoint_changed_r2": 0.051736,
+        "far_center_ink": 1.0,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.038333,
+        "far_evidence": 1.0,
+        "gear_light": 1.0,
+        "gesture": 0.972222,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.038084,
+        "hip_changed_r0": 0.0,
+        "hip_changed_r2": 0.0239,
+        "ink_difference": 0.023031,
+        "light": 1.0,
+        "local_contact": 1.0,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 1.0,
+        "local_span": 1.0,
+        "n": 864,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.037836,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.0,
+        "ordered_endpoint_pck2": 0.998843,
+        "ordered_far_pck2": 1.0,
+        "ordered_hip_pck2": 0.99537,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 1.0,
+        "paired_touch": 1.0,
+        "view": 0.787037
+      }
+    },
+    "teacher": {
+      "action/driving": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 1.0,
+        "boss_center_ink": 1.0,
+        "boss_evidence": 1.0,
+        "both_center_ink": 1.0,
+        "both_evidence": 1.0,
+        "color": 1.0,
+        "contact": 1.0,
+        "controlled_contact": 1.0,
+        "controlled_occlusion": 1.0,
+        "endpoint_changed_r0": 0.0,
+        "endpoint_changed_r2": 0.0,
+        "far_center_ink": 1.0,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.0,
+        "far_evidence": 1.0,
+        "gear_light": 1.0,
+        "gesture": 1.0,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.0,
+        "hip_changed_r0": 0.0,
+        "hip_changed_r2": 0.0,
+        "ink_difference": 0.0,
+        "light": 1.0,
+        "local_contact": 1.0,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 1.0,
+        "local_span": 1.0,
+        "n": 432,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.0,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.0,
+        "ordered_endpoint_pck2": 1.0,
+        "ordered_far_pck2": 1.0,
+        "ordered_hip_pck2": 1.0,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 1.0,
+        "paired_touch": 1.0,
+        "view": 0.833333
+      },
+      "action/fishing": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 0.993056,
+        "both_center_ink": 1.0,
+        "both_evidence": 1.0,
+        "color": 1.0,
+        "contact": 1.0,
+        "controlled_contact": 1.0,
+        "controlled_occlusion": 1.0,
+        "endpoint_changed_r0": 0.0,
+        "endpoint_changed_r2": 0.0,
+        "far_center_ink": 1.0,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.0,
+        "far_evidence": 1.0,
+        "gear_light": 1.0,
+        "gesture": 0.953704,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.0,
+        "hip_changed_r0": 0.0,
+        "hip_changed_r2": 0.0,
+        "ink_difference": 0.0,
+        "light": 1.0,
+        "local_contact": 1.0,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 1.0,
+        "local_span": 1.0,
+        "n": 432,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.0,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.0,
+        "ordered_endpoint_pck2": 1.0,
+        "ordered_far_pck2": 1.0,
+        "ordered_hip_pck2": 0.990741,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 1.0,
+        "paired_touch": 1.0,
+        "view": 0.75
+      },
+      "action/riding": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 1.0,
+        "boss_center_ink": 1.0,
+        "boss_evidence": 0.956019,
+        "both_center_ink": 1.0,
+        "both_evidence": 1.0,
+        "color": 1.0,
+        "contact": 0.972222,
+        "controlled_contact": 0.981481,
+        "controlled_occlusion": 1.0,
+        "endpoint_changed_r0": 0.0,
+        "endpoint_changed_r2": 0.0,
+        "far_center_ink": 1.0,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.0,
+        "far_evidence": 1.0,
+        "gear_light": 1.0,
+        "gesture": 0.928241,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.0,
+        "hip_changed_r0": 0.0,
+        "hip_changed_r2": 0.0,
+        "ink_difference": 0.0,
+        "light": 1.0,
+        "local_contact": 0.956019,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 1.0,
+        "local_span": 1.0,
+        "n": 432,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.0,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.011574,
+        "ordered_endpoint_pck2": 1.0,
+        "ordered_far_pck2": 0.988426,
+        "ordered_hip_pck2": 1.0,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 0.988426,
+        "paired_touch": 1.0,
+        "view": 0.80787
+      },
+      "all": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 0.997685,
+        "boss_center_ink": 1.0,
+        "boss_evidence": 0.978009,
+        "both_center_ink": 1.0,
+        "both_evidence": 1.0,
+        "color": 1.0,
+        "contact": 0.990741,
+        "controlled_contact": 0.993827,
+        "controlled_occlusion": 1.0,
+        "endpoint_changed_r0": 0.0,
+        "endpoint_changed_r2": 0.0,
+        "far_center_ink": 1.0,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.0,
+        "far_evidence": 1.0,
+        "gear_light": 1.0,
+        "gesture": 0.960648,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.0,
+        "hip_changed_r0": 0.0,
+        "hip_changed_r2": 0.0,
+        "ink_difference": 0.0,
+        "light": 1.0,
+        "local_contact": 0.98534,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 1.0,
+        "local_span": 1.0,
+        "n": 1296,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.0,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.003858,
+        "ordered_endpoint_pck2": 1.0,
+        "ordered_far_pck2": 0.996142,
+        "ordered_hip_pck2": 0.996914,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 0.996142,
+        "paired_touch": 1.0,
+        "view": 0.797068
+      },
+      "held": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 1.0,
+        "boss_center_ink": 1.0,
+        "boss_evidence": 0.934028,
+        "both_center_ink": 1.0,
+        "both_evidence": 1.0,
+        "color": 1.0,
+        "contact": 0.972222,
+        "controlled_contact": 0.981481,
+        "controlled_occlusion": 1.0,
+        "endpoint_changed_r0": 0.0,
+        "endpoint_changed_r2": 0.0,
+        "far_center_ink": 1.0,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.0,
+        "far_evidence": 1.0,
+        "gear_light": 1.0,
+        "gesture": 0.925926,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.0,
+        "hip_changed_r0": 0.0,
+        "hip_changed_r2": 0.0,
+        "ink_difference": 0.0,
+        "light": 1.0,
+        "local_contact": 0.956019,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 1.0,
+        "local_span": 1.0,
+        "n": 432,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.0,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.011574,
+        "ordered_endpoint_pck2": 1.0,
+        "ordered_far_pck2": 0.988426,
+        "ordered_hip_pck2": 0.997685,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 0.988426,
+        "paired_touch": 1.0,
+        "view": 0.805556
+      },
+      "pair/fox/driving": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 1.0,
+        "boss_center_ink": 1.0,
+        "boss_evidence": 1.0,
+        "both_center_ink": 1.0,
+        "both_evidence": 1.0,
+        "color": 1.0,
+        "contact": 1.0,
+        "controlled_contact": 1.0,
+        "controlled_occlusion": 1.0,
+        "endpoint_changed_r0": 0.0,
+        "endpoint_changed_r2": 0.0,
+        "far_center_ink": 1.0,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.0,
+        "far_evidence": 1.0,
+        "gear_light": 1.0,
+        "gesture": 1.0,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.0,
+        "hip_changed_r0": 0.0,
+        "hip_changed_r2": 0.0,
+        "ink_difference": 0.0,
+        "light": 1.0,
+        "local_contact": 1.0,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 1.0,
+        "local_span": 1.0,
+        "n": 144,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.0,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.0,
+        "ordered_endpoint_pck2": 1.0,
+        "ordered_far_pck2": 1.0,
+        "ordered_hip_pck2": 1.0,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 1.0,
+        "paired_touch": 1.0,
+        "view": 0.826389
+      },
+      "pair/fox/fishing": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 1.0,
+        "both_center_ink": 1.0,
+        "both_evidence": 1.0,
+        "color": 1.0,
+        "contact": 1.0,
+        "controlled_contact": 1.0,
+        "controlled_occlusion": 1.0,
+        "endpoint_changed_r0": 0.0,
+        "endpoint_changed_r2": 0.0,
+        "far_center_ink": 1.0,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.0,
+        "far_evidence": 1.0,
+        "gear_light": 1.0,
+        "gesture": 0.986111,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.0,
+        "hip_changed_r0": 0.0,
+        "hip_changed_r2": 0.0,
+        "ink_difference": 0.0,
+        "light": 1.0,
+        "local_contact": 1.0,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 1.0,
+        "local_span": 1.0,
+        "n": 144,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.0,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.0,
+        "ordered_endpoint_pck2": 1.0,
+        "ordered_far_pck2": 1.0,
+        "ordered_hip_pck2": 1.0,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 1.0,
+        "paired_touch": 1.0,
+        "view": 0.722222
+      },
+      "pair/fox/riding": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 1.0,
+        "boss_center_ink": 1.0,
+        "boss_evidence": 1.0,
+        "both_center_ink": 1.0,
+        "both_evidence": 1.0,
+        "color": 1.0,
+        "contact": 1.0,
+        "controlled_contact": 1.0,
+        "controlled_occlusion": 1.0,
+        "endpoint_changed_r0": 0.0,
+        "endpoint_changed_r2": 0.0,
+        "far_center_ink": 1.0,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.0,
+        "far_evidence": 1.0,
+        "gear_light": 1.0,
+        "gesture": 0.958333,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.0,
+        "hip_changed_r0": 0.0,
+        "hip_changed_r2": 0.0,
+        "ink_difference": 0.0,
+        "light": 1.0,
+        "local_contact": 1.0,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 1.0,
+        "local_span": 1.0,
+        "n": 144,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.0,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.0,
+        "ordered_endpoint_pck2": 1.0,
+        "ordered_far_pck2": 1.0,
+        "ordered_hip_pck2": 1.0,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 1.0,
+        "paired_touch": 1.0,
+        "view": 0.791667
+      },
+      "pair/robot/driving": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 1.0,
+        "boss_center_ink": 1.0,
+        "boss_evidence": 1.0,
+        "both_center_ink": 1.0,
+        "both_evidence": 1.0,
+        "color": 1.0,
+        "contact": 1.0,
+        "controlled_contact": 1.0,
+        "controlled_occlusion": 1.0,
+        "endpoint_changed_r0": 0.0,
+        "endpoint_changed_r2": 0.0,
+        "far_center_ink": 1.0,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.0,
+        "far_evidence": 1.0,
+        "gear_light": 1.0,
+        "gesture": 1.0,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.0,
+        "hip_changed_r0": 0.0,
+        "hip_changed_r2": 0.0,
+        "ink_difference": 0.0,
+        "light": 1.0,
+        "local_contact": 1.0,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 1.0,
+        "local_span": 1.0,
+        "n": 144,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.0,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.0,
+        "ordered_endpoint_pck2": 1.0,
+        "ordered_far_pck2": 1.0,
+        "ordered_hip_pck2": 1.0,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 1.0,
+        "paired_touch": 1.0,
+        "view": 0.833333
+      },
+      "pair/robot/fishing": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 0.979167,
+        "both_center_ink": 1.0,
+        "both_evidence": 1.0,
+        "color": 1.0,
+        "contact": 1.0,
+        "controlled_contact": 1.0,
+        "controlled_occlusion": 1.0,
+        "endpoint_changed_r0": 0.0,
+        "endpoint_changed_r2": 0.0,
+        "far_center_ink": 1.0,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.0,
+        "far_evidence": 1.0,
+        "gear_light": 1.0,
+        "gesture": 0.986111,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.0,
+        "hip_changed_r0": 0.0,
+        "hip_changed_r2": 0.0,
+        "ink_difference": 0.0,
+        "light": 1.0,
+        "local_contact": 1.0,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 1.0,
+        "local_span": 1.0,
+        "n": 144,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.0,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.0,
+        "ordered_endpoint_pck2": 1.0,
+        "ordered_far_pck2": 1.0,
+        "ordered_hip_pck2": 0.979167,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 1.0,
+        "paired_touch": 1.0,
+        "view": 0.763889
+      },
+      "pair/robot/riding": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 1.0,
+        "boss_center_ink": 1.0,
+        "boss_evidence": 0.868056,
+        "both_center_ink": 1.0,
+        "both_evidence": 1.0,
+        "color": 1.0,
+        "contact": 0.916667,
+        "controlled_contact": 0.944444,
+        "controlled_occlusion": 1.0,
+        "endpoint_changed_r0": 0.0,
+        "endpoint_changed_r2": 0.0,
+        "far_center_ink": 1.0,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.0,
+        "far_evidence": 1.0,
+        "gear_light": 1.0,
+        "gesture": 0.888889,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.0,
+        "hip_changed_r0": 0.0,
+        "hip_changed_r2": 0.0,
+        "ink_difference": 0.0,
+        "light": 1.0,
+        "local_contact": 0.868056,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 1.0,
+        "local_span": 1.0,
+        "n": 144,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.0,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.034722,
+        "ordered_endpoint_pck2": 1.0,
+        "ordered_far_pck2": 0.965278,
+        "ordered_hip_pck2": 1.0,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 0.965278,
+        "paired_touch": 1.0,
+        "view": 0.826389
+      },
+      "pair/toad/driving": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 1.0,
+        "boss_center_ink": 1.0,
+        "boss_evidence": 1.0,
+        "both_center_ink": 1.0,
+        "both_evidence": 1.0,
+        "color": 1.0,
+        "contact": 1.0,
+        "controlled_contact": 1.0,
+        "controlled_occlusion": 1.0,
+        "endpoint_changed_r0": 0.0,
+        "endpoint_changed_r2": 0.0,
+        "far_center_ink": 1.0,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.0,
+        "far_evidence": 1.0,
+        "gear_light": 1.0,
+        "gesture": 1.0,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.0,
+        "hip_changed_r0": 0.0,
+        "hip_changed_r2": 0.0,
+        "ink_difference": 0.0,
+        "light": 1.0,
+        "local_contact": 1.0,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 1.0,
+        "local_span": 1.0,
+        "n": 144,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.0,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.0,
+        "ordered_endpoint_pck2": 1.0,
+        "ordered_far_pck2": 1.0,
+        "ordered_hip_pck2": 1.0,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 1.0,
+        "paired_touch": 1.0,
+        "view": 0.840278
+      },
+      "pair/toad/fishing": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 1.0,
+        "both_center_ink": 1.0,
+        "both_evidence": 1.0,
+        "color": 1.0,
+        "contact": 1.0,
+        "controlled_contact": 1.0,
+        "controlled_occlusion": 1.0,
+        "endpoint_changed_r0": 0.0,
+        "endpoint_changed_r2": 0.0,
+        "far_center_ink": 1.0,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.0,
+        "far_evidence": 1.0,
+        "gear_light": 1.0,
+        "gesture": 0.888889,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.0,
+        "hip_changed_r0": 0.0,
+        "hip_changed_r2": 0.0,
+        "ink_difference": 0.0,
+        "light": 1.0,
+        "local_contact": 1.0,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 1.0,
+        "local_span": 1.0,
+        "n": 144,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.0,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.0,
+        "ordered_endpoint_pck2": 1.0,
+        "ordered_far_pck2": 1.0,
+        "ordered_hip_pck2": 0.993056,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 1.0,
+        "paired_touch": 1.0,
+        "view": 0.763889
+      },
+      "pair/toad/riding": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 1.0,
+        "boss_center_ink": 1.0,
+        "boss_evidence": 1.0,
+        "both_center_ink": 1.0,
+        "both_evidence": 1.0,
+        "color": 1.0,
+        "contact": 1.0,
+        "controlled_contact": 1.0,
+        "controlled_occlusion": 1.0,
+        "endpoint_changed_r0": 0.0,
+        "endpoint_changed_r2": 0.0,
+        "far_center_ink": 1.0,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.0,
+        "far_evidence": 1.0,
+        "gear_light": 1.0,
+        "gesture": 0.9375,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.0,
+        "hip_changed_r0": 0.0,
+        "hip_changed_r2": 0.0,
+        "ink_difference": 0.0,
+        "light": 1.0,
+        "local_contact": 1.0,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 1.0,
+        "local_span": 1.0,
+        "n": 144,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.0,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.0,
+        "ordered_endpoint_pck2": 1.0,
+        "ordered_far_pck2": 1.0,
+        "ordered_hip_pck2": 1.0,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 1.0,
+        "paired_touch": 1.0,
+        "view": 0.805556
+      },
+      "seen": {
+        "action": 1.0,
+        "actor": 1.0,
+        "actor_light": 0.996528,
+        "boss_center_ink": 1.0,
+        "boss_evidence": 1.0,
+        "both_center_ink": 1.0,
+        "both_evidence": 1.0,
+        "color": 1.0,
+        "contact": 1.0,
+        "controlled_contact": 1.0,
+        "controlled_occlusion": 1.0,
+        "endpoint_changed_r0": 0.0,
+        "endpoint_changed_r2": 0.0,
+        "far_center_ink": 1.0,
+        "far_changed_r0": 0.0,
+        "far_changed_r2": 0.0,
+        "far_evidence": 1.0,
+        "gear_light": 1.0,
+        "gesture": 0.978009,
+        "hand_changed_r0": 0.0,
+        "hand_changed_r2": 0.0,
+        "hip_changed_r0": 0.0,
+        "hip_changed_r2": 0.0,
+        "ink_difference": 0.0,
+        "light": 1.0,
+        "local_contact": 1.0,
+        "local_pair_exact": 1.0,
+        "local_pair_pck2": 1.0,
+        "local_peak_pck2": 1.0,
+        "local_span": 1.0,
+        "n": 864,
+        "near_center_ink": 1.0,
+        "near_changed_r0": 0.0,
+        "near_changed_r2": 0.0,
+        "near_evidence": 1.0,
+        "object": 1.0,
+        "ordered_collapse": 0.0,
+        "ordered_endpoint_pck2": 1.0,
+        "ordered_far_pck2": 1.0,
+        "ordered_hip_pck2": 0.996528,
+        "ordered_near_pck2": 1.0,
+        "ordered_pair_pck2": 1.0,
+        "paired_touch": 1.0,
+        "view": 0.792824
+      }
+    }
+  },
+  "pairs": {
+    "quantized-balanced": {
+      "action/driving": {
+        "boss_evidence": {
+          "gain": 0,
+          "lost": 7,
+          "n": 432
+        },
+        "both_center_ink": {
+          "gain": 1,
+          "lost": 57,
+          "n": 432
+        },
+        "both_evidence": {
+          "gain": 2,
+          "lost": 62,
+          "n": 432
+        },
+        "controlled_contact": {
+          "gain": 3,
+          "lost": 23,
+          "n": 432
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 0,
+          "n": 432
+        },
+        "local_contact": {
+          "gain": 2,
+          "lost": 73,
+          "n": 432
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 3,
+          "n": 432
+        },
+        "ordered_pair_pck2": {
+          "gain": 4,
+          "lost": 13,
+          "n": 432
+        }
+      },
+      "action/fishing": {
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 61,
+          "n": 432
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 86,
+          "n": 432
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 31,
+          "n": 432
+        },
+        "controlled_occlusion": {
+          "gain": 6,
+          "lost": 16,
+          "n": 432
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 87,
+          "n": 432
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 10,
+          "n": 432
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 13,
+          "n": 432
+        }
+      },
+      "action/riding": {
+        "boss_evidence": {
+          "gain": 1,
+          "lost": 47,
+          "n": 432
+        },
+        "both_center_ink": {
+          "gain": 9,
+          "lost": 100,
+          "n": 432
+        },
+        "both_evidence": {
+          "gain": 11,
+          "lost": 124,
+          "n": 432
+        },
+        "controlled_contact": {
+          "gain": 6,
+          "lost": 71,
+          "n": 432
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 0,
+          "n": 432
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 127,
+          "n": 432
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 19,
+          "n": 432
+        },
+        "ordered_pair_pck2": {
+          "gain": 14,
+          "lost": 60,
+          "n": 432
+        }
+      },
+      "all": {
+        "boss_evidence": {
+          "gain": 1,
+          "lost": 54,
+          "n": 864
+        },
+        "both_center_ink": {
+          "gain": 10,
+          "lost": 218,
+          "n": 1296
+        },
+        "both_evidence": {
+          "gain": 13,
+          "lost": 272,
+          "n": 1296
+        },
+        "controlled_contact": {
+          "gain": 9,
+          "lost": 125,
+          "n": 1296
+        },
+        "controlled_occlusion": {
+          "gain": 6,
+          "lost": 16,
+          "n": 1296
+        },
+        "local_contact": {
+          "gain": 2,
+          "lost": 287,
+          "n": 1296
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 32,
+          "n": 1296
+        },
+        "ordered_pair_pck2": {
+          "gain": 18,
+          "lost": 86,
+          "n": 1296
+        }
+      },
+      "held": {
+        "boss_evidence": {
+          "gain": 1,
+          "lost": 25,
+          "n": 288
+        },
+        "both_center_ink": {
+          "gain": 10,
+          "lost": 95,
+          "n": 432
+        },
+        "both_evidence": {
+          "gain": 13,
+          "lost": 133,
+          "n": 432
+        },
+        "controlled_contact": {
+          "gain": 9,
+          "lost": 97,
+          "n": 432
+        },
+        "controlled_occlusion": {
+          "gain": 4,
+          "lost": 8,
+          "n": 432
+        },
+        "local_contact": {
+          "gain": 2,
+          "lost": 116,
+          "n": 432
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 30,
+          "n": 432
+        },
+        "ordered_pair_pck2": {
+          "gain": 18,
+          "lost": 67,
+          "n": 432
+        }
+      },
+      "pair/fox/driving": {
+        "boss_evidence": {
+          "gain": 0,
+          "lost": 3,
+          "n": 144
+        },
+        "both_center_ink": {
+          "gain": 1,
+          "lost": 34,
+          "n": 144
+        },
+        "both_evidence": {
+          "gain": 2,
+          "lost": 33,
+          "n": 144
+        },
+        "controlled_contact": {
+          "gain": 3,
+          "lost": 20,
+          "n": 144
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "local_contact": {
+          "gain": 2,
+          "lost": 39,
+          "n": 144
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 3,
+          "n": 144
+        },
+        "ordered_pair_pck2": {
+          "gain": 4,
+          "lost": 10,
+          "n": 144
+        }
+      },
+      "pair/fox/fishing": {
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 23,
+          "n": 144
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 25,
+          "n": 144
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 8,
+          "n": 144
+        },
+        "controlled_occlusion": {
+          "gain": 1,
+          "lost": 0,
+          "n": 144
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 25,
+          "n": 144
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 2,
+          "n": 144
+        }
+      },
+      "pair/fox/riding": {
+        "boss_evidence": {
+          "gain": 0,
+          "lost": 15,
+          "n": 144
+        },
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 39,
+          "n": 144
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 37,
+          "n": 144
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 10,
+          "n": 144
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 52,
+          "n": 144
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 1,
+          "n": 144
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 14,
+          "n": 144
+        }
+      },
+      "pair/robot/driving": {
+        "boss_evidence": {
+          "gain": 0,
+          "lost": 2,
+          "n": 144
+        },
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 2,
+          "n": 144
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 6,
+          "n": 144
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 8,
+          "n": 144
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        }
+      },
+      "pair/robot/fishing": {
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 8,
+          "n": 144
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 2,
+          "n": 144
+        },
+        "controlled_occlusion": {
+          "gain": 1,
+          "lost": 8,
+          "n": 144
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 8,
+          "n": 144
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        }
+      },
+      "pair/robot/riding": {
+        "boss_evidence": {
+          "gain": 1,
+          "lost": 22,
+          "n": 144
+        },
+        "both_center_ink": {
+          "gain": 9,
+          "lost": 23,
+          "n": 144
+        },
+        "both_evidence": {
+          "gain": 11,
+          "lost": 47,
+          "n": 144
+        },
+        "controlled_contact": {
+          "gain": 6,
+          "lost": 56,
+          "n": 144
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 23,
+          "n": 144
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 17,
+          "n": 144
+        },
+        "ordered_pair_pck2": {
+          "gain": 14,
+          "lost": 46,
+          "n": 144
+        }
+      },
+      "pair/toad/driving": {
+        "boss_evidence": {
+          "gain": 0,
+          "lost": 2,
+          "n": 144
+        },
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 21,
+          "n": 144
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 23,
+          "n": 144
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 3,
+          "n": 144
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 26,
+          "n": 144
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 3,
+          "n": 144
+        }
+      },
+      "pair/toad/fishing": {
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 38,
+          "n": 144
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 53,
+          "n": 144
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 21,
+          "n": 144
+        },
+        "controlled_occlusion": {
+          "gain": 4,
+          "lost": 8,
+          "n": 144
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 54,
+          "n": 144
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 10,
+          "n": 144
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 11,
+          "n": 144
+        }
+      },
+      "pair/toad/riding": {
+        "boss_evidence": {
+          "gain": 0,
+          "lost": 10,
+          "n": 144
+        },
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 38,
+          "n": 144
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 40,
+          "n": 144
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 5,
+          "n": 144
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 52,
+          "n": 144
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 1,
+          "n": 144
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        }
+      },
+      "seen": {
+        "boss_evidence": {
+          "gain": 0,
+          "lost": 29,
+          "n": 576
+        },
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 123,
+          "n": 864
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 139,
+          "n": 864
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 28,
+          "n": 864
+        },
+        "controlled_occlusion": {
+          "gain": 2,
+          "lost": 8,
+          "n": 864
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 171,
+          "n": 864
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 2,
+          "n": 864
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 19,
+          "n": 864
+        }
+      }
+    },
+    "teacher-additive": {
+      "action/driving": {
+        "boss_evidence": {
+          "gain": 0,
+          "lost": 411,
+          "n": 432
+        },
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 0,
+          "n": 432
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 0,
+          "n": 432
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 383,
+          "n": 432
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 432,
+          "n": 432
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 411,
+          "n": 432
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 432
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 1,
+          "n": 432
+        }
+      },
+      "action/fishing": {
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 0,
+          "n": 432
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 0,
+          "n": 432
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 0,
+          "n": 432
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 0,
+          "n": 432
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 14,
+          "n": 432
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 432
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 432
+        }
+      },
+      "action/riding": {
+        "boss_evidence": {
+          "gain": 0,
+          "lost": 411,
+          "n": 432
+        },
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 0,
+          "n": 432
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 0,
+          "n": 432
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 352,
+          "n": 432
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 432,
+          "n": 432
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 411,
+          "n": 432
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 432
+        },
+        "ordered_pair_pck2": {
+          "gain": 1,
+          "lost": 9,
+          "n": 432
+        }
+      },
+      "all": {
+        "boss_evidence": {
+          "gain": 0,
+          "lost": 822,
+          "n": 864
+        },
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 0,
+          "n": 1296
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 0,
+          "n": 1296
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 735,
+          "n": 1296
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 864,
+          "n": 1296
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 836,
+          "n": 1296
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 1296
+        },
+        "ordered_pair_pck2": {
+          "gain": 1,
+          "lost": 10,
+          "n": 1296
+        }
+      },
+      "held": {
+        "boss_evidence": {
+          "gain": 0,
+          "lost": 262,
+          "n": 288
+        },
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 0,
+          "n": 432
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 0,
+          "n": 432
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 255,
+          "n": 432
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 288,
+          "n": 432
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 273,
+          "n": 432
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 432
+        },
+        "ordered_pair_pck2": {
+          "gain": 1,
+          "lost": 10,
+          "n": 432
+        }
+      },
+      "pair/fox/driving": {
+        "boss_evidence": {
+          "gain": 0,
+          "lost": 137,
+          "n": 144
+        },
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 127,
+          "n": 144
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 144,
+          "n": 144
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 137,
+          "n": 144
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 1,
+          "n": 144
+        }
+      },
+      "pair/fox/fishing": {
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 3,
+          "n": 144
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        }
+      },
+      "pair/fox/riding": {
+        "boss_evidence": {
+          "gain": 0,
+          "lost": 144,
+          "n": 144
+        },
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 119,
+          "n": 144
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 144,
+          "n": 144
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 144,
+          "n": 144
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        }
+      },
+      "pair/robot/driving": {
+        "boss_evidence": {
+          "gain": 0,
+          "lost": 135,
+          "n": 144
+        },
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 131,
+          "n": 144
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 144,
+          "n": 144
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 135,
+          "n": 144
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        }
+      },
+      "pair/robot/fishing": {
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        }
+      },
+      "pair/robot/riding": {
+        "boss_evidence": {
+          "gain": 0,
+          "lost": 125,
+          "n": 144
+        },
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 128,
+          "n": 144
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 144,
+          "n": 144
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 125,
+          "n": 144
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "ordered_pair_pck2": {
+          "gain": 1,
+          "lost": 9,
+          "n": 144
+        }
+      },
+      "pair/toad/driving": {
+        "boss_evidence": {
+          "gain": 0,
+          "lost": 139,
+          "n": 144
+        },
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 125,
+          "n": 144
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 144,
+          "n": 144
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 139,
+          "n": 144
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        }
+      },
+      "pair/toad/fishing": {
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 11,
+          "n": 144
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        }
+      },
+      "pair/toad/riding": {
+        "boss_evidence": {
+          "gain": 0,
+          "lost": 142,
+          "n": 144
+        },
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 105,
+          "n": 144
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 144,
+          "n": 144
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 142,
+          "n": 144
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        }
+      },
+      "seen": {
+        "boss_evidence": {
+          "gain": 0,
+          "lost": 560,
+          "n": 576
+        },
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 0,
+          "n": 864
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 0,
+          "n": 864
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 480,
+          "n": 864
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 576,
+          "n": 864
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 563,
+          "n": 864
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 864
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 864
+        }
+      }
+    },
+    "teacher-balanced": {
+      "action/driving": {
+        "boss_evidence": {
+          "gain": 0,
+          "lost": 7,
+          "n": 432
+        },
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 57,
+          "n": 432
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 69,
+          "n": 432
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 27,
+          "n": 432
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 0,
+          "n": 432
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 80,
+          "n": 432
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 3,
+          "n": 432
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 18,
+          "n": 432
+        }
+      },
+      "action/fishing": {
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 61,
+          "n": 432
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 86,
+          "n": 432
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 31,
+          "n": 432
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 20,
+          "n": 432
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 87,
+          "n": 432
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 10,
+          "n": 432
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 13,
+          "n": 432
+        }
+      },
+      "action/riding": {
+        "boss_evidence": {
+          "gain": 0,
+          "lost": 145,
+          "n": 432
+        },
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 107,
+          "n": 432
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 134,
+          "n": 432
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 119,
+          "n": 432
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 0,
+          "n": 432
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 226,
+          "n": 432
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 19,
+          "n": 432
+        },
+        "ordered_pair_pck2": {
+          "gain": 3,
+          "lost": 78,
+          "n": 432
+        }
+      },
+      "all": {
+        "boss_evidence": {
+          "gain": 0,
+          "lost": 152,
+          "n": 864
+        },
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 225,
+          "n": 1296
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 289,
+          "n": 1296
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 177,
+          "n": 1296
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 20,
+          "n": 1296
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 393,
+          "n": 1296
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 32,
+          "n": 1296
+        },
+        "ordered_pair_pck2": {
+          "gain": 3,
+          "lost": 109,
+          "n": 1296
+        }
+      },
+      "held": {
+        "boss_evidence": {
+          "gain": 0,
+          "lost": 123,
+          "n": 288
+        },
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 102,
+          "n": 432
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 150,
+          "n": 432
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 149,
+          "n": 432
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 11,
+          "n": 432
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 222,
+          "n": 432
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 30,
+          "n": 432
+        },
+        "ordered_pair_pck2": {
+          "gain": 3,
+          "lost": 90,
+          "n": 432
+        }
+      },
+      "pair/fox/driving": {
+        "boss_evidence": {
+          "gain": 0,
+          "lost": 3,
+          "n": 144
+        },
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 34,
+          "n": 144
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 40,
+          "n": 144
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 24,
+          "n": 144
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 46,
+          "n": 144
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 3,
+          "n": 144
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 15,
+          "n": 144
+        }
+      },
+      "pair/fox/fishing": {
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 23,
+          "n": 144
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 25,
+          "n": 144
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 8,
+          "n": 144
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 25,
+          "n": 144
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 2,
+          "n": 144
+        }
+      },
+      "pair/fox/riding": {
+        "boss_evidence": {
+          "gain": 0,
+          "lost": 15,
+          "n": 144
+        },
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 39,
+          "n": 144
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 37,
+          "n": 144
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 10,
+          "n": 144
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 52,
+          "n": 144
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 1,
+          "n": 144
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 14,
+          "n": 144
+        }
+      },
+      "pair/robot/driving": {
+        "boss_evidence": {
+          "gain": 0,
+          "lost": 2,
+          "n": 144
+        },
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 2,
+          "n": 144
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 6,
+          "n": 144
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 8,
+          "n": 144
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        }
+      },
+      "pair/robot/fishing": {
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 8,
+          "n": 144
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 2,
+          "n": 144
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 9,
+          "n": 144
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 8,
+          "n": 144
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        }
+      },
+      "pair/robot/riding": {
+        "boss_evidence": {
+          "gain": 0,
+          "lost": 120,
+          "n": 144
+        },
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 30,
+          "n": 144
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 57,
+          "n": 144
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 104,
+          "n": 144
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 122,
+          "n": 144
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 17,
+          "n": 144
+        },
+        "ordered_pair_pck2": {
+          "gain": 3,
+          "lost": 64,
+          "n": 144
+        }
+      },
+      "pair/toad/driving": {
+        "boss_evidence": {
+          "gain": 0,
+          "lost": 2,
+          "n": 144
+        },
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 21,
+          "n": 144
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 23,
+          "n": 144
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 3,
+          "n": 144
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 26,
+          "n": 144
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 3,
+          "n": 144
+        }
+      },
+      "pair/toad/fishing": {
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 38,
+          "n": 144
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 53,
+          "n": 144
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 21,
+          "n": 144
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 11,
+          "n": 144
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 54,
+          "n": 144
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 10,
+          "n": 144
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 11,
+          "n": 144
+        }
+      },
+      "pair/toad/riding": {
+        "boss_evidence": {
+          "gain": 0,
+          "lost": 10,
+          "n": 144
+        },
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 38,
+          "n": 144
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 40,
+          "n": 144
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 5,
+          "n": 144
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 52,
+          "n": 144
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 1,
+          "n": 144
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        }
+      },
+      "seen": {
+        "boss_evidence": {
+          "gain": 0,
+          "lost": 29,
+          "n": 576
+        },
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 123,
+          "n": 864
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 139,
+          "n": 864
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 28,
+          "n": 864
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 9,
+          "n": 864
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 171,
+          "n": 864
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 2,
+          "n": 864
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 19,
+          "n": 864
+        }
+      }
+    },
+    "teacher-quantized": {
+      "action/driving": {
+        "boss_evidence": {
+          "gain": 0,
+          "lost": 0,
+          "n": 432
+        },
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 1,
+          "n": 432
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 9,
+          "n": 432
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 7,
+          "n": 432
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 0,
+          "n": 432
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 9,
+          "n": 432
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 432
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 9,
+          "n": 432
+        }
+      },
+      "action/fishing": {
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 0,
+          "n": 432
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 0,
+          "n": 432
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 0,
+          "n": 432
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 10,
+          "n": 432
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 0,
+          "n": 432
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 432
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 432
+        }
+      },
+      "action/riding": {
+        "boss_evidence": {
+          "gain": 0,
+          "lost": 99,
+          "n": 432
+        },
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 16,
+          "n": 432
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 21,
+          "n": 432
+        },
+        "controlled_contact": {
+          "gain": 1,
+          "lost": 55,
+          "n": 432
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 0,
+          "n": 432
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 99,
+          "n": 432
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 432
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 29,
+          "n": 432
+        }
+      },
+      "all": {
+        "boss_evidence": {
+          "gain": 0,
+          "lost": 99,
+          "n": 864
+        },
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 17,
+          "n": 1296
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 30,
+          "n": 1296
+        },
+        "controlled_contact": {
+          "gain": 1,
+          "lost": 62,
+          "n": 1296
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 10,
+          "n": 1296
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 108,
+          "n": 1296
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 1296
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 38,
+          "n": 1296
+        }
+      },
+      "held": {
+        "boss_evidence": {
+          "gain": 0,
+          "lost": 99,
+          "n": 288
+        },
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 17,
+          "n": 432
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 30,
+          "n": 432
+        },
+        "controlled_contact": {
+          "gain": 1,
+          "lost": 62,
+          "n": 432
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 7,
+          "n": 432
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 108,
+          "n": 432
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 432
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 38,
+          "n": 432
+        }
+      },
+      "pair/fox/driving": {
+        "boss_evidence": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 1,
+          "n": 144
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 9,
+          "n": 144
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 7,
+          "n": 144
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 9,
+          "n": 144
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 9,
+          "n": 144
+        }
+      },
+      "pair/fox/fishing": {
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 1,
+          "n": 144
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        }
+      },
+      "pair/fox/riding": {
+        "boss_evidence": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        }
+      },
+      "pair/robot/driving": {
+        "boss_evidence": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        }
+      },
+      "pair/robot/fishing": {
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 2,
+          "n": 144
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        }
+      },
+      "pair/robot/riding": {
+        "boss_evidence": {
+          "gain": 0,
+          "lost": 99,
+          "n": 144
+        },
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 16,
+          "n": 144
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 21,
+          "n": 144
+        },
+        "controlled_contact": {
+          "gain": 1,
+          "lost": 55,
+          "n": 144
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 99,
+          "n": 144
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 29,
+          "n": 144
+        }
+      },
+      "pair/toad/driving": {
+        "boss_evidence": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        }
+      },
+      "pair/toad/fishing": {
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 7,
+          "n": 144
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        }
+      },
+      "pair/toad/riding": {
+        "boss_evidence": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 144
+        }
+      },
+      "seen": {
+        "boss_evidence": {
+          "gain": 0,
+          "lost": 0,
+          "n": 576
+        },
+        "both_center_ink": {
+          "gain": 0,
+          "lost": 0,
+          "n": 864
+        },
+        "both_evidence": {
+          "gain": 0,
+          "lost": 0,
+          "n": 864
+        },
+        "controlled_contact": {
+          "gain": 0,
+          "lost": 0,
+          "n": 864
+        },
+        "controlled_occlusion": {
+          "gain": 0,
+          "lost": 3,
+          "n": 864
+        },
+        "local_contact": {
+          "gain": 0,
+          "lost": 0,
+          "n": 864
+        },
+        "local_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 864
+        },
+        "ordered_pair_pck2": {
+          "gain": 0,
+          "lost": 0,
+          "n": 864
+        }
+      }
+    }
+  },
+  "source": "23c197d2707a4868ea49238168b316dbe08bc342c688528a5fbb0968e3a1309d"
+}

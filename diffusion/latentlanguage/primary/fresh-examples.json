@@ -1,0 +1,1010 @@
+[
+  {
+    "actual": "a purple fox fishing beside a city canal at dawn",
+    "correct": true,
+    "expected": "a purple fox fishing",
+    "seed": 0,
+    "text": "a purple fox seines for fish"
+  },
+  {
+    "actual": "a silver robot fishing beside a city canal at sunset",
+    "correct": true,
+    "expected": "the silver robot fishing by the canal at dusk",
+    "seed": 14,
+    "text": "the silver robot seines for fish by the canal at dusk"
+  },
+  {
+    "actual": "a green toad fishing in a quiet harbor in the moonlight",
+    "correct": true,
+    "expected": "green toad fishing at the harbor at night",
+    "seed": 31,
+    "text": "green toad seines for fish at the harbor at night"
+  },
+  {
+    "actual": "a purple fox fishing beside a city canal at dawn",
+    "correct": true,
+    "expected": "a purple fox fishing",
+    "seed": 0,
+    "text": "a purple fox harpoons a fish"
+  },
+  {
+    "actual": "a silver robot fishing beside a city canal at sunset",
+    "correct": true,
+    "expected": "the silver robot fishing by the canal at dusk",
+    "seed": 14,
+    "text": "the silver robot harpoons a fish by the canal at dusk"
+  },
+  {
+    "actual": "a green toad fishing in a quiet harbor in the moonlight",
+    "correct": true,
+    "expected": "green toad fishing at the harbor at night",
+    "seed": 31,
+    "text": "green toad harpoons a fish at the harbor at night"
+  },
+  {
+    "actual": "a purple fox fishing beside a city canal at dawn",
+    "correct": true,
+    "expected": "a purple fox fishing",
+    "seed": 0,
+    "text": "a purple fox spins for bass"
+  },
+  {
+    "actual": "a silver robot fishing beside a city canal at sunset",
+    "correct": true,
+    "expected": "the silver robot fishing by the canal at dusk",
+    "seed": 14,
+    "text": "the silver robot spins for bass by the canal at dusk"
+  },
+  {
+    "actual": "a green toad fishing in a quiet harbor in the moonlight",
+    "correct": true,
+    "expected": "green toad fishing at the harbor at night",
+    "seed": 31,
+    "text": "green toad spins for bass at the harbor at night"
+  },
+  {
+    "actual": null,
+    "correct": false,
+    "expected": "a purple fox fishing",
+    "seed": 0,
+    "text": "a purple fox dips a line"
+  },
+  {
+    "actual": null,
+    "correct": false,
+    "expected": "the silver robot fishing by the canal at dusk",
+    "seed": 14,
+    "text": "the silver robot dips a line by the canal at dusk"
+  },
+  {
+    "actual": null,
+    "correct": false,
+    "expected": "green toad fishing at the harbor at night",
+    "seed": 31,
+    "text": "green toad dips a line at the harbor at night"
+  },
+  {
+    "actual": "a purple fox fishing beside a city canal at dawn",
+    "correct": true,
+    "expected": "a purple fox fishing",
+    "seed": 0,
+    "text": "a purple fox snatches a trout"
+  },
+  {
+    "actual": "a silver robot fishing beside a city canal at sunset",
+    "correct": true,
+    "expected": "the silver robot fishing by the canal at dusk",
+    "seed": 14,
+    "text": "the silver robot snatches a trout by the canal at dusk"
+  },
+  {
+    "actual": "a green toad fishing in a quiet harbor in the moonlight",
+    "correct": true,
+    "expected": "green toad fishing at the harbor at night",
+    "seed": 31,
+    "text": "green toad snatches a trout at the harbor at night"
+  },
+  {
+    "actual": null,
+    "correct": false,
+    "expected": "a purple fox fishing",
+    "seed": 0,
+    "text": "a purple fox nabs a salmon"
+  },
+  {
+    "actual": null,
+    "correct": false,
+    "expected": "the silver robot fishing by the canal at dusk",
+    "seed": 14,
+    "text": "the silver robot nabs a salmon by the canal at dusk"
+  },
+  {
+    "actual": null,
+    "correct": false,
+    "expected": "green toad fishing at the harbor at night",
+    "seed": 31,
+    "text": "green toad nabs a salmon at the harbor at night"
+  },
+  {
+    "actual": null,
+    "correct": false,
+    "expected": "a purple fox flying",
+    "seed": 0,
+    "text": "a purple fox levitates"
+  },
+  {
+    "actual": null,
+    "correct": false,
+    "expected": "the silver robot flying by the canal at dusk",
+    "seed": 14,
+    "text": "the silver robot levitates by the canal at dusk"
+  },
+  {
+    "actual": null,
+    "correct": false,
+    "expected": "green toad flying at the harbor at night",
+    "seed": 31,
+    "text": "green toad levitates at the harbor at night"
+  },
+  {
+    "actual": "a purple fox flying beside a pine forest lake in the moonlight",
+    "correct": true,
+    "expected": "a purple fox flying",
+    "seed": 0,
+    "text": "a purple fox flits through the sky"
+  },
+  {
+    "actual": "a silver robot flying beside a city canal at sunset",
+    "correct": true,
+    "expected": "the silver robot flying by the canal at dusk",
+    "seed": 14,
+    "text": "the silver robot flits through the sky by the canal at dusk"
+  },
+  {
+    "actual": "a green toad flying in a quiet harbor in the moonlight",
+    "correct": true,
+    "expected": "green toad flying at the harbor at night",
+    "seed": 31,
+    "text": "green toad flits through the sky at the harbor at night"
+  },
+  {
+    "actual": null,
+    "correct": false,
+    "expected": "a purple fox flying",
+    "seed": 0,
+    "text": "a purple fox circles in the air"
+  },
+  {
+    "actual": null,
+    "correct": false,
+    "expected": "the silver robot flying by the canal at dusk",
+    "seed": 14,
+    "text": "the silver robot circles in the air by the canal at dusk"
+  },
+  {
+    "actual": null,
+    "correct": false,
+    "expected": "green toad flying at the harbor at night",
+    "seed": 31,
+    "text": "green toad circles in the air at the harbor at night"
+  },
+  {
+    "actual": "a purple fox flying beside a pine forest lake in the moonlight",
+    "correct": true,
+    "expected": "a purple fox flying",
+    "seed": 0,
+    "text": "a purple fox wheels above the clouds"
+  },
+  {
+    "actual": "a silver robot flying beside a city canal at sunset",
+    "correct": true,
+    "expected": "the silver robot flying by the canal at dusk",
+    "seed": 14,
+    "text": "the silver robot wheels above the clouds by the canal at dusk"
+  },
+  {
+    "actual": "a green toad flying in a quiet harbor in the moonlight",
+    "correct": true,
+    "expected": "green toad flying at the harbor at night",
+    "seed": 31,
+    "text": "green toad wheels above the clouds at the harbor at night"
+  },
+  {
+    "actual": "a purple fox flying beside a pine forest lake in the moonlight",
+    "correct": true,
+    "expected": "a purple fox flying",
+    "seed": 0,
+    "text": "a purple fox coasts through the air"
+  },
+  {
+    "actual": "a silver robot flying beside a city canal at sunset",
+    "correct": true,
+    "expected": "the silver robot flying by the canal at dusk",
+    "seed": 14,
+    "text": "the silver robot coasts through the air by the canal at dusk"
+  },
+  {
+    "actual": "a green toad flying in a quiet harbor in the moonlight",
+    "correct": true,
+    "expected": "green toad flying at the harbor at night",
+    "seed": 31,
+    "text": "green toad coasts through the air at the harbor at night"
+  },
+  {
+    "actual": null,
+    "correct": false,
+    "expected": "a purple fox flying",
+    "seed": 0,
+    "text": "a purple fox leaps into flight"
+  },
+  {
+    "actual": null,
+    "correct": false,
+    "expected": "the silver robot flying by the canal at dusk",
+    "seed": 14,
+    "text": "the silver robot leaps into flight by the canal at dusk"
+  },
+  {
+    "actual": null,
+    "correct": false,
+    "expected": "green toad flying at the harbor at night",
+    "seed": 31,
+    "text": "green toad leaps into flight at the harbor at night"
+  },
+  {
+    "actual": "a purple fox reading beneath a cherry blossom tree on a sunny day",
+    "correct": true,
+    "expected": "a purple fox reading",
+    "seed": 0,
+    "text": "a purple fox proofreads a book"
+  },
+  {
+    "actual": "a silver robot reading beside a city canal at sunset",
+    "correct": true,
+    "expected": "the silver robot reading by the canal at dusk",
+    "seed": 14,
+    "text": "the silver robot proofreads a book by the canal at dusk"
+  },
+  {
+    "actual": "a green toad reading in a quiet harbor in the moonlight",
+    "correct": true,
+    "expected": "green toad reading at the harbor at night",
+    "seed": 31,
+    "text": "green toad proofreads a book at the harbor at night"
+  },
+  {
+    "actual": "a purple fox reading beneath a cherry blossom tree on a sunny day",
+    "correct": true,
+    "expected": "a purple fox reading",
+    "seed": 0,
+    "text": "a purple fox inspects a page"
+  },
+  {
+    "actual": "a silver robot reading beside a city canal at sunset",
+    "correct": true,
+    "expected": "the silver robot reading by the canal at dusk",
+    "seed": 14,
+    "text": "the silver robot inspects a page by the canal at dusk"
+  },
+  {
+    "actual": "a green toad reading in a quiet harbor in the moonlight",
+    "correct": true,
+    "expected": "green toad reading at the harbor at night",
+    "seed": 31,
+    "text": "green toad inspects a page at the harbor at night"
+  },
+  {
+    "actual": null,
+    "correct": false,
+    "expected": "a purple fox reading",
+    "seed": 0,
+    "text": "a purple fox devours a novel"
+  },
+  {
+    "actual": null,
+    "correct": false,
+    "expected": "the silver robot reading by the canal at dusk",
+    "seed": 14,
+    "text": "the silver robot devours a novel by the canal at dusk"
+  },
+  {
+    "actual": null,
+    "correct": false,
+    "expected": "green toad reading at the harbor at night",
+    "seed": 31,
+    "text": "green toad devours a novel at the harbor at night"
+  },
+  {
+    "actual": null,
+    "correct": false,
+    "expected": "a purple fox reading",
+    "seed": 0,
+    "text": "a purple fox absorbs a story"
+  },
+  {
+    "actual": null,
+    "correct": false,
+    "expected": "the silver robot reading by the canal at dusk",
+    "seed": 14,
+    "text": "the silver robot absorbs a story by the canal at dusk"
+  },
+  {
+    "actual": null,
+    "correct": false,
+    "expected": "green toad reading at the harbor at night",
+    "seed": 31,
+    "text": "green toad absorbs a story at the harbor at night"
+  },
+  {
+    "actual": null,
+    "correct": false,
+    "expected": "a purple fox reading",
+    "seed": 0,
+    "text": "a purple fox translates a letter"
+  },
+  {
+    "actual": null,
+    "correct": false,
+    "expected": "the silver robot reading by the canal at dusk",
+    "seed": 14,
+    "text": "the silver robot translates a letter by the canal at dusk"
+  },
+  {
+    "actual": null,
+    "correct": false,
+    "expected": "green toad reading at the harbor at night",
+    "seed": 31,
+    "text": "green toad translates a letter at the harbor at night"
+  },
+  {
+    "actual": "a purple fox reading beneath a cherry blossom tree on a sunny day",
+    "correct": true,
+    "expected": "a purple fox reading",
+    "seed": 0,
+    "text": "a purple fox checks a manual"
+  },
+  {
+    "actual": "a silver robot reading beside a city canal at sunset",
+    "correct": true,
+    "expected": "the silver robot reading by the canal at dusk",
+    "seed": 14,
+    "text": "the silver robot checks a manual by the canal at dusk"
+  },
+  {
+    "actual": "a green toad reading in a quiet harbor in the moonlight",
+    "correct": true,
+    "expected": "green toad reading at the harbor at night",
+    "seed": 31,
+    "text": "green toad checks a manual at the harbor at night"
+  },
+  {
+    "actual": "a purple fox playing guitar in a quiet harbor at sunset",
+    "correct": true,
+    "expected": "a purple fox playing guitar",
+    "seed": 0,
+    "text": "a purple fox thrums a guitar"
+  },
+  {
+    "actual": "a silver robot playing guitar beside a city canal at sunset",
+    "correct": true,
+    "expected": "the silver robot playing guitar by the canal at dusk",
+    "seed": 14,
+    "text": "the silver robot thrums a guitar by the canal at dusk"
+  },
+  {
+    "actual": "a green toad playing guitar in a quiet harbor in the moonlight",
+    "correct": true,
+    "expected": "green toad playing guitar at the harbor at night",
+    "seed": 31,
+    "text": "green toad thrums a guitar at the harbor at night"
+  },
+  {
+    "actual": "a purple fox playing guitar in a quiet harbor at sunset",
+    "correct": true,
+    "expected": "a purple fox playing guitar",
+    "seed": 0,
+    "text": "a purple fox twangs the strings"
+  },
+  {
+    "actual": "a silver robot playing guitar beside a city canal at sunset",
+    "correct": true,
+    "expected": "the silver robot playing guitar by the canal at dusk",
+    "seed": 14,
+    "text": "the silver robot twangs the strings by the canal at dusk"
+  },
+  {
+    "actual": "a green toad playing guitar in a quiet harbor in the moonlight",
+    "correct": true,
+    "expected": "green toad playing guitar at the harbor at night",
+    "seed": 31,
+    "text": "green toad twangs the strings at the harbor at night"
+  },
+  {
+    "actual": null,
+    "correct": false,
+    "expected": "a purple fox playing guitar",
+    "seed": 0,
+    "text": "a purple fox invents a melody"
+  },
+  {
+    "actual": null,
+    "correct": false,
+    "expected": "the silver robot playing guitar by the canal at dusk",
+    "seed": 14,
+    "text": "the silver robot invents a melody by the canal at dusk"
+  },
+  {
+    "actual": null,
+    "correct": false,
+    "expected": "green toad playing guitar at the harbor at night",
+    "seed": 31,
+    "text": "green toad invents a melody at the harbor at night"
+  },
+  {
+    "actual": null,
+    "correct": false,
+    "expected": "a purple fox playing guitar",
+    "seed": 0,
+    "text": "a purple fox hammers a chord"
+  },
+  {
+    "actual": null,
+    "correct": false,
+    "expected": "the silver robot playing guitar by the canal at dusk",
+    "seed": 14,
+    "text": "the silver robot hammers a chord by the canal at dusk"
+  },
+  {
+    "actual": null,
+    "correct": false,
+    "expected": "green toad playing guitar at the harbor at night",
+    "seed": 31,
+    "text": "green toad hammers a chord at the harbor at night"
+  },
+  {
+    "actual": null,
+    "correct": false,
+    "expected": "a purple fox playing guitar",
+    "seed": 0,
+    "text": "a purple fox bends a string"
+  },
+  {
+    "actual": null,
+    "correct": false,
+    "expected": "the silver robot playing guitar by the canal at dusk",
+    "seed": 14,
+    "text": "the silver robot bends a string by the canal at dusk"
+  },
+  {
+    "actual": null,
+    "correct": false,
+    "expected": "green toad playing guitar at the harbor at night",
+    "seed": 31,
+    "text": "green toad bends a string at the harbor at night"
+  },
+  {
+    "actual": null,
+    "correct": false,
+    "expected": "a purple fox playing guitar",
+    "seed": 0,
+    "text": "a purple fox fiddles with a guitar"
+  },
+  {
+    "actual": null,
+    "correct": false,
+    "expected": "the silver robot playing guitar by the canal at dusk",
+    "seed": 14,
+    "text": "the silver robot fiddles with a guitar by the canal at dusk"
+  },
+  {
+    "actual": null,
+    "correct": false,
+    "expected": "green toad playing guitar at the harbor at night",
+    "seed": 31,
+    "text": "green toad fiddles with a guitar at the harbor at night"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 0,
+    "text": "a purple fox grills a salmon"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 14,
+    "text": "the silver robot grills a salmon by the canal at dusk"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 31,
+    "text": "green toad grills a salmon at the harbor at night"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 0,
+    "text": "a purple fox weighs a trout"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 14,
+    "text": "the silver robot weighs a trout by the canal at dusk"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 31,
+    "text": "green toad weighs a trout at the harbor at night"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 0,
+    "text": "a purple fox freezes a fish"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 14,
+    "text": "the silver robot freezes a fish by the canal at dusk"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 31,
+    "text": "green toad freezes a fish at the harbor at night"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 0,
+    "text": "a purple fox chops a fish"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 14,
+    "text": "the silver robot chops a fish by the canal at dusk"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 31,
+    "text": "green toad chops a fish at the harbor at night"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 0,
+    "text": "a purple fox exhibits a salmon"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 14,
+    "text": "the silver robot exhibits a salmon by the canal at dusk"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 31,
+    "text": "green toad exhibits a salmon at the harbor at night"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 0,
+    "text": "a purple fox unhooks a fish"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 14,
+    "text": "the silver robot unhooks a fish by the canal at dusk"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 31,
+    "text": "green toad unhooks a fish at the harbor at night"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 0,
+    "text": "a purple fox inhales air"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 14,
+    "text": "the silver robot inhales air by the canal at dusk"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 31,
+    "text": "green toad inhales air at the harbor at night"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 0,
+    "text": "a purple fox predicts the wind"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 14,
+    "text": "the silver robot predicts the wind by the canal at dusk"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 31,
+    "text": "green toad predicts the wind at the harbor at night"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 0,
+    "text": "a purple fox tests a wing"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 14,
+    "text": "the silver robot tests a wing by the canal at dusk"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 31,
+    "text": "green toad tests a wing at the harbor at night"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 0,
+    "text": "a purple fox photographs the sky"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 14,
+    "text": "the silver robot photographs the sky by the canal at dusk"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 31,
+    "text": "green toad photographs the sky at the harbor at night"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 0,
+    "text": "a purple fox notices a cloud"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 14,
+    "text": "the silver robot notices a cloud by the canal at dusk"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 31,
+    "text": "green toad notices a cloud at the harbor at night"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 0,
+    "text": "a purple fox measures the altitude"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 14,
+    "text": "the silver robot measures the altitude by the canal at dusk"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 31,
+    "text": "green toad measures the altitude at the harbor at night"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 0,
+    "text": "a purple fox publishes a book"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 14,
+    "text": "the silver robot publishes a book by the canal at dusk"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 31,
+    "text": "green toad publishes a book at the harbor at night"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 0,
+    "text": "a purple fox signs a letter"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 14,
+    "text": "the silver robot signs a letter by the canal at dusk"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 31,
+    "text": "green toad signs a letter at the harbor at night"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 0,
+    "text": "a purple fox mails a letter"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 14,
+    "text": "the silver robot mails a letter by the canal at dusk"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 31,
+    "text": "green toad mails a letter at the harbor at night"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 0,
+    "text": "a purple fox recycles a newspaper"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 14,
+    "text": "the silver robot recycles a newspaper by the canal at dusk"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 31,
+    "text": "green toad recycles a newspaper at the harbor at night"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 0,
+    "text": "a purple fox binds a book"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 14,
+    "text": "the silver robot binds a book by the canal at dusk"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 31,
+    "text": "green toad binds a book at the harbor at night"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 0,
+    "text": "a purple fox prints a page"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 14,
+    "text": "the silver robot prints a page by the canal at dusk"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 31,
+    "text": "green toad prints a page at the harbor at night"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 0,
+    "text": "a purple fox polishes a guitar"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 14,
+    "text": "the silver robot polishes a guitar by the canal at dusk"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 31,
+    "text": "green toad polishes a guitar at the harbor at night"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 0,
+    "text": "a purple fox repairs a guitar"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 14,
+    "text": "the silver robot repairs a guitar by the canal at dusk"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 31,
+    "text": "green toad repairs a guitar at the harbor at night"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 0,
+    "text": "a purple fox borrows a guitar"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 14,
+    "text": "the silver robot borrows a guitar by the canal at dusk"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 31,
+    "text": "green toad borrows a guitar at the harbor at night"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 0,
+    "text": "a purple fox assembles a guitar"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 14,
+    "text": "the silver robot assembles a guitar by the canal at dusk"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 31,
+    "text": "green toad assembles a guitar at the harbor at night"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 0,
+    "text": "a purple fox ties a string"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 14,
+    "text": "the silver robot ties a string by the canal at dusk"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 31,
+    "text": "green toad ties a string at the harbor at night"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 0,
+    "text": "a purple fox recognizes a song"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 14,
+    "text": "the silver robot recognizes a song by the canal at dusk"
+  },
+  {
+    "actual": null,
+    "correct": true,
+    "expected": "",
+    "seed": 31,
+    "text": "green toad recognizes a song at the harbor at night"
+  }
+]

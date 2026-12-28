@@ -1,0 +1,42 @@
+{
+  "toad driving 1x": {
+    "images": 576,
+    "blue": 144,
+    "grips": 1152,
+    "minCoveredPixels": 7,
+    "maxCoveredPixels": 9,
+    "doorChecks": 1728,
+    "totalCoveredPixels": 9621,
+    "meanCoveredPixels": 8.3515625
+  },
+  "toad driving 2x": {
+    "images": 576,
+    "blue": 144,
+    "grips": 1152,
+    "minCoveredPixels": 30,
+    "maxCoveredPixels": 35,
+    "doorChecks": 1728,
+    "totalCoveredPixels": 37926,
+    "meanCoveredPixels": 32.921875
+  },
+  "cat playing keys 1x": {
+    "images": 576,
+    "blue": 144,
+    "grips": 1152,
+    "minCoveredPixels": 9,
+    "maxCoveredPixels": 9,
+    "doorChecks": 0,
+    "totalCoveredPixels": 10368,
+    "meanCoveredPixels": 9
+  },
+  "cat playing keys 2x": {
+    "images": 576,
+    "blue": 144,
+    "grips": 1152,
+    "minCoveredPixels": 36,
+    "maxCoveredPixels": 36,
+    "doorChecks": 0,
+    "totalCoveredPixels": 41472,
+    "meanCoveredPixels": 36
+  }
+}

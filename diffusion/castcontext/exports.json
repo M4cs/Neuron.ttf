@@ -1,0 +1,112 @@
+{
+  "bit9": {
+    "1": "20d214ce73ca44db54d1fb68dc98f843be4c0a6a3cbfebf3e2b02b7f2b8f81f4",
+    "2": "f7b37b01e10bf49a2647d124064fb67fb7925bb6163c8fb795acb8ddc52f6d73",
+    "bytes": 17584128,
+    "latent": "fefef495c85ed344bd2b7443c9e876d942b6a7c66fda2c500deaf086585c2885",
+    "transition": "20a49837b5481605d3c6534b709ebfe471ffbcfb416a49f6a5daa17e358867c3",
+    "uniqueTokens": 6129
+  },
+  "cast": {
+    "1": "418e02b67d0046d586914aa0432b7d45ae5c2d917a47b36fc80131eb7d7723e9",
+    "2": "5b61f4022671dfc5dad5b4936e0dd1743fd66edf810621498a1fded44f7faa04",
+    "latent": "baa83268141066432ca78f0551d52f2d2f48d2264eacb308b70fc64b1a3f00e6",
+    "uniqueTokens": 6119
+  },
+  "edge16": {
+    "1": "7719622fac6519fac67082cdeca5fe4d57a8fdf7f44b404ed813c5d18cae677e",
+    "2": "c105af4a57d570879c2b993da9b7906ac6c09b736440b5493b68af6aa99c2881",
+    "bytes": 55574528,
+    "latent": "77477f50a9c02407d372d792ebda42ee8ff23d2d745c1b7cc61655ad30ad504b",
+    "transition": "90315109b6945bfaeb3d5c33dc863460f6e339357d5dc4f953e5c98ead9d4c2e",
+    "uniqueTokens": 6414
+  },
+  "edge9": {
+    "1": "8eabcd1c1f483ae3d9dfbbbd60779034eacf438edbc45757af045b52fdf2e970",
+    "2": "eb3242b1d7dab3392b3947da323ef56b47ea0f08154acf4a04a3e1a998ce83d7",
+    "bytes": 17584128,
+    "latent": "20b92cd9922d1b3091019831e774d842903e754f3734acebd6ada9f507e39b90",
+    "transition": "928d4c5d9a297da297ef244f043484b8552d3b9d95645ad40ab6eea442401b5a",
+    "uniqueTokens": 6307
+  },
+  "factor-bit9": {
+    "1": "e51f312d615f1376e34ec0abcb76210aa4160e659d77c4079958d86187323755",
+    "2": "42ba8f9f583e01eb9b9b9a717e2b16f868e661564bef5919dd0d925e7bfca43a",
+    "bytes": 17584128,
+    "latent": "79149e7e4085bed132ceefc6052fec2da739f2796f5ced01ba57f201a4d16362",
+    "transition": "f59b59a42d212368921c08aa5ec6107baa9ab8b7e3368ef7cc29d6d3bbc051cf",
+    "uniqueTokens": 6833
+  },
+  "factor-edge9": {
+    "1": "c850db0d619add5eef74262482a5e6ee31c485f1a618d6c6028127651113d428",
+    "2": "a2b7c3dfe3ad54046b5eb8a87ab040b81e60558fdf81de84e61e2a75e008760a",
+    "bytes": 17584128,
+    "latent": "958273ace10e828f9507a3047a570b24f4987b30e4b488f71ace1a19a25623a4",
+    "transition": "e772b3f30ebd6f006b58635b4b32e617ce762f5128ec742b3c109814156783ac",
+    "uniqueTokens": 7585
+  },
+  "posterior-bit9": {
+    "1": "5dac89efea5092265bc52d7d942b26f64f8b4ce39d36f9ae9b879acd435eea79",
+    "2": "f8a10e2e115f5219c78d8162ae2fded89cfc663197dbb01c3ea36f14cb693996",
+    "bytes": 17584128,
+    "latent": "a9fc66f82b3e0c67a2ae65b45dfe8520bf2346d89d41cbde72f55368ee9caf7b",
+    "transition": "4e31409684ad83cb386c9ca97624f2d4801147b9b39b9d2736dc3cd8a451492d",
+    "uniqueTokens": 6906
+  },
+  "posterior-edge9": {
+    "1": "2f5e616dcb386887f73afa60f44c8aac148cbb4d3eb73caef75861567fc4946b",
+    "2": "7d0ff3dccdcda414ede76e5e179d703ab01710c2257d21443465453798a343eb",
+    "bytes": 17584128,
+    "latent": "9a858756ccea627a7b91a7a0f225749259354bc2d27494eae484cf64f2140855",
+    "transition": "685ee659175d2eb8efd27d75c9af3afd472d0d4bebbc44882e6e7a56766d9029",
+    "uniqueTokens": 7647
+  },
+  "review0-edge9": {
+    "1": "811b748970bceeb1b3bc6ecb8e2d909cfadd7d6d85375ebd9c1969162115e376",
+    "2": "a849f49b5a083e3daaf8d97fd7e5a6d95dfcfe6120c9b9200544b3fa49b3d013",
+    "beforeReview": "posterior-edge9",
+    "bytes": 549504,
+    "change": 0.20216539171006945,
+    "latent": "e8e3d7ef7092be98f4983f335f3955623fa04d28c021bc2ca10452630b0b9f81",
+    "review": "b37850690d6a3d5e92b2f744d3d134ae28cd200a0937af9e6e1dfc815a56e051",
+    "threshold": 0.0,
+    "transition": "685ee659175d2eb8efd27d75c9af3afd472d0d4bebbc44882e6e7a56766d9029",
+    "uniqueTokens": 5949
+  },
+  "review25-edge9": {
+    "1": "c6664d3b6df0e0f6e3e2c816d3b172e6aedf1ee3e72268c7774c18a93001f276",
+    "2": "5fcc0659fd9a6f8096d7da75c549e91b6ecff1ba231b44dfe7b3abaab3e12d18",
+    "beforeReview": "posterior-edge9",
+    "bytes": 549504,
+    "change": 0.14554341634114584,
+    "latent": "825d7e7a80c87e591c3d8fe583bfae7fe0d189fafae42e3cfcf45d08c9f204ec",
+    "review": "ec8912d8577a7decf592484489dd830397585a645e96b59b8d32de4f5101337c",
+    "threshold": 0.25,
+    "transition": "685ee659175d2eb8efd27d75c9af3afd472d0d4bebbc44882e6e7a56766d9029",
+    "uniqueTokens": 6638
+  },
+  "review50-edge9": {
+    "1": "493d2aa11b2da9c282565a1ea7f88ed82319137c6d25e5f79fd27e9a0a63d781",
+    "2": "3589db33372c2a3a83ecdc4f37aab1143fad4df871e0cb65aefe3dc5ee7e7d72",
+    "beforeReview": "posterior-edge9",
+    "bytes": 549504,
+    "change": 0.042795817057291664,
+    "latent": "373ceaf158e48d49876d205f33b16fdc30963635eb5cdd4201242e28e78b305d",
+    "review": "098193953845d60fcd5ed66b3d404de6ac7ff4923fee9c9b262f4c2a8aa9f455",
+    "threshold": 0.5,
+    "transition": "685ee659175d2eb8efd27d75c9af3afd472d0d4bebbc44882e6e7a56766d9029",
+    "uniqueTokens": 7403
+  },
+  "review75-edge9": {
+    "1": "5b3f033a400244f8ccf10ffe8cecd069e42b8210d2d0ff3dc2fb2c95395a9b42",
+    "2": "728574d0ed937bb31773dbdd9743fefb2b23ec2070d66a13d745c6ed4880a0e9",
+    "beforeReview": "posterior-edge9",
+    "bytes": 549504,
+    "change": 0.010157267252604166,
+    "latent": "b41ae68f22fa30844218d61a1e7c17125008ab6d5a9c227ff7d6c66d6d404f27",
+    "review": "dc4fe1966c98171bd89122cdf62d2aa51fdb3aa39f7548c4901dbdd10ec14a82",
+    "threshold": 0.75,
+    "transition": "685ee659175d2eb8efd27d75c9af3afd472d0d4bebbc44882e6e7a56766d9029",
+    "uniqueTokens": 7589
+  }
+}

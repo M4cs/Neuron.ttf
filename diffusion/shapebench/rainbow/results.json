@@ -1,0 +1,37 @@
+{
+  "harfbuzz": "15.0.0",
+  "rows": [
+    {
+      "kind": "layers",
+      "width": 256,
+      "height": 256,
+      "block": 4,
+      "codes": 4096,
+      "colors": 65535,
+      "synthetic": true,
+      "bytes": 772824,
+      "GSUB": 82244,
+      "GPOS": 7182,
+      "glyphs": 4309,
+      "passes": 4,
+      "lookups": 134,
+      "positionLookups": 130,
+      "layers": 65535,
+      "masks": 17,
+      "input": 8193,
+      "output": 12289,
+      "scale": 4,
+      "codec": "rainbow",
+      "cells": 65536,
+      "cold": 4.2717,
+      "median": 3.4492,
+      "samples": [
+        3.4138,
+        3.6402,
+        3.7796,
+        3.4492,
+        2.6468
+      ]
+    }
+  ]
+}

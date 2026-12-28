@@ -1,0 +1,32 @@
+{
+  "checkpoints": {
+    "fault-1-3191.pt": "3c2418dfccac4bce2822a3579dc9425d6ea9ec129ed44fbc4678cd2dc375bae4",
+    "fault-1-4109.pt": "6f614af12a3a79389357f0af6a70839facee582f05d8d60c510fdedba174d0b4",
+    "fault-1-9521.pt": "92cac06ae8a4169f96e2f96969e2ba838af0195c9c955ff0d7aaad9d73c5b55c",
+    "fault-2-3191.pt": "e2a7b2acb702b3d34ace108d0084e7879e896809ea90e33d9fe6d72198b1901b",
+    "fault-2-4109.pt": "c700cf53aad2b5509d96a1e234920e5b72649e72d761da7de85c1e9ca79720fd",
+    "fault-2-9521.pt": "0d1cbbae248f849a9758728f68c161ef60592cf998489fdf04569613e38afd53",
+    "probe-1-3191.pt": "d3a60dd5620aaaf9522320fe66d0076991369b4dfb33910fb95ebf90e80bd30a",
+    "probe-1-4109.pt": "9d9cd9db0e6acaaa25cd1e1607fc74e0dde7b489b1378fd83ca6c73a5fc7e89d",
+    "probe-1-9521.pt": "e64af99ed86a9ac11289c53f3545dfbd77a4b8d33e4b2ac1f4aefe2d419b4763",
+    "probe-2-3191.pt": "561b10070015e0dd5b3d7d2c62681060cc271e597da0f107a469d8a70f364a30",
+    "probe-2-4109.pt": "4790cbf13b32d436b2cb4061f78bf09fec7cba71b65f03c532e66b028f963a3c",
+    "probe-2-9521.pt": "3f3b8d3c46a4362336c17c38e8f9754b8fe2a97f91991f41dcdf1f3c780dd4ce"
+  },
+  "device": "cuda",
+  "peakReserved": 413138944,
+  "seeds": [
+    3191,
+    4109,
+    9521
+  ],
+  "sources": {
+    "data.py": "6284778407f412aec5fdc00e92ca722e27871be8a596bee7af5918cc2d661876",
+    "fault.py": "d32e2470f25794ce76e7934df4cd8e81ef98b5b354fc133fa51b91d04981e239",
+    "predict.py": "e40b7eb509da7369d334d22b39681ce239bac169dbb2c921969a30b5ee2da6fb",
+    "protocol.json": "571c50326fb70c58fa8b5a6bb4b343102adcfb247226541c5ad7d797b8757476",
+    "score.py": "d5ba81b5d97014e43c0be4d7b452b868efe4c69f079ad7fc104e8b18596a8886",
+    "train.py": "a0ee7ed73fb3064fe14515f1b0fb913981546e30f94c2a02f183fff79e537498"
+  },
+  "torch": "2.4.0+cu124"
+}

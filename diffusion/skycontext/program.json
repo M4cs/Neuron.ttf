@@ -1,0 +1,72 @@
+{
+  "bytes": 1294708,
+  "models": {
+    "look": {
+      "Children.ttf": "e556f26b0f3db3579115c58badfb34fd693a42846116bae1f71f0413e0a8b277",
+      "Parents.ttf": "72baa2b683d91073c99187e7cde751ed4b9fa04bca93bab36f06553db02ef9f6",
+      "Sky.json": "4ca6146e41757810cb7a0cd1582ecd310de26fed1318f8baeb02c4004a3d30ab",
+      "Sky.ttf": "79c6a0b05cf570b5b0b6600a605ff1f2cc514ebf40b48e14490a02e3966f606f"
+    },
+    "lookMode": {
+      "Children.ttf": "ee070861438092133c058ca5fe597d0706a2af345046acaae095709ccfd02692",
+      "Parents.ttf": "3fddc5a51a1abc2f7540e32002743b9dce1a297ae357c6d911d9e1eeb55aef04",
+      "Sky.json": "eab3798aaf66329b014a9218387c1335d38df98a06aa37af6ed12822d606c155",
+      "Sky.ttf": "b5efeb8ea511ac98b5c82b1bed79053baf70a858f697e9dda48bfb038c2d0391"
+    }
+  },
+  "sha256": "bbd83b8ee09b2da04cd934620ee0f3530c7c6b531a349ef18369ecdb9477c18c",
+  "tables": {
+    "coarse/layout.json": {
+      "bytes": 6292,
+      "sha256": "a428e92013a2580423d7de997ce3d8ad5c4d50238435d7d4b1d0067a8e8bbee1"
+    },
+    "coarse/layout.u16": {
+      "bytes": 589824,
+      "sha256": "f396e84d7d05cdd22328c3f15568279a711038a648371967dd6762f880825506"
+    },
+    "coarse/prior.json": {
+      "bytes": 28742,
+      "sha256": "c2fe1f653b3610c246b61563e710d9825be2960eca41a87363247217c2121dd5"
+    },
+    "coarse/sampler.json": {
+      "bytes": 47,
+      "sha256": "2757ddedcff673c3308c7b2b5acde348b04dd811f6bea8fc81e162287ce53531"
+    },
+    "coarse/transition.u16": {
+      "bytes": 19699200,
+      "sha256": "586b9ba331ec496b2daed99ca3d9a3d05345f540fb7484b55dc1514ac1b01d7b"
+    },
+    "codec.json": {
+      "bytes": 787,
+      "sha256": "b094f8f57e77e1462026c9401bf854aecadbb4c82e6198bb9b5a493462889e00"
+    },
+    "decoder.u8": {
+      "bytes": 196608,
+      "sha256": "02d498961bb5a2da3cf61408445eb2337cf9f16e9c45b72a5339b096f2b3cea4"
+    },
+    "fine/context.json": {
+      "bytes": 127316,
+      "sha256": "e354348e29dfe166309a96b640ec6ef4f7ea03c0cf05e6a5adb3ebb4d95fed08"
+    },
+    "fine/expand.u16": {
+      "bytes": 32768,
+      "sha256": "94fbe54945cafe339ff3896deacb1ad5b06e7fff7e02f955f561edaa0e4b858f"
+    },
+    "fine/look.u16": {
+      "bytes": 9123840,
+      "sha256": "48eb6df0b76ce2c2b3d38f7946e65903c4cfcd64b3c31f90e051b5a61af3fc74"
+    },
+    "fine/lookMode.u16": {
+      "bytes": 570240,
+      "sha256": "6c676f48be69f13c84f5b3cf9508779cacf53b5835b71c92886e68b638d03610"
+    },
+    "fine/median.u16": {
+      "bytes": 7040,
+      "sha256": "cfe20deeb89d6b33f89b6f90168b53368bf947e3428bf1c7f6135916572ca1ea"
+    },
+    "fine/prior.json": {
+      "bytes": 52,
+      "sha256": "bd9de229d53e41f11fb463df43e56925a1c083bae6d05918a052ed980550fe09"
+    }
+  }
+}

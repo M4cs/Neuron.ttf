@@ -1,0 +1,133 @@
+{
+  "digest": "fd64929ea0cf9099f97f3a9a923d483a33d9ad5bab8f68b33583ce43b4e4179a",
+  "fit_ids": "b2631a6d27ec5b9a374256a942bf9ee65f73ebd036f443bf29f5e665fd8dbf47",
+  "levels": 10,
+  "shape_labels": [
+    "posture",
+    "bounce",
+    "reach",
+    "neckX",
+    "neckY",
+    "gesture",
+    "steering",
+    "keySpan"
+  ],
+  "source": "def21ac27743b79e4ed2d87ca9751a4959d7aeb34e37a9bf69ea6f96c828b669",
+  "summary": {
+    "driving": {
+      "body": 104,
+      "counts": [
+        228,
+        216,
+        230,
+        214,
+        459,
+        400,
+        195,
+        216,
+        241,
+        241
+      ],
+      "hand_pairs": 12,
+      "limbs_neck": 12,
+      "rows": 2640,
+      "weighted_rmse": 0.4920367204608381
+    },
+    "fishing": {
+      "body": 1101,
+      "counts": [
+        326,
+        218,
+        147,
+        181,
+        177,
+        332,
+        320,
+        268,
+        339,
+        332
+      ],
+      "hand_pairs": 9,
+      "limbs_neck": 135,
+      "rows": 2640,
+      "weighted_rmse": 1.2790596816126198
+    },
+    "flying": {
+      "body": 573,
+      "counts": [
+        440,
+        125,
+        131,
+        293,
+        241,
+        381,
+        225,
+        302,
+        127,
+        375
+      ],
+      "hand_pairs": 27,
+      "limbs_neck": 54,
+      "rows": 2640,
+      "weighted_rmse": 1.1634275730532333
+    },
+    "playing guitar": {
+      "body": 562,
+      "counts": [
+        650,
+        137,
+        134,
+        226,
+        126,
+        222,
+        233,
+        232,
+        464,
+        216
+      ],
+      "hand_pairs": 27,
+      "limbs_neck": 51,
+      "rows": 2640,
+      "weighted_rmse": 0.9479624224619912
+    },
+    "playing keys": {
+      "body": 768,
+      "counts": [
+        285,
+        322,
+        308,
+        290,
+        131,
+        279,
+        132,
+        266,
+        304,
+        323
+      ],
+      "hand_pairs": 36,
+      "limbs_neck": 36,
+      "rows": 2640,
+      "weighted_rmse": 0.8194964200014012
+    },
+    "reading": {
+      "body": 420,
+      "counts": [
+        584,
+        235,
+        208,
+        234,
+        230,
+        217,
+        150,
+        199,
+        282,
+        301
+      ],
+      "hand_pairs": 9,
+      "limbs_neck": 45,
+      "rows": 2640,
+      "weighted_rmse": 0.9923927732448437
+    }
+  },
+  "training": 15840
+}

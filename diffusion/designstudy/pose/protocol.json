@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "sources": {
+    "scenes.u8": "ce608c8fb1de5495b2795f48657ef90415324ca8db81dccc316674f034669b06",
+    "masks.u8": "d4d139e3cf7618d941ec4b2d5afd6ba6df612937e4a9b40bc7ee91dd8d5dc15f",
+    "rows.jsonl": "b91d9db4fbf25b15269298ed38e58eeeabf4b6d1c66e6a36198a1380fa36a4d1"
+  },
+  "actors": [
+    "robot",
+    "fox",
+    "toad"
+  ],
+  "actions": [
+    "fishing",
+    "flying",
+    "reading",
+    "playing guitar"
+  ],
+  "gestures": [
+    "resting",
+    "leaning",
+    "reaching",
+    "raised"
+  ],
+  "common": [
+    "hip",
+    "neck",
+    "eye",
+    "farGrip",
+    "nearGrip",
+    "farFoot",
+    "nearFoot"
+  ],
+  "specific": [
+    [
+      "rodTip",
+      "float"
+    ],
+    [
+      "farWingRoot",
+      "wingRoot"
+    ],
+    [
+      "bookSpine",
+      null
+    ],
+    [
+      "peg",
+      "soundhole"
+    ]
+  ],
+  "restricted": [
+    [
+      "robot",
+      "reading"
+    ],
+    [
+      "fox",
+      "playing guitar"
+    ],
+    [
+      "toad",
+      "flying"
+    ]
+  ],
+  "roles": [
+    {
+      "fit": "standard",
+      "n": 8640,
+      "eval": [
+        "train",
+        "test_design",
+        "test_combo",
+        "test_both"
+      ]
+    },
+    {
+      "fit": "novel_pair",
+      "n": 6912,
+      "eval": [
+        "test_combo",
+        "test_both"
+      ]
+    }
+  ],
+  "arms": [
+    {
+      "input": "controls",
+      "hidden": 16
+    },
+    {
+      "input": "profile",
+      "hidden": 24
+    }
+  ],
+  "strips": 10,
+  "seed": 292384,
+  "epochs": 100,
+  "batch": 192,
+  "learningRate": 0.004,
+  "locationUnit": 16,
+  "residualUnit": 4,
+  "metrics": [
+    "mean Euclidean error in native pixels",
+    "95th-percentile Euclidean error",
+    "PCK at 2 pixels",
+    "both contact points within 2 pixels",
+    "nearest visible interaction gear within Chebyshev radius 3",
+    "unseen feature strata",
+    "paired group comparisons"
+  ],
+  "hypothesis": "Visible actor profiles may help infer absolute joint positions beyond nominal actor, action, pose cues and facing. Unobserved fishing tackle length is expected to limit endpoint accuracy. A second ablation removes three entire actor/action pairs from fitting."
+}

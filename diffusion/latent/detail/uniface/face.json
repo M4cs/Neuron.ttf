@@ -1,0 +1,122 @@
+{
+  "batch": 16384,
+  "examples": 867,
+  "history": [
+    {
+      "ce": 3.126203775405884,
+      "step": 1,
+      "trainForeground": 0.024611826986074448
+    },
+    {
+      "ce": 0.045980874449014664,
+      "step": 401,
+      "trainForeground": 0.9367539882659912
+    },
+    {
+      "ce": 0.0034084422513842583,
+      "step": 801,
+      "trainForeground": 0.9985891580581665
+    },
+    {
+      "ce": 0.0010567797580733895,
+      "step": 1201,
+      "trainForeground": 0.9996614456176758
+    },
+    {
+      "ce": 0.0005192668759264052,
+      "step": 1601,
+      "trainForeground": 0.9998309016227722
+    },
+    {
+      "ce": 0.0002967585460282862,
+      "step": 2001,
+      "trainForeground": 1.0
+    },
+    {
+      "ce": 0.00021778835798613727,
+      "step": 2401,
+      "trainForeground": 1.0
+    },
+    {
+      "ce": 0.00018137389270123094,
+      "step": 2801,
+      "trainForeground": 1.0
+    },
+    {
+      "ce": 0.00015450449427589774,
+      "step": 3201,
+      "trainForeground": 1.0
+    },
+    {
+      "ce": 0.00019216700457036495,
+      "step": 3600,
+      "trainForeground": 0.9998331665992737
+    }
+  ],
+  "labels": "04432a4def3cc7b50a3f692ebbbaf1b5fa1ab5b0aba2afaa41aa4d420090c986",
+  "scope": "Fit split only. Independent diagnostic of anatomical hue reuse.",
+  "seed": 601111,
+  "sha": "f664c57ee831066dd9c1dbf22a04a733c65a80b9ce37aa1946ff0ba888ab3c3b",
+  "steps": 3600,
+  "tones": {
+    "blue": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "bronze": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "golden": [
+      4,
+      6,
+      7,
+      8
+    ],
+    "green": [
+      9,
+      13,
+      14,
+      7
+    ],
+    "purple": [
+      1,
+      2,
+      3,
+      15
+    ],
+    "red": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "rose": [
+      4,
+      5,
+      15,
+      8
+    ],
+    "silver": [
+      1,
+      9,
+      12,
+      8
+    ]
+  },
+  "vocab": [
+    "barn",
+    "burrow",
+    "cloud",
+    "harespring",
+    "lop",
+    "screech",
+    "tabby",
+    "tuxedo",
+    "velvet"
+  ]
+}

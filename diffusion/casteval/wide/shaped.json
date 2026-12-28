@@ -1,0 +1,44 @@
+{
+  "grammar": "c8681dc6e3ddae2d0c5da4bda3397b46d309af90ef8917aaf00c6208abe8b220",
+  "harfbuzz": "15.0.0",
+  "latent_sha256": "577bbba7104ab49150173d972caf79e914ab0583577eb9bfe173569a21648812",
+  "latent_shape": [
+    384,
+    32,
+    48
+  ],
+  "metadata": "8d9447ccfbd53e1f299e0102f508f03d9d20bf9551b81327ca9e1632b45e12eb",
+  "model": "wide",
+  "paired_numerical_trajectories": true,
+  "pairs": 384,
+  "plan": "1ee77b82ab60089f853ab45690bd32d6e1cae94172a791aa8019229bf463e402",
+  "scales": {
+    "1": {
+      "distinct": 384,
+      "font": "f589e6d4c4757abb3ac2e21a1c1153b714fa4beed7fc3233bde66b4b25ecb7ca",
+      "median_shaping_ms": 7.163399999626563,
+      "reference_mismatches": 0,
+      "sha256": "b262f8cde596be97b2e8ac59a27000c88bf3bd5c603539cea9af31145bec4c4f",
+      "shape": [
+        384,
+        64,
+        96
+      ],
+      "steps": 8
+    },
+    "2": {
+      "distinct": 384,
+      "font": "4b33c826119dfc58026de14afa1dca4bd18bc61e2e42567ce0179605cc4be913",
+      "median_shaping_ms": 7.323099999666738,
+      "reference_mismatches": 0,
+      "sha256": "bd448e54b66e84992eb1310f5eadb666480ce270946301d911298d7ce68b2406",
+      "shape": [
+        384,
+        128,
+        192
+      ],
+      "steps": 8
+    }
+  },
+  "uharfbuzz": "0.57.0"
+}

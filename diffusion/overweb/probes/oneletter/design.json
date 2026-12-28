@@ -1,0 +1,175 @@
+{
+  "cases": [
+    {
+      "action": "driving",
+      "actor": "fox",
+      "color": "red",
+      "heldAction": true,
+      "light": "sunset",
+      "prompt": "a fox driving a convertible through the mountains at sunset",
+      "setting": "mountains",
+      "view": "profile"
+    },
+    {
+      "action": "driving",
+      "actor": "toad",
+      "color": "blue",
+      "heldAction": false,
+      "light": "sunset",
+      "prompt": "a blue toad driving a car",
+      "setting": "mountains",
+      "view": "profile"
+    },
+    {
+      "action": "riding",
+      "actor": "robot",
+      "color": "silver",
+      "heldAction": true,
+      "light": "moonlight",
+      "prompt": "a robot riding a motorcycle in the city at night",
+      "setting": "city",
+      "view": "profile"
+    },
+    {
+      "action": "fishing",
+      "actor": "toad",
+      "color": "blue",
+      "heldAction": true,
+      "light": "daylight",
+      "prompt": "a toad fishing by the sea cliffs in daylight",
+      "setting": "sea cliffs",
+      "view": "profile"
+    },
+    {
+      "action": "fishing",
+      "actor": "robot",
+      "color": "silver",
+      "heldAction": false,
+      "light": "sunset",
+      "prompt": "a lonely robot fishing beneath a cherry blossom tree at sunset",
+      "setting": "cherry grove",
+      "view": "profile"
+    },
+    {
+      "action": "riding",
+      "actor": "fox",
+      "color": "purple",
+      "heldAction": false,
+      "light": "sunset",
+      "prompt": "a purple fox riding a motorbike along the coast at sunset",
+      "setting": "sea cliffs",
+      "view": "profile"
+    },
+    {
+      "action": "driving",
+      "actor": "robot",
+      "color": "red",
+      "heldAction": false,
+      "light": "moonlight",
+      "prompt": "a red robot driving a sports car through the city at night from below",
+      "setting": "city",
+      "view": "low side"
+    },
+    {
+      "action": "riding",
+      "actor": "toad",
+      "color": "green",
+      "heldAction": false,
+      "light": "daylight",
+      "prompt": "a green frog on a motorcycle through the mountains in daylight",
+      "setting": "mountains",
+      "view": "profile"
+    },
+    {
+      "action": "fishing",
+      "actor": "fox",
+      "color": "golden",
+      "heldAction": false,
+      "light": "moonlight",
+      "prompt": "a golden fox fishing under cherry blossoms in the moonlight from above",
+      "setting": "cherry grove",
+      "view": "high side"
+    },
+    {
+      "action": "fishing",
+      "actor": "robot",
+      "color": "bronze",
+      "heldAction": false,
+      "light": "sunset",
+      "prompt": "a bronze robot fishing in the mountains at sunset",
+      "setting": "mountains",
+      "view": "profile"
+    },
+    {
+      "action": "driving",
+      "actor": "toad",
+      "color": "rose",
+      "heldAction": false,
+      "light": "moonlight",
+      "prompt": "a rose toad driving a convertible in the city at night",
+      "setting": "city",
+      "view": "profile"
+    },
+    {
+      "action": "driving",
+      "actor": "fox",
+      "color": "blue",
+      "heldAction": true,
+      "light": "daylight",
+      "prompt": "a blue fox driving a car under cherry blossoms in daylight",
+      "setting": "cherry grove",
+      "view": "profile"
+    }
+  ],
+  "inputSha256": "5938fa7a0fe0d567bd984314f30776baea22d27595302a309f30f95a8144db7c",
+  "labels": [
+    "Only the structural letter changes",
+    "Only the noise suffix changes",
+    "Only the reveal order changes",
+    "Only the probability draws change",
+    "Ordinary seeds vary both"
+  ],
+  "lines": 1800,
+  "metrics": [
+    "changed color indexes",
+    "1 minus same-site boundary F1",
+    "symmetric fraction of boundary sites with no counterpart within two native cells",
+    "fraction of 8x8 patches with at least 25% changed cells"
+  ],
+  "seedList": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "sources": {
+    "192": "f31c438e470404d0ef3e79aad03724f32fcc17b4665ca7369878da738cffecc5",
+    "96": "20977a6d33b59f22510161f4edf5608f496196d28e57e73c222539e266a04b3f"
+  }
+}
