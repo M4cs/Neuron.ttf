@@ -1,0 +1,1180 @@
+{
+  "branch": "research/latent",
+  "reports": {
+    "diffusion/latent/detail/context/validation.json": {
+      "sha256": "6072b3f223737ded5ee837f3fc6cb197f64dc604f5c523f328806c50541b71ff",
+      "summary": {
+        "ttf": "1367c17d39a9042f0043a764d4cae8dc1fedd64a39094d2c94b9709f83ffb59c",
+        "trace": "acaae12bcbf5fffd7f31e221c34f7aee3838a1ac6f14529e66448811c073b33f",
+        "shaper": "15.0.0",
+        "selector": {
+          "spellings": 331650,
+          "formsHash": "202c67d496a37fc316b6a24a99b2e10f0d6f06e183d1e0c6d6ef88fb8a4afe38",
+          "font": "4c6b2c9e1d57c40e00a6ae1aa602b8738a7dbfffebb3da8190f027ff219612ec"
+        },
+        "runs": 2112,
+        "fullCombinations": true,
+        "featuredTrajectories": 384,
+        "states": 29196288,
+        "cells": 467140608,
+        "medianShapeMs": 10.313700000551762,
+        "p95ShapeMs": 16.88878500099235
+      }
+    },
+    "diffusion/latent/detail/cast/validation.json": {
+      "sha256": "9e8f2dbb37978c1f21a1b0bc5f97edcb848515308981e8c024cf196397cb7387",
+      "summary": {
+        "ttf": "94774d1ed2c2c6ebfe0dca32b5da0b1925c3cb7f77dd521b73dc9b5e1bf704f4",
+        "trace": "32a179785bdd754d67091a0c65196d78c5475f8da18e8fa9c09edfdbb207eed0",
+        "shaper": "15.0.0",
+        "selector": {
+          "spellings": 1995000,
+          "formsHash": "f50a00f348e7de700cf5f18b0d111b72c24a858ae45ea41ce1c8d21266f3219f",
+          "font": "25d9e7f3ec8871c1132bfdc09a82ecf53530da331608a6eb244bc75cf4174911"
+        },
+        "runs": 3264,
+        "fullCombinations": true,
+        "featuredTrajectories": 384,
+        "states": 45121536,
+        "cells": 721944576,
+        "medianShapeMs": 5.181650000849913,
+        "p95ShapeMs": 8.616600000095787
+      }
+    },
+    "diffusion/latent/detail/cast96/validation.json": {
+      "sha256": "a72b1c19d855c7ab527c0b77e2d527aeecb2990fae64223d818af19de6d386aa",
+      "summary": {
+        "ttf": "9468f6fab34a0f565b03228037772717ce0392d3472c0a3fe2227098f1d1d27a",
+        "trace": "2cd17afb8c557976f7fdcf9b6a22dd56c598b67e33ade0bd7342430d404ce0c1",
+        "shaper": "15.0.0",
+        "selector": {
+          "spellings": 1995000,
+          "formsHash": "f50a00f348e7de700cf5f18b0d111b72c24a858ae45ea41ce1c8d21266f3219f",
+          "font": "2b3067a9eb11df762c821ce0644fb3538f9250fd5edc9e1dbf911f8e269f4c6d"
+        },
+        "runs": 3264,
+        "fullCombinations": true,
+        "featuredTrajectories": 384,
+        "states": 45121536,
+        "cells": 180486144,
+        "medianShapeMs": 5.209699999795703,
+        "p95ShapeMs": 8.723849999569211
+      }
+    },
+    "diffusion/latent/detail/wide/validation.json": {
+      "sha256": "75dfb78eef9328685b7d8318ff83cf7a1e5852b4b82075b472c53c775502842f",
+      "summary": {
+        "ttf": "4b33c826119dfc58026de14afa1dca4bd18bc61e2e42567ce0179605cc4be913",
+        "trace": "2a9bea88f6afa0841f3ea487e680a5eb9fc94292ec2d0e42e509dd9126968dae",
+        "shaper": "15.0.0",
+        "selector": {
+          "spellings": 1995000,
+          "formsHash": "f50a00f348e7de700cf5f18b0d111b72c24a858ae45ea41ce1c8d21266f3219f",
+          "font": "231090f6224c82b1dd845f3f97357f8d0864e508a11e99f9a7692bdfddf41907"
+        },
+        "runs": 3264,
+        "fullCombinations": true,
+        "featuredTrajectories": 384,
+        "states": 45121536,
+        "cells": 721944576,
+        "medianShapeMs": 5.766600000242761,
+        "p95ShapeMs": 9.747199999765144
+      }
+    },
+    "diffusion/latent/detail/wide96/validation.json": {
+      "sha256": "64c90e8bbfc92c80b1968855a78398277b6d933be0c8851ab32f972d1ba4d2e8",
+      "summary": {
+        "ttf": "f589e6d4c4757abb3ac2e21a1c1153b714fa4beed7fc3233bde66b4b25ecb7ca",
+        "trace": "62eb67475abfa86ca00401d4b765bf0ce1a97fe24f3a38f9df45bd4d41cd07db",
+        "shaper": "15.0.0",
+        "selector": {
+          "spellings": 1995000,
+          "formsHash": "f50a00f348e7de700cf5f18b0d111b72c24a858ae45ea41ce1c8d21266f3219f",
+          "font": "a0f34f58cce1a987d7f306b80c6f6e072d0f82926b02db8d88cd239755e7ef0b"
+        },
+        "runs": 3264,
+        "fullCombinations": true,
+        "featuredTrajectories": 384,
+        "states": 45121536,
+        "cells": 180486144,
+        "medianShapeMs": 5.790649999653397,
+        "p95ShapeMs": 9.750525000981725
+      }
+    },
+    "diffusion/latent/detail/sky-loop/validation.json": {
+      "sha256": "09ef1a29b5dc6afcc4905703d92a72b13543aadbc0e0ee1b7afd261eccfa198a",
+      "summary": {
+        "cases": 768,
+        "children": 10616832,
+        "font": "e73f91bb0ead202499f82e5a76ee0dc89d84aba29b3094be827799772584a690",
+        "median": 5.945049999354524,
+        "p95": 9.952150000117399,
+        "parents": 2654208,
+        "pixels": 320864256,
+        "shaper": "15.0.0"
+      }
+    },
+    "diffusion/latent/detail/sky-loop/coarse/export-check.json": {
+      "sha256": "e990ff042560b34de7a2f0f5e089f069ad6c26482e5ce5a136cb2b95214752b8",
+      "summary": {
+        "checkpoint": "a4d974f01e30f0b37d7f66662ec79116382dcd0345a4d1a7966e9b26f67a9946",
+        "temperature": 0.47,
+        "full": 9123840,
+        "independent": 112640,
+        "differences": 0,
+        "independentDifferences": 0,
+        "transition": "5be1095d5c690cc39951609d0bf59779545e0434c8fb1a06522bf1b66078c86b",
+        "baseline": "15d3851eea4bea7b1be27e2cfdc5098dfe2b5ae6bccae4ded54aedf32d4b8dbb"
+      }
+    },
+    "diffusion/latent/detail/sky-loop/fine/export-check.json": {
+      "sha256": "0fdc123223cb898c84ef9974cba919c8520b45d4516dc213a7c82ab67ffe0f96",
+      "summary": {
+        "checkpoint": "eb129b0d8756965ab240c2223c704b428768330c860d154b67628e14140bbd2a",
+        "temperature": 0.42,
+        "full": 9123840,
+        "independent": 112640,
+        "differences": 0,
+        "independentDifferences": 0,
+        "transition": "923f7770550f8f1596ebeb43428f88e4c35b80e71d605b3f817106d12ab4da2c",
+        "baseline": "4327995153de34157672877f5e26d6a6d7b57d1166201baeac09a667eadc50a4"
+      }
+    },
+    "diffusion/latent/detail/cast/export-check.json": {
+      "sha256": "ffdb6026d5cdc172ae6bc03e734d16581c7a9a11668d81ef14827434c3a78640",
+      "summary": {
+        "checkpoint": "bf4e81904f37c30bad43fe32c90b6ff54fa3acfac53b377205f1331ba6ced99e",
+        "temperature": 0.45,
+        "full": 8792064,
+        "independent": 108544,
+        "differences": 0,
+        "independentDifferences": 0,
+        "transition": "39e6f253032fce05e841467879a1a56f9f11d795bdfe070a7da8f76f675a4e37",
+        "baseline": "0346dbd83e258f91ff7ea08186f20aaabda2a7b550eee5e601c36a394201c78c"
+      }
+    },
+    "diffusion/latent/detail/wide/export-check.json": {
+      "sha256": "61400c6b3975f6ca8a77eb20070a9415fc981f939063dfee3947a69019c74f0b",
+      "summary": {
+        "checkpoint": "e988de490d0626ee4c546d24311163f2a8d5a66d56824ee611c15f4bc6f68b35",
+        "temperature": 0.45,
+        "full": 31850496,
+        "independent": 393216,
+        "differences": 0,
+        "independentDifferences": 0,
+        "transition": "0a83dc1dc4b6352247fb796140742c9579e6009a8362f25be53cfdf0fca6c3f5",
+        "baseline": "4dd0f855d052c268412a1efdc2bf299abc581690bc103625762ca690ebcd15f7"
+      }
+    },
+    "diffusion/latent/detail/nearest/quality.json": {
+      "sha256": "eb60af2ba0c756c824ee8eb83b86ac47c466f0d23829ddaecbc0cc65c76bdb1d",
+      "summary": {
+        "actorAgreement": 0.855177340279733,
+        "agreement": 0.9265303696520036,
+        "better": 0,
+        "detail": {
+          "F1": 0.0,
+          "colorF1": 0.0,
+          "colorRecall": 0.0,
+          "colors": 0,
+          "matched": 0,
+          "output": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "target": 5671027
+        },
+        "edge": {
+          "F1": 0.7255797882840529,
+          "colorF1": 0.6304911803440021,
+          "colorRecall": 0.6264205917772162,
+          "colors": 15632770,
+          "matched": 17990453,
+          "output": 24633470,
+          "precision": 0.7303255692356782,
+          "recall": 0.7208952869261298,
+          "target": 24955709
+        },
+        "foregroundAgreement": 0.9259896735021614,
+        "gearAgreement": 0.8437256849483397,
+        "images": 3319,
+        "isolatedErrorsPerImage": 0.0,
+        "meanNetPixels": 0.0,
+        "newCorrect": 0,
+        "newWrong": 0,
+        "pixels": 81567744,
+        "pixelsChanged": 0,
+        "rgbMAE": 5.195444096136826,
+        "seam": {
+          "F1": 0.8061437096491759,
+          "colorF1": 0.7155974773699307,
+          "colorRecall": 0.8387736640512249,
+          "colors": 7995386,
+          "matched": 9007061,
+          "output": 12813810,
+          "precision": 0.702918257723503,
+          "recall": 0.9449056690074613,
+          "target": 9532233
+        },
+        "skyAgreement": 0.9500038899464377,
+        "ties": 3319,
+        "worse": 0
+      }
+    },
+    "diffusion/latent/detail/context/quality.json": {
+      "sha256": "517409d6eb10fc2f83b8a2b3204e8eb187e5939fae24eda3e9d99f738adc5e38",
+      "summary": {
+        "actorAgreement": 0.8901276738325651,
+        "agreement": 0.9486388516519472,
+        "better": 3319,
+        "detail": {
+          "F1": 0.45743209058880885,
+          "colorF1": 0.4169796524730708,
+          "colorRecall": 0.3197323870967287,
+          "colors": 1813211,
+          "matched": 1989116,
+          "output": 3025853,
+          "precision": 0.6573736397637294,
+          "recall": 0.35075057833440043,
+          "target": 5671027
+        },
+        "edge": {
+          "F1": 0.7896017380901874,
+          "colorF1": 0.723464730565178,
+          "colorRecall": 0.7148103466024548,
+          "colors": 17838599,
+          "matched": 19469351,
+          "output": 24358648,
+          "precision": 0.7992788023374696,
+          "recall": 0.7801561959229449,
+          "target": 24955709
+        },
+        "foregroundAgreement": 0.9512303105850146,
+        "gearAgreement": 0.8988904221765327,
+        "images": 3319,
+        "isolatedErrorsPerImage": 9.372100030129557,
+        "meanNetPixels": 543.3380536306116,
+        "newCorrect": 2482400,
+        "newWrong": 679061,
+        "pixels": 81567744,
+        "pixelsChanged": 3430730,
+        "rgbMAE": 3.884865496995152,
+        "seam": {
+          "F1": 0.8521897444879792,
+          "colorF1": 0.7835268672897163,
+          "colorRecall": 0.8498705392534992,
+          "colors": 8101164,
+          "matched": 8811094,
+          "output": 11146481,
+          "precision": 0.7904821261526396,
+          "recall": 0.9243473171501368,
+          "target": 9532233
+        },
+        "skyAgreement": 0.9656201101535319,
+        "ties": 0,
+        "worse": 0
+      }
+    },
+    "diffusion/latent/detail/cast/paired.json": {
+      "sha256": "0ca68b7cf396abf7c8f5fddce81e345d72402c9116383abe2f3a91d89f8b039f",
+      "summary": {
+        "actorAgreement": 0.9456028570729328,
+        "agreement": 0.9768585903654373,
+        "better": 10368,
+        "detail": {
+          "F1": 0.8109907789302376,
+          "colorF1": 0.736142855116327,
+          "colorRecall": 0.648594613301376,
+          "colors": 12350597,
+          "matched": 13606354,
+          "output": 14512802,
+          "precision": 0.9375414892313697,
+          "recall": 0.7145409983883072,
+          "target": 19042090
+        },
+        "edge": {
+          "F1": 0.9083271189060035,
+          "colorF1": 0.8591402516607399,
+          "colorRecall": 0.8520289038469754,
+          "colors": 67670154,
+          "matched": 71544356,
+          "output": 78107566,
+          "precision": 0.9159721607507267,
+          "recall": 0.9008086374255595,
+          "target": 79422369
+        },
+        "foregroundAgreement": 0.9818774657193154,
+        "gearAgreement": 0.972080204116644,
+        "images": 10368,
+        "isolatedErrorsPerImage": 13.186246141975309,
+        "meanNetPixels": 932.7216435185185,
+        "newCorrect": 9997368,
+        "newWrong": 326910,
+        "pixels": 254803968,
+        "pixelsChanged": 11011263,
+        "rgbMAE": 1.6842144807833868,
+        "seam": {
+          "F1": 0.9172514533621987,
+          "colorF1": 0.8802854693438498,
+          "colorRecall": 0.9377330174034745,
+          "colors": 28018718,
+          "matched": 29195313,
+          "output": 33779048,
+          "precision": 0.8643024220220771,
+          "recall": 0.9771114065079239,
+          "target": 29879206
+        },
+        "skyAgreement": 0.9839337379818072,
+        "ties": 0,
+        "worse": 0
+      }
+    },
+    "diffusion/latent/detail/cast-nearest/paired.json": {
+      "sha256": "d2124f453aa221c0c322de8b97b70859c8796a5a10b47de48a7c350582273903",
+      "summary": {
+        "actorAgreement": 0.8633159017936258,
+        "agreement": 0.9389060495321643,
+        "better": 0,
+        "detail": {
+          "F1": 0.0,
+          "colorF1": 0.0,
+          "colorRecall": 0.0,
+          "colors": 0,
+          "matched": 0,
+          "output": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "target": 19042090
+        },
+        "edge": {
+          "F1": 0.7331426860193435,
+          "colorF1": 0.6815878299671837,
+          "colorRecall": 0.6625936327837313,
+          "colors": 52624756,
+          "matched": 56605258,
+          "output": 74995752,
+          "precision": 0.7547795240455752,
+          "recall": 0.7127117802290687,
+          "target": 79422369
+        },
+        "foregroundAgreement": 0.9468247610508734,
+        "gearAgreement": 0.8948818920635515,
+        "images": 10368,
+        "isolatedErrorsPerImage": 0.0,
+        "meanNetPixels": 0.0,
+        "newCorrect": 0,
+        "newWrong": 0,
+        "pixels": 254803968,
+        "pixelsChanged": 0,
+        "rgbMAE": 5.050290598300259,
+        "seam": {
+          "F1": 0.8290836646884732,
+          "colorF1": 0.7718329684507244,
+          "colorRecall": 0.8864211786618427,
+          "colors": 26485561,
+          "matched": 28450127,
+          "output": 38751086,
+          "precision": 0.7341762499249699,
+          "recall": 0.9521714532842673,
+          "target": 29879206
+        },
+        "skyAgreement": 0.9629754491835655,
+        "ties": 10368,
+        "worse": 0
+      }
+    },
+    "diffusion/latent/detail/refined/paired.json": {
+      "sha256": "2114de288625ae6b18f2649b3c625905823b0d53ad488270cc1d7d6cd34caa57",
+      "summary": {
+        "actorAgreement": 0.8996807374133328,
+        "agreement": 0.9252389154316466,
+        "better": 2202,
+        "detail": {
+          "F1": 0.5997738320308931,
+          "colorF1": 0.5216135731200189,
+          "colorRecall": 0.46106614347479713,
+          "colors": 8779663,
+          "matched": 10095236,
+          "output": 14621386,
+          "precision": 0.6904431631857609,
+          "recall": 0.5301537803886023,
+          "target": 19042090
+        },
+        "edge": {
+          "F1": 0.7632785397339891,
+          "colorF1": 0.6755824053143823,
+          "colorRecall": 0.6659710691832926,
+          "colors": 52893000,
+          "matched": 59758945,
+          "output": 77162526,
+          "precision": 0.7744555303956742,
+          "recall": 0.7524195733824056,
+          "target": 79422369
+        },
+        "foregroundAgreement": 0.9445169414583025,
+        "gearAgreement": 0.9435462719037228,
+        "images": 10368,
+        "isolatedErrorsPerImage": 30.699556327160494,
+        "meanNetPixels": -335.883487654321,
+        "newCorrect": 8458007,
+        "newWrong": 11940447,
+        "pixels": 254803968,
+        "pixelsChanged": 21480035,
+        "rgbMAE": 6.128730369693458,
+        "seam": {
+          "F1": 0.7933159700919703,
+          "colorF1": 0.6926588897907346,
+          "colorRecall": 0.7623255115949199,
+          "colors": 22777681,
+          "matched": 26087730,
+          "output": 35889620,
+          "precision": 0.7268878856895113,
+          "recall": 0.8731065343570374,
+          "target": 29879206
+        },
+        "skyAgreement": 0.9219286966136243,
+        "ties": 8,
+        "worse": 8158
+      }
+    },
+    "diffusion/latent/detail/hybrid/paired.json": {
+      "sha256": "c56893a0056a39abfe4155f9ab2651c882d611677209dc15e965ba870f416a7e",
+      "summary": {
+        "actorAgreement": 0.9457734933043255,
+        "agreement": 0.9757581326206035,
+        "better": 10368,
+        "detail": {
+          "F1": 0.8110231559832987,
+          "colorF1": 0.7455952392173719,
+          "colorRecall": 0.6687910308164703,
+          "colors": 12735179,
+          "matched": 13852724,
+          "output": 15119016,
+          "precision": 0.9162450783834081,
+          "recall": 0.7274791790186896,
+          "target": 19042090
+        },
+        "edge": {
+          "F1": 0.9054478132113852,
+          "colorF1": 0.8593590271180443,
+          "colorRecall": 0.851551255037482,
+          "colors": 67632218,
+          "matched": 71259441,
+          "output": 77979173,
+          "precision": 0.9138265803357519,
+          "recall": 0.8972212979444116,
+          "target": 79422369
+        },
+        "foregroundAgreement": 0.981119483734115,
+        "gearAgreement": 0.9758916690691753,
+        "images": 10368,
+        "isolatedErrorsPerImage": 12.945891203703704,
+        "meanNetPixels": 905.6767939814815,
+        "newCorrect": 10562828,
+        "newWrong": 1172771,
+        "pixels": 254803968,
+        "pixelsChanged": 12386291,
+        "rgbMAE": 1.8506258989394284,
+        "seam": {
+          "F1": 0.9143843935587261,
+          "colorF1": 0.875987394609937,
+          "colorRecall": 0.9237522576737816,
+          "colors": 27600984,
+          "matched": 28810813,
+          "output": 33137646,
+          "precision": 0.8694284741891443,
+          "recall": 0.9642429253307467,
+          "target": 29879206
+        },
+        "skyAgreement": 0.9815579142134849,
+        "ties": 0,
+        "worse": 0
+      }
+    },
+    "diffusion/latent/detail/vocab/1536/shared-test.json": {
+      "sha256": "52bfecb5177c7b5568814d3a328110d8f7a57f2b6b804c1314ae999a00b5673a",
+      "summary": {
+        "actorAgreement": 0.8904495045091757,
+        "agreement": 0.9442177878485786,
+        "better": 10368,
+        "detail": {
+          "F1": 0.5205972517960129,
+          "colorF1": 0.4149130073848103,
+          "colorRecall": 0.3021600044953049,
+          "colors": 5753758,
+          "matched": 7219322,
+          "output": 8692678,
+          "precision": 0.8305060879972778,
+          "recall": 0.3791244553512771,
+          "target": 19042090
+        },
+        "edge": {
+          "F1": 0.7919403336200211,
+          "colorF1": 0.6999016480181884,
+          "colorRecall": 0.6848265757471929,
+          "colors": 54390549,
+          "matched": 61543032,
+          "output": 76001037,
+          "precision": 0.8097656878023914,
+          "recall": 0.7748828544764259,
+          "target": 79422369
+        },
+        "foregroundAgreement": 0.9553683175322644,
+        "gearAgreement": 0.9227665979933767,
+        "images": 10368,
+        "isolatedErrorsPerImage": 21.297260802469136,
+        "meanNetPixels": 1151.026138117284,
+        "newCorrect": 15342410,
+        "newWrong": 3408571,
+        "pixels": 254803968,
+        "pixelsChanged": 21711592,
+        "rgbMAE": 4.178869739317927,
+        "seam": {
+          "F1": 0.831475417264905,
+          "colorF1": 0.7541161215482766,
+          "colorRecall": 0.8599350665476184,
+          "colors": 25694177,
+          "matched": 28329956,
+          "output": 38264615,
+          "precision": 0.7403695555279989,
+          "recall": 0.94814955926205,
+          "target": 29879206
+        },
+        "skyAgreement": 0.9577303035539205,
+        "ties": 0,
+        "worse": 0
+      }
+    },
+    "diffusion/latent/detail/vocab/1536/special-test.json": {
+      "sha256": "22a35c08f3ffecd812ce0c9030cde6f4ea39f1fecc32c83f8ed79eb84e9f9bea",
+      "summary": {
+        "actorAgreement": 0.8224177696973604,
+        "agreement": 0.8973824143900302,
+        "better": 0,
+        "detail": {
+          "F1": 0.18169122084214273,
+          "colorF1": 0.09770297081283835,
+          "colorRecall": 0.05672906702993211,
+          "colors": 1080240,
+          "matched": 2008845,
+          "output": 3070646,
+          "precision": 0.6542092445693838,
+          "recall": 0.10549498505678735,
+          "target": 19042090
+        },
+        "edge": {
+          "F1": 0.6703486508831711,
+          "colorF1": 0.5279396139349203,
+          "colorRecall": 0.5030735988245326,
+          "colors": 39955297,
+          "matched": 50733036,
+          "output": 71940764,
+          "precision": 0.7052056883910769,
+          "recall": 0.6387751541382504,
+          "target": 79422369
+        },
+        "foregroundAgreement": 0.9160333282555855,
+        "gearAgreement": 0.8516071965144698,
+        "images": 10368,
+        "isolatedErrorsPerImage": 12.179398148148149,
+        "meanNetPixels": 0.0,
+        "newCorrect": 0,
+        "newWrong": 0,
+        "pixels": 254803968,
+        "pixelsChanged": 0,
+        "rgbMAE": 7.674506443845228,
+        "seam": {
+          "F1": 0.7388177490014541,
+          "colorF1": 0.6055046030047954,
+          "colorRecall": 0.7390353010049866,
+          "colors": 22081788,
+          "matched": 26943506,
+          "output": 43057607,
+          "precision": 0.6257548404861422,
+          "recall": 0.9017477238183639,
+          "target": 29879206
+        },
+        "skyAgreement": 0.917799940090338,
+        "ties": 10368,
+        "worse": 0
+      }
+    },
+    "diffusion/latent/detail/vocab/1536/usage.json": {
+      "sha256": "e78787fa340010ec4699dc1a24e043f905112fd28634adcb6447884fff27c8bf",
+      "summary": {
+        "allSix": 1265,
+        "allSixVotes": 0.9825341734872721,
+        "globalZ": "412bf7a3381f063892baa5c1430897d9a63613f7d9527e1b5538385233af8255",
+        "held": 10368,
+        "measure": "actor or gear covers at least half of a cell",
+        "reused": 1511,
+        "reusedVotes": 0.9998553449284899,
+        "selection": "29d27691c6a111415d5b742ec054e0deab91b3a01d0795da8e95c21cacda4353",
+        "specialZ": "24e2d247bef6b699cc71170dd419f7c1aef93b38f5376e342d236b15c6595c0c",
+        "total": 1536,
+        "votes": 3926582,
+        "worldAndFigureVotes": 0.9999699484182426
+      }
+    },
+    "diffusion/latent/detail/vocab/1536/dictionary.json": {
+      "sha256": "46c07a9592a9b87527a03fe2a3b493ad7e59e7ddf1d47bc7b0e7f12748c06ede",
+      "summary": {
+        "histogram": [
+          0,
+          446,
+          66,
+          24,
+          20,
+          22,
+          116
+        ],
+        "names": [
+          "cat",
+          "fox",
+          "owl",
+          "rabbit",
+          "robot",
+          "toad"
+        ],
+        "nonoverlap": 694,
+        "redundant": 842,
+        "shared": "9279d1799380f294b904b50c98153c5abd1b08382c9549bd87041745f9423259",
+        "total": 1536
+      }
+    },
+    "diffusion/latent/detail/vocab/3072/shared-test.json": {
+      "sha256": "db8530555706f7d23a54edd93d29b83e64e4bcb2a77334aac261871e5fffeeee",
+      "summary": {
+        "actorAgreement": 0.9103311623542558,
+        "agreement": 0.9566760789219735,
+        "better": 10368,
+        "detail": {
+          "F1": 0.633239000614516,
+          "colorF1": 0.5364668637528783,
+          "colorRecall": 0.4215477922854056,
+          "colors": 8027151,
+          "matched": 9475152,
+          "output": 10883900,
+          "precision": 0.870565881715194,
+          "recall": 0.49758991791342233,
+          "target": 19042090
+        },
+        "edge": {
+          "F1": 0.8340106112846547,
+          "colorF1": 0.7567386368478182,
+          "colorRecall": 0.7451040273049523,
+          "colors": 59177927,
+          "matched": 65220694,
+          "output": 76980183,
+          "precision": 0.8472400487798268,
+          "recall": 0.8211879703563111,
+          "target": 79422369
+        },
+        "foregroundAgreement": 0.9661899948158694,
+        "gearAgreement": 0.9419596425763019,
+        "images": 10368,
+        "isolatedErrorsPerImage": 20.47530864197531,
+        "meanNetPixels": 921.832175925926,
+        "newCorrect": 12321877,
+        "newWrong": 2764321,
+        "pixels": 254803968,
+        "pixelsChanged": 17249679,
+        "rgbMAE": 3.234480265236686,
+        "seam": {
+          "F1": 0.8617915569871617,
+          "colorF1": 0.798996642989363,
+          "colorRecall": 0.8894166397862112,
+          "colors": 26575063,
+          "matched": 28663656,
+          "output": 36641882,
+          "precision": 0.7822648410908588,
+          "recall": 0.9593178613916313,
+          "target": 29879206
+        },
+        "skyAgreement": 0.9677215965788115,
+        "ties": 0,
+        "worse": 0
+      }
+    },
+    "diffusion/latent/detail/vocab/3072/special-test.json": {
+      "sha256": "c01ff2072d19dd467f60beb2ee1bd0955c188bf35711c08851eee0985a8bc5a0",
+      "summary": {
+        "actorAgreement": 0.8557285179457818,
+        "agreement": 0.9191666316593625,
+        "better": 0,
+        "detail": {
+          "F1": 0.3101938640632036,
+          "colorF1": 0.20790964192172962,
+          "colorRecall": 0.13260151590502933,
+          "colors": 2525010,
+          "matched": 3767226,
+          "output": 5247404,
+          "precision": 0.7179218524054942,
+          "recall": 0.19783679207481952,
+          "target": 19042090
+        },
+        "edge": {
+          "F1": 0.7181282472173952,
+          "colorF1": 0.6006237490384805,
+          "colorRecall": 0.580863559987741,
+          "colors": 46133560,
+          "matched": 55159012,
+          "output": 74196465,
+          "precision": 0.7434183286225294,
+          "recall": 0.6945022251854512,
+          "target": 79422369
+        },
+        "foregroundAgreement": 0.9323684939640523,
+        "gearAgreement": 0.8815964296572996,
+        "images": 10368,
+        "isolatedErrorsPerImage": 13.556327160493828,
+        "meanNetPixels": 0.0,
+        "newCorrect": 0,
+        "newWrong": 0,
+        "pixels": 254803968,
+        "pixelsChanged": 0,
+        "rgbMAE": 6.091450280449845,
+        "seam": {
+          "F1": 0.7775757956819931,
+          "colorF1": 0.6719666726070774,
+          "colorRecall": 0.7990645400684342,
+          "colors": 23875414,
+          "matched": 27627775,
+          "output": 41182098,
+          "precision": 0.6708685652683358,
+          "recall": 0.9246489013128394,
+          "target": 29879206
+        },
+        "skyAgreement": 0.9371588115015271,
+        "ties": 10368,
+        "worse": 0
+      }
+    },
+    "diffusion/latent/detail/vocab/3072/usage.json": {
+      "sha256": "e829e5bb033673d04f7a48f640e0ef1a4b77ee7968fe8573dc9364e52d7bf146",
+      "summary": {
+        "allSix": 2203,
+        "allSixVotes": 0.9590463155996742,
+        "globalZ": "bc0138f8ee4c0de1fdb5df0b3aa17e7a4d265d8f49d6d5ca98f3f065b6214aa6",
+        "held": 10368,
+        "measure": "actor or gear covers at least half of a cell",
+        "reused": 2923,
+        "reusedVotes": 0.9987312120312272,
+        "selection": "29d27691c6a111415d5b742ec054e0deab91b3a01d0795da8e95c21cacda4353",
+        "specialZ": "5ffcbe674cb670d459642edd0fdcc0df21c9750c048bf2a06e4c7daf6dc0917b",
+        "total": 3072,
+        "votes": 3926582,
+        "worldAndFigureVotes": 0.998138584651995
+      }
+    },
+    "diffusion/latent/detail/vocab/3072/dictionary.json": {
+      "sha256": "05d6e23e60027e6383d142cce8f2ca806a082eeefe5f65ce9257c204747c45c9",
+      "summary": {
+        "histogram": [
+          0,
+          921,
+          171,
+          64,
+          35,
+          35,
+          217
+        ],
+        "names": [
+          "cat",
+          "fox",
+          "owl",
+          "rabbit",
+          "robot",
+          "toad"
+        ],
+        "nonoverlap": 1443,
+        "redundant": 1629,
+        "shared": "57439dd67c6686c5dbdacef4be0a08fcd1e6d59fe30068dcf6b77ec6be2d8415",
+        "total": 3072
+      }
+    },
+    "diffusion/latent/detail/vocab/6144/shared-test.json": {
+      "sha256": "8236888b7b2225a966ac2f00f3449cd698dae1b9b3db6c164c4bb17772eb279c",
+      "summary": {
+        "actorAgreement": 0.9292069645195479,
+        "agreement": 0.9677329436251165,
+        "better": 10368,
+        "detail": {
+          "F1": 0.7343576268867635,
+          "colorF1": 0.6508731461454095,
+          "colorRecall": 0.5450302461547025,
+          "colors": 10378515,
+          "matched": 11709719,
+          "output": 12848963,
+          "precision": 0.9113357241358699,
+          "recall": 0.6149387488453211,
+          "target": 19042090
+        },
+        "edge": {
+          "F1": 0.8749560520553173,
+          "colorF1": 0.8116960915985751,
+          "colorRecall": 0.8019552778638471,
+          "colors": 63693188,
+          "matched": 68657150,
+          "output": 77516142,
+          "precision": 0.8857142296890885,
+          "recall": 0.8644560828952357,
+          "target": 79422369
+        },
+        "foregroundAgreement": 0.9751059040858867,
+        "gearAgreement": 0.9584099122200163,
+        "images": 10368,
+        "isolatedErrorsPerImage": 14.534239969135802,
+        "meanNetPixels": 784.0224729938271,
+        "newCorrect": 10181680,
+        "newWrong": 2052935,
+        "pixels": 254803968,
+        "pixelsChanged": 13843853,
+        "rgbMAE": 2.37343506623361,
+        "seam": {
+          "F1": 0.891399462999071,
+          "colorF1": 0.8414596730199628,
+          "colorRecall": 0.9145413034067906,
+          "colors": 27325768,
+          "matched": 28947525,
+          "output": 35069285,
+          "precision": 0.8254381291206822,
+          "recall": 0.9688184150542688,
+          "target": 29879206
+        },
+        "skyAgreement": 0.9766136081706527,
+        "ties": 0,
+        "worse": 0
+      }
+    },
+    "diffusion/latent/detail/vocab/6144/special-test.json": {
+      "sha256": "3ce6d6ea3f95acbd58b0697ec8b62ea0686a3a9ce1d7b1f23ca509661dec6a92",
+      "summary": {
+        "actorAgreement": 0.883201683777229,
+        "agreement": 0.9358309875299902,
+        "better": 0,
+        "detail": {
+          "F1": 0.45123976266085675,
+          "colorF1": 0.33989497401296254,
+          "colorRecall": 0.2374794993616772,
+          "colors": 4522106,
+          "matched": 6003484,
+          "output": 7566753,
+          "precision": 0.7934029298960862,
+          "recall": 0.31527442628408964,
+          "target": 19042090
+        },
+        "edge": {
+          "F1": 0.7665066790032139,
+          "colorF1": 0.6639134664092747,
+          "colorRecall": 0.6487637632667441,
+          "colors": 51526355,
+          "matched": 59488619,
+          "output": 75797724,
+          "precision": 0.7848338427681549,
+          "recall": 0.7490159227056045,
+          "target": 79422369
+        },
+        "foregroundAgreement": 0.9476698805928575,
+        "gearAgreement": 0.9038572558918911,
+        "images": 10368,
+        "isolatedErrorsPerImage": 18.08082561728395,
+        "meanNetPixels": 0.0,
+        "newCorrect": 0,
+        "newWrong": 0,
+        "pixels": 254803968,
+        "pixelsChanged": 0,
+        "rgbMAE": 4.784336049533839,
+        "seam": {
+          "F1": 0.8121221367396009,
+          "colorF1": 0.7250019655142793,
+          "colorRecall": 0.840082731783435,
+          "colors": 25101005,
+          "matched": 28117278,
+          "output": 39364758,
+          "precision": 0.7142753932337143,
+          "recall": 0.9410316325005423,
+          "target": 29879206
+        },
+        "skyAgreement": 0.9505805036292417,
+        "ties": 10368,
+        "worse": 0
+      }
+    },
+    "diffusion/latent/detail/vocab/6144/usage.json": {
+      "sha256": "ad9e0556a68e099f7dff597f87b33a3f71e660d9d4c43364dc91b6520495ae2a",
+      "summary": {
+        "allSix": 3586,
+        "allSixVotes": 0.9200760355953346,
+        "globalZ": "d5a7e749de59aef85091a34e99e55ec804216115af366c46be4d93cbb025ab6c",
+        "held": 10368,
+        "measure": "actor or gear covers at least half of a cell",
+        "reused": 5509,
+        "reusedVotes": 0.9968259926826946,
+        "selection": "29d27691c6a111415d5b742ec054e0deab91b3a01d0795da8e95c21cacda4353",
+        "specialZ": "1f86cd8ebf723feb89135b9cf75f6c9883cb35737b2a5d998052365e7ec541a5",
+        "total": 6144,
+        "votes": 3926582,
+        "worldAndFigureVotes": 0.9936830556448331
+      }
+    },
+    "diffusion/latent/detail/vocab/6144/dictionary.json": {
+      "sha256": "8f0a52039fd4e73ab1631dfa438577e68c2ad3d75249475770bf6de2c589ca1d",
+      "summary": {
+        "histogram": [
+          0,
+          2009,
+          328,
+          135,
+          79,
+          86,
+          388
+        ],
+        "names": [
+          "cat",
+          "fox",
+          "owl",
+          "rabbit",
+          "robot",
+          "toad"
+        ],
+        "nonoverlap": 3025,
+        "redundant": 3119,
+        "shared": "f51b2205a4176817090cfcaf953e375bd181862b50355ce099f37a8e801a4d3e",
+        "total": 6144
+      }
+    },
+    "diffusion/latent/detail/vocab/12288/shared-test.json": {
+      "sha256": "802066ee5976c08f751487f80df03d8929a8cfeb301873456036fa75b77ac8dd",
+      "summary": {
+        "actorAgreement": 0.9456028570729328,
+        "agreement": 0.9768585903654373,
+        "better": 10368,
+        "detail": {
+          "F1": 0.8109907789302376,
+          "colorF1": 0.736142855116327,
+          "colorRecall": 0.648594613301376,
+          "colors": 12350597,
+          "matched": 13606354,
+          "output": 14512802,
+          "precision": 0.9375414892313697,
+          "recall": 0.7145409983883072,
+          "target": 19042090
+        },
+        "edge": {
+          "F1": 0.9083271189060035,
+          "colorF1": 0.8591402516607399,
+          "colorRecall": 0.8520289038469754,
+          "colors": 67670154,
+          "matched": 71544356,
+          "output": 78107566,
+          "precision": 0.9159721607507267,
+          "recall": 0.9008086374255595,
+          "target": 79422369
+        },
+        "foregroundAgreement": 0.9818774657193154,
+        "gearAgreement": 0.972080204116644,
+        "images": 10368,
+        "isolatedErrorsPerImage": 13.186246141975309,
+        "meanNetPixels": 669.5849729938271,
+        "newCorrect": 8475863,
+        "newWrong": 1533606,
+        "pixels": 254803968,
+        "pixelsChanged": 11164584,
+        "rgbMAE": 1.6842144807833868,
+        "seam": {
+          "F1": 0.9172514533621987,
+          "colorF1": 0.8802854693438498,
+          "colorRecall": 0.9377330174034745,
+          "colors": 28018718,
+          "matched": 29195313,
+          "output": 33779048,
+          "precision": 0.8643024220220771,
+          "recall": 0.9771114065079239,
+          "target": 29879206
+        },
+        "skyAgreement": 0.9839337379818072,
+        "ties": 0,
+        "worse": 0
+      }
+    },
+    "diffusion/latent/detail/vocab/12288/special-test.json": {
+      "sha256": "363575e212cbf2b032fc4dbafe27844bbd71abd9e12c9278820b28d55cdc5ad5",
+      "summary": {
+        "actorAgreement": 0.906781581445414,
+        "agreement": 0.9496131080658838,
+        "better": 0,
+        "detail": {
+          "F1": 0.5741823450779786,
+          "colorF1": 0.46947293009260915,
+          "colorRecall": 0.3559078861616556,
+          "colors": 6777230,
+          "matched": 8288797,
+          "output": 9829564,
+          "precision": 0.8432517454487299,
+          "recall": 0.43528819578103034,
+          "target": 19042090
+        },
+        "edge": {
+          "F1": 0.8104942662418388,
+          "colorF1": 0.723679625748692,
+          "colorRecall": 0.7112276139735897,
+          "colors": 56487382,
+          "matched": 63263767,
+          "output": 76689203,
+          "precision": 0.8249370775179395,
+          "recall": 0.7965484761604127,
+          "target": 79422369
+        },
+        "foregroundAgreement": 0.959321541126226,
+        "gearAgreement": 0.9235308298384582,
+        "images": 10368,
+        "isolatedErrorsPerImage": 22.315586419753085,
+        "meanNetPixels": 0.0,
+        "newCorrect": 0,
+        "newWrong": 0,
+        "pixels": 254803968,
+        "pixelsChanged": 0,
+        "rgbMAE": 3.731791718670043,
+        "seam": {
+          "F1": 0.8440218418881569,
+          "colorF1": 0.772378296356145,
+          "colorRecall": 0.8719251107275073,
+          "colors": 26052430,
+          "matched": 28468977,
+          "output": 37581079,
+          "precision": 0.7575348488530624,
+          "recall": 0.9528023268088182,
+          "target": 29879206
+        },
+        "skyAgreement": 0.9616010978617265,
+        "ties": 10368,
+        "worse": 0
+      }
+    },
+    "diffusion/latent/detail/vocab/12288/usage.json": {
+      "sha256": "67e91b5754ece45bce4ed2cf4979fa3a3e618275217bc1bcc197051684e4d203",
+      "summary": {
+        "allSix": 5430,
+        "allSixVotes": 0.8666328628817633,
+        "globalZ": "fe8922180f37b508e1e9e11c900ca1a50ddb3f8d7c627c6ae83be278d9400282",
+        "held": 10368,
+        "measure": "actor or gear covers at least half of a cell",
+        "reused": 9850,
+        "reusedVotes": 0.9917849671801072,
+        "selection": "29d27691c6a111415d5b742ec054e0deab91b3a01d0795da8e95c21cacda4353",
+        "specialZ": "c8a2455568de0fd3b073569891df9f8a117a38757fe3c28ea150b46a3b39306b",
+        "total": 12288,
+        "votes": 3926582,
+        "worldAndFigureVotes": 0.9747329866025973
+      }
+    },
+    "diffusion/latent/detail/vocab/12288/dictionary.json": {
+      "sha256": "5f13d4b2f116d50cdca3395ea05db4d66bd5570299878fbec6544ee3b2ea1676",
+      "summary": {
+        "histogram": [
+          0,
+          4073,
+          652,
+          322,
+          189,
+          181,
+          714
+        ],
+        "names": [
+          "cat",
+          "fox",
+          "owl",
+          "rabbit",
+          "robot",
+          "toad"
+        ],
+        "nonoverlap": 6131,
+        "redundant": 6157,
+        "shared": "02d498961bb5a2da3cf61408445eb2337cf9f16e9c45b72a5339b096f2b3cea4",
+        "total": 12288
+      }
+    },
+    "diffusion/latent/detail/vocab/leave-one-out/novel-test.json": {
+      "sha256": "1d254ab487669d366afdd751f00a162d9b9183e06b30b3804653f03cff2e3f8f",
+      "summary": {
+        "actorAgreement": 0.9240418880067393,
+        "agreement": 0.9670226956591194,
+        "better": 2688,
+        "detail": {
+          "F1": 0.7271060204422886,
+          "colorF1": 0.6432205072941498,
+          "colorRecall": 0.5371942890722604,
+          "colors": 10229302,
+          "matched": 11563355,
+          "output": 12764427,
+          "precision": 0.9059047460571478,
+          "recall": 0.607252407692643,
+          "target": 19042090
+        },
+        "edge": {
+          "F1": 0.8721521365892024,
+          "colorF1": 0.8081968235741497,
+          "colorRecall": 0.7983462442426013,
+          "colors": 63406550,
+          "matched": 68424122,
+          "output": 77486315,
+          "precision": 0.8830478259290043,
+          "recall": 0.8615220480265453,
+          "target": 79422369
+        },
+        "foregroundAgreement": 0.9751311312395877,
+        "gearAgreement": 0.958945831510306,
+        "images": 10368,
+        "isolatedErrorsPerImage": 14.573013117283951,
+        "meanNetPixels": -17.45505401234568,
+        "newCorrect": 2135703,
+        "newWrong": 2316677,
+        "pixels": 254803968,
+        "pixelsChanged": 5276050,
+        "rgbMAE": 2.4373856310327686,
+        "seam": {
+          "F1": 0.8894649767553816,
+          "colorF1": 0.8387994737204494,
+          "colorRecall": 0.9126779004770074,
+          "colors": 27270091,
+          "matched": 28917270,
+          "output": 35142511,
+          "precision": 0.8228572511508925,
+          "recall": 0.9678058379462962,
+          "target": 29879206
+        },
+        "skyAgreement": 0.9765799651737748,
+        "ties": 152,
+        "worse": 7528
+      }
+    },
+    "diffusion/caststudy/freeze.json": {
+      "sha256": "c016f12e620fbfae05da24c6f63fd35330a6d22d08f99783418627be60031c58",
+      "summary": "See research branch for full record"
+    },
+    "diffusion/latentablations/README.md": {
+      "sha256": "e95341348018b57250326ae7f4df7eb58841c8eb347b5cb5163e75331f2f5733",
+      "summary": "See research branch for full record"
+    },
+    "diffusion/latentplan/measurements.json": {
+      "sha256": "6682831d033f9cf2af119ce903a90c38c34283aa94d6f5b5cbd94df43f1097c3",
+      "summary": "See research branch for full record"
+    },
+    "diffusion/castcontext/confirm-2.json": {
+      "sha256": "9dd71d2532a5c4554761ea798c95fd4f005adaaeb235abde4756c01f03ff4f81",
+      "summary": "See research branch for full record"
+    },
+    "diffusion/casteval/wide-contrast.json": {
+      "sha256": "7ed3f574d6827457f468ddb142c2c9c2b6635dc3932a3d883e55492b405deb6c",
+      "summary": "See research branch for full record"
+    },
+    "diffusion/castlanguage/README.md": {
+      "sha256": "ed6426cd7a1ab74f7beb1f3ba0b25aa5f87015a2837b9dfc4d40ee3947f407eb",
+      "summary": "See research branch for full record"
+    },
+    "diffusion/wideweb/RESULTS.md": {
+      "sha256": "cc86f9b8954c34e231538cc04af9ba7accd9bb78928979d50673db54e61c1239",
+      "summary": "See research branch for full record"
+    }
+  }
+}
