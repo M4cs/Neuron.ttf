@@ -27,18 +27,24 @@ const {w,h,R,K,root,prompts,classes}=prior,{steps:T,bins:Q}=sampler
 const N=w*h, G=prior.globalCounts?.length||0
 const C=independent?1:81
 const distribution=u16(source+(independent?'/independent.u16':'/transition.u16'))
-const clusters=prior.composition?[]:u16(source+'/clusters.u16')
-const latentBook=fs.readFileSync(bank+'/decoder.u8')
+const stride2=(prior.ring?.tiles?.side??1)**2
+const clusters=prior.composition?[]:u16(source+(prior.ring?.tiles?'/tiled.u16':'/clusters.u16'))
+const dictionary=(dir,m)=>fs.readFileSync(dir+(m.inkBits===16?'/decoder.u16':'/decoder.u8'))
+const latentBook=dictionary(bank,original)
 invariant(prior.decoder===hash(latentBook)&&K===original.codes,'Different quantizer')
-const codebook=projection?fs.readFileSync(projection+'/decoder.u8'):latentBook
+const codebook=projection?dictionary(projection,m):latentBook
 if(projection){
     invariant(m.source.decoder===prior.decoder&&m.latentCodes===K&&(m.codes===K||m.context&&m.codes>K||m.vocabulary&&m.codes<=K),'Wrong latent vocabulary')
     invariant(m.projection===hash(codebook)&&m.source.ledger===original.inputRows,'Projection mismatch')
     invariant(JSON.stringify(m.palette)===JSON.stringify(original.palette),'Different palette')
 }
-invariant(w*m.block===m.width&&h*m.block===m.height&&clusters.length===N*G,'Different training grid')
+invariant(w*m.block===m.width&&h*m.block===m.height&&clusters.length*stride2===N*G,'Different training grid')
 invariant(Q===32&&T<=32&&distribution.length===Q*C*R,'Bad posterior array')
-const decoder=Buffer.concat([codebook,Buffer.alloc(m.block*m.block,m.palette.length)])
+const high=m.inkBits===16
+invariant(m.palette.length<(high?65535:256),'Palette index representation exceeded')
+const decoder=high?Uint16Array.from({length:codebook.length/2+m.block*m.block},(_,i)=>2*i<codebook.length?codebook.readUInt16LE(2*i):m.palette.length)
+    :Buffer.concat([codebook,Buffer.alloc(m.block*m.block,m.palette.length)])
+invariant(decoder.every(v=>v<=m.palette.length),'Invalid palette index')
 const c=make(independent?'Neuron Latent Prior':m.edition?m.edition+' '+m.width:'Neuron Latent',dir,{...m,codes:m.codes+1,palette:[...m.palette,[53,46,74]]},decoder)
 const {f,l,alloc,run,expand,drop,symbols}=c
 // Dense grids use a smaller output dictionary. Reserve the other selector
@@ -190,7 +196,7 @@ if(m.vocabulary){
     }else run(table(l,inputs[0],values(0)))
     Object.assign(spatialInfo,{vocabulary:m.vocabulary,inputs})
 }
-const extra={...spatialInfo,...(prior.ring?{prefix:prior.ring.S+2,ring:prior.ring}:{}),alphabet,prompts,...(prior.structural?{structural:true,aliases:prior.aliases}:{}),mask,T,Q,K,N,R,G,w,h,independent,sharedTransitions:prior.composition?tables.length:operators.size,...(prior.composition?{composition:prior.composition}:{})}
+const extra={...spatialInfo,...(high?{inkBits:16}:{}),...(prior.ring?{prefix:prior.ring.S+2,ring:prior.ring}:{}),alphabet,prompts,...(prior.structural?{structural:true,aliases:prior.aliases}:{}),mask,T,Q,K,N,R,G,w,h,independent,sharedTransitions:prior.composition?tables.length:operators.size,...(prior.composition?{composition:prior.composition}:{})}
 finish(c,name,extra,{prefix,stages,suffix})
 if(args.includes('--trace')){
     l.main=l.main.slice(0,beforeDecode)

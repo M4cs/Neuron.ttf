@@ -33,8 +33,9 @@ class Sampler:
             self.decoder=self.spatial.book
             self.symbols=np.append(self.symbols[:self.mask],self.symbols[-1])
         else:
-            self.decoder=np.fromfile(bank/'decoder.u8',dtype='uint8').reshape(self.mask,-1)
-            self.decoder=np.vstack([self.decoder,np.full((1,self.decoder.shape[1]),len(m['palette'])-1,np.uint8)])
+            expanded=m.get('inkBits')==16
+            self.decoder=np.fromfile(bank/('decoder.u16' if expanded else 'decoder.u8'),dtype='<u2' if expanded else 'u1').reshape(self.mask,-1)
+            self.decoder=np.vstack([self.decoder,np.full((1,self.decoder.shape[1]),len(m['palette'])-1,self.decoder.dtype)])
         if 'layers' in m:assert np.array_equal(self.font.book,self.decoder)
         if 'composition' in p:
             from grammar import Parse

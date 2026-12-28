@@ -9,6 +9,7 @@ HOME=Path(__file__).resolve().parent
 def get(p):return json.loads(Path(p).read_bytes())
 def read_layers(f,m,scale):
     b=m['block'];pal=m['palette'];height=m['height']
+    indices={tuple(rgb):i for i,rgb in reversed(list(enumerate(pal)))}
     lookup=np.full((len(m['symbols']),b,b),-1,np.int32)
     glyf=f['glyf']
     colors=f['CPAL'].palettes[0]
@@ -17,7 +18,7 @@ def read_layers(f,m,scale):
         for layer in f['COLR'].ColorLayers[f.getGlyphName(id)]:
             p=colors[layer.colorID]
             assert p.alpha==255
-            color=pal.index([p.red,p.green,p.blue])
+            color=indices[p.red,p.green,p.blue]
             points,ends,_=glyf[layer.name].getCoordinates(glyf)
             start=0
             for end in ends:
@@ -32,7 +33,7 @@ def read_layers(f,m,scale):
                 assert (lookup[i,t:d,l:r]==-1).all()
                 lookup[i,t:d,l:r]=color
     assert (lookup>=0).all()
-    return lookup.reshape(len(lookup),-1).astype(np.uint8)
+    return lookup.reshape(len(lookup),-1).astype(np.uint16 if m.get('inkBits')==16 else np.uint8)
 
 class Font:
     def __init__(self,path):
