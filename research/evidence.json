@@ -1726,6 +1726,571 @@
     "diffusion/latent/detail/overland/teacher.png": {
       "sha256": "7937b4f9b2910992d6191ea0a5e20f49868178807b6d28b1f8ed1b6944757b3a",
       "summary": "See research branch for full record"
+    },
+    "diffusion/latent/detail/unibank/quality.json": {
+      "sha256": "ddec6af087534554344e4de3ace887f577ef1adabd8e4db92506c7a7c03aa812",
+      "summary": {
+        "cast": {
+          "192": {
+            "edgeF1": 0.8875997129747095,
+            "exact": 0.9711168495879415
+          },
+          "96": {
+            "edgeF1": 0.9078793271366278,
+            "exact": 0.9593357667020319
+          },
+          "rows": 1944
+        },
+        "overland": {
+          "192": {
+            "edgeF1": 0.8955074296721569,
+            "exact": 0.9729387573744535
+          },
+          "96": {
+            "edgeF1": 0.9111183418301142,
+            "exact": 0.9587983391739541
+          },
+          "rows": 1944
+        }
+      }
+    },
+    "diffusion/latent/detail/unified/programs.json": {
+      "sha256": "4c9bcb9e1e366467a21e5acc533de2cfeb1733bbc2eb357ac63fd1e51a457790",
+      "summary": {
+        "Latent.ttf": {
+          "bytes": 27285952,
+          "bytesSmall": 27109272,
+          "glyphs": 57507,
+          "hash": "a26a4e2e14fcd364f3b882c872a000aa7214cc2bde3c68a5f76e720c9bd8ee45",
+          "sameGSUB": true,
+          "shaGSUB": "d6493b053e7b8349d19ae771c29ec7302bc0ab96486f65ae689047df8de4ce5d",
+          "small": "789fe140221e863743eb4ae6fc7ad64737f4f82711b560d59d409a4d8136bd0d",
+          "tables": {
+            "COLR": 204644,
+            "CPAL": 82,
+            "GDEF": 22,
+            "GPOS": 486,
+            "GSUB": 26079086,
+            "OS/2": 96,
+            "STAT": 28,
+            "cmap": 524,
+            "fvar": 36,
+            "glyf": 425118,
+            "gvar": 115036,
+            "head": 54,
+            "hhea": 36,
+            "hmtx": 230028,
+            "loca": 230032,
+            "maxp": 32,
+            "name": 266,
+            "post": 32
+          }
+        },
+        "LatentTrace.ttf": {
+          "bytes": 27285392,
+          "bytesSmall": 27108712,
+          "glyphs": 57507,
+          "hash": "8bd4fa6edc3eda70b0f5b3b81964e21fe19f711bdc23814f845ab1144f4cb80c",
+          "sameGSUB": true,
+          "shaGSUB": "86c834caf864d4933517a690ac3c2efbc2e7966c26e431815c5578a33603708c",
+          "small": "700ce70fc4c60cde2167ebeb903299aa781eeaed4e0361edab5fdf813d904ec3",
+          "tables": {
+            "COLR": 204644,
+            "CPAL": 82,
+            "GDEF": 22,
+            "GSUB": 26079032,
+            "OS/2": 96,
+            "STAT": 28,
+            "cmap": 524,
+            "fvar": 36,
+            "glyf": 425118,
+            "gvar": 115036,
+            "head": 54,
+            "hhea": 36,
+            "hmtx": 230028,
+            "loca": 230032,
+            "maxp": 32,
+            "name": 266,
+            "post": 32
+          }
+        },
+        "Selector.ttf": {
+          "bytes": 1734244,
+          "bytesSmall": 1557564,
+          "glyphs": 57507,
+          "hash": "152d41f34664b7ff740685672db4116ec34e89af3d8d9d7db9f69b83557ccace",
+          "sameGSUB": true,
+          "shaGSUB": "73fcdf1113e9872614d39c8c5bdcc3da5ccc52eb5d31be22591f9f328e74e1c3",
+          "small": "78d8795d2265e366c535c12ee36ccfbc40a60aa7ccebd656cf3121072104eae9",
+          "tables": {
+            "COLR": 204644,
+            "CPAL": 82,
+            "GDEF": 22,
+            "GSUB": 527884,
+            "OS/2": 96,
+            "STAT": 28,
+            "cmap": 524,
+            "fvar": 36,
+            "glyf": 425118,
+            "gvar": 115036,
+            "head": 54,
+            "hhea": 36,
+            "hmtx": 230028,
+            "loca": 230032,
+            "maxp": 32,
+            "name": 266,
+            "post": 32
+          }
+        }
+      }
+    },
+    "diffusion/latent/detail/unified/export-check.json": {
+      "sha256": "e9a1e38cc3ba5bea72725c3233c75539bd3a25c3e8c75a278de5d2c09143e33f",
+      "summary": {
+        "checkpoint": "829dfc3009f20de5c1696beb9cc17529c17525a85758906a0ab7b2121b335c11",
+        "temperature": 0.48,
+        "full": 32348160,
+        "independent": 399360,
+        "differences": 0,
+        "independentDifferences": 0,
+        "transition": "a20593bac3e298351adf5643b966905c5a0bca3007eb11a9ae3f44aeb8653da2",
+        "baseline": "207529b40b928497448c90ad8914d230d6e59492b76349d7a4dc0af6164e2211"
+      }
+    },
+    "diffusion/latent/detail/unified-panel.manifest.json": {
+      "sha256": "270ae26417064c2616931c16faf4d708e6aa226f80dfc3ec2569aa4d63102ac7",
+      "summary": {
+        "zoom": 2,
+        "width": 1152,
+        "height": 1160,
+        "panels": [
+          {
+            "label": "robot playing guitar / cherry grove / moonlight",
+            "font": "Latent.ttf",
+            "step": 8,
+            "sha256": "3587c710aea5359d9b7c694135acd1177ca7b11de2706ecf853bfa7c4a5340e7"
+          },
+          {
+            "label": "green toad reading / mountains / sunset",
+            "font": "Latent.ttf",
+            "step": 8,
+            "sha256": "c35f95442f06dc6e2fc1bfc9777558ebe91ba31aaf259e3d9ea3493240dc87f4"
+          },
+          {
+            "label": "blue fox fishing / canal / dawn",
+            "font": "Latent.ttf",
+            "step": 8,
+            "sha256": "df5449b85ca8ce0751cdee034ba5003182150347d8e1dd4afa6666b05b6a2e70"
+          },
+          {
+            "label": "golden cat driving / city / moonlight",
+            "font": "Latent.ttf",
+            "step": 8,
+            "sha256": "f86dd0b11fa6411e9b75a7971576f379667444aadf842ab8dde8bcc2a92917a3"
+          },
+          {
+            "label": "purple rabbit riding / mountains / sunset",
+            "font": "Latent.ttf",
+            "step": 8,
+            "sha256": "dde669048a90ef61da441ca14222351573c11cba59f845b7c52769f2085cf273"
+          },
+          {
+            "label": "red fox playing keys / sea cliffs / daylight",
+            "font": "Latent.ttf",
+            "step": 8,
+            "sha256": "7aafc8ee19af0c347a23d8d51293c50b0a0e0b214246c4baa2e80bd16d09957a"
+          },
+          {
+            "label": "silver robot riding / pine lake / dawn",
+            "font": "Latent.ttf",
+            "step": 8,
+            "sha256": "d745f0302cf17c324abb4f128329af2c56572f0b3b504617aec24e47333238cd"
+          },
+          {
+            "label": "blue owl flying / city / moonlight",
+            "font": "Latent.ttf",
+            "step": 8,
+            "sha256": "3fc91310a328f946030f1a2bd16f440bbabf230c9803c216c7b7c292faf8f9b9"
+          },
+          {
+            "label": "silver robot riding / city / moonlight",
+            "font": "Latent.ttf",
+            "step": 8,
+            "sha256": "00cb947ef33f302ab265ea058b2e7c486e5a42cacd1f27b85c97e24cccc65cfd"
+          },
+          {
+            "label": "blue cat playing keys / harbor / dawn",
+            "font": "Latent.ttf",
+            "step": 8,
+            "sha256": "ff711860acfdee106eeb0199351558b2808d5ba06f486dda819c1bc144498a03"
+          },
+          {
+            "label": "blue toad driving / mountains / sunset",
+            "font": "Latent.ttf",
+            "step": 8,
+            "sha256": "eb2e9922c25deee13c9d25053be006d5dd11710130895bf1f857c3af2751b5a1"
+          },
+          {
+            "label": "silver robot fishing / cherry grove / sunset",
+            "font": "Latent.ttf",
+            "step": 8,
+            "sha256": "0fdc56d4df19db6cee9c8922a59a0bce226f79403727aa2cc138b195f47f7b08"
+          }
+        ]
+      }
+    },
+    "diffusion/latent/detail/inventory-unified/pairs.json": {
+      "sha256": "48ebeeb5e6dd3f85f4ccca18c32bf6e071795aa857c41393fabbff0912d5dc62",
+      "summary": [
+        {
+          "active": 280,
+          "high": "unified",
+          "matching": 280,
+          "other": "unified96",
+          "total": 640
+        }
+      ]
+    },
+    "diffusion/latent/detail/inventory-v1/pairs.json": {
+      "sha256": "fdfc0eaa98394cba94c8253ec157d66faaa31fc28b08ec974b28a6a9c444c835",
+      "summary": [
+        {
+          "active": 100,
+          "high": "overland",
+          "matching": 100,
+          "other": "overland96",
+          "total": 640
+        },
+        {
+          "active": 110,
+          "high": "wide",
+          "matching": 110,
+          "other": "wide96",
+          "total": 640
+        },
+        {
+          "active": 110,
+          "high": "cast",
+          "matching": 110,
+          "other": "cast96",
+          "total": 640
+        },
+        {
+          "active": 50,
+          "high": "context",
+          "matching": 50,
+          "other": "split",
+          "total": 640
+        }
+      ]
+    },
+    "diffusion/latent/detail/focusfit/programs.json": {
+      "sha256": "7469cfb3eda94a0779f2a854f0b67dad692c1981e5131a43789a6e4221519fb5",
+      "summary": {
+        "Latent.ttf": {
+          "bytes": 28411408,
+          "bytesSmall": 28207916,
+          "glyphs": 61067,
+          "hash": "2663a84c094a4373f4b2685e5aebbcdd096018cb8ed6b5cac5714d60d526eb0b",
+          "sameGSUB": true,
+          "shaGSUB": "fb0e33940d22f8c89b24e6b6a589e4fddb589f7bfff8d5104e893ba79a1d57cf",
+          "small": "f811f54737bf99e08adfd65823b5a82863f17dfbc5306b2ae967271d3f04db9b",
+          "tables": {
+            "COLR": 209608,
+            "CPAL": 82,
+            "GDEF": 22,
+            "GPOS": 486,
+            "GSUB": 27144802,
+            "OS/2": 96,
+            "STAT": 28,
+            "cmap": 524,
+            "fvar": 36,
+            "glyf": 444296,
+            "gvar": 122156,
+            "head": 54,
+            "hhea": 36,
+            "hmtx": 244268,
+            "loca": 244272,
+            "maxp": 32,
+            "name": 266,
+            "post": 32
+          }
+        },
+        "LatentTrace.ttf": {
+          "bytes": 28410848,
+          "bytesSmall": 28207356,
+          "glyphs": 61067,
+          "hash": "bf7f41437c6f3d6a3292e478b3a77ba7fa63dfaddcbda16404bf0497ac88ffc9",
+          "sameGSUB": true,
+          "shaGSUB": "4ecaf7824a760dbf41cd6763abd4ae77deba4318ed8196b6f9759d06d518927f",
+          "small": "b038735daa2d67cb547133c0eb501cba042f694888828b6c6c2e23c619801d1c",
+          "tables": {
+            "COLR": 209608,
+            "CPAL": 82,
+            "GDEF": 22,
+            "GSUB": 27144748,
+            "OS/2": 96,
+            "STAT": 28,
+            "cmap": 524,
+            "fvar": 36,
+            "glyf": 444296,
+            "gvar": 122156,
+            "head": 54,
+            "hhea": 36,
+            "hmtx": 244268,
+            "loca": 244272,
+            "maxp": 32,
+            "name": 266,
+            "post": 32
+          }
+        },
+        "Selector.ttf": {
+          "bytes": 1479888,
+          "bytesSmall": 1276396,
+          "glyphs": 61067,
+          "hash": "16dd232c3c862c170ad06e89d13ae507e77e337227a66e33468b470edbccaf14",
+          "sameGSUB": true,
+          "shaGSUB": "31383a32580a97d56d1caa64191ab5c5f452ecd074ebd7470f1a99a17865c623",
+          "small": "325644643db3b7e3d58e07b1123feb7a9b2faeef720b1b967150547895a21eca",
+          "tables": {
+            "COLR": 209608,
+            "CPAL": 82,
+            "GDEF": 22,
+            "GSUB": 213788,
+            "OS/2": 96,
+            "STAT": 28,
+            "cmap": 524,
+            "fvar": 36,
+            "glyf": 444296,
+            "gvar": 122156,
+            "head": 54,
+            "hhea": 36,
+            "hmtx": 244268,
+            "loca": 244272,
+            "maxp": 32,
+            "name": 266,
+            "post": 32
+          }
+        }
+      }
+    },
+    "diffusion/latent/detail/inventory-unified/unified.json": {
+      "sha256": "b9643e2c4af087043e6a38eda4700cfcf9bfd1692b3469a32a54bcd2351cb622",
+      "summary": {
+        "score": {
+          "acceptedControls": [],
+          "families": {
+            "cast": 8,
+            "landscape": 4,
+            "overland": 8,
+            "transfer": 8
+          },
+          "medianMs": 11.960499999986496,
+          "positives": 56,
+          "routed": 28,
+          "total": 64,
+          "unexpected": []
+        },
+        "hash": "a26a4e2e14fcd364f3b882c872a000aa7214cc2bde3c68a5f76e720c9bd8ee45",
+        "resolution": [
+          192,
+          128
+        ],
+        "bytes": 27285952,
+        "suite": "c36e1ca3b65a3ae57ef8512b442eb0e5aa7ae2daa0114921d01dc531571f8c97"
+      }
+    },
+    "diffusion/latent/detail/inventory-unified/unified96.json": {
+      "sha256": "93bb439b1d91b1691c6d01e805d92013efdfbd9b9ab9cf53b78b010d6e08de15",
+      "summary": {
+        "score": {
+          "acceptedControls": [],
+          "families": {
+            "cast": 8,
+            "landscape": 4,
+            "overland": 8,
+            "transfer": 8
+          },
+          "medianMs": 10.849550000784802,
+          "positives": 56,
+          "routed": 28,
+          "total": 64,
+          "unexpected": []
+        },
+        "hash": "789fe140221e863743eb4ae6fc7ad64737f4f82711b560d59d409a4d8136bd0d",
+        "resolution": [
+          96,
+          64
+        ],
+        "bytes": 27109272,
+        "suite": "c36e1ca3b65a3ae57ef8512b442eb0e5aa7ae2daa0114921d01dc531571f8c97"
+      }
+    },
+    "diffusion/latent/detail/inventory-v1/wide.json": {
+      "sha256": "fba971edadd2167fe9f3ca65f8631f060f9072aa0b9f877110500b39f8bc5cfc",
+      "summary": {
+        "score": {
+          "acceptedControls": [],
+          "families": {
+            "cast": 8,
+            "overland": 1,
+            "transfer": 2
+          },
+          "medianMs": 8.008650000192574,
+          "positives": 56,
+          "routed": 11,
+          "total": 64,
+          "unexpected": []
+        },
+        "hash": "4b33c826119dfc58026de14afa1dca4bd18bc61e2e42567ce0179605cc4be913",
+        "resolution": [
+          192,
+          128
+        ],
+        "bytes": 63627852,
+        "suite": "c36e1ca3b65a3ae57ef8512b442eb0e5aa7ae2daa0114921d01dc531571f8c97"
+      }
+    },
+    "diffusion/latent/detail/inventory-v1/cast.json": {
+      "sha256": "e1f08a9921138edd4ae782f06ff9306f8c999a9216e7a4f034adcbfba04dc50e",
+      "summary": {
+        "score": {
+          "acceptedControls": [],
+          "families": {
+            "cast": 8,
+            "overland": 1,
+            "transfer": 2
+          },
+          "medianMs": 10.155549999581126,
+          "positives": 56,
+          "routed": 11,
+          "total": 64,
+          "unexpected": []
+        },
+        "hash": "94774d1ed2c2c6ebfe0dca32b5da0b1925c3cb7f77dd521b73dc9b5e1bf704f4",
+        "resolution": [
+          192,
+          128
+        ],
+        "bytes": 43265292,
+        "suite": "c36e1ca3b65a3ae57ef8512b442eb0e5aa7ae2daa0114921d01dc531571f8c97"
+      }
+    },
+    "diffusion/latent/detail/inventory-v1/overland.json": {
+      "sha256": "af24146de6781a132ef20c03b7cd87d85c2b22d64024cae63d0c21f3fb9a5e00",
+      "summary": {
+        "score": {
+          "acceptedControls": [],
+          "families": {
+            "cast": 2,
+            "overland": 8
+          },
+          "medianMs": 8.114449999993667,
+          "positives": 56,
+          "routed": 10,
+          "total": 64,
+          "unexpected": []
+        },
+        "hash": "f31c438e470404d0ef3e79aad03724f32fcc17b4665ca7369878da738cffecc5",
+        "resolution": [
+          192,
+          128
+        ],
+        "bytes": 29615832,
+        "suite": "c36e1ca3b65a3ae57ef8512b442eb0e5aa7ae2daa0114921d01dc531571f8c97"
+      }
+    },
+    "diffusion/latent/detail/inventory-v1/sky-v.json": {
+      "sha256": "a41c390c0ab2422e940d201b682085e9d030f2dbcbd190a84bab6893352aa1c2",
+      "summary": {
+        "score": {
+          "acceptedControls": [],
+          "families": {
+            "landscape": 4
+          },
+          "medianMs": 14.99950000015815,
+          "positives": 56,
+          "routed": 4,
+          "total": 64,
+          "unexpected": []
+        },
+        "hash": "94987d378d16a4423ef7b4b81851701f232e0171fd287e7ed1b5f15cd677e3c6",
+        "resolution": [
+          192,
+          128
+        ],
+        "bytes": 23550460,
+        "suite": "c36e1ca3b65a3ae57ef8512b442eb0e5aa7ae2daa0114921d01dc531571f8c97"
+      }
+    },
+    "diffusion/latent/detail/inventory-v1/first.json": {
+      "sha256": "d20ead49478d4f3b69a96849d3aa13a719f8339116077c519a189e618befe9a7",
+      "summary": {
+        "score": {
+          "acceptedControls": [],
+          "families": {},
+          "medianMs": null,
+          "positives": 56,
+          "routed": 0,
+          "total": 64,
+          "unexpected": []
+        },
+        "hash": "e993b1658155f76b274635fad40fd3a25ec10f71af109604a362f1e27d668903",
+        "resolution": [
+          96,
+          64
+        ],
+        "bytes": 14041336,
+        "suite": "c36e1ca3b65a3ae57ef8512b442eb0e5aa7ae2daa0114921d01dc531571f8c97"
+      }
+    },
+    "diffusion/latent/detail/inventory-v1/split.json": {
+      "sha256": "48571520c5b2ebd9700639818da20a6ef4e79a6f6ab729a0151b87ca1896eda7",
+      "summary": {
+        "score": {
+          "acceptedControls": [],
+          "families": {
+            "cast": 4,
+            "transfer": 1
+          },
+          "medianMs": 9.925549999934447,
+          "positives": 56,
+          "routed": 5,
+          "total": 64,
+          "unexpected": []
+        },
+        "hash": "13f5b62ceaf11d74bdc81c52c4bfa6c15fcd52b76f0574862acbc8707194eb00",
+        "resolution": [
+          96,
+          64
+        ],
+        "bytes": 34636044,
+        "suite": "c36e1ca3b65a3ae57ef8512b442eb0e5aa7ae2daa0114921d01dc531571f8c97"
+      }
+    },
+    "diffusion/latent/detail/inventory-v1/context.json": {
+      "sha256": "52d7a1410e903a05c08c525d443f5631e2571dc31b030e2bae727ab761edfd37",
+      "summary": {
+        "score": {
+          "acceptedControls": [],
+          "families": {
+            "cast": 4,
+            "transfer": 1
+          },
+          "medianMs": 19.226700000217534,
+          "positives": 56,
+          "routed": 5,
+          "total": 64,
+          "unexpected": []
+        },
+        "hash": "1367c17d39a9042f0043a764d4cae8dc1fedd64a39094d2c94b9709f83ffb59c",
+        "resolution": [
+          192,
+          128
+        ],
+        "bytes": 39007292,
+        "suite": "c36e1ca3b65a3ae57ef8512b442eb0e5aa7ae2daa0114921d01dc531571f8c97"
+      }
     }
   }
 }
