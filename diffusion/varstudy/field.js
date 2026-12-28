@@ -112,23 +112,57 @@ function reveal(literal){
  $('toggle').setAttribute('aria-pressed',String(mode));$('toggle').textContent=mode?'Use font':'Show text'
  $('status').textContent='Seed '+seedNow+' · '+node.length.toLocaleString()+' characters'
 }
-function generate(){
+function bindLivePreview(fields, renderPreview, pausePreview, message, delay) {
+  const toggle = document.getElementById('livePreview')
+  let pending = 0, composing = false
+  function cancel() {
+    clearTimeout(pending)
+    pending = 0
+  }
+  function schedule(event) {
+    cancel()
+    if (composing || event?.isComposing) return
+    if (!toggle.checked) return message(false)
+    pausePreview()
+    message(true)
+    pending = setTimeout(() => {
+      pending = 0
+      if (toggle.checked && !composing) renderPreview()
+    }, delay)
+  }
+  for (const field of fields) {
+    field.addEventListener('compositionstart', () => { composing = true; cancel() })
+    field.addEventListener('compositionend', event => { composing = false; schedule(event) })
+    field.addEventListener('input', schedule)
+  }
+  toggle.addEventListener('change', schedule)
+  window.addEventListener('pagehide', cancel)
+  return cancel
+}
+const cancelPreview=bindLivePreview([input,seed],()=>generate(true),stop,
+ live=>tell(live?'Updating preview…':'Live preview is off. Press Enter or Generate to apply edits.'),275)
+function generate(preview=false){
+ cancelPreview()
  const p=tidy(input.value),s=seed.value.trim(),id=valid(p)
  if(!p){tell('Type a subject or a place.',true);return}
  if(!words&&id===-1){tell('Unsupported wording. The previous image is still shown. Pick a phrase from the index.',true);return}
  if(!/^\d{1,7}$/.test(s)){tell('Choose a seed from 0 to 9,999,999.',true);return}
+ if(preview===true&&words){
+   const info=describe(p)
+   if(!info.matched){tell(info.summary+' The previous image is still shown.',true);return}
+ }
  stop();promptNow=p;seedNow=Number(s)
- node.data=p+'|'+tape(seedNow)+'.'
+ const nextLine=p+'|'+tape(seedNow)+'.'
+ if(node.data!==nextLine)node.data=nextLine
  $('sentence').textContent=p;step(total);reveal(false)
  if(words){const q=describe(p);tell(q.summary,!q.matched);$('screen').classList.toggle('unmatched',!q.matched);return}
  tell(cards[id][1]==='actions'?'Character action · Try another seed for a new pose.':'Single subject or place · Seeds change the surroundings and local details.')
 }
 const pick=(p,s=seed.value)=>{input.value=p;seed.value=s;generate()}
-$('run').onclick=generate
-input.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();generate()}}
-seed.onkeydown=e=>{if(e.key==='Enter')generate()}
+$('run').onclick=()=>generate()
+input.onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing){e.preventDefault();generate()}}
+seed.onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing)generate()}
 $('next').onclick=()=>{seed.value=(+seed.value+1)%10000000;generate()}
-input.oninput=seed.oninput=()=>tell('Press Generate to apply changes.')
 $('toggle').onclick=()=>reveal(!mode)
 $('copy').onclick=async()=>{
  try{await navigator.clipboard.writeText(node.data);$('copy').textContent='Copied';setTimeout(()=>$('copy').textContent='Copy',1100)}

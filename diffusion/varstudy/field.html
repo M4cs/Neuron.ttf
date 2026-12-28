@@ -59,7 +59,12 @@ nav{margin-top:15px}nav button{font-size:13px;padding:4px 9px;min-height:32px}na
 @media(max-width:520px){body{padding-top:16px}.between{gap:6px}header small{text-align:left;font-size:12px}figure .between{padding:7px 8px;gap:5px}figure button{font-size:12px;padding:5px 7px}#sentence{font-size:12px}#seed{width:5em}textarea{min-height:70px;font-size:16px;padding:8px}.sample button{min-height:32px}.line{gap:6px}main{gap:13px}.tools{gap:7px}}
 #compose{border-top:1px solid var(--rule);padding-top:12px}#compose .line{flex-wrap:nowrap;gap:6px}#compose select{width:0;flex:1;font-size:14px;padding:7px 3px}#compose button{font-size:14px}#compose label{font-size:12px}
 @media(max-width:500px){#compose .line{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}#compose select{width:100%}}
-</style>
+
+.live-line{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+label.live-toggle{display:inline-flex;align-items:center;gap:7px;cursor:pointer;font:600 13px/20px system-ui,sans-serif;letter-spacing:0;text-transform:none;white-space:nowrap;margin:0;min-height:28px;color:inherit}
+label.live-toggle input[type=checkbox]{appearance:auto;display:block;position:static;width:16px;height:16px;flex:none;opacity:1;margin:0;padding:0;accent-color:var(--live-accent,#02664e);cursor:pointer}
+label.live-toggle:has(:focus-visible){outline:2px solid currentColor;outline-offset:3px;border-radius:4px}
+.live-line .cap{margin:0}.live-line{margin-bottom:6px}.live-toggle{--live-accent:#b94119}</style>
 </head>
 <body>
 <header><h1>Neuron<em>.ttf</em></h1><small><span class="marker"></span>LATENT DIFFUSION &nbsp; / &nbsp; @@KEY@@<br>@@RES@@ &nbsp; · &nbsp; @@KB@@ MB &nbsp; · &nbsp; Local only</small></header>
@@ -67,7 +72,7 @@ nav{margin-top:15px}nav button{font-size:13px;padding:4px 9px;min-height:32px}na
 <div class="pane">
 <h2>Type a picture.</h2>
 <small>@@COUNT@@ noun labels · @@ACTIONS@@ character actions · @@PLACES@@ settings</small>
-<div><label for="prompt" class="cap">Prompt</label><textarea id="prompt" autocomplete="off" spellcheck="false" maxlength="360">@@CAPTION@@</textarea></div>
+<div><div class="live-line"><label for="prompt" class="cap">Prompt</label><label class="live-toggle"><input type="checkbox" id="livePreview" checked>Live preview</label></div><textarea id="prompt" autocomplete="off" spellcheck="false" maxlength="360">@@CAPTION@@</textarea></div>
 <div class="line"><label for="seed">Seed</label><input type="number" inputmode="numeric" min="0" max="9999999" id="seed" value="@@SEED@@"><button id="next" title="Next seed" aria-label="Next seed">+1</button><button id="run" class="primary">Generate ↵</button></div>
 <output id="hint" aria-live="polite">Discover subjects and actions in the index below.</output>
 <div hidden id="compose"><label class="cap" for="who">Try a new combination</label><div class="line"><select id="who" aria-label="Subject"></select><select id="doing" aria-label="Action"></select><select id="thing" aria-label="Object"></select><button id="composeRun">Use ↗</button></div></div>
