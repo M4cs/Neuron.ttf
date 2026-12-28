@@ -35,18 +35,32 @@ def examples(key,prompts=None,seeds=None):
         assert isinstance(seed,int) and 0<=seed<=4294967295
         result.append(dict(id='scene'+str(i),prompt=prompt,seed=seed,subject=topic,label=kind))
     return result
-def gallery(key,indices):
+def gallery(key,indices,paired=False):
     assert 1<=len(indices)<=6 and len(set(indices))==len(indices)
-    d=root(key);cards=get(d/'cards.json')
+    d=root(key);cards=get(d/('cards.json' if (d/'cards.json').exists() else 'picks.json'))
     by_input={(c['prompt'],c['seed']):c for c in selection(d)}
     result=[]
     for number,index in enumerate(indices):
         assert 0<=index<len(cards)
         entry=cards[index]
-        row=by_input[entry['prompt'],entry['seed']]
+        row=by_input[entry['prompt'],entry['seed']] if isinstance(entry,dict) else by_input[tuple(entry)]
         result.append(dict(id='scene'+str(number),prompt=row['prompt'],seed=row['seed'],card=index,
                            subject=row['title'],label=row['label']))
-    return result
+    if not paired:return result
+    assert key=='harbor' and indices==list(range(6))
+    source=get(d/'plain/checks/local-kit/kit.json')['controls']
+    final=[]
+    for k,pet in [(0,'dog'),(2,'cat')]:
+        c=result[k]
+        first,other=source[pet]['controls']
+        assert c['prompt']==first['prompt']==other['prompt']=='a '+pet
+        assert c['seed']==first['seed']==other['seed']-64
+        assert first['choices']['style']==other['choices']['style']
+        assert all(a!=b for a,b in zip(first['choices']['states'],other['choices']['states'],strict=True))
+        final.extend([c,dict(c,petControl=pet,seed=other['seed'])])
+        del final[-1]['card']
+    final.extend(result[k] for k in (1,3,4,5))
+    return [dict(c,id='scene'+str(i)) for i,c in enumerate(final)]
 def fingerprint(key):
     sources,_=paths(key)
     data={}

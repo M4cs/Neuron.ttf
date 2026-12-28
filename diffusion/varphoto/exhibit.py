@@ -44,11 +44,16 @@ def make(key,extra=None):
         items=[q.split(' ',1)[1] for q in spec['classes']]
         source=info['teacher']['source']
         trained='The original training set includes 7,389 photographs.' if 'refine/' not in source else 'The initial network saw 7,389 photographs. A follow-up fit used 8,737, including many of those same sources.'
+        if info['teacher'].get('sources'):
+            trained='The first model saw 7,389 photos. A second pass used 8,737, many shared. The pet study aligned 194 training portraits. All of that happened offline.'
         fields.update(SCRIPT=(ROOT/'gallery.js').read_text('utf-8'),COMMONS=base64.b64encode((out/'COMMONS-CREDITS.txt').read_bytes()).decode('ascii'),
            METADATA=base64.b64encode((out/'LICENSE-Metadata.txt').read_bytes()).decode('ascii'),TRAINING=trained,COUNT=str(len(items)),
            VOCAB=''.join(f'<button type="button" data-word="{i}">{html.escape(w)}</button>' for i,w in enumerate(items)),
            LIST=', '.join(items),STYLES=', '.join(spec['settings']))
     page=t.read_text('utf-8')
+    if model.b.get('wings'):
+        page=page.replace('The first noise character controls most of the layout.', 'The first noise character sets an overall composition. For cats and dogs, the central region also influences both sides of the face. Each of the 32 starting choices was trained around two different pet portraits sampled by the larger model. Try adding 64 to the seed to compare this second choice.')
+        fields['SCRIPT']=fields['SCRIPT'].replace('alternate.value=(Number(current[1])+1)>>>0;', "alternate.value=(Number(current[1])+(/^(a cat|a dog)$/.test(current[0])?64:1))>>>0;")
     page=re.sub('@@([A-Z]+)@@',lambda match:fields[match.group(1)],page)
     assert '@@' not in page
     dst=out/'demo.html'

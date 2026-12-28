@@ -7,6 +7,7 @@ def run():
     p.add_argument('--prompts',nargs=3,metavar=('PANDA','AIRPLANE','WATERFALL'),help='Three explicit prompts')
     p.add_argument('--seeds',type=int,nargs=3,metavar=('PANDA','AIRPLANE','WATERFALL'))
     p.add_argument('--cards',type=int,nargs='+',metavar='INDEX',help='Select up to six zero-based release cards')
+    p.add_argument('--paired',action='store_true',help='Add Harbor dog 77 and cat 82 to its first six cards')
     p.add_argument('--review',type=int,metavar='N',help='Only render the N candidate seeds per subject')
     p.add_argument('--review-width',type=int,choices=(96,192,384),default=192)
     p.add_argument('--browser',choices=('none','chrome','firefox','both'),default='none')
@@ -17,7 +18,8 @@ def run():
         from layer_audit import audit
         audit(a.key,a.mode);return
     if a.cards and (a.prompts or a.seeds):p.error('Choose --cards or explicit prompt and seed controls')
-    examples_for_page=gallery(a.key,a.cards) if a.cards else examples(a.key,a.prompts,a.seeds)
+    if a.paired and (a.key!='harbor' or a.cards!=list(range(6))):p.error('Use harbor --cards 0 1 2 3 4 5 --paired')
+    examples_for_page=gallery(a.key,a.cards,a.paired) if a.cards else examples(a.key,a.prompts,a.seeds)
     if a.review is not None:
         scout(a.key,examples_for_page,a.review,a.review_width);return
     from layer_page import build

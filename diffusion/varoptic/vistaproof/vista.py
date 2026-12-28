@@ -11,6 +11,26 @@ sys.path.insert(0,str(BASE/'varplain'))
 sys.path.insert(0,str(BASE/'varphoto'))
 from numerical import Iris,PH
 CREDITS=('TF-FLOWERS-CREDITS.txt','COMMONS-CREDITS.txt','LICENSE-Metadata.txt')
+def provenance(html,key):
+    if key=='harbor':
+        return html.replace('Commons · CC0','Commons · CC0 via PD12M').replace(
+            'characters of seeded noise.', 'characters of seeded noise followed by a period.').replace(
+            'A larger diffusion model supplied examples during training. Only the smaller model runs inside this font.',
+            'For cats and dogs, the center of the portrait helps choose both sides. '
+            'Each starting composition has two learned pet looks. A larger model supplied samples during offline '
+            'training alongside photos from both rounds. Only the smaller sampler runs in the font.')
+    if key!='solis':return html
+    earlier='Commons · CC0'
+    assert earlier in html
+    return html.replace(earlier,'Commons · CC0 via PD12M').replace('</p>\n<div class="links">',
+        ' Solis keeps 14 subject families from Vista and updates cats, dogs, cars, birds and butterflies. '
+        'Training used photos and samples from a larger model offline. The credits cover both training rounds.'
+        '</p>\n<div class="links">').replace(
+        'A larger diffusion model supplied examples during training. Only the smaller model runs inside this font.',
+        'Only the smaller sampler runs inside the font.').replace(
+        'A larger diffusion model supplied training examples. The three fonts share the smaller sampler.',
+        'The three fonts share the same small sampler.').replace(
+        'characters of seeded noise.', 'characters of seeded noise followed by a period.')
 GROUPS={'Flowers':'daisy,dandelion,rose,sunflower,tulip','Animals':'red panda,cat,dog,bird,butterfly',
         'Transport':'train,car,airplane,ship','Landscapes':'waterfall,mountain,forest,beach,sunset'}
 CARRY=[('a rose',1),('a daisy',2),('a sunflower',1),('a tulip',2),('a dandelion',2)]

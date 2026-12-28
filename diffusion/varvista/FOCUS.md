@@ -54,3 +54,40 @@ python -B refeval.py --audit
 The read-only diagnostic needs the parent experiment's original camera samples at `camera/lumen/c15`. That diagnostic has no role in model training. The disposable paired pilot verifies both loss branches, the noise and dropout traces, finite gradients, and frozen teacher and probe weights. No pilot weights are retained.
 
 In a GPU session use `m = varvista.load(varvista.OUT / "refine" / "focus1" / "teacher.pt")` or substitute `control1`. The usual `draw`, `estimate` and `initial_noise` calls work without changing the label order. The paired evidence under `refine/paired` uses the same preselected 32 seeds and three guidance settings as Vista. The confidence intervals describe paired resampling across source groups. They do not account for holdout reuse or variation across independent training runs.
+
+## Recorded outcome
+
+Both 12,000-update runs completed. Their 123 logged random-stream checkpoints matched, as did per-class dropout counts. Of the 672,000 draws, 94,093 labels were dropped. Across the target classes the realized rates were 13.84–13.97%.
+
+| Metric | Base | Focus1 | Control1 |
+| --- | ---: | ---: | ---: |
+| Medium-noise velocity error on 191 held target photos | 0.05810242 | 0.05809612 | 0.05805084 |
+| Medium-noise centered luminance and edge error | 0.1032665 | 0.1032528 | 0.1031509 |
+| Velocity error across all 1,212 held photos and five noise levels | 0.09291135 | 0.09293736 | 0.09292023 |
+| Median cat–dog RGB distance for matched seed and guidance | 16.03 | 14.27 | 13.71 |
+| Maximum transformed training similarity for 384 target samples per arm | 0.89139 | 0.87293 | 0.87493 |
+
+The predeclared target comparison was unfavorable to the extra losses. Focus minus Control velocity error was +0.00004528, with approximate 95% interval +0.00003309 to +0.00005951 across 129 held source groups. The absolute difference is very small. Coarse shape error also slightly favored Control. The median per-image RGB distance between the continuations was 2.24 on a 0–255 scale, versus 9.51 between Base and Control. No target sample exceeded the pooled held 99th percentile in the 12-view search against 9,377 unique source crops. This test examines near matches only.
+
+The independent camera pipeline used a separate, predeclared set of 64 noise seeds per class, guidance 2.5 and 36 steps. Its 31-way recognition model belongs to the same family used in data screening and crop selection, so its scores remain approximate. The paired target changes from Base were +10.94 percentage points for both arms. The 95% seed-resampling interval for Focus minus Control was −2.34 to +2.34 percentage points.
+
+| Recognition matches | Base | Focus1 | Control1 |
+| --- | ---: | ---: | ---: |
+| Cat out of 64 | 0 | 2 | 2 |
+| Dog out of 64 | 0 | 0 | 0 |
+| Car out of 64 | 12 | 36 | 37 |
+| Bird out of 64 | 11 | 13 | 12 |
+| Four targets out of 256 | 23 | 51 | 51 |
+| Flowers out of 320 | 291 | 283 | 282 |
+| Other categories out of 640 | 405 | 357 | 359 |
+| Overall out of 1,216 | 719 | 691 | 692 |
+
+The largest target gain was for cars. Cat and dog anatomy remains unresolved. The original teacher retains better aggregate recognition and slightly lower aggregate held error. Nothing in these results establishes a benefit from the added feature and edge losses. Reproduce the paired descriptive checks with `python -B matched.py`. The camera branch is read-only and uses the separate local records at `camera/lumen/held`. It verifies checkpoint and plan identities before reporting the camera summary.
+
+### Private evidence
+
+- The comparison report is at `E:/Glyphs/Neuron-Research/vista/refine/paired/report.html`.
+- The paired digest manifest covers 79 files. Its SHA256 is `d3660d7bd5c597e18cea2ae58c18e3e0f01b372a8666bab24620eda1ce6bc656`.
+- Focus1 finished in 812.92 seconds. Its checkpoint SHA256 is `1e1f963f0982d208ec1af55feafa6a2c247daea098f0183246a8d748b66ef70e`.
+- Control1 finished in 554.62 seconds. Its checkpoint SHA256 is `efd6e9afe7b0d14d23501990e4211df2521e2bf6e27eeb26decf622467b4907f`.
+- The GPU was shared. Timing differences do not measure the overhead of either objective.

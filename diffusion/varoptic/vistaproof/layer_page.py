@@ -1,6 +1,6 @@
 """A single literal copy of each input, with resolution selected by CSS alone."""
 from layer_core import WIDTHS, paths, fingerprint, CREDITS, snapshot, digest, save, get, sha256, re
-from vista import HERE
+from vista import HERE,provenance
 from test import Document
 from html import escape
 import shutil
@@ -82,6 +82,16 @@ def make_page(m,lines):
  .explain{margin-top:12px}
 }
 """
+    paired=m['key']=='harbor' and any('petControl' in c for c in m['cases'])
+    if paired:
+        html+="""
+.subjects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.subjects .scene{min-width:0;margin:0;min-height:48px;gap:5px;padding:9px 11px}
+.subjects .scene:nth-of-type(n+5){grid-column:1 / -1}
+.subjects .scene .count{display:none}
+.scene small{white-space:nowrap}
+@media(max-width:370px){.subjects .scene{padding-inline:7px}.scene small{font-size:11px}}
+"""
     html+=f"""</style>
 </head>
 <body>
@@ -109,7 +119,12 @@ def make_page(m,lines):
 </body>
 </html>
 """
-    return html
+    if paired:
+        html=html.replace('<b>Try step 8.</b> Switch sizes halfway through. The same parts of the scene appear at every size. Each font fills them with a different amount of detail.',
+            '<b>Compare the portraits.</b> Try both dog seeds or both cat seeds. The second seed changes the learned pet look and the noise. Switch sizes to keep the same input.')
+        html=html.replace('A larger diffusion model supplied training examples. The three fonts share the smaller sampler.',
+            'For cats and dogs, the center helps select both sides of the portrait. Training used photos and samples from a larger diffusion model offline. The three fonts share the smaller sampler.')
+    return provenance(html,m['key'])
 class Proof(Document):
     def __init__(self):
         super().__init__();self.tiers=[];self.defaults=[]

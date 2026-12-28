@@ -56,7 +56,7 @@ def balanced(feat,k):
         z=z/z.sum(0,keepdims=True)
         centroid=z.T@feat
     return z
-def learner(batch,k):
+def learner(batch,k,return_probs=False):
     # Learn a shared low dimensional code from each region's responses,
     # using soft memberships for the two-step coarse diffusion prior.
     n,h,w,c=batch.shape
@@ -74,6 +74,7 @@ def learner(batch,k):
     support=1/(z*z).sum(0)
     assert support.min()>min(4,n/k*.8) and z.max()<.26,(support.min(),z.max())
     probs=z/z.sum(-1,keepdims=True)
+    if return_probs:return probs
     bridge=np.full((k,k,k),.05)
     for j in range(1,S,2):
         bridge+=np.einsum('na,nb,nc->abc',probs[:,j-1],probs[:,(j+1)%S],probs[:,j])
@@ -89,7 +90,7 @@ def large(x):
         v=v+.64*(v-cv2.GaussianBlur(v,(0,0),1.5))
         out.append(v.clip(0,255))
     return np.stack(out)
-def render(proj,n,k,c,upscale):
+def render(proj,n,k,c,upscale,halo=False):
     # Marginalize all nonlocal appearance factors. Only the adjacent pair
     # that spans a position is consulted when a site is shaped.
     col,t,direction=regions(k)
@@ -100,6 +101,20 @@ def render(proj,n,k,c,upscale):
     r=u[col+1,:,:,x].transpose(1,2,0,3)
     pair=l[a]*(1-t)+r[b]*t
     q=addresses(pair,c)
+    if halo:
+        # The 3 x 3 feature window needs one pixel on the adjacent segment.
+        # That adjacent segment shares the endpoint state. For the unseen
+        # further state use its local, same-code continuation. The two sites
+        # need opposite halos. Never mix data from two distinct branches.
+        for u in np.flatnonzero(np.diff(col))+1:
+            assert u%2==0 and 4<=u<=188
+            block=pair[:,:,u-4:u+4,:].copy()
+            buf=np.concatenate([block,block],axis=0)
+            buf[:k*k,:,4,:]=block[b*k+b,:,4,:]
+            buf[k*k:,:,3,:]=block[a*k+a,:,3,:]
+            fixed=addresses(buf,c)
+            q[:,:,u//2-1]=fixed[:k*k,:,1]
+            q[:,:,u//2]=fixed[k*k:,:,2]
     return q
 def fit_studio(source,target,k=4,sr=False,edition="Studio",pack=False,density=0):
     init()
@@ -117,6 +132,8 @@ def fit_studio(source,target,k=4,sr=False,edition="Studio",pack=False,density=0)
     files=['codec.json','transition.u16','sampler.json','independent.u16','TF-FLOWERS-CREDITS.txt']
     files+=['decoder.u16','COMMONS-CREDITS.txt','LICENSE-Metadata.txt'] if PROFILE else ['decoder.u8']
     for f in files:shutil.copyfile(parent/f,out/f)
+    if conf.get("sources"):
+        for f in ("TF-FLOWERS-CREDITS.txt","COMMONS-CREDITS.txt","LICENSE-Metadata.txt"):shutil.copyfile(study/f,out/f)
     m=read(out/'codec.json');m['edition']='Neuron '+edition;put(out/'codec.json',m)
     c=torch.tensor(np.load(PH/'centers.npy'),device='cuda')
     if sr:

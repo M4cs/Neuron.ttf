@@ -1,5 +1,5 @@
 """Make an offline, script-free specimen. No image resources or third-party dependencies."""
-from vista import HERE,checked,get,save,digest,CREDITS
+from vista import HERE,checked,get,save,digest,CREDITS,provenance
 import re,shutil,sys
 from html import escape
 from test import Document
@@ -51,7 +51,7 @@ header .download{white-space:nowrap}
                 TRAINING='A larger diffusion model supplied examples during training. Only the smaller model runs inside this font.',
                 NOISE=f"{m['tapeChars']:,}",LENGTH='short' if len(lines)<=5 else 'full')
     for key,val in fields.items():template=template.replace('@@'+key+'@@',str(val))
-    return template
+    return provenance(template,m['key'])
 def check(out,m,lines):
     html=(out/'index.html').read_text(encoding='utf-8')
     d=Audit();d.feed(html);d.close()

@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; font-src 'self' file:; script-src 'none'; connect-src 'none'">
+<title>Harbor.ttf · Neuron photo study</title>
+<style>
+@font-face{font-family:Harbor;src:url("lumen/harbor/Latent.ttf") format("truetype");font-display:block}
+*{box-sizing:border-box}
+:root{--ink:#221f1a;--muted:#665d53;--accent:#a13314;--rule:#dbd2c5;--paper:#fbf8f1;--mono:Consolas,monospace}
+body{background:var(--paper);font:17px/1.52 "Segoe UI",Arial,sans-serif;color:var(--ink);margin:0}
+main{max-width:1320px;margin:auto;padding:0 36px}
+a{color:inherit;text-decoration-color:#9e846c;text-underline-offset:4px}
+a:hover{color:var(--accent)}
+header,nav,.row,footer,.pick,.topline,.legend,.mini,.pager{display:flex;align-items:center;flex-wrap:wrap;gap:14px}
+header,footer,.legend,.topline,.pager{justify-content:space-between}
+header,footer{padding:20px 0;border-bottom:1px solid var(--rule)}
+header b{font-size:21px;letter-spacing:-1px}
+.dot{display:inline-block;width:5px;height:5px;box-shadow:0 0,7px 0,14px 0,0 7px,7px 7px,0 14px,7px 14px,14px 14px;vertical-align:top;transform:translateY(6px);color:var(--accent);margin-right:22px}
+.mini,.topline,.eyebrow,.legend,footer,nav,.pager{font:14px/1.5 var(--mono)}
+.mini{color:#1b6248}.mini:before{content:"";width:8px;height:8px;border-radius:50%;background:#267957}
+.eyebrow{color:var(--accent);letter-spacing:.09em;text-transform:uppercase;margin:0}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:4%;align-items:center;padding:44px 0 32px}
+h1,h2,h3,p,figure{margin:0}
+h1{font-size:clamp(52px,6.9vw,99px);line-height:1.1;letter-spacing:-.075em;margin:8px 0 17px}
+h1 span{color:var(--accent)}
+h2{letter-spacing:-.04em;line-height:1.18;font-size:clamp(25px,2.4vw,33px)}
+p{color:var(--muted);max-width:56ch}
+p+p{margin-top:14px}
+.lead{font-size:clamp(17px,1.4vw,20px);margin:14px 10px 24px 0;max-width:42ch}
+.row{gap:9px}
+.row a{border-radius:7px;padding:12px 17px;font-size:16px;font-weight:650;text-decoration:none;border:1px solid var(--ink)}
+.row a:first-child{background:var(--accent);color:#fff;border-color:var(--accent)}
+.row a:hover{transform:translateY(-1px);box-shadow:0 2px 0 #23170a44}
+nav{margin-top:21px;gap:9px 18px;color:#514338}
+.cards{padding:0;border-radius:13px;overflow:hidden;background:#161d21;color:white;min-width:0}
+.topline,.legend{padding:12px 15px;gap:8px;color:#f9f8f2}
+.topline small,.legend small{color:#b3ded4;font:inherit}
+input,legend{position:absolute;width:1px;height:1px;opacity:0;clip-path:inset(50%)}
+label{cursor:pointer}
+label:hover{color:#b3ded4}
+.topline label{font-size:13px;border:1px solid #788387;padding:5px 10px;border-radius:6px}
+.topline label:before{content:"Show text"}
+.cards:has(#raw:checked) .topline label:before{content:"Show picture"}
+.pick{margin:0;padding:0;border:0;gap:3px}
+.pick label{padding:5px 9px;border-radius:5px}
+input:checked+label{background:#fdf4e4;color:#202429}
+input:focus-visible+label,a:focus-visible,summary:focus-visible,pre:focus-visible{outline:3px solid #378fe7;outline-offset:2px}
+.plate,.swap,.variant,.result{display:none}
+.plate .pager{padding:11px 16px;font-size:16px;gap:10px}
+.pager code{font:inherit;color:#f9f7f1;white-space:nowrap}
+code mark{padding:2px 4px;color:#fff4bb;background:#925013;border-radius:3px}
+.flip{position:relative}
+.flip label{display:inline-block;padding:9px 15px;background:#ffd07f;color:#422100;font:600 15px/1.2 "Segoe UI",Arial,sans-serif;border-radius:6px}
+.flip label:hover{background:#ffe7bb;color:#422100}
+.flip input:checked+label{background:#fee5be;color:#422100}
+.plate:has(.flip input:checked) :is(.origin,.first,.question){display:none}
+.plate:has(.flip input:checked) .variant{display:block}
+.plate:has(.flip input:checked) :is(.swap,.result){display:inline}
+@media(max-width:460px){.plate .pager{font-size:14px;gap:6px;padding:10px}.flip label{font-size:13px;padding:9px 10px}}
+.box{position:relative;aspect-ratio:3/2;container-type:inline-size;background:#16232b;overflow:hidden}
+pre{position:absolute;inset:0 auto auto 0;margin:0;width:768px;height:512px;transform-origin:0 0;transform:scale(tan(atan2(100cqw,768px))) perspective(100000px) rotateX(.01deg);white-space:pre;text-align:left;font:512px/1 Harbor;font-kerning:normal;font-feature-settings:"rlig" 1,"kern" 1;font-variation-settings:"PLAY" 16;letter-spacing:0;word-spacing:0;color:white;overflow:hidden;direction:ltr}
+.cards:has(#raw:checked) pre{width:100%;height:100%;transform:none;padding:14px;white-space:pre-wrap;overflow-wrap:anywhere;overflow:auto;font:15px/1.44 var(--mono);color:#b9f6d6;cursor:text}
+@@RULES@@
+.tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-bottom:34px;border-block:1px solid var(--rule)}
+.tools a{text-decoration:none;padding:23px 22px 23px 0}
+.tools a+a{border-left:1px solid var(--rule);padding-left:24px}
+.tools a:last-child{padding-right:0}
+.tools h3{font-size:20px;font-weight:680;letter-spacing:-.04em}
+.tools h3:after{content:" ↗";color:var(--accent)}
+.tools p{font-size:15px;margin-top:4px;max-width:40ch}
+.tools a:hover h3{text-decoration:underline;text-underline-offset:4px}
+.results{display:grid;grid-template-columns:1fr 1fr;gap:5%;margin:30px 0}
+.run{margin:20px 0;display:grid;grid-template-columns:72px 1fr 60px;gap:12px;align-items:center;font:14px/1.4 var(--mono)}
+.track{background:#e7ded0;border-radius:3px;overflow:hidden;height:18px}
+.track i{display:block;width:@@RATE@@%;height:100%;background:var(--accent)}
+.run strong{text-align:right}
+.results h2{margin-bottom:16px}
+.results p{font-size:16px}
+details{border-top:1px solid var(--rule);padding:18px 0}
+details summary{cursor:pointer;font-weight:650}
+details p{font-size:15px;margin-top:12px;max-width:92ch}
+footer{border-top:1px solid var(--rule);border-bottom:none;color:#655849;padding-bottom:30px}
+footer nav{margin:0}strong{color:var(--ink)}
+@media(max-width:1020px){main{padding-inline:24px}.hero{gap:3%}.row a{font-size:15px;padding:10px 13px}.tools h3{font-size:18px}.pager,.mini,.topline,.legend,footer,nav{font-size:13px}}
+@media(max-width:860px){.hero,.tools,.results{grid-template-columns:1fr;gap:0}.hero{padding:28px 0 23px}.lead{max-width:60ch}.cards{margin-top:22px}.results{gap:28px}.tools a,.tools a+a{border:none;padding:15px 0}.tools a+a{border-top:1px solid var(--rule)}h1{font-size:clamp(53px,14vw,88px)}.tools p{max-width:64ch}}
+@media(max-width:500px){main{padding-inline:16px}header{padding:12px 0}header b{font-size:18px}header .mini{font-size:11px;gap:6px}.topline,.legend{padding:10px 12px;gap:6px}.pick label{padding:6px 8px}.legend .count{display:none}.topline .count{display:none}.row a{font-size:14px;padding:9px 10px}.hero{padding-top:20px}.lead{margin:12px 0 18px}nav{margin-top:16px;gap:8px 14px}.cards:has(#raw:checked) pre{font-size:12px;padding:10px}.results p{font-size:15px}}
+</style>
+<main>
+<header><b><i class="dot"></i>Neuron.ttf</b><span class="mini">Private · offline study</span></header>
+<section class="hero">
+<div>
+<p class="eyebrow">Photo study &nbsp; / &nbsp; 19 subjects</p>
+<h1>Harbor<span>.ttf</span></h1>
+<h2>Change one character.<br>Change the portrait.</h2>
+<p class="lead">This picture is a line of text. Switch the highlighted character to reveal a different face. Every other character stays exactly the same.</p>
+<div class="row"><a href="lumen/harbor/demo.html">Open editor ↗</a><a href="downloads/Neuron-Harbor-local.zip" download>Offline ZIP · 38 MB ↓</a></div>
+<nav><a href="lumen/harbor/Latent.ttf" download="Neuron-Harbor.ttf">Download TTF</a><a href="lumen/harbor/plain/inputs.txt">Full input strings</a><a href="downloads/Harbor-One-Character.html" download>Portable demo</a><a href="solis.html">Solis</a></nav>
+</div>
+<div class="cards">
+<div class="topline"><span><small>PLAY 16</small><span class="count"> &nbsp; / &nbsp; 192 × 128</span></span><input id="raw" type="checkbox" aria-label="Toggle plain text"><label for="raw"></label></div>
+@@RADIOS@@
+@@CASES@@
+<div class="legend"><small class="count">Portrait</small><fieldset class="pick"><legend>Example number</legend>@@BUTTONS@@</fieldset></div>
+</div>
+</section>
+<div class="tools">
+<a href="compare.html"><h3>Compare 64 seed pairs</h3><p>Read each prompt in two fonts. See how the face changes when the starting choice stays fixed.</p></a>
+<a href="lumen/harbor/plain/index.html"><h3>Run without JavaScript</h3><p>Step from a mask to a finished picture for each of the 19 subjects using CSS controls.</p></a>
+<a href="@@TIERS@@"><h3>One line, three resolutions</h3><p>Use the same input at 96, 192 and 384 pixels wide. Compare shading and edges at equal size.</p></a>
+</div>
+<section class="results">
+<div>
+<h2>How often does the portrait change?</h2>
+<p>We held the starting choice fixed and drew two independent seeds for each of 32 starting choices per pet. Here’s how many pairs changed substantially in both color and light patterns.</p>
+<div class="run"><span>Solis</span><span class="track"></span><strong>0 / 64</strong><span>Harbor</span><span class="track"><i></i></span><strong>@@HITS@@ / 64</strong></div>
+<p>The four portraits above isolate one noise symbol. The seed comparison changes several. This count uses a separate random sample. <a href="comparisons/heldmode/random-pairs.png">Inspect that sample</a>.</p>
+</div>
+<div>
+<h2>What actually runs in the font?</h2>
+<p>A larger diffusion model learned from photographs offline. Its generated examples taught this font a much smaller distribution of scenes. A few characters select the composition and six regions. Then 16 rounds fill in 6,144 masked positions. Each position becomes a two-by-two color patch.</p>
+<p>The editor prepares the line. Standard font shaping does the sampling and drawing. <strong>Try a dog, a cat or a snowy mountain.</strong> The font understands one of 19 subjects and an optional cue. It can repeat a pose or miss a feature. It cannot yet invent arbitrary scenes.</p>
+</div>
+</section>
+<details><summary>How we measured the change</summary>
+<p>Both fonts used the same lines. We reduced each image to 12 × 8 and required both an RGB root mean square difference above 12 on a 0–255 scale and a centered luminance cosine distance above 0.05. This measures a visible layout change. It cannot tell whether an image is accurate, attractive or a new design. Each seed pair was reused for the cat and dog prompts. In the single-character test, we took the fourth noise symbol from a second seed and kept everything else fixed. This switches a learned choice between two nearby groups of training examples. The same symbol affected all six regions in 56 of the 64 trials.</p>
+<p>Harbor’s pet sampler learned two groups per starting choice. The central region helps predict its neighbors. A fixed list of words maps to learned preferences. Unknown details can be ignored. The numerical teacher and the image classifier are absent from the font. The bigger fonts draw the same sampled shapes with different levels of shading.</p>
+<p>All 608 final outputs were checked against full training views. The patch tests covered only 64 pet outputs. We found no exact copies in those checks. One dog and doorway resembled a source composition. The tests can miss cropped, blended or distorted details. These local examples are research results.</p>
+</details>
+<footer><span>Max Bridgland &nbsp; / &nbsp; Neuron.ttf</span><nav><a href="lumen/harbor/TF-FLOWERS-CREDITS.txt">TF Flowers credits</a><a href="lumen/harbor/COMMONS-CREDITS.txt">Commons credits</a><a href="lumen/harbor/LICENSE-Metadata.txt">Metadata license</a></nav></footer>
+</main>
+</html>

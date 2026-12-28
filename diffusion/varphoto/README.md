@@ -1,5 +1,7 @@
 # Photographic diffusion in OpenType
 
+Start with the [Harbor and Solis measurements](HARBOR.md) and [private reproduction guide](REPLAY.md). The latest local study adds a one-character intervention, a second pet composition per mode, and matching 96, 192 and 384 readouts. Earlier results below remain historical baselines.
+
 Local research on ordinary TrueType outlines, GSUB, GPOS, COLR/CPAL and a PLAY axis. Runtime input is one unbroken string. No images, network model, WebGPU, canvas or server participate in font rendering. The editor chooses text and steps, prepares seeded noise and displays a diagnostic lexicon.
 
 ## Boundaries

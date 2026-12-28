@@ -69,16 +69,28 @@ export function film(c,prior,{glyph,codes,bar,pending,T,Q,clusters,read}){
  const rolls=multiplex?range(S/2).map(()=>alloc(32)):null
  // Give each sampled region a disjoint input alphabet. One typed child
  // then holds all three probabilities as well as a spatial dictionary row.
+ if(ring.wings)invariant(multiplex&&ring.wings.length===U&&ring.wings.every(a=>a.length===2&&a.every(x=>x.length===32)),'Missing conditional tables')
  const even=multiplex?typedSingles(l,styles.map((k,i)=>rolls.map((a,d)=>[a[0],ring.even[i][d].map(v=>nodes[v])]))):null
  for(let j=0;j<S;j++){
     if(multiplex&&!(j%2)){
         const label=table(l,codes[0],rolls[j/2])
         run(scatter(l,styles[0],styles.map(()=>label),1+j))
+        if(ring.wings&&j!==2)continue
     }
     const tables=j%2?styles.map(()=>leaf):even||styles.map((k,i)=>table(l,codes[0],ring.even[i][j/2].map(v=>nodes[v])))
     run(scatter(l,styles[0],tables,1+j))
  }
  drop(styles)
+ if(ring.wings){
+    // The middle vertex is known. Condition both outer quantiles on it.
+    // Distinct alphabets prevent either reverse pass consuming its own output.
+    const emit=(i,d)=>ring.wings[i][d].map(v=>{
+        invariant(Number.isInteger(v)&&Math.floor(v/V)===Math.floor(i/V),'Conditional node crossed a style')
+        return nodes[v]
+    })
+    run(l.add(8,nodes.map((g,i)=>reverse(l,rolls[0],emit(i,0),[],[odd,[g]]))))
+    run(l.add(8,nodes.map((g,i)=>reverse(l,rolls[2],emit(i,1),[[g],odd]))))
+ }
  // Duplicate the first code at the seam of the ring for the last bridge.
  const last=f.allocate(),tag=f.allocate()
  expand(climate.map((k,i)=>[k,[last,backgrounds[i],tag,extra]]))

@@ -1,5 +1,21 @@
 # One line, three resolutions
 
+## Reproduce the paired Harbor specimen
+
+This version reads Harbor's `picks.json` and the matching control receipts from the previously verified [private archive workflow](harbor.py). The 192 × 128 proof, archive, editor and training artifacts stay unchanged. Only `layers/harbor/tiers` receives new files. Keep all three original notices with the viewer and fonts.
+
+```powershell
+python -B layers.py harbor --cards 0 1 2 3 4 5 --paired --browser both --mode full
+python -B layers.py harbor --audit --mode full
+python -B alignment.py harbor
+```
+
+The initial dog and cat appear beside their second learned looks, followed by snowy mountain, waterfall, red panda and airplane. The dog seeds are 13 and 77. The cat seeds are 18 and 82. Each pair shares its starting composition, while the learned region choices and remaining noise differ. Changing resolution alone preserves the exact input and all 6,144 latent choices.
+
+The full proof checks eight lines at 17 stages and three sizes. The browser runs include both desktop and narrow displays. The cross-check compares all eight 192 × 128 results to prior native measurements. Six examples also have full screenshot receipts from the 19-subject proof. The two alternate lines come from the archive controls.
+
+## Vista
+
 Use the same setup as [the main proof](README.md). Keep the three-size viewer separate from the 19-subject page. From `camera/lumen/vista/demo.html` the link text is **Compare three resolutions ↗** and its relative target is `../../../layers/vista/tiers/index.html`.
 
 ## Reproduce the six-scene Vista specimen

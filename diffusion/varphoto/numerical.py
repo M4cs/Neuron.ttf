@@ -47,6 +47,9 @@ class Iris(Sampler):
         states=[0]*b['S']
         for j in range(0,len(states),2):
             states[j]=b['even'][style][j//2][draw[j+1]]
+        if 'wings' in b:
+            for i,j in enumerate((0,4)):
+                states[j]=b['wings'][states[2]][i][draw[j+1]]
         for j in range(1,len(states),2):
             states[j]=b['bridge'][states[j-1]][states[(j+1)%len(states)]%b['V']][draw[j+1]]
         pairs=[left*b['V']+right%b['V'] for left,right in zip(states,states[1:]+states[:1])]

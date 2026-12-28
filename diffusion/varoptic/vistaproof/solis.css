@@ -1,0 +1,33 @@
+
+/* The dog portrait leads this edition. The first five sheets cover its focused subjects. */
+:root{--paper:#fbf7f0;--ink:#241f1c;--pine:#934328;--line:#cfc6ba;--soft:#675951}
+.private{color:#006347}
+.meta span+span{color:#ffccab}
+.actions a{border-color:#916e60}
+.detail{color:#564d46}
+#changes{display:flex;align-items:center;justify-content:space-between;padding:14px 20px;gap:14px;
+  margin:20px 0;background:#f7e6d6;color:#542814;border:1px solid #e3b89d;border-radius:9px}
+#changes:hover{background:#ffdfc2;border-color:var(--pine)}
+#changes strong{letter-spacing:-.025em;font-size:19px}
+#changes span{flex:auto;font-size:16px}
+#changes b{font-size:22px;font-weight:500;color:var(--pine)}
+.new{grid-template-columns:repeat(5,minmax(0,1fr))}
+.familiar{grid-template-columns:repeat(6,minmax(0,1fr))}
+@media(max-width:970px){
+ .familiar{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:760px){
+ .new{grid-template-columns:repeat(6,minmax(0,1fr))}
+ .new a{grid-column:span 2}
+ .new a:nth-child(-n+2){grid-column:span 3}
+ #changes{display:grid;grid-template-columns:1fr 22px;gap:2px 8px;padding:13px 16px}
+ #changes b{grid-column:2;grid-row:1/3}
+ #changes span{font-size:15px}
+}
+@media(max-width:490px){
+ .familiar{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .new{gap:10px}.new span{font-size:14px;gap:3px}
+}
+@media(max-width:365px){
+ .new span,.new span b{font-size:13px}
+}

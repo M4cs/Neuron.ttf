@@ -7,7 +7,7 @@ def audit(key,mode):
     src,out=paths(key);checks=out/'checks';dst=checks/mode
     m=get(checks/'native.json');proof=get(checks/'package.json')
     lines=(out/'inputs.txt').read_bytes().decode('ascii').splitlines()
-    assert m['key']==key and len(lines)==len(m['cases']) and 1<=len(lines)<=6
+    assert m['key']==key and len(lines)==len(m['cases']) and 1<=len(lines)<=(8 if key=='harbor' else 6)
     assert base_hashes(src[192])==m['base']
     for w,meta in fingerprint(key).items():
         assert all(m['tiers'][w][k]==v for k,v in meta.items())

@@ -6,7 +6,7 @@ import re,io,hashlib,tarfile,json,collections,os
 import numpy as np
 from PIL import Image,ImageOps
 ROOT=Path(__file__).resolve().parent
-CACHE=(Path(os.environ['NEURON_STORE'])/'flowers') if 'NEURON_STORE' in os.environ else ROOT/'cache'
+CACHE=(Path(os.environ.get('NEURON_STORE','E:/Glyphs/Neuron-Research'))/'flowers') if os.name=='nt' or 'NEURON_STORE' in os.environ else ROOT/'cache'
 url='https://storage.googleapis.com/download.tensorflow.org/example_images/flower_photos.tgz'
 archive='4c54ace7911aaffe13a365c34f650e71dd5bf1be0a58b464e5a7183e3e595d9c'
 sha=lambda b:hashlib.sha256(b).hexdigest()
